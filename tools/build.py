@@ -294,7 +294,7 @@ NAV_REQUIRED = ("market.html", "salary.html", "tax.html", "biz.html",
                 "forms.html", "law.html", "seller.html", "freight.html",
                 "sourcing.html", "mfg-cost.html", "resell.html", "review-reply.html", "exhibitions.html",
                 "insurance.html", "sitemap.html", "about.html", "ad.html", "contact.html",
-                "saju.html", "lotto.html", "music.html", "creator.html", "adsense.html", "margin-kr.html", "style.html", "links.html")
+                "saju.html", "lotto.html", "music.html", "creator.html", "adsense.html", "margin-kr.html", "visa-work.html", "style.html", "links.html")
 
 
 def validate_nav():
@@ -572,6 +572,7 @@ def write_sitemap(site, articles):
         ("creator.html", "0.8"),
         ("adsense.html", "0.8"),
         ("margin-kr.html", "0.8"),
+        ("visa-work.html", "0.9"),
         ("style.html", "0.8"),
         ("freight.html", "0.8"),
         ("review-reply.html", "0.9"),

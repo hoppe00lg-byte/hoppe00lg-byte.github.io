@@ -1,0 +1,165 @@
+/* =========================================================
+   INSIGHT BRIEF — 외국인 한국 취업 비자·급여 계산기 (visa-work)
+   style.css 토큰 + adsense.css 의 공통 도구 블록(.ad-*) 위에
+   이 페이지에만 필요한 것만 덧붙입니다.
+   바탕 #ffffff · 서브박스 #f8f9fa · 모서리 2px (기존 도구 페이지와 같은 결)
+   ========================================================= */
+
+.vw-main{padding:clamp(24px,3.4vw,40px) 0 clamp(40px,5vw,64px)}
+.vw-wrap{max-width:1120px}
+
+/* ---------- 외국어판 안내 배너 ---------- */
+.vw-banner{display:flex;gap:10px;align-items:flex-start;flex-wrap:wrap;background:#f3f7f4;border:1px solid #cfe0d4;border-left:3px solid #2f7a4d;padding:11px 14px;margin-bottom:18px}
+.vw-banner .b-k{font-family:var(--mono);font-size:10px;letter-spacing:.14em;color:#2f7a4d;text-transform:uppercase;white-space:nowrap;padding-top:2px}
+.vw-banner p{margin:0;font-size:12.5px;line-height:1.62;color:var(--ink-2)}
+
+/* ---------- 머리말 ---------- */
+.vw-head{padding-bottom:clamp(18px,2.4vw,26px);border-bottom:2px solid var(--ink)}
+.vw-kicker{font-family:var(--mono);font-size:10.5px;letter-spacing:.2em;color:var(--accent);text-transform:uppercase}
+.vw-head h1{font-family:var(--serif);font-size:clamp(26px,4vw,39px);font-weight:900;letter-spacing:-.035em;line-height:1.22;margin:10px 0 0}
+.vw-dek{font-size:clamp(13.5px,1.5vw,15.5px);line-height:1.78;color:var(--ink-3);margin-top:12px;max-width:76ch}
+.vw-badges{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px}
+.vw-badges span{font-family:var(--mono);font-size:10px;letter-spacing:.1em;color:var(--ink-3);background:var(--paper-2);border:1px solid var(--rule);padding:5px 9px;text-transform:uppercase}
+.vw-jump{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.vw-jump a{font-size:12.5px;font-weight:700;color:var(--ink-2);border:1px solid var(--rule-2);padding:7px 12px;background:#fff;transition:border-color .15s,color .15s;display:inline-flex;align-items:baseline;gap:6px}
+.vw-jump a span{font-family:var(--mono);font-size:10px;letter-spacing:.06em;color:var(--accent)}
+.vw-jump a:hover{border-color:var(--accent);color:var(--accent)}
+
+/* ---------- 경계선 고지 ---------- */
+.vw-scope{margin-top:18px;border:1px solid var(--rule);background:#fff}
+.vw-scope-h{font-family:var(--mono);font-size:10px;letter-spacing:.14em;color:var(--muted);text-transform:uppercase;padding:9px 14px;border-bottom:1px solid var(--rule);background:var(--paper-2)}
+.vw-scope-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1px;background:var(--rule)}
+.vw-scope-cell{background:#fff;padding:12px 14px 14px}
+.vw-scope-cell h3{margin:0 0 6px;font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-2)}
+.vw-scope-cell.is-no h3{color:#a3382b}
+.vw-scope-cell ul{margin:0;padding-left:16px;font-size:12.5px;line-height:1.66;color:var(--ink-3)}
+.vw-scope-cell ul li{margin:2px 0}
+.vw-scope-note{margin:0;padding:10px 14px;font-size:11.5px;line-height:1.6;color:var(--muted);border-top:1px solid var(--rule)}
+
+/* ---------- 입력 ---------- */
+.vw-grp{border-top:1px dashed var(--rule-2);margin-top:18px;padding-top:16px}
+.vw-grp:first-of-type{border-top:0;margin-top:0;padding-top:0}
+.vw-grp-h{font-family:var(--mono);font-size:10.5px;letter-spacing:.13em;text-transform:uppercase;color:var(--accent);margin:0 0 10px;font-weight:700}
+.vw-grp-h span{color:var(--muted);letter-spacing:.04em;text-transform:none;margin-left:6px;font-weight:400}
+.vw-2col{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:14px}
+.vw-checks{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:8px;margin-top:2px}
+.vw-check{display:flex;gap:9px;align-items:flex-start;background:var(--paper-2);border:1px solid var(--rule);padding:9px 11px;font-size:12.5px;line-height:1.55;color:var(--ink-2);cursor:pointer;min-width:0}
+.vw-check input{margin:2px 0 0;flex:none;width:15px;height:15px;accent-color:var(--accent)}
+.vw-check b{font-weight:800;color:var(--ink)}
+.vw-check span em{font-style:normal;font-family:var(--mono);font-size:10.5px;color:var(--accent);margin-left:4px;white-space:nowrap}
+
+/* ---------- 결과 카드 ---------- */
+.vw-kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1px;background:var(--rule);border:1px solid var(--rule);margin-top:16px}
+.vw-kpi{background:#fff;padding:14px 16px 15px}
+.vw-kpi .k{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--muted);text-transform:uppercase}
+.vw-kpi b{display:block;font-family:var(--serif);font-size:clamp(19px,2.5vw,26px);font-weight:900;letter-spacing:-.03em;line-height:1.24;margin-top:5px;color:var(--ink)}
+.vw-kpi i{display:block;font-style:normal;font-size:11.5px;color:var(--ink-3);margin-top:3px}
+.vw-kpi.is-pass b{color:#1d6b40}
+.vw-kpi.is-fail b{color:#a3382b}
+.vw-kpi.is-key{background:#fffaf6}
+
+/* 점수 게이지 */
+.vw-gauge{margin-top:14px;border:1px solid var(--rule);padding:12px 14px 14px;background:#fff}
+.vw-gauge .g-h{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--muted);text-transform:uppercase}
+.vw-gauge .g-v{font-family:var(--serif);font-size:20px;font-weight:900;margin-top:4px}
+.vw-gauge .g-track{position:relative;height:10px;background:var(--paper-3);margin-top:9px;overflow:hidden}
+.vw-gauge .g-track i{display:block;height:100%;background:var(--accent);width:0;transition:width .25s}
+.vw-gauge .g-track i.is-pass{background:#1d6b40}
+.vw-gauge .g-pass{position:absolute;top:-3px;bottom:-3px;width:2px;background:var(--ink)}
+.vw-gauge .g-marks{display:flex;justify-content:space-between;font-family:var(--mono);font-size:9.5px;color:var(--muted);margin-top:5px}
+.vw-gauge.is-fail .g-track i{background:#a3382b}
+
+/* 항목별 점수 막대 */
+.vw-brk{width:100%;border-collapse:collapse;font-size:13px;margin-top:12px}
+.vw-brk caption{caption-side:top;text-align:left;font-size:11.5px;color:var(--muted);padding:0 0 7px;line-height:1.5}
+.vw-brk th,.vw-brk td{padding:8px 10px;border-bottom:1px solid var(--rule);text-align:left;vertical-align:middle}
+.vw-brk thead th{background:var(--paper-2);font-family:var(--mono);font-size:10px;letter-spacing:.1em;color:var(--ink-3);text-transform:uppercase;font-weight:600;white-space:nowrap}
+.vw-brk td.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.vw-brk tbody tr:last-child td{border-bottom:0}
+.vw-brk .bar{display:block;height:5px;background:var(--paper-3);margin-top:5px;min-width:60px;position:relative}
+.vw-brk .bar i{display:block;height:100%;background:var(--ink-3);width:0}
+.vw-brk .bar i.is-key{background:var(--accent)}
+.vw-brk tr.is-minus td{color:#a3382b}
+
+/* 판정·처방 */
+.vw-verdict{margin-top:14px;border:1px solid var(--rule);border-left:3px solid var(--accent);background:#fffaf6;padding:12px 14px}
+.vw-verdict.is-pass{border-left-color:#1d6b40;background:#f4f9f5}
+.vw-verdict .v-h{font-family:var(--mono);font-size:10px;letter-spacing:.13em;text-transform:uppercase;color:var(--muted)}
+.vw-verdict p{margin:6px 0 0;font-size:13.5px;line-height:1.72;color:var(--ink-2)}
+.vw-verdict b{color:var(--ink)}
+
+/* 처방 목록 */
+.vw-fix{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:1px;background:var(--rule);border:1px solid var(--rule)}
+.vw-fix li{background:#fff;padding:11px 13px;display:flex;gap:11px;align-items:flex-start}
+.vw-fix .n{font-family:var(--mono);font-size:10px;letter-spacing:.1em;color:var(--accent);padding-top:3px;white-space:nowrap}
+.vw-fix b{display:block;font-size:13.5px;font-weight:800;color:var(--ink);line-height:1.45}
+.vw-fix span{display:block;font-size:12px;color:var(--ink-3);line-height:1.6;margin-top:2px}
+.vw-fix .pt{margin-left:auto;font-family:var(--mono);font-size:12px;font-weight:700;color:#1d6b40;white-space:nowrap;padding-top:2px}
+
+/* 체크리스트 결과 */
+.vw-list{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:1px;background:var(--rule);border:1px solid var(--rule)}
+.vw-list li{background:#fff;padding:10px 13px;display:flex;gap:10px;align-items:flex-start;font-size:12.5px;line-height:1.6;color:var(--ink-2)}
+.vw-list li .m{font-family:var(--mono);font-size:11px;font-weight:700;padding-top:1px;white-space:nowrap}
+.vw-list li.is-ok .m{color:#1d6b40}
+.vw-list li.is-no .m{color:#a3382b}
+.vw-list li b{color:var(--ink)}
+
+/* ---------- 표 ---------- */
+.vw-tbl{width:100%;border-collapse:collapse;font-size:12.5px;min-width:540px}
+.vw-tbl th,.vw-tbl td{padding:8px 10px;border-bottom:1px solid var(--rule);text-align:left;vertical-align:top}
+.vw-tbl thead th{background:var(--paper-2);font-family:var(--mono);font-size:10px;letter-spacing:.1em;color:var(--ink-3);text-transform:uppercase;font-weight:600;white-space:nowrap}
+.vw-tbl td.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.vw-tbl td b{font-weight:800}
+.vw-tbl tbody tr:last-child td{border-bottom:0}
+.vw-tbl tr.is-now td{background:#fffaf6}
+.vw-tbl tr.is-win td{background:#f4f9f5}
+.vw-tbl .pos{color:#1d6b40}
+.vw-tbl .neg{color:#a3382b}
+.vw-tbl .mono{font-family:var(--mono);font-size:11px}
+
+/* ---------- 공식 기관 링크 ---------- */
+.vw-official{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:1px;background:var(--rule);border:1px solid var(--rule)}
+.vw-official a,.vw-official div{display:block;background:#fff;padding:12px 14px;text-decoration:none;color:inherit}
+.vw-official a:hover{background:#fffaf6}
+.vw-official b{display:block;font-size:13.5px;font-weight:800;color:var(--ink)}
+.vw-official .u{display:block;font-family:var(--mono);font-size:11px;color:var(--accent);margin-top:3px;word-break:break-all}
+.vw-official span.d{display:block;font-size:11.5px;color:var(--ink-3);line-height:1.55;margin-top:4px}
+
+/* ---------- 해설·FAQ ---------- */
+.vw-prose{font-size:13.5px;line-height:1.82;color:var(--ink-2)}
+.vw-prose h3{font-family:var(--serif);font-size:16px;font-weight:800;letter-spacing:-.02em;margin:20px 0 8px;color:var(--ink)}
+.vw-prose h3:first-child{margin-top:0}
+.vw-prose p{margin:0 0 10px}
+.vw-prose ul{margin:0 0 12px;padding-left:18px}
+.vw-prose li{margin:3px 0}
+.vw-faq details{border-top:1px solid var(--rule);padding:11px 0}
+.vw-faq details:first-child{border-top:0}
+.vw-faq summary{font-size:13.5px;font-weight:800;color:var(--ink);cursor:pointer;line-height:1.55}
+.vw-faq summary::marker{color:var(--accent)}
+.vw-faq p{margin:7px 0 0;font-size:13px;line-height:1.78;color:var(--ink-3)}
+
+/* ---------- 광고 지면 ---------- */
+.vw-slot{border:1px dashed var(--rule-2);background:var(--paper-2);padding:14px;margin-top:20px;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.vw-slot .lab{font-family:var(--mono);font-size:9.5px;letter-spacing:.16em;color:var(--muted);text-transform:uppercase}
+.vw-slot p{margin:0;font-size:12px;line-height:1.6;color:var(--ink-3);flex:1;min-width:200px}
+.vw-slot a{font-size:12px;font-weight:700;color:var(--accent);border:1px solid var(--rule-2);padding:6px 11px;background:#fff;white-space:nowrap}
+
+/* ---------- 안내·푸터 ---------- */
+.vw-note{font-size:11.5px;line-height:1.68;color:var(--muted);margin-top:12px}
+.vw-note b{color:var(--ink-2)}
+.vw-disclaim{margin-top:22px;border:1px solid var(--rule);background:var(--paper-2);padding:14px 16px}
+.vw-disclaim h2{margin:0 0 7px;font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3)}
+.vw-disclaim p{margin:0;font-size:12px;line-height:1.7;color:var(--ink-3)}
+.vw-disclaim .asof{display:block;font-family:var(--mono);font-size:10.5px;color:var(--muted);margin-top:8px}
+.vw-xlink{font-size:12px;color:var(--muted);margin-top:18px;line-height:1.8}
+.vw-xlink a{color:var(--ink-2);text-decoration:underline;text-underline-offset:2px}
+
+.vw-copy{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.vw-copy button{font-size:12px;font-weight:700;color:var(--ink-2);background:#fff;border:1px solid var(--rule-2);padding:8px 13px;cursor:pointer;transition:border-color .15s,color .15s}
+.vw-copy button:hover{border-color:var(--accent);color:var(--accent)}
+.vw-copy .ok{color:#1d6b40;border-color:#1d6b40}
+
+@media (max-width:640px){
+  .vw-tbl{min-width:460px}
+  .vw-kpi b{font-size:20px}
+}
