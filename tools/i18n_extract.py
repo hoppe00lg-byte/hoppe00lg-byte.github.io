@@ -36,6 +36,7 @@ PAGES = [
     ("404.html", "main", 0.4),
     ("exhibitions.html", "#ex-cal .ex-chip", 1.6),
     ("review-reply.html", "#rv-cards .rv-card", 1.4),
+    ("adsense.html", "#as-day", 1.0),
 ]
 
 JS_COLLECT = r"""
@@ -128,7 +129,7 @@ def collect_static(found, pages):
 
 PAGE_LIST = ["index.html", "market.html", "sourcing.html", "resell.html", "biz.html", "seller.html", "links.html", "lotto.html",
              "saju.html", "salary.html", "insurance.html", "forms.html", "experts.html", "about.html", "contact.html",
-             "ad.html", "article.html", "404.html", "exhibitions.html"]
+             "ad.html", "adsense.html", "article.html", "404.html", "exhibitions.html"]
 
 
 def ensure_server(port):

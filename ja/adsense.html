@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="google-adsense-account" content="ca-pub-7853253075143438">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7853253075143438" crossorigin="anonymous"></script>
+<title>AdSense 収益計算機・承認セルフ診断 — ブログ収益化の点検 | INSIGHT BRIEF</title>
+<meta name="description" content="1日のページビュー・CTR・CPCからAdSenseの日/月/年の予想収益をウォンとドルで計算し、月の目標に必要な1日の訪問者数を逆算します。タイトルと本文を貼ると100点満点の承認適合度と不足項目が出ます。入力はブラウザ内だけで計算します。">
+<meta name="theme-color" content="#17140f">
+<link rel="canonical" href="https://insightbriefnews.com/ja/adsense.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="INSIGHT BRIEF">
+<meta property="og:title" content="AdSense 収益計算機・承認セルフ診断">
+<meta property="og:description" content="ページビュー・CTR・CPCで日/月/年の収益と目標逆算。記事を貼れば100点満点の承認診断。">
+<meta property="og:url" content="https://insightbriefnews.com/ja/adsense.html">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:image" content="https://insightbriefnews.com/assets/img/og.ja.png">
+<meta name="twitter:image" content="https://insightbriefnews.com/assets/img/og.ja.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AdSense 収益計算機・承認セルフ診断">
+<meta name="twitter:description" content="収益計算・目標逆算表・100点満点の承認診断を1画面で。">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="INSIGHT BRIEF RSS" href="feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;500;600;700;900&family=Noto+Sans+JP:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../assets/css/style.css?v=20261128a">
+<link rel="stylesheet" href="../assets/css/adsense.css?v=20261129a">
+<link rel="stylesheet" href="../assets/css/nav.css?v=20261128a">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "AdSense revenue calculator and approval self-check",
+  "url": "https://insightbriefnews.com/adsense.html",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Any",
+  "inLanguage": "ko",
+  "description": "Calculates estimated AdSense revenue per day, month and year from pageviews, click-through rate and cost per click, in KRW and USD, works back from a monthly revenue goal to the pageviews needed, and scores a pasted article out of 100 for AdSense approval readiness with concrete fixes. All input stays in the browser.",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+  "isAccessibleForFree": true,
+  "publisher": { "@type": "Organization", "name": "INSIGHT BRIEF", "url": "https://insightbriefnews.com" }
+}
+</script>
+<script nowprocket data-noptimize="1" data-cfasync="false" data-wpfc-render="false" seraph-accel-crit="1" data-no-defer="1" data-cmp-ab="2"> (function () { var script = document.createElement("script"); script.async = 1; script.setAttribute("data-cmp-ab","2"); script.src = 'https://emrldco.com/NjA3Mjc5.js?t=607279'; document.head.appendChild(script); })(); </script>
+<!-- IB:I18N-HEAD -->
+<link rel="alternate" hreflang="ko" href="https://insightbriefnews.com/adsense.html">
+<link rel="alternate" hreflang="en" href="https://insightbriefnews.com/en/adsense.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://insightbriefnews.com/zh/adsense.html">
+<link rel="alternate" hreflang="ja" href="https://insightbriefnews.com/ja/adsense.html">
+<link rel="alternate" hreflang="x-default" href="https://insightbriefnews.com/adsense.html">
+<link rel="stylesheet" href="../assets/css/i18n.css?v=20261124a">
+<!-- /IB:I18N-HEAD -->
+<!-- IB:VENDORS -->
+<!-- Google Analytics 4 (insightbriefnews.com 웹 스트림) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-GXYJ52M3GC"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-GXYJ52M3GC");</script>
+<script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
+<script src="../assets/js/vendors.js?v=20261126a" defer></script>
+<link rel="stylesheet" href="../assets/css/widgets.css?v=20261126a">
+<link rel="stylesheet" href="../assets/css/chat.css?v=20261124c">
+<!-- /IB:VENDORS -->
+</head>
+<body data-page="tool">
+<a class="skip" href="#main">本文へスキップ</a>
+
+<header class="site-header">
+  <div class="topbar">
+    <div class="container">
+      <div class="tb-left">
+        <span class="live"><i></i>INDEPENDENT</span>
+        <span class="tb-sep"></span>
+        <span id="today-date">2026年11月29日(日曜日)</span>
+      </div>
+      <div class="tb-right"><!-- IB:I18N-SWITCH --><div class="lang-switch" role="group" aria-label="Language"><a href="../adsense.html" hreflang="ko" lang="ko">KO</a><a href="../en/adsense.html" hreflang="en" lang="en">EN</a><a href="../zh/adsense.html" hreflang="zh-Hans" lang="zh-Hans">ZH</a><a href="adsense.html" hreflang="ja" lang="ja" class="is-on" aria-current="true">JA</a></div><!-- /IB:I18N-SWITCH -->
+        <span class="opt">独立系・経済調査報道リサーチ誌</span>
+        <span class="tb-sep opt"></span>
+        <span>VOL. 01</span>
+      </div>
+    </div>
+  </div>
+  <div class="masthead">
+    <div class="container">
+      <div class="brand">
+        <a href="./" aria-label="INSIGHT BRIEF ホームへ">
+          <span class="mark" aria-hidden="true"></span>
+          <span class="name">INSIGHT <em>BRIEF</em></span>
+        </a>
+        <div class="sub">
+          <b>インサイトブリーフ</b>
+          <span class="bar" aria-hidden="true"></span>
+          <span>数字の向こうの文脈を読む</span>
+        </div>
+      </div>
+      <div class="mast-tools">
+        <a class="btn btn-ghost btn-sm" href="contact.html#tip">情報提供</a>
+        <a class="btn btn-accent btn-sm" href="./#subscribe">週刊ブリーフを購読</a>
+        <button class="icon-btn search-toggle" type="button" aria-label="検索を開く" aria-expanded="false" aria-controls="search-mobile">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="1.7"></circle><path d="m20 20-3.6-3.6" fill="none" stroke="currentColor" stroke-width="1.7"></path></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="nav-wrap">
+  <div class="container">
+    <ul class="nav" id="site-nav">
+      <li class="nav-group" data-nav="news">
+        <button class="nav-top" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="nav-news">ニュース<svg class="nav-caret" viewBox="0 0 10 6" aria-hidden="true" focusable="false"><path d="M1 1.2 5 5l4-3.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+        <div class="nav-panel" id="nav-news" role="group" aria-label="ニュース">
+          <a href="./" data-nav-key="all">すべての記事</a>
+          <a href="./?cat=ai" data-nav-key="ai">AI・テック</a>
+          <a href="./?cat=economy" data-nav-key="economy">経済・金融</a>
+          <a href="./?cat=trade" data-nav-key="trade">貿易・原材料</a>
+          <a href="./?cat=fire" data-nav-key="fire">災害・安全</a>
+          <a href="./?cat=world" data-nav-key="world">国際・地政学</a>
+          <a href="./?cat=property" data-nav-key="property">不動産・税金</a>
+          <a href="./?cat=energy" data-nav-key="energy">エネルギー・気候</a>
+          <a href="./?cat=health" data-nav-key="health">バイオ・健康</a>
+          <a href="./?cat=culture" data-nav-key="culture">Kカルチャー</a>
+          <a href="./?cat=investigative" data-nav-key="weekly">週刊調査報道</a>
+        </div>
+      </li>
+      <li class="nav-group" data-nav="trade">
+        <button class="nav-top" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="nav-trade">貿易・調達・市況<svg class="nav-caret" viewBox="0 0 10 6" aria-hidden="true" focusable="false"><path d="M1 1.2 5 5l4-3.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+        <div class="nav-panel" id="nav-trade" role="group" aria-label="貿易・調達・市況">
+          <a href="biz.html#trade" data-nav-key="tdoc">貿易書式 (PI·CI·PL)</a>
+          <a href="freight.html" data-nav-key="freight">海上運賃・物流コスト</a>
+          <a href="sourcing.html" data-nav-key="sourcing">グローバル調達・着地原価計算</a>
+          <a href="market.html" data-nav-key="market">原材料・為替市況板</a>
+          <a href="global.html#portal" data-nav-key="portal">調達庁・企業審査ポータル</a>
+          <a href="global.html#email" data-nav-key="email">貿易メール作成</a>
+          <a href="global.html#trip" data-nav-key="trip">出張ハブ</a>
+          <a href="biz.html#cost" data-nav-key="cost">粗利・原価・資金計算</a>
+          <a href="mfg-cost.html" data-nav-key="mfgcost">内製・外注 原価計算</a>
+          <a href="resell.html" data-nav-key="resell">海外購入・中古リセール粗利計算</a>
+          <a href="seller.html" data-nav-key="seller">セラー・マーケター向けツール</a>
+          <a href="review-reply.html" data-nav-key="review">レビュー返信ジェネレーター</a>
+          <a href="exhibitions.html" data-nav-key="exhibitions">世界の展示会カレンダー</a>
+        </div>
+      </li>
+      <li class="nav-group" data-nav="life">
+        <button class="nav-top" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="nav-life">税務・法律・ツール<svg class="nav-caret" viewBox="0 0 10 6" aria-hidden="true" focusable="false"><path d="M1 1.2 5 5l4-3.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+        <div class="nav-panel" id="nav-life" role="group" aria-label="税務・法律・ツール">
+          <a href="tax.html" data-nav-key="tax">税金・年収・社会保険</a>
+          <a href="salary.html" data-nav-key="salary">給与・最低賃金・社会保険</a>
+          <a href="insurance.html" data-nav-key="insurance">実損・自動車保険計算</a>
+          <a href="law.html" data-nav-key="law">法律・契約書・内容証明</a>
+          <a href="forms.html" data-nav-key="forms">書式・電子署名 138種</a>
+        </div>
+      </li>
+      <li class="nav-group" data-nav="creator">
+        <button class="nav-top is-active" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="nav-creator">クリエイター・生活<svg class="nav-caret" viewBox="0 0 10 6" aria-hidden="true" focusable="false"><path d="M1 1.2 5 5l4-3.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+        <div class="nav-panel" id="nav-creator" role="group" aria-label="クリエイター・生活">
+          <a href="saju.html" data-nav-key="saju">四柱推命・2027年運勢</a>
+          <a href="lotto.html" data-nav-key="lotto">ロト6/45 数字生成</a>
+          <a href="music.html" data-nav-key="music">AI音楽・BGM作成</a>
+          <a href="creator.html" data-nav-key="creator">ブログ・ショート動画制作</a>
+          <a href="adsense.html" data-nav-key="adsense" class="is-active" aria-current="page">AdSense 収益・承認診断</a>
+          <a href="style.html" data-nav-key="style">体型・スタイル提案</a>
+          <a href="links.html" data-nav-key="links">おすすめ商品・用品 (Coupang)</a>
+        </div>
+      </li>
+      <li class="nav-group" data-nav="guide">
+        <button class="nav-top" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="nav-guide">案内・サイトマップ<svg class="nav-caret" viewBox="0 0 10 6" aria-hidden="true" focusable="false"><path d="M1 1.2 5 5l4-3.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+        <div class="nav-panel" id="nav-guide" role="group" aria-label="案内・サイトマップ">
+          <a href="sitemap.html" data-nav-key="sitemap">サイトマップ</a>
+          <a href="about.html" data-nav-key="about">媒体紹介</a>
+          <a href="ad.html" data-nav-key="ad">広告・提携</a>
+          <a href="contact.html" data-nav-key="contact">情報提供・お問い合わせ</a>
+        </div>
+      </li>
+    </ul>
+    <form class="search search-desktop" role="search" action="./" method="get">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="1.7"></circle><path d="m20 20-3.6-3.6" fill="none" stroke="currentColor" stroke-width="1.7"></path></svg>
+      <input type="search" name="q" placeholder="キーワードで検索" aria-label="記事を検索" autocomplete="off">
+    </form>
+  </div>
+</div>
+<div class="search-mobile" id="search-mobile" hidden>
+  <form class="search" role="search" action="./" method="get">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="1.7"></circle><path d="m20 20-3.6-3.6" fill="none" stroke="currentColor" stroke-width="1.7"></path></svg>
+    <input type="search" name="q" placeholder="キーワードで検索" aria-label="記事を検索" autocomplete="off">
+  </form>
+</div>
+
+<main id="main" class="ad-main">
+  <div class="container ad-wrap">
+
+    <div class="ad-head">
+      <span class="kicker">FREE TOOL · ADSENSE</span>
+      <h1>AdSense 収益計算機・承認セルフ診断</h1>
+      <p class="ad-dek">1日のページビュー・クリック率・クリック単価からAdSense収益を計算し、月の目標に必要な訪問者数を逆算します。下ではタイトルと本文を貼ると100点満点で承認適合度を診断します。入力した文章と数字はブラウザの外に出ません。</p>
+      <div class="ad-badges">
+        <span>無料・登録不要</span><span>ウォンとドルを併記</span><span>目標逆算表</span><span>100点満点の診断</span><span>サーバー送信なし</span>
+      </div>
+      <nav class="ad-jump" aria-label="このページのツール">
+        <a href="#ad-calc">01 収益計算</a>
+        <a href="#ad-grade">02 承認セルフ診断</a>
+        <a href="#ad-rates">03 単価参考表</a>
+        <a href="#ad-faq">04 よくある質問</a>
+      </nav>
+    </div>
+
+    <!-- ============================ 모듈 A ============================ -->
+    <section class="ad-card" id="ad-calc" aria-labelledby="ad-calc-h">
+      <h2 id="ad-calc-h"><span class="ad-n">01</span>予想収益計算機 <small>ページビュー・CTR・CPCで日/月/年の収益</small></h2>
+      <div class="ad-body">
+        <div class="ad-grid">
+          <div class="ad-f">
+            <label for="as-pv">1日のページビュー(PV)</label>
+            <input id="as-pv" type="number" inputmode="numeric" min="0" step="100" value="1000">
+          </div>
+          <div class="ad-f">
+            <label for="as-ppv">訪問者あたりページビュー</label>
+            <input id="as-ppv" type="number" inputmode="decimal" min="0.1" step="0.1" value="1.6">
+          </div>
+          <div class="ad-f">
+            <label for="as-preset">分野プリセット</label>
+            <select id="as-preset">
+              <option value="finance">金融・保険・法律（高単価）</option>
+              <option value="property">不動産・税金</option>
+              <option value="health">健康・医療</option>
+              <option value="it" selected>IT・テック・AI</option>
+              <option value="daily">日常・雑記ブログ</option>
+              <option value="custom">手入力</option>
+            </select>
+          </div>
+          <div class="ad-f">
+            <label for="as-ctr">想定CTR(%)</label>
+            <input id="as-ctr" type="number" inputmode="decimal" min="0" max="100" step="0.1" value="1.3">
+          </div>
+          <div class="ad-f">
+            <label for="as-cpc">想定CPC(ウォン)</label>
+            <input id="as-cpc" type="number" inputmode="numeric" min="0" step="10" value="500">
+          </div>
+          <div class="ad-f">
+            <label for="as-fx">ウォン・ドル為替</label>
+            <input id="as-fx" type="number" inputmode="decimal" min="1" step="0.1" value="1343">
+          </div>
+        </div>
+        <p class="ad-hint">プリセットは韓国のブログでよく見る範囲の中間値です。為替は市況板のウォン・ドル相場を読み込んで入れます。 <a href="#ad-rates">単価参考表を開く</a></p>
+
+        <div class="ad-kpis">
+          <div class="ad-kpi is-accent"><span class="k">1日の予想収益</span><b id="as-day">—</b><i id="as-day-usd">—</i></div>
+          <div class="ad-kpi is-accent"><span class="k">1か月の予想収益</span><b id="as-month">—</b><i id="as-month-usd">—</i></div>
+          <div class="ad-kpi"><span class="k">1年の予想収益</span><b id="as-year">—</b><i id="as-year-usd">—</i></div>
+          <div class="ad-kpi"><span class="k">ページRPM</span><b id="as-rpm">—</b><i id="as-rpm-usd">—</i></div>
+        </div>
+        <p class="ad-hint">RPMはページ表示1,000回あたりの収益です。月は30日・年は365日で換算し、実際の支払額は無効クリックの控除と決済レートで変わります。</p>
+
+        <h3 class="ad-sub">月の目標に必要な1日の訪問者数 <span>逆算</span></h3>
+        <div class="ad-f" style="max-width:260px">
+          <label for="as-target">目標を直接入力(ウォン)</label>
+          <input id="as-target" type="number" inputmode="numeric" min="0" step="100000" value="2000000">
+        </div>
+        <div class="ad-table-wrap">
+          <table class="ad-table">
+            <thead>
+              <tr><th>月の目標収益</th><th>必要な日ページビュー</th><th>必要な日訪問者</th><th>現在の収益比</th></tr>
+            </thead>
+            <tbody id="as-goal-body">
+              <tr><td><b>月100万ウォン</b></td><td class="num">—</td><td class="num">—</td><td class="num">—</td></tr>
+              <tr><td><b>月300万ウォン</b></td><td class="num">—</td><td class="num">—</td><td class="num">—</td></tr>
+              <tr><td><b>月500万ウォン</b></td><td class="num">—</td><td class="num">—</td><td class="num">—</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="ad-note">CTRとCPCが今のまま続くと仮定した逆算です。単価の高い記事を増やせば同じ訪問者でも早く届きます。訪問者はページビューを訪問者あたりページビューで割った値です。</p>
+
+        <div class="ad-note" id="as-comment" aria-live="polite">
+          <p><strong>いまの入力値の診断</strong></p>
+          <p>値を変えると、ここに結果の読みが出ます。</p>
+        </div>
+
+        <h3 class="ad-sub">収益を上げる順番 <span>戦略</span></h3>
+        <ol class="ad-tips">
+          <li>先に承認と索引です。承認前は計算機の数字に意味がないので、記事20本とポリシーページ3種を先に埋めてください。</li>
+          <li>単価の高いテーマへ記事を移します。同じ1,000回表示でも金融・保険・法律のキーワードは雑記ブログの5〜10倍になります。</li>
+          <li>クリック率はタイトルとファーストビューで決まります。目次・表・比較ボックスを入れると滞在時間とクリックが一緒に上がります。</li>
+          <li>ページビューは検索流入の記事を積んで増やします。月8本を続けるほうが、一度に30本書くより長く効きます。</li>
+          <li>毎月同じ日に計算し直してください。単価と為替は一緒に動くので、一度の計算で判断しないこと。</li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============================ 모듈 B ============================ -->
+    <section class="ad-card" id="ad-grade" aria-labelledby="ad-grade-h">
+      <h2 id="ad-grade-h"><span class="ad-n">02</span>承認・高単価記事のセルフ診断 <small>貼れば100点満点</small></h2>
+      <div class="ad-body">
+        <p class="ad-hint">タイトルと本文をそのまま貼り付けてください。小見出しは ## または ###、表はマークダウン（| --- |）か HTML の表なら正しく認識します。画像は ![説明](URL) 形式なら説明の長さも見ます。</p>
+
+        <div class="ad-grid" style="margin-top:12px">
+          <div class="ad-f">
+            <label for="as-g-title">記事タイトル</label>
+            <input id="as-g-title" type="text" autocomplete="off" placeholder="例：2027年失業給付の申請条件まとめ">
+          </div>
+          <div class="ad-f">
+            <label for="as-g-meta">メタ説明(検索結果の2行)</label>
+            <input id="as-g-meta" type="text" autocomplete="off" placeholder="検索結果に出る70〜160文字">
+          </div>
+        </div>
+        <div class="ad-f" style="margin-top:12px">
+          <label for="as-g-body">本文を貼り付け</label>
+          <textarea id="as-g-body" rows="14" placeholder="本文全体を貼り付けてください。ここに書いた文章はブラウザの外に出ません。"></textarea>
+        </div>
+
+        <div class="as-checks">
+          <label class="as-check"><input type="checkbox" id="as-c-photo"><span>自分で撮った写真が3枚以上入っています。</span></label>
+          <label class="as-check"><input type="checkbox" id="as-c-policy"><span>プライバシーポリシー・お問い合わせ・運営者情報のページがあります。</span></label>
+          <label class="as-check"><input type="checkbox" id="as-c-domain"><span>ドメイン開設から30日以上経ち、20本が索引されています。</span></label>
+        </div>
+
+        <div class="as-acts">
+          <button class="as-btn as-btn-primary" type="button" id="as-g-run">診断する</button>
+          <button class="as-btn as-btn-ghost" type="button" id="as-g-sample">例を見る</button>
+          <button class="as-btn as-btn-ghost" type="button" id="as-g-reset">入力を消す</button>
+        </div>
+
+        <div class="as-result" id="as-g-result" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- ============================ 참고표 ============================ -->
+    <section class="ad-card" id="ad-rates" aria-labelledby="ad-rates-h">
+      <h2 id="ad-rates-h"><span class="ad-n">03</span>分野別CPC・CTR参考表 <small>プリセットの根拠</small></h2>
+      <div class="ad-body">
+        <div class="ad-table-wrap">
+          <table class="ad-table">
+            <thead>
+              <tr><th>分野</th><th>CPCの範囲</th><th>プリセットCPC</th><th>よくあるCTR</th><th>メモ</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><b>金融・保険・法律</b></td><td class="num">800〜3,000ウォン</td><td class="num">1,500ウォン</td><td class="num">0.8~1.2%</td><td>ローン・保険・法律相談のキーワードが最も高いです。</td></tr>
+              <tr><td><b>不動産・税金</b></td><td class="num">500〜2,000ウォン</td><td class="num">1,000ウォン</td><td class="num">0.9~1.3%</td><td>請約・税金・給付金の記事がここに入ります。</td></tr>
+              <tr><td><b>健康・医療</b></td><td class="num">400〜1,200ウォン</td><td class="num">700ウォン</td><td class="num">1.0~1.4%</td><td>病院・施術・サプリのキーワードには地域単価が別に付きます。</td></tr>
+              <tr><td><b>IT・テック・AI</b></td><td class="num">200〜900ウォン</td><td class="num">500ウォン</td><td class="num">1.0~1.5%</td><td>ツールや料金プランの比較記事はクリックされやすいです。</td></tr>
+              <tr><td><b>日常・雑記ブログ</b></td><td class="num">80〜350ウォン</td><td class="num">200ウォン</td><td class="num">1.2~2.0%</td><td>クリック率は高いものの単価が低く、訪問者数が必要です。</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="ad-note">上の単価は、収益を公開している韓国のブログや業界資料でよく見る範囲を整理した参考値です。実際の単価は広告主の入札・読者の国・端末・季節で大きく変わり、GoogleはCPCを公開していません。</p>
+        <p class="ad-hint"><a href="https://support.google.com/adsense/answer/180195" target="_blank" rel="noopener noreferrer">AdSenseの収益配分</a> · <a href="https://support.google.com/adsense/answer/48182" target="_blank" rel="noopener noreferrer">AdSense プログラム ポリシー</a></p>
+      </div>
+    </section>
+
+    <!-- ============================ FAQ ============================ -->
+    <section class="ad-card" id="ad-faq" aria-labelledby="ad-faq-h">
+      <h2 id="ad-faq-h"><span class="ad-n">04</span>よくある質問 <small>計算前に確認すること</small></h2>
+      <div class="ad-body">
+        <div class="as-faq">
+          <details>
+            <summary>AdSenseの収益はどう計算されますか。</summary>
+            <p>最も正確な指標は広告表示1,000回あたりの収益RPMです。この計算機はページビュー×CTR×CPCで推定します。実際の支払額は無効クリックの控除・広告ブロック・決済レートで推定より低くなることが多いので、10〜30%の余裕を見てください。</p>
+          </details>
+          <details>
+            <summary>CPCとRPMはどう違いますか。</summary>
+            <p>CPCは1クリックに付く金額、RPMはページ表示1,000回に付く収益です。RPMはCTR・CPC・1ページあたりの広告数まで反映するので、収益判断にはRPMが近いです。同じCPCでも広告を多く置いたページほどRPMが高くなります。</p>
+          </details>
+          <details>
+            <summary>80点なら承認されますか。</summary>
+            <p>点数は基準をまねた参考値にすぎません。実際の審査は独自性とポリシー違反を人が見ます。80点でも他所の記事の転載や、保険・医療・金融で資格のない助言があれば承認されません。</p>
+          </details>
+          <details>
+            <summary>AIで書いた記事も承認されますか。</summary>
+            <p>見られるのは使った道具ではなく、何を足したかです。自分で確かめた数値、自分で撮った写真、経験したことが入っていれば通り、誰でも書ける要約だけなら否認されます。この診断の定型句検出はその信号を数える仕掛けです。</p>
+          </details>
+          <details>
+            <summary>入力した文章は保存・送信されますか。</summary>
+            <p>いいえ。計算も診断もこのブラウザ内のJavaScriptで行い、サーバーには送りません。再読み込みすると入力は消えるので、残したい場合は結果をコピーしてください。</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================ CTA ============================ -->
+    <section class="as-cta" aria-labelledby="as-cta-h">
+      <span class="k">NEXT STEP · KMONG · KAKAO · TELEGRAM</span>
+      <h2 id="as-cta-h">計算はここまで、構築は任せていただけます。</h2>
+      <p>ブログ・ショート動画のパイプライン構築とAdSense承認向けの記事構成チェックをKmongで承ります。KakaoTalkオープンチャットとTelegramでは新しいレポートと市況をリアルタイムで受け取れます。</p>
+      <div class="as-cta-acts">
+        <a href="https://kmong.com/@%EC%84%9C%EC%A7%84%ED%95%9C" target="_blank" rel="noopener noreferrer">Kmongでサービスを見る</a>
+        <a class="ghost" href="https://open.kakao.com/o/prc7jqYi" target="_blank" rel="noopener noreferrer">KakaoTalk オープンチャット</a>
+        <a class="ghost" href="https://t.me/blockbrief_kr" target="_blank" rel="noopener noreferrer">Telegram チャンネル</a>
+      </div>
+      <p class="as-cta-note">価格と期間はKmongの掲載画面が基準で変わる場合があります。このページは計算結果を根拠に相談窓口をつなぐだけで、決済を代行せず収益も保証しません。</p>
+    </section>
+
+    <p class="as-cta-note">この計算機と診断は推定ツールです。AdSenseの実際の支払額と審査結果はGoogleのポリシーと各サイトの状態で変わります。最終更新 2026-11-29。</p>
+
+  </div>
+</main>
+
+<footer class="site-footer" id="site-footer">
+  <div class="container">
+    <div class="f-top">
+      <div class="f-brand">
+        <div class="mark-line"><i></i><span>独立系・経済調査報道リサーチ誌</span></div>
+        <div class="name">INSIGHT BRIEF</div>
+        <p>INSIGHT BRIEF は経済・金融、貿易・原材料、AI・テックの現場をデータと取材で追う独立系リサーチ媒体です。正式なインターネット新聞の登録媒体ではなく、取材・編集5人以上などの登録要件を満たしていません。</p>
+      </div>
+      <div class="f-col">
+        <h4>セクション</h4>
+        <ul>
+          <li><a href="./?cat=investigative">調査報道</a></li>
+          <li><a href="./?cat=economy">経済・金融</a></li>
+          <li><a href="./?cat=trade">貿易・原材料</a></li>
+          <li><a href="market.html">市況ボード</a></li>
+          <li><a href="./?cat=ai">AI・テック</a></li>
+        </ul>
+      </div>
+      <div class="f-col">
+        <h4>媒体</h4>
+        <ul>
+          <li><a href="about.html">紹介・編集方針</a></li>
+          <li><a href="contact.html#tip">読者からの情報</a></li>
+          <li><a href="ad.html">広告・スポンサー料金表</a></li>
+          <li><a href="ad.html#b2b">B2B 調達・原価相談</a></li>
+          <li><a href="sourcing.html">無料ツール・グローバルソーシング・到着原価計算機</a></li>
+          <li><a href="freight.html">無料ツール · 海上運賃・物流コスト</a></li>
+          <li><a href="biz.html">無料ツール · 個人事業主ツール 9 種</a></li>
+          <li><a href="adsense.html">無料ツール・AdSense 収益・承認診断</a></li>
+          <li><a href="market.html">無料ツール・原材料・為替相場</a></li>
+          <li><a href="feed.xml">RSS フィード</a></li>
+          <li><a href="sitemap.html">サイトマップ</a></li>
+        </ul>
+      </div>
+      <div class="f-col mail-col">
+        <h4>お問い合わせ</h4>
+        <ul>
+          <li><a class="mail" href="mailto:contact@insightbriefnews.com">contact@insightbriefnews.com</a></li>
+          <li><a class="mail" href="mailto:contact@insightbriefnews.com">情報提供 contact@insightbriefnews.com</a></li>
+          <li><a class="mail" href="mailto:contact@insightbriefnews.com">広告 contact@insightbriefnews.com</a></li>
+          <li><span style="font-size:11px;opacity:.55">ソウル · VOL. 01</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="f-note">
+      <p>本媒体はインターネット新聞の登録をしていない独立メディアです。記事・写真の無断転載・再配布を禁じます。協賛・広告コンテンツは「広告」と明記します。</p>
+      <div class="copy"><span>© 2026 INSIGHT BRIEF. All rights reserved.</span><span>INSIGHT BRIEF · 独立系・経済調査報道リサーチ誌</span></div>
+    </div>
+  </div>
+<!-- IB:CHANNELS --><section class="ib-ch ib-ch--footer" aria-label="リアルタイム・ブリーフィング"><div class="ib-ch-main"><span class="ib-ch-kicker">LIVE BRIEFING</span><h3>リアルタイム・ブリーフィング</h3><p>新しいレポートと市況を KakaoTalk オープンチャットと Telegram でリアルタイムに受け取れます。</p></div><div class="ib-ch-act"><a class="btn btn-accent" href="https://open.kakao.com/o/prc7jqYi" target="_blank" rel="noopener noreferrer">KakaoTalk オープンチャット</a><a class="btn btn-ghost" href="https://t.me/blockbrief_kr" target="_blank" rel="noopener noreferrer">Telegram チャンネル</a></div></section><!-- /IB:CHANNELS -->
+</footer>
+
+<script src="../assets/js/adsense.js?v=20261129a" defer></script>
+<script src="../assets/js/nav.js?v=20261124c"></script>
+<script>(function(){var el=document.getElementById('today-date');if(!el)return;try{var l=document.documentElement.lang||'ko';el.textContent=new Intl.DateTimeFormat(l,{year:'numeric',month:'long',day:'numeric',weekday:'long'}).format(new Date());}catch(e){}})();</script>
+<script src="data/i18n.fallback.js?v=20261124a"></script>
+<script src="../assets/js/i18n.js?v=20261124a"></script>
+<!-- IB:CHAT-FLOAT -->
+<script src="../assets/js/chat-float.js?v=20261124c" defer></script>
+<!-- /IB:CHAT-FLOAT -->
+</body>
+</html>
