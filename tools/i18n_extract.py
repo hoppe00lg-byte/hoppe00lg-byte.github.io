@@ -37,6 +37,7 @@ PAGES = [
     ("exhibitions.html", "#ex-cal .ex-chip", 1.6),
     ("review-reply.html", "#rv-cards .rv-card", 1.4),
     ("adsense.html", "#as-day", 1.0),
+    ("margin-kr.html", "#mg-net", 1.2),
 ]
 
 JS_COLLECT = r"""
