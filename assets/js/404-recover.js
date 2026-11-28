@@ -6,6 +6,7 @@
      · 끝에 붙은 한글·중문·일문  /market.html시장       → /market.html
      · 확장자 없는 기사 주소     /a/{id}               → /a/{id}.html
      · 기사 id 오타·구주소      /a/{id-typo}.html      → 가장 비슷한 기사
+     · 언어 표기 주소         /jp/… · /cn/…         → /ja/… · /zh/…
    정말 없는 주소는 그대로 404 안내 화면을 보여 줍니다(리다이렉트하지 않음).
    ========================================================= */
 (function () {
@@ -16,6 +17,16 @@
 
   function go(url) {
     location.replace(url + search + hash);
+  }
+
+  /* 2026-11-29 언어 전환기 표기를 JA→JP, ZH→CN 으로 바꿨습니다.
+     폴더와 hreflang 은 ISO 코드(/ja/ · /zh/)를 그대로 두므로, 예전 표기로 들어오는
+     주소(/jp/… · /cn/…)는 실제 폴더로 보내 줍니다. */
+  var alias = /^\/(jp|cn)(?=\/|$)/.exec(path);
+  if (alias) {
+    var rest = path.replace(/^\/(jp|cn)\/?/, '');
+    go('/' + (alias[1] === 'jp' ? 'ja' : 'zh') + '/' + rest);
+    return;
   }
 
   function candidateUrls() {

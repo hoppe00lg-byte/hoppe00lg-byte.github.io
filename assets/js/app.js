@@ -2422,8 +2422,30 @@
   }
 
   /* 기사·도구 하단의 자연스러운 전환 동선 */
-  /* ---- 실시간 브리핑 채널 (카카오톡 오픈채팅 · 텔레그램) ---- */
-  var CHANNELS = { kakao: 'https://open.kakao.com/o/prc7jqYi', telegram: 'https://t.me/blockbrief_kr' };
+  /* ---- 실시간 브리핑 채널 (언어별 대표 메신저 + 텔레그램) ----
+     2026-11-29 지시: ko=카카오톡 오픈채팅, en=WhatsApp, ja=LINE, zh=위챗. 두 번째 버튼은 텔레그램.
+     링크는 chat-float.js 와 같은 값(2026-11-24 사용자 확정). */
+  var CHANNELS = {
+    kakao: 'https://open.kakao.com/o/prc7jqYi',
+    telegram: 'https://t.me/blockbrief_kr',
+    whatsapp: 'https://wa.me/821082888658',
+    line: 'https://line.me/ti/p/2Fl3Lc-4us',
+    wechat: 'https://u.wechat.com/kG4FQ5o4KkB2BCJD7k6tZh4?s=2'
+  };
+  var CH_COPY = {
+    ko: { text: '새 리포트와 시황을 카카오톡 오픈채팅과 텔레그램으로 실시간으로 받아 보세요.',
+          a: ['카카오톡 오픈채팅', 'kakao'], b: ['텔레그램 채널', 'telegram'] },
+    en: { text: 'Get new reports and market updates in real time on WhatsApp and Telegram.',
+          a: ['WhatsApp', 'whatsapp'], b: ['Telegram channel', 'telegram'] },
+    ja: { text: '新しいレポートと市況を LINE と Telegram でリアルタイムに受け取れます。',
+          a: ['LINE で受け取る', 'line'], b: ['Telegram チャンネル', 'telegram'] },
+    zh: { text: '通过微信和 Telegram 实时接收最新报道与行情。',
+          a: ['微信', 'wechat'], b: ['Telegram 频道', 'telegram'] }
+  };
+  function ibLang() {
+    var raw = (document.documentElement.getAttribute('lang') || 'ko').toLowerCase();
+    return /^en/.test(raw) ? 'en' : /^zh/.test(raw) ? 'zh' : /^ja/.test(raw) ? 'ja' : 'ko';
+  }
   function ibT(s) {
     var d = window.__I18N__;
     if (d && d.strings && d.strings[s]) return d.strings[s];
@@ -2431,15 +2453,16 @@
   }
   function channelBlockHTML(variant) {
     var t = ibT;
+    var c = CH_COPY[ibLang()] || CH_COPY.ko;
     return '<section class="ib-ch' + (variant ? ' ib-ch--' + variant : '') + '" aria-label="' + attr(t('실시간 브리핑 채널')) + '">' +
       '<div class="ib-ch-main">' +
         '<span class="ib-ch-kicker">LIVE BRIEFING</span>' +
         '<h3>' + esc(t('실시간 브리핑 채널')) + '</h3>' +
-        '<p>' + esc(t('새 리포트와 시황을 카카오톡 오픈채팅과 텔레그램으로 실시간으로 받아 보세요.')) + '</p>' +
+        '<p>' + esc(c.text) + '</p>' +
       '</div>' +
       '<div class="ib-ch-act">' +
-        '<a class="btn btn-accent" href="' + attr(CHANNELS.kakao) + '" target="_blank" rel="noopener noreferrer">' + esc(t('카카오톡 오픈채팅')) + '</a>' +
-        '<a class="btn btn-ghost" href="' + attr(CHANNELS.telegram) + '" target="_blank" rel="noopener noreferrer">' + esc(t('텔레그램 채널')) + '</a>' +
+        '<a class="btn btn-accent" href="' + attr(CHANNELS[c.a[1]]) + '" target="_blank" rel="noopener noreferrer">' + esc(c.a[0]) + '</a>' +
+        '<a class="btn btn-ghost" href="' + attr(CHANNELS[c.b[1]]) + '" target="_blank" rel="noopener noreferrer">' + esc(c.b[0]) + '</a>' +
       '</div>' +
     '</section>';
   }

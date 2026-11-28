@@ -70,7 +70,7 @@ TEMPLATE = r"""<!DOCTYPE html>
         <span id="today-date">[[today]]</span>
       </div>
       <div class="tb-right">
-        <div class="lang-switch" role="group" aria-label="Language"><a href="../tax.html" hreflang="ko" lang="ko">KO</a><a href="tax.html" hreflang="en" lang="en"[[onEn]]>EN</a><a href="../zh/tax.html" hreflang="zh-Hans" lang="zh-Hans"[[onZh]]>ZH</a><a href="../ja/tax.html" hreflang="ja" lang="ja"[[onJa]]>JA</a></div>
+        <div class="lang-switch" role="group" aria-label="Language"><a href="../tax.html" hreflang="ko" lang="ko">KO</a><a href="tax.html" hreflang="en" lang="en"[[onEn]]>EN</a><a href="../zh/tax.html" hreflang="zh-Hans" lang="zh-Hans"[[onZh]]>CN</a><a href="../ja/tax.html" hreflang="ja" lang="ja"[[onJa]]>JP</a></div>
         <span class="opt">[[tagline]]</span>
         <span class="tb-sep opt"></span>
         <span>VOL. 01</span>

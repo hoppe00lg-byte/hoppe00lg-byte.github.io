@@ -16,8 +16,10 @@ CACHE_PATH = os.path.join(ROOT, "tools", "i18n_cache.json")
 
 LANGS = {
     "en": {"code": "en", "htmlLang": "en", "ogLocale": "en_US", "label": "EN", "locale": "en-US", "name": "English"},
-    "zh": {"code": "zh-CN", "htmlLang": "zh-Hans", "ogLocale": "zh_CN", "label": "ZH", "locale": "zh-CN", "name": "中文"},
-    "ja": {"code": "ja", "htmlLang": "ja", "ogLocale": "ja_JP", "label": "JA", "locale": "ja-JP", "name": "日本語"},
+    # label 은 화면의 언어 전환기에 보이는 표기(2026-11-29 사용자 지시: JA→JP, ZH→CN).
+    # 디렉터리·hreflang 은 ISO 코드(/ja/·ja, /zh/·zh-Hans)를 그대로 둡니다.
+    "zh": {"code": "zh-CN", "htmlLang": "zh-Hans", "ogLocale": "zh_CN", "label": "CN", "locale": "zh-CN", "name": "中文"},
+    "ja": {"code": "ja", "htmlLang": "ja", "ogLocale": "ja_JP", "label": "JP", "locale": "ja-JP", "name": "日本語"},
 }
 KO = {"code": "ko", "htmlLang": "ko", "ogLocale": "ko_KR", "label": "KO", "locale": "ko-KR", "name": "한국어"}
 ALL_LANGS = ["ko", "en", "zh", "ja"]

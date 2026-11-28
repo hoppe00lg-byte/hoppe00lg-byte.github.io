@@ -48,10 +48,42 @@ SWITCH_END = "<!-- /IB:I18N-SWITCH -->"
 
 TR_ATTRS = {"placeholder", "aria-label", "title", "alt", "content", "value", "data-empty"}
 
-# 실시간 브리핑 채널(카카오톡 오픈채팅·텔레그램) — app.js 를 쓰지 않는 페이지의 정적 푸터에 넣습니다.
+# 실시간 브리핑 채널 — app.js 를 쓰지 않는 페이지의 정적 푸터에 넣습니다.
 CH_MARK = "<!-- IB:CHANNELS -->"
 CH_END = "<!-- /IB:CHANNELS -->"
-CHANNELS = {"kakao": "https://open.kakao.com/o/prc7jqYi", "telegram": "https://t.me/blockbrief_kr"}
+# 사용자가 확정한 채널 링크(2026-11-24, chat-float.js 와 같은 값).
+CHANNELS = {
+    "kakao": "https://open.kakao.com/o/prc7jqYi",
+    "telegram": "https://t.me/blockbrief_kr",
+    "whatsapp": "https://wa.me/821082888658",
+    "line": "https://line.me/ti/p/2Fl3Lc-4us",
+    "wechat": "https://u.wechat.com/kG4FQ5o4KkB2BCJD7k6tZh4?s=2",
+}
+
+# 언어별 대표 메신저 — 2026-11-29 지시: ko=카카오톡, en=WhatsApp, ja=LINE, zh=위챗. 두 번째 버튼은 텔레그램.
+# (그 나라에서 실제로 쓰는 메신저로 맞춥니다. 카카오톡은 한국어판에만 남깁니다.)
+CH_COPY = {
+    "ko": {
+        "text": "새 리포트와 시황을 카카오톡 오픈채팅과 텔레그램으로 실시간으로 받아 보세요.",
+        "a": ("카카오톡 오픈채팅", "kakao"),
+        "b": ("텔레그램 채널", "telegram"),
+    },
+    "en": {
+        "text": "Get new reports and market updates in real time on WhatsApp and Telegram.",
+        "a": ("WhatsApp", "whatsapp"),
+        "b": ("Telegram channel", "telegram"),
+    },
+    "ja": {
+        "text": "新しいレポートと市況を LINE と Telegram でリアルタイムに受け取れます。",
+        "a": ("LINE で受け取る", "line"),
+        "b": ("Telegram チャンネル", "telegram"),
+    },
+    "zh": {
+        "text": "通过微信和 Telegram 实时接收最新报道与行情。",
+        "a": ("微信", "wechat"),
+        "b": ("Telegram 频道", "telegram"),
+    },
+}
 
 WEEKDAYS = {
     "en": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
@@ -463,8 +495,9 @@ def inject_intl_tools(src, lang, assets_prefix, page_file):
 
 
 def channels_block(lang):
-    """정적 페이지 푸터에 붙는 실시간 브리핑 채널 블록(언어별 라벨)."""
+    """정적 페이지 푸터에 붙는 실시간 브리핑 채널 블록(언어별 메신저)."""
     dic = lang_dict(lang) if lang != "ko" else None
+    copy = CH_COPY.get(lang, CH_COPY["ko"])
 
     def t(key):
         return dic["strings"].get(key, key) if dic else key
@@ -475,10 +508,10 @@ def channels_block(lang):
         '<div class="ib-ch-main">'
         '<span class="ib-ch-kicker">LIVE BRIEFING</span>'
         f'<h3>{e(t("실시간 브리핑 채널"))}</h3>'
-        f'<p>{e(t("새 리포트와 시황을 카카오톡 오픈채팅과 텔레그램으로 실시간으로 받아 보세요."))}</p>'
+        f'<p>{e(copy["text"])}</p>'
         '</div><div class="ib-ch-act">'
-        f'<a class="btn btn-accent" href="{CHANNELS["kakao"]}" target="_blank" rel="noopener noreferrer">{e(t("카카오톡 오픈채팅"))}</a>'
-        f'<a class="btn btn-ghost" href="{CHANNELS["telegram"]}" target="_blank" rel="noopener noreferrer">{e(t("텔레그램 채널"))}</a>'
+        f'<a class="btn btn-accent" href="{CHANNELS[copy["a"][1]]}" target="_blank" rel="noopener noreferrer">{e(copy["a"][0])}</a>'
+        f'<a class="btn btn-ghost" href="{CHANNELS[copy["b"][1]]}" target="_blank" rel="noopener noreferrer">{e(copy["b"][0])}</a>'
         '</div></section>' + CH_END
     )
 
@@ -491,6 +524,54 @@ def inject_channels(src, lang):
     if "</footer>" not in src:
         return src
     return src.replace("</footer>", channels_block(lang) + "\n</footer>", 1)
+
+
+# 그 나라에서 실제로 쓰는 메신저 표기 — 언어 페이지의 카카오톡 안내를 이 값으로 바꿉니다.
+# (2026-11-29 지시: ko=카카오톡 / en=WhatsApp / ja=LINE / zh=위챗. 카카오톡은 한국어판 전용)
+CH_LOCAL = {
+    "en": {"kicker": "WHATSAPP", "labels": [r"KakaoTalk\s*[Oo]pen Chat"], "bare": "WhatsApp",
+           "clean": [(r"WhatsApp\s+open chat", "WhatsApp"),
+                     (r"Just join the open chat room\.", "Just open the link.")]},
+    "ja": {"kicker": "LINE", "labels": [r"KakaoTalk\s*オープンチャット", r"カカオトーク\s*オープンチャット"], "bare": "LINE",
+           "clean": [(r"LINE\s*と\s*(Telegram)", r"LINE と \1"),
+                     (r"LINE\s*(と|で|—)", r"LINE \1"),
+                     (r"LINE\s*・\s*", "LINE・"),
+                     (r"Telegram\s*で", "Telegram で"),
+                     (r"オープンチャットに参加するだけです。", "リンクからトークを開くだけです。")]},
+    "zh": {"kicker": "WECHAT", "labels": [r"KakaoTalk\s*开放聊天"], "bare": "微信",
+           "clean": [(r"通过\s+微信", "通过微信"), (r"到\s+微信", "到微信"),
+                     (r"\s+微信", "微信"),
+                     (r"进入开放聊天室即可。", "打开链接即可。")]},
+}
+
+
+def localize_cta_channels(src, lang):
+    """언어 페이지의 다른 채널 CTA(광고 심사·원가 도구·링크 모음)도 그 나라 메신저로 바꿉니다.
+
+    한국어판(margin-kr·adsense·links 등)의 '카카오톡 오픈채팅' 블록은 번역만 되고 링크는
+    카카오톡으로 남아 있었습니다. 언어 페이지만 대상으로 링크·라벨·문장을 함께 바꿉니다.
+    """
+    if lang == "ko" or lang not in CH_LOCAL:
+        return src
+    cfg = CH_LOCAL[lang]
+    primary_label, primary_key = CH_COPY[lang]["a"]
+    primary_url = CHANNELS[primary_key]
+    src = src.replace(f'href="{CHANNELS["kakao"]}"', f'href="{primary_url}"')
+    for pat in cfg["labels"]:
+        src = re.sub(pat, cfg["bare"], src)
+    src = src.replace("KAKAO · TELEGRAM", cfg["kicker"] + " · TELEGRAM")
+    src = src.replace("KAKAO·TELEGRAM", cfg["kicker"] + "·TELEGRAM")
+    # 남은 맨 'KakaoTalk' ("KakaoTalk で受け取れます" 같은 문장)만 바꿉니다.
+    src = re.sub(r"KakaoTalk", cfg["bare"], src)
+    for pat, rep in cfg["clean"]:
+        src = re.sub(pat, rep, src)
+    # 링크가 바뀐 짧은 버튼 문구만 언어별 버튼 라벨로("LINE で受け取る" 등).
+    # 안쪽에 태그가 있는 카드(제목·설명이 span 으로 나뉜 링크 모음)는 건드리지 않습니다.
+    src = re.sub(
+        r'(<a\b[^>]*href="' + re.escape(primary_url) + r'"[^>]*>)([^<>]{1,40})(</a>)',
+        lambda m: m.group(1) + primary_label + m.group(3), src,
+    )
+    return src
 
 
 def retarget_shell(src, page_lang, path_rel, locales=None):
@@ -583,6 +664,7 @@ def lang_page(src_name, lang, path_rel, canonical_url, title=None, description=N
     src = fix_today(src, lang)
     src = set_fonts(src, lang)
     src = normalize_title(src)
+    src = localize_cta_channels(src, lang)
     src = inject_channels(src, lang)
     src = absolutize_meta_assets(src)
     src = localize_og_asset(src, lang)
