@@ -253,7 +253,7 @@
      cost   : 반품분은 재판매한다고 보고 판매분만
      ship   : 반품 회수 1회를 더한 보수적 값
      fee    : 매출 × 수수료율 + 건당 정액(반품 회수분 포함)
-     adCost : 반품 건에도 광고비가 나간 것으로 봄
+     adCost : 광고 플랫폼이 보고하는 결제 1건당 광고비(취소·반품분 포함)
      vat    : 일반과세자 = 세전이익 × 10/110 (매입세액 전액 공제 가정)
               간이과세자 = 공급대가 × 1.5% − 매입 × 0.5%
      inc    : (세전이익 − 부가세) × 소득세율, 이익이 없으면 0
@@ -271,7 +271,7 @@
     var cost = inp.cost * (1 - r);
     var ship = (shipOn ? inp.ship : 0) * (1 + r);
     var fee = gross * (feePct / 100) + flat * (1 + r);
-    var adCost = ad * (1 + r);
+    var adCost = ad;   /* 광고비는 광고 플랫폼이 보고하는 결제 1건당 값 — 취소·반품분의 광고비는 그 ROAS 안에 이미 들어 있습니다 */
     var preTax = gross - cost - ship - fee - adCost;
 
     var vat = 0;
@@ -387,7 +387,7 @@
     $('mg-broas-sub').textContent = t.broasSub.replace('{cap}', fmt(cap));
 
     var curAd = adFor(P, inp);
-    var curTotal = curAd * (1 + inp.ret);
+    var curTotal = curAd;
     $('mg-nowroas').textContent = ADMODE === 'roas' && inp.roas ? fmtPct(inp.roas, 0) : (curTotal > 0 ? fmt(P / curTotal * 100, 0)+'%' : '0%');
     $('mg-nowroas-sub').textContent = t.nowRoasSub.replace('{a}', fmt(curTotal));
 
@@ -401,7 +401,7 @@
       var cls2 = x.net > 0.5 ? 'pos' : (x.net < -0.5 ? 'neg' : '');
       var mark = '';
       if (ADMODE === 'roas' && Math.abs(num('mg-roas') - ro) < 0.5) mark = ' aria-current="true"';
-      body += '<tr' + mark + '><td class="num">' + ro + '%</td><td class="num">' + fmt(ad * (1 + inp.ret)) + '</td><td class="num ' + cls2 + '">' + fmt(x.net) + '</td><td class="num ' + cls2 + '">' + fmtPct(x.margin) + '</td><td class="' + cls2 + '">' + judge + '</td></tr>';
+      body += '<tr' + mark + '><td class="num">' + ro + '%</td><td class="num">' + fmt(ad) + '</td><td class="num ' + cls2 + '">' + fmt(x.net) + '</td><td class="num ' + cls2 + '">' + fmtPct(x.margin) + '</td><td class="' + cls2 + '">' + judge + '</td></tr>';
     });
     $('mg-roas-body').innerHTML = body;
     $('mg-break-lead').textContent = bRoas
