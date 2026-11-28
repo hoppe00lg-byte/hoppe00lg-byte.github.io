@@ -2323,7 +2323,7 @@
 
   /* ---------------- 자체 프로모션 ----------------
      애드센스 승인 전에는 빈 광고 박스('이 자리에 광고하기 300×250')를 두지 않습니다.
-     그 자리에는 무료 주간 브리핑 구독 안내 또는 B2B 소싱·검수 의뢰(크몽) 배너를 놓습니다. */
+     그 자리에는 무료 주간 브리핑 구독 안내 또는 B2B 소싱·검수 문의 배너를 놓습니다. */
   var PROMO_TXT = {
     ko: {
       nlKicker: 'FREE WEEKLY BRIEF',
@@ -2331,11 +2331,11 @@
       nlDesc: '매주 월요일, 경제·금융·무역·원자재에서 확인된 숫자와 일정만 5분 분량으로 정리해 보냅니다.',
       nlCta: '이메일로 받기',
       nlNote: '광고 없음 · 언제든 해지',
-      b2bKicker: 'B2B · SOURCING',
-      b2bTitle: '수입 소싱·검수, 원가 진단 의뢰',
-      b2bDesc: '재생원료 단가·리스크 1차 진단과 수입 계약·선적·품질 검수 대행. 크몽에서 상담합니다.',
-      b2bCta1: '단가·리스크 진단 #873859',
-      b2bCta2: '계약·검수 대행 #873880',
+      b2bKicker: 'B2B · INQUIRY',
+      b2bTitle: '수입 소싱·검수, 원가 진단 문의',
+      b2bDesc: '재생원료 단가·리스크 1차 진단과 수입 계약·선적·품질 검수 상담은 이메일로 받습니다.',
+      b2bCta1: '이메일로 문의하기',
+      b2bCta2: '문의 안내 보기',
       b2bNote: '영업일 1~2일 내 회신'
     },
     en: {
@@ -2344,11 +2344,11 @@
       nlDesc: 'Every Monday: the numbers and dates that mattered in economy, trade and raw materials, in a five-minute read.',
       nlCta: 'Get it by email',
       nlNote: 'No ads · unsubscribe any time',
-      b2bKicker: 'B2B · SOURCING',
-      b2bTitle: 'Sourcing, inspection and landed-cost review',
-      b2bDesc: 'First-pass pricing and risk review for recycled resin, plus import contract, shipping and quality inspection support.',
-      b2bCta1: 'Pricing & risk review #873859',
-      b2bCta2: 'Contract & inspection #873880',
+      b2bKicker: 'B2B · INQUIRY',
+      b2bTitle: 'Sourcing, inspection and landed-cost questions',
+      b2bDesc: 'First-pass price and risk review for recycled resin, plus import contract, shipping and quality inspection questions — all by email.',
+      b2bCta1: 'Email us',
+      b2bCta2: 'How inquiries work',
       b2bNote: 'Reply within 1–2 business days'
     },
     zh: {
@@ -2357,11 +2357,11 @@
       nlDesc: '每周一，把经济、金融、贸易与原材料领域确认过的数字和日程整理成五分钟阅读。',
       nlCta: '邮件订阅',
       nlNote: '无广告 · 可随时退订',
-      b2bKicker: 'B2B · SOURCING',
-      b2bTitle: '进口采购、验货与成本诊断委托',
-      b2bDesc: '再生原料单价与风险初审，以及进口合同、装运与质量验货代理。在 Kmong 上洽谈。',
-      b2bCta1: '单价·风险诊断 #873859',
-      b2bCta2: '合同·验货代理 #873880',
+      b2bKicker: 'B2B · INQUIRY',
+      b2bTitle: '进口采购、验货与成本诊断咨询',
+      b2bDesc: '再生原料单价与风险初审，以及进口合同、装运与质量验货的咨询，均通过邮件受理。',
+      b2bCta1: '发送邮件咨询',
+      b2bCta2: '了解咨询方式',
       b2bNote: '1~2 个工作日内回复'
     },
     ja: {
@@ -2370,11 +2370,11 @@
       nlDesc: '毎週月曜日、経済・金融・貿易・原材料で確認された数字と日程だけを5分で読める形にまとめてお送りします。',
       nlCta: 'メールで受け取る',
       nlNote: '広告なし・いつでも解除',
-      b2bKicker: 'B2B · SOURCING',
-      b2bTitle: '輸入調達・検品・原価診断のご依頼',
-      b2bDesc: '再生原料の単価・リスク一次診断と、輸入契約・船積み・品質検品の代行。Kmong で承ります。',
-      b2bCta1: '単価・リスク診断 #873859',
-      b2bCta2: '契約・検品代行 #873880',
+      b2bKicker: 'B2B · INQUIRY',
+      b2bTitle: '輸入調達・検品・原価診断のご相談',
+      b2bDesc: '再生原料の単価・リスク一次診断と、輸入契約・船積み・品質検品のご相談はメールで承ります。',
+      b2bCta1: 'メールで問い合わせる',
+      b2bCta2: '問い合わせ案内を見る',
       b2bNote: '営業日1〜2日以内に返信'
     }
   }[IBLANG || 'ko'];
@@ -2388,8 +2388,8 @@
           '<h3 class="ib-promo-title">' + esc(t.b2bTitle) + '</h3>' +
           '<p class="ib-promo-desc">' + esc(t.b2bDesc) + '</p>' +
           '<span class="ib-promo-acts">' +
-            '<a class="ib-promo-cta" href="https://kmong.com/gig/873859" target="_blank" rel="noopener noreferrer">' + esc(t.b2bCta1) + '</a>' +
-            '<a class="ib-promo-cta ib-promo-cta--ghost" href="https://kmong.com/gig/873880" target="_blank" rel="noopener noreferrer">' + esc(t.b2bCta2) + '</a>' +
+            '<a class="ib-promo-cta" href="mailto:contact@insightbriefnews.com">' + esc(t.b2bCta1) + '</a>' +
+            '<a class="ib-promo-cta ib-promo-cta--ghost" href="' + U('contact.html#tip') + '">' + esc(t.b2bCta2) + '</a>' +
           '</span>' +
           '<span class="ib-promo-note">' + esc(t.b2bNote) + '</span>' +
         '</aside>';
