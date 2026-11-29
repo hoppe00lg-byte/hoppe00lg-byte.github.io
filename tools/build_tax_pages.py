@@ -54,6 +54,7 @@ TEMPLATE = r"""<!DOCTYPE html>
 <link rel="stylesheet" href="[[fontLink]]">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="../assets/css/style.css?v=20261128a">
+<link rel="stylesheet" href="../assets/css/nav.css?v=20261128a">
 <link rel="stylesheet" href="../assets/css/tax.css?v=20261124c">
 <script type="application/ld+json">
 [[ldjson]]
@@ -630,6 +631,7 @@ TEMPLATE = r"""<!DOCTYPE html>
 </div>
 
 <script src="../assets/js/tax.js?v=20261124d" defer></script>
+<script src="../assets/js/nav.js?v=20261124c"></script>
 </body>
 </html>
 """

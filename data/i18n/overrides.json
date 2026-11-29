@@ -236,6 +236,12 @@
 "zh": "$1年$2月"
 },
 {
+"en": "Coupang · $1-$2-$3",
+"ja": "Coupang · $1-$2-$3",
+"ko": "^쿠팡 · (\\d{4})\\.(\\d{1,2})\\.(\\d{1,2}) 기준$",
+"zh": "Coupang · $1-$2-$3"
+},
+{
 "en": "$1",
 "ja": "$1",
 "ko": "^(.+) 기준$",
@@ -275,6 +281,11 @@
 "(per piece)",
 "（每件）",
 "（1個）"
+],
+"(글 HTML·쇼츠 영상·바로 업로드) ·": [
+"(post HTML · Shorts video · direct upload) ·",
+"（文章 HTML·短视频·直接上传）·",
+"（記事HTML・ショート動画・直接アップ）・"
 ],
 "(상세페이지·광고 문구) ·": [
 " (product pages & ad copy) ·",
@@ -421,7 +432,11 @@
 "15% — 1,400 万~5,000 万韩元",
 "15% — 1,400万〜5,000万ウォン"
 ],
-"150인 미만 사업장 0.25%": "员工未满 150 人的工作场所为 0.25%",
+"150인 미만 사업장 0.25%": [
+"0.25% for workplaces under 150 employees",
+"员工未满 150 人的工作场所为 0.25%",
+"従業員150人未満の事業場は0.25%"
+],
 "1688 사입 수입원가 워크북": [
 "1688 sourcing landed-cost workbook",
 "1688 自采进口成本工作簿",
@@ -436,6 +451,11 @@
 "16:9 landscape — YouTube regular video",
 "16:9 landscape — YouTube standard video",
 "16:9 横 — YouTube 一般映像"
+],
+"19% 단일세율은 세율이 낮아 보이지만, 비과세·소득공제·세액공제를 함께 포기하는 선택입니다. 연봉 3,000만 원대에서는 근로소득공제와 기본공제만으로도 과세표준이 크게 줄어 실제 부담률이 1~3%에 그칩니다. 여기에 20.9%를 적용하면 오히려 몇 배를 더 내게 됩니다. 반대로 연봉이 1억 5천만 원을 넘으면 누진세율이 35% 구간에 들어가 단일세율이 유리해집니다.": [
+"A flat 19% looks low, but it means giving up tax-free allowances, income deductions and tax credits at the same time. In the KRW 30 million range the earned income deduction and the basic deduction alone cut the tax base so far that the real burden stays at 1–3%, so applying 20.9% means paying several times more. Above a salary of KRW 150 million, by contrast, the progressive rate moves into the 35% bracket and the flat rate becomes the better choice.",
+"19% 单一税率看似不高，但意味着同时放弃免税、所得扣除与税额扣除。年薪 3,000 万韩元段，仅劳动所得扣除与基本扣除就使课税标准大幅下降，实际负担率只有 1~3%，此时适用 20.9% 反而要多缴数倍。反之年薪超过 1.5 亿韩元后，累进税率进入 35% 区间，单一税率转为有利。",
+"19%の一律税率は低く見えますが、非課税・所得控除・税額控除を同時に手放す選択です。年収3,000万ウォン台では勤労所得控除と基礎控除だけで課税標準が大きく下がり、実際の負担率は1〜3%にとどまります。そこに20.9%を適用すると数倍多く払うことになります。逆に年収が1億5,000万ウォンを超えると累進税率が35%区分に入り、一律税率が有利になります。"
 ],
 "19% 단일세율은 세율이 낮아 보이지만, 비과세·소득공제·세액공제를 함께 포기하는 선택입니다. 연봉 3,000만 원대에서는 근로소득공제와 기본공제만으로도 과세표준이 크게 줄어 실제 부담률이 1~3%에 그칩니다. 여기에 20.9%를 적용하면 오히려 몇 배를 더 내게 됩니다. 반대로 연봉이 약 1억 3,900만 원을 넘으면 누진세의 실효 부담률이 20.9%를 넘어 단일세율이 유리해집니다.": [
 "A flat 19% looks low, but it means giving up tax-free allowances, income deductions and tax credits at the same time. In the KRW 30 million range the earned income deduction and the basic deduction alone cut the tax base so far that the real rate is 1–3%, so applying 20.9% means paying several times more. Above about KRW 139 million, by contrast, the progressive effective burden passes 20.9% and the flat rate becomes the better choice.",
@@ -741,6 +761,11 @@
 "37 countries",
 "37 个国家",
 "37か国"
+],
+"3개 실측 섹션": [
+"3 measured sections",
+"3 个实测板块",
+"実測3セクション"
 ],
 "3년 −50%": [
 "−50% · 3y",
@@ -2257,6 +2282,11 @@
 "打开各站搜索首页",
 "各サイトの検索トップへ"
 ],
+"검색 첫 화면으로 연결 · 일부 제휴 링크": [
+"Opens the first search page · some affiliate links",
+"跳转到搜索首页 · 部分为联盟链接",
+"検索の最初の画面に移動・一部アフィリエイトリンク"
+],
 "검수·포장·광고·보험 등. 없으면 0.": [
 "Inspection, packing, ads, insurance and so on. 0 if none.",
 "验货、包装、广告、保险等，没有则填 0。",
@@ -2666,6 +2696,21 @@
 "Share",
 "分享",
 "共有"
+],
+"공통 조건": [
+"Shared terms",
+"共同条件",
+"共通条件"
+],
+"공항 이동·eSIM": [
+"Airport transfers & eSIM",
+"机场交通·eSIM",
+"空港送迎・eSIM"
+],
+"공항 픽업·샌딩과 eSIM은 클룩 제휴 링크로 연결됩니다. 같은 상품이면 예약 금액은 달라지지 않습니다.": [
+"Airport pickup and drop-off and eSIM go through Klook affiliate links. Booking through them does not change the price of the same product.",
+"机场接送与 eSIM 通过 Klook 联盟链接进入。同一商品无论是否经由链接，预订金额不变。",
+"空港送迎と eSIM は Klook のアフィリエイトリンクにつながります。同じ商品なら予約金額は変わりません。"
 ],
 "과 입고 전 물류비가 더 붙고, 판매가가 낮은 상품은 정액 비중이 커져 불리해집니다. 정확한 금액은 WING의 입출고·배송 비용 화면에서 확인해 ②의 정액 칸에 넣으세요.": [
 ", plus inbound logistics, and cheap products suffer because the flat fee is a larger share. Check the exact figure in WING's inbound and delivery cost screen and put it in the flat fee field in ②.",
@@ -3812,6 +3857,11 @@
 "正在加载评论…",
 "コメントを読み込み中…"
 ],
+"더독 2in1 풋 버블 클렌저 (130ml, 2개)": [
+"The Dog 2-in-1 Foot Bubble Cleanser (130 ml, 2-pack)",
+"The Dog 二合一足部泡沫清洁剂（130ml，2 个）",
+"The Dog 2in1 フットバブルクレンザー（130ml・2個）"
+],
 "도구·요금제 비교 글이 클릭을 잘 받습니다.": [
 "Tool and pricing-plan comparisons take clicks well.",
 "工具、套餐对比类文章点击率不错。",
@@ -3877,6 +3927,11 @@
 "目的港",
 "仕向港"
 ],
+"도착해서 바로 쓰는 것": [
+"Ready to use on arrival",
+"落地即用",
+"到着後すぐ使えるもの"
+],
 "독립 경제·탐사 리서치 웹진": [
 "Independent economics & investigative research magazine",
 "独立经济·调查报道研究网络杂志",
@@ -3892,7 +3947,11 @@
 "读者线索",
 "読者からの情報"
 ],
-"동결. 2023년 1월 1일부터 10인 미만 사업장도 당연가입": "冻结。自 2023 年 1 月 1 日起，员工未满 10 人的工作场所也强制参保",
+"동결. 2023년 1월 1일부터 10인 미만 사업장도 당연가입": [
+"Frozen. Since 1 January 2023, workplaces with fewer than 10 employees must also join.",
+"已冻结。自 2023 年 1 月 1 日起，员工未满 10 人的工作场所也须强制参保。",
+"据え置き。2023年1月1日から従業員10人未満の事業場も当然加入。"
+],
 "동방재부(eastmoney) 외환 실시간 호가": [
 "Eastmoney live FX quotes",
 "东方财富实时外汇报价",
@@ -4018,6 +4077,11 @@
 "选号器 · 底部广告",
 "数字生成 · 下部広告"
 ],
+"로켓배송 · 와우 쿠폰 7,960원": [
+"Rocket Delivery · WOW coupon 7,960 won",
+"火箭配送 · WOW 优惠券 7,960 韩元",
+"ロケット配送・WOWクーポン 7,960ウォン"
+],
 "로파이 — 잔잔한 비트": [
 "Lo-fi — calm beats",
 "Lo-fi — 平静的节拍",
@@ -4047,6 +4111,11 @@
 "Review settings",
 "评论设置",
 "レビュー設定"
+],
+"리셀 3개 섹션 바로가기": [
+"Jump to the three resale sections",
+"跳转到三个转售板块",
+"リセール3セクションへ移動"
 ],
 "리셀 마진 계산기": [
 "Resale margin calculator",
@@ -4693,6 +4762,11 @@
 "免费查询三步",
 "無料で確認する3ステップ"
 ],
+"무료배송 · 와우 쿠폰 12,300원": [
+"Free shipping · WOW coupon 12,300 won",
+"包邮 · WOW 优惠券 12,300 韩元",
+"送料無料・WOWクーポン 12,300ウォン"
+],
 "무료이고 회원가입도 없습니다. 생성·미리보기·다운로드는 이 브라우저에서만 실행되며 서버 비용이 들지 않습니다. Google 계정 연결과 업로드도 방문자 자신의 계정으로 이뤄지므로 이 사이트가 비용을 받지 않습니다.": [
 "It is free and there is no membership registration required. Creating, previewing and downloading only runs in this browser and there are no server costs. Linking and uploading Google accounts are also done through the visitor's own account, so the site does not receive any fees.",
 "它是免费的，无需注册会员。创建、预览和下载仅在该浏览器中运行，并且没有服务器成本。链接和上传Google帐户也是通过访问者自己的帐户完成的，因此该网站不收取任何费用。",
@@ -4767,6 +4841,11 @@
 "Silent",
 "静音",
 "無音"
+],
+"무한시온 12V 차량용 열선시트 (1분속열, 블랙·브라운)": [
+"Muhan Sion 12V Car Heated Seat (heats within a minute, black · brown)",
+"Muhan Sion 12V 车载加热坐垫（1 分钟速热，黑·棕）",
+"Muhan Sion 12V 車載ヒーターシート（1分で速熱・ブラック／ブラウン）"
 ],
 "문서·인보이스 번호": [
 "Document / invoice no.",
@@ -5363,6 +5442,11 @@
 "博客·短视频工作室",
 "ブログ・ショート制作"
 ],
+"블로그·쇼츠 파이프라인과 애드센스 승인용 글 구조는 이 브리프의 무료 도구에서 직접 만들어 볼 수 있습니다. 새 리포트와 시황은 이메일로, 또는 지금 쓰는 메신저로 받아 보세요.": [
+"You can build the blog and Shorts pipeline, and the article structure AdSense approval looks for, in this brief's free tools. Get new reports and market updates by email, or on the messenger you already use.",
+"博客·短视频的制作流程，以及符合 AdSense 审核要求的文章结构，都能在本刊的免费工具里直接做出来。最新报道与行情可通过邮件，或你正在使用的通讯软件获取。",
+"ブログ・ショート動画の制作フローと、AdSense 審査に通る記事構成は、このブリーフの無料ツールでそのまま作れます。新しいレポートと市況はメールで、またはお使いのメッセンジャーで受け取れます。"
+],
 "블로그·쇼츠 파이프라인과 애드센스 승인용 글 구조는 이 브리프의 무료 도구에서 직접 만들어 볼 수 있습니다. 새 리포트와 시황은 카카오톡 오픈채팅과 텔레그램에서 실시간으로 받아 보세요.": [
 "Blog and Shorts pipelines and AdSense-ready article structure can be built here with this brief's free tools. New reports and market boards arrive in real time on KakaoTalk open chat and Telegram.",
 "博客与短视频流程、AdSense 审核所需的文章结构，可以在本简报的免费工具里直接搭建。新报道与行情可在 KakaoTalk 开放聊天和 Telegram 实时接收。",
@@ -5397,6 +5481,11 @@
 "Private — only me",
 "私享 — 仅自己可见",
 "非公開 — 自分のみ"
+],
+"비교 결과": [
+"Comparison result",
+"比较结果",
+"比較結果"
 ],
 "비교 계산기": [
 "cost calculator",
@@ -5677,6 +5766,11 @@
 "Industrial accident insurance is paid entirely by the employer, so it is not deducted from the worker. The income tax figure reflects only the earned income deduction, the basic deduction for one person and the standard tax credit; dependants, pension accounts and rent credits are left out, so your year-end settlement may differ. The 2027 figures use the confirmed minimum wage (KRW 10,700) and pension rate (10%); the 21% flat rate is a bill still before the National Assembly.",
 "工伤保险由雇主全额负担，因此不计入劳动者扣款。所得税仅为反映劳动所得扣除、本人基本扣除与标准税额扣除的估算值，未包含抚养家属、年金账户、月租等扣除，实际年末结算可能不同。2027 年数值采用已确定的最低工资（10,700 韩元）与国民年金（10%），单一税率 21% 为国会审议中的修正案。",
 "労災保険は事業主が全額負担するため、労働者の控除には入れていません。所得税は勤労所得控除・本人の基礎控除・標準税額控除のみを反映した推計で、扶養家族・年金口座・家賃の控除は含まないため、年末精算とは異なる場合があります。2027年の値は確定した最低賃金（10,700ウォン）と国民年金（10%）を用い、一律21%は国会審議中の改正案です。"
+],
+"산책 다녀와도 집에서 심심할 때. 코로 굴리면 간식이 한 알씩 떨어지는 통돌이 구조, 소형·중형견용. 리뷰 2,964개·최고 71%.": [
+"For when the walk is over and the dog is bored at home. A rolling toy that drops a treat one piece at a time as the nose pushes it; for small and medium dogs. 2,964 reviews · up to 71% off.",
+"散步回来在家无聊时。用鼻子滚动，零食会一粒一粒掉出的滚筒结构，适合小型、中型犬。2,964 条评价 · 最高 71%。",
+"散歩から帰って家で退屈なときに。鼻で転がすとおやつが一粒ずつ出るローラー構造、小型・中型犬向け。レビュー 2,964 件・最大 71%。"
 ],
 "상각 수량에 분배": [
 "Spread over life volume",
@@ -6713,6 +6807,11 @@
 "新浪财经 NYMEX 实时行情",
 "Sina Finance NYMEX リアルタイム"
 ],
+"시동 걸고 히터 바람 나오기 전 5분. 시거잭에 꽂아 쓰는 등판+방석 열선, HI/LO 2단 조절. 리뷰 260개·최고 85%.": [
+"For the five minutes after you start the car, before the heater blows warm. Backrest and seat heating that plugs into the cigarette socket, HI/LO two-step control. 260 reviews · up to 85% off.",
+"启动后、暖风吹出来之前的那 5 分钟。插点烟器使用的靠背＋坐垫加热，HI/LO 两档调节。260 条评价 · 最高 85%。",
+"エンジンをかけてヒーターの温風が出るまでの5分間に。シガーソケットに差して使う背もたれ＋座面ヒーター、HI/LO 2段階調整。レビュー 260 件・最大 85%。"
+],
 "시사출·수정 포함 금액": [
 "Including trial shots and rework",
 "含试模与修正金额",
@@ -7373,6 +7472,11 @@
 "今日要点",
 "今日のポイント"
 ],
+"오지렌 미니 GaN 4포트 멀티 플러그 어댑터 (OJHHT205-20W)": [
+"Ojiren Mini GaN 4-Port Multi Plug Adapter (OJHHT205-20W)",
+"Ojiren 迷你 GaN 四口多功能插头转换器（OJHHT205-20W）",
+"Ojiren ミニ GaN 4ポート マルチプラグアダプター（OJHHT205-20W）"
+],
 "온라인도장": [
 "Online seal",
 "在线印章",
@@ -7387,6 +7491,11 @@
 "this year",
 "今年",
 "今年"
+],
+"와우 쿠폰 10,900원 · 19,800원 미만 배송비": [
+"WOW coupon 10,900 won · shipping fee applies below 19,800 won",
+"WOW 优惠券 10,900 韩元 · 未满 19,800 韩元 另收运费",
+"WOWクーポン 10,900ウォン・19,800ウォン未満は送料別"
 ],
 "왕복 배송·상하차 포함": [
 "Including round trip and handling",
@@ -7903,6 +8012,11 @@
 "优先显示人民币汇率与A股指数，并汇总中国三大期货交易所（SHFE·DCE·ZCE）、SCFI·CCFI 运价、金属、钢铁、农产品与能源、产业流程图和单位耗用表，每个数字都标注日期与来源。",
 "円相場と日本株指数を先頭に、中国3大先物取引所（SHFE·DCE·ZCE）、SCFI・CCFI运賃、非鉄金属・鉄鋼・農産物・エネルギー、産業フローと原単位表を1ページに。数字には基準日と出所を付けています。"
 ],
+"유럽·미국·영국·호주 슬라이드 플러그에 USB-A 2구·USB-C 2구. 앞면 만능 소켓에 한국 플러그를 그대로 꽂고 폰·보조배터리를 함께 충전, 전용 케이스 포함. 리뷰 5,726개·최고 86%.": [
+"Slide plugs for Europe, the US, the UK and Australia, plus two USB-A and two USB-C ports. The universal socket on the front takes a Korean plug as it is while a phone and a power bank charge together; carry case included. 5,726 reviews · up to 86% off.",
+"欧、美、英、澳滑动插头，另带 2 个 USB-A 和 2 个 USB-C 接口。正面万能插座可直接插入韩国插头，同时给手机和充电宝充电，附专用收纳包。5,726 条评价 · 最高 86%。",
+"欧州・米国・英国・豪州のスライドプラグに USB-A 2口・USB-C 2口。前面の万能ソケットに韓国のプラグをそのまま差し、スマホとモバイルバッテリーを同時に充電できます。専用ケース付き。レビュー 5,726 件・最大 86%。"
+],
 "유리": [
 "Cheaper",
 "更有利",
@@ -8017,6 +8131,11 @@
 "Do I own the lyrics this tool makes?",
 "这个工具生成的歌词有版权吗？",
 "この道具が作った歌詞に著作権はある？"
+],
+"이 도구는 JavaScript로 동작합니다. 브라우저에서 JavaScript를 켜면 답글을 만들 수 있습니다.": [
+"This tool runs on JavaScript. Turn JavaScript on in your browser to generate replies.",
+"本工具依赖 JavaScript 运行。在浏览器中启用 JavaScript 即可生成回复。",
+"このツールは JavaScript で動きます。ブラウザで JavaScript を有効にすると返信を作成できます。"
 ],
 "이 도구는 JavaScript로 동작합니다. 브라우저에서 JavaScript를 켜면 배경음을 합성하고 WAV로 내려받을 수 있습니다.": [
 "This tool runs on JavaScript. Turn it on in your browser to synthesise background music and download it as a WAV.",
@@ -8133,6 +8252,11 @@
 "本页面的 9 款工具仅供参考，不构成法律、税务、海关或投资建议。",
 "このページの 9 つのツールは実務の参考用であり、法律・税務・通関・投資の助言ではありません。"
 ],
+"이 페이지의 계산 기준": [
+"How this page calculates",
+"本页的计算基准",
+"このページの計算基準"
+],
 "이 페이지의 계산기": [
 "Calculators on this page",
 "本页的计算器",
@@ -8157,6 +8281,11 @@
 "Want to run this on your own product list?",
 "想把这一页用在自己的品项上吗？",
 "この画面を自分の取扱品目で回したいなら"
+],
+"이 화면의 항공·호텔·공항 이동 링크 가운데 일부는 제휴 링크입니다. 이 링크로 예약해도 요금은 같고, 예약이 완료되면 이 사이트 운영에 소정의 수수료가 돌아옵니다.": [
+"Some of the flight, hotel and airport-transfer links on this page are affiliate links. Booking through them costs the same, and once the booking is complete a small commission goes to running this site.",
+"本页的航班、酒店、机场交通链接中，有一部分是联盟链接。经由这些链接预订价格不变，预订完成后会有少量佣金用于本网站运营。",
+"この画面の航空券・ホテル・空港送迎のリンクの一部はアフィリエイトリンクです。このリンクから予約しても料金は同じで、予約が完了すると当サイトの運営に少額の手数料が入ります。"
 ],
 "이더리움": [
 "Ethereum",
@@ -9793,6 +9922,11 @@
 "最低余额",
 "最低残高"
 ],
+"최저임금 수준(연 2,588만 원)에서 19%를 고르면 한 달에 40만 원 넘게 더 내고, E-7-1 최저선(연 3,112만 원)에서는 45만 원 안팎을 더 냅니다. 이 돈은 돌려받지 못합니다. 반대로 연봉이 1억 5천만 원을 넘어가면 누진세율이 35% 구간에 들어가면서 단일세율이 유리해집니다.": [
+"At the minimum-wage level (KRW 25.88 million a year) the 19% flat rate costs more than KRW 400,000 extra a month, and at the E-7-1 floor (KRW 31.12 million) about KRW 450,000. That money does not come back. Above a salary of KRW 150 million, by contrast, the progressive rate moves into the 35% bracket and the flat rate becomes the better choice.",
+"在最低工资水平（年薪 2,588 万韩元）选择 19%，每月要多缴 40 万韩元以上；在 E-7-1 最低线（年薪 3,112 万韩元）每月多缴约 45 万韩元。这笔钱无法退回。反过来，年薪超过 1.5 亿韩元后，累进税率进入 35% 区间，单一税率反而更有利。",
+"最低賃金水準（年2,588万ウォン）で19%を選ぶと月40万ウォン以上、E-7-1の最低線（年3,112万ウォン）では月45万ウォン前後を多く納めます。このお金は戻りません。逆に年収が1億5,000万ウォンを超えると累進税率が35%区分に入り、一律税率が有利になります。"
+],
 "최저임금 수준(연 2,588만 원)에서 19%를 고르면 한 달에 40만 원 넘게 더 내고, E-7-1 최저선(연 3,112만 원)에서는 45만 원 안팎을 더 냅니다. 이 돈은 돌려받지 못합니다. 반대로 연봉이 약 1억 3,900만 원을 넘으면 누진세의 실효 부담률이 20.9%를 넘어서면서 단일세율이 유리해집니다.": [
 "At the minimum-wage level (KRW 25.88 million a year) the flat rate costs more than KRW 400,000 a month, and at the E-7-1 floor (KRW 31.12 million) about KRW 450,000. That money does not come back. Above roughly KRW 139 million, however, the progressive effective burden passes 20.9% and the flat rate starts to win.",
 "在最低工资水平（年薪 2,588 万韩元）选择 19%，每月多缴 40 万韩元以上；在 E-7-1 最低线（年薪 3,112 万韩元）约多缴 45 万韩元。这笔钱不会退回。反之年薪超过约 1.39 亿韩元后，累进税的实际负担率超过 20.9%，单一税率反而更有利。",
@@ -9868,10 +10002,25 @@
 "出发前确认",
 "出発前の確認"
 ],
+"출발항 → 도착항 구간": [
+"Origin → destination",
+"起运港 → 目的港 航线",
+"積出港 → 仕向港 区間"
+],
+"출발항(POL)·도착항(POD)과 컨테이너 규격, 환율·중량은 모든 선사에 같은 값으로 적용됩니다.": [
+"The ports (POL/POD), container size, exchange rate and weight are applied at the same value to every carrier.",
+"起运港（POL）·目的港（POD）、集装箱规格、汇率与重量对所有船公司统一适用。",
+"積出港（POL）・仕向港（POD）とコンテナ規格、為替・重量はすべての船社に同じ値で適用されます。"
+],
 "출발항(부산항·인천항 등)과 컨테이너 규격, 환율·중량은 모든 선사에 같은 값으로 적용됩니다.": [
 "The port of loading, container type, exchange rate and cargo weight apply to every carrier the same way.",
 "起运港、集装箱规格、汇率与重量对所有船公司同样适用。",
 "積出港・コンテナ規格・為替・重量はすべての船社に同じ条件で適用されます。"
+],
+"출발항과 도착항을 먼저 고르고, 선사 서너 곳에서 받은 견적을 그대로 넣으면, 해상운임(O/F)부터 유류·통화할증료, 도착지 부대비용, 국내 내륙운송·통관수수료까지 더한 총 수입물류비를 원화와 달러로 나란히 보여 줍니다. 최저가 선사와 1위 대비 차액, 톤·kg당 단가까지 자동으로 계산합니다.": [
+"Choose the port of loading and the port of discharge, then enter the quotes you received from three or four carriers as they are. The page adds ocean freight (O/F), bunker and currency surcharges, destination charges, inland haulage and customs fees, and shows the total import logistics cost in both KRW and USD. It also works out the cheapest carrier, the gap to the leader, and the cost per tonne and per kg.",
+"先选起运港与目的港，再把三四家船公司报来的费用照原样填入，本页就会把海运费（O/F）、燃油与货币附加费、目的港杂费、国内内陆运输与报关费相加，用韩元和美元并列显示总进口物流成本，并自动算出最低价船公司、与第一名的差额以及每吨·每公斤单价。",
+"積出港と仕向港を選び、船社3〜4社から受け取った見積をそのまま入れると、海上運賃（O/F）から燃油・通貨サーチャージ、仕向地費用、国内内陸輸送・通関手数料までを足した総輸入物流費をウォンとドルで並べて表示します。最安の船社と1位との差額、トン・kg当たりの単価まで自動で計算します。"
 ],
 "출입국·체류·생활 상담. 20개 언어, 평일 09~22시": [
 "Immigration, status and daily life advice. 20 languages, weekdays 09:00–22:00",
@@ -10033,6 +10182,11 @@
 "三套搭配 · 造型卡 PNG",
 "コーデ3セット・ルックブックPNG"
 ],
+"코멧 펫 강아지 통돌이 노즈워크 장난감": [
+"Comet Pet Rolling Nosework Dog Toy",
+"Comet Pet 狗狗滚动嗅闻玩具",
+"Comet Pet わんちゃん転がしノーズワークトイ"
+],
 "콘텐츠 스튜디오": [
 "Content studio",
 "内容工作室",
@@ -10067,6 +10221,11 @@
 "Coupang states it charges nothing extra for card or mobile payment. Above 1 million KRW of monthly sales excluding shipping, a 55,000 KRW service fee (VAT included) is billed once a month.",
 "Coupang 表示信用卡、手机支付不加收费用。除运费外月销售额超过 100 万韩元时，每月收取一次 55,000 韩元（含税）服务费。",
 "Coupangはカード・携帯決済に追加手数料を取らないと案内しています。送料を除く月商100万ウォン以上で、月1回55,000ウォン（税込）のサービス利用料がかかります。"
+],
+"쿠폰 적용가 · 19,800원 미만 배송비": [
+"Coupon price · shipping fee applies below 19,800 won",
+"优惠价 · 未满 19,800 韩元 另收运费",
+"クーポン適用価格・19,800ウォン未満は送料別"
 ],
 "크리에이터 · 라이프": [
 "Creator & Life",
@@ -10703,6 +10862,11 @@
 "韩国",
 "韓国"
 ],
+"한국 시장 기준으로 계산합니다": [
+"Calculated on Korean market terms",
+"以韩国市场为基准计算",
+"韓国市場を基準に計算します"
+],
 "한국·중국·일본·미국": [
 "Korea · China · Japan · US",
 "韩国·中国·日本·美国",
@@ -11157,6 +11321,11 @@
 "Typical CTR",
 "常见点击率",
 "よくあるCTR"
+],
+"흙·낙엽 산책 뒤 발가락 사이 냄새. 물 없이 거품 나오는 실리콘 브러시로 발만 문질러 닦는 클렌저, 동물용 의약외품. 리뷰 8,133개·평점 4.5.": [
+"For paws that smell between the toes after a walk over dirt and leaves. A silicone brush foams without water, so you only scrub the paw; a quasi-drug for animals. 8,133 reviews · 4.5 rating.",
+"散步踩过泥土落叶后，脚趾缝里的味道。免水起泡的硅胶刷，只搓洗脚掌即可，属动物用医药外品。8,133 条评价 · 评分 4.5。",
+"土や落ち葉の散歩のあと、足の指の間のニオイに。水なしで泡が出るシリコンブラシで足だけをこするクリーナー。動物用医薬部外品。レビュー 8,133 件・評価 4.5。"
 ]
 }
 }

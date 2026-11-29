@@ -196,9 +196,9 @@
     <div class="rs-head">
       <span class="kicker">FREE TOOL · RESELL MARGIN</span>
       <h1>海外購入と中古の<br>リセール粗利計算機</h1>
-      <p class="dek">사서 다시 파는 일은 “얼마에 팔리나”보다 “내 손에 얼마가 남나”로 갈립니다. 매입가와 배송비, 관부가세, 플랫폼 수수료, 국내 택배비를 넣으면 예상 정산액과 순수익, 마진율(ROI), 손익분기 매입가가 바로 나옵니다. 이 페이지는 한국 기준 — 면세 한도 $150(미국 발송 $200), 부가세 10%, 크림·번개장터·스마트스토어·무신사 유즈드 수수료 — 으로 계산하고, 아래에 <b>상품 54종 · 명품 50종 · 기념카드(포켓몬·원피스·유희왕)</b> 실측 목록을 함께 둡니다.</p>
+      <p class="dek" data-ib-block="resell.dek">仕入れて売る商売は「いくらで売れるか」より「手元にいくら残るか」で決まります。仕入価格と送料、関税・付加価値税、プラットフォーム手数料、国内配送料を入れると、見込み受取額・純利益・利益率（ROI）・損益分岐の仕入価格がその場で出ます。このページは韓国基準 — 免税限度 150 ドル（米国発送は 200 ドル）、付加価値税 10%、KREAM・Bunjang・Naver Smart Store・Musinsa Used の手数料 — で計算し、下に<b>商品 54 種・高級品 50 種・記念カード（ポケモン・ワンピース・遊戯王）</b>の実測リストを置いています。</p>
       <div class="rs-badges">
-        <span>無料</span><span>会員登録不要</span><span>入力はサーバー送信なし</span><span>リアルタイム計算</span><span>5つのプラットフォーム比較</span><span>4通貨</span><span>3개 실측 섹션</span>
+        <span>無料</span><span>会員登録不要</span><span>入力はサーバー送信なし</span><span>リアルタイム計算</span><span>5つのプラットフォーム比較</span><span>4通貨</span><span>実測3セクション</span>
       </div>
     </div>
 
@@ -213,21 +213,17 @@
     <!-- IB:RESELL-PROMO-TOP -->
     <!-- IB:RESELL-SECTIONS — 3개 섹션: 상품(goods-picks.json) · 명품(lux-picks.json) · 기념카드(cards-picks.json).
          assets/js/resell-picks.js 가 각 JSON 을 읽어 카드로 그립니다. -->
-    <nav class="rs-secnav" id="rs-secnav" aria-label="리셀 3개 섹션 바로가기">
-      <a href="#rs-goods" class="is-on"><b>01</b> 상품 <i>GOODS</i></a>
-      <a href="#rs-lux"><b>02</b> 명품 <i>LUXURY</i></a>
-      <a href="#rs-cards"><b>03</b> 기념카드 <i>CARDS</i></a>
-      <a href="#rs-calc" class="is-calc"><b>04</b> 계산기 <i>CALC</i></a>
-    </nav>
+    <nav class="rs-secnav" id="rs-secnav" aria-label="リセール3セクションへ移動" data-ib-block="resell.secnav"><a href="#rs-goods" class="is-on"><b>01</b> 商品 <i>GOODS</i></a>
+      <a href="#rs-lux"><b>02</b> 高級品 <i>LUXURY</i></a>
+      <a href="#rs-cards"><b>03</b> 記念カード <i>CARDS</i></a>
+      <a href="#rs-calc" class="is-calc"><b>04</b> 計算機 <i>CALC</i></a></nav>
 
-    <aside class="rs-basis" aria-label="이 페이지의 계산">
+    <aside class="rs-basis" aria-label="このページの計算基準">
       <span class="k">MARKET BASIS · KOREA</span>
-      <h3>한국 시장 기준으로 계산합니다</h3>
-      <ul>
-        <li><b>通貨</b> 원화(KRW). 매입은 달러·엔·유로·파운드·위안으로 넣습니다.</li>
-        <li><b>関税</b> 목록통관 면세 한도 $150(미국에서 보낸 물품 $200) · 부가세 10% · 통관수수료 4,000원</li>
-        <li><b>판매 수수료</b> 크림 6.6% + 2,750원 · 번개장터 6% · 네이버 스마트스토어 4.95% · 무신사 유즈드 15% + 7,000원 · 당근 0%</li>
-      </ul>
+      <h3>韓国市場を基準に計算します</h3>
+      <ul data-ib-block="resell.basis"><li><b>通貨</b> 韓国ウォン（KRW）。仕入れはドル・円・ユーロ・ポンド・元で入力します。</li>
+        <li><b>関税・付加価値税</b> 簡易通関の免税限度 150 ドル（米国から送られた物品は 200 ドル）・付加価値税 10%・通関手数料 4,000ウォン</li>
+        <li><b>販売手数料</b> KREAM 6.6% + 2,750ウォン・Bunjang 6%・Naver Smart Store 4.95%・Musinsa Used 15% + 7,000ウォン・Danggeun 0%</li></ul>
     </aside>
 
     <section class="rs-picks rs-picks--goods" id="rs-goods" hidden></section>
@@ -260,7 +256,7 @@
 
         <!-- ===== 해외직구 ===== -->
         <section class="rs-panel" id="rs-panel-abroad" role="tabpanel" aria-labelledby="rs-tab-abroad">
-          <p class="rs-panel-lead">달러·유로·파운드·엔·위안으로 산 물건을 배대지로 받아 국내에서 되팔 때 씁니다. 목록통관 면세 한도(미국에서 보낸 물품 200달러, 그 밖 150달러)를 넘으면 품목별 관세와 부가세가 붙습니다. (가방·시계가 200만 원을 넘을 때 붙는 개별소비세 20%·교육세 30%는 이 계산기에는 아직 없고, 위 실측 마진 목록에는 반영돼 있습니다.) 되팔 목적이면 자가사용 면세가 적용되지 않으니 아래 ‘판매용’을 체크하세요.</p>
+          <p class="rs-panel-lead" data-ib-block="resell.foreign">ドル・ユーロ・ポンド・円・元で買った品を転送サービスで受け取り、韓国内で売るときに使います。簡易通関の免税限度（米国から送られた物品は 200 ドル、それ以外は 150 ドル）を超えると、品目ごとに関税と付加価値税がかかります。（バッグ・時計が 200 万ウォンを超えるときの個別消費税 20%・教育税 30% はこの計算機にはまだ入っておらず、上の実測マージン一覧には反映されています。）転売目的では自己使用の免税が使えないので、下の「転売用に輸入する」にチェックしてください。</p>
 
           <div class="rs-group">
             <div class="rs-group-head"><span class="no">01</span><h3>仕入</h3><span>買った値段と適用レート</span></div>
