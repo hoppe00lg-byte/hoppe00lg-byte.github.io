@@ -1342,6 +1342,10 @@ def normalise_headings(body: str) -> str:
                 m2 = re.match(r"^([^.!?]{6,40}(?:한계|지점|구조|문제|이유|조건|배경|계산|비교|전망|의미|원인))\s+(.+)$", text)
                 if m2:
                     head, rest = m2.group(1), m2.group(2)
+                    # '전망 한계 가계와…' 처럼 소제목 낱말이 본문 앞에 남으면 소제목 쪽으로 되돌린다.
+                    first, _, tail = rest.partition(" ")
+                    if first in ("한계", "지점", "구조", "문제", "이유", "조건", "배경", "전망", "의미", "원인") and tail:
+                        head, rest = head + " " + first, tail
             if out and out[-1].strip():
                 out.append("")
             out.append("## " + head.strip())
