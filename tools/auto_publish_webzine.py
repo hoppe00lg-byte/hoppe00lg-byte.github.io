@@ -1726,13 +1726,44 @@ def publish(articles_today: list[dict], commit: bool = True, state: dict | None 
         save_json(STATE, state)
     git("add", "-A")
     git("commit", "-m", "Publish: " + ", ".join(ids))
+    if git("push", "origin", "HEAD:main") == 0:
+        return True
+
+    # 다른 워크플로(색인·로또·시세·다른 발행)가 먼저 밀어 올렸다.
+    # 리베이스는 data/articles.json 에서 충돌나기 쉬우므로(둘 다 맨 앞에 기사를 넣는다),
+    # 원격 파일을 그대로 받은 뒤 새 기사만 다시 얹고 다시 빌드해 올린다.
+    log("· push 충돌 — 원격을 받아 새 기사만 다시 얹고 재빌드한다")
+    import shutil
+    import tempfile
+    keep = Path(tempfile.mkdtemp(prefix="ib-keep-"))
+    saved: list[str] = []
+    for a in articles_today:
+        for p in (ROOT / "assets" / "img" / "articles").glob(a["id"] + "*"):
+            shutil.copy2(p, keep / p.name)
+            saved.append(p.name)
+    if git("fetch", "origin", "main") != 0 or git("reset", "--hard", "FETCH_HEAD") != 0:
+        log("! 원격을 받지 못했습니다 — 다음 실행이 이어받습니다")
+        shutil.rmtree(keep, ignore_errors=True)
+        return False
+    for name in saved:
+        shutil.copy2(keep / name, ROOT / "assets" / "img" / "articles" / name)
+    shutil.rmtree(keep, ignore_errors=True)
+
+    remote_arts = [a for a in load_json(ARTICLES, []) if a.get("id") not in ids]
+    save_json(ARTICLES, articles_today + remote_arts)
+    site = load_json(SITE, {})
+    ticker = [{"text": a["title"], "articleId": a["id"]} for a in reversed(articles_today)]
+    site["ticker"] = ticker + [t for t in (site.get("ticker") or []) if t.get("articleId") not in ids][:3]
+    save_json(SITE, site)
+    if run([sys.executable, "tools/build.py"]) != 0:
+        log("! 재빌드 실패 — 다음 실행이 이어받습니다")
+        return False
+    run([sys.executable, "tools/seo_audit.py", "--quiet"])
+    git("add", "-A")
+    git("commit", "-m", "Publish: " + ", ".join(ids))
     if git("push", "origin", "HEAD:main") != 0:
-        # 다른 워크플로(색인·로또·시세)가 먼저 밀어 올렸을 수 있다 — 리베이스 후 한 번 더.
-        log("· push 충돌 — origin/main 으로 리베이스 후 재시도")
-        git("pull", "--rebase", "--autostash", "origin", "main")
-        if git("push", "origin", "HEAD:main") != 0:
-            log("! push 실패 — 다음 실행이 이어받습니다")
-            return False
+        log("! push 실패 — 다음 실행이 이어받습니다")
+        return False
     return True
 
 
