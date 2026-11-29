@@ -33,6 +33,7 @@ PAGE_FILES = [
     "index.html", "article.html", "market.html", "biz.html", "seller.html", "links.html",
     "lotto.html", "saju.html", "music.html", "review-reply.html", "style.html", "freight.html", "sourcing.html", "mfg-cost.html", "resell.html", "creator.html", "adsense.html", "margin-kr.html", "visa-work.html", "salary.html", "insurance.html", "forms.html", "experts.html", "about.html",
     "contact.html", "ad.html", "404.html", "global.html", "exhibitions.html", "pro.html",
+    "sea.html",
 ]
 # 기사별 페이지 생성에 쓰는 원본
 ARTICLE_SRC = "article.html"
@@ -731,7 +732,8 @@ def build_korean_shell():
                 print(f"  ! index.html 구조화 데이터: {e}")
         try:
             import thirdparty
-            new = thirdparty.inject(new, "", share=thirdparty.wants_share(name))
+            new = thirdparty.inject(new, "", share=thirdparty.wants_share(name),
+                                    chat=thirdparty.wants_chat(name))
         except Exception as e:
             print(f"  ! {name} 공통 스크립트: {e}")
         if new != src:
@@ -791,7 +793,8 @@ def lang_page(src_name, lang, path_rel, canonical_url, title=None, description=N
     # 공통 써드파티(OneSignal)·플로팅 공유 바 — 모든 스크립트 태그를 붙인 뒤 맨 끝에서 한 번
     try:
         import thirdparty
-        src = thirdparty.inject(src, assets_prefix, share=thirdparty.wants_share(path_rel))
+        src = thirdparty.inject(src, assets_prefix, share=thirdparty.wants_share(path_rel),
+                                chat=thirdparty.wants_chat(path_rel))
     except Exception as e:
         print(f"  ! {lang}/{path_rel} 공통 스크립트: {e}")
     return src

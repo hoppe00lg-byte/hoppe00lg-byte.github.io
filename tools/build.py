@@ -590,6 +590,7 @@ def write_sitemap(site, articles):
         ("seller.html", "0.8"),
         ("experts.html", "0.8"),
         ("links.html", "0.5"),
+        ("sea.html", "0.8"),
         ("sitemap.html", "0.6"),
         ("pro.html", "0.6"),
         ("ad.html", "0.5"),

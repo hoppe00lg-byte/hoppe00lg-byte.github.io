@@ -2680,6 +2680,7 @@
             '<li><a href="' + U('seller.html') + '">무료 도구 · 셀러·마케터 툴 4종</a></li>' +
             '<li><a href="' + U('feed.xml') + '">' + T('RSS 피드') + '</a></li>' +
             '<li><a href="' + U('sitemap.html') + '">' + T('사이트맵') + '</a></li>' +
+            '<li><a href="' + U('sea.html') + '">' + T('공식 후원 아티스트 · SEA (세아)') + '</a></li>' +
             '<li><a href="' + U('sitemap.xml') + '">sitemap.xml</a></li>' +
           '</ul></div>' +
           '<div class="f-col mail-col"><h4>문의</h4><ul>' +

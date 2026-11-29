@@ -97,8 +97,12 @@ def strip_block(src, start, end):
     return re.sub(r"\n*[ \t]*" + re.escape(start) + r".*?" + re.escape(end) + r"[ \t]*\n?", "\n", src, flags=re.S)
 
 
-def inject(src, prefix="", share=False):
-    """한 페이지 문자열에 공통 블록을 넣습니다(멱등). share=True 면 플로팅 공유 바까지."""
+def inject(src, prefix="", share=False, chat=True):
+    """한 페이지 문자열에 공통 블록을 넣습니다(멱등). share=True 면 플로팅 공유 바까지.
+
+    chat=False 는 상담 위젯을 넣지 않습니다 — 자체 브랜드로 서는 페이지
+    (아티스트 마이크로사이트 sea.html)에 웹진 위젯이 끼어들지 않게 합니다.
+    """
     src = strip_block(src, VENDOR_MARK, VENDOR_END)
     src = strip_block(src, FLOAT_MARK, FLOAT_END)
     src = strip_block(src, CHAT_MARK, CHAT_END)
@@ -110,7 +114,7 @@ def inject(src, prefix="", share=False):
     if share and "</body>" in src:
         src = src.replace("</body>", float_block(prefix) + "\n</body>", 1)
     # 상담 위젯은 홈·소개·문의 등 모든 페이지(4개 언어)에 들어갑니다.
-    if "</body>" in src:
+    if chat and "</body>" in src:
         src = src.replace("</body>", chat_block(prefix) + "\n</body>", 1)
     return src
 
@@ -121,6 +125,15 @@ def wants_share(rel_path):
     if re.search(r"(^|/)(?:en|zh|ja/)?a/[^/]+\.html$", rel_path):
         return True
     return name in SHARE_PAGES
+
+
+# 상담 위젯을 넣지 않는 페이지 — 아티스트 마이크로사이트(자체 브랜드)만 예외입니다.
+NO_CHAT_PAGES = {"sea.html"}
+
+
+def wants_chat(rel_path):
+    name = rel_path.replace(os.sep, "/").split("/")[-1]
+    return name not in NO_CHAT_PAGES
 
 
 def all_html():
@@ -142,7 +155,7 @@ def sync_all(check=False, quiet=False):
         except OSError:
             continue
         seen += 1
-        new = inject(src, prefix_for(rel), share=wants_share(rel))
+        new = inject(src, prefix_for(rel), share=wants_share(rel), chat=wants_chat(rel))
         if new != src:
             changed.append(rel)
             if not check:
