@@ -7,8 +7,9 @@ name: Auto publish webzine (인사이트 브리프)
 # 매시 07분(UTC)에 깨어나 그때까지 밀린 슬롯을 최대 3편까지 채운다(장애로 밀린 편수도 다음 실행이 이어받는다).
 #
 # 2026-11-29: Gemini API 선불 크레딧 소진(HTTP 402)으로 매시간 실패 메일만 쌓여 자동 크론을 멈췄다.
-#   발행은 Pickle 예약 작업(주간 탐사보도·영문 기사·주간 원자재 시황)이 0원으로 이어간다.
-#   크레딧을 충전하거나 새 무료 키(GEMINI_API_KEY)를 넣으면 아래 schedule 두 줄 주석을 풀면 그대로 재개된다.
+#   지금 발행은 Pickle 예약 작업(주간 탐사보도·영문 기사·주간 원자재 시황)이 0원으로 이어간다.
+#   0원 재개 방법: Groq 무료 키(카드 불필요)를 GROQ_API_KEY 시크릿으로 넣고 아래 schedule 두 줄의
+#   주석을 풀면, Gemini가 막혀 있어도 Groq로 기사를 생성해 자동 발행을 이어간다.
 
 on:
   # schedule:
@@ -39,6 +40,9 @@ jobs:
       TZ: Asia/Seoul
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+      # Groq 무료 플랜(카드 불필요) — Gemini 크레딧이 막혔을 때 0원으로 이어서 생성하는 2순위 엔진
+      GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+      GROQ_MODEL: ${{ vars.GROQ_MODEL }}
       AUTO_PUBLISH_MAX: '3'
     steps:
       - name: Checkout
@@ -59,11 +63,11 @@ jobs:
 
       - name: Check API key
         run: |
-          if [ -z "${GEMINI_API_KEY}" ]; then
-            echo "::error::GEMINI_API_KEY 시크릿이 없습니다. Settings → Secrets and variables → Actions 에 등록하세요."
+          if [ -z "${GEMINI_API_KEY}" ] && [ -z "${GROQ_API_KEY}" ]; then
+            echo "::error::GEMINI_API_KEY 또는 GROQ_API_KEY 시크릿이 필요합니다. Settings → Secrets and variables → Actions 에 등록하세요."
             exit 1
           fi
-          echo "GEMINI_API_KEY: length ${#GEMINI_API_KEY}"
+          echo "GEMINI_API_KEY 길이 ${#GEMINI_API_KEY} · GROQ_API_KEY 길이 ${#GROQ_API_KEY}"
 
       - name: Publish articles
         run: |
