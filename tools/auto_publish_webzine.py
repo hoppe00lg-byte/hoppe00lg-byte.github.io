@@ -85,9 +85,9 @@ LANGS = {
         "context": "한국은행·금융위·정부 고시와 국내 가계·중소기업의 실제 부담을 기준으로 쓴다. "
                    "외국 제도는 비교용으로만 쓰고, 결론은 국내 독자가 자기 통장·계약서에서 확인할 수 있는 지점으로 맺는다.",
         "author": "인사이트 브리프 편집실",
-        "min_chars": 1800,
-        "target": "공백 제외 1,900~2,500자",
-        "title_rule": "20~48자",
+        "min_chars": 2000,
+        "target": "공백 제외 2,000~2,600자",
+        "title_rule": "22~46자, 엠대시( — ) 하나 포함",
         "cliche": ["결론적으로", "시사한다", "방증한다", "주목된다", "전망이다", "가능성이 높다"],
         "fc_title": "팩트체크",
         "img_alt": "기사 주제를 보여 주는 에디토리얼 이미지",
@@ -99,9 +99,9 @@ LANGS = {
                    "and the Korean figures are the hard data point that shows what the same move costs an importer, a factory or a household abroad. "
                    "Use US or global comparisons only where the sources support the comparison.",
         "author": "Insight Brief Desk",
-        "min_words": 620,
-        "target": "750~950 words",
-        "title_rule": "45~85 characters, sentence case, no date prefix",
+        "min_words": 700,
+        "target": "800~1,000 words",
+        "title_rule": "55~90 characters, sentence case, must contain one em dash ( — )",
         "cliche": ["In conclusion", "It remains to be seen", "Only time will tell", "This suggests that", "It is worth noting"],
         "fc_title": "Fact check",
         "img_alt": "an editorial illustration for this story",
@@ -117,9 +117,9 @@ LANGS = {
         "context": "以人民币、中国海关与产业链位置重新组织这篇报道: 先写中国读者要用的价格、产能、关税和供应链环节, "
                    "韩国数据作为对照。不要逐句翻译韩语版, 换成中国读者熟悉的说法与案例。",
         "author": "洞察简报编辑部",
-        "min_chars": 1300,
-        "target": "1,500~2,000字",
-        "title_rule": "18~34字, 不用日期开头",
+        "min_chars": 1500,
+        "target": "1,600~2,100字",
+        "title_rule": "20~36字, 必须含一个破折号( — ), 不用日期开头",
         "cliche": ["总而言之", "综上所述", "由此可见", "值得关注的是"],
         "fc_title": "事实核查",
         "img_alt": "与本文主题相关的编辑配图",
@@ -130,9 +130,9 @@ LANGS = {
         "context": "円と日本企業の取引条件を軸に組み直す。韓国の数値は比較材料として置き、"
                    "日本の輸入価格・電気代・家計負担に引き直したときの意味を先に書く。韓国版の逐語訳にしない。",
         "author": "インサイトブリーフ編集部",
-        "min_chars": 1600,
-        "target": "1,800~2,400字",
-        "title_rule": "24~42字、日付を頭に付けない",
+        "min_chars": 1750,
+        "target": "1,900~2,500字",
+        "title_rule": "24~42字、エムダッシュ( — )を1つ入れ、日付を頭に付けない",
         "cliche": ["結論として", "示唆する", "注目される", "可能性が高い", "と言えるだろう"],
         "fc_title": "ファクトチェック",
         "img_alt": "記事のテーマを示す編集画像",
@@ -992,7 +992,8 @@ def extract_json(text: str) -> dict:
 # ---------------------------------------------------------------- 기사 쓰기
 PROMPT = """[작성 언어] ko — 본문·제목·소제목·요약·태그를 모두 한국어로 쓴다.
 당신은 탐사 웹진 '인사이트 브리프'(insightbriefnews.com)의 {label} 담당 기자다.
-오늘 {date} 자 {label} 기사 1편을 한국어로 쓴다.
+오늘 {date} 자 {label} 기사 1편을 쓴다. 문체와 구성은 이 매체의 탐사보도 표준 기사
+'유럽 복지의 청구서 — 프랑스가 남긴 세 개의 숫자'(2026-11-22)과 같은 톤을 지킨다.
 
 [이 기사의 각도]
 {angle}
@@ -1000,6 +1001,29 @@ PROMPT = """[작성 언어] ko — 본문·제목·소제목·요약·태그를 
 [이 기사가 다룰 주제 — 이 하나만 깊게 쓴다]
 {main_item}
 다른 자료는 이 주제의 배경·대조·계산에만 쓰고, 관계없는 사건을 한 기사에 묶지 않는다.
+
+[매체 표준 문체 — 반드시 지킨다]
+1. 제목: '큰 그림 — 구체적 대상과 숫자' 구조로, 엠대시( — )를 반드시 하나 넣는다.
+   앞절은 이 사안을 부르는 명사(청구서·계산서·문턱·격차·빈자리·세 번째 경고 등),
+   뒤절은 기관·국가·집단과 숫자다. 22~46자. 맨 앞 날짜·'충격'·'경악'·물음표·느낌표 금지.
+2. 리드(deck): 서로 다른 숫자 3개를 먼저 나열하고, 마지막 한 문장으로 이 기사가 무엇을
+   맞춰봤는지 못 박는다. 예) '사회보호 지출 23%, 프랑스 31.9%, 공공지출 57.2%.
+   OECD·EU·IMF 공식 수치로 복지 모델의 재정 부담과 성장 정체를 맞춰봤다.'
+3. 첫 문단은 소제목 없이 2~3문장. 핵심 모순을 한 문장으로 세우고 근거의 출처를 밝힌다.
+   '알아보겠습니다·살펴보겠습니다' 같은 도입과 인사말은 쓰지 않는다.
+4. H2 소제목 5개. 번호를 붙이지 않고 질문형('유럽은 GDP의 몇 %를 복지에 쓰나')이나
+   단정형('복지가 나쁜 게 아니라, 재원이 문제다')으로 쓴다. 각 절은 2~4문단.
+5. 모든 문단에 기관명·수치·시점을 함께 쓴다.
+   예) '프랑스 공공지출은 2025년 GDP의 57.2%로 EU 평균보다 7.7%포인트 높다(OECD, 2026년 9월).'
+6. 비교표 1개 이상: '| 항목 | 값 | 기준일 |' 형식의 마크다운 표로 같은 지표를 나라별·
+   연도별로 나란히 놓아 격차를 드러낸다. 표 아래 한 문장으로 그 숫자가 뜻하는 바를 적는다.
+7. 인용 1개: 자료에 실제 문장이 있을 때만 '> "인용"' 다음 줄에 '> — 기관, 발표일'로 적는다.
+   자료에 없는 인용을 만들지 않는다.
+8. 균형 문단 1개: 반대 논거나 정책의 성과를 수치로 인정한 뒤 쟁점을 다시 좁힌다.
+9. 마지막 절은 한국 독자가 통장·계약서·고시에서 확인할 지점으로 맺고,
+   '다만 ~은 전망이며 ~에 따라 달라질 수 있다'로 한계를 밝힌다.
+10. 분량은 공백 제외 2,000~2,600자. 문단은 3~4문장. 불릿 목록(-, *)은 쓰지 않는다.
+11. 같은 내용을 다른 말로 반복하지 않는다. 모든 문장은 새로운 수치·비교·인과를 하나씩 진전시킨다.
 
 [바로가기할 무료 툴 — 본문 마지막 절에서 자연스럽게 1번 링크]
 {tool_name}: {tool_url}
@@ -1013,23 +1037,17 @@ PROMPT = """[작성 언어] ko — 본문·제목·소제목·요약·태그를 
 [최근에 이미 다룬 제목 — 같은 사건을 또 쓰지 말고 다른 각도로]
 {recent}
 
-[작성 규칙]
-- 본문은 한국어 1,900~2,500자(공백 제외 1,500자 이상), H2 소제목 4~6개.
-- 첫 문단에 핵심 숫자 또는 날짜를 넣고, 인사말·"알아보겠습니다" 같은 도입은 쓰지 않는다.
-- 모든 H2 절에 기관명·수치·날짜 중 최소 1개를 넣는다. 근거 자료에 없는 숫자는 만들지 않는다.
+[세부 규칙]
 - '헤드라인만'으로 표시된 자료는 제목만 본 것이므로 그 안의 숫자를 인용하지 않는다(사실관계만 참고).
 - 확인되지 않은 부분은 '확인되지 않음'이라고 본문에 적고 fact_check 에도 남긴다.
-- 본문 첫 문단 바로 다음 줄에 이미지 한 줄: ![구체적인 사진 설명글 1줄](assets/img/articles/{article_id}.jpg)
-- summary: 3문장(각 60~120자), 본문 사실 요약.
-- title: 20~48자, 핵심 수치를 넣되 제목 맨 앞에 날짜(2026-11-27, 2026년 11월 27일)를 붙이지 않는다.
-  '해부·분석' 같은 상투어도 쓰지 않는다.
-- deck: 2~3문장, 숫자 최소 1개.
+- 본문 두 번째 표(또는 3번째 H2 절) 뒤에 이미지 한 줄: ![장면을 설명하는 한국어 캡션 1줄](assets/img/articles/{article_id}.jpg)
+- summary: 3문장(각 80~140자). 각 문장에 숫자와 시점을 넣고, 첫 문장은 규모, 둘째는 격차·원인, 셋째는 귀결로 쓴다.
 - tags: 6~10개(고유명사·지표명·기관명 위주).
 - cover: {{"label": "{label_en} FILE NN", "word": "영문 대문자 키워드 1개"}} (NN은 01~99).
 - id_slug: 기사 주소에 쓸 영문 소문자·하이픈 3~6단어(예: bok-rate-hold-dec-2026).
-- sources: 실제로 근거로 쓴 자료만 [{{"name": "매체·기관", "date": "YYYY-MM-DD 또는 미상", "url": "원문 주소"}}], 2~6개.
-- fact_check: {{"confirmed": ["자료로 확인한 사실 3~5개"], "unconfirmed": ["자료에 없어 단정하지 않은 것 1~3개"]}}
-- seal: 본문 마지막에 "{tool_name}" 링크를 '직접 계산·확인하기' 문장으로 1번만 넣는다.
+- sources: 실제로 근거로 쓴 자료만 8~10개. {{"name": "매체·기관(발표일) — 문서명", "url": "원문 주소", "note": "이 자료에서 가져온 수치 한 줄"}}
+- fact_check: {{"confirmed": ["자료로 확인한 사실 4~6개(수치·시점 포함)"], "unconfirmed": ["자료에 없어 단정하지 않은 것 1~3개"]}}
+- image_brief: 표지 일러스트용 영문 장면 설명 1문장. 이 기사의 상징물(서류·동전·장부·원료 드럼·컨테이너·칩·바이알·집·송전탑 중 해당)과 배경(유럽 광장·부두·플랜트·도시·실험실·무대)을 구체적으로 적는다. 예: "a tall stack of sealed official envelopes beside piles of coins on a stone plaza in front of a baroque European square, overcast sky"
 
 [절대 금지]
 - '결론적으로', '시사한다', '방증한다', '주목된다', '~할 전망이다', '가능성이 높다', '~라고 할 수 있다' 같은 상투적 마무리·전망 문장을 쓰지 않는다.
@@ -1038,8 +1056,8 @@ PROMPT = """[작성 언어] ko — 본문·제목·소제목·요약·태그를 
 
 [출력] 아래 키만 가진 JSON 하나만 출력한다. 설명 텍스트는 넣지 않는다.
 {{"id_slug": "", "title": "", "deck": "", "summary": ["", "", ""], "body": "",
- "tags": [], "cover": {{"label": "", "word": ""}}, "readMinutes": 7,
- "sources": [], "fact_check": {{"confirmed": [], "unconfirmed": []}}}}
+ "tags": [], "cover": {{"label": "", "word": ""}}, "readMinutes": 9,
+ "sources": [], "fact_check": {{"confirmed": [], "unconfirmed": []}}, "image_brief": ""}}
 """
 
 
@@ -1049,6 +1067,8 @@ PROMPT = """[작성 언어] ko — 본문·제목·소제목·요약·태그를 
 PROMPT_LANG = """[작성 언어] {lang} — 제목·부제·소제목·요약·태그를 모두 {lang_name}로 쓴다. 한국어를 남기지 않는다.
 당신은 탐사 웹진 '인사이트 브리프'(insightbriefnews.com)의 {label} 담당 기자다.
 오늘 {date} 자 {label} 기사를 {lang_name}로 쓴다. 독자는 {audience}.
+문체와 구성은 이 매체의 탐사보도 표준 기사(제목 '큰 그림 — 구체적 대상과 숫자', 숫자 3개 리드,
+분석 소제목 5개, 비교표, 균형 문단, 한국 독자용 시사점)와 같은 톤을 지킨다.
 
 [이 기사가 다룰 주제 — 한국어판과 같은 사건 하나만]
 {main_item}
@@ -1069,33 +1089,44 @@ PROMPT_LANG = """[작성 언어] {lang} — 제목·부제·소제목·요약·�
 [근거 자료 — 이 목록 밖의 사실·수치·인용은 쓰지 않는다]
 {sources}
 
+[매체 표준 문체 — 반드시 지킨다]
+1. 제목: '큰 그림 — 구체적 대상과 숫자'. 엠대시( — )를 반드시 하나 넣는다.
+   맨 앞 날짜 금지, 물음표·느낌표 금지. {title_rule}
+2. 리드(deck): 서로 다른 숫자 3개를 먼저 나열하고 마지막 한 문장으로 이 기사가 무엇을 맞춰봤는지 못 박는다.
+3. 첫 문단은 소제목 없이 2~3문장. 핵심 모순을 한 문장으로 세우고 근거 출처를 밝힌다.
+4. H2 소제목 5개. 번호 없이 질문형이나 단정형. 각 절은 2~4문단.
+5. 모든 문단에 기관명·수치·시점을 함께 쓴다.
+6. 비교표 1개 이상: '| 항목 | 값 | 기준일 |' 형식. 같은 지표를 나라별·연도별로 나란히 놓는다.
+7. 인용 1개: 자료에 실제 문장이 있을 때만 '> "quote"' 와 '> — 기관, 발표일'. 없는 인용을 만들지 않는다.
+8. 균형 문단 1개: 반대 논거나 정책의 성과를 수치로 인정한 뒤 쟁점을 다시 좁힌다.
+9. 마지막 절: 그 나라 독자의 통장·계약서·고시에서 확인할 지점으로 맺고, 추정과 전망의 한계를 밝힌다.
+10. 분량 {target}. 문단은 3~4문장. 불릿 목록(-, *) 금지.
+11. 같은 내용을 다른 말로 반복하지 않는다.
+
 [바로가기할 무료 툴 — 본문 마지막 절에서 자연스럽게 1번 링크]
 {tool_name}: {tool_url}
 
-[작성 규칙]
-- 본문은 {lang_name}로 {target}, H2 소제목 4~6개.
-- 첫 문단에 핵심 숫자 또는 날짜를 넣고, 인사말·"알아보겠습니다" 같은 도입은 쓰지 않는다.
-- 모든 H2 절에 기관명·수치·날짜 중 최소 1개를 넣는다. 자료에 없는 숫자를 만들지 않는다.
+[세부 규칙]
 - 한국어판에 있는 수치는 그대로 쓴다(임의로 바꾸지 않는다). 환산할 때는 위 환율만 쓰고 '기준일'을 밝힌다.
 - '헤드라인만'으로 표시된 자료는 제목만 본 것이므로 그 안의 숫자를 인용하지 않는다.
 - 확인되지 않은 부분은 본문에 그 사실을 적고(예: not confirmed / 尚未确认 / 未確認) fact_check 에도 남긴다.
-- 본문 첫 문단 바로 다음 줄에 이미지 한 줄: ![그 나라 말로 쓴 사진 설명 1줄](assets/img/articles/{article_id}.jpg)
-- summary: 3문장. deck: 2~3문장(숫자 최소 1개). tags: 6~10개(그 나라 말).
-- title: {title_rule}. 제목 맨 앞에 날짜를 붙이지 않는다.
+- 본문 3번째 H2 절 뒤에 이미지 한 줄: ![그 나라 말로 쓴 장면 설명 1줄](assets/img/articles/{article_id}.jpg)
+- summary: 3문장(각 숫자 포함). deck: 숫자 3개 + 한 문장. tags: 6~10개(그 나라 말).
 - cover: {{"label": "{label_en} FILE NN", "word": "대문자 핵심어 1개"}} (NN은 01~99).
-- fact_check: {{"confirmed": ["자료로 확인한 사실 3~5개"], "unconfirmed": ["자료에 없어 단정하지 않은 것 1~3개"]}} — {lang_name}로.
+- fact_check: {{"confirmed": ["자료로 확인한 사실 4~6개"], "unconfirmed": ["자료에 없어 단정하지 않은 것 1~3개"]}} — {lang_name}로.
 
 [절대 금지]
-- 상토적 마무리·전망 문장: {cliche}
+- 상투적 마무리·전망 문장: {cliche}
 - 실제 개인 이름, 실제 회사명, 특정 동네·주소, 연락처, 개인의 재무 상황. 필요하면 일반화한다. 투자 권유·매수 추천 금지.
 - 한국어판을 줄줄이 직역한 티가 나는 문장·문단 구조. 문장 순서와 예시는 이 나라 독자 기준으로 다시 짠다.
 - 한국어 글자·한국어 표현을 제목이나 본문에 남기는 것.
 
 [출력] 아래 키만 가진 JSON 하나만 출력한다. 설명 텍스트는 넣지 않는다.
 {{"title": "", "deck": "", "summary": ["", "", ""], "body": "",
- "tags": [], "cover": {{"label": "", "word": ""}}, "readMinutes": 7,
+ "tags": [], "cover": {{"label": "", "word": ""}}, "readMinutes": 9,
  "fact_check": {{"confirmed": [], "unconfirmed": []}}}}
 """
+
 
 HANGUL_RE = re.compile(r"[가-힣]")
 
@@ -1216,6 +1247,23 @@ def make_variant(article: dict, cat_id: str, lang: str, pool: list[dict]) -> dic
             "unconfirmed": [x for x in (fc.get("unconfirmed") or []) if isinstance(x, str)][:4],
         },
     }
+    # 그 나라 말로도 표준 문체(엠대시 제목·숫자 3개 리드·비교표)를 지켰는지 한 번 본다.
+    probs = style_problems({**data, "body": body}, lang)
+    probs = [x for x in probs if "분량" not in x]
+    if probs:
+        log(f"    · {lang} 문체 기준 미달({'; '.join(probs)}) — 한 번 다시 쓴다")
+        try:
+            d5 = extract_json(call_gemini(
+                prompt + "\n\n[재작성] 직전 초안이 문체 기준에서 벗어났다: " + "; ".join(probs)
+                + ". 제목에 엠대시( — )를 넣고, 리드는 숫자 3개 + 한 문장, 비교표 1개 이상, "
+                  "H2 소제목 5개, 불릿 금지로 JSON 전체를 다시 출력한다.")[0])
+            body5 = clean_body(d5.get("body", ""), article["id"], alt=spec["img_alt"])
+            if body5 and not HANGUL_RE.search((d5.get("title") or "") + body5):
+                data, body = d5, body5
+        except QuotaExhausted:
+            raise
+        except Exception:  # noqa: BLE001
+            pass
     if not block["title"] or not block["body"]:
         return None
     return block
@@ -1288,6 +1336,31 @@ def slug_of(text: str) -> str:
     return s[:60].strip("-") or "brief"
 
 
+STYLE_MIN_NO_SPACE = 2000
+
+
+def style_problems(data: dict, lang: str = "ko") -> list[str]:
+    """탐사보도 표준 문체(제목 엠대시·숫자 3개 리드·H2 5개·비교표·불릿 금지)에서 벗어난 점."""
+    problems: list[str] = []
+    title = (data.get("title") or "").strip()
+    deck = (data.get("deck") or "").strip()
+    body = data.get("body") or ""
+    if "—" not in title and "–" not in title:
+        problems.append("제목에 엠대시( — ) 구조가 없다")
+    if len(re.findall(r"\d", deck)) < 3 or len(re.findall(r"\d+(?:[.,]\d+)?\s*(?:%|％|p|포인트|원|달러|유로|엔|위안|배))", deck)) < 2:
+        problems.append("리드에 숫자 3개가 나열되지 않았다")
+    h2 = re.findall(r"^##\s+", body, flags=re.M)
+    if len(h2) < 4:
+        problems.append(f"H2 소제목이 {len(h2)}개뿐이다(5개 필요)")
+    if not re.search(r"^\|.+(?:\|\s*[-:]+\s*\|)", body, flags=re.M):
+        problems.append("비교표(마크다운 표)가 없다")
+    if re.search(r"^\s*[-*]\s+\S", body, flags=re.M):
+        problems.append("불릿 목록이 들어갔다(문단으로 바꿔야 한다)")
+    if lang == "ko" and count_chars_no_space(body) < STYLE_MIN_NO_SPACE:
+        problems.append(f"분량이 {count_chars_no_space(body)}자로 기준(2,000자)에 못 미친다")
+    return problems
+
+
 def make_article(cat_id: str, pool: list[dict], articles: list[dict]) -> dict:
     cfg = CATEGORIES[cat_id]
     today = kst_now().strftime("%Y-%m-%d")
@@ -1310,11 +1383,12 @@ def make_article(cat_id: str, pool: list[dict], articles: list[dict]) -> dict:
 
     # 분량 미달이면 최대 두 번 더 요청(같은 자료, 분량 지시 강화). 가장 긴 초안을 남긴다.
     for attempt in range(2):
-        if count_chars_no_space(data.get("body", "")) >= 1800:
+        if count_chars_no_space(data.get("body", "")) >= STYLE_MIN_NO_SPACE:
             break
         cur = count_chars_no_space(data.get("body", ""))
-        retry = (prompt + f"\n\n[재작성] 앞의 초안은 공백 제외 {cur}자로 분량이 부족했다. "
-                 f"자료에 있는 사실을 더 세분해 H2 절을 6개로 늘리고, 공백 제외 1,950자 이상으로 다시 쓴다.")
+        retry = (prompt + f"\n\n[재작성] 앞의 초안은 공백 제외 {cur}자로 분량이 부족했다. H2 절은 5개로 유지하되 "
+                 f"각 절에 자료의 수치·비교·시점을 더 세분해 넣어 공백 제외 2,300자 이상으로 다시 쓴다. "
+                 f"불릿은 쓰지 말고 문단과 비교표로 채운다.")
         draft2, model2 = call_gemini(retry, max_output_tokens=12000)
         try:
             d2 = extract_json(draft2)
@@ -1325,12 +1399,12 @@ def make_article(cat_id: str, pool: list[dict], articles: list[dict]) -> dict:
 
     # 그래도 짧으면 기존 본문을 살린 채 절을 덧붙이는 확장 요청(전면 재작성보다 잘 먹는다).
     cur = count_chars_no_space(data.get("body", ""))
-    if cur < 1800:
+    if cur < STYLE_MIN_NO_SPACE:
         try:
             expand = (prompt + "\n\n[직전 초안 — 삭제·축약하지 말고 확장한다]\n" + json.dumps(
                 {k: data.get(k) for k in ("title", "deck", "summary", "body")}, ensure_ascii=False)[:14000]
                 + f"\n\n[확장 지시] 현재 본문은 공백 제외 {cur}자다. 기존 문장은 그대로 두고, 자료에 근거한 H2 절 2개"
-                  "(예: 실제 비용·수치 계산, 반대 사례와 한계)를 본문 끝에 덧붙여 1,950자 이상으로 만든다. "
+                  "(예: 실제 비용·수치 계산, 반대 사례와 한계)를 본문 끝에 덧붙여 2,300자 이상으로 만든다. "
                   "같은 말을 반복해 채우면 안 되고, 자료에 없는 숫자도 쓰지 않는다. 같은 키를 가진 JSON 전체를 출력한다.")
             dx, modelx = call_gemini(expand, max_output_tokens=14000)
             d2 = extract_json(dx)
@@ -1372,6 +1446,22 @@ def make_article(cat_id: str, pool: list[dict], articles: list[dict]) -> dict:
                 data, body = d3, body2
         except Exception:  # noqa: BLE001
             pass
+    # 탐사보도 표준 문체(엠대시 제목·숫자 3개 리드·H2 5개·비교표·불릿 금지)에서 벗어나면 한 번 고쳐 쓴다.
+    problems = style_problems({**data, "body": body}, "ko")
+    if problems:
+        log(f"  · 문체 기준 미달({'; '.join(problems)}) — 한 번 다시 쓴다")
+        try:
+            d4 = extract_json(call_gemini(
+                prompt + "\n\n[재작성] 직전 초안이 이 매체의 탐사보도 문체 기준에서 벗어났다: "
+                + "; ".join(problems)
+                + ". 아래를 지켜 JSON 전체를 다시 출력한다: 제목은 '큰 그림 — 구체적 대상과 숫자'(엠대시 1개), "
+                  "리드는 숫자 3개 + 한 문장, H2 소제목 5개(번호 없이), 비교표 1개 이상, 불릿 금지, "
+                  "공백 제외 2,000~2,600자. 자료에 없는 수치는 쓰지 않는다.")[0])
+            body4 = clean_body(d4.get("body", ""), article_id)
+            if body4 and count_chars_no_space(body4) >= count_chars_no_space(body) - 350:
+                data, body = d4, body4
+        except Exception as exc:  # noqa: BLE001
+            log(f"    · 문체 재작성 생략: {exc}")
     # 무료 툴·채널 링크는 본문에 반드시 남긴다(모델이 빠뜨리면 문단으로 덧붙인다).
     tool_name, tool_url = cfg["tool"]
     if tool_url not in body:
@@ -1421,10 +1511,31 @@ def make_article(cat_id: str, pool: list[dict], articles: list[dict]) -> dict:
             "sources": src,
         }
     article["_model"] = model
+    article["_image_brief"] = (data.get("image_brief") or "").strip()
     return article
 
 
-# ---------------------------------------------------------------- 이미지(커버 카드)
+# ---------------------------------------------------------------- 이미지(표지)
+def make_cover_art(article: dict) -> str | None:
+    """표지 일러스트(고전 유화·판화풍)를 그린다. 실패하면 기존 글자 카드로 넘어간다.
+
+    `tools/editorial_art.py` 는 외부 API 없이 Pillow 로만 그리므로 GitHub Actions 무료
+    러너에서도 0원으로 돈다. 그림에 글자가 없으니 언어별 카드를 따로 그릴 필요도 없다
+    (coverCard 표시를 남기지 않는다 → i18n_data 가 외국어판 카드를 만들지 않는다).
+    """
+    out = ROOT / "assets" / "img" / "articles" / f"{article['id']}.jpg"
+    try:
+        import editorial_art
+        got = editorial_art.render(str(out), article)
+        if got:
+            article.pop("coverCard", None)
+            return got
+        log("  ! 일러스트를 그리지 못했습니다 — 글자 카드로 대체")
+    except Exception as exc:  # noqa: BLE001
+        log(f"  ! 일러스트 모듈 오류({exc}) — 글자 카드로 대체")
+    return make_cover_card(article)
+
+
 def make_cover_card(article: dict) -> str | None:
     """1,600×900 편집 커버 카드(한국어). 그렸으면 article["coverCard"]=True.
 
@@ -1507,7 +1618,7 @@ def publish(articles_today: list[dict], commit: bool = True, state: dict | None 
         log("! IB_FAKE_GEMINI 시험 원고는 커밋하지 않습니다(--dry-run 으로만 쓰세요)")
         return False
     for a in reversed(articles_today):
-        for k in ("_model", "_slot", "_fake", "_variants"):
+        for k in ("_model", "_slot", "_fake", "_variants", "_image_brief"):
             a.pop(k, None)
     articles = articles_today + [a for a in articles if a.get("id") not in ids]
     save_json(ARTICLES, articles)
@@ -1665,7 +1776,7 @@ def main() -> int:
         missing = [l for l in langs if l != "ko" and l not in variants]
         if missing:
             log(f"  · {', '.join(missing)}: 원고 없음 — 기존 기계번역으로 매웁니다")
-        make_cover_card(article)
+        make_cover_art(article)
         made.append(article)
         article["_slot"] = key
         # 오늘 같은 섹션에서 다시 쓰지 않도록 쓴 자료를 기록한다.
