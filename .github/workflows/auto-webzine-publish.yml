@@ -7,13 +7,15 @@ name: Auto publish webzine (인사이트 브리프)
 # 매시 07분(UTC)에 깨어나 그때까지 밀린 슬롯을 최대 3편까지 채운다(장애로 밀린 편수도 다음 실행이 이어받는다).
 #
 # 2026-11-29: Gemini API 선불 크레딧 소진(HTTP 402)으로 매시간 실패 메일만 쌓여 자동 크론을 멈췄다.
-#   지금 발행은 Pickle 예약 작업(주간 탐사보도·영문 기사·주간 원자재 시황)이 0원으로 이어간다.
-#   0원 재개 방법: Groq 무료 키(카드 불필요)를 GROQ_API_KEY 시크릿으로 넣고 아래 schedule 두 줄의
-#   주석을 풀면, Gemini가 막혀 있어도 Groq로 기사를 생성해 자동 발행을 이어간다.
+#   0원 재개: Groq 무료 키(카드 불필요)를 GROQ_API_KEY 시크릿으로 넣고 schedule 주석을 풀어 다시 켰다.
+#   Gemini 가 402로 막히면 tools/auto_publish_webzine.py 가 곧바로 Groq(openai/gpt-oss-120b → gpt-oss-20b
+#   → qwen/qwen3.8-27b)로 넘어가 기사를 쓴다. Groq 무료 플랜은 모델별 8,000 TPM · 200,000 TPD 라
+#   스크립트가 분당 토큰 창을 스스로 계산해 호출 간격을 벌리고, Groq 로 도는 동안은 한국어 원고만
+#   쓴다(다른 언어는 기계번역으로 매움). 하루 발행은 토큰 한도(200K) 안에서 자동으로 조절된다.
 
 on:
-  # schedule:
-  #   - cron: '7 * * * *'
+  schedule:
+    - cron: '7 * * * *'
   workflow_dispatch:
     inputs:
       category:
