@@ -1051,9 +1051,7 @@
     }
     var tl = scope.querySelector('[data-sea-toast] b');
     if (tl) tl.textContent = U.toast;
-    if (lv0node) lv0node.textContent = U.lv0;
   }
-  var lv0node = document.querySelector('[data-st="lv"]');
 
   var D = DATA[L] || DATA.ko;
 
