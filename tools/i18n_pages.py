@@ -575,6 +575,10 @@ def localize_cta_channels(src, lang):
     """
     if lang == "ko" or lang not in CH_LOCAL:
         return src
+    # pro.html 처럼 네 나라 메신저를 나란히 안내하는 페이지는 그대로 둡니다.
+    # (카카오톡 항목까지 현지 메신저로 바꾸면 같은 버튼이 두 개가 됩니다.)
+    if "data-ib-messenger-list" in src:
+        return src
     cfg = CH_LOCAL[lang]
     primary_label, primary_key = CH_COPY[lang]["a"]
     primary_url = CHANNELS[primary_key]
