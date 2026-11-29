@@ -92,7 +92,7 @@ CAT_SCENE = {"economy": "square", "trade": "port", "ai": "city", "fire": "city",
              "property": "square", "energy": "grid", "health": "lab", "culture": "stage",
              "investigative": "square"}
 CAT_MOTIF = {"economy": ["coins"], "trade": ["barrel"], "ai": ["chip"], "fire": ["pylon"],
-             "world": ["barrel", "container"], "property": ["house"], "energy": ["pylon"],
+             "world": ["barrel", "container"], "property": ["house", "coins"], "energy": ["pylon"],
              "health": ["vial"], "culture": ["stage"], "investigative": ["coins"]}
 
 
@@ -344,7 +344,7 @@ def sheet_stack(sh: Sheet, x, base_y, w, n=11, height=520, rot=-2.0):
         top_ink = _mix(P["ink_2"], P["ink"], rng.uniform(0, 0.5))
         side_ink = _mix(P["ink"], (0, 0, 0), 0.25)
         # 윗면(봉투) — 살짝 기울어진 사각형
-        sh.poly([(x0, y - dh), (x1 + t, y - dh - t * 0.5), (x1 + t, y - t * 0.5), (x0, y)], top_ink)
+        sh.poly([(x0, y - dh), (x1 + t * 0.6, y - dh - t * 0.3), (x1 + t * 0.6, y - t * 0.3), (x0, y)], top_ink)
         # 앞면(두께)
         sh.poly([(x0, y), (x1 + t, y - t * 0.5), (x1 + t + 6, y + dh * 0.42), (x0 + 6, y + dh * 0.42)], side_ink)
         # 봉투 V자 접힘
@@ -449,15 +449,22 @@ def vial(sh: Sheet, x, base_y, w, h):
 
 
 def house_shape(sh: Sheet, x, base_y, w):
-    sh.rect(x - w * 0.42, base_y - w * 0.66, x + w * 0.42, base_y, _mix(P["ink_2"], P["rust"], 0.12))
-    sh.poly([(x - w * 0.58, base_y - w * 0.64), (x, base_y - w * 1.12), (x + w * 0.58, base_y - w * 0.64)],
-            _mix(P["ink"], P["rust"], 0.18))
-    sh.rect(x - w * 0.12, base_y - w * 0.40, x + w * 0.12, base_y, P["ink"], 240)
-    for i in range(2):
-        wx = x - w * 0.34 + i * w * 0.50
-        sh.rect(wx, base_y - w * 0.54, wx + w * 0.16, base_y - w * 0.38, P["brass"], 90)
-    sh.line([(x - w * 0.42, base_y - w * 0.66), (x + w * 0.42, base_y - w * 0.66)], P["brass_hi"], 1.8, 150)
-    sh.line([(x, base_y - w * 1.10), (x, base_y - w * 0.66)], P["paper_low"], 1.2, 80)
+    """주택 정물 — 낮은 고전 파사드 한 채(지붕·3창·문)."""
+    body = _mix(P["ink"], P["rust"], 0.16)
+    sh.rect(x - w * 0.44, base_y - w * 0.62, x + w * 0.44, base_y, body)
+    sh.poly([(x - w * 0.54, base_y - w * 0.60), (x, base_y - w * 0.98), (x + w * 0.54, base_y - w * 0.60)],
+            _mix(body, P["ink"], 0.35))
+    sh.poly([(x - w * 0.54, base_y - w * 0.60), (x, base_y - w * 0.98), (x + w * 0.10, base_y - w * 0.95)],
+            _mix(body, P["brass"], 0.30), 200)
+    sh.rect(x - w * 0.46, base_y - w * 0.64, x + w * 0.46, base_y - w * 0.62, P["brass"], 150)
+    # 창 3개 + 문
+    for i in range(3):
+        wx = x - w * 0.34 + i * w * 0.26
+        sh.rect(wx, base_y - w * 0.46, wx + w * 0.14, base_y - w * 0.24, _mix(P["brass"], P["ink"], 0.35), 210)
+        sh.line([(wx + w * 0.07, base_y - w * 0.46), (wx + w * 0.07, base_y - w * 0.24)], P["ink"], 1.2, 190)
+    sh.rect(x - w * 0.08, base_y - w * 0.30, x + w * 0.08, base_y, _mix(body, P["ink"], 0.45), 240)
+    sh.line([(x - w * 0.44, base_y - w * 0.62), (x + w * 0.44, base_y - w * 0.62)], P["brass_hi"], 1.4, 130)
+    hatch(sh, (x - w * 0.44, base_y - w * 0.60, x + w * 0.44, base_y), P["ink"], gap=9, a=26, angle=70)
 
 
 def pylon_shape(sh: Sheet, x, base_y, h):

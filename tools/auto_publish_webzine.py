@@ -1347,7 +1347,8 @@ def style_problems(data: dict, lang: str = "ko") -> list[str]:
     body = data.get("body") or ""
     if "—" not in title and "–" not in title:
         problems.append("제목에 엠대시( — ) 구조가 없다")
-    if len(re.findall(r"\d", deck)) < 3 or len(re.findall(r"\d+(?:[.,]\d+)?\s*(?:%|％|p|포인트|원|달러|유로|엔|위안|배))", deck)) < 2:
+    measured = re.findall(r"\d+(?:[.,]\d+)?\s*(?:%|％|퍼센트|포인트|원|달러|유로|엔|위안|배)", deck)
+    if len(re.findall(r"\d", deck)) < 3 or len(measured) < 2:
         problems.append("리드에 숫자 3개가 나열되지 않았다")
     h2 = re.findall(r"^##\s+", body, flags=re.M)
     if len(h2) < 4:
