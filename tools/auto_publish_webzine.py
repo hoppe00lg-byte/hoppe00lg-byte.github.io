@@ -20,6 +20,8 @@ tools/i18n_data.py 가 기계번역 대신 그 원고를 그 언어판에 그대
 환경변수
   GEMINI_API_KEY    (필수) Google AI Studio 키
   GEMINI_MODEL      (선택) 첫 모델. 기본 gemini-3.5-flash → 폴백 체인
+  GROQ_API_KEY      (선택) Groq 무료 플랜 키 — Gemini 크레딧이 막힐 때 0원으로 이어서 생성(2순위)
+  GROQ_MODEL        (선택) Groq 첫 모델. 기본 qwen/qwen3.8-27b → gpt-oss-120b → gpt-oss-20b
   AUTO_PUBLISH_MAX  (선택) 한 번에 발행할 최대 편수(기본 3, 상한 6)
   AUTO_PUBLISH_LANGS(선택) 국가별 원고를 쓸 언어(기본 ko,en,zh,ja)
   IB_SKIP_PUSH=1    (선택) 커밋·푸시를 하지 않는다(--dry-run 과 같음)
@@ -57,6 +59,13 @@ API_ROOT = "https://generativelanguage.googleapis.com/v1beta"
 UA = "Mozilla/5.0 (compatible; insightbrief-autopublish/1.0; +https://insightbriefnews.com)"
 
 MODEL_CHAIN = ["gemini-3.5-flash", "gemini-flash-lite-latest", "gemini-3.1-flash-lite", "gemini-2.5-flash"]
+
+# 무료 대체 엔진 (2026-11-29): Gemini 선불 크레딧이 소진(HTTP 402)된 동안에도 0원으로 발행이
+# 이어지도록 Groq 무료 플랜(카드 불필요)을 2순위로 붙였다. GROQ_API_KEY 가 없으면 예전처럼
+# Gemini 만 쓴다(동작 변화 없음). 키가 있으면 Gemini 가 막힌 실행에서는 곧바로 Groq 으로 넘어간다.
+GROQ_ROOT = "https://api.groq.com/openai/v1"
+GROQ_MODEL_CHAIN = ["qwen/qwen3.8-27b", "openai/gpt-oss-120b", "openai/gpt-oss-20b"]
+_GEMINI_DOWN = [False]  # 이번 실행에서 Gemini 가 크레딧·권한으로 막혔는지(모델 체인 재시도 낭비 방지)
 
 # 국가별 원고 설정 — 같은 주제를 그 나라 독자의 통화·제도·사례로 다시 씁니다.
 # (한국어판이 기준점이 되고, en·zh·ja 는 번역이 아니라 그 시장 기준으로 새로 쓰는 원고입니다.)
@@ -600,6 +609,10 @@ class QuotaExhausted(GeminiError):
     """모든 모델이 429·할당량 초과로 막힌 경우. 다음 회차로 넘기고 이번 회차는 저장만 한다."""
 
 
+class ProviderDown(GeminiError):
+    """키 자체가 막힌 경우(402 선불 크레딧 소진 · 403 권한). 이번 실행에서는 그 엔진을 건너뛴다."""
+
+
 _pace_lock = threading.Lock()
 _last_call = [0.0]
 
@@ -731,8 +744,8 @@ def _fake_response(prompt: str) -> str:
     }, ensure_ascii=False)
 
 
-def call_gemini(prompt: str, max_output_tokens: int = 12000, json_mode: bool = True,
-                temperature: float = 0.85, timeout: int = 240, attempts: int = 2) -> tuple[str, str]:
+def _call_gemini(prompt: str, max_output_tokens: int = 12000, json_mode: bool = True,
+                 temperature: float = 0.85, timeout: int = 240, attempts: int = 2) -> tuple[str, str]:
     if os.environ.get("IB_FAKE_GEMINI") == "1":
         return _fake_response(prompt), "fake"
     api_key = os.environ.get("GEMINI_API_KEY", "").strip()
@@ -791,10 +804,99 @@ def call_gemini(prompt: str, max_output_tokens: int = 12000, json_mode: bool = T
                 errors.append(f"{model} {type(exc).__name__}: {exc}")
                 time.sleep(6)
     joined = " | ".join(errors[-3:])
+    # 키 자체가 막힌 경우(402 크레딧 소진·403 권한)는 모델을 바꿔도 풀리지 않는다.
+    if errors and all(("HTTP 402" in e or "HTTP 403" in e) for e in errors):
+        raise ProviderDown("Gemini 크레딧·권한 차단: " + joined)
     # 모든 모델이 할당량(429/RESOURCE_EXHAUSTED)으로 막히면 조용히 멈추고 다음 회차로 넘긴다.
     if errors and all(("429" in e or "RESOURCE_EXHAUSTED" in e or "quota" in e.lower()) for e in errors):
         raise QuotaExhausted("할당량 소진: " + joined)
     raise GeminiError("모든 모델 실패: " + joined)
+
+
+def _call_groq(prompt: str, max_output_tokens: int = 12000, json_mode: bool = True,
+               temperature: float = 0.85, timeout: int = 240, attempts: int = 2) -> tuple[str, str]:
+    """Groq 무료 플랜(OpenAI 호환 chat/completions)으로 같은 원고를 생성한다."""
+    api_key = os.environ.get("GROQ_API_KEY", "").strip()
+    if not api_key:
+        raise GeminiError("GROQ_API_KEY 가 없습니다.")
+    chain = [os.environ.get("GROQ_MODEL", "").strip()] + GROQ_MODEL_CHAIN
+    chain = [m for i, m in enumerate(chain) if m and m not in chain[:i]]
+    errors = []
+    for model in chain:
+        payload = {
+            "model": model,
+            "messages": [{"role": "user", "content": prompt}],
+            "temperature": temperature,
+            "top_p": 0.95,
+            "max_tokens": min(int(max_output_tokens), 16000),
+        }
+        if json_mode:
+            payload["response_format"] = {"type": "json_object"}
+        body = json.dumps(payload, ensure_ascii=False).encode("utf-8")
+        headers = {"Content-Type": "application/json", "Authorization": f"Bearer {api_key}", "User-Agent": UA}
+        for attempt in range(max(1, attempts)):
+            _pace()
+            try:
+                req = urllib.request.Request(f"{GROQ_ROOT}/chat/completions", data=body, headers=headers)
+                with urllib.request.urlopen(req, timeout=timeout) as r:
+                    data = json.loads(r.read().decode("utf-8"))
+                choice = (data.get("choices") or [{}])[0]
+                text = (choice.get("message") or {}).get("content") or ""
+                if not text.strip():
+                    raise GeminiError(f"빈 응답(finish_reason={choice.get('finish_reason')})")
+                return text, f"groq:{model}"
+            except urllib.error.HTTPError as exc:
+                detail = ""
+                try:
+                    detail = exc.read().decode("utf-8", "replace")[:200]
+                except Exception:  # noqa: BLE001
+                    pass
+                errors.append(f"{model} HTTP {exc.code}: {detail}")
+                if exc.code in (400, 401, 403, 404):
+                    break
+                if exc.code in (429, 500, 503, 504):
+                    if attempt >= max(1, attempts) - 1:
+                        break
+                    time.sleep([8, 20][min(attempt, 1)])
+                    continue
+                break
+            except Exception as exc:  # noqa: BLE001
+                errors.append(f"{model} {type(exc).__name__}: {exc}")
+                time.sleep(5)
+    joined = " | ".join(errors[-3:])
+    if errors and all(("HTTP 429" in e or "HTTP 401" in e or "HTTP 403" in e or "HTTP 402" in e) for e in errors):
+        raise QuotaExhausted("Groq 사용 불가(한도·키): " + joined)
+    raise GeminiError("Groq 모든 모델 실패: " + joined)
+
+
+def call_gemini(prompt: str, max_output_tokens: int = 12000, json_mode: bool = True,
+                temperature: float = 0.85, timeout: int = 240, attempts: int = 2) -> tuple[str, str]:
+    """원고 생성 진입점 — Gemini(있으면·살아 있으면) → Groq 무료 플랜 순서로 시도한다.
+
+    호출부는 예전과 똑같이 call_gemini()만 부르면 되고, 어느 엔진이 답했는지는 두 번째 값으로 돌려준다.
+    두 엔진이 모두 크레딧·키 문제로 막히면 QuotaExhausted(→ 이번 회차만 조용히 종료)로 올린다.
+    """
+    errs: list[str] = []
+    if os.environ.get("GEMINI_API_KEY", "").strip() and not _GEMINI_DOWN[0]:
+        try:
+            return _call_gemini(prompt, max_output_tokens=max_output_tokens, json_mode=json_mode,
+                                temperature=temperature, timeout=timeout, attempts=attempts)
+        except QuotaExhausted:
+            raise
+        except ProviderDown as exc:
+            _GEMINI_DOWN[0] = True
+            errs.append(str(exc))
+        except GeminiError as exc:
+            errs.append(str(exc))
+    if os.environ.get("GROQ_API_KEY", "").strip():
+        try:
+            return _call_groq(prompt, max_output_tokens=max_output_tokens, json_mode=json_mode,
+                              temperature=temperature, timeout=timeout, attempts=attempts)
+        except QuotaExhausted as exc:
+            errs.append(str(exc))
+        except GeminiError as exc:
+            errs.append(str(exc))
+    raise QuotaExhausted("사용 가능한 엔진이 없습니다 — " + " | ".join(e[:300] for e in errs[-3:]))
 
 
 def extract_json(text: str) -> dict:
@@ -1499,8 +1601,9 @@ def main() -> int:
     if not made:
         log("· 생성된 기사가 없습니다.")
         if quota_out:
+            log("· 엔진·할당량이 없어 이번 회차는 건너뜁니다 — 다음 회차가 같은 슬롯을 다시 시도합니다(실패 알림 없음).")
             save_json(STATE, state)  # 쓴 자료·슬롯 기록만 남기고 다음 회차로
-            return 1
+            return 0
         return 1
 
     vmap = {a["id"]: list((a.get("_variants") or {}).keys()) for a in made}
