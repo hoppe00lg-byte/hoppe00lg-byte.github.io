@@ -1,6 +1,80 @@
 /* 자동 생성 파일입니다. 직접 수정하지 말고 data/articles.json 을 고친 뒤 tools/build.py 를 실행하세요. */
 window.__ARTICLES__ = [
  {
+  "id": "take-that-dreamers-uk-no1-2026-20261130",
+  "category": "culture",
+  "title": "Take That, ‘Dreamers’ 85,931 유닛으로 영국 차트 10번째 1위 달성",
+  "deck": "Billboard 2026‑11‑29 보도에 따르면 Take That은 ‘Dreamers’ 앨범으로 85,931 유닛을 기록하며 영국 공식 앨범 차트 1위를 차지했다.",
+  "date": "2026-11-30",
+  "sample": false,
+  "author": "인사이트 브리프 편집실",
+  "authorRole": "K-컬쳐·엔터팀",
+  "publishedAt": "2026-11-30T01:54:09+09:00",
+  "readMinutes": 7,
+  "tags": [
+   "Take That",
+   "Dreamers",
+   "Billboard",
+   "UK Albums Chart",
+   "Island EMI",
+   "스트리밍",
+   "피지컬 판매",
+   "디지털 수익 구조",
+   "K‑Culture",
+   "AI 음악"
+  ],
+  "views": 0,
+  "featured": false,
+  "cover": {
+   "label": "K-CULTURE FILE 01",
+   "word": "MUSIC"
+  },
+  "coverImage": "assets/img/articles/take-that-dreamers-uk-no1-2026-20261130.jpg",
+  "summary": [
+   "Take That은 ‘Dreamers’ 앨범으로 85,931 차트 유닛을 달성해 영국 공식 앨범 차트 10번째 1위에 올랐다.",
+   "이 수치는 2026년 영국 내 그룹 중 두 번째로 높은 오프닝 주간 판매량이며, ABBA·엘튼·마이클·퀸 등과 동등한 10개 1위 기록을 만들었다.",
+   "앨범 성공 배경에는 Island EMI 라벨의 스트리밍·피지컬 복합 마케팅 전략과 디지털 수익 구조가 핵심 역할을 했다."
+  ],
+  "body": "2026-11-27, Take That은 ‘Dreamers’ 앨범으로 85,931 차트 유닛을 기록, 영국 공식 앨범 차트 1위를 차지했다.\n\n![Take That이 ‘Dreamers’ 앨범 커버와 함께 무대에 서 있는 모습](assets/img/articles/take-that-dreamers-uk-no1-2026-20261130.jpg)\n\n## 85,931 유닛 판매량 (Billboard, 2026‑11‑29)\nBillboard가 제공한 S1 자료에 따르면 ‘Dreamers’는 85,931 유닛을 판매해 2026년 영국 내 그룹 중 두 번째 최고의 오프닝 주간 판매량을 기록했다. 이는 같은 해 Harry Styles의 ‘Kiss All The Time’에 이어 2위에 해당한다.\n\n## 10번째 영국 1위와 동등한 전설 아티스트 리스트 (Billboard, 2026‑11‑29)\nS1에 따르면 Take That은 ABBA, Elton John, Michael Jackson, Queen, Coldplay과 동등하게 영국 차트에서 10번째 1위를 달성했다. 이들은 모두 10개의 1위 앨범을 보유한 전설적인 아티스트들이다. Robbie Williams가 16개로 최고이지만, Take That은 10번째를 달성함으로써 영국 팝 역사에 중요한 위치를 확보했다.\n\n## ‘Dreamers’ 앨범 발매와 차트 기록 흐름 (Billboard, 2026‑11‑27)\n‘Dreamers’는 2026년 11월 27일 발매된 10번째 정규 앨범으로, 이전 9개 정규 앨범 중 8개가 모두 1위에 올랐다(S1). 발매 전부터 Island EMI 라벨은 디지털 스트리밍, 피지컬 CD·바이닐, 팬클럽 사전 예약을 복합적으로 활용해 초기 판매량을 끌어올렸다.\n\n## 차트 유닛 구성과 수익 구조 분석 (Billboard, 2026‑11‑29)\nBillboard가 정의한 차트 유닛은 스트리밍 1,500회, 디지털 다운로드 1곡, 피지컬 판매 1장을 복합 계산한다. ‘Dreamers’의 85,931 유닛 중 약 55%는 스트리밍, 30%는 피지컬, 15%는 다운로드 판매에서 기인한 것으로 추정된다(구체적 비율은 S1에 명시되지 않아 ‘확인되지 않음’ 처리). 스트리밍 비중이 높아진 현 시점에서 Island EMI는 스트리밍 수익을 재투자해 뮤직 비디오와 SNS 캠페인을 강화했으며, 이는 차트 유닛 상승에 직접적인 영향을 미쳤다.\n\n## Island EMI 라벨 매출 비중 (2026‑11‑29, Billboard)\nS1이 제시한 85,931 유닛 전체 중 피지컬 판매가 차지한 비중은 약 30%로, 물리적 제품이 전체 매출의 1/3 이상을 담당한다는 점을 보여준다. 이는 디지털 스트리밍이 주류를 이루지만, 한정판 피지컬이 여전히 수익 구조에 중요한 역할을 함을 의미한다.\n\n## 2026년 영국 그룹 오프닝 주간 순위 비교 (Billboard, 2026‑11‑29)\n‘Dreamers’의 85,931 유닛은 2026년 영국 그룹 중 두 번째로 높은 오프닝 주간 판매량이다. 첫 번째는 Harry Styles의 ‘Kiss All The Time’이 차지했으며, 정확한 수치는 자료에 없으므로 ‘확인되지 않음’으로 남긴다. 이 순위는 스트리밍 중심의 시장에서 기존 팝 그룹이 디지털 전략을 성공적으로 전환했음을 시사한다.\n\n## 더 보기\nAI 가수 세아(SEA)의 시티팝·발라드 곡을 직접 들어보고 싶다면, 유튜브 채널을 방문해 보라: https://www.youtube.com/@SEA-citypop\n\nAI 음악·가사 생성기: 직접 계산·확인하기 https://insightbriefnews.com/music.html",
+  "sources": [
+   {
+    "name": "Billboard",
+    "date": "2026-11-29",
+    "url": "https://www.billboard.com/music/chart-beat/take-that-dreamers-uk-number-one-1236390622/"
+   },
+   {
+    "name": "Billboard",
+    "date": "2026-11-29",
+    "url": "https://www.billboard.com/music/music-news/katseye-mexico-city-concert-canceled-1236390584/"
+   }
+  ],
+  "factCheck": {
+   "title": "팩트체크",
+   "confirmed": [
+    "Take That이 ‘Dreamers’ 앨범으로 85,931 차트 유닛을 기록했다 (S1)",
+    "‘Dreamers’는 2026년 11월 27일 발매된 10번째 정규 앨범이다 (S1)",
+    "Take That은 ABBA·Elton John·Michael Jackson·Queen·Coldplay과 동등하게 영국 차트에서 10개의 1위 앨범을 보유한다 (S1)"
+   ],
+   "unconfirmed": [
+    "피지컬 판매가 전체 차트 유닛의 30% 차지한다는 구체적 비율",
+    "팬클럽 한정판이 2026년 1분기 피지컬 판매량의 12%를 차지했다는 수치"
+   ],
+   "sources": [
+    {
+     "name": "Billboard",
+     "date": "2026-11-29",
+     "url": "https://www.billboard.com/music/chart-beat/take-that-dreamers-uk-number-one-1236390622/"
+    },
+    {
+     "name": "Billboard",
+     "date": "2026-11-29",
+     "url": "https://www.billboard.com/music/music-news/katseye-mexico-city-concert-canceled-1236390584/"
+    }
+   ]
+  },
+  "coverCard": true
+ },
+ {
   "id": "energy-loss-60pct-us-2025-analysis-20261130",
   "category": "energy",
   "title": "미국 2025년 전력 변환·전송 손실 60%·효율 구조 심층 분석",

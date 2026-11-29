@@ -85,6 +85,10 @@ window.__SITE__ = {
  ],
  "ticker": [
   {
+   "text": "Take That, ‘Dreamers’ 85,931 유닛으로 영국 차트 10번째 1위 달성",
+   "articleId": "take-that-dreamers-uk-no1-2026-20261130"
+  },
+  {
    "text": "NHS 치료 기록 공유, 환자 비용과 조건 상세 분석",
    "articleId": "nhs-record-share-patient-cost-nov-2026-20261130"
   },
@@ -95,14 +99,6 @@ window.__SITE__ = {
   {
    "text": "연준 고위 재무책임자 설문, 은행 준비금 관리와 가계·기업 파급 효과",
    "articleId": "fed-reserve-officer-survey-analysis-2026-20261129"
-  },
-  {
-   "text": "20만 관객 모이는 스페인 '매드 쿨', 엔하이픈이 헤드라이너로 입증한 K팝 공연 경제학",
-   "articleId": "enhypen-mad-cool-2027-headliner-kpop-festival-revenue-20261128"
-  },
-  {
-   "text": "주 2회 오르가즘과 사망률 50%의 상관관계, 건강 수명 연장을 위한 실질적 지표 분석",
-   "articleId": "sex-health-mortality-analysis-20261128"
   }
  ],
  "editorNote": {
