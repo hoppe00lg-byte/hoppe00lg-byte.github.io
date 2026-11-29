@@ -932,6 +932,129 @@
     }
   };
 
+
+  /* =======================================================
+     STATIC LABELS — set from here so the localized pages keep
+     their own language even when the site build rewrites them
+     from the Korean master.
+     ======================================================= */
+  var UI = {
+    ko: {
+      name: '세아', status: '지금 접속 중', avaAlt: '세아 프로필', aff: '호감도',
+      sub: '대화로 세아를 알아가세요. 버튼을 골라도 되고, 한 마디 그냥 써도 됩니다. 이야기가 쌓이면 포토카드가 열립니다.',
+      sideHead: '세아 · SEA',
+      facts: [['낮', '계약직, 사무실'], ['밤', '인디 싱어송라이터'], ['표식', '은색 별 머리핀'], ['목표', '서른 전에 스무 곡']],
+      meterHead: '호감도', lv0: '낯가림',
+      note: '세아의 말은 미리 쓴 대본과 키워드로 움직이는 연출입니다. 대화·호감도·포토카드는 이 브라우저에만 저장되고 서버로 보내지 않습니다.',
+      reset: '대화 지우기', resetAsk: '저장된 대화·호감도·포토카드를 이 브라우저에서 지울까요?',
+      ph: '세아에게 한 마디…', send: '보내기',
+      dsub: '대화를 나누고 곡을 들으면 잠금이 하나씩 풀립니다. 카드를 누르면 크게 보고 저장할 수 있어요.',
+      barB: '세아의 포토 서랍', bars: '8장 · 대화로 해금',
+      save: '저장', close: '닫기', prev: '이전 카드', next: '다음 카드', lbAria: '포토카드 크게 보기', toast: '새 포토카드'
+    },
+    en: {
+      name: 'SEA', status: 'online now', avaAlt: 'SEA profile', aff: 'Affinity',
+      sub: 'Get to know SEA by talking. Pick a line or just type — the more you talk, the more photocards open.',
+      sideHead: 'SEA',
+      facts: [['Day', 'Office contract work'], ['Night', 'Indie singer-songwriter'], ['Mark', 'Silver star pin'], ['Goal', 'Twenty songs before 30']],
+      meterHead: 'Affinity', lv0: 'Shy',
+      note: "SEA's replies come from a written script and keyword rules — a performance, not a live AI. Your chat, affinity and cards stay in this browser; nothing is sent to a server.",
+      reset: 'Clear chat', resetAsk: 'Delete the saved chat, affinity and photocards from this browser?',
+      ph: 'Say something to SEA…', send: 'Send',
+      dsub: 'Talking and listening unlock them one by one. Tap a card to view it full size and save it.',
+      barB: "SEA's photo drawer", bars: '8 cards · unlocked by talking',
+      save: 'Save', close: 'Close', prev: 'Previous card', next: 'Next card', lbAria: 'Photocard viewer', toast: 'New photocard'
+    },
+    ja: {
+      name: 'セア', status: 'いまオンライン', avaAlt: 'セアのプロフィール', aff: '好感度',
+      sub: '会話でセアを知っていこう。ボタンを選んでも、ひとこと打ってもいい。話すほどフォトカードが開きます。',
+      sideHead: 'セア · SEA',
+      facts: [['昼', '契約社員・オフィス'], ['夜', 'インディーシンガー'], ['目印', '銀の星ピン'], ['目標', '三十までに二十曲']],
+      meterHead: '好感度', lv0: '人見知り',
+      note: 'セアの言葉は、あらかじめ書いた台本とキーワードで動く演出です。会話・好感度・フォトカードはこのブラウザにだけ保存され、サーバーには送られません。',
+      reset: '会話を消す', resetAsk: '保存された会話・好感度・フォトカードをこのブラウザから消しますか？',
+      ph: 'セアにひとこと…', send: '送信',
+      dsub: '話したり曲を聴いたりすると、ひとつずつロックが外れます。カードを押すと大きく見て保存できます。',
+      barB: 'セアのフォト引き出し', bars: '8枚 · 会話で解放',
+      save: '保存', close: '閉じる', prev: '前のカード', next: '次のカード', lbAria: 'フォトカードを大きく見る', toast: '新しいフォトカード'
+    },
+    zh: {
+      name: 'SEA', status: '在线中', avaAlt: 'SEA 头像', aff: '好感度',
+      sub: '通过聊天认识 SEA。点选一句，或直接打字——聊得越多，写真卡开得越多。',
+      sideHead: 'SEA',
+      facts: [['白天', '合同工·办公室'], ['晚上', '独立唱作人'], ['记号', '银色星星发夹'], ['目标', '三十岁前二十首歌']],
+      meterHead: '好感度', lv0: '有点拘谨',
+      note: 'SEA 的回应来自预先写好的台本和关键词规则，是一种演出。对话、好感度与写真卡只保存在本浏览器，不会发送到服务器。',
+      reset: '清除对话', resetAsk: '要从本浏览器删除已保存的对话、好感度和写真卡吗？',
+      ph: '想对 SEA 说…', send: '发送',
+      dsub: '聊天和听歌会一张张解锁。点卡片可以放大查看并保存。',
+      barB: 'SEA 的写真抽屉', bars: '8 张 · 聊天解锁',
+      save: '保存', close: '关闭', prev: '上一张', next: '下一张', lbAria: '写真卡放大查看', toast: '新的写真卡'
+    }
+  };
+  var U = UI[L] || UI.ko;
+
+  function qt(sel, txt) {
+    var n = document.querySelector(sel);
+    if (n && txt != null) n.textContent = txt;
+    return n;
+  }
+
+  /* Rewrite every static label in the section for the page's language. */
+  function localize() {
+    var scope = document;
+    var sub = scope.querySelector('#talk .sec__head p');
+    if (sub) sub.textContent = U.sub;
+    var ava = scope.querySelector('.phone__ava');
+    if (ava) ava.alt = U.avaAlt;
+    var who = scope.querySelector('.phone__who b');
+    if (who) who.textContent = U.name;
+    var st = scope.querySelector('.phone__who span');
+    if (st) st.innerHTML = '<i></i>' + U.status;
+    var affl = scope.querySelector('.phone__aff em');
+    if (affl) affl.textContent = U.aff;
+    var sh = scope.querySelector('.talk__side .sidebox h3');
+    if (sh) sh.textContent = U.sideHead;
+    var dl = scope.querySelector('.talk__side .sidebox dl');
+    if (dl && U.facts) {
+      dl.innerHTML = '';
+      U.facts.forEach(function (r) {
+        var d = document.createElement('div');
+        var dt = document.createElement('dt'); dt.textContent = r[0];
+        var dd = document.createElement('dd'); dd.textContent = r[1];
+        d.appendChild(dt); d.appendChild(dd); dl.appendChild(d);
+      });
+    }
+    var mh = scope.querySelectorAll('.talk__side .sidebox h3');
+    if (mh.length > 1) mh[1].textContent = U.meterHead;
+    var note = scope.querySelector('.talk__note');
+    if (note) note.textContent = U.note;
+    var rs = scope.querySelector('[data-st="reset"]');
+    if (rs) { rs.textContent = U.reset; rs.setAttribute('data-ask', U.resetAsk); }
+    var inp = scope.querySelector('[data-st="input"]');
+    if (inp) { inp.placeholder = U.ph; inp.setAttribute('aria-label', U.ph); }
+    var send = scope.querySelector('.form button');
+    if (send) send.textContent = U.send;
+    var dsub = scope.querySelector('#drawer .sec__head p');
+    if (dsub) dsub.textContent = U.dsub;
+    var barb = scope.querySelector('.dr__bar b');
+    if (barb) barb.textContent = U.barB;
+    var bars = scope.querySelector('.dr__bar > span');
+    if (bars) bars.textContent = U.bars;
+    var lb = scope.querySelector('[data-sea-lb]');
+    if (lb) {
+      lb.setAttribute('aria-label', U.lbAria);
+      var x = lb.querySelector('.lb__x'); if (x) x.setAttribute('aria-label', U.close);
+      var pv = lb.querySelector('.lb__nav--prev'); if (pv) pv.setAttribute('aria-label', U.prev);
+      var nx = lb.querySelector('.lb__nav--next'); if (nx) nx.setAttribute('aria-label', U.next);
+      var dlb = lb.querySelector('.lb__dl'); if (dlb) dlb.textContent = U.save;
+    }
+    var tl = scope.querySelector('[data-sea-toast] b');
+    if (tl) tl.textContent = U.toast;
+    if (lv0node) lv0node.textContent = U.lv0;
+  }
+  var lv0node = document.querySelector('[data-st="lv"]');
+
   var D = DATA[L] || DATA.ko;
 
   /* =======================================================
@@ -1247,6 +1370,7 @@
   /* ---------- boot ---------- */
   function boot() {
     if (!root) return;
+    localize();
     log = root.querySelector('[data-st="log"]');
     chips = root.querySelector('[data-st="chips"]');
     input = root.querySelector('[data-st="input"]');
@@ -1331,6 +1455,7 @@
 
   function bootDrawer() {
     if (!drawer) return;
+    localize();
     grid = drawer.querySelector('[data-st="cards"]');
     prog = drawer.querySelector('[data-st="prog"]');
     progTxt = drawer.querySelector('[data-st="count"]');
