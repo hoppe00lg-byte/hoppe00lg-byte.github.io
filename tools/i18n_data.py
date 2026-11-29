@@ -172,11 +172,31 @@ def localize_urls(obj):
 
 
 def fix_body(body):
-    """본문 안 상대 이미지 경로를 사이트 루트(/assets/…) 기준으로 바꿉니다."""
+    """본문 안 상대 이미지 경로를 사이트 루트(/assets/…) 기준으로 바꾸고,
+    사진 설명글 끝의 '이미지 · AI 일러스트레이션' 꼬리표를 지웁니다(2026-11-30 사용자 지시)."""
     body = re.sub(r"(?<!!)\]\((?!https?:|/|#)((?:\.\./)*)assets/([^)]+)\)", r"](/assets/\2)", body)
     body = re.sub(r"!\[([^\]]*)\]\((?!https?:|/|#)((?:\.\./)*)assets/([^)]+)\)", r"![\1](/assets/\3)", body)
     body = body.replace("/assets/assets/", "/assets/")
-    return body
+    return _strip_img_label(body)
+
+
+IMG_TAIL_LABEL_RE = re.compile(
+    r"\s*(?:[—–-]\s*)?(?:이미지|사진|그림|image|photo|picture|画像|图片|图)?\s*[·ㆍ・]?\s*AI\s*"
+    r"(?:일러스트레이션|일러스트|illustration|illustrations|イラスト|插画|插图)\s*$", re.I)
+
+
+def _strip_img_label(text):
+    """![]() 안 설명글 끝에 붙은 AI 일러스트레이션 꼬리표만 지웁니다."""
+    if not text or not isinstance(text, str):
+        return text
+
+    def rep(m):
+        alt = m.group(1)
+        for _ in range(2):
+            alt = IMG_TAIL_LABEL_RE.sub("", alt)
+        return f"![{alt.strip()}]({m.group(2)})"
+
+    return re.sub(r"!\[([^\]]*)\]\(([^)\s]+)\)", rep, text)
 
 
 # ---------------------------------------------------------------- 언어별 커버 카드

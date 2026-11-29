@@ -2014,9 +2014,19 @@
     return s;
   }
 
+  /* 사진 설명글 끝에 붙어 있던 '이미지 · AI 일러스트레이션' 같은 꼬리표는 화면에도 alt에도 남기지 않습니다
+     (2026-11-30 사용자 지시 — 표지·본문 사진 아래 작은 문구 삭제). 언어판마다 표기가 달라 한 벌로 지웁니다. */
+  var IMG_TAIL_LABEL_RE = /\s*(?:[—–-]\s*)?(?:이미지|사진|그림|image|photo|picture|画像|图片|图)?\s*[·ㆍ・]?\s*AI\s*(?:일러스트레이션|일러스트|illustration|illustrations|イラスト|插画|插图)\s*$/i;
+
+  function stripImgLabel(text) {
+    var t = String(text == null ? '' : text);
+    for (var i = 0; i < 2; i++) t = t.replace(IMG_TAIL_LABEL_RE, '');
+    return t.trim();
+  }
+
   function figureHTML(alt, src) {
     var s = safeImgSrc(src);
-    var cap = String(alt == null ? '' : alt).trim();
+    var cap = stripImgLabel(alt);
     if (!s) return cap ? esc(cap) : '';
     return '<figure class="article-inline-img">' +
       '<img src="' + attr(s) + '" alt="' + attr(cap) + '" width="1600" height="900" loading="lazy" decoding="async">' +
@@ -2989,7 +2999,7 @@
         '</div>' +
       '</div></div></header>' +
       '<figure class="article-cover">' + coverHTML(a) +
-        '<figcaption class="caption"><span>' + esc((a.cover && a.cover.label) || c.en) + ' — ' + esc(c.label) + ' 리포트</span><span>' + (safeImgSrc(a.coverImage) ? '이미지 · AI 일러스트레이션' : '일러스트레이션 · ' + esc(state.site.brand.name)) + '</span></figcaption>' +
+        '<figcaption class="caption"><span>' + esc((a.cover && a.cover.label) || c.en) + ' — ' + esc(c.label) + ' 리포트</span></figcaption>' +
       '</figure>' +
       '<div class="article-layout">' +
         '<div class="article-main">' +
