@@ -3216,7 +3216,8 @@
         done: '접수되었습니다. 확인 후 회신드리겠습니다.',
         failed: '전송에 실패했습니다. ',
         failedMail: ' 로 직접 보내 주세요.',
-        mailto: '메일 앱이 열립니다. 내용을 확인하고 전송해 주세요. (받는 사람: ', mailtoEnd: ')'
+        mailto: '메일 앱이 열립니다. 내용을 확인하고 전송해 주세요. (받는 사람: ', mailtoEnd: ')',
+        title: '제보 · 광고·협찬 문의 — '
       },
       en: {
         labels: { tip: 'Reader report', ad: 'Advertising/sponsorship', fix: 'Correction request', general: 'General inquiry' },
@@ -3226,7 +3227,8 @@
         done: 'Received. We will review it and reply.',
         failed: 'Sending failed. Please email us directly at ',
         failedMail: '.',
-        mailto: 'Your mail app will open. Please check the message and send it. (To: ', mailtoEnd: ')'
+        mailto: 'Your mail app will open. Please check the message and send it. (To: ', mailtoEnd: ')',
+        title: 'Reporting, advertising and sponsorship — '
       },
       ja: {
         labels: { tip: '情報提供', ad: '広告・協賛の問い合わせ', fix: '訂正・反論の申し立て', general: '一般の問い合わせ' },
@@ -3236,7 +3238,8 @@
         done: '受け付けました。確認のうえ返信いたします。',
         failed: '送信できませんでした。',
         failedMail: ' まで直接メールでお送りください。',
-        mailto: 'メールアプリが開きます。内容を確認して送信してください。（宛先: ', mailtoEnd: '）'
+        mailto: 'メールアプリが開きます。内容を確認して送信してください。（宛先: ', mailtoEnd: '）',
+        title: '情報提供・広告・協賛のお問い合わせ — '
       },
       zh: {
         labels: { tip: '读者线索', ad: '广告·赞助咨询', fix: '更正·反驳请求', general: '一般咨询' },
@@ -3246,7 +3249,8 @@
         done: '已收到，我们会确认后回复您。',
         failed: '发送失败，请直接发邮件至 ',
         failedMail: '。',
-        mailto: '将打开邮件应用，请确认内容后发送。（收件人: ', mailtoEnd: '）'
+        mailto: '将打开邮件应用，请确认内容后发送。（收件人: ', mailtoEnd: '）',
+        title: '线索·广告·赞助咨询 — '
       }
     }[IBLANG || 'ko'] || null;
     if (!CT) CT = {
@@ -3255,7 +3259,8 @@
       needConsent: '연락처를 남기셨다면 개인정보 수집·이용에 동의해 주세요.',
       sending: '전송 중입니다…', done: '접수되었습니다. 확인 후 회신드리겠습니다.',
       failed: '전송에 실패했습니다. ', failedMail: ' 로 직접 보내 주세요.',
-      mailto: '메일 앱이 열립니다. (받는 사람: ', mailtoEnd: ')'
+      mailto: '메일 앱이 열립니다. (받는 사람: ', mailtoEnd: ')',
+      title: '제보 · 광고·협찬 문의 — '
     };
 
     var emails = { tip: b.tipEmail, ad: b.adEmail, fix: b.tipEmail, general: b.email };
@@ -3356,7 +3361,7 @@
 
     var target = $('#email-target');
     if (target) target.textContent = b.tipEmail;
-    document.title = '제보 · 광고·협찬 문의 — ' + b.name;
+    document.title = (CT.title || '제보 · 광고·협찬 문의 — ') + b.name;
   }
 
   /* ---------------- about ---------------- */
