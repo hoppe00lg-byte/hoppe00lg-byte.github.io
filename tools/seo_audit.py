@@ -45,6 +45,7 @@ HREFLANG_RE = re.compile(r'<link rel="alternate" hreflang="([^"]+)" href="([^"]*
 HTMLLANG_RE = re.compile(r"<html\b[^>]*\blang=\"([^\"]*)\"")
 TITLE_RE = re.compile(r"<title>(.*?)</title>", re.S)
 DESC_RE = re.compile(r'<meta name="description" content="([^"]*)"')
+NOINDEX_RE = re.compile(r'<meta\s+name="robots"\s+content="[^"]*noindex', re.I)
 
 
 def load(name):
@@ -131,6 +132,7 @@ def audit(quiet=False):
     problems = []
     pages = html_files()
     counts = collections.Counter()
+    noindex: set[str] = set()  # 검색에 싣지 않는 안내·리다이렉트 껍데기 페이지
 
     for rel in pages:
         try:
@@ -142,6 +144,12 @@ def audit(quiet=False):
         folder = folder_of(rel)
         want_lang = FOLDER_LANG[folder]
         counts["pages"] += 1
+        if NOINDEX_RE.search(src):
+            # build.py 가 만드는 noindex 껍데기(외국어 전용 기사의 한국어 안내 페이지,
+            # /cn/·/jp/ 리다이렉트)는 색인 대상이 아니라 canonical·hreflang·구조화 데이터
+            # 규칙을 적용하지 않는다. (색인되는 실제 기사 페이지는 그대로 전수 점검한다.)
+            noindex.add(rel)
+            continue
 
         # 1) html lang
         m = HTMLLANG_RE.search(src)
@@ -232,7 +240,9 @@ def audit(quiet=False):
         expect = {a["id"] for a in articles.values() if lang in article_locales(a)}
         folder = "" if lang == "ko" else lang
         d = os.path.join(ROOT, folder, "a")
-        have = {n[:-5] for n in os.listdir(d) if n.endswith(".html")} if os.path.isdir(d) else set()
+        have = {n[:-5] for n in os.listdir(d)
+                if n.endswith(".html") and (f"{folder + '/' if folder else ''}a/{n}") not in noindex} \
+            if os.path.isdir(d) else set()
         if have - expect:
             problems.append(f"{folder or '.'}/a/: 발행 범위 밖 기사 페이지 {sorted(have - expect)[:5]}")
         if expect - have:
