@@ -85,6 +85,10 @@ window.__SITE__ = {
  ],
  "ticker": [
   {
+   "text": "청구서 — 중국 20% 관세와 45% 총세율, 2026년 11월",
+   "articleId": "tariff-cost-calculation-nov-2026-20261130"
+  },
+  {
    "text": "계산서 — 연준 고위 재무책임자 설문과 75% 은행의 준비금 비중 78%",
    "articleId": "reserve-balance-survey-2026-nov-30-20261130"
   },
@@ -95,10 +99,6 @@ window.__SITE__ = {
   {
    "text": "NHS 치료 기록 공유, 환자 비용과 조건 상세 분석",
    "articleId": "nhs-record-share-patient-cost-nov-2026-20261130"
-  },
-  {
-   "text": "미국 2025년 전력 변환·전송 손실 60%·효율 구조 심층 분석",
-   "articleId": "energy-loss-60pct-us-2025-analysis-20261130"
   }
  ],
  "editorNote": {
