@@ -1418,6 +1418,7 @@
 
     /* idle nudge — at most twice between the reader's own messages */
     var idleCount = 0;
+    var idleIdx = 0;
     function resetIdle() {
       clearTimeout(idleTimer);
       idleTimer = setTimeout(function () {
@@ -1425,7 +1426,7 @@
         if (log && log.querySelector('.typing')) return;
         if (idleCount >= 2) return;
         idleCount++;
-        seaSay([D.idle[(S.said + idleCount) % D.idle.length]]);
+        seaSay([D.idle[(S.said + idleIdx++) % D.idle.length]]);
       }, 90000);
     }
     root.addEventListener('pointerdown', function () { idleCount = 0; resetIdle(); });
