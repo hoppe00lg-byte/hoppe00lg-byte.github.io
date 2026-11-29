@@ -110,9 +110,7 @@
     return ep || MAIL_FALLBACK;
   }
 
-  function notify(subject, rows, replyTo) {
-    var ep = mailEndpoint();
-    if (!ep) return Promise.resolve(false);
+  function notifyOnce(ep, subject, rows, replyTo) {
     var fd = new FormData();
     (rows || []).forEach(function (r) {
       if (r && r[1] != null && r[1] !== '') fd.append(r[0], r[1]);
@@ -137,6 +135,18 @@
         return !bad;
       });
     }).catch(function () { return false; });
+  }
+
+  /* 한 번 실패하면 2초 뒤 한 번 더 시도한다(알림 누락을 줄이기 위한 것, 중복은 무해). */
+  function notify(subject, rows, replyTo) {
+    var ep = mailEndpoint();
+    if (!ep) return Promise.resolve(false);
+    return notifyOnce(ep, subject, rows, replyTo).then(function (ok) {
+      if (ok) return true;
+      return new Promise(function (resolve) {
+        setTimeout(function () { resolve(notifyOnce(ep, subject, rows, replyTo)); }, 2000);
+      });
+    });
   }
 
   function subscribe(email) {
