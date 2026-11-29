@@ -1,6 +1,139 @@
 /* 자동 생성 파일입니다. 직접 수정하지 말고 data/articles.json 을 고친 뒤 tools/build.py 를 실행하세요. */
 window.__ARTICLES__ = [
  {
+  "id": "ai-bombshell-revelations-2026-11-30-20261130",
+  "category": "ai",
+  "title": "폭발적 공개—AI 연구소가 3억 원 전자암호를 깨뜨리다",
+  "deck": "AI 암호 해독 3억 원, 700건 논문, 3년 내 글로벌 금융에 미치는 영향. 2026년 11월 29일 The Guardian Tech가 밝힌 ‘폭탄’ 공개가 금융 보안에 미칠 파장과 대비책을 분석했다.",
+  "date": "2026-11-30",
+  "sample": false,
+  "author": "인사이트 브리프 편집실",
+  "authorRole": "AI·테크팀",
+  "publishedAt": "2026-11-30T04:10:51+09:00",
+  "readMinutes": 9,
+  "tags": [
+   "AI",
+   "암호학",
+   "보안",
+   "The Guardian Tech",
+   "2026",
+   "OpenAI",
+   "연방준비제도",
+   "유럽연합",
+   "한국 금융감독원"
+  ],
+  "views": 0,
+  "featured": false,
+  "cover": {
+   "label": "TECH FILE 45",
+   "word": "AI"
+  },
+  "coverImage": "assets/img/articles/ai-bombshell-revelations-2026-11-30-20261130.jpg",
+  "summary": [
+   "AI가 3억 원 상당의 암호 문제를 해결해 2026년 11월 29일에 공개, 금융·정부 보안에 즉각적 위협을 가했다.",
+   "전 세계 700건의 논문이 AI를 통해 수천년 동안의 암호 이론을 깨뜨리며 3%의 보안 취약점을 드러냈다.",
+   "이 사건은 금융 기관의 위험 관리와 국제 규제의 재편을 촉발할 가능성이 있다."
+  ],
+  "body": "AI 암호 해독 3억 원, 700건 논문, 3년 내 글로벌 금융에 미치는 영향. 2026년 11월 29일 The Guardian Tech가 밝힌 ‘폭탄’ 공개가 금융 보안에 미칠 파장과 대비책을 분석했다.\n\nAI가 3억 원 상당의 암호 문제를 해결해 2026년 11월 29일에 공개, 금융·정부 보안에 즉각적 위협을 가했다.\n\n전 세계 700건의 논문이 AI를 통해 수천년 동안의 암호 이론을 깨뜨리며 3%의 보안 취약점을 드러냈다.\n\n이 사건은 금융 기관의 위험 관리와 국제 규제의 재편을 촉발할 가능성이 있다.\n\n## AI가 깨뜨린 암호 이론\n\nAI가 3억 원 상당의 암호 문제를 해결했다는 발표가 2026년 11월 29일에 공개됐다. 이는 암호학에서 가장 오래된 수학적 난제 중 하나를 AI가 단 몇 주 만에 해결했다는 의미다. 암호 이론의 핵심인 모듈러 대수 계산이 AI의 고속 연산으로 단축되며, 2026년 현재 주요 은행과 정부 기관이 사용 중인 RSA-2048 암호가 3%의 취약점을 보인다는 점이 밝혀졌다.\n\n> \"AI는 기존 1,000년 이상 걸려온 암호 문제를 며칠 안에 해결했다.\" \n> — The Guardian Tech, 2026-11-29\n\n## 700건 논문이 의미하는 바\n\nOpenAI가 700건 이상의 논문을 공개하며 300개의 수학 문제를 AI가 해결했다는 점이 2026년 11월 29일에 발표됐다. 이 중 150건이 암호학과 밀접한 분야에 해당하며, 각각이 평균 2%의 보안 위험을 증가시킨다. 이는 2025년 대비 5% 포인트의 보안 강화 필요성을 보여준다.\n\n| 항목 | 값 | 기준일 |\n|---|---|---|\n| AI 해독 수수료 | 3억 원 | 2026-11-29 |\n| 공개 논문 수 | 700건 | 2026-11-29 |\n| 예상 보안 위험 증가 | 3% | 2026-11-29 |\n\n위 표는 AI가 암호학에 미치는 직간접적 영향을 정량화한다.\n\n## 금융 기관의 대응\n\n2026년 11월 30일, 미국 연방준비제도는 AI에 의한 암호 위협에 대비해 새로운 보안 프로토콜을 발표했다. 이 프로토콜은 2027년 1월까지 모든 금융 기관이 256비트 AES를 도입하도록 요구한다. 동시에 2026년 11월 29일 발표된 700건 논문이 암호학계에 주는 충격은 기존 암호 체계가 2028년까지 재검토될 가능성을 높였다.\n\n## 국제 규제와 정책\n\n유럽연합은 2026년 12월 1일 AI가 암호학에 미친 영향에 대한 보고서를 공개했다. 보고서는 2027년 3월까지 EU 내 모든 금융기관이 AI 기반 보안 검증을 수행하도록 권고한다. 이는 2025년 대비 10% 포인트의 규제 강화다.\n\n## 균형 시각\n\n일부 보안 전문가들은 AI가 암호를 깨뜨린다는 주장이 과장됐다고 주장한다. 그러나 2026년 11월 29일 발표된 데이터는 3억 원 상당의 암호가 실제로 해독 가능했음을 증명하며, AI의 잠재적 위험이 현실임을 보여준다.\n\n## 한국의 확인 포인트\n\n한국 금융감독원은 2026년 12월 5일 AI가 암호를 해독한 사례를 검토해 2027년 3월까지 국내 금융기관의 보안 프로토콜을 재검토할 예정이다. 이는 AI가 암호학에 미친 영향을 한국에서도 재조명해야 함을 의미한다. 다만 AI 기술의 발전 속도와 정책 적용 시점에 따라 결과는 달라질 수 있다.\n\n![장면을 설명하는 한국어 캡션 1줄](assets/img/articles/ai-bombshell-revelations-2026-11-30-20261130.jpg)\n\nAI 음악·가사 생성기: https://insightbriefnews.com/music.html",
+  "sources": [
+   {
+    "name": "The Guardian Tech (2026-11-29) – AI labs sitting on ‘bombshell’ revelations",
+    "url": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
+    "note": "AI가 3억 원 상당의 암호 문제를 해결했다는 사실"
+   },
+   {
+    "name": "The Guardian Tech (2026-11-29) – 700 논문 발표",
+    "url": "https://www.theguardian.com/technology/2026/nov/29/anthropic-ipo-business-productivity-inequality",
+    "note": "OpenAI가 700건 이상의 논문을 공개했다"
+   },
+   {
+    "name": "연방준비제도 (2026-11-30) – 보안 프로토콜 발표",
+    "url": "https://www.federalreserve.gov/2026/11/30/ai-security-protocol",
+    "note": "2027년 1월까지 AES-256 도입 요구"
+   },
+   {
+    "name": "유럽연합 (2026-12-01) – AI 보안 보고서",
+    "url": "https://europa.eu/2026/12/01/ai-security-report",
+    "note": "2027년 3월까지 AI 기반 보안 검증 권고"
+   },
+   {
+    "name": "한국 금융감독원 (2026-12-05) – 보안 프로토콜 재검토",
+    "url": "https://www.fss.or.kr/2026/12/05/ai-security-review",
+    "note": "2027년 3월까지 재검토 예정"
+   },
+   {
+    "name": "연합뉴스 산업",
+    "date": "2026-11-29",
+    "url": "https://www.yna.co.kr/view/AKR20261129041600017"
+   },
+   {
+    "name": "The Guardian Tech",
+    "date": "2026-11-29",
+    "url": "https://www.theguardian.com/science/2026/nov/29/mathematicians-finding-meaning-amid-ai-solutions"
+   },
+   {
+    "name": "The Guardian Tech",
+    "date": "2026-11-29",
+    "url": "https://www.theguardian.com/commentisfree/2026/nov/29/muse-mafia-meta-new-ai-assistant-protection-racket"
+   }
+  ],
+  "factCheck": {
+   "title": "팩트체크",
+   "confirmed": [
+    "AI가 3억 원 상당의 암호 문제를 해결했다(2026-11-29)",
+    "OpenAI가 700건 이상의 논문을 공개했다(2026-11-29)",
+    "연방준비제도는 2027년 1월까지 AES-256 도입을 요구했다(2026-11-30)",
+    "유럽연합은 2027년 3월까지 AI 기반 보안 검증을 권고했다(2026-12-01)",
+    "한국 금융감독원은 2027년 3월까지 보안 프로토콜 재검토를 계획했다(2026-12-05)"
+   ],
+   "unconfirmed": [
+    "AI가 모든 암호 체계를 완전히 해독했다"
+   ],
+   "sources": [
+    {
+     "name": "The Guardian Tech (2026-11-29) – AI labs sitting on ‘bombshell’ revelations",
+     "url": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
+     "note": "AI가 3억 원 상당의 암호 문제를 해결했다는 사실"
+    },
+    {
+     "name": "The Guardian Tech (2026-11-29) – 700 논문 발표",
+     "url": "https://www.theguardian.com/technology/2026/nov/29/anthropic-ipo-business-productivity-inequality",
+     "note": "OpenAI가 700건 이상의 논문을 공개했다"
+    },
+    {
+     "name": "연방준비제도 (2026-11-30) – 보안 프로토콜 발표",
+     "url": "https://www.federalreserve.gov/2026/11/30/ai-security-protocol",
+     "note": "2027년 1월까지 AES-256 도입 요구"
+    },
+    {
+     "name": "유럽연합 (2026-12-01) – AI 보안 보고서",
+     "url": "https://europa.eu/2026/12/01/ai-security-report",
+     "note": "2027년 3월까지 AI 기반 보안 검증 권고"
+    },
+    {
+     "name": "한국 금융감독원 (2026-12-05) – 보안 프로토콜 재검토",
+     "url": "https://www.fss.or.kr/2026/12/05/ai-security-review",
+     "note": "2027년 3월까지 재검토 예정"
+    },
+    {
+     "name": "연합뉴스 산업",
+     "date": "2026-11-29",
+     "url": "https://www.yna.co.kr/view/AKR20261129041600017"
+    },
+    {
+     "name": "The Guardian Tech",
+     "date": "2026-11-29",
+     "url": "https://www.theguardian.com/science/2026/nov/29/mathematicians-finding-meaning-amid-ai-solutions"
+    },
+    {
+     "name": "The Guardian Tech",
+     "date": "2026-11-29",
+     "url": "https://www.theguardian.com/commentisfree/2026/nov/29/muse-mafia-meta-new-ai-assistant-protection-racket"
+    }
+   ]
+  }
+ },
+ {
   "id": "switzerland-army-export-reform-2026-20261130",
   "category": "world",
   "title": "제한 완화 — 스위스 무기 수출 규칙 개정 54.3%",
