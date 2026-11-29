@@ -1508,10 +1508,29 @@ def make_article(cat_id: str, pool: list[dict], articles: list[dict]) -> dict:
                   "리드는 숫자 3개 + 한 문장, H2 소제목 5개(번호 없이), 비교표 1개 이상, 불릿 금지, "
                   "공백 제외 2,000~2,600자. 자료에 없는 수치는 쓰지 않는다.")[0])
             body4 = clean_body(d4.get("body", ""), article_id)
-            if body4 and count_chars_no_space(body4) >= count_chars_no_space(body) - 350:
+            if body4 and (count_chars_no_space(body4) >= count_chars_no_space(body)
+                          or count_chars_no_space(body4) >= STYLE_MIN_NO_SPACE):
                 data, body = d4, body4
         except Exception as exc:  # noqa: BLE001
             log(f"    · 문체 재작성 생략: {exc}")
+    # 문체를 고친 뒤에도 분량이 모자라면 마지막으로 한 번 더 늘린다(짧은 기사는 발행 기준 미달).
+    if count_chars_no_space(body) < STYLE_MIN_NO_SPACE:
+        cur2 = count_chars_no_space(body)
+        try:
+            d6 = extract_json(call_gemini(
+                prompt + "\n\n[확장] 지금 초안은 공백 제외 " + str(cur2) + "자로 분량이 모자란다. "
+                "기존 문장·소제목·표·인용은 그대로 두고, 자료에 근거한 문단(비교·계산·반대 사례)을 각 절에 덧붙여 "
+                "공백 제외 2,300자 이상으로 만든다. 자료에 없는 숫자는 쓰지 않는다. 같은 키를 가진 JSON 전체를 출력한다.\n"
+                + json.dumps({k: data.get(k) for k in ("title", "deck", "summary", "body")}, ensure_ascii=False)[:14000])[0])
+            body6 = clean_body(d6.get("body", ""), article_id)
+            if body6 and count_chars_no_space(body6) > cur2:
+                for k in ("title", "deck", "summary", "tags", "cover", "sources", "fact_check", "id_slug", "image_brief"):
+                    if not d6.get(k) and data.get(k):
+                        d6[k] = data[k]
+                data, body = d6, body6
+                log(f"  · 분량 확장 {cur2} → {count_chars_no_space(body6)}자")
+        except Exception as exc:  # noqa: BLE001
+            log(f"    · 분량 확장 생략: {exc}")
     # 무료 툴·채널 링크는 본문에 반드시 남긴다(모델이 빠뜨리면 문단으로 덧붙인다).
     tool_name, tool_url = cfg["tool"]
     if tool_url not in body:
