@@ -266,7 +266,8 @@
 }
 .lb.is-on .lb__in{transform:none}
 .lb__img{
-  width:100%;aspect-ratio:3/4;object-fit:cover;
+  display:block;width:100%;height:auto;
+  aspect-ratio:3/4;max-height:72vh;object-fit:cover;
   border-radius:12px;background:#111;
   box-shadow:0 40px 80px -40px #000;
 }
