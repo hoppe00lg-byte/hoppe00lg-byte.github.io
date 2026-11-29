@@ -2326,11 +2326,11 @@
      그 자리에는 무료 주간 브리핑 구독 안내 또는 B2B 소싱·검수 문의 배너를 놓습니다. */
   var PROMO_TXT = {
     ko: {
-      nlKicker: 'FREE WEEKLY BRIEF',
-      nlTitle: '무료 주간 브리핑 구독',
-      nlDesc: '매주 월요일, 경제·금융·무역·원자재에서 확인된 숫자와 일정만 5분 분량으로 정리해 보냅니다.',
-      nlCta: '이메일로 받기',
-      nlNote: '광고 없음 · 언제든 해지',
+      nlKicker: 'FREE REPORT',
+      nlTitle: '새 마진·시황·무료 도구 소식, 이메일로 받기',
+      nlDesc: '매주 금요일, 새로 계산한 마진 표와 원자재·환율 시황, 새로 추가한 무료 도구를 한 통에 정리해 보냅니다. 메일이 부담되면 지금 쓰는 메신저로 받아도 됩니다.',
+      nlCta: '이메일 무료 리포트 구독',
+      nlNote: '광고 없음 · 언제든 해지 · 회원가입 없음',
       b2bKicker: 'B2B · INQUIRY',
       b2bTitle: '수입 소싱·검수, 원가 진단 문의',
       b2bDesc: '재생원료 단가·리스크 1차 진단과 수입 계약·선적·품질 검수 상담은 이메일로 받습니다.',
@@ -2339,11 +2339,11 @@
       b2bNote: '영업일 1~2일 내 회신'
     },
     en: {
-      nlKicker: 'FREE WEEKLY BRIEF',
-      nlTitle: 'Free weekly brief',
-      nlDesc: 'Every Monday: the numbers and dates that mattered in economy, trade and raw materials, in a five-minute read.',
-      nlCta: 'Get it by email',
-      nlNote: 'No ads · unsubscribe any time',
+      nlKicker: 'FREE REPORT',
+      nlTitle: 'New margins, market numbers and free tools, by email',
+      nlDesc: 'Every Friday we send one email: the margins we calculated that week, raw material and exchange-rate figures, and any free tool we added. If email is not your habit, take it on the messenger you already use.',
+      nlCta: 'Subscribe free by email',
+      nlNote: 'No ads · unsubscribe any time · no sign-up',
       b2bKicker: 'B2B · INQUIRY',
       b2bTitle: 'Sourcing, inspection and landed-cost questions',
       b2bDesc: 'First-pass price and risk review for recycled resin, plus import contract, shipping and quality inspection questions — all by email.',
@@ -2352,11 +2352,11 @@
       b2bNote: 'Reply within 1–2 business days'
     },
     zh: {
-      nlKicker: 'FREE WEEKLY BRIEF',
-      nlTitle: '免费每周简报',
-      nlDesc: '每周一，把经济、金融、贸易与原材料领域确认过的数字和日程整理成五分钟阅读。',
-      nlCta: '邮件订阅',
-      nlNote: '无广告 · 可随时退订',
+      nlKicker: 'FREE REPORT',
+      nlTitle: '新的利润测算、行情与免费工具，发到邮箱',
+      nlDesc: '每周五，把这一周测算的利润表、原材料与汇率行情、新上线的免费工具整理成一封邮件发给你。不习惯看邮件，也可以在你常用的即时通讯里接收。',
+      nlCta: '免费订阅邮件报告',
+      nlNote: '无广告 · 可随时退订 · 无需注册',
       b2bKicker: 'B2B · INQUIRY',
       b2bTitle: '进口采购、验货与成本诊断咨询',
       b2bDesc: '再生原料单价与风险初审，以及进口合同、装运与质量验货的咨询，均通过邮件受理。',
@@ -2365,11 +2365,11 @@
       b2bNote: '1~2 个工作日内回复'
     },
     ja: {
-      nlKicker: 'FREE WEEKLY BRIEF',
-      nlTitle: '無料ウィークリーブリーフ購読',
-      nlDesc: '毎週月曜日、経済・金融・貿易・原材料で確認された数字と日程だけを5分で読める形にまとめてお送りします。',
-      nlCta: 'メールで受け取る',
-      nlNote: '広告なし・いつでも解除',
+      nlKicker: 'FREE REPORT',
+      nlTitle: '新しいマージン・市況・無料ツールをメールで',
+      nlDesc: '毎週金曜日、その週に計算したマージン表と原材料・為替の市況、新しく追加した無料ツールを1通にまとめてお送りします。メールが煩わしければ、普段お使いのメッセンジャーで受け取ることもできます。',
+      nlCta: 'メールで無料レポートを購読',
+      nlNote: '広告なし・いつでも解除・登録不要',
       b2bKicker: 'B2B · INQUIRY',
       b2bTitle: '輸入調達・検品・原価診断のご相談',
       b2bDesc: '再生原料の単価・リスク一次診断と、輸入契約・船積み・品質検品のご相談はメールで承ります。',
@@ -2399,7 +2399,10 @@
         '<span class="ib-promo-kicker">' + esc(t.nlKicker) + '</span>' +
         '<h3 class="ib-promo-title">' + esc(t.nlTitle) + '</h3>' +
         '<p class="ib-promo-desc">' + esc(t.nlDesc) + '</p>' +
-        '<span class="ib-promo-acts"><a class="ib-promo-cta" href="' + attr(UH('#subscribe')) + '">' + esc(t.nlCta) + '</a></span>' +
+        '<span class="ib-promo-acts">' +
+          '<a class="ib-promo-cta" href="' + attr(U('pro.html')) + '">' + esc(t.nlCta) + '</a>' +
+          '<a class="ib-promo-cta ib-promo-cta--ghost" href="' + attr(MESSENGER.url) + '" target="_blank" rel="noopener noreferrer">' + esc(MESSENGER.label) + '</a>' +
+        '</span>' +
         '<span class="ib-promo-note">' + esc(t.nlNote) + '</span>' +
       '</aside>';
   }
@@ -2422,8 +2425,8 @@
   }
 
   /* 기사·도구 하단의 자연스러운 전환 동선 */
-  /* ---- 실시간 브리핑 채널 (언어별 대표 메신저 + 텔레그램) ----
-     2026-11-29 지시: ko=카카오톡 오픈채팅, en=WhatsApp, ja=LINE, zh=위챗. 두 번째 버튼은 텔레그램.
+  /* ---- 주간 리포트 구독 (이메일 + 나라별 메신저) ----
+     2026-11-29: 배너·푸터 채널 블록의 두 번째 버튼은 그 나라에서 쓰는 메신저 하나만 둡니다.
      링크는 chat-float.js 와 같은 값(2026-11-24 사용자 확정). */
   var CHANNELS = {
     kakao: 'https://open.kakao.com/o/prc7jqYi',
@@ -2432,20 +2435,16 @@
     line: 'https://line.me/ti/p/2Fl3Lc-4us',
     wechat: 'https://u.wechat.com/kG4FQ5o4KkB2BCJD7k6tZh4?s=2'
   };
-  var CH_COPY = {
-    ko: { text: '새 리포트와 시황을 카카오톡 오픈채팅과 텔레그램으로 실시간으로 받아 보세요.',
-          a: ['카카오톡 오픈채팅', 'kakao'], b: ['텔레그램 채널', 'telegram'] },
-    en: { text: 'Get new reports and market updates in real time on WhatsApp and Telegram.',
-          a: ['WhatsApp', 'whatsapp'], b: ['Telegram channel', 'telegram'] },
-    ja: { text: '新しいレポートと市況を LINE と Telegram でリアルタイムに受け取れます。',
-          a: ['LINE で受け取る', 'line'], b: ['Telegram チャンネル', 'telegram'] },
-    zh: { text: '通过微信和 Telegram 实时接收最新报道与行情。',
-          a: ['微信', 'wechat'], b: ['Telegram 频道', 'telegram'] }
-  };
   function ibLang() {
     var raw = (document.documentElement.getAttribute('lang') || 'ko').toLowerCase();
     return /^en/.test(raw) ? 'en' : /^zh/.test(raw) ? 'zh' : /^ja/.test(raw) ? 'ja' : 'ko';
   }
+  var MESSENGER = {
+    ko: { url: CHANNELS.kakao, label: '카카오톡 오픈채팅' },
+    en: { url: CHANNELS.whatsapp, label: 'WhatsApp' },
+    ja: { url: CHANNELS.line, label: 'LINE' },
+    zh: { url: CHANNELS.wechat, label: '微信' }
+  }[ibLang()];
   function ibT(s) {
     var d = window.__I18N__;
     if (d && d.strings && d.strings[s]) return d.strings[s];
@@ -2453,16 +2452,15 @@
   }
   function channelBlockHTML(variant) {
     var t = ibT;
-    var c = CH_COPY[ibLang()] || CH_COPY.ko;
-    return '<section class="ib-ch' + (variant ? ' ib-ch--' + variant : '') + '" aria-label="' + attr(t('실시간 브리핑 채널')) + '">' +
+    return '<section class="ib-ch' + (variant ? ' ib-ch--' + variant : '') + '" aria-label="' + attr(t('주간 리포트 구독')) + '">' +
       '<div class="ib-ch-main">' +
-        '<span class="ib-ch-kicker">LIVE BRIEFING</span>' +
-        '<h3>' + esc(t('실시간 브리핑 채널')) + '</h3>' +
-        '<p>' + esc(c.text) + '</p>' +
+        '<span class="ib-ch-kicker">WEEKLY REPORT</span>' +
+        '<h3>' + esc(t('주간 리포트 구독')) + '</h3>' +
+        '<p>' + esc(t('새 리포트와 시황을 이메일로, 또는 지금 쓰는 메신저로 받아 보세요.')) + '</p>' +
       '</div>' +
       '<div class="ib-ch-act">' +
-        '<a class="btn btn-accent" href="' + attr(CHANNELS[c.a[1]]) + '" target="_blank" rel="noopener noreferrer">' + esc(c.a[0]) + '</a>' +
-        '<a class="btn btn-ghost" href="' + attr(CHANNELS[c.b[1]]) + '" target="_blank" rel="noopener noreferrer">' + esc(c.b[0]) + '</a>' +
+        '<a class="btn btn-accent" href="' + attr(U('pro.html')) + '">' + esc(t('이메일 무료 리포트 구독')) + '</a>' +
+        '<a class="btn btn-ghost" href="' + attr(MESSENGER.url) + '" target="_blank" rel="noopener noreferrer">' + esc(MESSENGER.label) + '</a>' +
       '</div>' +
     '</section>';
   }

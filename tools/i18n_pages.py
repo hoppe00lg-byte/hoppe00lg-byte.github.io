@@ -32,7 +32,7 @@ BASE_URL = "https://insightbriefnews.com"
 PAGE_FILES = [
     "index.html", "article.html", "market.html", "biz.html", "seller.html", "links.html",
     "lotto.html", "saju.html", "music.html", "review-reply.html", "style.html", "freight.html", "sourcing.html", "mfg-cost.html", "resell.html", "creator.html", "adsense.html", "margin-kr.html", "visa-work.html", "salary.html", "insurance.html", "forms.html", "experts.html", "about.html",
-    "contact.html", "ad.html", "404.html", "global.html", "exhibitions.html",
+    "contact.html", "ad.html", "404.html", "global.html", "exhibitions.html", "pro.html",
 ]
 # 기사별 페이지 생성에 쓰는 원본
 ARTICLE_SRC = "article.html"
@@ -59,6 +59,16 @@ CHANNELS = {
     "line": "https://line.me/ti/p/2Fl3Lc-4us",
     "wechat": "https://u.wechat.com/kG4FQ5o4KkB2BCJD7k6tZh4?s=2",
 }
+
+# 언어별 대표 메신저 — 배너·채널 블록의 보조 버튼은 그 나라 메신저 하나로 통일합니다.
+MESSENGERS = {
+    "ko": (CHANNELS["kakao"], "카카오톡 오픈채팅"),
+    "en": (CHANNELS["whatsapp"], "WhatsApp"),
+    "ja": (CHANNELS["line"], "LINE"),
+    "zh": (CHANNELS["wechat"], "微信"),
+}
+# 한국어 원본에서 data-ib-messenger 로 표시한 보조 버튼을 언어 페이지에서 바꿉니다.
+MESSENGER_RE = re.compile(r'<a\b([^>]*\bdata-ib-messenger\b[^>]*)>(.*?)</a>', re.S)
 
 # 언어별 대표 메신저 — 2026-11-29 지시: ko=카카오톡, en=WhatsApp, ja=LINE, zh=위챗. 두 번째 버튼은 텔레그램.
 # (그 나라에서 실제로 쓰는 메신저로 맞춥니다. 카카오톡은 한국어판에만 남깁니다.)
@@ -495,25 +505,37 @@ def inject_intl_tools(src, lang, assets_prefix, page_file):
 
 
 def channels_block(lang):
-    """정적 페이지 푸터에 붙는 실시간 브리핑 채널 블록(언어별 메신저)."""
+    """정적 페이지 푸터에 붙는 주간 리포트 구독 블록(이메일 + 그 나라 메신저)."""
     dic = lang_dict(lang) if lang != "ko" else None
-    copy = CH_COPY.get(lang, CH_COPY["ko"])
 
     def t(key):
         return dic["strings"].get(key, key) if dic else key
 
     e = lambda v: htmlmod.escape(v, quote=True)
+    murl, mlabel = MESSENGERS[lang]
     return (
-        f'{CH_MARK}<section class="ib-ch ib-ch--footer" aria-label="{e(t("실시간 브리핑 채널"))}">'
+        f'{CH_MARK}<section class="ib-ch ib-ch--footer" aria-label="{e(t("주간 리포트 구독"))}">'
         '<div class="ib-ch-main">'
-        '<span class="ib-ch-kicker">LIVE BRIEFING</span>'
-        f'<h3>{e(t("실시간 브리핑 채널"))}</h3>'
-        f'<p>{e(copy["text"])}</p>'
+        '<span class="ib-ch-kicker">WEEKLY REPORT</span>'
+        f'<h3>{e(t("주간 리포트 구독"))}</h3>'
+        f'<p>{e(t("새 리포트와 시황을 이메일로, 또는 지금 쓰는 메신저로 받아 보세요."))}</p>'
         '</div><div class="ib-ch-act">'
-        f'<a class="btn btn-accent" href="{CHANNELS[copy["a"][1]]}" target="_blank" rel="noopener noreferrer">{e(copy["a"][0])}</a>'
-        f'<a class="btn btn-ghost" href="{CHANNELS[copy["b"][1]]}" target="_blank" rel="noopener noreferrer">{e(copy["b"][0])}</a>'
+        f'<a class="btn btn-accent" href="pro.html">{e(t("이메일 무료 리포트 구독"))}</a>'
+        f'<a class="btn btn-ghost" href="{e(murl)}" target="_blank" rel="noopener noreferrer">{e(mlabel)}</a>'
         '</div></section>' + CH_END
     )
+
+
+def localize_messenger(src, lang):
+    """보조 버튼(data-ib-messenger)을 그 나라 메신저 링크·이름으로 바꿉니다(멱등)."""
+    url, label = MESSENGERS[lang]
+
+    def repl(m):
+        attrs = m.group(1)
+        attrs = re.sub(r'\s(href|target|rel)="[^"]*"', "", attrs)
+        return f'<a{attrs} href="{url}" target="_blank" rel="noopener noreferrer">{label}</a>'
+
+    return MESSENGER_RE.sub(repl, src)
 
 
 def inject_channels(src, lang):
@@ -635,6 +657,7 @@ def build_korean_shell():
         src = read(src_path)
         new = inject_shell(src, "ko", name, name, canonical_url=None, og_locale=None)
         new = inject_channels(new, "ko")
+        new = localize_messenger(new, "ko")
         if name == "index.html":
             # 첫 페이지 구조화 데이터(WebSite) — 한국어 페이지가 기준입니다.
             try:
@@ -665,6 +688,7 @@ def lang_page(src_name, lang, path_rel, canonical_url, title=None, description=N
     src = set_fonts(src, lang)
     src = normalize_title(src)
     src = localize_cta_channels(src, lang)
+    src = localize_messenger(src, lang)
     src = inject_channels(src, lang)
     src = absolutize_meta_assets(src)
     src = localize_og_asset(src, lang)

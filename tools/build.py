@@ -591,6 +591,7 @@ def write_sitemap(site, articles):
         ("experts.html", "0.8"),
         ("links.html", "0.5"),
         ("sitemap.html", "0.6"),
+        ("pro.html", "0.6"),
         ("ad.html", "0.5"),
         ("about.html", "0.4"),
         ("contact.html", "0.4"),
