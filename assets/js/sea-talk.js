@@ -1133,14 +1133,14 @@
       cb();
     }, 520 + Math.random() * 380);
   }
-  function seaSay(lines, done) {
+  function seaSay(lines, done, noSave) {
     var i = 0;
     (function next() {
       if (i >= lines.length) { done && done(); return; }
       var line = lines[i++];
       typing(function () {
         bubble('sea', line);
-        remember('s', line);
+        if (!noSave) remember('s', line);
         setTimeout(next, 260);
       });
     })();
@@ -1408,7 +1408,7 @@
         seaSay([D.greet.back[S.said % D.greet.back.length]], function () {
           busy = false;
           topicChips();
-        });
+        }, true);
       }, 600);
     } else {
       busy = true;
