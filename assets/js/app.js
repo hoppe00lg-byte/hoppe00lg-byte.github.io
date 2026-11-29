@@ -2328,7 +2328,7 @@
     ko: {
       nlKicker: 'FREE REPORT',
       nlTitle: '새 마진·시황·무료 도구 소식, 이메일로 받기',
-      nlDesc: '매주 금요일, 새로 계산한 마진 표와 원자재·환율 시황, 새로 추가한 무료 도구를 한 통에 정리해 보냅니다. 메일이 부담되면 지금 쓰는 메신저로 받아도 됩니다.',
+      nlDesc: '매주 월요일, 새로 계산한 마진 표와 원자재·환율 시황, 새로 추가한 무료 도구를 한 통에 정리해 보냅니다. 메일이 부담되면 지금 쓰는 메신저로 받아도 됩니다.',
       nlCta: '이메일 무료 리포트 구독',
       nlNote: '광고 없음 · 언제든 해지 · 회원가입 없음',
       b2bKicker: 'B2B · INQUIRY',
@@ -2341,7 +2341,7 @@
     en: {
       nlKicker: 'FREE REPORT',
       nlTitle: 'New margins, market numbers and free tools, by email',
-      nlDesc: 'Every Friday we send one email: the margins we calculated that week, raw material and exchange-rate figures, and any free tool we added. If email is not your habit, take it on the messenger you already use.',
+      nlDesc: 'Every Monday we send one email: the margins we calculated that week, raw material and exchange-rate figures, and any free tool we added. If email is not your habit, take it on the messenger you already use.',
       nlCta: 'Subscribe free by email',
       nlNote: 'No ads · unsubscribe any time · no sign-up',
       b2bKicker: 'B2B · INQUIRY',
@@ -2354,7 +2354,7 @@
     zh: {
       nlKicker: 'FREE REPORT',
       nlTitle: '新的利润测算、行情与免费工具，发到邮箱',
-      nlDesc: '每周五，把这一周测算的利润表、原材料与汇率行情、新上线的免费工具整理成一封邮件发给你。不习惯看邮件，也可以在你常用的即时通讯里接收。',
+      nlDesc: '每周一，把这一周测算的利润表、原材料与汇率行情、新上线的免费工具整理成一封邮件发给你。不习惯看邮件，也可以在你常用的即时通讯里接收。',
       nlCta: '免费订阅邮件报告',
       nlNote: '无广告 · 可随时退订 · 无需注册',
       b2bKicker: 'B2B · INQUIRY',
@@ -2367,7 +2367,7 @@
     ja: {
       nlKicker: 'FREE REPORT',
       nlTitle: '新しいマージン・市況・無料ツールをメールで',
-      nlDesc: '毎週金曜日、その週に計算したマージン表と原材料・為替の市況、新しく追加した無料ツールを1通にまとめてお送りします。メールが煩わしければ、普段お使いのメッセンジャーで受け取ることもできます。',
+      nlDesc: '毎週月曜日、その週に計算したマージン表と原材料・為替の市況、新しく追加した無料ツールを1通にまとめてお送りします。メールが煩わしければ、普段お使いのメッセンジャーで受け取ることもできます。',
       nlCta: 'メールで無料レポートを購読',
       nlNote: '広告なし・いつでも解除・登録不要',
       b2bKicker: 'B2B · INQUIRY',
@@ -2474,8 +2474,8 @@
         '<div class="mo-grid">' +
           '<div class="mo-card">' +
             '<span class="mo-tag">NEWSLETTER</span>' +
-            '<h3>금요일 주간 브리핑</h3>' +
-            '<p>한 주의 리서치와 숫자를 한 통에. 이메일만 남기면 다음 금요일부터 받습니다.</p>' +
+            '<h3>월요일 주간 브리핑</h3>' +
+            '<p>한 주의 리서치와 숫자를 한 통에. 이메일만 남기면 다음 월요일부터 받습니다.</p>' +
             '<form data-ib-newsletter style="margin-top:auto;padding-top:8px">' +
               '<div style="display:flex;gap:6px">' +
                 '<input type="email" name="email" placeholder="이메일 주소" aria-label="구독할 이메일 주소" required style="flex:1;min-width:0;padding:8px 10px;font:inherit;font-size:12.5px;border:1px solid var(--rule-2);background:#ffffff">' +

@@ -38,28 +38,28 @@
   var NL = {
     ko: {
       sending: '보내는 중…', needEmail: '이메일 주소를 입력해 주세요.',
-      done: '구독 신청이 접수되었습니다. 다음 금요일 브리핑부터 보내 드립니다.',
+      done: '구독 신청이 접수되었습니다. 다음 월요일 브리핑부터 보내 드립니다.',
       duplicate: '이미 구독 중인 주소입니다.', spam: ' 받은편지함의 스팸함도 한 번 확인해 주세요.',
       failed: '접수하지 못했습니다.', mailSubject: '[인사이트 브리프] 주간 브리핑 구독 신청',
       mailBody: '구독 신청 이메일: ', mailNote: '\n\n위 주소로 주간 브리핑을 받고 싶습니다.', mailLink: '메일로 보내기'
     },
     en: {
       sending: 'Sending…', needEmail: 'Please enter your email address.',
-      done: 'Your subscription is in. The next Friday brief will be the first one you get.',
+      done: 'Your subscription is in. The first brief arrives next Monday.',
       duplicate: 'This address is already subscribed.', spam: ' Please check your spam folder too.',
       failed: 'We could not register it.', mailSubject: '[INSIGHT BRIEF] Subscribe to the weekly brief',
       mailBody: 'Subscribe this address: ', mailNote: '\n\nI would like to receive the weekly brief at this address.', mailLink: 'Send it by email'
     },
     zh: {
       sending: '发送中…', needEmail: '请填写邮箱地址。',
-      done: '订阅已登记。从下周五的简报开始发送给你。',
+      done: '订阅已登记。从下周一的简报开始发送给你。',
       duplicate: '该邮箱已经订阅。', spam: ' 也请看一下垃圾邮件箱。',
       failed: '未能登记。', mailSubject: '[洞察简报] 订阅每周简报',
       mailBody: '订阅邮箱: ', mailNote: '\n\n请把每周简报发送到这个邮箱。', mailLink: '用邮件发送'
     },
     ja: {
       sending: '送信中…', needEmail: 'メールアドレスを入力してください。',
-      done: '購読を受け付けました。次の金曜日のブリーフからお送りします。',
+      done: '購読を受け付けました。次の月曜日のブリーフからお送りします。',
       duplicate: 'すでに購読済みのアドレスです。', spam: ' 迷惑メールフォルダもご確認ください。',
       failed: '受け付けできませんでした。', mailSubject: '[インサイトブリーフ] ウィークリーブリーフの購読',
       mailBody: '購読希望アドレス: ', mailNote: '\n\nこのアドレスでウィークリーブリーフを受け取りたいです。', mailLink: 'メールで送る'
