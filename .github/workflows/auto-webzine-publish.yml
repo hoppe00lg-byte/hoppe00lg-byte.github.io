@@ -5,10 +5,14 @@ name: Auto publish webzine (인사이트 브리프)
 #   12:30 health · 13:30 fire · 14:30 trade · 15:30 culture · 16:30 ai · 17:30 economy
 #   18:30 trade · 19:30 ai · 20:30 trade   (KST, tools/auto_publish_webzine.py 의 SLOTS)
 # 매시 07분(UTC)에 깨어나 그때까지 밀린 슬롯을 최대 3편까지 채운다(장애로 밀린 편수도 다음 실행이 이어받는다).
+#
+# 2026-11-29: Gemini API 선불 크레딧 소진(HTTP 402)으로 매시간 실패 메일만 쌓여 자동 크론을 멈췄다.
+#   발행은 Pickle 예약 작업(주간 탐사보도·영문 기사·주간 원자재 시황)이 0원으로 이어간다.
+#   크레딧을 충전하거나 새 무료 키(GEMINI_API_KEY)를 넣으면 아래 schedule 두 줄 주석을 풀면 그대로 재개된다.
 
 on:
-  schedule:
-    - cron: '7 * * * *'
+  # schedule:
+  #   - cron: '7 * * * *'
   workflow_dispatch:
     inputs:
       category:
