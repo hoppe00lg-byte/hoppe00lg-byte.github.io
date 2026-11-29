@@ -336,3 +336,11 @@
 @media (prefers-reduced-motion:reduce){
   .bub,.pc,.pc img,.meter__bar i,.dr__prog u i{animation:none;transition:none}
 }
+
+.talk__reset{
+  margin-top:12px;font-family:inherit;font-size:11px;
+  color:rgba(255,255,255,.42);background:none;border:0;
+  border-bottom:1px solid rgba(255,255,255,.18);
+  padding:0 0 2px;cursor:pointer;
+}
+.talk__reset:hover{color:rgba(255,255,255,.7);border-bottom-color:rgba(255,255,255,.4)}

@@ -1304,6 +1304,17 @@
     root.addEventListener('keydown', resetIdle);
     resetIdle();
 
+    var reset = root.querySelector('[data-st="reset"]');
+    if (reset) {
+      reset.addEventListener('click', function () {
+        var ask = reset.getAttribute('data-ask') || 'Reset?';
+        if (window.confirm(ask)) {
+          try { localStorage.removeItem(KEY); } catch (e) {}
+          location.reload();
+        }
+      });
+    }
+
     checkCards(true);
 
     /* listen events anywhere on the artist page (album art, MV, compilation) */
