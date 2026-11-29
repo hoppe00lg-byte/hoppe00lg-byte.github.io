@@ -1100,8 +1100,11 @@
     save();
   }
   function bubble(who, text, quiet) {
-    var row = el('div', 'row' + (who === 'me' ? ' row--me' : ''));
-    if (who === 'sea') {
+    var prev = log ? log.lastElementChild : null;
+    var cont = who === 'sea' && prev && prev.classList &&
+               prev.classList.contains('row') && !prev.classList.contains('row--me');
+    var row = el('div', 'row' + (who === 'me' ? ' row--me' : '') + (cont ? ' row--cont' : ''));
+    if (who === 'sea' && !cont) {
       var img = el('img', 'row__ava');
       img.src = BASE + 'sea-cards/02-cafe.jpg';
       img.alt = '';
