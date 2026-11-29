@@ -16,7 +16,7 @@
  "baseUrl": "https://insightbriefnews.com",
  "forms": {
   "endpoint": "https://formsubmit.co/ajax/contact@insightbriefnews.com",
-  "note": "FormSubmit（AJAX）のアドレス。空欄にすると mailto で開きます。"
+  "note": "FormSubmit(AJAX) アドレス。空白のままにするとmailtoで開きます。"
  },
  "demo": false,
  "demoNotice": "このサイトの記事は、画面構成と機能を示すためのサンプルコンテンツです。登場する会社・人物・数値は実際の事実とは無関係です。実際に発行する前にdata/articles.jsonを実際の記事に置き換えて、data/site.jsonのdemoをfalseに変更してください。",
@@ -84,6 +84,10 @@
  ],
  "ticker": [
   {
+   "text": "連邦高位財務責任者アンケート、銀行準備金管理と家計・企業波及効果",
+   "articleId": "fed-reserve-officer-survey-analysis-2026-20261129"
+  },
+  {
    "text": "20万人が熱狂するスペイン「マッド・クール」でENHYPENがヘッドライナーに選出された意味とK-POP公演経済の転換点",
    "articleId": "enhypen-mad-cool-2027-headliner-kpop-festival-revenue-20261128"
   },
@@ -94,10 +98,6 @@
   {
    "text": "2.4GW級AIデータセンター着工と15億ウォンの住宅ローン規制が示す家計の経済学",
    "articleId": "ai-data-center-investment-mortgage-limit-analysis-20261128"
-  },
-  {
-   "text": "ルカシェンコ大統領の反旗と地政学的リスク：プーチン氏の「領土論理」への異議と日本経済への波及",
-   "articleId": "lukashenko-putin-territory-geopolitical-impact-20261128"
   }
  ],
  "editorNote": {
@@ -109,11 +109,11 @@
  },
  "newsletter": {
   "title": "週刊ブリーフ",
-  "desc": "毎週金曜日、一週間のリサーチと数字を一通にまとめて送ります。",
+  "desc": "毎週月曜日、一週間のリサーチと数字を一通にまとめて送ります。",
   "cta": "購読申し込み",
   "email": "contact@insightbriefnews.com",
   "note": "メールアドレスは説明会の発送にのみ書いて、いつでも一度の返信で取り消すことができます。",
-  "done": "購読の申し込みを受け付けました。次の金曜日の説明会からお送りします。"
+  "done": "購読の申し込みを受け付けました。次の月曜日のブリーフからお送りします。"
  },
  "monetize": {
   "updated": "2026-11-23",
@@ -151,7 +151,7 @@
   ],
   "newsletterSponsor": {
    "name": "週刊ブリーフィングスポンサー",
-   "where": "毎週金曜日発送メールの上部",
+   "where": "毎週月曜日発送メールの上部",
    "once": "1回15万ウォン",
    "month": "4回50万ウォン",
    "note": "テキスト3〜4行+ロゴ1個、発送前の素材確認"

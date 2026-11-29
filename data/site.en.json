@@ -16,7 +16,7 @@
  "baseUrl": "https://insightbriefnews.com",
  "forms": {
   "endpoint": "https://formsubmit.co/ajax/contact@insightbriefnews.com",
-  "note": "FormSubmit (AJAX) address. Leave it empty to open mailto instead."
+  "note": "FormSubmit(AJAX) address. If left blank, it will open as mailto."
  },
  "demo": false,
  "demoNotice": "The articles on this site are sample content intended to demonstrate screen configuration and functions. The companies, people, and figures that appear have nothing to do with actual facts. Before publishing, replace data/articles.json with the actual article and change demo in data/site.json to false.",
@@ -84,6 +84,10 @@
  ],
  "ticker": [
   {
+   "text": "Survey of senior financial officers at the Federal Reserve, bank reserve management and ripple effects on households and businesses",
+   "articleId": "fed-reserve-officer-survey-analysis-2026-20261129"
+  },
+  {
    "text": "Enhypen set to headline Mad Cool 2027 as K-pop transitions to global festival dominance",
    "articleId": "enhypen-mad-cool-2027-headliner-kpop-festival-revenue-20261128"
   },
@@ -94,10 +98,6 @@
   {
    "text": "The economics of a 2.4GW AI data center project and residential mortgage limits",
    "articleId": "ai-data-center-investment-mortgage-limit-analysis-20261128"
-  },
-  {
-   "text": "Lukashenko challenges Putin’s territorial logic over Ukraine and historical claims",
-   "articleId": "lukashenko-putin-territory-geopolitical-impact-20261128"
   }
  ],
  "editorNote": {
@@ -109,11 +109,11 @@
  },
  "newsletter": {
   "title": "Weekly brief",
-  "desc": "Every Friday, we send you the week's research and numbers in one mail.",
+  "desc": "Every Monday, we send you the week's research and numbers in one mail.",
   "cta": "Subscribe",
   "email": "contact@insightbriefnews.com",
   "note": "The email address is only used to send briefings, and can be canceled at any time with a single reply.",
-  "done": "Your subscription request has been received. We will send you a briefing starting next Friday."
+  "done": "Your subscription request has been received. We will send you a briefing starting next Monday."
  },
  "monetize": {
   "updated": "2026-11-23",
@@ -151,7 +151,7 @@
   ],
   "newsletterSponsor": {
    "name": "Weekly Briefing Sponsor",
-   "where": "Top of email sent every Friday",
+   "where": "Top of email sent every Monday",
    "once": "150,000 won per time",
    "month": "4 times 500,000 won",
    "note": "3~4 lines of text + 1 logo, check material before sending"

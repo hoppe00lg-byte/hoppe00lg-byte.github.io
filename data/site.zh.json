@@ -16,7 +16,7 @@
  "baseUrl": "https://insightbriefnews.com",
  "forms": {
   "endpoint": "https://formsubmit.co/ajax/contact@insightbriefnews.com",
-  "note": "FormSubmit（AJAX）地址。留空则使用 mailto 打开。"
+  "note": "表单提交（AJAX）地址。如果留空，它将作为 mailto 打开。"
  },
  "demo": false,
  "demoNotice": "本网站上的文章是示例内容，旨在演示屏幕配置和功能。出现的公司、人物、数据与事实无关。发布前，将 data/articles.json 替换为实际文章，并将 data/site.json 中的 demo 修改为 false。",
@@ -84,6 +84,10 @@
  ],
  "ticker": [
   {
+   "text": "美联储高级财务官员调查、银行准备金管理以及对家庭和企业的连锁反应",
+   "articleId": "fed-reserve-officer-survey-analysis-2026-20261129"
+  },
+  {
    "text": "ENHYPEN领衔西班牙Mad Cool 2027：K-Pop全球巡演经济学的量化重构",
    "articleId": "enhypen-mad-cool-2027-headliner-kpop-festival-revenue-20261128"
   },
@@ -94,10 +98,6 @@
   {
    "text": "2.4GW AI数据中心启动与15亿韩元贷款额度的经济博弈",
    "articleId": "ai-data-center-investment-mortgage-limit-analysis-20261128"
-  },
-  {
-   "text": "卢卡申科公开质疑普京领土主权逻辑：若依此论，俄罗斯疆土应归属蒙古",
-   "articleId": "lukashenko-putin-territory-geopolitical-impact-20261128"
   }
  ],
  "editorNote": {
@@ -109,11 +109,11 @@
  },
  "newsletter": {
   "title": "每周简报",
-  "desc": "每个星期五，我们都会通过一封邮件向您发送本周的研究和数据。",
+  "desc": "每个星期一，我们都会通过一封邮件向您发送本周的研究和数据。",
   "cta": "申请订阅",
   "email": "contact@insightbriefnews.com",
   "note": "该电子邮件地址仅用于发送简报，并且可以随时通过单个回复取消。",
-  "done": "您的订阅请求已收到。我们将从下周五开始向您发送简报。"
+  "done": "您的订阅请求已收到。我们将从下周一开始向您发送简报。"
  },
  "monetize": {
   "updated": "2026-11-23",
@@ -151,7 +151,7 @@
   ],
   "newsletterSponsor": {
    "name": "每周简报赞助商",
-   "where": "每周五发送的电子邮件顶部",
+   "where": "每周一发送的电子邮件顶部",
    "once": "150,000韩元/次",
    "month": "4次50万韩元",
    "note": "3~4行文字+1个logo，发送前检查材料"
