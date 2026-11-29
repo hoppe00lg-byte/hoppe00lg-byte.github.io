@@ -1002,9 +1002,8 @@
     row.appendChild(b);
     log.appendChild(row);
     scrollDown();
-    var label = b;
     setTimeout(function () {
-      if (label.parentNode) label.parentNode.removeChild(row);
+      if (row.parentNode) row.parentNode.removeChild(row);
       cb();
     }, 520 + Math.random() * 380);
   }
