@@ -85,6 +85,10 @@ window.__SITE__ = {
  ],
  "ticker": [
   {
+   "text": "계산서 — 연준 고위 재무책임자 설문과 75% 은행의 준비금 비중 78%",
+   "articleId": "reserve-balance-survey-2026-nov-30-20261130"
+  },
+  {
    "text": "Take That, ‘Dreamers’ 85,931 유닛으로 영국 차트 10번째 1위 달성",
    "articleId": "take-that-dreamers-uk-no1-2026-20261130"
   },
@@ -95,10 +99,6 @@ window.__SITE__ = {
   {
    "text": "미국 2025년 전력 변환·전송 손실 60%·효율 구조 심층 분석",
    "articleId": "energy-loss-60pct-us-2025-analysis-20261130"
-  },
-  {
-   "text": "연준 고위 재무책임자 설문, 은행 준비금 관리와 가계·기업 파급 효과",
-   "articleId": "fed-reserve-officer-survey-analysis-2026-20261129"
   }
  ],
  "editorNote": {
