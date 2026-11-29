@@ -1011,8 +1011,10 @@ PROMPT = """[작성 언어] ko — 본문·제목·소제목·요약·태그를 
    OECD·EU·IMF 공식 수치로 복지 모델의 재정 부담과 성장 정체를 맞춰봤다.'
 3. 첫 문단은 소제목 없이 2~3문장. 핵심 모순을 한 문장으로 세우고 근거의 출처를 밝힌다.
    '알아보겠습니다·살펴보겠습니다' 같은 도입과 인사말은 쓰지 않는다.
-4. H2 소제목 5개. 번호를 붙이지 않고 질문형('유럽은 GDP의 몇 %를 복지에 쓰나')이나
-   단정형('복지가 나쁜 게 아니라, 재원이 문제다')으로 쓴다. 각 절은 2~4문단.
+4. 소제목은 정확히 `##` 두 개로 시작하는 H2 5개다(###·#### 금지, 번호·기호 붙이지 않음).
+   질문형('유럽은 GDP의 몇 %를 복지에 쓰나')이나 단정형('복지가 나쁜 게 아니라, 재원이 문제다')으로 쓴다.
+   소제목 줄 다음에는 반드시 빈 줄 하나를 두고 본문을 시작한다(소제목과 본문을 한 줄에 붙이지 않는다).
+   각 절은 2~4문단이고, 첫 문단은 3문장 이내로 끊는다(한 문장은 80자 이내).
 5. 모든 문단에 기관명·수치·시점을 함께 쓴다.
    예) '프랑스 공공지출은 2025년 GDP의 57.2%로 EU 평균보다 7.7%포인트 높다(OECD, 2026년 9월).'
 6. 비교표 1개 이상: '| 항목 | 값 | 기준일 |' 형식의 마크다운 표로 같은 지표를 나라별·
@@ -1094,7 +1096,7 @@ PROMPT_LANG = """[작성 언어] {lang} — 제목·부제·소제목·요약·�
    맨 앞 날짜 금지, 물음표·느낌표 금지. {title_rule}
 2. 리드(deck): 서로 다른 숫자 3개를 먼저 나열하고 마지막 한 문장으로 이 기사가 무엇을 맞춰봤는지 못 박는다.
 3. 첫 문단은 소제목 없이 2~3문장. 핵심 모순을 한 문장으로 세우고 근거 출처를 밝힌다.
-4. H2 소제목 5개. 번호 없이 질문형이나 단정형. 각 절은 2~4문단.
+4. 소제목은 정확히 `##` 두 개로 시작하는 H2 5개(###·#### 금지). 번호 없이 질문형이나 단정형. 각 절은 2~4문단이고 첫 문단은 3문장 이내.
 5. 모든 문단에 기관명·수치·시점을 함께 쓴다.
 6. 비교표 1개 이상: '| 항목 | 값 | 기준일 |' 형식. 같은 지표를 나라별·연도별로 나란히 놓는다.
 7. 인용 1개: 자료에 실제 문장이 있을 때만 '> "quote"' 와 '> — 기관, 발표일'. 없는 인용을 만들지 않는다.
@@ -1307,12 +1309,59 @@ def recent_titles(articles: list[dict], category: str, days: int = 7) -> list[st
     return "\n".join(out) or "- (없음)"
 
 
+CLICHE_SWAP = [
+    ("을 시사한다", "을 보여준다"), ("를 시사한다", "를 보여준다"), ("시사한다", "보여준다"),
+    ("을 방증한다", "을 뒷받침한다"), ("를 방증한다", "를 뒷받침한다"), ("방증한다", "뒷받침한다"),
+    ("결론적으로, ", ""), ("결론적으로 ", ""), ("주목된다", "눈에 띈다"),
+    ("라고 할 수 있다", "이다"), ("할 전망이다", "할 것으로 보인다"),
+    ("가능성이 높다", "가능성이 있다"),
+]
+
+
+def scrub_cliches(text: str) -> str:
+    """상투적 AI 마무리 표현을 남기지 않는다(모델이 재작성에서도 놓칠 때의 마지막 그물)."""
+    for a, b in CLICHE_SWAP:
+        text = text.replace(a, b)
+    return text
+
+
+def normalise_headings(body: str) -> str:
+    """소제목을 `##` 한 단계로 맞추고, 소제목과 본문이 한 줄에 붙은 것도 떼어 놓는다."""
+    out: list[str] = []
+    for line in body.split("\n"):
+        if re.match(r"^\s{0,3}#{2,6}\s*\S", line):
+            text = re.sub(r"^\s{0,3}#{2,6}\s*", "", line).strip()
+            text = re.sub(r"^\d+[.)]\s*", "", text)
+            text = re.sub(r"^[①-⑳]\s*", "", text)
+            # '소제목? 본문…' 처럼 한 줄에 붙은 경우 소제목에서 끊는다.
+            head, rest = text, ""
+            m = re.match(r"^(.{6,60}?\?)\s+(.+)$", text)
+            if m:
+                head, rest = m.group(1), m.group(2)
+            else:
+                m2 = re.match(r"^([^.!?]{6,40}(?:한계|지점|구조|문제|이유|조건|배경|계산|비교|전망|의미|원인))\s+(.+)$", text)
+                if m2:
+                    head, rest = m2.group(1), m2.group(2)
+            if out and out[-1].strip():
+                out.append("")
+            out.append("## " + head.strip())
+            out.append("")
+            if rest.strip():
+                out.append(rest.strip())
+            continue
+        out.append(line)
+    return "\n".join(out)
+
+
 def clean_body(body: str, article_id: str, alt: str = "기사 주제를 보여 주는 에디토리얼 이미지") -> str:
     body = (body or "").replace("\r\n", "\n").strip()
+    body = normalise_headings(body)
+    body = scrub_cliches(body)
+    body = re.sub(r"\n{3,}", "\n\n", body)
     # 이미지 경로 강제: 본문에 이미지 한 줄이 없으면 첫 문단 뒤에 넣는다.
     # alt 문구는 그 언어로 넣어야 외국어판에 한국어가 섞이지 않는다.
     img = f"(assets/img/articles/{article_id}.jpg)"
-    body = re.sub(r"\]\((?:\.\./)*assets/img/articles/[^)]*\)", "]" + img, body)
+    body = re.sub(r"\]\((?:../)*assets/img/articles/[^)]*\)", "]" + img, body)
     if "assets/img/articles/" not in body:
         parts = body.split("\n\n", 1)
         body = parts[0] + f"\n\n![{alt}]{img}" + (
@@ -1350,9 +1399,9 @@ def style_problems(data: dict, lang: str = "ko") -> list[str]:
     measured = re.findall(r"\d+(?:[.,]\d+)?\s*(?:%|％|퍼센트|포인트|원|달러|유로|엔|위안|배)", deck)
     if len(re.findall(r"\d", deck)) < 3 or len(measured) < 2:
         problems.append("리드에 숫자 3개가 나열되지 않았다")
-    h2 = re.findall(r"^##\s+", body, flags=re.M)
+    h2 = re.findall(r"^#{2,6}\s+\S", body, flags=re.M)
     if len(h2) < 4:
-        problems.append(f"H2 소제목이 {len(h2)}개뿐이다(5개 필요)")
+        problems.append(f"소제목이 {len(h2)}개뿐이다(5개 필요)")
     if not re.search(r"^\|.+(?:\|\s*[-:]+\s*\|)", body, flags=re.M):
         problems.append("비교표(마크다운 표)가 없다")
     if re.search(r"^\s*[-*]\s+\S", body, flags=re.M):
@@ -1475,14 +1524,15 @@ def make_article(cat_id: str, pool: list[dict], articles: list[dict]) -> dict:
     src = [s for s in (data.get("sources") or [])
            if isinstance(s, dict) and str(s.get("url", "")).startswith("http")
            and "news.google.com" not in s.get("url", "")]
-    if len(src) < 2:
+    if len(src) < 8:
+        # 모델이 출처를 적게 준 경우 근거 풀에서 채운다(표준: 8~10개).
         for s in pool:
+            if len(src) >= 8:
+                break
             if s.get("url", "").startswith("http") and "news.google.com" not in s.get("url", ""):
                 entry = {"name": s.get("source") or "출처", "date": s.get("published") or "미상", "url": s["url"]}
                 if entry["url"] not in [x["url"] for x in src]:
                     src.append(entry)
-            if len(src) >= 3:
-                break
     article = {
         "id": article_id,
         "category": cat_id,
