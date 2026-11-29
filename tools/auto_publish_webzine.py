@@ -21,7 +21,8 @@ tools/i18n_data.py 가 기계번역 대신 그 원고를 그 언어판에 그대
   GEMINI_API_KEY    (필수) Google AI Studio 키
   GEMINI_MODEL      (선택) 첫 모델. 기본 gemini-3.5-flash → 폴백 체인
   GROQ_API_KEY      (선택) Groq 무료 플랜 키 — Gemini 크레딧이 막힐 때 0원으로 이어서 생성(2순위)
-  GROQ_MODEL        (선택) Groq 첫 모델. 기본 qwen/qwen3.8-27b → gpt-oss-120b → gpt-oss-20b
+  GROQ_MODEL        (선택) Groq 첫 모델. 기본 openai/gpt-oss-120b → gpt-oss-20b → qwen/qwen3.8-27b
+  GROQ_TPM          (선택) Groq 모델별 분당 토큰 한도(무료 기본 8000). 이 값으로 호출 간격을 벌린다
   AUTO_PUBLISH_MAX  (선택) 한 번에 발행할 최대 편수(기본 3, 상한 6)
   AUTO_PUBLISH_LANGS(선택) 국가별 원고를 쓸 언어(기본 ko,en,zh,ja)
   IB_SKIP_PUSH=1    (선택) 커밋·푸시를 하지 않는다(--dry-run 과 같음)
@@ -64,7 +65,15 @@ MODEL_CHAIN = ["gemini-3.5-flash", "gemini-flash-lite-latest", "gemini-3.1-flash
 # 이어지도록 Groq 무료 플랜(카드 불필요)을 2순위로 붙였다. GROQ_API_KEY 가 없으면 예전처럼
 # Gemini 만 쓴다(동작 변화 없음). 키가 있으면 Gemini 가 막힌 실행에서는 곧바로 Groq 으로 넘어간다.
 GROQ_ROOT = "https://api.groq.com/openai/v1"
-GROQ_MODEL_CHAIN = ["qwen/qwen3.8-27b", "openai/gpt-oss-120b", "openai/gpt-oss-20b"]
+# Groq 무료 플랜은 모델별 TPM 이 8,000 이라 한 번에 12,000~16,000 토큰을 요청하면 429 로 거절된다.
+# 그래서 (1) 프롬프트 길이로 입력 토큰을 어림해 남은 TPM 안에서 max_tokens 를 줄이고,
+#     (2) 분당 토큰 창을 로컬에서 계산해 호출 간격을 벌리고,
+#     (3) 429 를 받으면 retry-after 만큼 쉬고 max_tokens 를 낮춰 다시 시도한다.
+GROQ_MODEL_CHAIN = ["openai/gpt-oss-120b", "openai/gpt-oss-20b", "qwen/qwen3.8-27b"]
+GROQ_TPM = float(os.environ.get("GROQ_TPM", "8000"))       # 무료 플랜 모델별 분당 토큰 한도
+GROQ_TPM_MARGIN = 400                                      # 헤더·계산 오차 여유
+GROQ_WINDOW: list[tuple[float, int]] = []                  # (시각, 그 호출이 쓴 토큰 추정) — 분당 창
+_GROQ_LOCK = threading.Lock()
 _GEMINI_DOWN = [False]  # 이번 실행에서 Gemini 가 크레딧·권한으로 막혔는지(모델 체인 재시도 낭비 방지)
 
 # 국가별 원고 설정 — 같은 주제를 그 나라 독자의 통화·제도·사례로 다시 씁니다.
@@ -813,6 +822,34 @@ def _call_gemini(prompt: str, max_output_tokens: int = 12000, json_mode: bool = 
     raise GeminiError("모든 모델 실패: " + joined)
 
 
+def _groq_tokens(text: str) -> int:
+    """프롬프트·본문 길이로 토큰 수를 어림한다(한국어는 글자당 토큰이 많아 보수적으로 1.7자/토큰)."""
+    return int(len(text) / 1.7) + 80
+
+
+def _groq_wait(need: int) -> int:
+    """분당 토큰 창(GROQ_TPM)에 이번 호출 몫을 넣을 수 있을 때까지 기다린다.
+
+    무료 플랜은 모델별 8,000 TPM 이라 원고 한 편(입력+출력 6,000~7,000 토큰)이면
+    사실상 1분에 한 편꼴이다. 기다린 초를 돌려준다."""
+    waited = 0
+    while True:
+        now = time.time()
+        with _GROQ_LOCK:
+            GROQ_WINDOW[:] = [(t, n) for t, n in GROQ_WINDOW if now - t < 60]
+            used = sum(n for _, n in GROQ_WINDOW)
+            if used + need <= GROQ_TPM - GROQ_TPM_MARGIN or not GROQ_WINDOW:
+                GROQ_WINDOW.append((now, need))
+                return waited
+            oldest = min(t for t, _ in GROQ_WINDOW)
+            sleep_for = max(2.0, 61 - (now - oldest))
+        if waited > 300:
+            return waited
+        log(f"    · Groq 분당 토큰 창 대기 {sleep_for:.0f}초 (사용 {used:,} / 한도 {GROQ_TPM:,.0f})")
+        time.sleep(sleep_for)
+        waited += int(sleep_for)
+
+
 def _call_groq(prompt: str, max_output_tokens: int = 12000, json_mode: bool = True,
                temperature: float = 0.85, timeout: int = 240, attempts: int = 2) -> tuple[str, str]:
     """Groq 무료 플랜(OpenAI 호환 chat/completions)으로 같은 원고를 생성한다."""
@@ -821,21 +858,31 @@ def _call_groq(prompt: str, max_output_tokens: int = 12000, json_mode: bool = Tr
         raise GeminiError("GROQ_API_KEY 가 없습니다.")
     chain = [os.environ.get("GROQ_MODEL", "").strip()] + GROQ_MODEL_CHAIN
     chain = [m for i, m in enumerate(chain) if m and m not in chain[:i]]
+    est_in = _groq_tokens(prompt)
     errors = []
     for model in chain:
-        payload = {
-            "model": model,
-            "messages": [{"role": "user", "content": prompt}],
-            "temperature": temperature,
-            "top_p": 0.95,
-            "max_tokens": min(int(max_output_tokens), 16000),
-        }
-        if json_mode:
-            payload["response_format"] = {"type": "json_object"}
-        body = json.dumps(payload, ensure_ascii=False).encode("utf-8")
+        budget = int(GROQ_TPM - GROQ_TPM_MARGIN - est_in)
+        cap = min(int(max_output_tokens), budget, 16000)
+        if cap < 1200:
+            errors.append(f"{model} 건너뜀: 프롬프트 {est_in:,}토큰으로 분당 한도({GROQ_TPM:,.0f})에 출력 여유 없음")
+            continue
         headers = {"Content-Type": "application/json", "Authorization": f"Bearer {api_key}", "User-Agent": UA}
         for attempt in range(max(1, attempts)):
             _pace()
+            payload = {
+                "model": model,
+                "messages": [{"role": "user", "content": prompt}],
+                "temperature": temperature,
+                "top_p": 0.95,
+                "max_tokens": cap,
+            }
+            if json_mode:
+                payload["response_format"] = {"type": "json_object"}
+            if model.startswith("openai/gpt-oss"):
+                # 추론 토큰이 출력 한도를 잡아먹지 않게 낮춘다(원고는 JSON 본문만 필요).
+                payload["reasoning_effort"] = os.environ.get("GROQ_REASONING_EFFORT", "low")
+            body = json.dumps(payload, ensure_ascii=False).encode("utf-8")
+            _groq_wait(est_in + cap)
             try:
                 req = urllib.request.Request(f"{GROQ_ROOT}/chat/completions", data=body, headers=headers)
                 with urllib.request.urlopen(req, timeout=timeout) as r:
@@ -844,17 +891,35 @@ def _call_groq(prompt: str, max_output_tokens: int = 12000, json_mode: bool = Tr
                 text = (choice.get("message") or {}).get("content") or ""
                 if not text.strip():
                     raise GeminiError(f"빈 응답(finish_reason={choice.get('finish_reason')})")
+                used = (data.get("usage") or {})
+                log(f"    · Groq {model} OK — 토큰 입력 {used.get('prompt_tokens', '?')} / 출력 "
+                    f"{used.get('completion_tokens', '?')} (max_tokens {cap})")
                 return text, f"groq:{model}"
             except urllib.error.HTTPError as exc:
                 detail = ""
+                retry_after = 0
                 try:
-                    detail = exc.read().decode("utf-8", "replace")[:200]
+                    detail = exc.read().decode("utf-8", "replace")[:300]
                 except Exception:  # noqa: BLE001
                     pass
+                try:
+                    retry_after = int(float(exc.headers.get("retry-after") or 0))
+                except Exception:  # noqa: BLE001
+                    retry_after = 0
                 errors.append(f"{model} HTTP {exc.code}: {detail}")
-                if exc.code in (400, 401, 403, 404):
+                if exc.code in (401, 403, 402):
                     break
-                if exc.code in (429, 500, 503, 504):
+                if exc.code == 429:
+                    # 분당 토큰 한도면 창이 비기를 기다리고 출력 한도를 낮춰 다시 시도한다.
+                    if attempt >= max(1, attempts) - 1:
+                        break
+                    cap = max(1200, int(cap * 0.6))
+                    time.sleep(min(max(retry_after, 20), 65))
+                    continue
+                if exc.code in (400, 404):
+                    # 모델이 없거나 형식이 안 맞으면 다음 모델로 넘어간다.
+                    break
+                if exc.code in (500, 503, 504):
                     if attempt >= max(1, attempts) - 1:
                         break
                     time.sleep([8, 20][min(attempt, 1)])
@@ -1164,8 +1229,9 @@ def attach_variants(article: dict, cat_id: str, pool: list[dict], langs: list[st
             try:
                 blk = fut.result()
             except QuotaExhausted as exc:
-                log(f"    ! {lang} 할당량 소진: {exc}")
-                raise
+                # 한 언어의 할당량 소진으로 한국어 원고까지 버리지 않는다.
+                log(f"    ! {lang} 할당량 소진 — 이 언어만 건너뜁니다: {exc}")
+                continue
             except Exception as exc:  # noqa: BLE001
                 log(f"    ! {lang} 원고 실패: {exc}")
                 continue
@@ -1575,14 +1641,22 @@ def main() -> int:
         article["_fake"] = article.get("_model") == "fake"
         log(f"  제목: {article['title']}")
         log(f"  본문 {count_chars_no_space(article['body'])}자 · 출처 {len(article.get('sources') or [])}건 · 모델 {article.get('_model')}")
-        if len(langs) > 1:
-            log(f"  국가별 원고 {', '.join(l for l in langs if l != 'ko')} 병렬 작성…")
-        try:
-            variants = attach_variants(article, cat, pool, langs)
-        except QuotaExhausted as exc:
-            log(f"! 국가별 원고 중 할당량 소진 — 원고 있는 언어만 싣고 멈춥니다: {exc}")
+        if len(langs) > 1 and str(article.get("_model") or "").startswith("groq:"):
+            # Groq 무료 플랜은 모델별 8,000 TPM · 200,000 TPD 라서, 원고 한 편에 en·zh·ja 까지
+            # 쓰면 하루 발행 가능 편수가 8편 안쪽으로 줄어든다. 무료 엔진으로 도는 동안은
+            # 한국어 원고만 싣고(다른 언어는 기존 기계번역으로 매움) 하루 15편 발행을 지키다.
+            # Gemini 크레딧이 돌아오면 자동으로 다시 4개국어 원고를 쓴다.
+            log("  · Groq 무료 엔진 — 분당 토큰 한도 때문에 한국어 원고만 씁니다(다른 언어는 기계번역)")
             variants = {}
-            quota_out = True
+        else:
+            if len(langs) > 1:
+                log(f"  국가별 원고 {', '.join(l for l in langs if l != 'ko')} 병렬 작성…")
+            try:
+                variants = attach_variants(article, cat, pool, langs)
+            except QuotaExhausted as exc:
+                log(f"! 국가별 원고 중 할당량 소진 — 원고 있는 언어만 싣고 멈춥니다: {exc}")
+                variants = {}
+                quota_out = True
         article["_variants"] = variants
         missing = [l for l in langs if l != "ko" and l not in variants]
         if missing:
