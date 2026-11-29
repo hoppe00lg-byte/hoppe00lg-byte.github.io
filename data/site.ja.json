@@ -15,8 +15,8 @@
  },
  "baseUrl": "https://insightbriefnews.com",
  "forms": {
-  "endpoint": "",
-  "note": "Formspree アドレスを入れると、mailto の代わりにサーバーに送信されます。"
+  "endpoint": "https://formsubmit.co/ajax/contact@insightbriefnews.com",
+  "note": "FormSubmit（AJAX）のアドレス。空欄にすると mailto で開きます。"
  },
  "demo": false,
  "demoNotice": "このサイトの記事は、画面構成と機能を示すためのサンプルコンテンツです。登場する会社・人物・数値は実際の事実とは無関係です。実際に発行する前にdata/articles.jsonを実際の記事に置き換えて、data/site.jsonのdemoをfalseに変更してください。",

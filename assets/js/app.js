@@ -3206,6 +3206,58 @@
     var type = form.querySelector('[name="type"]');
     var status = $('#form-status');
 
+    /* 문의 폼 문구는 페이지 언어를 따릅니다(monetize.js의 뉴스레터 폼과 같은 방식). */
+    var CT = {
+      ko: {
+        labels: { tip: '제보', ad: '광고·협찬 문의', fix: '정정·반론 요청', general: '일반 문의' },
+        needBody: '제목과 내용을 입력해 주세요.',
+        needConsent: '연락처를 남기셨다면 개인정보 수집·이용에 동의해 주세요. 익명으로 보내려면 이름·연락처를 비워 두세요.',
+        sending: '전송 중입니다…',
+        done: '접수되었습니다. 확인 후 회신드리겠습니다.',
+        failed: '전송에 실패했습니다. ',
+        failedMail: ' 로 직접 보내 주세요.',
+        mailto: '메일 앱이 열립니다. 내용을 확인하고 전송해 주세요. (받는 사람: ', mailtoEnd: ')'
+      },
+      en: {
+        labels: { tip: 'Reader report', ad: 'Advertising/sponsorship', fix: 'Correction request', general: 'General inquiry' },
+        needBody: 'Please fill in the subject and the message.',
+        needConsent: 'You left contact details, so please agree to the collection and use of your personal information. To send anonymously, leave name and contact blank.',
+        sending: 'Sending…',
+        done: 'Received. We will review it and reply.',
+        failed: 'Sending failed. Please email us directly at ',
+        failedMail: '.',
+        mailto: 'Your mail app will open. Please check the message and send it. (To: ', mailtoEnd: ')'
+      },
+      ja: {
+        labels: { tip: '情報提供', ad: '広告・協賛の問い合わせ', fix: '訂正・反論の申し立て', general: '一般の問い合わせ' },
+        needBody: '件名と本文を入力してください。',
+        needConsent: '連絡先を記載された場合は、個人情報の収集・利用への同意をお願いします。匿名で送るには氏名・連絡先を空欄にしてください。',
+        sending: '送信中です…',
+        done: '受け付けました。確認のうえ返信いたします。',
+        failed: '送信できませんでした。',
+        failedMail: ' まで直接メールでお送りください。',
+        mailto: 'メールアプリが開きます。内容を確認して送信してください。（宛先: ', mailtoEnd: '）'
+      },
+      zh: {
+        labels: { tip: '读者线索', ad: '广告·赞助咨询', fix: '更正·反驳请求', general: '一般咨询' },
+        needBody: '请填写标题和内容。',
+        needConsent: '您填写了联系方式，请同意个人信息的收集与使用。如需匿名发送，请将姓名和联系方式留空。',
+        sending: '发送中…',
+        done: '已收到，我们会确认后回复您。',
+        failed: '发送失败，请直接发邮件至 ',
+        failedMail: '。',
+        mailto: '将打开邮件应用，请确认内容后发送。（收件人: ', mailtoEnd: '）'
+      }
+    }[IBLANG || 'ko'] || null;
+    if (!CT) CT = {
+      labels: { tip: '제보', ad: '광고·협찬 문의', fix: '정정·반론 요청', general: '일반 문의' },
+      needBody: '제목과 내용을 입력해 주세요.',
+      needConsent: '연락처를 남기셨다면 개인정보 수집·이용에 동의해 주세요.',
+      sending: '전송 중입니다…', done: '접수되었습니다. 확인 후 회신드리겠습니다.',
+      failed: '전송에 실패했습니다. ', failedMail: ' 로 직접 보내 주세요.',
+      mailto: '메일 앱이 열립니다. (받는 사람: ', mailtoEnd: ')'
+    };
+
     var emails = { tip: b.tipEmail, ad: b.adEmail, fix: b.tipEmail, general: b.email };
     if (type) {
       type.addEventListener('change', function () {
@@ -3224,10 +3276,10 @@
       var message = (fd.get('message') || '').toString().trim();
       var consent = fd.get('consent');
 
-      if (!subject || !message) { showStatus('제목과 내용을 입력해 주세요.'); return; }
-      if (!consent && (name || contact)) { showStatus('연락처를 남기셨다면 개인정보 수집·이용에 동의해 주세요. 익명으로 보내려면 이름·연락처를 비워 두세요.'); return; }
+      if (!subject || !message) { showStatus(CT.needBody); return; }
+      if (!consent && (name || contact)) { showStatus(CT.needConsent); return; }
 
-      var labels = { tip: '제보', ad: '광고·협찬 문의', fix: '정정·반론 요청', general: '일반 문의' };
+      var labels = CT.labels;
       var to = emails[t] || b.email;
       var body = [
         '문의 유형: ' + (labels[t] || t),
@@ -3243,16 +3295,48 @@
 
       var endpoint = (state.site.forms && state.site.forms.endpoint) || '';
       if (endpoint) {
-        showStatus('전송 중입니다…');
+        /* 실제 발송: 폼 값을 그대로 보내고, FormSubmit(AJAX)이면 제목·표 형식·캡차·회신 주소를 함께 넘깁니다. */
+        var out = new FormData();
+        out.append('inquiry_type', labels[t] || t);
+        out.append('name', name || '(익명)');
+        out.append('contact', contact || '(미기재)');
+        out.append('subject', subject);
+        out.append('message', message);
+        out.append('page', window.location.href);
+        out.append('sent_at', new Date().toISOString());
+        if (/formsubmit\.co/i.test(endpoint)) {
+          out.append('_subject', '[' + (labels[t] || t) + '] ' + subject);
+          out.append('_template', 'table');
+          out.append('_captcha', 'false');
+          if (/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(contact)) out.append('_replyto', contact);
+        }
+
+        showStatus(CT.sending);
         fetch(endpoint, {
           method: 'POST',
           headers: { 'Accept': 'application/json' },
-          body: fd
+          body: out
         }).then(function (r) {
-          if (r.ok) { form.reset(); showStatus('접수되었습니다. 확인 후 회신드리겠습니다.'); }
-          else throw new Error('fail');
+          return r.text().then(function (text) {
+            var data = null;
+            try { data = text ? JSON.parse(text) : null; } catch (err) { data = null; }
+            var bad = !r.ok || (data && (data.success === false || data.success === 'false'));
+            if (bad) {
+              var e2 = new Error((data && (data.message || data.error)) || ('HTTP ' + r.status));
+              e2.detail = (data && (data.message || data.error)) || ('HTTP ' + r.status);
+              throw e2;
+            }
+            return data;
+          });
+        }).then(function () {
+          form.reset();
+          if (type) {
+            var hint = $('#email-target');
+            if (hint) hint.textContent = emails[type.value] || b.email;
+          }
+          showStatus(CT.done);
         }).catch(function () {
-          showStatus('전송에 실패했습니다. ' + to + ' 로 직접 보내 주세요.');
+          showStatus(CT.failed + to + CT.failedMail);
         });
         return;
       }
@@ -3260,7 +3344,7 @@
       var mailto = 'mailto:' + to +
         '?subject=' + encodeURIComponent('[' + (labels[t] || t) + '] ' + subject) +
         '&body=' + encodeURIComponent(body);
-      showStatus('메일 앱이 열립니다. 내용을 확인하고 전송해 주세요. (받는 사람: ' + to + ')');
+      showStatus(CT.mailto + to + CT.mailtoEnd);
       window.location.href = mailto;
     });
 

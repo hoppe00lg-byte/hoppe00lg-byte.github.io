@@ -3,6 +3,8 @@
    - Supabase 프로젝트 insight-brief(gsyqduysdzoifvyovfsc)의 공개 publishable 키만 쓴다.
    - 구독: public.newsletter_subscribers 에 바로 INSERT (SELECT 권한 없음, RLS)
    - 문의: public.inquiries 에 INSERT (kind: ad·b2b·saju·other)
+   - 접수되면 FormSubmit(AJAX)으로 편집실 메일(contact@insightbriefnews.com → 대표 Gmail)에
+     알림 메일을 바로 보낸다. 메일이 실패해도 Supabase 기록은 남는다.
    - 실패하면 contact@insightbriefnews.com 메일 링크를 만들어 준다.
    마크업 계약
      <form data-ib-newsletter>            input[name=email], [data-ib-msg]
@@ -94,6 +96,49 @@
     return (p || 'index.html') + (window.location.hash || '');
   }
 
+  /* ---------------------------------------------------------------
+     접수 알림 메일 (FormSubmit AJAX)
+     정적 사이트라 서버가 없으므로, 접수 즉시 편집실 메일로 알림을 보낸다.
+     주소는 data/site.json 의 forms.endpoint 와 같고(없으면 아래 기본값),
+     메일이 실패해도 Supabase 접수 기록은 그대로 남는다.
+  --------------------------------------------------------------- */
+  var MAIL_FALLBACK = 'https://formsubmit.co/ajax/contact@insightbriefnews.com';
+
+  function mailEndpoint() {
+    var s = window.__SITE__;
+    var ep = (s && s.forms && s.forms.endpoint) || '';
+    return ep || MAIL_FALLBACK;
+  }
+
+  function notify(subject, rows, replyTo) {
+    var ep = mailEndpoint();
+    if (!ep) return Promise.resolve(false);
+    var fd = new FormData();
+    (rows || []).forEach(function (r) {
+      if (r && r[1] != null && r[1] !== '') fd.append(r[0], r[1]);
+    });
+    fd.append('보낸 페이지', sourceOf());
+    fd.append('접수 시각', new Date().toLocaleString('ko-KR'));
+    if (/formsubmit\.co/i.test(ep)) {
+      fd.append('_subject', subject);
+      fd.append('_template', 'table');
+      fd.append('_captcha', 'false');
+      if (replyTo && /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(replyTo)) fd.append('_replyto', replyTo);
+    }
+    return fetch(ep, {
+      method: 'POST',
+      headers: { 'Accept': 'application/json' },
+      body: fd
+    }).then(function (r) {
+      return r.text().then(function (text) {
+        var data = null;
+        try { data = text ? JSON.parse(text) : null; } catch (e) { data = null; }
+        var bad = !r.ok || (data && (data.success === false || data.success === 'false'));
+        return !bad;
+      });
+    }).catch(function () { return false; });
+  }
+
   function subscribe(email) {
     return post('newsletter_subscribers', {
       email: email,
@@ -155,6 +200,12 @@
     }
     busy(form, true);
     subscribe(email).then(function () {
+      /* 저장이 끝나면 편집실 메일로 바로 알린다(알림 실패는 접수 자체를 막지 않는다). */
+      return notify('[인사이트 브리프] 새 구독 신청 — ' + email, [
+        ['구분', '뉴스레터 구독 신청'],
+        ['이메일', email]
+      ], email);
+    }).then(function () {
       busy(form, false);
       form.classList.add('is-done');
       if (input) input.disabled = true;
@@ -209,6 +260,15 @@
 
     busy(form, true);
     inquire(data).then(function () {
+      /* DB 접수 후 편집실 메일로 알림(실패해도 접수 기록은 남는다). */
+      return notify('[인사이트 브리프] ' + (KIND_LABELS[kind] || '문의') + ' 접수', [
+        ['구분', KIND_LABELS[kind] || kind],
+        ['이름', data.name || '(미기재)'],
+        ['이메일', data.email || '(미기재)'],
+        ['연락처', data.phone || '(미기재)'],
+        ['내용', data.message]
+      ], data.email);
+    }).then(function () {
       busy(form, false);
       var done = document.createElement('div');
       done.className = 'mo-done';
@@ -258,6 +318,7 @@
   window.IBApi = {
     subscribe: subscribe,
     inquire: inquire,
+    notify: notify,
     mail: API.mail,
     kindLabels: KIND_LABELS
   };

@@ -15,8 +15,8 @@
  },
  "baseUrl": "https://insightbriefnews.com",
  "forms": {
-  "endpoint": "",
-  "note": "如果您输入 Formspree 地址，它将被发送到服务器而不是 mailto。"
+  "endpoint": "https://formsubmit.co/ajax/contact@insightbriefnews.com",
+  "note": "FormSubmit（AJAX）地址。留空则使用 mailto 打开。"
  },
  "demo": false,
  "demoNotice": "本网站上的文章是示例内容，旨在演示屏幕配置和功能。出现的公司、人物、数据与事实无关。发布前，将 data/articles.json 替换为实际文章，并将 data/site.json 中的 demo 修改为 false。",
