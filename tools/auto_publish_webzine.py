@@ -823,8 +823,12 @@ def _call_gemini(prompt: str, max_output_tokens: int = 12000, json_mode: bool = 
 
 
 def _groq_tokens(text: str) -> int:
-    """프롬프트·본문 길이로 토큰 수를 어림한다(한국어는 글자당 토큰이 많아 보수적으로 1.7자/토큰)."""
-    return int(len(text) / 1.7) + 80
+    """프롬프트·본문 길이로 토큰 수를 어림한다.
+
+    2026-11-29 실측(한국어 자료 프롬프트 7,791자 → 3,334토큰)에 맞춰 2.3자/토큰으로 잡았다.
+    너무 크게 잡으면 출력 여유(max_tokens)가 줄어 본문이 짧아지고, 너무 작으면 429를 받는다.
+    """
+    return int(len(text) / 2.3) + 80
 
 
 def _groq_wait(need: int) -> int:
