@@ -1418,17 +1418,20 @@
       });
     }
 
-    /* idle nudge */
+    /* idle nudge — at most twice between the reader's own messages */
+    var idleCount = 0;
     function resetIdle() {
       clearTimeout(idleTimer);
       idleTimer = setTimeout(function () {
         if (document.hidden) return;
         if (log && log.querySelector('.typing')) return;
-        seaSay([D.idle[(S.said + (S.idleN = (S.idleN || 0) + 1)) % D.idle.length]]);
+        if (idleCount >= 2) return;
+        idleCount++;
+        seaSay([D.idle[(S.said + idleCount) % D.idle.length]]);
       }, 90000);
     }
-    root.addEventListener('pointerdown', resetIdle);
-    root.addEventListener('keydown', resetIdle);
+    root.addEventListener('pointerdown', function () { idleCount = 0; resetIdle(); });
+    root.addEventListener('keydown', function () { idleCount = 0; resetIdle(); });
     resetIdle();
 
     var reset = root.querySelector('[data-st="reset"]');
