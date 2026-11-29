@@ -59,6 +59,51 @@ def article_content_strings():
     return out
 
 
+def jsonld_strings():
+    """한국어 원본 페이지의 구조화 데이터(<script type="application/ld+json">) 안 문자열.
+    마크업 치환은 script 안을 건너뛰므로 검색엔진·리치 결과가 읽는 이름·설명이
+    언어 페이지에 한국어로 남습니다. 여기서 같이 모아 기계번역해 두고,
+    tools/i18n_pages.py 의 localize_json_ld 가 사전으로 바꿉니다."""
+    out = []
+    seen = set()
+
+    def walk(node, add):
+        if isinstance(node, dict):
+            for v in node.values():
+                walk(v, add)
+        elif isinstance(node, list):
+            for v in node:
+                walk(v, add)
+        elif isinstance(node, str):
+            add(node)
+
+    for name in sorted(os.listdir(ROOT)):
+        if not name.endswith(".html"):
+            continue
+        try:
+            with open(os.path.join(ROOT, name), encoding="utf-8") as f:
+                src = f.read()
+        except OSError:
+            continue
+        if "ld+json" not in src:
+            continue
+        for m in re.finditer(r'<script[^>]*type="application/ld\+json"[^>]*>(.*?)</script>', src, re.S):
+            try:
+                doc = json.loads(m.group(1))
+            except Exception:
+                continue
+
+            def add(s):
+                key = re.sub(r"\s+", " ", s).strip()
+                if not key or not HANGUL.search(key) or len(key) > 1200 or key in seen:
+                    return
+                seen.add(key)
+                out.append(key)
+
+            walk(doc, add)
+    return out
+
+
 def load_sources():
     with open(UI_STRINGS, encoding="utf-8") as f:
         ui = json.load(f)
@@ -75,6 +120,11 @@ def load_sources():
         if len(t) > 1200:
             continue
         if t in seen:
+            continue
+        seen.add(t)
+        texts.append(t)
+    for t in jsonld_strings():
+        if t in art_strings or t in seen:
             continue
         seen.add(t)
         texts.append(t)

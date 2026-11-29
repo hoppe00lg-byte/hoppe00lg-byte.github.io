@@ -230,6 +230,63 @@ def translate_markup(src, lang):
     return "".join(rw.out)
 
 
+# ------------------------------------------------------------------ 구조화 데이터(JSON-LD)
+# <script type="application/ld+json"> 안은 마크업 치환에서 건너뛰므로, 검색엔진·리치 결과가
+# 읽는 이름·설명이 언어 페이지에서 한국어로 남습니다. 값(문자열)만 사전으로 바꿉니다.
+JSONLD_RE = re.compile(r'(<script[^>]*type="application/ld\+json"[^>]*>)(.*?)(</script>)', re.S)
+
+
+def localize_json_ld(src, lang):
+    dic = lang_dict(lang)
+    pats = []
+    for p in dic.get("patterns", []):
+        try:
+            pats.append((re.compile(p["re"]), re.sub(r"\$(\d)", r"\\g<\1>", p["rep"])))
+        except re.error:
+            pass
+
+    def tr(s):
+        if not HANGUL.search(s):
+            return s
+        core = re.sub(r"\s+", " ", s).strip()
+        v = dic["strings"].get(core)
+        if v is None:
+            for rx, rep in pats:
+                if rx.match(core):
+                    v = re.sub(r"\bweekday:", "", rx.sub(rep, core))
+                    break
+        return v if v else s
+
+    def repl(m):
+        head, body, tail = m.group(1), m.group(2), m.group(3)
+        if not HANGUL.search(body):
+            return m.group(0)
+        try:
+            doc = json.loads(body)
+        except Exception:
+            return m.group(0)
+        hit = [False]
+
+        def walk(node):
+            if isinstance(node, dict):
+                return {k: walk(v) for k, v in node.items()}
+            if isinstance(node, list):
+                return [walk(v) for v in node]
+            if isinstance(node, str):
+                out = tr(node)
+                if out != node:
+                    hit[0] = True
+                return out
+            return node
+
+        new = walk(doc)
+        if not hit[0]:
+            return m.group(0)
+        return head + json.dumps(new, ensure_ascii=False, indent=2) + tail
+
+    return JSONLD_RE.sub(repl, src)
+
+
 # ------------------------------------------------------------------ 블록 번역
 # 문장이 <b>·<a> 로 쪼개져 있어 사전 한 줄로는 자연스럽게 옮길 수 없는 문단은
 # 한국어 원본의 요소에 data-ib-block="키" 를 달고, data/i18n/blocks.json 의
@@ -688,6 +745,7 @@ def lang_page(src_name, lang, path_rel, canonical_url, title=None, description=N
     src = read(os.path.join(ROOT, src_name))
     src = translate_markup(src, lang)
     src = replace_blocks(src, lang)
+    src = localize_json_ld(src, lang)
     src = fix_today(src, lang)
     src = set_fonts(src, lang)
     src = normalize_title(src)

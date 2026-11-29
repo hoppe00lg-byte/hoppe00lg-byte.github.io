@@ -30,49 +30,65 @@
 <link rel="stylesheet" href="../assets/css/style.css?v=20261128a">
 <link rel="stylesheet" href="../assets/css/monetize.css?v=20261123m">
 <link rel="stylesheet" href="../assets/css/salary.css?v=20261123m">
-<script type="application/ld+json">
-{
+<script type="application/ld+json">{
   "@context": "https://schema.org",
   "@type": "WebApplication",
-  "name": "2027 급여·4대보험·연차·국민연금·실업급여 계산기",
+  "name": "Take-home pay, minimum wage & overtime calculator",
   "url": "https://insightbriefnews.com/salary.html",
   "applicationCategory": "BusinessApplication",
   "operatingSystem": "Any",
   "inLanguage": "ko",
-  "description": "2027년 최저임금 고시와 2027년 4대보험 요율을 반영해 회사 총지출과 근로자 실수령액, 연차유급휴가 발생일수, 국민연금 예상 수령액, 실업급여 수급자격과 예상 금액을 계산하는 무료 도구. 입력값은 서버로 전송하지 않습니다.",
-  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+  "description": "A free tool that calculates the company's total expenditure, actual employee salary, number of days of annual paid leave, expected national pension amount, and unemployment benefit eligibility and expected amount by reflecting the 2027 minimum wage notice and the 2027 four major insurance rates. Input values ​​are not sent to the server.",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "KRW"
+  },
   "isAccessibleForFree": true,
-  "publisher": { "@type": "Organization", "name": "INSIGHT BRIEF", "url": "https://insightbriefnews.com" }
-}
-</script>
-<script type="application/ld+json">
-{
+  "publisher": {
+    "@type": "Organization",
+    "name": "INSIGHT BRIEF",
+    "url": "https://insightbriefnews.com"
+  }
+}</script>
+<script type="application/ld+json">{
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "2027년 최저임금은 얼마인가요?",
-      "acceptedAnswer": { "@type": "Answer", "text": "2027년 적용 최저임금은 시간급 10,700원입니다. 주 소정근로 40시간, 월 환산 기준시간 209시간(주휴 8시간 포함)으로 계산한 월 환산액은 2,236,300원입니다. 고용노동부고시 제2026-60호(2026년 8월 5일)로 확정되었습니다." }
+      "name": "What is the minimum wage in 2027?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The minimum wage applicable in 2027 is 10,700 won per hour. The monthly conversion amount calculated based on 40 hours of weekly working hours and 209 standard monthly hours (including 8 hours of weekly rest) is 2,236,300 won. It was confirmed as Ministry of Employment and Labor Notice No. 2026-60 (August 5, 2026)."
+      }
     },
     {
       "@type": "Question",
-      "name": "2027년 4대보험 요율은 근로자와 사업주가 각각 얼마인가요?",
-      "acceptedAnswer": { "@type": "Answer", "text": "2027년 국민연금은 10%(근로자 5%·사업주 5%)로 확정됐고, 건강보험은 7.19%(각 3.595%)로 동결됐습니다. 장기요양보험은 건강보험료의 13.90%로 인상이 의결됐습니다. 고용보험 실업급여분은 현행 1.8%(각 0.9%)이고 2.0%(각 1.0%) 인상은 정부안으로 시행령 개정 전입니다. 산재보험은 사업주가 전액 부담하며 업종별 요율에 출퇴근재해 0.06%가 더해집니다." }
+      "name": "What are the four major insurance rates for workers and employers in 2027?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The national pension rate for 2027 was confirmed at 10% (5% for workers and 5% for employers), and health insurance was frozen at 7.19% (3.595% each). It was decided to increase long-term care insurance to 13.90% of health insurance premiums. The current employment insurance unemployment benefit is 1.8% (0.9% each), and the 2.0% (1.0% each) increase is a government plan and is before revision of the enforcement ordinance. Industrial accident insurance is fully borne by the employer, and 0.06% for commuting accidents is added to the industry-specific rate."
+      }
     },
     {
       "@type": "Question",
-      "name": "2027년 실업급여 하한액과 상한액은 얼마인가요?",
-      "acceptedAnswer": { "@type": "Answer", "text": "2027년 1월 1일 이후 이직자의 구직급여 하한액은 1일 68,480원입니다(최저임금 10,700원 × 8시간 × 80%). 상한액은 현행 시행령대로면 1일 68,100원이지만, 정부는 상한액을 하한액의 103%로 연동하는 개정안을 입법예고했습니다. 이 계산기는 두 기준을 모두 보여 줍니다." }
+      "name": "What are the lower and upper limits of unemployment benefits in 2027?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The lower limit of job-seeking benefits for those who change jobs after January 1, 2027 is 68,480 won per day (minimum wage 10,700 won × 8 hours × 80%). According to the current enforcement ordinance, the upper limit is 68,100 won per day, but the government has announced a revision to link the upper limit to 103% of the lower limit. This calculator shows both criteria."
+      }
     },
     {
       "@type": "Question",
-      "name": "연차유급휴가는 1년에 며칠 발생하나요?",
-      "acceptedAnswer": { "@type": "Answer", "text": "근로기준법 제60조에 따라 1년 미만 근로자는 1개월 개근마다 1일(최대 11일)이 발생하고, 1년 이상 80% 이상 출근하면 15일이 발생합니다. 3년 이상 계속 근로하면 최초 1년을 초과하는 매 2년마다 1일이 가산되어 최대 25일까지 늘어납니다." }
+      "name": "How many days of annual paid leave are available per year?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "According to Article 60 of the Labor Standards Act, employees who have been working for less than a year will accrue 1 day (up to 11 days) for every month of perfect attendance, and 15 days will be accrued for workers who attend work more than 80% of the time for more than a year. If you continue to work for three years or more, one day is added for every two years beyond the first year, up to a maximum of 25 days."
+      }
     }
   ]
-}
-</script>
+}</script>
 <link rel="stylesheet" href="../assets/css/nav.css?v=20261128a">
 <script nowprocket data-noptimize="1" data-cfasync="false" data-wpfc-render="false" seraph-accel-crit="1" data-no-defer="1" data-cmp-ab="2"> (function () { var script = document.createElement("script"); script.async = 1; script.setAttribute("data-cmp-ab","2"); script.src = 'https://emrldco.com/NjA3Mjc5.js?t=607279'; document.head.appendChild(script); })(); </script>
 <!-- IB:I18N-HEAD -->
