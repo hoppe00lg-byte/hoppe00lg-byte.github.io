@@ -123,7 +123,7 @@
 }
 .hero__lede{
   margin-top:10px;
-  max-width:52ch;
+  max-width:52ch;text-wrap:balance;
   font-size:clamp(13px,1.35vw,15px);
   line-height:1.75;
   color:rgba(255,255,255,.66);
@@ -186,8 +186,9 @@
 }
 .sec--dark .sec__head h2 i{color:var(--teal-soft)}
 .sec__head p{
-  font-size:12px;color:var(--muted);text-align:right;max-width:46ch;
-  letter-spacing:.01em;
+  font-size:12px;color:var(--muted);text-align:right;
+  max-width:40ch;letter-spacing:.01em;
+  text-wrap:balance;
 }
 .sec--dark .sec__head p{color:rgba(255,255,255,.5)}
 
