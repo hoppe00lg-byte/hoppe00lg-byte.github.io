@@ -31,6 +31,7 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="../assets/css/style.css?v=20261128a">
 <link rel="stylesheet" href="../assets/css/sea.css?v=20261129b">
+<link rel="stylesheet" href="../assets/css/sea-talk.css?v=20261130a">
 <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@type": "MusicGroup",
@@ -83,6 +84,8 @@
       <a href="#profile">Profile</a>
       <a href="#discography">Discography</a>
       <a href="#mv">MV</a>
+      <a href="#talk">Talk</a>
+      <a href="#drawer">Drawer</a>
       <a href="#novel">Novel</a>
       <a href="#sns">SNS</a>
     </nav>
@@ -325,11 +328,74 @@
     </div>
   </section>
 
+
+  <!-- ================= SEA TALK ================= -->
+  <section class="sec sec--talk" id="talk" aria-labelledby="sea-talk-title">
+    <div class="sec__in">
+      <div class="sec__head">
+        <h2 id="sea-talk-title">SEA Talk <i>04</i></h2>
+        <p>会話でセアを知っていこう。ボタンを選んでも、ひとこと打ってもいい。話すほどフォトカードが開きます。</p>
+      </div>
+      <div class="talk" data-sea-talk>
+        <div class="phone">
+          <div class="phone__top">
+            <img class="phone__ava" src="../assets/sea-cards/02-cafe.jpg" width="40" height="40" alt="セアのプロフィール" loading="lazy">
+            <div class="phone__who"><b>セア</b><span><i></i>いまオンライン</span></div>
+            <div class="phone__aff"><em>好感度</em><b data-st="aff">8</b></div>
+          </div>
+          <div class="log" data-st="log" aria-live="polite"></div>
+          <div class="chips" data-st="chips"></div>
+          <form class="form" data-st="form" autocomplete="off">
+            <input data-st="input" type="text" maxlength="200" placeholder="セアにひとこと…" aria-label="セアにひとこと…">
+            <button type="submit">送信</button>
+          </form>
+        </div>
+        <aside class="talk__side">
+          <div class="sidebox">
+            <h3>セア · SEA</h3>
+            <dl>
+            <div><dt>昼</dt><dd>契約社員・オフィス</dd></div>
+            <div><dt>夜</dt><dd>インディーシンガー</dd></div>
+            <div><dt>目印</dt><dd>銀の星ピン</dd></div>
+            <div><dt>目標</dt><dd>三十までに二十曲</dd></div>
+            </dl>
+          </div>
+          <div class="sidebox">
+            <h3>好感度</h3>
+            <div class="meter">
+              <div class="meter__hd"><span data-st="lv">人見知り</span><b data-st="pct">8%</b></div>
+              <div class="meter__bar"><i data-st="bar"></i></div>
+            </div>
+            <p class="talk__note">セアの言葉は、あらかじめ書いた台本とキーワードで動く演出です。会話・好感度・フォトカードはこのブラウザにだけ保存され、サーバーには送られません。</p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= DRAWER ================= -->
+  <section class="sec sec--drawer" id="drawer" aria-labelledby="sea-drawer-title">
+    <div class="sec__in">
+      <div class="sec__head">
+        <h2 id="sea-drawer-title">My Drawer <i>05</i></h2>
+        <p>話したり曲を聴いたりすると、ひとつずつロックが外れます。カードを押すと大きく見て保存できます。</p>
+      </div>
+      <div class="dr" data-sea-drawer>
+        <div class="dr__bar">
+          <b>セアのフォト引き出し</b>
+          <span>8枚 · 会話で解放</span>
+          <div class="dr__prog"><u><i data-st="prog"></i></u><em data-st="count">1 / 8</em></div>
+        </div>
+        <div class="cards" data-st="cards"></div>
+      </div>
+    </div>
+  </section>
+
   <!-- ================= NOVEL / DRAMA ================= -->
   <section class="sec" id="novel" aria-labelledby="sea-novel-title">
     <div class="sec__in">
       <div class="sec__head">
-        <h2 id="sea-novel-title">Novel <i>04</i></h2>
+        <h2 id="sea-novel-title">Novel <i>06</i></h2>
         <p>歌になった物語 — ショートドラマ80話・Naverウェブ小説</p>
       </div>
       <div class="nv">
@@ -361,7 +427,7 @@
   <section class="sec sec--paper" id="sns" aria-labelledby="sea-sns-title">
     <div class="sec__in">
       <div class="sec__head">
-        <h2 id="sea-sns-title">Official SNS <i>05</i></h2>
+        <h2 id="sea-sns-title">Official SNS <i>07</i></h2>
         <p>公式アカウントのみ。最新情報はYouTubeとInstagramに先に出ます。</p>
       </div>
       <div class="sns">
@@ -448,5 +514,20 @@
 </script>
 <script src="data/i18n.fallback.js?v=20261124a"></script>
 <script src="../assets/js/i18n.js?v=20261124a"></script>
+
+<div class="lb" data-sea-lb role="dialog" aria-modal="true" aria-label="フォトカードを大きく見る">
+  <button class="lb__x" type="button" aria-label="閉じる">✕</button>
+  <button class="lb__nav lb__nav--prev" type="button" aria-label="前のカード">‹</button>
+  <button class="lb__nav lb__nav--next" type="button" aria-label="次のカード">›</button>
+  <div class="lb__in">
+    <img class="lb__img" alt="" width="750" height="1000">
+    <div class="lb__cap">
+      <div><b></b><span></span></div>
+      <a class="lb__dl" download>保存</a>
+    </div>
+  </div>
+</div>
+<div class="toast" data-sea-toast role="status" aria-live="polite"><img src="../assets/sea-cards/01-sunset.jpg" alt=""><div><b>新しいフォトカード</b><span></span></div></div>
+<script src="../assets/js/sea-talk.js?v=20261130a" defer></script>
 </body>
 </html>

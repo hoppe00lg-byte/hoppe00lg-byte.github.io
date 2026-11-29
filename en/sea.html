@@ -31,6 +31,7 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="../assets/css/style.css?v=20261128a">
 <link rel="stylesheet" href="../assets/css/sea.css?v=20261129b">
+<link rel="stylesheet" href="../assets/css/sea-talk.css?v=20261130a">
 <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@type": "MusicGroup",
@@ -83,6 +84,8 @@
       <a href="#profile">Profile</a>
       <a href="#discography">Discography</a>
       <a href="#mv">MV</a>
+      <a href="#talk">Talk</a>
+      <a href="#drawer">Drawer</a>
       <a href="#novel">Novel</a>
       <a href="#sns">SNS</a>
     </nav>
@@ -325,11 +328,74 @@
     </div>
   </section>
 
+
+  <!-- ================= SEA TALK ================= -->
+  <section class="sec sec--talk" id="talk" aria-labelledby="sea-talk-title">
+    <div class="sec__in">
+      <div class="sec__head">
+        <h2 id="sea-talk-title">SEA Talk <i>04</i></h2>
+        <p>Get to know SEA by talking. Pick a line or just type — the more you talk, the more photocards open.</p>
+      </div>
+      <div class="talk" data-sea-talk>
+        <div class="phone">
+          <div class="phone__top">
+            <img class="phone__ava" src="../assets/sea-cards/02-cafe.jpg" width="40" height="40" alt="SEA profile" loading="lazy">
+            <div class="phone__who"><b>SEA</b><span><i></i>online now</span></div>
+            <div class="phone__aff"><em>Affinity</em><b data-st="aff">8</b></div>
+          </div>
+          <div class="log" data-st="log" aria-live="polite"></div>
+          <div class="chips" data-st="chips"></div>
+          <form class="form" data-st="form" autocomplete="off">
+            <input data-st="input" type="text" maxlength="200" placeholder="Say something to SEA…" aria-label="Say something to SEA…">
+            <button type="submit">Send</button>
+          </form>
+        </div>
+        <aside class="talk__side">
+          <div class="sidebox">
+            <h3>SEA</h3>
+            <dl>
+            <div><dt>Day</dt><dd>Office contract work</dd></div>
+            <div><dt>Night</dt><dd>Indie singer-songwriter</dd></div>
+            <div><dt>Mark</dt><dd>Silver star pin</dd></div>
+            <div><dt>Goal</dt><dd>Twenty songs before 30</dd></div>
+            </dl>
+          </div>
+          <div class="sidebox">
+            <h3>Affinity</h3>
+            <div class="meter">
+              <div class="meter__hd"><span data-st="lv">Shy</span><b data-st="pct">8%</b></div>
+              <div class="meter__bar"><i data-st="bar"></i></div>
+            </div>
+            <p class="talk__note">SEA's replies come from a written script and keyword rules — a performance, not a live AI. Your chat, affinity and cards stay in this browser; nothing is sent to a server.</p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= DRAWER ================= -->
+  <section class="sec sec--drawer" id="drawer" aria-labelledby="sea-drawer-title">
+    <div class="sec__in">
+      <div class="sec__head">
+        <h2 id="sea-drawer-title">My Drawer <i>05</i></h2>
+        <p>Talking and listening unlock them one by one. Tap a card to view it full size and save it.</p>
+      </div>
+      <div class="dr" data-sea-drawer>
+        <div class="dr__bar">
+          <b>SEA's photo drawer</b>
+          <span>8 cards · unlocked by talking</span>
+          <div class="dr__prog"><u><i data-st="prog"></i></u><em data-st="count">1 / 8</em></div>
+        </div>
+        <div class="cards" data-st="cards"></div>
+      </div>
+    </div>
+  </section>
+
   <!-- ================= NOVEL / DRAMA ================= -->
   <section class="sec" id="novel" aria-labelledby="sea-novel-title">
     <div class="sec__in">
       <div class="sec__head">
-        <h2 id="sea-novel-title">Novel <i>04</i></h2>
+        <h2 id="sea-novel-title">Novel <i>06</i></h2>
         <p>The story behind the songs — an 80-episode short-form drama and a Naver web novel</p>
       </div>
       <div class="nv">
@@ -361,7 +427,7 @@
   <section class="sec sec--paper" id="sns" aria-labelledby="sea-sns-title">
     <div class="sec__in">
       <div class="sec__head">
-        <h2 id="sea-sns-title">Official SNS <i>05</i></h2>
+        <h2 id="sea-sns-title">Official SNS <i>07</i></h2>
         <p>Official accounts only. News lands on YouTube and Instagram first.</p>
       </div>
       <div class="sns">
@@ -448,5 +514,20 @@
 </script>
 <script src="data/i18n.fallback.js?v=20261124a"></script>
 <script src="../assets/js/i18n.js?v=20261124a"></script>
+
+<div class="lb" data-sea-lb role="dialog" aria-modal="true" aria-label="Photocard viewer">
+  <button class="lb__x" type="button" aria-label="Close">✕</button>
+  <button class="lb__nav lb__nav--prev" type="button" aria-label="Previous card">‹</button>
+  <button class="lb__nav lb__nav--next" type="button" aria-label="Next card">›</button>
+  <div class="lb__in">
+    <img class="lb__img" alt="" width="750" height="1000">
+    <div class="lb__cap">
+      <div><b></b><span></span></div>
+      <a class="lb__dl" download>Save</a>
+    </div>
+  </div>
+</div>
+<div class="toast" data-sea-toast role="status" aria-live="polite"><img src="../assets/sea-cards/01-sunset.jpg" alt=""><div><b>New photocard</b><span></span></div></div>
+<script src="../assets/js/sea-talk.js?v=20261130a" defer></script>
 </body>
 </html>

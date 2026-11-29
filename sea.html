@@ -31,6 +31,7 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="assets/css/style.css?v=20261128a">
 <link rel="stylesheet" href="assets/css/sea.css?v=20261129b">
+<link rel="stylesheet" href="assets/css/sea-talk.css?v=20261130a">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -81,6 +82,8 @@
       <a href="#profile">Profile</a>
       <a href="#discography">Discography</a>
       <a href="#mv">MV</a>
+      <a href="#talk">Talk</a>
+      <a href="#drawer">Drawer</a>
       <a href="#novel">Novel</a>
       <a href="#sns">SNS</a>
     </nav>
@@ -323,11 +326,74 @@
     </div>
   </section>
 
+
+  <!-- ================= SEA TALK ================= -->
+  <section class="sec sec--talk" id="talk" aria-labelledby="sea-talk-title">
+    <div class="sec__in">
+      <div class="sec__head">
+        <h2 id="sea-talk-title">SEA Talk <i>04</i></h2>
+        <p>대화로 세아를 알아가세요. 버튼을 골라도 되고, 한 마디 그냥 써도 됩니다. 이야기가 쌓이면 포토카드가 열립니다.</p>
+      </div>
+      <div class="talk" data-sea-talk>
+        <div class="phone">
+          <div class="phone__top">
+            <img class="phone__ava" src="assets/sea-cards/02-cafe.jpg" width="40" height="40" alt="세아 프로필" loading="lazy">
+            <div class="phone__who"><b>세아</b><span><i></i>지금 접속 중</span></div>
+            <div class="phone__aff"><em>호감도</em><b data-st="aff">8</b></div>
+          </div>
+          <div class="log" data-st="log" aria-live="polite"></div>
+          <div class="chips" data-st="chips"></div>
+          <form class="form" data-st="form" autocomplete="off">
+            <input data-st="input" type="text" maxlength="200" placeholder="세아에게 한 마디…" aria-label="세아에게 한 마디…">
+            <button type="submit">보내기</button>
+          </form>
+        </div>
+        <aside class="talk__side">
+          <div class="sidebox">
+            <h3>세아 · SEA</h3>
+            <dl>
+            <div><dt>낮</dt><dd>계약직, 사무실</dd></div>
+            <div><dt>밤</dt><dd>인디 싱어송라이터</dd></div>
+            <div><dt>표식</dt><dd>은색 별 머리핀</dd></div>
+            <div><dt>목표</dt><dd>서른 전에 스무 곡</dd></div>
+            </dl>
+          </div>
+          <div class="sidebox">
+            <h3>호감도</h3>
+            <div class="meter">
+              <div class="meter__hd"><span data-st="lv">낯가림</span><b data-st="pct">8%</b></div>
+              <div class="meter__bar"><i data-st="bar"></i></div>
+            </div>
+            <p class="talk__note">세아의 말은 미리 쓴 대본과 키워드로 움직이는 연출입니다. 대화·호감도·포토카드는 이 브라우저에만 저장되고 서버로 보내지 않습니다.</p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= DRAWER ================= -->
+  <section class="sec sec--drawer" id="drawer" aria-labelledby="sea-drawer-title">
+    <div class="sec__in">
+      <div class="sec__head">
+        <h2 id="sea-drawer-title">My Drawer <i>05</i></h2>
+        <p>대화를 나누고 곡을 들으면 잠금이 하나씩 풀립니다. 카드를 누르면 크게 보고 저장할 수 있어요.</p>
+      </div>
+      <div class="dr" data-sea-drawer>
+        <div class="dr__bar">
+          <b>세아의 포토 서랍</b>
+          <span>8장 · 대화로 해금</span>
+          <div class="dr__prog"><u><i data-st="prog"></i></u><em data-st="count">1 / 8</em></div>
+        </div>
+        <div class="cards" data-st="cards"></div>
+      </div>
+    </div>
+  </section>
+
   <!-- ================= NOVEL / DRAMA ================= -->
   <section class="sec" id="novel" aria-labelledby="sea-novel-title">
     <div class="sec__in">
       <div class="sec__head">
-        <h2 id="sea-novel-title">Novel <i>04</i></h2>
+        <h2 id="sea-novel-title">Novel <i>06</i></h2>
         <p>노래가 된 이야기 — 숏폼 드라마 80부작 · 네이버 웹소설</p>
       </div>
       <div class="nv">
@@ -359,7 +425,7 @@
   <section class="sec sec--paper" id="sns" aria-labelledby="sea-sns-title">
     <div class="sec__in">
       <div class="sec__head">
-        <h2 id="sea-sns-title">Official SNS <i>05</i></h2>
+        <h2 id="sea-sns-title">Official SNS <i>07</i></h2>
         <p>공식 계정만 모았습니다. 새 소식은 유튜브와 인스타그램에 먼저 올라옵니다.</p>
       </div>
       <div class="sns">
@@ -444,5 +510,20 @@
   });
 })();
 </script>
+
+<div class="lb" data-sea-lb role="dialog" aria-modal="true" aria-label="포토카드 크게 보기">
+  <button class="lb__x" type="button" aria-label="닫기">✕</button>
+  <button class="lb__nav lb__nav--prev" type="button" aria-label="이전 카드">‹</button>
+  <button class="lb__nav lb__nav--next" type="button" aria-label="다음 카드">›</button>
+  <div class="lb__in">
+    <img class="lb__img" alt="" width="750" height="1000">
+    <div class="lb__cap">
+      <div><b></b><span></span></div>
+      <a class="lb__dl" download>저장</a>
+    </div>
+  </div>
+</div>
+<div class="toast" data-sea-toast role="status" aria-live="polite"><img src="assets/sea-cards/01-sunset.jpg" alt=""><div><b>새 포토카드</b><span></span></div></div>
+<script src="assets/js/sea-talk.js?v=20261130a" defer></script>
 </body>
 </html>
