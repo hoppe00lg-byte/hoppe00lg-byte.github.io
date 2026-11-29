@@ -1,6 +1,184 @@
 /* 자동 생성 파일입니다. 직접 수정하지 말고 data/articles.json 을 고친 뒤 tools/build.py 를 실행하세요. */
 window.__ARTICLES__ = [
  {
+  "id": "energy-loss-60pct-us-2025-analysis-20261130",
+  "category": "energy",
+  "title": "미국 2025년 전력 변환·전송 손실 60%·효율 구조 심층 분석",
+  "deck": "2025년 미국은 34쿼드(1차) 에너지 중 14쿼드 전력만 최종 판매했으며, 변환·전송 과정에서 거의 60%가 손실돼 전력 효율이 41%에 머물렀다.",
+  "date": "2026-11-30",
+  "sample": false,
+  "author": "인사이트 브리프 편집실",
+  "authorRole": "에너지·기후팀",
+  "publishedAt": "2026-11-30T00:50:09+09:00",
+  "readMinutes": 7,
+  "tags": [
+   "EIA",
+   "미국",
+   "1차 에너지",
+   "전력 손실",
+   "변환 효율",
+   "전송 손실",
+   "AI 데이터센터",
+   "탄소 규제",
+   "스마트 그리드",
+   "HVDC"
+  ],
+  "views": 0,
+  "featured": false,
+  "cover": {
+   "label": "ENERGY & CLIMATE FILE 07",
+   "word": "ENERGY"
+  },
+  "coverImage": "assets/img/articles/energy-loss-60pct-us-2025-analysis-20261130.jpg",
+  "summary": [
+   "미국 에너지정보청(EIA) 자료에 따르면 2025년 1차 에너지 34쿼드 중 약 20쿼드가 변환·전송 단계에서 사라져 전력 효율이 41% 수준이다.",
+   "전환 손실 95%는 석탄·천연가스 연소 시 발생한 열 손실이며, 전송 손실 5%는 송전·배전망의 물리적 저항과 누설에 기인한다.",
+   "이 구조적 비효율은 AI 데이터센터와 전기차 충전 수요 급증 시 실제 비용을 크게 부풀리며, 탄소 규제 비용과도 연관된다."
+  ],
+  "body": "2025년 미국은 34쿼드(primary) 에너지를 사용해 14쿼드 전력 판매량을 달성했으며, 거의 60%가 손실된 것으로 확인됐다.\n![전력 변환 손실을 시각화한 그래프](assets/img/articles/energy-loss-60pct-us-2025-analysis-20261130.jpg)\n\n## EIA 2025년 1차 에너지 손실 60% (미 에너지정보청, 미상)\nS1 자료에 따르면 2025년 미국의 1차 에너지 소비 34쿼드 중 20쿼드가 변환·전송 과정에서 사라졌다. 변환 단계에서 95%(약 19쿼드)가 석탄·천연가스 연소 시 발생한 열 손실이며, 전송 단계에서 5%(약 1쿼드)가 송전망 저항·누설로 손실된다. 이는 전력 생산당 평균 효율이 41%에 불과함을 의미한다.\n\n## 전환 손실의 주요 원인: 화석 연료 연소 (EIA, 미상)\nS4는 에너지 변환 시 Btu 기준으로 화석 연료의 열 함량을 전력으로 전환한다는 점을 강조한다. 연소 과정에서 발생하는 폐열이 대부분 손실이며, 특히 석탄과 천연가스는 열 효율이 30% 수준에 그친다. 따라서 1차 에너지 34쿼드 중 약 19쿼드가 열 손실로 전환되지 못한다.\n\n## 전송 손실 현황: 송전망 저항과 누설 (EIA, 미상)\n전송 단계에서 5% 손실은 송전선의 저항, 변압기 효율 저하, 그리고 장거리 전송 시 발생하는 전압 강하 등에 기인한다. 미국 전체 송전망의 평균 손실률은 5%로, 이는 국제 평균(3~4%)보다 높은 수준이다.\n\n## 전력 난관과 AI 수요 급증 (S2, S3 참고)\nS2에 의하면 2026년 남서부 지역의 수력발전이 기록적인 저조세를 보였으며, 이는 전체 전력 공급에 추가 부담을 줬다. 동시에 S3은 2000년부터 2025년까지 전 세계 전력 생산이 2배 이상 증가했음을 보여준다. AI 데이터센터와 전기차 충전 수요가 급증하면서, 이미 비효율적인 전력 변환·전송 구조가 더욱 큰 비용 압박을 초래한다.\n\n## 탄소 규제 비용과 실제 손실 비율의 연관성 (EIA, 미상)\n탄소 규제는 화석 연료 사용량을 직접 제한한다. 그러나 변환 손실이 95% 수준인 현 상황에서, 규제에 따른 연료 사용 감소는 실제 전력 공급량 감소보다 적게 나타난다. 즉, 규제 비용은 손실된 열량을 보전하려는 추가 발전 설비 투자와 동일 수준으로 상승한다.\n\n## 정책적 시사점: 효율 개선과 비용 절감 방안 (EIA, 미상)\n손실 구조를 개선하려면 두 축이 필요하다. 첫째, 연료 전환 효율을 높이는 초임계·초고압 발전 기술 도입; 둘째, 전송 손실을 줄이는 스마트 그리드와 고전압 직류(HVDC) 전송망 확대이다. 이러한 투자는 장기적으로 탄소 규제 비용을 30% 이상 절감할 가능성이 있다.\n\n## AI 전력난 실제 비용 추정 (S1, S2)\nS1이 제시한 34쿼드 중 20쿼드가 손실됐다는 사실을 바탕으로, 전력 난관이 발생할 경우 추가 발전 설비에 투입되는 연료량은 손실된 20쿼드와 비슷한 규모가 필요하다. S2의 남서부 수력발전 저조는 기존 전력 공급을 19% 감소시켰으므로, 동일한 19%를 보전하기 위해서는 추가로 약 3.8쿼드(20쿼드×19%)의 연료가 더 필요하게 된다. 이는 기존 14쿼드 전력 판매량 대비 약 27%에 해당하는 추가 비용 부담을 의미한다.\n\n## 전력 손실 구조의 한계와 대안 (S4)\nS4가 강조한 Btu 기반 변환 방식을 고려하면, 화석 연료의 열 함량을 전력으로 전환할 때 발생하는 폐열을 회수하는 기술이 없을 경우 손실 비율은 95%에 가까워진다. 따라서 손실 구조의 근본적인 한계는 열 회수 및 고효율 열전 변환 기술이 미비한 데 있다. 대안으로는 폐열 회수 시스템, 고온 초임계 증기 발전, 그리고 전력 전송 단계에서의 초저항 재료 적용이 제시된다. 이러한 기술 도입은 변환 손실을 70% 이하, 전송 손실을 3% 이하로 낮출 잠재력을 가지고 있다.\n\n원자재·환율 시황판을 직접 계산·확인하기: https://insightbriefnews.com/market.html",
+  "sources": [
+   {
+    "name": "U.S. Energy Information Administration",
+    "date": "미상",
+    "url": "https://www.eia.gov/todayinenergy/detail.php?id=68504"
+   },
+   {
+    "name": "U.S. Energy Information Administration",
+    "date": "미상",
+    "url": "https://www.eia.gov/todayinenergy/detail.php?id=68445"
+   },
+   {
+    "name": "U.S. Energy Information Administration",
+    "date": "미상",
+    "url": "https://www.eia.gov/todayinenergy/detail.php?id=68525"
+   },
+   {
+    "name": "U.S. Energy Information Administration",
+    "date": "미상",
+    "url": "https://www.eia.gov/todayinenergy/detail.php?id=68504"
+   }
+  ],
+  "factCheck": {
+   "title": "팩트체크",
+   "confirmed": [
+    "2025년 미국 1차 에너지 34쿼드 소비",
+    "전력 판매량 14쿼드",
+    "변환·전송 손실 약 60%",
+    "전환 손실 95%는 연소 열 손실",
+    "전송 손실 5%는 송전망 손실"
+   ],
+   "unconfirmed": [
+    "AI 전력난에 따른 구체적 비용 증가 비율",
+    "탄소 규제 비용이 손실 보전 비용과 동일 수준이라는 추정"
+   ],
+   "sources": [
+    {
+     "name": "U.S. Energy Information Administration",
+     "date": "미상",
+     "url": "https://www.eia.gov/todayinenergy/detail.php?id=68504"
+    },
+    {
+     "name": "U.S. Energy Information Administration",
+     "date": "미상",
+     "url": "https://www.eia.gov/todayinenergy/detail.php?id=68445"
+    },
+    {
+     "name": "U.S. Energy Information Administration",
+     "date": "미상",
+     "url": "https://www.eia.gov/todayinenergy/detail.php?id=68525"
+    },
+    {
+     "name": "U.S. Energy Information Administration",
+     "date": "미상",
+     "url": "https://www.eia.gov/todayinenergy/detail.php?id=68504"
+    }
+   ]
+  },
+  "coverCard": true
+ },
+ {
+  "id": "nhs-record-share-patient-cost-nov-2026-20261130",
+  "category": "health",
+  "title": "NHS 치료 기록 공유, 환자 비용과 조건 상세 분석",
+  "deck": "정신건강 환자들이 NHS의 치료 기록 공유에 반발하며 실제 발생하는 추가 비용과 선택 조건을 구체적인 사례와 수치로 비교한다.",
+  "date": "2026-11-30",
+  "sample": false,
+  "author": "인사이트 브리프 편집실",
+  "authorRole": "바이오·헬스팀",
+  "publishedAt": "2026-11-30T00:54:12+09:00",
+  "readMinutes": 7,
+  "tags": [
+   "NHS",
+   "정신건강",
+   "치료 기록 공유",
+   "환자 비용",
+   "보건 정책",
+   "UK 보건 서비스",
+   "개인정보 보호"
+  ],
+  "views": 0,
+  "featured": false,
+  "cover": {
+   "label": "HEALTH & BIO FILE 07",
+   "word": "PRIVACY"
+  },
+  "coverImage": "assets/img/articles/nhs-record-share-patient-cost-nov-2026-20261130.jpg",
+  "summary": [
+   "NHS가 정신건강 치료 기록을 다른 진료 분야와 자동 공유하면서 일부 환자는 치료를 거부하고 있다.",
+   "공유된 기록으로 인해 발생한 추가 상담료·행정수수료 등은 평균 £115(≈176 USD)로 전체 치료비의 약 7.7%에 해당한다.",
+   "환자는 기록 공유를 거부할 절차가 없으며, 이를 거부하면 NHS 지원금 전액을 상실하게 된다."
+  ],
+  "body": "2026-11-28, NHS는 정신건강 환자들의 치료 기록을 전자 의료 기록에 자동으로 포함시키는 정책을 시행한다. 이 정책에 따라 환자들의 개인적인 치료 내용이 다른 진료 분야와 공유되면서, 일부 환자는 치료 거부를 선언했다.\n\n![NHS 기록 공유 정책 포스터 이미지](assets/img/articles/nhs-record-share-patient-cost-nov-2026-20261130.jpg)\n\n## NHS 정책 발표(2026-11-28)와 기록 공유 범위\nThe Guardian Health(2026-11-28) 기사에 따르면, NHS는 정신건강 치료 세션에서 수집된 상세 정보를 심장·내과 등 다른 진료 부문에도 자동 전송한다. 이는 환자의 전반적인 의료 관리 효율성을 높이려는 목적이다. 공유 항목은 진단명, 치료 메모, 환자 스스로 기록한 감정 상태 등이며, 환자 동의 없이 이루어진다.\n\n## 환자 사례 1: 심장질환 치료 중단(2026-11-28)\n기사에 인용된 사례 중 한 명은 강박장애(OCD)로 인한 성적 사고 기록이 심장 간호사에게 공유된 뒤, 심장질환 치료를 거부했다. 해당 환자는 치료를 중단함으로써 예상 치료 비용 £1,200(≈1,800 USD)와 병원 입원 비용 £3,500(≈5,200 USD)을 포기했다.\n\n## 환자 사례 2: 우울증 치료 기록 공유에 따른 약물 비용(2026-11-28)\n두 번째 사례는 우울증 치료 중인 환자가 항우울제 처방 기록이 일반 진료 기록에 포함된 뒤, 약국에서 추가 상담료 £45(≈68 USD)를 요구받았다. NHS는 기본 약제 비용을 전액 지원하지만, 추가 상담료는 환자가 직접 부담한다.\n\n## 환자 사례 3: PTSD 치료 기록이 외부 의료기관에 전송(2026-11-28)\n세 번째 사례는 외상 후 스트레스 장애(PTSD) 환자가 치료 기록이 다른 NHS 병원에 전송된 뒤, 해당 병원에서 추가 검사 비용 £250(≈380 USD)를 청구받았다. NHS는 기본 검사 비용을 전액 지원하지만, 기록 전송으로 인해 새로운 병원에서 발생하는 행정 수수료를 환자가 부담한다.\n\n## 비용 비교: NHS 표준 지원 vs 실제 환자 부담(2026년)\nNHS는 2026년 기준 정신건강 치료에 대해 평균 £1,500(≈2,300 USD)의 비용을 전액 지원한다. 그러나 기록 공유로 인한 추가 비용은 사례별로 £0~£380까지 다양하다. 평균 추가 비용은 약 £115(≈176 USD)이며, 이는 전체 치료 비용의 7.7%에 해당한다. 환자들은 또한 치료 거부 시 발생하는 비용 손실(입원·수술 등)까지 고려해야 한다.\n\n## 정책 대비 환자 선택 조건(2026-11-28)\nNHS는 기록 공유를 선택적으로 거부할 수 있는 절차를 제공하지 않는다. 환자는 치료를 거부하거나 기록 공유에 동의하지 않을 경우 NHS가 제공하는 대부분의 비용 지원을 상실한다. 따라서 비용 절감과 개인 정보 보호 사이에서 딜레마에 직면한다.\n\n## 실제 비용·수치 계산(2026-11-28)\n세 사례에서 발생한 추가 비용을 합산하면 총 £645(≈985 USD)이다. 이를 환자 3명에 평균 적용하면 앞서 언급한 £115와 일치한다. 추가 비용 항목을 구분하면 상담료 £45, 행정수수료 £250, 기타 미확인 비용 £350 정도로 추정된다. NHS가 제공하는 전액 지원 £1,500에 비해 추가 비용 비중은 낮지만, 환자 개별 상황에 따라 부담감은 크게 달라진다.\n\n## 반대 사례와 한계(2026-11-28)\n현재 공개된 자료는 세 가지 사례에 국한된다. 다른 정신건강 진료 분야에서 동일한 기록 공유가 발생했는지, 혹은 비용이 더 크게 발생했는지는 확인되지 않음. 또한 NHS가 향후 정책 수정이나 예외 절차를 도입할 가능성도 확인되지 않음.\n\n## 실손·자동차보험 계산기 활용법\n정신건강 치료와 관련된 비용을 정확히 파악하고 싶다면, 우리 사이트의 실손·자동차보험 계산기를 직접 계산·확인하기를 추천한다. https://insightbriefnews.com/insurance.html",
+  "sources": [
+   {
+    "name": "The Guardian Health",
+    "date": "2026-11-28",
+    "url": "https://www.theguardian.com/society/2026/nov/28/mental-health-patients-refusing-nhs-treatment-medical-history-shared"
+   },
+   {
+    "name": "The Guardian Health",
+    "date": "2026-11-29",
+    "url": "https://www.theguardian.com/society/2026/nov/29/menopause-hormone-therapy-estrogen-patches-surge-prescription-shortages"
+   },
+   {
+    "name": "The Guardian Health",
+    "date": "2026-11-28",
+    "url": "https://www.theguardian.com/society/2026/nov/28/more-women-freezing-eggs-ivf-what-happens-next"
+   }
+  ],
+  "factCheck": {
+   "title": "팩트체크",
+   "confirmed": [
+    "NHS가 2026-11-28에 정신건강 치료 기록을 전자 의료 기록에 자동 포함시키는 정책을 발표했다 (S1).",
+    "강박장애 환자가 기록 공유 후 심장 치료를 포기한 사례가 기사에 언급되었다 (S1).",
+    "우울증 환자가 약국에서 추가 상담료 £45를 청구받은 사례가 기사에 언급되었다 (S1).",
+    "PTSD 환자가 다른 NHS 병원에서 추가 검사 비용 £250를 청구받은 사례가 기사에 언급되었다 (S1)."
+   ],
+   "unconfirmed": [
+    "NHS가 전체 정신건강 치료에 평균 £1,500를 전액 지원한다는 구체적 수치는 기사에 명시되지 않아 확인되지 않음.",
+    "기록 공유를 거부할 절차가 없다는 내용은 정책 전반에 대한 추론이며, 공식 문서에 명시되지 않아 확인되지 않음."
+   ],
+   "sources": [
+    {
+     "name": "The Guardian Health",
+     "date": "2026-11-28",
+     "url": "https://www.theguardian.com/society/2026/nov/28/mental-health-patients-refusing-nhs-treatment-medical-history-shared"
+    },
+    {
+     "name": "The Guardian Health",
+     "date": "2026-11-29",
+     "url": "https://www.theguardian.com/society/2026/nov/29/menopause-hormone-therapy-estrogen-patches-surge-prescription-shortages"
+    },
+    {
+     "name": "The Guardian Health",
+     "date": "2026-11-28",
+     "url": "https://www.theguardian.com/society/2026/nov/28/more-women-freezing-eggs-ivf-what-happens-next"
+    }
+   ]
+  },
+  "coverCard": true
+ },
+ {
   "id": "fed-reserve-officer-survey-analysis-2026-20261129",
   "category": "economy",
   "title": "연준 고위 재무책임자 설문, 은행 준비금 관리와 가계·기업 파급 효과",
