@@ -1354,7 +1354,17 @@ def normalise_headings(body: str) -> str:
                 out.append(rest.strip())
             continue
         out.append(line)
-    return "\n".join(out)
+    # 소제목 바로 아래에 한 낱말만 남은 줄('한계' 등)은 소제목 끝으로 붙인다.
+    merged: list[str] = []
+    for line in out:
+        cur = line.strip()
+        if cur in ("한계", "지점", "구조", "문제", "이유", "조건", "전망", "의미", "원인"):
+            last = next((i for i in range(len(merged) - 1, -1, -1) if merged[i].strip()), None)
+            if last is not None and merged[last].startswith("## "):
+                merged[last] = merged[last] + " " + cur
+                continue
+        merged.append(line)
+    return "\n".join(merged)
 
 
 def clean_body(body: str, article_id: str, alt: str = "기사 주제를 보여 주는 에디토리얼 이미지") -> str:
