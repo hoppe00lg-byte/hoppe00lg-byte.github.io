@@ -144,6 +144,13 @@ PATTERN_COUPANG = {
     "ja": "Coupang · $1-$2-$3",
 }
 
+PATTERN_KRW_AMOUNT = {
+    "ko": "^([\\d,]+)원$",
+    "en": "$1 won",
+    "zh": "$1 韩元",
+    "ja": "$1ウォン",
+}
+
 # ---------------------------------------------------------------- 요소 단위 번역(blocks.json)
 BLOCKS = {
     "resell.dek": {
@@ -183,6 +190,9 @@ def main():
             strings[k] = v
             added += 1
     pats = ov["patterns"]
+    if not any(p.get("ko") == PATTERN_KRW_AMOUNT["ko"] for p in pats):
+        pats.insert(0, dict(PATTERN_KRW_AMOUNT))
+        added += 1
     if not any(p.get("ko") == PATTERN_COUPANG["ko"] for p in pats):
         # '^(.+) 기준$' 패턴보다 먼저 걸려야 '쿠팡 · 날짜'까지 한 번에 바뀝니다.
         idx = next((i for i, p in enumerate(pats) if p.get("ko") == "^(.+) 기준$"), len(pats))

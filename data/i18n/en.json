@@ -6,6 +6,10 @@
 "ogLocale": "en_US",
 "patterns": [
 {
+"re": "^([\\d,]+)원$",
+"rep": "$1 won"
+},
+{
 "re": "^(\\d+)분 읽기$",
 "rep": "$1 min read"
 },
