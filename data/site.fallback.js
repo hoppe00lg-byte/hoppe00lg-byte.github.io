@@ -85,6 +85,10 @@ window.__SITE__ = {
  ],
  "ticker": [
   {
+   "text": "제한 완화 — 스위스 무기 수출 규칙 개정 54.3%",
+   "articleId": "switzerland-army-export-reform-2026-20261130"
+  },
+  {
    "text": "청구서 — 중국 20% 관세와 45% 총세율, 2026년 11월",
    "articleId": "tariff-cost-calculation-nov-2026-20261130"
   },
@@ -95,10 +99,6 @@ window.__SITE__ = {
   {
    "text": "Take That, ‘Dreamers’ 85,931 유닛으로 영국 차트 10번째 1위 달성",
    "articleId": "take-that-dreamers-uk-no1-2026-20261130"
-  },
-  {
-   "text": "NHS 치료 기록 공유, 환자 비용과 조건 상세 분석",
-   "articleId": "nhs-record-share-patient-cost-nov-2026-20261130"
   }
  ],
  "editorNote": {
