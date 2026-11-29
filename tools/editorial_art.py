@@ -92,7 +92,7 @@ CAT_SCENE = {"economy": "square", "trade": "port", "ai": "city", "fire": "city",
              "property": "square", "energy": "grid", "health": "lab", "culture": "stage",
              "investigative": "square"}
 CAT_MOTIF = {"economy": ["coins"], "trade": ["barrel"], "ai": ["chip"], "fire": ["pylon"],
-             "world": ["barrel", "container"], "property": ["house", "coins"], "energy": ["pylon"],
+             "world": ["barrel", "coins"], "property": ["house", "coins"], "energy": ["pylon"],
              "health": ["vial"], "culture": ["stage"], "investigative": ["coins"]}
 
 
@@ -417,12 +417,19 @@ def drum(sh: Sheet, x, base_y, w, h):
 
 
 def container_box(sh: Sheet, x, base_y, w, h):
-    sh.rect(x - w / 2, base_y - h, x + w / 2, base_y, _mix(P["ink_2"], P["rust"], 0.15))
-    for k in range(1, 6):
-        sh.line([(x - w / 2 + w * k / 6, base_y - h), (x - w / 2 + w * k / 6, base_y)], P["ink"], 2.0, 190)
-    sh.rect(x - w / 2, base_y - h, x + w / 2, base_y - h + h * 0.10, _mix(P["ink"], P["brass"], 0.28), 220)
-    sh.line([(x - w / 2, base_y - h), (x + w / 2, base_y - h)], P["brass_hi"], 1.8, 150)
-    hatch(sh, (x - w / 2, base_y - h * 0.9, x - w * 0.1, base_y), P["ink"], gap=7, a=34, angle=64)
+    """컨테이너 한 단 — 옆면 리브와 밝은 윗면(원근)."""
+    body = _mix(P["ink_2"], P["rust"], 0.18)
+    top = _mix(body, P["brass"], 0.35)
+    sh.poly([(x - w / 2, base_y - h), (x + w / 2, base_y - h),
+             (x + w / 2 - w * 0.10, base_y - h * 0.86), (x - w / 2 - w * 0.10, base_y - h * 0.86)], top, 245)
+    sh.poly([(x - w / 2, base_y - h), (x - w / 2 - w * 0.10, base_y - h * 0.86),
+             (x - w / 2 - w * 0.10, base_y - h * 0.04), (x - w / 2, base_y)], _mix(body, P["ink"], 0.25))
+    sh.rect(x - w / 2, base_y - h, x + w / 2, base_y, body)
+    for k in range(1, 7):
+        sh.line([(x - w / 2 + w * k / 7, base_y - h), (x - w / 2 + w * k / 7, base_y)],
+                _mix(body, P["ink"], 0.35), 1.6, 170)
+    sh.line([(x - w / 2, base_y - h), (x + w / 2, base_y - h)], P["brass_hi"], 1.6, 150)
+    hatch(sh, (x - w / 2, base_y - h * 0.95, x + w * 0.05, base_y), P["ink"], gap=8, a=30, angle=64)
 
 
 def microchip(sh: Sheet, x, base_y, w):
@@ -523,8 +530,8 @@ def compose(sh: Sheet, plan: dict):
         drum(sh, mx, H * 0.93, W * 0.105, H * 0.30)
         drum(sh, mx + W * 0.085, H * 0.955, W * 0.080, H * 0.22)
     if "container" in motifs:
-        container_box(sh, mx, H * 0.90, W * 0.19, H * 0.17)
-        container_box(sh, mx + W * 0.01, H * 0.73, W * 0.14, H * 0.12)
+        container_box(sh, mx, H * 0.955, W * 0.20, H * 0.13)
+        container_box(sh, mx + W * 0.015, H * 0.825, W * 0.16, H * 0.11)
     if "chip" in motifs:
         microchip(sh, mx, H * 0.945, W * 0.21)
     if "vial" in motifs:
