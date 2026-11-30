@@ -49,7 +49,7 @@
       <div class="tb-left">
         <span class="live"><i></i>INDEPENDENT</span>
         <span class="tb-sep"></span>
-        <span id="today-date">2026年11月30日</span>
+        <span id="today-date">2026年12月1日</span>
       </div>
       <div class="tb-right"><div class="lang-switch" role="group" aria-label="Language"><a href="../sitemap.html" hreflang="ko" lang="ko">KO</a><a href="../en/sitemap.html" hreflang="en" lang="en">EN</a><a href="../zh/sitemap.html" hreflang="zh-Hans" lang="zh-Hans">ZH</a><a href="sitemap.html" hreflang="ja" lang="ja" class="is-on" aria-current="true">JA</a></div>
         <span class="opt" data-site="brand.tagline">独立系・経済調査メディア</span>
@@ -104,7 +104,18 @@
       <li class="nav-group" data-nav="invest">
         <button class="nav-top" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="nav-invest">投資・不動産<svg class="nav-caret" viewBox="0 0 10 6" aria-hidden="true" focusable="false"><path d="M1 1.2 5 5l4-3.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
         <div class="nav-panel" id="nav-invest" role="group" aria-label="投資・不動産">
+          <a href="investment.html" data-nav-key="investment">株式・債券 投資分析センター</a>
           <a href="realestate.html" data-nav-key="realestate">不動産・土地インサイト</a>
+          <span class="nav-head">株式</span>
+          <a href="stock-profit.html" data-nav-key="stock-profit">リターン・損益分岐</a>
+          <a href="stock-avg.html" data-nav-key="stock-avg">平均単価・買い増し</a>
+          <a href="stock-target.html" data-nav-key="stock-target">目標株価・リターン</a>
+          <a href="stock-dividend.html" data-nav-key="stock-dividend">配当・再投資の複利</a>
+          <span class="nav-head">債券</span>
+          <a href="bond-ytm.html" data-nav-key="bond-ytm">債券YTM・税引後利息</a>
+          <a href="bond-price.html" data-nav-key="bond-price">債券価格・デュレーション</a>
+          <span class="nav-head">資産配分</span>
+          <a href="portfolio.html" data-nav-key="portfolio">株式・債券・現金の配分</a>
         </div>
       </li>
       <li class="nav-group" data-nav="trade">
@@ -245,7 +256,7 @@
     <span class="sm-no">02</span>
     <div>
       <h2 id="sm-invest">投資・不動産</h2>
-      <p>家を買い、土地を選ぶ判断を数字で。購入・融資・住居費の計算と、土地詐欺の防御診断をまとめます。</p>
+      <p>家を買い、土地を選び、株式・債券に投資する判断を数字で。購入・融資・住居費、土地詐欺の防御に加え、リターン・平均単価・配当・債券YTM・デュレーション・資産配分の7つの計算機をまとめます。</p>
     </div>
   </div>
   <div class="sm-grid">
@@ -254,6 +265,54 @@
       <b>不動産・土地インサイト（チョンセ比率・適正単価・袋地判定）</b>
       <span class="sm-desc">売買価格・チョンセ価格・所得からチョンセ比率・ギャップ資金・ストレスDSR借入上限・取得税・総住居費・利回り・立地スコアを計算し、土地は公示地価・実勢・競売の3価格を比べて保守的・適正・上限の購入単価と袋地・持分分割・悪質分譲リスクを判定します。結果はA4 PDFレポートに。</span>
       <i>realestate.html</i>
+    </a>
+    <a class="sm-item is-tool" href="investment.html">
+      <span class="sm-tag">ハブ</span>
+      <b>株式・債券 投資分析センター（ハブと7つの計算機）</b>
+      <span class="sm-desc">リターン・損益分岐、平均単価（買い増し）、目標株価、配当再投資、債券YTM、債券価格・デュレーション、株式・債券・現金の資産配分の7つを一箇所に。プリセット、税率変更、A4 PDFレポート。</span>
+      <i>investment.html</i>
+    </a>
+    <a class="sm-item is-tool" href="stock-profit.html">
+      <span class="sm-tag">計算</span>
+      <b>株式リターン・損益分岐計算</b>
+      <span class="sm-desc">売買価格・数量に手数料と税金（KOSPI 0.20%、KOSDAQ 0.20%、非上場0.35%、海外は22%・250万ウォン控除）を入れて、評価損益・税引後リターン・損益分岐・目標別の必要価格を計算します。</span>
+      <i>stock-profit.html</i>
+    </a>
+    <a class="sm-item is-tool" href="stock-avg.html">
+      <span class="sm-tag">計算</span>
+      <b>平均取得単価（買い増し）計算</b>
+      <span class="sm-desc">現在の平均単価・保有数量に最大6件の追加買付。新平均単価・投下資金・回復に必要な上昇率、単価・数量スライダー、目標平均に必要な数量まで。</span>
+      <i>stock-avg.html</i>
+    </a>
+    <a class="sm-item is-tool" href="stock-target.html">
+      <span class="sm-tag">計算</span>
+      <b>目標株価・目標リターン計算</b>
+      <span class="sm-desc">目標リターンや目標金額から手数料・取引税・譲渡税を逆算し、必要売却価格・残り上昇率・税引後損益を計算します。</span>
+      <i>stock-target.html</i>
+    </a>
+    <a class="sm-item is-tool" href="stock-dividend.html">
+      <span class="sm-tag">計算</span>
+      <b>配当・再投資の複利計算</b>
+      <span class="sm-desc">税引前後の年間・月平均配当、成長と再投資を反映したN年後の配当と資産推移、金融所得2,000万ウォン基準まで。</span>
+      <i>stock-dividend.html</i>
+    </a>
+    <a class="sm-item is-tool" href="bond-ytm.html">
+      <span class="sm-tag">計算</span>
+      <b>債券利回り（YTM）・税引後利息計算</b>
+      <span class="sm-desc">キャッシュフローを割り引いてYTMを数値解法（IRR）で求め、税引前後のYTM、年間利息、償還額、総収益とキャッシュフロー表を出します。</span>
+      <i>bond-ytm.html</i>
+    </a>
+    <a class="sm-item is-tool" href="bond-price.html">
+      <span class="sm-tag">計算</span>
+      <b>債券価格・金利変動・デュレーション</b>
+      <span class="sm-desc">市場利回りから理論価格、マコーレー/修正デュレーション、DV01、コンベクシティを計算し、±0.25〜±2.0ポイントの価格変化を表とカーブで示します。</span>
+      <i>bond-price.html</i>
+    </a>
+    <a class="sm-item is-tool" href="portfolio.html">
+      <span class="sm-tag">計算</span>
+      <b>株式・債券・現金の資産配分分析</b>
+      <span class="sm-desc">比率・毎月積立・期間・期待リターン・ボラティリティから期待リターンとリスク、3シナリオ、−30%ショックのストレステスト、リバランス金額を計算します。</span>
+      <i>portfolio.html</i>
     </a>
   </div>
 

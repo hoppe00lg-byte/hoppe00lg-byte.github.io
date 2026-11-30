@@ -10,7 +10,7 @@
   · tools/build_sitemap_page.py — 사이트맵 페이지를 만들 때 반영
 
 구조 (2026-11-24 재배치 · 2026-11-28 5번째 그룹 추가)
-  그룹 5개 = 뉴스·리포트 / 무역·조달·시황 / 세무·법률·툴 / 크리에이터·라이프 / 안내·사이트맵
+  그룹 6개 = 뉴스·리포트 / 투자·부동산 / 무역·조달·시황 / 세무·법률·툴 / 크리에이터·라이프 / 안내·사이트맵
   · 크리에이터·라이프(2026-11-28 사용자 요청): 푸터로 내렸던 만세력·로또·AI 음악·
     블로그/쇼츠·스타일·추천상품 6개를 상단 5번째 드롭다운으로 다시 모았습니다.
     /en/ /zh/ /ja/ 에서는 한글이 한 글자도 남지 않도록 언어별 라벨을 모두 적어 둡니다.
@@ -63,9 +63,37 @@ GROUPS = [
         "label": {"ko": "투자·부동산", "en": "Invest & Real Estate",
                   "zh": "投资·房产", "ja": "投資・不動産"},
         "items": [
+            # 2026-11-30: 주식·채권 투자 분석 센터(허브 + 계산기 7종)를 같은 그룹에 넣었습니다.
+            {"key": "investment", "href": "investment.html",
+             "label": {"ko": "주식·채권 투자 분석 센터", "en": "Stock & bond investment lab",
+                       "zh": "股票·债券投资分析中心", "ja": "株式・債券 投資分析センター"}},
             {"key": "realestate", "href": "realestate.html",
              "label": {"ko": "부동산·토지 인사이트", "en": "Real estate & land insight",
                        "zh": "房地产·土地洞察", "ja": "不動産・土地インサイト"}},
+            {"key": "inv-stock", "group": {"ko": "주식", "en": "Stocks", "zh": "股票", "ja": "株式"}},
+            {"key": "stock-profit", "href": "stock-profit.html",
+             "label": {"ko": "수익률·손익분기점", "en": "Return & break-even",
+                       "zh": "收益率·保本点", "ja": "リターン・損益分岐"}},
+            {"key": "stock-avg", "href": "stock-avg.html",
+             "label": {"ko": "평단가·물타기", "en": "Average cost & averaging down",
+                       "zh": "均价·补仓", "ja": "平均単価・買い増し"}},
+            {"key": "stock-target", "href": "stock-target.html",
+             "label": {"ko": "목표주가·목표수익률", "en": "Target price & return",
+                       "zh": "目标价·目标收益", "ja": "目標株価・リターン"}},
+            {"key": "stock-dividend", "href": "stock-dividend.html",
+             "label": {"ko": "배당금·재투자 복리", "en": "Dividends & reinvestment",
+                       "zh": "股息·再投资复利", "ja": "配当・再投資の複利"}},
+            {"key": "inv-bond", "group": {"ko": "채권", "en": "Bonds", "zh": "债券", "ja": "債券"}},
+            {"key": "bond-ytm", "href": "bond-ytm.html",
+             "label": {"ko": "채권 YTM·세후 이자", "en": "Bond YTM & after-tax interest",
+                       "zh": "债券 YTM·税后利息", "ja": "債券YTM・税引後利息"}},
+            {"key": "bond-price", "href": "bond-price.html",
+             "label": {"ko": "채권 가격·듀레이션", "en": "Bond price & duration",
+                       "zh": "债券价格·久期", "ja": "債券価格・デュレーション"}},
+            {"key": "inv-alloc", "group": {"ko": "자산배분", "en": "Allocation", "zh": "资产配置", "ja": "資産配分"}},
+            {"key": "portfolio", "href": "portfolio.html",
+             "label": {"ko": "주식·채권·현금 배분", "en": "Stock, bond & cash mix",
+                       "zh": "股票·债券·现金配置", "ja": "株式・債券・現金の配分"}},
         ],
     },
     {
@@ -207,6 +235,14 @@ FILE_ACTIVE = {
     "seller.html": ("trade", "seller"),
     "margin-kr.html": ("trade", "margin"),
     "realestate.html": ("invest", "realestate"),
+    "investment.html": ("invest", "investment"),
+    "stock-profit.html": ("invest", "stock-profit"),
+    "stock-avg.html": ("invest", "stock-avg"),
+    "stock-target.html": ("invest", "stock-target"),
+    "stock-dividend.html": ("invest", "stock-dividend"),
+    "bond-ytm.html": ("invest", "bond-ytm"),
+    "bond-price.html": ("invest", "bond-price"),
+    "portfolio.html": ("invest", "portfolio"),
     "review-reply.html": ("trade", "review"),
     "exhibitions.html": ("trade", "exhibitions"),
     "experts.html": ("trade", None),

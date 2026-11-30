@@ -13,6 +13,14 @@
     'article.html': ['news', null],
     'market.html': ['trade', 'market'],
     'realestate.html': ['invest', 'realestate'],
+    'investment.html': ['invest', 'investment'],
+    'stock-profit.html': ['invest', 'stock-profit'],
+    'stock-avg.html': ['invest', 'stock-avg'],
+    'stock-target.html': ['invest', 'stock-target'],
+    'stock-dividend.html': ['invest', 'stock-dividend'],
+    'bond-ytm.html': ['invest', 'bond-ytm'],
+    'bond-price.html': ['invest', 'bond-price'],
+    'portfolio.html': ['invest', 'portfolio'],
     'global.html': ['trade', 'email'],
     'biz.html': ['trade', null],
     'seller.html': ['trade', 'seller'],
@@ -33,7 +41,7 @@
 
   var SUBS = {
     news: ['all', 'ai', 'economy', 'trade', 'fire', 'weekly'],
-    invest: ['realestate'],
+    invest: ['investment', 'realestate', 'stock-profit', 'stock-avg', 'stock-target', 'stock-dividend', 'bond-ytm', 'bond-price', 'portfolio'],
     trade: ['market', 'portal', 'email', 'trip', 'cost', 'seller', 'exhibitions'],
     life: ['tax', 'salary', 'insurance', 'law', 'forms', 'saju', 'lotto'],
     guide: ['sitemap', 'about', 'ad', 'contact']

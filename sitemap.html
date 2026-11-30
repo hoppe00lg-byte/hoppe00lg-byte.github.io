@@ -49,7 +49,7 @@
       <div class="tb-left">
         <span class="live"><i></i>INDEPENDENT</span>
         <span class="tb-sep"></span>
-        <span id="today-date">2026년 11월 30일 월요일</span>
+        <span id="today-date">2026년 12월 1일 화요일</span>
       </div>
       <div class="tb-right"><div class="lang-switch" role="group" aria-label="Language"><a href="sitemap.html" hreflang="ko" lang="ko" class="is-on" aria-current="true">KO</a><a href="en/sitemap.html" hreflang="en" lang="en">EN</a><a href="zh/sitemap.html" hreflang="zh-Hans" lang="zh-Hans">ZH</a><a href="ja/sitemap.html" hreflang="ja" lang="ja">JA</a></div>
         <span class="opt" data-site="brand.tagline">독립 경제·탐사 리서치 웹진</span>
@@ -104,7 +104,18 @@
       <li class="nav-group" data-nav="invest">
         <button class="nav-top" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="nav-invest">투자·부동산<svg class="nav-caret" viewBox="0 0 10 6" aria-hidden="true" focusable="false"><path d="M1 1.2 5 5l4-3.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
         <div class="nav-panel" id="nav-invest" role="group" aria-label="투자·부동산">
+          <a href="investment.html" data-nav-key="investment">주식·채권 투자 분석 센터</a>
           <a href="realestate.html" data-nav-key="realestate">부동산·토지 인사이트</a>
+          <span class="nav-head">주식</span>
+          <a href="stock-profit.html" data-nav-key="stock-profit">수익률·손익분기점</a>
+          <a href="stock-avg.html" data-nav-key="stock-avg">평단가·물타기</a>
+          <a href="stock-target.html" data-nav-key="stock-target">목표주가·목표수익률</a>
+          <a href="stock-dividend.html" data-nav-key="stock-dividend">배당금·재투자 복리</a>
+          <span class="nav-head">채권</span>
+          <a href="bond-ytm.html" data-nav-key="bond-ytm">채권 YTM·세후 이자</a>
+          <a href="bond-price.html" data-nav-key="bond-price">채권 가격·듀레이션</a>
+          <span class="nav-head">자산배분</span>
+          <a href="portfolio.html" data-nav-key="portfolio">주식·채권·현금 배분</a>
         </div>
       </li>
       <li class="nav-group" data-nav="trade">
@@ -245,7 +256,7 @@
     <span class="sm-no">02</span>
     <div>
       <h2 id="sm-invest">투자·부동산</h2>
-      <p>집을 사고 토지를 고르는 판단을 숫자로. 매수·대출·주거비 계산과 토지 사기 방어 진단을 모읍니다.</p>
+      <p>집을 사고 토지를 고르는 판단과 주식·채권 투자 계산을 숫자로. 부동산 매수·대출·주거비, 토지 사기 방어 진단과 함께 수익률·평단가·배당·채권 YTM·듀레이션·자산배분 7가지 계산기를 모읍니다.</p>
     </div>
   </div>
   <div class="sm-grid">
@@ -254,6 +265,54 @@
       <b>부동산·토지 인사이트 (전세가율·적정단가·맹지 판독)</b>
       <span class="sm-desc">매매가·전세가·소득으로 전세가율·갭투자 필요자금·스트레스 DSR 대출 한도·취득세·총주거비·수익률·입지 점수를 계산하고, 토지는 공시지가·실거래·경매 3종을 비교해 보수적·적정·상한 매수단가와 맹지·지분 쪼개기·기획부동산 위험도를 판정합니다. 결과는 A4 PDF 리포트로.</span>
       <i>realestate.html</i>
+    </a>
+    <a class="sm-item is-tool" href="investment.html">
+      <span class="sm-tag">허브</span>
+      <b>주식·채권 투자 분석 센터 (통합 허브·7가지 계산기)</b>
+      <span class="sm-desc">수익률·손익분기점, 평단가(물타기), 목표주가, 배당 재투자, 채권 YTM, 채권 가격·듀레이션, 주식·채권·현금 자산배분까지 7가지 계산기를 한 곳에. 대표 프리셋과 직접 입력, 세율·수수료 수정, A4 PDF 리포트.</span>
+      <i>investment.html</i>
+    </a>
+    <a class="sm-item is-tool" href="stock-profit.html">
+      <span class="sm-tag">계산기</span>
+      <b>주식 수익률·손익분기점 계산기</b>
+      <span class="sm-desc">매수가·매도가·수량에 수수료와 세금(코스피 0.20%, 코스닥 0.20%, 비상장 0.35%, 해외 양도세 22%·250만원 공제)을 넣어 평가손익·세후 수익률·손익분기 매도가·목표 수익률별 매도가를 계산합니다.</span>
+      <i>stock-profit.html</i>
+    </a>
+    <a class="sm-item is-tool" href="stock-avg.html">
+      <span class="sm-tag">계산기</span>
+      <b>주식 평단가(물타기) 계산기</b>
+      <span class="sm-desc">기존 평균단가·보유 수량과 추가 매수 최대 6건으로 새 평단가·총 투자금·회복 필요 상승률을 계산하고, 단가·수량 슬라이더와 목표 평단가 필요 수량까지 한 화면에.</span>
+      <i>stock-avg.html</i>
+    </a>
+    <a class="sm-item is-tool" href="stock-target.html">
+      <span class="sm-tag">계산기</span>
+      <b>목표주가·목표수익률 계산기</b>
+      <span class="sm-desc">목표 수익률이나 목표 금액에서 수수료·거래세·양도세를 역산해 필요 매도가와 현재가 대비 남은 상승률, 세후 예상손익을 계산합니다.</span>
+      <i>stock-target.html</i>
+    </a>
+    <a class="sm-item is-tool" href="stock-dividend.html">
+      <span class="sm-tag">계산기</span>
+      <b>배당금·배당 재투자 복리 계산기</b>
+      <span class="sm-desc">세전·세후 연 배당과 월 평균, 배당 성장과 재투자를 반영한 N년 배당·누적 배당·자산 추이, 금융소득 2,000만원 종합과세 기준까지 한 화면에.</span>
+      <i>stock-dividend.html</i>
+    </a>
+    <a class="sm-item is-tool" href="bond-ytm.html">
+      <span class="sm-tag">계산기</span>
+      <b>채권 만기수익률(YTM)·세후 이자 계산기</b>
+      <span class="sm-desc">현금흐름을 할인해 YTM을 수치해법(IRR)으로 풀고, 세전·세후 YTM, 연간 이자, 만기 상환액, 총 수익과 현금흐름표를 계산합니다.</span>
+      <i>bond-ytm.html</i>
+    </a>
+    <a class="sm-item is-tool" href="bond-price.html">
+      <span class="sm-tag">계산기</span>
+      <b>채권 가격·금리 변동·듀레이션 시뮬레이터</b>
+      <span class="sm-desc">시장수익률로 이론가격과 맥컬리·수정 듀레이션, DV01, 볼록성을 계산하고 금리 ±0.25~±2.0%p 충격의 가격 변화를 표와 곡선으로 보여 줍니다.</span>
+      <i>bond-price.html</i>
+    </a>
+    <a class="sm-item is-tool" href="portfolio.html">
+      <span class="sm-tag">계산기</span>
+      <b>주식·채권·현금 자산배분 분석기</b>
+      <span class="sm-desc">비중·월 적립·기간·기대수익률·변동성으로 기대수익과 위험, 낙관·기준·비관 3가지 시나리오, -30% 충격 스트레스 테스트, 리밸런싱 금액을 계산합니다.</span>
+      <i>portfolio.html</i>
     </a>
   </div>
 
