@@ -1914,6 +1914,51 @@ def make_article(cat_id: str, pool: list[dict], articles: list[dict]) -> dict:
 
 
 # ---------------------------------------------------------------- 이미지(표지)
+COVER_STATE = ROOT / "tools" / "cover_state.json"
+
+
+def _cover_dhash(path: str, n: int = 16) -> int | None:
+    """표지 그림의 지각 해시(밝기 차이 16×16 = 256비트). 같은 구도인지 재는 데 쓴다."""
+    try:
+        from PIL import Image
+        im = Image.open(path).convert("L").resize((n + 1, n), Image.LANCZOS)
+        px = list(im.getdata())
+        bits = 0
+        k = 0
+        for r in range(n):
+            row = r * (n + 1)
+            for c in range(n):
+                if px[row + c] > px[row + c + 1]:
+                    bits |= 1 << k
+                k += 1
+        return bits
+    except Exception:  # noqa: BLE001
+        return None
+
+
+def _cover_state() -> dict:
+    try:
+        return json.loads(COVER_STATE.read_text(encoding="utf-8"))
+    except Exception:  # noqa: BLE001
+        return {}
+
+
+def _cover_note(article: dict, hero: str, path: str) -> None:
+    """최근 표지의 주 정물(hero)과 지각 해시를 남긴다 — 다음 회차가 같은 구도를 피한다."""
+    st = _cover_state()
+    heroes = [h for h in (st.get("recent_heroes") or []) if isinstance(h, str)]
+    heroes.append(hero)
+    covers = [c for c in (st.get("covers") or []) if isinstance(c, dict)]
+    covers.append({"id": article.get("id"), "hero": hero, "hash": _cover_dhash(path),
+                   "at": (article.get("publishedAt") or "")[:10]})
+    st["recent_heroes"] = heroes[-12:]
+    st["covers"] = covers[-60:]
+    try:
+        COVER_STATE.write_text(json.dumps(st, ensure_ascii=False, indent=1), encoding="utf-8")
+    except Exception:  # noqa: BLE001
+        pass
+
+
 def make_cover_art(article: dict) -> str | None:
     """표지 일러스트(고전 유화·판화풍)를 그린다. 실패하면 기존 글자 카드로 넘어간다.
 
@@ -1924,8 +1969,31 @@ def make_cover_art(article: dict) -> str | None:
     out = ROOT / "assets" / "img" / "articles" / f"{article['id']}.jpg"
     try:
         import editorial_art
-        got = editorial_art.render(str(out), article)
+        st = _cover_state()
+        recent = [h for h in (st.get("recent_heroes") or []) if isinstance(h, str)][-8:]
+        seen = [c.get("hash") for c in (st.get("covers") or [])[-40:]
+                if isinstance(c, dict) and isinstance(c.get("hash"), int)]
+        avoid = list(recent)
+        got = None
+        for attempt in range(4):
+            got = editorial_art.render(str(out), article, avoid=avoid)
+            if not got:
+                break
+            hero = editorial_art.decide(article, avoid=avoid).get("hero") or ""
+            h = _cover_dhash(str(out))
+            near = [c for c in (st.get("covers") or [])[-40:]
+                    if isinstance(c, dict) and isinstance(c.get("hash"), int) and h is not None
+                    and bin(h ^ c["hash"]).count("1") <= 24]
+            if not near:
+                _cover_note(article, hero, str(out))
+                article.pop("coverCard", None)
+                return got
+            # 최근 표지와 구도가 겹친다 — 주 정물을 바꿔 다시 그린다(같은 그림 반복 방지)
+            log(f"  · 표지 구도가 최근 '{near[-1].get('id')}' 와 비슷해 다시 그립니다(hero={hero})")
+            if hero:
+                avoid.append(hero)
         if got:
+            _cover_note(article, editorial_art.decide(article, avoid=avoid).get("hero") or "", str(out))
             article.pop("coverCard", None)
             return got
         log("  ! 일러스트를 그리지 못했습니다 — 글자 카드로 대체")

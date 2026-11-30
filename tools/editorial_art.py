@@ -128,14 +128,64 @@ def _pick(words: str, table, default):
     return hits or list(default)
 
 
-def decide(article: dict) -> dict:
+# 표지 앞자리를 차지하는 주 정물(hero). 예전에는 무엇을 쓰든 '검은 서류 더미 + 펼친 장부'
+# 하나로 고정돼 있어서, 다른 기사인데도 메인에 같은 그림이 반복돼 보였다(2026-12-01 지적).
+# 이제는 기사 주제(모티프)에 따라 hero 를 고르고, 최근에 쓴 hero 는 avoid 로 피한다.
+HEROES = ["documents", "coins", "barrel", "container", "chip", "vial", "house", "pylon", "stage"]
+MOTIF_TO_HERO = {"documents": "documents", "coins": "coins", "barrel": "barrel",
+                 "container": "container", "chip": "chip", "vial": "vial",
+                 "house": "house", "pylon": "pylon", "stage": "stage"}
+
+
+def hero_for(plan: dict) -> str:
+    hero = plan.get("hero")
+    if hero in HEROES:
+        return hero
+    for m in plan.get("motifs") or []:
+        h = MOTIF_TO_HERO.get(m)
+        if h:
+            return h
+    return "documents"
+
+
+def decide(article: dict, avoid=None) -> dict:
     text = " ".join(str(article.get(k, "")) for k in ("title", "deck", "image_brief", "imageBrief", "_image_brief"))
     text += " " + " ".join(article.get("tags") or [])
+    # 주제어(태그·부제)를 먼저 본다 — 편집 제목의 상투어('청구서', '문턱')가 표지 주제를
+    # 서류 더미로 끌고 가지 않도록, 제목은 태그·부제에서 아무것도 못 찾았을 때만 쓴다.
+    topic = " ".join(str(article.get(k, "")) for k in ("deck", "image_brief", "imageBrief", "_image_brief"))
+    topic += " " + " ".join(article.get("tags") or [])
     cat = (article.get("category") or "economy").strip()
     seed = _seed_of(article.get("id") or text, cat)
-    scenes = _pick(text, SCENE_HINTS, [CAT_SCENE.get(cat, "square")])
-    motifs = _pick(text, MOTIF_HINTS, CAT_MOTIF.get(cat, ["coins"]))
-    return {"scene": scenes[0], "motifs": motifs, "seed": seed,
+    scenes = _pick(topic, SCENE_HINTS, _pick(text, SCENE_HINTS, [CAT_SCENE.get(cat, "square")]))
+    motifs = _pick(topic, MOTIF_HINTS, _pick(text, MOTIF_HINTS, CAT_MOTIF.get(cat, ["coins"])))
+    # hero 후보 — 기사 주제에 맞는 것부터, 주제에 맞는 게 없으면 카테고리 기본값
+    cands = []
+    for m in motifs:
+        h = MOTIF_TO_HERO.get(m)
+        if h and h not in cands:
+            cands.append(h)
+    if not cands:
+        for m in CAT_MOTIF.get(cat, ["coins"]):
+            h = MOTIF_TO_HERO.get(m)
+            if h and h not in cands:
+                cands.append(h)
+    if not cands:
+        cands = ["documents"]
+    used = [a for a in (avoid or []) if a]
+    used_topic = used[-4:]          # 주제 적합도를 양보하는 창(최근 4편)
+    hero = next((h for h in cands if h not in used_topic), None)
+    if hero is None:
+        # 주제 후보가 전부 최근에 쓰였으면, 최근에 안 쓴 hero 로 돌려 구도가 겹치지 않게 한다
+        rest = [h for h in HEROES if h not in used]
+        hero = rest[seed % len(rest)] if rest else cands[0]
+    # 서류 더미는 화면 인상이 가장 강해 한 번 나오면 '또 그 그림'으로 읽힌다.
+    # 최근 8편 안에 서류 더미가 있었으면 다른 주제 정물로 돌린다.
+    if hero == "documents" and "documents" in used:
+        rest = [h for h in HEROES if h not in used and h != "documents"]
+        if rest:
+            hero = rest[seed % len(rest)]
+    return {"scene": scenes[0], "motifs": motifs, "hero": hero, "seed": seed,
             "light": "left" if seed % 2 == 0 else "right"}
 
 
@@ -505,57 +555,102 @@ def stage_light(sh: Sheet, x, base_y, w):
 
 # ---------------------------------------------------------------- 조립
 def compose(sh: Sheet, plan: dict):
+    """앞자리 주 정물(hero) + 오른쪽 보조 정물 + 스카이라인.
+
+    hero 는 기사 주제에 따라 서류 더미·동전·원료 드럼·컨테이너·칩·바이알·집·송전탑·무대
+    중에서 고른다(예전처럼 모든 기사가 서류 더미 하나로 고정되지 않는다).
+    """
     rng = sh.rng
+    hero = hero_for(plan)
     motifs = plan["motifs"]
     backdrop(sh, plan)
     floor_y = H * 0.76
     skyline(sh, plan, floor_y + 4)
 
-    # 앞 정물은 화면 왼쪽 2/3를 차지한다(오른쪽은 장부·빈 공간)
-    stack_x = W * 0.045
-    stack_w = W * 0.36
-    stack_h = H * 0.86
-    if "stage" in motifs:
-        stage_light(sh, W * 0.20, H * 0.96, W * 0.26)
-    sheet_stack(sh, stack_x, H * 0.99, stack_w, n=rng.randint(10, 13), height=stack_h,
-                rot=-2.0 if plan["light"] == "left" else 2.0)
+    cx = W * 0.30                                  # 주 정물 중심
+    tilt = -2.0 if plan["light"] == "left" else 2.0
 
-    # 더미 위·옆에 얹히는 물건
-    if "coins" in motifs:
-        coin_pile(sh, stack_x + stack_w * 0.92, H * 0.80, W * 0.030, count=7)
-        coin_pile(sh, stack_x + stack_w * 0.30, H * 0.97, W * 0.026, count=4)
-    top_y = H * 0.99 - stack_h
-    mx = stack_x + stack_w + W * 0.055          # 정물 오른쪽 자리
-    if "barrel" in motifs:
-        drum(sh, mx, H * 0.93, W * 0.105, H * 0.30)
-        drum(sh, mx + W * 0.085, H * 0.955, W * 0.080, H * 0.22)
-    if "container" in motifs:
-        container_box(sh, mx, H * 0.955, W * 0.20, H * 0.13)
-        container_box(sh, mx + W * 0.015, H * 0.825, W * 0.16, H * 0.11)
-    if "chip" in motifs:
-        microchip(sh, mx, H * 0.945, W * 0.21)
-    if "vial" in motifs:
-        vial(sh, mx, H * 0.945, W * 0.052, H * 0.28)
-        vial(sh, mx + W * 0.062, H * 0.955, W * 0.040, H * 0.21)
-    if "house" in motifs:
-        house_shape(sh, mx, H * 0.945, W * 0.185)
-    if "pylon" in motifs:
-        pylon_shape(sh, mx + W * 0.02, H * 0.955, H * 0.36)
+    if hero == "documents":
+        sheet_stack(sh, W * 0.045, H * 0.99, W * 0.36, n=rng.randint(10, 13), height=H * 0.86, rot=tilt)
+        top_y = H * 0.99 - H * 0.86
+        mx = W * 0.045 + W * 0.36 + W * 0.055
+        if "coins" in motifs:
+            coin_pile(sh, mx, H * 0.93, W * 0.028, count=7)
+        if "vial" in motifs:
+            vial(sh, mx + W * 0.02, H * 0.945, W * 0.040, H * 0.22)
+        if "chip" in motifs:
+            microchip(sh, mx + W * 0.03, H * 0.945, W * 0.16)
+    elif hero == "coins":
+        coin_pile(sh, cx, H * 0.94, W * 0.120, count=17)
+        coin_pile(sh, cx + W * 0.20, H * 0.965, W * 0.070, count=9)
+        if "documents" in motifs:
+            sheet_stack(sh, W * 0.02, H * 0.99, W * 0.17, n=6, height=H * 0.30, rot=tilt)
+    elif hero == "barrel":
+        drum(sh, cx - W * 0.075, H * 0.945, W * 0.135, H * 0.44)
+        drum(sh, cx + W * 0.085, H * 0.965, W * 0.105, H * 0.31)
+        drum(sh, cx + W * 0.010, H * 0.995, W * 0.090, H * 0.20)
+    elif hero == "container":
+        container_box(sh, cx, H * 0.960, W * 0.34, H * 0.16)
+        container_box(sh, cx + W * 0.015, H * 0.800, W * 0.27, H * 0.13)
+        container_box(sh, cx - W * 0.130, H * 0.995, W * 0.13, H * 0.08)
+    elif hero == "chip":
+        microchip(sh, cx, H * 0.955, W * 0.40)
+        if "container" in motifs:
+            container_box(sh, W * 0.02, H * 0.99, W * 0.16, H * 0.10)
+    elif hero == "vial":
+        vial(sh, cx - W * 0.070, H * 0.950, W * 0.085, H * 0.44)
+        vial(sh, cx + W * 0.045, H * 0.958, W * 0.065, H * 0.32)
+        vial(sh, cx + W * 0.135, H * 0.985, W * 0.048, H * 0.20)
+    elif hero == "house":
+        house_shape(sh, cx, H * 0.950, W * 0.42)
+        if "coins" in motifs:
+            coin_pile(sh, W * 0.035, H * 0.965, W * 0.050, count=8)
+    elif hero == "pylon":
+        pylon_shape(sh, cx, H * 0.960, H * 0.66)
+        pylon_shape(sh, cx + W * 0.20, H * 0.945, H * 0.44)
+        if "house" in motifs:
+            house_shape(sh, W * 0.045, H * 0.985, W * 0.17)
+    elif hero == "stage":
+        stage_light(sh, cx, H * 0.97, W * 0.30)
+        stage_light(sh, cx + W * 0.26, H * 0.99, W * 0.20)
+    else:  # 알 수 없는 값 — 예전 기본값
+        sheet_stack(sh, W * 0.045, H * 0.99, W * 0.36, n=11, height=H * 0.86, rot=tilt)
 
-    # 오른쪽 — 돌 받침 위 펼친 장부와 잉크병
-    ledger_cx = W * 0.80
-    sh.rect(W * 0.60, H * 0.875, W * 1.02, H, _mix(P["ink"], P["ink_2"], 0.4), 235)
-    sh.rect(W * 0.60, H * 0.875, W * 1.02, H * 0.890, _mix(P["brass"], P["ink"], 0.35), 200)
-    open_ledger(sh, ledger_cx, H * 0.872, W * 0.36, h=H * 0.22)
-    # 잉크병
-    sh.rect(W * 0.645, H * 0.915, W * 0.682, H * 0.972, P["ink"], 245)
-    sh.ellipse(W * 0.645, H * 0.902, W * 0.682, H * 0.932, _mix(P["ink"], P["brass"], 0.3))
-    sh.line([(W * 0.668, H * 0.915), (W * 0.716, H * 0.81)], P["paper_hi"], 2.2, 220)
+    # 오른쪽 — 서류·동전 hero 일 때만 '펼친 장부'를 둔다. 다른 hero 는 낮은 석축과
+    # 보조 소품만 두어 화면 인상이 서류 더미와 겹치지 않게 한다.
+    if hero in ("documents", "coins"):
+        ledger_cx = W * 0.80
+        sh.rect(W * 0.60, H * 0.875, W * 1.02, H, _mix(P["ink"], P["ink_2"], 0.4), 235)
+        sh.rect(W * 0.60, H * 0.875, W * 1.02, H * 0.890, _mix(P["brass"], P["ink"], 0.35), 200)
+        open_ledger(sh, ledger_cx, H * 0.872, W * 0.36, h=H * 0.22)
+        sh.rect(W * 0.645, H * 0.915, W * 0.682, H * 0.972, P["ink"], 245)
+        sh.ellipse(W * 0.645, H * 0.902, W * 0.682, H * 0.932, _mix(P["ink"], P["brass"], 0.3))
+        sh.line([(W * 0.668, H * 0.915), (W * 0.716, H * 0.81)], P["paper_hi"], 2.2, 220)
+    else:
+        sh.rect(W * 0.62, H * 0.930, W * 1.02, H, _mix(P["ink"], P["ink_2"], 0.45), 225)
+        sh.rect(W * 0.62, H * 0.930, W * 1.02, H * 0.945, _mix(P["brass"], P["ink"], 0.4), 180)
+        prop = next((m for m in motifs if MOTIF_TO_HERO.get(m) != hero), "")
+        if prop == "documents":
+            sheet_stack(sh, W * 0.70, H * 0.930, W * 0.16, n=5, height=H * 0.14, rot=1.5)
+        elif prop == "coin" or prop == "coins":
+            coin_pile(sh, W * 0.80, H * 0.912, W * 0.030, count=6)
+        elif prop == "barrel":
+            drum(sh, W * 0.80, H * 0.928, W * 0.070, H * 0.16)
+        elif prop == "container":
+            container_box(sh, W * 0.80, H * 0.928, W * 0.16, H * 0.07)
+        elif prop == "chip":
+            microchip(sh, W * 0.79, H * 0.928, W * 0.13)
+        elif prop == "vial":
+            vial(sh, W * 0.78, H * 0.928, W * 0.030, H * 0.13)
+        elif prop == "house":
+            house_shape(sh, W * 0.79, H * 0.928, W * 0.13)
+        elif prop == "pylon":
+            pylon_shape(sh, W * 0.80, H * 0.928, H * 0.20)
 
     # 바닥 접지 그림자 — 정물이 떠 보이지 않게
     def shadow(d):
-        d.ellipse(_box(stack_x - 40, H * 0.93, stack_x + stack_w + 60, H * 1.03), fill=_alpha(P["ink"], 90))
-        d.ellipse(_box(W * 0.60, H * 0.93, W * 1.03, H * 1.02), fill=_alpha(P["ink"], 80))
+        d.ellipse(_box(W * 0.06, H * 0.93, W * 0.56, H * 1.03), fill=_alpha(P["ink"], 90))
+        d.ellipse(_box(W * 0.62, H * 0.93, W * 1.03, H * 1.02), fill=_alpha(P["ink"], 80))
     sh.soft(shadow, radius=18)
 
     # 판화 지면의 테두리 — 얇은 두 줄 액자선
@@ -601,10 +696,10 @@ def finish(sh: Sheet):
     sh.img = sh.img.resize((W, H), Image.LANCZOS)
 
 
-def render(out_path: str, article: dict) -> str | None:
+def render(out_path: str, article: dict, avoid=None) -> str | None:
     if not _PIL_OK:
         return None
-    plan = decide(article)
+    plan = decide(article, avoid=avoid)
     sh = Sheet(plan["seed"])
     try:
         compose(sh, plan)
