@@ -46,6 +46,7 @@ UA = "INSIGHT-BRIEF-IndexNow/1.0 (+https://insightbriefnews.com/)"
 # 새 글이 올라오거나 구조가 바뀌면 늘 다시 알려야 하는 핵심 페이지
 CORE_PATHS = [
     "/index.html",
+    "/realestate.html",
     "/market.html",
     "/tax.html",
     "/law.html",
