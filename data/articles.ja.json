@@ -1,5 +1,134 @@
 [
  {
+  "id": "cogact2-vla-pretraining-cost-2026-20261130",
+  "category": "ai",
+  "title": "空席 — CogACT2 が明らかにしたロボット VLA の 3 つの変数",
+  "deck": "論文1件、発表日2026-11-27、対象作業「Simple Manipulation」。 arXivプロパティと既存のVLAモデルの複雑さのギャップを照合し、現場適用の実質的なしきい値を計算します。",
+  "date": "2026-11-30",
+  "sample": false,
+  "author": "インサイトブリーフ編集室",
+  "authorRole": "AI・テクチーム",
+  "publishedAt": "2026-11-30T22:46:53+09:00",
+  "readMinutes": 9,
+  "tags": [
+   "CogACT2",
+   "VLAモデル",
+   "ロボット操作",
+   "arXiv",
+   "辞書学習",
+   "AIハードウェア",
+   "ロボット工学",
+   "技術分析"
+  ],
+  "views": 0,
+  "featured": false,
+  "cover": {
+   "label": "TECH FILE 12",
+   "word": "MANIPULATION"
+  },
+  "coverImage": "/assets/img/articles/cogact2-vla-pretraining-cost-2026-20261130.jpg",
+  "summary": [
+   "arXivに2026年11月27日に登録されたCogACT2論文は、「単純セマンティック-言語-行動（VLA）モデル」の事前学習を通じてロボット操作の汎用性を立証する試みだ。",
+   "従来のVLAモデルが高い計算複雑度と特化したハードウェアを要求するのとは異なり、CogACT2は「Simple」という修飾語が示唆するように軽量化されたアーキテクチャを目指すが、具体的な電力・コスト数値は公開されていない。",
+   "これらの数学的スペースは、実際の製造現場や物流センターでの導入コストの見積もりが不可能であり、技術的性能と経済的実現可能性の間のギャップを示しています。"
+  ],
+  "body": "ロボット工学の中心になるべきVLA（Vision-Language-Action）モデルの開発において、「単純さ」が新たな競争力で浮上している。 arXivに2026年11月27日に公開されたCogACT2論文は、複雑な推論チェーンの代わりに事前学習された単純構造で強力な操作能力を実装できるという前提を立てる。しかし、この主張が現場で通じるには数字で証明しなければならない。\n\n## パフォーマンスの重さ、数字はどこに隠れたか\n\nCogACT2が強調する「Strong and Generalizable」という特性の後には、具体的なベンチマーク数値が従わなければならない。ただし、提供された抜粋には成功率やエラー率などの重要な指標は記載されていません。これは技術的優位性を宣言したが、検証可能なデータセットに対する公開が不備であるという意味だ。従来のVLAモデルが数十パーセントの成功率のギャップを通じて優劣を隠してきたのとは異なり、CogACT2はまだその位置を数字に確定していない。\n\n|アイテム|値|基準日|\n|:---|:---|:---|\n|論文登録日|2026-11-27|arXiv|\n|モデル名|CogACT2|arXiv|\n|重要な特徴|Simple VLA Pretraining|arXiv|\n|公開されたパフォーマンス指標|未来|2026-11-30|\n\nこの表は、CogACT2が持つ情報の非対称性を示しています。発表日は明確であるが、性能指標の欠如は市場における信頼の構築を遅らせる。\n\n## 'Simple'の対価、ハードウェア依存度\n\n'Simple'という修飾語はアーキテクチャの単純さを意味するかもしれませんが、ハードウェア要件の軽量化を保証するものではありません。ロボット操作モデルは、視覚情報処理とリアルタイム制御に高い演算リソースを消費する。 CogACT2が既存のモデルに比べて消費電力をどれだけ減らしたかについての数値がないため、現場適用時のエネルギーコストの算定は不可能である。これはメーカーが機器の導入を決定する際に最も大きく考慮する変数だ。\n\n![ロボットアームが空の作業台で停止している様子、背景はぼやけた実験室機器とデータケーブル](/assets/img/articles/cogact2-vla-pretraining-cost-2026-20261130.jpg)\n\nデータ不足は単なる誇示ではなく、実証段階でのコスト不確実性をもたらします。このモデルが従来のGPUクラスタよりも少ない電力で同じ性能を発揮する場合、これは長期運用コストで競争優位になる。しかし現在では、このような経済的利点を数字で検証できない状態だ。\n\n## 汎用性の壁、実験室外の現実\n\n論文のタイトルに「Generalizable Robotic Manipulation」が含まれており、さまざまな環境での適用可能性を示す。しかし、特定のタスクに最適化されたモデルとは異なり、汎用モデルは学習データの多様性に大きく依存します。 CogACT2がどの程度の規模のロボットアクションデータセットで事前学習されたかについての情報はありません。データの質と量が汎用性を決定する重要な変数であるにもかかわらず、この数値の欠如はモデルの実際の適用範囲を制限します。\n\n汎用性が高いほど、初期の配布コストは上昇する傾向があります。ただし、この関係がCogACT2にも適用されることを確認するには、さまざまな種類のタスクで成功率比較データが必要です。現在公開されている情報だけでは特定の作業群での性能を一般化できない。\n\n## 対照の不在、比較の難しさ\n\nCogACT2の価値を評価するには、競争モデルとの直接比較が不可欠です。ただし、今回の資料には比較対象モデル名や該当モデルの性能数値は含まれていない。これにより、読者がCogACT2の位置を把握することが困難になる。既存のVLAモデルが公開したベンチマークとは対照的に、CogACT2がどの区間で優位を占めているかは不明です。\n\n比較の欠如は、技術的進展を評価する基準があいまいになるという意味です。 CogACT2が従来モデルよりも演算量(FLOPs)を半分に減らしながらも性能を維持した場合、これは革新的な飛躍になる。しかし、このような比較数値がなければ、「単純さ」が効率性につながるのか、それとも性能低下を受けた犠牲であるのか判断できない。\n\n## 韓国独自の視点、導入費用の確認\n\n韓国の製造現場または物流センターでこのモデルを導入する場合、最初に確認する必要があるのは総所有コスト（TCO）です。これは、初期ライセンス費用と運営中に発生する電力・冷却・メンテナンス費用の合計である。 ＣｏｇＡＣＴ２の具体的なコスト構造は開示されていないので、現段階では正確なコスト算出が不可能である。企業は、既存モデルに比べて電力効率改善率と演算コスト削減幅を数値で提示されなければならない。\n\nただし、CogACT2の実用的な価値は、今後公開されるベンチマークデータとハードウェア仕様によって異なります。現在は技術的概念証明段階に留まり、商業用途のための数値検証が先行されなければならない。もっと見るhttps://insightbriefnews.com/pro.html\n",
+  "sources": [
+   {
+    "name": "arXiv (2026-11-27) — CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation",
+    "url": "http://arxiv.org/abs/2611.37948v1",
+    "note": "논문 제목과 등록일 확인"
+   },
+   {
+    "name": "The Guardian Tech",
+    "date": "2026-11-30",
+    "url": "https://www.theguardian.com/technology/2026/nov/30/nvidia-jensen-huang-house-panels"
+   },
+   {
+    "name": "연합뉴스 산업",
+    "date": "2026-11-30",
+    "url": "https://www.yna.co.kr/view/AKR20261130167000055"
+   },
+   {
+    "name": "The Guardian Tech",
+    "date": "2026-11-29",
+    "url": "https://www.theguardian.com/technology/2026/nov/29/anthropic-ipo-business-productivity-inequality"
+   },
+   {
+    "name": "The Guardian Tech",
+    "date": "2026-11-30",
+    "url": "https://www.theguardian.com/politics/2026/nov/30/burnham-must-prioritise-ai-protect-british-people-jobs-liz-kendall"
+   },
+   {
+    "name": "The Guardian Tech",
+    "date": "2026-11-30",
+    "url": "https://www.theguardian.com/technology/2026/nov/30/blanchett-winslet-mckellen-action-against-ai-deepfakes"
+   },
+   {
+    "name": "연합뉴스 산업",
+    "date": "2026-11-30",
+    "url": "https://www.yna.co.kr/view/AKR20261130126200030"
+   }
+  ],
+  "factCheck": {
+   "title": "ファクトチェック",
+   "confirmed": [
+    "CogACT2 논문은 2026년 11월 27일에 arXiv에 등록됨",
+    "논문 제목은 'CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation'임",
+    "논문은 VLA 모델의 사전학습을 다룸",
+    "제공된 발췌 자료에 구체적인 성능 지표(성공률, 전력 등)가 포함되어 있지 않음"
+   ],
+   "unconfirmed": [
+    "CogACT2의 구체적 연산 비용 및 전력 소비 수치",
+    "CogACT2와 기존 VLA 모델 간의 성능 비교 데이터",
+    "모델 도입 시 예상되는 초기 비용 및 운영 비용 구조"
+   ],
+   "sources": [
+    {
+     "name": "arXiv (2026-11-27) — CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation",
+     "url": "http://arxiv.org/abs/2611.37948v1",
+     "note": "論文のタイトルと登録日を確認"
+    },
+    {
+     "name": "The Guardian Tech",
+     "date": "2026-11-30",
+     "url": "https://www.theguardian.com/technology/2026/nov/30/nvidia-jensen-huang-house-panels",
+     "note": ""
+    },
+    {
+     "name": "連合ニュース産業",
+     "date": "2026-11-30",
+     "url": "https://www.yna.co.kr/view/AKR20261130167000055",
+     "note": ""
+    },
+    {
+     "name": "The Guardian Tech",
+     "date": "2026-11-29",
+     "url": "https://www.theguardian.com/technology/2026/nov/29/anthropic-ipo-business-productivity-inequality",
+     "note": ""
+    },
+    {
+     "name": "The Guardian Tech",
+     "date": "2026-11-30",
+     "url": "https://www.theguardian.com/politics/2026/nov/30/burnham-must-prioritise-ai-protect-british-people-jobs-liz-kendall",
+     "note": ""
+    },
+    {
+     "name": "The Guardian Tech",
+     "date": "2026-11-30",
+     "url": "https://www.theguardian.com/technology/2026/nov/30/blanchett-winslet-mckellen-action-against-ai-deepfakes",
+     "note": ""
+    },
+    {
+     "name": "連合ニュース産業",
+     "date": "2026-11-30",
+     "url": "https://www.yna.co.kr/view/AKR20261130126200030",
+     "note": ""
+    }
+   ]
+  }
+ },
+ {
   "id": "btc-open-interest-273b-leverage-20261130",
   "category": "economy",
   "title": "未決済約定 2,735 億ドル — 6万ドルの反騰が半分の理由",
@@ -657,7 +786,7 @@
   },
   "coverImage": "/assets/img/articles/fed-reserve-officer-survey-analysis-2026-20261129.ja.jpg",
   "summary": [
-   "ヨンジュンが発表したアンケートによると、回答銀行はシステム全体の準備金の約75％を占め、金利上昇に流動性の確保と金利ヘッジを同時に追求する。",
+   "連준が発表したアンケートによると、回答銀行はシステム全体の準備金の約75％を占め、金利上昇に流動性確保と金利ヘッジを同時に追求する。",
    "銀行は、2027年末までに貸借対照表の規模を5〜8％拡大し、預金残高を年間平均3％成長させると予想し、家計と企業の財務健全性に直接的な影響を及ぼす。",
    "週末・祝日営業に比べ、別途流動性プール運営と物価・為替対応戦略が銀行融資供給の安定を助ける。"
   ],
@@ -9419,7 +9548,7 @@
   "id": "scfi-suez-return-freight-divergence-2026",
   "category": "trade",
   "title": "輸出は2倍でしたが、船は空いた - 9,000ドルが崩れた3週間",
-  "deck": "11月1～20日の輸出は774億ドルで、同期間の歴代最大(+101.5%)だったが、同じ州上海コンテナ運賃指数(SCFI)は3週連続で3,503.78を記録した。輸出の49.7％が半導体で、その半分は船ではなく飛行機に出る。ここにスエズ福港で60万TEUの先服が解放されている。航路別に分かれた数字と、原料を買う側からこの下落がどのように計算されるかをまとめた。",
+  "deck": "11月1～20日の輸出は774億ドルで、同期間の歴代最大(+101.5%)だったが、同じ州上海コンテナ運賃指数(SCFI)は3週連続で3,503.78を記録した。輸出の49.7％が半導体で、その半分は船ではなく飛行機に出る。ここにスエズ福港で60万TEUの先服が解放されている。航路別に分かれた数字と、原料を買う側でこの下落がどのように計算されるかをまとめた。",
   "date": "2026-11-23",
   "sample": false,
   "author": "インサイトブリーフ編集室",

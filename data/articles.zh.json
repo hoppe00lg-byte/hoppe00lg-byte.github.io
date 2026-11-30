@@ -1,5 +1,134 @@
 [
  {
+  "id": "cogact2-vla-pretraining-cost-2026-20261130",
+  "category": "ai",
+  "title": "Vacancy — Three variables of robot VLA revealed by CogACT2",
+  "deck": "1 paper, publication date 2026-11-27, target work 'Simple Manipulation'.通过比较 arXiv 注册信息与现有 VLA 模型之间的复杂度差距，我们计算出现场应用的实际阈值。",
+  "date": "2026-11-30",
+  "sample": false,
+  "author": "洞察简报编辑室",
+  "authorRole": "AI·科技团队",
+  "publishedAt": "2026-11-30T22:46:53+09:00",
+  "readMinutes": 9,
+  "tags": [
+   "CogACT2",
+   "VLA模型",
+   "机器人操作",
+   "arXiv",
+   "预训练",
+   "人工智能硬件",
+   "机器人",
+   "技术分析"
+  ],
+  "views": 0,
+  "featured": false,
+  "cover": {
+   "label": "TECH FILE 12",
+   "word": "MANIPULATION"
+  },
+  "coverImage": "/assets/img/articles/cogact2-vla-pretraining-cost-2026-20261130.jpg",
+  "summary": [
+   "CogACT2 论文于 2026 年 11 月 27 日在 arXiv 上注册，试图通过“简单语义语言动作（VLA）模型”的预学习来证明机器人操作的多功能性。",
+   "与需要高计算复杂性和专用硬件的现有 VLA 模型不同，CogACT2 的目标是轻量级架构，正如修饰语“简单”所暗示的那样，但具体的功耗和成本数据尚未披露。",
+   "这种数字差距意味着无法计算实际制造地点或物流中心的引进成本，显示出技术性能和经济可行性之间的差距。"
+  ],
+  "body": "“简单性”正在成为VLA（视觉-语言-动作）模型开发中的新竞争力，这应该成为机器人工程的中心。 CogACT2 论文于 2026 年 11 月 27 日发表在 arXiv 上，提出了这样一个前提：可以通过简单的预训练结构而不是复杂的推理链来实现强大的操作能力。然而，要使这一说法在实际中发挥作用，必须用数字来证明。\n\n## 业绩的权重，数字藏在哪里？\n\nCogACT2强调的“强且可泛化”的特征必须遵循具体的基准值。但是，所提供的摘录并未指定成功率或错误率等关键指标。这意味着尽管技术优势已经被宣称，但可验证数据集的披露还不够。 Unlike existing VLA models that have determined superiority and inferiority through success rate gaps of tens of percent, CogACT2 has not yet confirmed its position in numbers.\n\n|项目|值|基准日期|\n|:---|:---|:---|\n|Paper registration date|2026-11-27|arXiv|\n|型号名称|CogACT2|arXiv|\n|主要特点|Simple VLA Pretraining|arXiv|\n|Published performance indicators|未知|2026-11-30|\n\n该表显示了 CogACT2 的信息不对称性。尽管发布日期很明确，但绩效指标的缺乏阻碍了市场信任的建立。\n\n## “简单”的价格，对硬件的依赖\n\n修饰语“简单”可能意味着架构的简单性，但它并不能保证轻量级的硬件要求。机器人操纵模型消耗大量计算资源来进行视觉信息处理和实时控制。由于没有数据表明 CogACT2 与现有模型相比减少了多少功耗，因此无法计算在现场应用时的能源成本。这是制造商在决定引进设备时最考虑的变量。\n\n![机械臂放在空工作台上，背景中实验室设备和数据电缆模糊。](/assets/img/articles/cogact2-vla-pretraining-cost-2026-20261130.jpg)\n\n缺乏数据不仅仅是炫耀，还会造成验证阶段的成本不确定性。如果该模型能够以比传统 GPU 集群更少的功耗提供相同的性能，那么这将成为长期运营成本的竞争优势。但目前这些经济效益还无法得到数字验证。\n\n## 多功能墙，实验室外的现实\n\n论文的标题包括“通用机器人操纵”，展示了其在各种环境中的适用性。然而，与针对特定任务优化的模型不同，通用模型严重依赖于训练数据的多样性。没有关于 CogACT2 预训练的机器人动作数据集大小的信息。尽管数据的质量和数量是决定通用性的关键变量，但这些数字的缺乏限制了模型的实际应用范围。\n\n随着多功能性的增加，初始部署成本往往会上升。然而，为了确认这种关系也适用于 CogACT2，需要比较不同任务类型的成功率数据。仅根据当前可用的信息不可能概括特定任务组的绩效。\n\n## 缺乏对照组，比较困难\n\n为了评估 CogACT2 的价值，与竞争模型的直接比较至关重要。不过，该数据不包括用于比较的型号名称或型号的性能数据。这使得读者很难确定CogACT2的位置。在比较现有 VLA 模型发布的基准时，尚不清楚 CogACT2 在哪一部分具有优势。\n\n缺乏比较意味着评估技术进步的标准变得模糊。如果 CogACT2 与现有模型相比将操作次数 (FLOP) 减少一半，同时保持性能，这将是一次革命性的飞跃。 However, without these comparative figures, it is impossible to determine whether ‘simplicity’ leads to efficiency or whether it is a sacrifice made at the expense of reduced performance.\n\n## 韩国读者的视角，介绍成本的确认\n\n在韩国制造工厂或物流中心引入这种模式时，首先要检查的是总拥有成本（TCO）。这是初始许可费以及运行期间产生的电力、冷却和维护成本的总和。由于CogACT2的具体成本结构尚未公开，现阶段无法进行准确的成本计算。 Companies must be presented with figures showing the rate of improvement in power efficiency and reduction in computing costs compared to existing models.\n\n然而，CogACT2的实用价值可能会根据未来发布的基准数据和硬件规格而有所不同。目前还处于技术概念验证阶段，商业应用还需先进行数值验证。 See more https://insightbriefnews.com/pro.html\n",
+  "sources": [
+   {
+    "name": "arXiv (2026-11-27) — CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation",
+    "url": "http://arxiv.org/abs/2611.37948v1",
+    "note": "논문 제목과 등록일 확인"
+   },
+   {
+    "name": "The Guardian Tech",
+    "date": "2026-11-30",
+    "url": "https://www.theguardian.com/technology/2026/nov/30/nvidia-jensen-huang-house-panels"
+   },
+   {
+    "name": "연합뉴스 산업",
+    "date": "2026-11-30",
+    "url": "https://www.yna.co.kr/view/AKR20261130167000055"
+   },
+   {
+    "name": "The Guardian Tech",
+    "date": "2026-11-29",
+    "url": "https://www.theguardian.com/technology/2026/nov/29/anthropic-ipo-business-productivity-inequality"
+   },
+   {
+    "name": "The Guardian Tech",
+    "date": "2026-11-30",
+    "url": "https://www.theguardian.com/politics/2026/nov/30/burnham-must-prioritise-ai-protect-british-people-jobs-liz-kendall"
+   },
+   {
+    "name": "The Guardian Tech",
+    "date": "2026-11-30",
+    "url": "https://www.theguardian.com/technology/2026/nov/30/blanchett-winslet-mckellen-action-against-ai-deepfakes"
+   },
+   {
+    "name": "연합뉴스 산업",
+    "date": "2026-11-30",
+    "url": "https://www.yna.co.kr/view/AKR20261130126200030"
+   }
+  ],
+  "factCheck": {
+   "title": "事实核查",
+   "confirmed": [
+    "CogACT2 논문은 2026년 11월 27일에 arXiv에 등록됨",
+    "논문 제목은 'CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation'임",
+    "논문은 VLA 모델의 사전학습을 다룸",
+    "제공된 발췌 자료에 구체적인 성능 지표(성공률, 전력 등)가 포함되어 있지 않음"
+   ],
+   "unconfirmed": [
+    "CogACT2의 구체적 연산 비용 및 전력 소비 수치",
+    "CogACT2와 기존 VLA 모델 간의 성능 비교 데이터",
+    "모델 도입 시 예상되는 초기 비용 및 운영 비용 구조"
+   ],
+   "sources": [
+    {
+     "name": "arXiv (2026-11-27) — CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation",
+     "url": "http://arxiv.org/abs/2611.37948v1",
+     "note": "检查论文标题和注册日期"
+    },
+    {
+     "name": "The Guardian Tech",
+     "date": "2026-11-30",
+     "url": "https://www.theguardian.com/technology/2026/nov/30/nvidia-jensen-huang-house-panels",
+     "note": ""
+    },
+    {
+     "name": "韩联社新闻产业",
+     "date": "2026-11-30",
+     "url": "https://www.yna.co.kr/view/AKR20261130167000055",
+     "note": ""
+    },
+    {
+     "name": "The Guardian Tech",
+     "date": "2026-11-29",
+     "url": "https://www.theguardian.com/technology/2026/nov/29/anthropic-ipo-business-productivity-inequality",
+     "note": ""
+    },
+    {
+     "name": "The Guardian Tech",
+     "date": "2026-11-30",
+     "url": "https://www.theguardian.com/politics/2026/nov/30/burnham-must-prioritise-ai-protect-british-people-jobs-liz-kendall",
+     "note": ""
+    },
+    {
+     "name": "The Guardian Tech",
+     "date": "2026-11-30",
+     "url": "https://www.theguardian.com/technology/2026/nov/30/blanchett-winslet-mckellen-action-against-ai-deepfakes",
+     "note": ""
+    },
+    {
+     "name": "韩联社新闻产业",
+     "date": "2026-11-30",
+     "url": "https://www.yna.co.kr/view/AKR20261130126200030",
+     "note": ""
+    }
+   ]
+  }
+ },
+ {
   "id": "btc-open-interest-273b-leverage-20261130",
   "category": "economy",
   "title": "未平仓合约 2,735 亿美元——为什么 60,000 美元的反弹只是故事的一半",

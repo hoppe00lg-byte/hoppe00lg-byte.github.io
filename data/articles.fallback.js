@@ -1,6 +1,129 @@
 /* 자동 생성 파일입니다. 직접 수정하지 말고 data/articles.json 을 고친 뒤 tools/build.py 를 실행하세요. */
 window.__ARTICLES__ = [
  {
+  "id": "cogact2-vla-pretraining-cost-2026-20261130",
+  "category": "ai",
+  "title": "빈자리 — CogACT2가 드러낸 로봇 VLA의 세 가지 변수",
+  "deck": "논문 1건, 발표일 2026-11-27, 대상 작업 'Simple Manipulation'. arXiv 등록 정보와 기존 VLA 모델의 복잡성 격차를 대조해 현장 적용의 실질적 문턱을 계산해 본다.",
+  "date": "2026-11-30",
+  "sample": false,
+  "author": "인사이트 브리프 편집실",
+  "authorRole": "AI·테크팀",
+  "publishedAt": "2026-11-30T22:46:53+09:00",
+  "readMinutes": 9,
+  "tags": [
+   "CogACT2",
+   "VLA 모델",
+   "로봇 조작",
+   "arXiv",
+   "사전학습",
+   "AI 하드웨어",
+   "로봇공학",
+   "기술 분석"
+  ],
+  "views": 0,
+  "featured": false,
+  "cover": {
+   "label": "TECH FILE 12",
+   "word": "MANIPULATION"
+  },
+  "coverImage": "assets/img/articles/cogact2-vla-pretraining-cost-2026-20261130.jpg",
+  "summary": [
+   "arXiv에 2026년 11월 27일 등록된 CogACT2 논문은 '단순 시맨틱-언어-행동(VLA) 모델'의 사전학습을 통해 로봇 조작의 범용성을 입증하려는 시도다.",
+   "기존 VLA 모델이 높은 계산 복잡도와 특화된 하드웨어를 요구하는 것과 달리, CogACT2는 'Simple'이라는 수식어가 시사하듯 경량화된 아키텍처를 지향하지만, 구체적인 전력·비용 수치는 공개되지 않았다.",
+   "이러한 수적 공백은 실제 제조 현장이나 물류 센터에서의 도입 비용 산정이 불가능함을 의미하며, 기술적 성능과 경제적 실현 가능성 사이의 격차를 보여준다."
+  ],
+  "body": "로봇 공학의 중심이 되어야 할 VLA(Vision-Language-Action) 모델 개발에서 '단순함'이 새로운 경쟁력으로 부상하고 있다. arXiv에 2026년 11월 27일 공개된 CogACT2 논문은 복잡한 추론 체인 대신 사전학습된 단순 구조로 강력한 조작 능력을 구현할 수 있다는 전제를 세운다. 그러나 이 주장이 현장에서 통하려면 숫자로 증명해야 한다.\n\n## 성능의 무게, 숫자는 어디에 숨었나\n\nCogACT2가 강조하는 'Strong and Generalizable'이라는 특성 뒤에는 구체적인 벤치마크 수치가 따라야 한다. 그러나 제공된 발췌 자료에는 성공률이나 오류율 같은 핵심 지표가 명시되어 있지 않다. 이는 기술적 우월성을 선언했지만, 검증 가능한 데이터셋에 대한 공개가 미비하다는 뜻이다. 기존 VLA 모델들이 수십 퍼센트의 성공률 격차를 통해 우열을 가려온 것과 달리, CogACT2는 아직 그 위치를 숫자로 확정짓지 못했다.\n\n| 항목 | 값 | 기준일 |\n| :--- | :--- | :--- |\n| 논문 등록일 | 2026-11-27 | arXiv |\n| 모델명 | CogACT2 | arXiv |\n| 핵심 특징 | Simple VLA Pretraining | arXiv |\n| 공개된 성능 지표 | 미상 | 2026-11-30 |\n\n이 표는 CogACT2가 가진 정보의 비대칭성을 보여준다. 발표일은 명확하지만, 성능 지표의 부재는 시장에서의 신뢰 구축을 지연시킨다.\n\n## 'Simple'의 대가, 하드웨어 의존도\n\n'Simple'이라는 수식어는 아키텍처의 단순함을 의미할 수 있지만, 하드웨어 요구사항의 경량화를 보장하지는 않는다. 로봇 조작 모델은 시각 정보 처리와 실시간 제어에 높은 연산 자원을 소모한다. CogACT2가 기존 모델 대비 전력 소비를 얼마나 줄였는지에 대한 수치가 없다 보니, 현장 적용 시 에너지 비용 산정이 불가능하다. 이는 제조업체가 장비 도입을 결정할 때 가장 크게 고려하는 변수다.\n\n![로봇 팔이 빈 작업대에서 정지해 있는 모습, 배경은 흐릿한 실험실 장비와 데이터 케이블](assets/img/articles/cogact2-vla-pretraining-cost-2026-20261130.jpg)\n\n데이터 부족은 단순한 과시가 아니라, 실증 단계에서의 비용 불확실성을 초래한다. 만약 이 모델이 기존 GPU 클러스터보다 적은 전력으로 동일한 성능을 낸다면, 이는 장기 운영 비용에서 경쟁 우위가 된다. 그러나 현재로서는 이러한 경제적 이점을 숫자로 검증할 수 없는 상태다.\n\n## 범용성의 벽, 실험실 밖의 현실\n\n논문 제목에 'Generalizable Robotic Manipulation'이 포함되어 있어 다양한 환경에서의 적용 가능성을 보여준다. 하지만 특정 작업에 최적화된 모델과 달리, 범용 모델은 학습 데이터의 다양성에 크게 의존한다. CogACT2가 어느 정도 규모의 로봇 액션 데이터셋으로 사전학습되었는지에 대한 정보가 없다. 데이터의 질과 양이 범용성을 결정짓는 핵심 변수임에도, 이 수치의 부재는 모델의 실제 적용 범위를 제한한다.\n\n범용성이 높아질수록 초기 배포 비용은 상승하는 경향이 있다. 그러나 이 관계가 CogACT2에게도 적용되는지 확인하려면, 다양한 작업 유형에서의 성공률 비교 데이터가 필요하다. 현재 공개된 정보만으로는 특정 작업군에서의 성능을 일반화할 수 없다.\n\n## 대조군 부재, 비교의 어려움\n\n CogACT2의 가치를 평가하려면 경쟁 모델과의 직접 비교가 필수적이다. 그러나 이번 자료에는 비교 대상 모델명이나 해당 모델의 성능 수치가 포함되어 있지 않다. 이는 독자가 CogACT2의 위치를 파악하기 어렵게 만든다. 기존 VLA 모델들이 공개한 벤치마크와 대조할 때, CogACT2가 어떤 구간에서 우위를 점하는지 알 수 없다.\n\n비교의 부재는 기술적 진전을 평가하는 기준이 모호해진다는 의미다. 만약 CogACT2가 기존 모델보다 연산량(FLOPs)을 절반으로 줄였으면서도 성능을 유지했다면, 이는 혁신적인 도약이 된다. 하지만 이러한 비교 수치가 없이는 '단순함'이 효율성으로 이어지는지, 아니면 성능 저하를 감수한 희생인지 판단할 수 없다.\n\n## 한국 독자의 관점, 도입 비용의 확인\n\n한국 제조 현장이나 물류 센터에서 이 모델을 도입할 경우, 가장 먼저 확인해야 할 것은 총 소유 비용(TCO)이다. 이는 초기 라이선스 비용과 운영 중 발생하는 전력·냉각·유지보수 비용의 합이다. CogACT2의 구체적인 비용 구조가 공개되지 않았으므로, 현재 단계에서는 정확한 비용 산출이 불가능하다. 기업은 기존 모델 대비 전력 효율 개선률과 연산 비용 절감 폭을 수치로 제시받아야 한다.\n\n다만 CogACT2의 실용적 가치는 향후 공개될 벤치마크 데이터와 하드웨어 사양에 따라 달라질 수 있다. 현재는 기술적 개념 증명 단계에 머물러 있으며, 상업적 적용을 위한 숫자 검증이 선행되어야 한다. 더 보기 https://insightbriefnews.com/pro.html",
+  "sources": [
+   {
+    "name": "arXiv (2026-11-27) — CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation",
+    "url": "http://arxiv.org/abs/2611.37948v1",
+    "note": "논문 제목과 등록일 확인"
+   },
+   {
+    "name": "The Guardian Tech",
+    "date": "2026-11-30",
+    "url": "https://www.theguardian.com/technology/2026/nov/30/nvidia-jensen-huang-house-panels"
+   },
+   {
+    "name": "연합뉴스 산업",
+    "date": "2026-11-30",
+    "url": "https://www.yna.co.kr/view/AKR20261130167000055"
+   },
+   {
+    "name": "The Guardian Tech",
+    "date": "2026-11-29",
+    "url": "https://www.theguardian.com/technology/2026/nov/29/anthropic-ipo-business-productivity-inequality"
+   },
+   {
+    "name": "The Guardian Tech",
+    "date": "2026-11-30",
+    "url": "https://www.theguardian.com/politics/2026/nov/30/burnham-must-prioritise-ai-protect-british-people-jobs-liz-kendall"
+   },
+   {
+    "name": "The Guardian Tech",
+    "date": "2026-11-30",
+    "url": "https://www.theguardian.com/technology/2026/nov/30/blanchett-winslet-mckellen-action-against-ai-deepfakes"
+   },
+   {
+    "name": "연합뉴스 산업",
+    "date": "2026-11-30",
+    "url": "https://www.yna.co.kr/view/AKR20261130126200030"
+   }
+  ],
+  "factCheck": {
+   "title": "팩트체크",
+   "confirmed": [
+    "CogACT2 논문은 2026년 11월 27일에 arXiv에 등록됨",
+    "논문 제목은 'CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation'임",
+    "논문은 VLA 모델의 사전학습을 다룸",
+    "제공된 발췌 자료에 구체적인 성능 지표(성공률, 전력 등)가 포함되어 있지 않음"
+   ],
+   "unconfirmed": [
+    "CogACT2의 구체적 연산 비용 및 전력 소비 수치",
+    "CogACT2와 기존 VLA 모델 간의 성능 비교 데이터",
+    "모델 도입 시 예상되는 초기 비용 및 운영 비용 구조"
+   ],
+   "sources": [
+    {
+     "name": "arXiv (2026-11-27) — CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation",
+     "url": "http://arxiv.org/abs/2611.37948v1",
+     "note": "논문 제목과 등록일 확인"
+    },
+    {
+     "name": "The Guardian Tech",
+     "date": "2026-11-30",
+     "url": "https://www.theguardian.com/technology/2026/nov/30/nvidia-jensen-huang-house-panels"
+    },
+    {
+     "name": "연합뉴스 산업",
+     "date": "2026-11-30",
+     "url": "https://www.yna.co.kr/view/AKR20261130167000055"
+    },
+    {
+     "name": "The Guardian Tech",
+     "date": "2026-11-29",
+     "url": "https://www.theguardian.com/technology/2026/nov/29/anthropic-ipo-business-productivity-inequality"
+    },
+    {
+     "name": "The Guardian Tech",
+     "date": "2026-11-30",
+     "url": "https://www.theguardian.com/politics/2026/nov/30/burnham-must-prioritise-ai-protect-british-people-jobs-liz-kendall"
+    },
+    {
+     "name": "The Guardian Tech",
+     "date": "2026-11-30",
+     "url": "https://www.theguardian.com/technology/2026/nov/30/blanchett-winslet-mckellen-action-against-ai-deepfakes"
+    },
+    {
+     "name": "연합뉴스 산업",
+     "date": "2026-11-30",
+     "url": "https://www.yna.co.kr/view/AKR20261130126200030"
+    }
+   ]
+  }
+ },
+ {
   "id": "btc-open-interest-273b-leverage-20261130",
   "category": "economy",
   "title": "미결제약정 2,735억 달러 — 6만 달러 반등이 반쪽인 이유",
