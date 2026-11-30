@@ -214,6 +214,7 @@ var STR = {
     geoStationAuto: "‘역세권 도보’를 {m}분으로 채우고 입지 점수를 다시 계산했습니다.",
     geoScAuto: "주변 학교 {n}곳을 반영해 학군을 ‘{s}’로 맞췄습니다.",
     geoRegionAuto: "주소의 시·도로 권역을 ‘{r}’로 맞췄습니다.",
+    geoWideNote: "반경 1.2km 안에서 시설이 잡히지 않아 3km까지 넓혀 조회했습니다. 거리 값은 실제보다 멀 수 있습니다.",
     geoOsmNone: "이 위치에서 확인된 시설이 거의 없습니다(산지·농지일 수 있음). 지도와 지적도로 직접 확인하세요.",
     mapIdle: "주소를 검색하면 이 자리에 지도가 열립니다. 일반·위성 지도로 전환할 수 있습니다.",
     geoNoLeaflet: "지도 라이브러리를 불러오지 못했습니다. 주소를 검색하면 지도 이미지와 입지 분석은 그대로 표시됩니다.",
@@ -412,6 +413,7 @@ var STR = {
     geoStationAuto: "‘Walk to station’ was filled with {m} min and the location score recalculated.",
     geoScAuto: "School score set to ‘{s}’ from {n} schools nearby.",
     geoRegionAuto: "Region set to ‘{r}’ from the address.",
+    geoWideNote: "Nothing was found within 1.2 km, so the search was widened to 3 km. Distances may look far for this location.",
     geoOsmNone: "Almost no facilities were found here (it may be forest or farmland). Check the map and the cadastral map directly.",
     mapIdle: "Search an address and the map opens here. You can switch between the standard and satellite view.",
     geoNoLeaflet: "The map library could not be loaded. Searching an address still shows a map image and the location analysis.",
@@ -610,6 +612,7 @@ var STR = {
     geoStationAuto: "已将“到车站步行”填为 {m} 分钟并重新计算区位得分。",
     geoScAuto: "根据周边 {n} 所学校，将学区设为“{s}”。",
     geoRegionAuto: "已按地址所属市·道把区域设为“{r}”。",
+    geoWideNote: "1.2 公里内未查到设施，已扩大至 3 公里查询。距离可能偏大。",
     geoOsmNone: "此处几乎未查到设施（可能是山地或农田）。请直接查看地图与地籍图。",
     mapIdle: "搜索地址后，地图将在此处显示，可切换普通与卫星视图。",
     geoNoLeaflet: "地图库未能加载。搜索地址后仍会显示地图图片与区位分析。",
@@ -808,6 +811,7 @@ var STR = {
     geoStationAuto: "「駅までの徒歩」を {m} 分にして立地スコアを再計算しました。",
     geoScAuto: "周辺の学校 {n} 校を反映して学区を「{s}」にしました。",
     geoRegionAuto: "住所の市・道から圏域を「{r}」に合わせました。",
+    geoWideNote: "半径1.2kmで施設が見つからなかったため3kmまで広げて照会しました。距離は実際より遠く出ることがあります。",
     geoOsmNone: "この地点では施設がほとんど見つかりません（山林・農地の可能性）。地図と地籍図で直接確認してください。",
     mapIdle: "住所を検索するとここに地図が開きます。一般図と衛星図を切り替えられます。",
     geoNoLeaflet: "地図ライブラリを読み込めませんでした。住所を検索すれば地図画像と立地分析は表示されます。",
@@ -1838,8 +1842,9 @@ function geocodeAddress(raw) {
 }
 
 /* --- Overpass: 반경 1.2km 시설 + 150m 도로 --- */
-function overpassQL(lat, lon) {
-  var r1 = 1200, r2 = 150, p = lat + "," + lon;
+function overpassQL(lat, lon, r1) {
+  r1 = r1 || 1200;
+  var r2 = 150, p = lat + "," + lon;
   return "[out:json][timeout:25];(" +
     'node(around:' + r1 + "," + p + ')["railway"~"^(station|halt)$"];' +
     'node(around:' + r1 + "," + p + ')["highway"="bus_stop"];' +
@@ -1872,26 +1877,35 @@ function overpassFetch(ep, body, ms) {
   });
 }
 
-function runOverpass(lat, lon) {
-  var body = "data=" + encodeURIComponent(overpassQL(lat, lon));
-  var deadline = Date.now() + 32000;
+function runOverpass(lat, lon, wide) {
+  var body = "data=" + encodeURIComponent(overpassQL(lat, lon, wide ? 3000 : 1200));
+  var deadline = Date.now() + (wide ? 18000 : 32000);
+  var planList = wide ? OV_PLAN.slice(0, 2) : OV_PLAN;
   var i = 0, round = 0, empty = null;
   function step() {
     if (Date.now() > deadline) return Promise.resolve(empty);
-    if (i >= OV_PLAN.length) {
+    if (i >= planList.length) {
       if (empty) return Promise.resolve(empty);
       return Promise.resolve(null);
     }
-    var plan = OV_PLAN[i];
+    var plan = planList[i];
     round++;
     return overpassFetch(plan.url, body, 9000).then(function (d) {
       if (d && d.elements && d.elements.length) { try { GEO.lastEp = plan.url; } catch (e) { } return d; }
-      if (d && d.elements) { if (!empty) { empty = d; try { GEO.lastEp = plan.url; } catch (e) { } } }
+      if (d && d.elements) {
+        /* 빈 응답은 한 서버에서 더 확인해 보고 받아들입니다(산지·농지일 수 있음). */
+        if (empty) return empty;
+        empty = d;
+        try { GEO.lastEp = plan.url; } catch (e) { }
+        round = 0; i++;
+        return step();
+      }
       return again(plan);
     }).catch(function () { return again(plan); });
   }
   function again(plan) {
-    if (round < plan.tries && plan.wait && Date.now() + plan.wait < deadline) {
+    var tries = wide ? 1 : plan.tries;
+    if (round < tries && plan.wait && Date.now() + plan.wait < deadline) {
       return delayMs(plan.wait).then(step);
     }
     round = 0;
@@ -2174,6 +2188,8 @@ function renderGeo(mode) {
     h += '<p class="re-geo-note is-warn">' + esc(t("geoOsmFail")) + "</p>";
   } else if (st.ana && st.ana.total === 0) {
     h += '<p class="re-geo-note is-warn">' + esc(t("geoOsmNone")) + "</p>";
+  } else if (st.ana && st.ana.wide) {
+    h += '<p class="re-geo-note is-warn">' + esc(t("geoWideNote")) + "</p>";
   }
   var rows = geoRows(mode);
   if (rows.length) {
@@ -2261,13 +2277,26 @@ function runGeo(mode, fromUser) {
     return runOverpass(g.lat, g.lon).then(function (d) {
       if (d) { st.ana = analyzeOSM(d, g.lat, g.lon); st.status = "done"; }
       else { st.ana = null; st.status = "nodata"; }
-      st.busy = false;
-      applyAutofill(mode);
-      if (mode === "land") { renderB(); printB(); } else { renderA(); printA(); }
-      geoSyncLinks(mode);
-      renderGeo(mode);
-      ensureMapImage(mode);
-      return true;
+      var finish = function () {
+        st.busy = false;
+        applyAutofill(mode);
+        if (mode === "land") { renderB(); printB(); } else { renderA(); printA(); }
+        geoSyncLinks(mode);
+        renderGeo(mode);
+        ensureMapImage(mode);
+        return true;
+      };
+      /* 반경 1.2km에서 시설이 하나도 안 잡히면(산지·농지 중심) 3km로 한 번만 넓혀 봅니다 */
+      if (st.ana && st.ana.total === 0) {
+        return runOverpass(g.lat, g.lon, true).then(function (d2) {
+          if (d2 && d2.elements && d2.elements.length) {
+            var a2 = analyzeOSM(d2, g.lat, g.lon);
+            if (a2.total > 0) { a2.wide = true; st.ana = a2; }
+          }
+          return finish();
+        }, function () { return finish(); });
+      }
+      return finish();
     }, function () {
       st.busy = false; st.status = "nodata"; renderGeo(mode); ensureMapImage(mode); return false;
     });
