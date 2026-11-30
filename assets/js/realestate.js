@@ -220,6 +220,7 @@ var STR = {
     geoNoLeaflet: "지도 라이브러리를 불러오지 못했습니다. 주소를 검색하면 지도 이미지와 입지 분석은 그대로 표시됩니다.",
     geoOsmFail: "주변 시설 조회(Overpass)가 지금 혼잡합니다. 지도 위치는 잡혔으니 잠시 뒤 ‘다시 조회’를 눌러 주세요.",
     geoSourceNote: "주변 시설은 OpenStreetMap Overpass API 실시간 조회 결과입니다. 지도 © OpenStreetMap contributors(ODbL).",
+    geoCacheTag: "저장된 분석",
     geoTime: "조회 {t}",
     geoRetry: "다시 조회",
     geoCopyAddr: "주소 복사",
@@ -420,6 +421,7 @@ var STR = {
     geoNoLeaflet: "The map library could not be loaded. Searching an address still shows a map image and the location analysis.",
     geoOsmFail: "The Overpass lookup is busy right now. The map position is ready — press ‘Search again’ in a moment.",
     geoSourceNote: "Nearby facilities come from a live OpenStreetMap Overpass API query. Map © OpenStreetMap contributors (ODbL).",
+    geoCacheTag: "saved analysis",
     geoTime: "Checked {t}",
     geoRetry: "Search again",
     geoCopyAddr: "Copy address",
@@ -620,6 +622,7 @@ var STR = {
     geoNoLeaflet: "地图库未能加载。搜索地址后仍会显示地图图片与区位分析。",
     geoOsmFail: "周边设施查询（Overpass）当前繁忙。地图位置已就绪，请稍后点击“重新查询”。",
     geoSourceNote: "周边设施来自 OpenStreetMap Overpass API 实时查询。地图 © OpenStreetMap contributors（ODbL）。",
+    geoCacheTag: "已保存的分析",
     geoTime: "查询 {t}",
     geoRetry: "重新查询",
     geoCopyAddr: "复制地址",
@@ -820,6 +823,7 @@ var STR = {
     geoNoLeaflet: "地図ライブラリを読み込めませんでした。住所を検索すれば地図画像と立地分析は表示されます。",
     geoOsmFail: "周辺施設の照会（Overpass）が混雑しています。地図の位置は取得済みです。しばらくして「再照会」を押してください。",
     geoSourceNote: "周辺施設は OpenStreetMap Overpass API のリアルタイム照会結果です。地図 © OpenStreetMap contributors（ODbL）。",
+    geoCacheTag: "保存した分析",
     geoTime: "照会 {t}",
     geoRetry: "再照会",
     geoCopyAddr: "住所をコピー",
@@ -1585,6 +1589,25 @@ var OV_PLAN = [
 var GEO = { home: null, land: null };
 try { window.__reGeo = GEO; } catch (e) { }
 
+/* 같은 주소·같은 지점을 다시 조회할 때 공개 API를 또 두드리지 않도록 7일간 기억합니다. */
+var GEO_CACHE_KEY = "re_geo_cache_v1", GEO_CACHE_DAYS = 7;
+function geoCacheRead() {
+  try {
+    var raw = window.localStorage.getItem(GEO_CACHE_KEY);
+    var o = raw ? JSON.parse(raw) : null;
+    return o && typeof o === "object" ? o : { addr: {}, ana: {} };
+  } catch (e) { return { addr: {}, ana: {} }; }
+}
+function geoCacheWrite(c) {
+  try {
+    var t2 = Date.now();
+    Object.keys(c.addr).forEach(function (k) { if (t2 - c.addr[k].ts > GEO_CACHE_DAYS * 864e5) delete c.addr[k]; });
+    Object.keys(c.ana).forEach(function (k) { if (t2 - c.ana[k].ts > GEO_CACHE_DAYS * 864e5) delete c.ana[k]; });
+    window.localStorage.setItem(GEO_CACHE_KEY, JSON.stringify(c));
+  } catch (e) { }
+}
+function geoKey(lat, lon) { return lat.toFixed(3) + "," + lon.toFixed(3); }
+
 function hasLat(x) { return typeof x === "number" && isFinite(x); }
 function geoInput(mode) { return $(mode === "land" ? "b-addr" : "a-addr"); }
 function geoOut(mode) { return $(mode === "land" ? "b-geo" : "a-geo"); }
@@ -1771,9 +1794,12 @@ function nominatimQ(q) {
   return fetchJSON(url, 9000).then(function (arr) {
     if (!arr || !arr.length) return null;
     var best = arr[0];
-    for (var i = 0; i < arr.length; i++) {
-      var t2 = arr[i].addresstype || arr[i].type || "";
-      if (t2 === "house" || t2 === "building" || t2 === "residential" || (arr[i].address && arr[i].address.house_number)) { best = arr[i]; break; }
+    /* 번지·동 호수가 들어 있는 주소만 건물 결과를 우선합니다(‘○○동’만 넣었을 때 엉뚱한 건물로 가는 것을 막음). */
+    if (/\d/.test(q)) {
+      for (var i = 0; i < arr.length; i++) {
+        var t2 = arr[i].addresstype || arr[i].type || "";
+        if ((t2 === "house" || t2 === "building" || t2 === "residential") || (arr[i].address && arr[i].address.house_number)) { best = arr[i]; break; }
+      }
     }
     var a = arr[0].address || best.address || {};
     var lat = parseFloat(best.lat), lon = parseFloat(best.lon);
@@ -1883,7 +1909,7 @@ function overpassFetch(ep, body, ms) {
 
 function runOverpass(lat, lon, wide) {
   var body = "data=" + encodeURIComponent(overpassQL(lat, lon, wide ? 3000 : 1200));
-  var deadline = Date.now() + (wide ? 18000 : 32000);
+  var deadline = Date.now() + (wide ? 14000 : 24000);
   var planList = wide ? OV_PLAN.slice(0, 2) : OV_PLAN;
   var i = 0, round = 0, empty = null;
   function step() {
@@ -1894,7 +1920,7 @@ function runOverpass(lat, lon, wide) {
     }
     var plan = planList[i];
     round++;
-    return overpassFetch(plan.url, body, 9000).then(function (d) {
+    return overpassFetch(plan.url, body, 8000).then(function (d) {
       if (d && d.elements && d.elements.length) { try { GEO.lastEp = plan.url; } catch (e) { } return d; }
       if (d && d.elements) {
         /* 빈 응답은 한 서버에서 더 확인해 보고 받아들입니다(산지·농지일 수 있음). */
@@ -2184,6 +2210,7 @@ function renderGeo(mode) {
   /* 좌표가 잡힌 상태 */
   var meta = [];
   if (st.ana && st.ana.ts) meta.push(t("geoTime", { t: st.ana.ts }));
+  if (st.fromCache) meta.push(t("geoCacheTag"));
   if (st.src) meta.push(st.src);
   h += '<div class="re-geo-box"><div class="re-geo-head"><b>' + esc(t("geoTitle")) + "</b><span>" + esc(meta.join(" · ")) + "</span></div>";
   if (st.precision === "area") h += '<p class="re-geo-sub">' + esc(t("geoAreaNote")) + "</p>";
@@ -2260,11 +2287,17 @@ function runGeo(mode, fromUser) {
   st.addr = addr;
   st.lat = null; st.lon = null; st.label = "";
   st.ana = null; st.img = null; st.imgBusy = null; st.autowalk = 0; st.autosc = null; st.regionAuto = null;
+  st.fromCache = null; st.wide = false;
   st.status = "geo";
   st.busy = true;
   st.precision = "";
   renderGeo(mode);
-  var p = geocodeAddress(addr).then(function (g) {
+  var cache = geoCacheRead();
+  var hit = cache.addr[addr];
+  var geoPromise = (hit && isFinite(hit.lat))
+    ? delayMs(120).then(function () { return { lat: hit.lat, lon: hit.lon, label: hit.label, src: hit.src, relaxed: !!hit.relaxed, query: addr, cached: true }; })
+    : geocodeAddress(addr);
+  var p = geoPromise.then(function (g) {
     if (!g) {
       st.status = "fail"; st.busy = false; renderGeo(mode);
       if (window.__reA && mode === "home") { }
@@ -2275,12 +2308,33 @@ function runGeo(mode, fromUser) {
     st.region = g.region || detectRegion(addr + " " + (g.label || ""));
     st.regionAuto = applyRegion(mode, st.region, addr) ? st.region : null;
     st.status = "osm";
+    if (!g.cached) {
+      cache.addr[addr] = { lat: g.lat, lon: g.lon, label: g.label, src: g.src, relaxed: !!g.relaxed, ts: Date.now() };
+      geoCacheWrite(cache);
+    }
     geoShowOnMap(mode, g.lat, g.lon);
     renderGeo(mode);
     if (mode === "land") renderB(); else renderA();
+    var ck = geoKey(g.lat, g.lon), hitAna = cache.ana[ck];
+    if (hitAna && hitAna.ana && !hitAna.wide) {
+      st.ana = hitAna.ana; st.status = "done"; st.fromCache = hitAna.ts;
+      geoShowOnMap(mode, g.lat, g.lon, st.ana);
+      return Promise.resolve(true).then(function () {
+        st.busy = false;
+        applyAutofill(mode);
+        if (mode === "land") { renderB(); printB(); } else { renderA(); printA(); }
+        geoSyncLinks(mode);
+        renderGeo(mode);
+        ensureMapImage(mode);
+        return true;
+      });
+    }
     return runOverpass(g.lat, g.lon).then(function (d) {
-      if (d) { st.ana = analyzeOSM(d, g.lat, g.lon); st.status = "done"; }
-      else { st.ana = null; st.status = "nodata"; }
+      if (d) {
+        st.ana = analyzeOSM(d, g.lat, g.lon);
+        st.status = "done";
+        if (st.ana.total > 0) { cache.ana[ck] = { ana: st.ana, ts: Date.now() }; geoCacheWrite(cache); }
+      } else { st.ana = null; st.status = "nodata"; }
       var finish = function () {
         st.busy = false;
         applyAutofill(mode);
