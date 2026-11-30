@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="assets/css/style.css?v=20261128a">
 <link rel="stylesheet" href="assets/css/monetize.css?v=20261123m">
-<link rel="stylesheet" href="assets/css/nav.css?v=20261128a">
+<link rel="stylesheet" href="assets/css/nav.css?v=20261130a">
 <link rel="stylesheet" href="assets/css/sitemap.css?v=20261125a">
 <link rel="stylesheet" href="assets/css/i18n.css?v=20261124a">
 <!-- IB:VENDORS -->
@@ -101,6 +101,12 @@
           <a href="./?cat=investigative" data-nav-key="weekly">주간 탐사보도</a>
         </div>
       </li>
+      <li class="nav-group" data-nav="invest">
+        <button class="nav-top" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="nav-invest">투자·부동산<svg class="nav-caret" viewBox="0 0 10 6" aria-hidden="true" focusable="false"><path d="M1 1.2 5 5l4-3.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+        <div class="nav-panel" id="nav-invest" role="group" aria-label="투자·부동산">
+          <a href="realestate.html" data-nav-key="realestate">부동산·토지 인사이트</a>
+        </div>
+      </li>
       <li class="nav-group" data-nav="trade">
         <button class="nav-top" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="nav-trade">무역·조달·시황<svg class="nav-caret" viewBox="0 0 10 6" aria-hidden="true" focusable="false"><path d="M1 1.2 5 5l4-3.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
         <div class="nav-panel" id="nav-trade" role="group" aria-label="무역·조달·시황">
@@ -124,7 +130,6 @@
         <button class="nav-top" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="nav-life">세무·법률·툴<svg class="nav-caret" viewBox="0 0 10 6" aria-hidden="true" focusable="false"><path d="M1 1.2 5 5l4-3.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
         <div class="nav-panel" id="nav-life" role="group" aria-label="세무·법률·툴">
           <a href="tax.html" data-nav-key="tax">세금·연봉·건보 계산기</a>
-          <a href="realestate.html" data-nav-key="realestate">부동산·토지 인사이트</a>
           <a href="salary.html" data-nav-key="salary">급여·최저임금·4대보험</a>
           <a href="visa-work.html" data-nav-key="visa">외국인 비자·급여</a>
           <a href="insurance.html" data-nav-key="insurance">실손·자동차보험 계산기</a>
@@ -235,9 +240,26 @@
     </a>
   </div>
 
-<section class="sm-block" id="trade" aria-labelledby="sm-trade">
+<section class="sm-block" id="invest" aria-labelledby="sm-invest">
   <div class="sm-head">
     <span class="sm-no">02</span>
+    <div>
+      <h2 id="sm-invest">투자·부동산</h2>
+      <p>집을 사고 토지를 고르는 판단을 숫자로. 매수·대출·주거비 계산과 토지 사기 방어 진단을 모읍니다.</p>
+    </div>
+  </div>
+  <div class="sm-grid">
+    <a class="sm-item is-tool" href="realestate.html">
+      <span class="sm-tag">계산기</span>
+      <b>부동산·토지 인사이트 (전세가율·적정단가·맹지 판독)</b>
+      <span class="sm-desc">매매가·전세가·소득으로 전세가율·갭투자 필요자금·스트레스 DSR 대출 한도·취득세·총주거비·수익률·입지 점수를 계산하고, 토지는 공시지가·실거래·경매 3종을 비교해 보수적·적정·상한 매수단가와 맹지·지분 쪼개기·기획부동산 위험도를 판정합니다. 결과는 A4 PDF 리포트로.</span>
+      <i>realestate.html</i>
+    </a>
+  </div>
+
+<section class="sm-block" id="trade" aria-labelledby="sm-trade">
+  <div class="sm-head">
+    <span class="sm-no">03</span>
     <div>
       <h2 id="sm-trade">무역·조달·시황</h2>
       <p>원료 값부터 조달청 입찰·기업 검증, 수출입 원가까지 한 흐름으로 이어 봅니다.</p>
@@ -326,7 +348,7 @@
 
 <section class="sm-block" id="life" aria-labelledby="sm-life">
   <div class="sm-head">
-    <span class="sm-no">03</span>
+    <span class="sm-no">04</span>
     <div>
       <h2 id="sm-life">세무·법률·툴</h2>
       <p>세금과 급여, 계약서와 내용증명, 생활 서식과 리뷰 응대까지.</p>
@@ -363,12 +385,6 @@
       <span class="sm-desc">근로계약서부터 B/L 지시서까지, 손글씨 서명·도장·A4 PDF 저장.</span>
       <i>forms.html</i>
     </a>
-    <a class="sm-item is-tool" href="realestate.html">
-      <span class="sm-tag">계산기</span>
-      <b>부동산·토지 인사이트 (전세가율·적정단가·맹지 판독)</b>
-      <span class="sm-desc">매매가·전세가·소득으로 전세가율·갭투자 필요자금·스트레스 DSR 대출 한도·취득세·총주거비·수익률·입지 점수를 계산하고, 토지는 공시지가·실거래·경매 3종을 비교해 보수적·적정·상한 매수단가와 맹지·지분 쪼개기·기획부동산 위험도를 판정합니다. 결과는 A4 PDF 리포트로.</span>
-      <i>realestate.html</i>
-    </a>
     <a class="sm-item is-tool" href="review-reply.html">
       <span class="sm-tag">무료</span>
       <b>리뷰 답글 생성기</b>
@@ -379,7 +395,7 @@
 
 <section class="sm-block" id="creator" aria-labelledby="sm-creator">
   <div class="sm-head">
-    <span class="sm-no">04</span>
+    <span class="sm-no">05</span>
     <div>
       <h2 id="sm-creator">크리에이터·라이프</h2>
       <p>만세력과 로또, AI 음악, 블로그·쇼츠 스튜디오, 스타일 추천, 추천 상품까지 — 만들고 즐기는 도구.</p>
@@ -450,7 +466,7 @@
 
 <section class="sm-block" id="guide" aria-labelledby="sm-guide">
   <div class="sm-head">
-    <span class="sm-no">05</span>
+    <span class="sm-no">06</span>
     <div>
       <h2 id="sm-guide">안내·사이트맵·문의</h2>
       <p>매체 소개와 편집 원칙, 광고·제휴, 제보 창구, 그리고 검색엔진용 주소 목록.</p>

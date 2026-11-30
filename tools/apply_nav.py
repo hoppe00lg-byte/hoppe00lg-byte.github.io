@@ -24,7 +24,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import nav_spec
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-NAV_CSS_VER = "20261128a"
+NAV_CSS_VER = "20261130a"
 NAV_JS_VER = "20261124c"
 
 UL_RE = re.compile(r'<ul class="nav" id="site-nav">.*?</ul>', re.S)

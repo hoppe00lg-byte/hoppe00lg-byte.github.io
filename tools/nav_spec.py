@@ -56,6 +56,19 @@ GROUPS = [
         ],
     },
     {
+        # --- 2번째 그룹: 투자·부동산 (2026-11-30 사용자 확정) --------------------
+        # 뉴스·리포트와 무역·조달·시황 사이에 두고, 부동산·토지 인사이트를 먼저 넣습니다.
+        # 곧 추가될 주식·채권 투자 분석 센터도 이 그룹에 들어갑니다.
+        "key": "invest",
+        "label": {"ko": "투자·부동산", "en": "Invest & Real Estate",
+                  "zh": "投资·房产", "ja": "投資・不動産"},
+        "items": [
+            {"key": "realestate", "href": "realestate.html",
+             "label": {"ko": "부동산·토지 인사이트", "en": "Real estate & land insight",
+                       "zh": "房地产·土地洞察", "ja": "不動産・土地インサイト"}},
+        ],
+    },
+    {
         "key": "trade",
         "label": {"ko": "무역·조달·시황", "en": "Trade & Procurement",
                   "zh": "贸易·采购·行情", "ja": "貿易・調達・市況"},
@@ -112,9 +125,6 @@ GROUPS = [
             {"key": "tax", "href": "tax.html",
              "label": {"ko": "세금·연봉·건보 계산기", "en": "Tax, salary & health insurance",
                        "zh": "税金·年薪·健康保险", "ja": "税金・年収・社会保険"}},
-            {"key": "realestate", "href": "realestate.html",
-             "label": {"ko": "부동산·토지 인사이트", "en": "Real estate & land insight",
-                       "zh": "房地产·土地洞察", "ja": "不動産・土地インサイト"}},
             {"key": "salary", "href": "salary.html",
              "label": {"ko": "급여·최저임금·4대보험", "en": "Payroll, minimum wage & insurance",
                        "zh": "工资·最低工资·四大保险", "ja": "給与・最低賃金・社会保険"}},
@@ -196,7 +206,7 @@ FILE_ACTIVE = {
     "biz.html": ("trade", None),
     "seller.html": ("trade", "seller"),
     "margin-kr.html": ("trade", "margin"),
-    "realestate.html": ("life", "realestate"),
+    "realestate.html": ("invest", "realestate"),
     "review-reply.html": ("trade", "review"),
     "exhibitions.html": ("trade", "exhibitions"),
     "experts.html": ("trade", None),

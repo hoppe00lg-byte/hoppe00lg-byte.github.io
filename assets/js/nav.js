@@ -12,6 +12,7 @@
     'index.html': ['news', 'all'],
     'article.html': ['news', null],
     'market.html': ['trade', 'market'],
+    'realestate.html': ['invest', 'realestate'],
     'global.html': ['trade', 'email'],
     'biz.html': ['trade', null],
     'seller.html': ['trade', 'seller'],
@@ -32,6 +33,7 @@
 
   var SUBS = {
     news: ['all', 'ai', 'economy', 'trade', 'fire', 'weekly'],
+    invest: ['realestate'],
     trade: ['market', 'portal', 'email', 'trip', 'cost', 'seller', 'exhibitions'],
     life: ['tax', 'salary', 'insurance', 'law', 'forms', 'saju', 'lotto'],
     guide: ['sitemap', 'about', 'ad', 'contact']
