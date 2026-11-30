@@ -186,7 +186,7 @@ var STR = {
     geoNeedAddr: "주소를 먼저 입력하세요.",
     geoIdle: "주소를 입력하고 ‘주소 검색 · 지도 분석’을 누르면 여기에 지도와 입지 분석이 표시됩니다.",
     geoLoadingGeo: "주소를 좌표로 바꾸는 중입니다…",
-    geoLoadingOsm: "주변 역·학교·병원·마트·공원을 조회하는 중입니다… (최대 25초)",
+    geoLoadingOsm: "주변 역·학교·병원·마트·공원을 조회하는 중입니다… (최대 30초, 공개 서버가 혼잡하면 실패할 수 있습니다)",
     geoFailTitle: "주소를 찾지 못했습니다",
     geoFailBody: "‘서울 마포구 아현동’처럼 시·도 + 시·군·구 + 동·읍·면까지 넣어 다시 시도해 보세요. 번지(123-4)는 있어도 되고 없어도 됩니다.",
     geoFound: "조회된 주소",
@@ -387,7 +387,7 @@ var STR = {
     geoNeedAddr: "Enter an address first.",
     geoIdle: "Enter an address and press ‘Search address · map analysis’ to see the map and the location analysis here.",
     geoLoadingGeo: "Turning the address into coordinates…",
-    geoLoadingOsm: "Looking up nearby stations, schools, hospitals, shops and parks… (up to 25 s)",
+    geoLoadingOsm: "Looking up nearby stations, schools, hospitals, shops and parks… (up to 30 s; public servers can be busy)",
     geoFailTitle: "Address not found",
     geoFailBody: "Try again with province + city or district + neighbourhood, such as ‘Ahyeon-dong, Mapo-gu, Seoul’. A street number is optional.",
     geoFound: "Matched address",
@@ -588,7 +588,7 @@ var STR = {
     geoNeedAddr: "请先输入地址。",
     geoIdle: "输入地址并点击“地址搜索 · 地图分析”，这里会显示地图与区位分析。",
     geoLoadingGeo: "正在把地址转换为坐标…",
-    geoLoadingOsm: "正在查询周边车站、学校、医院、超市与公园…（最长 25 秒）",
+    geoLoadingOsm: "正在查询周边车站、学校、医院、超市与公园…（最长 30 秒，公共服务器繁忙时可能失败）",
     geoFailTitle: "未找到该地址",
     geoFailBody: "请像“首尔麻浦区阿岘洞”这样写到市·道 + 市·郡·区 + 洞·邑·面再试。门牌号（123-4）可有可无。",
     geoFound: "匹配地址",
@@ -789,7 +789,7 @@ var STR = {
     geoNeedAddr: "先に住所を入力してください。",
     geoIdle: "住所を入れて「住所検索・地図分析」を押すと、ここに地図と立地分析が表示されます。",
     geoLoadingGeo: "住所を座標に変換しています…",
-    geoLoadingOsm: "周辺の駅・学校・病院・スーパー・公園を照会しています…（最大25秒）",
+    geoLoadingOsm: "周辺の駅・学校・病院・スーパー・公園を照会しています…（最大30秒・公開サーバーが混雑すると失敗することがあります）",
     geoFailTitle: "住所が見つかりませんでした",
     geoFailBody: "「ソウル麻浦区阿峴洞」のように市・道＋市・郡・区＋洞・邑・面まで入れて再試行してください。番地（123-4）はあってもなくても構いません。",
     geoFound: "照合した住所",
@@ -1581,10 +1581,10 @@ var TILE_SETS = {
 };
 /* Overpass 공개 서버 — 앞에서부터 시도하고, 502(대기열 초과)면 잠시 쉬었다 다시 겁니다. */
 var OV_PLAN = [
-  { url: "https://overpass-api.de/api/interpreter", tries: 3, wait: 2500 },
-  { url: "https://maps.mail.ru/osm/tools/overpass/api/interpreter", tries: 2, wait: 1500 },
-  { url: "https://overpass.private.coffee/api/interpreter", tries: 1, wait: 0 },
-  { url: "https://overpass.kumi.systems/api/interpreter", tries: 1, wait: 0 }
+  { url: "https://overpass-api.de/api/interpreter", tries: 2, wait: 1800, timeout: 6000 },
+  { url: "https://maps.mail.ru/osm/tools/overpass/api/interpreter", tries: 2, wait: 1500, timeout: 9000 },
+  { url: "https://overpass.private.coffee/api/interpreter", tries: 1, wait: 0, timeout: 7000 },
+  { url: "https://overpass.kumi.systems/api/interpreter", tries: 1, wait: 0, timeout: 7000 }
 ];
 var GEO = { home: null, land: null };
 try { window.__reGeo = GEO; } catch (e) { }
@@ -1920,7 +1920,7 @@ function runOverpass(lat, lon, wide) {
     }
     var plan = planList[i];
     round++;
-    return overpassFetch(plan.url, body, 8000).then(function (d) {
+    return overpassFetch(plan.url, body, plan.timeout || 8000).then(function (d) {
       if (d && d.elements && d.elements.length) { try { GEO.lastEp = plan.url; } catch (e) { } return d; }
       if (d && d.elements) {
         /* 빈 응답은 한 서버에서 더 확인해 보고 받아들입니다(산지·농지일 수 있음). */
