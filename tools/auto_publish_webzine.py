@@ -27,6 +27,12 @@ tools/i18n_data.py 가 기계번역 대신 그 원고를 그 언어판에 그대
   AUTO_PUBLISH_LANGS(선택) 국가별 원고를 쓸 언어(기본 ko,en,zh,ja)
   IB_SKIP_PUSH=1    (선택) 커밋·푸시를 하지 않는다(--dry-run 과 같음)
   IB_FAKE_GEMINI=1  (선택) API 없이 파이프라인만 시험한다(커밋 금지, --dry-run 전용)
+  IB_FACTCHECK=off  (선택) 발행 전 팩트체크 패스(검증 모델 호출)를 끈다 — 토큰을 아낄 때만
+
+발행 전 게이트(2026-11-30 추가): 자리표시자·자료 번호(S1)·분야와 무관한 링크·미래 날짜를
+이미 일어난 일로 쓴 문장·한 문장 안 수치 모순·깨진 문장은 결정적 점검이 즉시 막고,
+근거 자료에 없는 수치·지어낸 인용은 검증 모델이 한 번 더 대조한다. 걸린 원고는 싣지 않고
+(슬롯도 끝남으로 기록하지 않음) 다음 회차가 다른 자료로 다시 쓴다. 시험: tools/_qa_gate.py
 
 카테고리(9개) — 하루 36편: 9개 섹션 × 4편. 섹션은 슬롯 순번으로 돌아가며 배정합니다.
 """
@@ -47,7 +53,7 @@ import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 KST = timezone(timedelta(hours=9))
@@ -188,7 +194,10 @@ CATEGORIES = {
         "queries_en": ["AI model release benchmark", "AI datacenter power semiconductor"],
         "cover_words": ["MODEL", "SILICON", "AGENTS", "COMPUTE", "BENCH"],
         "angle": "발표된 모델·칩·서비스의 실제 수치(가격·성능·전력·지연)를 기준으로 현장에서 무엇이 달라지는지 구분해 쓴다.",
-        "tool": ("AI 음악·가사 생성기", "https://insightbriefnews.com/music.html"),
+        # 2026-11-30: AI·테크 기사에 'AI 음악·가사 생성기'(music.html)를 강제로 붙였더니
+        # 암호 해독·유전체 병리 기사에도 노래 만들기 링크가 붙었습니다. 분야와 무관한 툴은 붙이지 않습니다.
+        "tool": ("무료 리포트 구독", "https://insightbriefnews.com/pro.html"),
+        "tool_verb": "더 보기",
     },
     "fire": {
         "label": "재난·안전",
@@ -1029,6 +1038,7 @@ PROMPT = """[작성 언어] ko — 본문·제목·소제목·요약·태그를 
 
 [바로가기할 무료 툴 — 본문 마지막 절에서 자연스럽게 1번 링크]
 {tool_name}: {tool_url}
+(링크 앞 문구는 '{tool_verb}'로 시작한다. 이 기사 내용과 관계없는 툴 링크는 넣지 않는다.)
 
 [확장 링크 — 아래가 있으면 본문 맨 끝 '더 보기' 문장에 1번 언급한다]
 {channels}
@@ -1038,6 +1048,17 @@ PROMPT = """[작성 언어] ko — 본문·제목·소제목·요약·태그를 
 
 [최근에 이미 다룬 제목 — 같은 사건을 또 쓰지 말고 다른 각도로]
 {recent}
+
+[근거·사실 규칙 — 어기면 발행하지 않는다]
+- 근거 자료에 없는 금액·비율·건수·기간·인원을 쓰지 않는다. 계산해 만든 숫자는 자료 값만으로 성립해야 하고,
+  합계가 구성 값의 합과 맞아야 한다(예: 관세 7% + 부가세 8% + 운임 5% = 20%).
+- 오늘({date})보다 뒤의 날짜는 '예정·계획·전망'으로만 쓴다. 이미 일어난 일처럼 쓰지 않는다
+  (금지 예: '유럽연합은 12월 1일 보고서를 공개했다').
+- 한 문장 안에서 같은 지표에 서로 다른 값을 쓰지 않는다. '유지'라면서 '상승'이라고 쓰지 않는다.
+- 자료를 [S1]·[S2] 같은 번호로 부르지 않는다. 매체·기관 이름으로 쓴다.
+- '장면을 설명하는 …'·'이미지 캡션 1줄' 같은 지시문 글자를 본문에 남기지 않는다.
+  이미지 캡션은 이 기사의 실제 장면을 한국어 한 줄로 쓴다. 소제목에 '미상'을 남기지 않는다.
+- 확인할 수 없는 발표일은 추정해 적지 말고, 그 문장을 빼거나 연·월까지만 쓴다.
 
 [세부 규칙]
 - '헤드라인만'으로 표시된 자료는 제목만 본 것이므로 그 안의 숫자를 인용하지 않는다(사실관계만 참고).
@@ -1107,6 +1128,12 @@ PROMPT_LANG = """[작성 언어] {lang} — 제목·부제·소제목·요약·�
 
 [바로가기할 무료 툴 — 본문 마지막 절에서 자연스럽게 1번 링크]
 {tool_name}: {tool_url}
+
+[근거·사실 규칙 — 어기면 발행하지 않는다]
+- 근거 자료에 없는 금액·비율·건수·기간을 쓰지 않는다. 합계가 구성 값의 합과 맞아야 한다.
+- 오늘({date})보다 뒤의 날짜를 이미 일어난 일처럼 쓰지 않는다(예정·계획·전망만).
+- 한 문장 안에서 '유지'라면서 '상승'이라고 쓰지 않는다. 같은 지표에 다른 값을 쓰지 않는다.
+- 자료를 [S1]처럼 번호로 부르지 않고, 지시문 글자·'미상'을 남기지 않는다.
 
 [세부 규칙]
 - 한국어판에 있는 수치는 그대로 쓴다(임의로 바꾸지 않는다). 환산할 때는 위 환율만 쓰고 '기준일'을 밝힌다.
@@ -1268,6 +1295,11 @@ def make_variant(article: dict, cat_id: str, lang: str, pool: list[dict]) -> dic
             pass
     if not block["title"] or not block["body"]:
         return None
+    vblocks = content_gate(block, cfg, kst_now().strftime("%Y-%m-%d"), lang)
+    if vblocks:
+        log(f"    ! {lang} 원고가 품질 게이트에 걸려 기계번역으로 대체합니다 — "
+            + "; ".join(vblocks[:4]))
+        return None
     return block
 
 
@@ -1425,6 +1457,276 @@ def style_problems(data: dict, lang: str = "ko") -> list[str]:
     return problems
 
 
+# ---------------------------------------------------------------- 발행 전 게이트
+# 2026-11-30: Groq 무료 모델이 자동 발행한 기사 6편이 본문에 지어낸 수치와
+# '12월 1일 … 공개했다' 같은 미래 날짜, `장면을 설명하는 한국어 캡션` 자리표시자,
+# 자료 번호(S1·S2)를 그대로 싣고 라이브에 나갔습니다. 그 뒤로 넣은 마지막 그물입니다.
+# 여기서 걸리면 그 편은 싣지 않고(슬롯도 '끝남'으로 기록하지 않음) 다음 회차가 다시 씁니다.
+class QualityHold(RuntimeError):
+    """발행 전 점검에서 걸린 원고 — 발행하지 않고 다음 회차로 넘깁니다."""
+
+
+# 본문에 남으면 안 되는 다른 분야 툴·페이지(자기 분야 툴 하나만 허용)
+GATE_SITE_PAGES = {
+    "salary.html", "sourcing.html", "music.html", "insurance.html", "tax.html", "market.html",
+    "forms.html", "law.html", "biz.html", "seller.html", "lotto.html", "saju.html", "experts.html",
+    "links.html", "sea.html", "margin-kr.html", "mfg-cost.html", "freight.html", "visa-work.html",
+    "global.html", "resell.html", "pro.html", "creator.html", "exhibitions.html", "adsense.html",
+}
+
+PLACEHOLDER_RULES = (
+    (re.compile(r"장면을\s*설명하는"), "템플릿 자리표시자 '장면을 설명하는 …'"),
+    (re.compile(r"한국어\s*캡션"), "템플릿 자리표시자 '한국어 캡션'"),
+    (re.compile(r"(?:이미지|사진)\s*캡션\s*(?:1\s*줄|한\s*줄)"), "템플릿 자리표시자 '이미지 캡션 1줄'"),
+    (re.compile(r"\[(?:TBD|TODO|XXX|PLACEHOLDER)\]", re.I), "미완성 표시(TBD/TODO)"),
+    (re.compile(r"lorem\s+ipsum", re.I), "lorem ipsum"),
+    (re.compile(r"\{[a-z][a-z0-9_]{1,40}\}"), "치환되지 않은 {placeholder}"),
+)
+
+SOURCE_LABEL_RE = re.compile(r"(?<![A-Za-z0-9])S[1-9](?![0-9A-Za-z])")
+
+FULL_DATE_RE = re.compile(r"(20\d{2})\s*[년年.\-/]\s*(\d{1,2})\s*[월月.\-/]\s*(\d{1,2})\s*(?:일|日)?")
+MONTH_DAY_RE = re.compile(r"(?<!년\s)(?<!年)(?<!\d)(\d{1,2})\s*[월月]\s*(\d{1,2})\s*[일日]")
+EN_MONTHS = {m: i for i, m in enumerate(
+    ["january", "february", "march", "april", "may", "june", "july",
+     "august", "september", "october", "november", "december"], 1)}
+EN_DATE_RE = re.compile(
+    r"\b(" + "|".join(m.capitalize() for m in EN_MONTHS) + r")\s+(\d{1,2})(?:st|nd|rd|th)?,?\s+(20\d{2})", re.I)
+
+# 이미 일어난 일로 쓴 문장 표지 / 앞으로의 일로 쓴 문장 표지
+PAST_MARKERS = {
+    "ko": ("했다", "됐다", "되었다", "밝혔다", "발표했다", "공개했다", "통과됐다", "통과시켰다",
+           "출범했다", "시행했다", "확정했다", "나왔다", "기록했다", "제출했다", "승인했다", "완료했다",
+           "마무리했다", "열렸다", "개최됐다", "선정됐다", "인용했다", "전했다", "보도했다", "개시했다",
+           "체결했다", "발간했다", "지적했다", "강조했다", "말했다", "내놨다", "드러났다"),
+    "en": ("said", "announced", "published", "reported", "approved", "passed", "released", "confirmed",
+           "warned", "told", "rose", "fell", "signed", "rejected", "voted", "launched"),
+    "zh": ("宣布", "公布", "表示", "发布", "通过", "签署", "报道", "指出"),
+    "ja": ("発表した", "明らかにした", "公表した", "可決した", "述べた", "報じた", "承認した", "決定した"),
+}
+FUTURE_MARKERS = {
+    "ko": ("예정", "계획", "전망", "예상", "앞두고", "까지", "것이다", "할 것", "모집", "공고",
+           "예고", "오른다", "내린다", "발표한다", "시행한다", "개최한다", "요구한다",
+           "연기", "유예", "미뤘", "미룬", "일정으로", "기한", "시점", "로 전했다", "로 밝혔다"),
+    "en": ("will", "expected", "planned", "due", "forecast", "scheduled", "by ", "ahead", "from"),
+    "zh": ("将", "预计", "计划", "之前", "まで"),
+    "ja": ("予定", "見込み", "計画", "まで", "見通し"),
+}
+
+HOLD_MOVE_RE = re.compile(r"(유지|동결|据え置|保持|維持|unchanged|held)")
+RISE_FALL_RE = re.compile(r"(상승|인상|올랐|뛰|하락|인하|내렸|빠졌|줄었|rose|raised|fell|cut|lower|higher|상승세|하락세)")
+PCT_POINT_RE = re.compile(r"(\d+(?:\.\d+)?)\s*(?:%p|퍼센트포인트|%포인트|percentage points?)")
+RANGE_PCT_RE = re.compile(
+    r"(\d+(?:\.\d+)?)\s*%\s*(?:에서|→|->)\s*(\d+(?:\.\d+)?)\s*%[^.。\n]{0,8}?"
+    r"(\d+(?:\.\d+)?)\s*(?:%p|퍼센트포인트|%포인트)")
+
+
+def split_sentences(text: str) -> list[str]:
+    out = re.split(r"(?<=[.!?。！？])\s+|\n+", text or "")
+    return [s.strip() for s in out if s and s.strip()]
+
+
+def gate_placeholders(text: str) -> list[str]:
+    return [msg for rx, msg in PLACEHOLDER_RULES if rx.search(text or "")]
+
+
+def gate_source_labels(text: str) -> list[str]:
+    hits = SOURCE_LABEL_RE.findall(text or "")
+    if not hits:
+        return []
+    return ["내부 자료 번호가 본문에 남았다(" + ", ".join(sorted(set(hits))) + ") — [S1] 표기는 독자에게 뜻이 없다"]
+
+
+def gate_links(body: str, cfg: dict) -> list[str]:
+    """다른 분야 무료 툴 링크가 본문에 끼어들면 발행 보류."""
+    pages: set[str] = set()
+    for m in re.finditer(r"insightbriefnews\.com/([A-Za-z0-9._\-/]*\.html)", body or ""):
+        pages.add(m.group(1).split("/")[-1])
+    for m in re.finditer(r"\]\(([A-Za-z0-9._\-/]*\.html)\)", body or ""):
+        pages.add(m.group(1).split("/")[-1])
+    allowed = (cfg.get("tool") or ("", ""))[1].rsplit("/", 1)[-1]
+    other = sorted(p for p in pages if p in GATE_SITE_PAGES and p != allowed)
+    if not other:
+        return []
+    return ["분야와 무관한 사이트 링크가 본문에 있다(" + ", ".join(other) + f") — 허용 링크는 {allowed or '없음'}뿐"]
+
+
+def _parse_dates(sent: str, today: str) -> list[str]:
+    """문장 안의 날짜 표기(YYYY-MM-DD·12월 1일·December 1, 2026)를 ISO 문자열로."""
+    out: list[str] = []
+    for m in FULL_DATE_RE.finditer(sent):
+        try:
+            out.append(date(int(m.group(1)), int(m.group(2)), int(m.group(3))).isoformat())
+        except ValueError:
+            continue
+    if out:
+        return out
+    for m in EN_DATE_RE.finditer(sent):
+        try:
+            out.append(date(int(m.group(3)), EN_MONTHS[m.group(1).lower()], int(m.group(2))).isoformat())
+        except (ValueError, KeyError):
+            continue
+    if out:
+        return out
+    # 연도 없는 '12월 5일'은 연말 기사에서 다음 해인지 올해인지 가를 수 없어 보지 않는다
+    # (비냐 델 마르 2월 26일 무대처럼 정상 기사를 잘못 잡는 쪽이 더 컸다).
+    return out
+
+
+def gate_future_dates(body: str, today: str, lang: str = "ko") -> list[str]:
+    """오늘 이후 날짜를 '이미 일어난 일'로 쓴 문장 — 발행 보류.
+
+    '12월 9일 FOMC 예정'처럼 앞으로의 일로 쓴 문장은 그대로 둡니다.
+    """
+    past = PAST_MARKERS.get(lang, PAST_MARKERS["ko"])
+    future = FUTURE_MARKERS.get(lang, FUTURE_MARKERS["ko"])
+    problems: list[str] = []
+    for sent in split_sentences(body):
+        if sent.startswith("|") or sent.startswith(">"):
+            continue          # 표 행·인용문은 한 줄이 여러 사실을 담아 오탐이 난다
+        for iso in _parse_dates(sent, today):
+            if iso <= today:
+                continue
+            if any(w in sent for w in future):
+                continue
+            if any(w in sent for w in past):
+                problems.append(f"미래 날짜({iso})를 이미 일어난 일로 썼다: {sent[:60]}")
+                break
+    return list(dict.fromkeys(problems))
+
+
+def gate_numeric_conflicts(body: str) -> list[str]:
+    """한 문장 안에서 수치가 서로 맞지 않는 경우 — 발행 보류."""
+    problems: list[str] = []
+    for sent in split_sentences(body):
+        for m in RANGE_PCT_RE.finditer(sent):
+            if "각각" in sent or "씩" in sent:
+                continue
+            a, b, c = float(m.group(1)), float(m.group(2)), float(m.group(3))
+            if abs(abs(b - a) - c) > 0.06:
+                problems.append(f"퍼센트 차 계산이 맞지 않는다({a}%→{b}%인데 {c}%p): {sent[:60]}")
+        if HOLD_MOVE_RE.search(sent) and PCT_POINT_RE.search(sent) and RISE_FALL_RE.search(sent):
+            problems.append(f"한 문장에서 '유지/동결'과 변동(%p)이 함께 서술됐다: {sent[:60]}")
+    return list(dict.fromkeys(problems))
+
+
+def gate_broken_text(body: str) -> list[str]:
+    """깨진 표현·오타 신호(괄호·문장부호·낱자모·겹친 낱말·'미상' 소제목) — 발행 보류."""
+    problems: list[str] = []
+    text = body or ""
+    if text.count("(") != text.count(")"):
+        problems.append("괄호 짝이 맞지 않는다( ( 와 ) 개수 불일치)")
+    if text.count("[") != text.count("]"):
+        problems.append("대괄호 짝이 맞지 않는다")
+    if text.count('"') % 2:
+        problems.append("인용부호( \" ) 짝이 맞지 않는다")
+    if re.search(r"[,]{2,}|[;]{2,}|[!?]{2,}|(?<!\.)\.{2}(?!\.)", text):
+        problems.append("문장부호가 겹쳐 찍혔다(,, · .. · !! 등)")
+    dup = re.search(r"(?<![가-힣A-Za-z])([가-힣]{2,}|[A-Za-z]{3,})\s+\1(?![가-힣A-Za-z])", text)
+    if dup:
+        problems.append(f"같은 낱말이 바로 두 번 나온다({dup.group(1)} {dup.group(1)})")
+    jamo = re.search(r"(?<![가-힣])[ㄱ-ㅎㅏ-ㅣ]{2,}(?![가-힣])", text)
+    if jamo and jamo.group(0) not in ("ㅋㅋ", "ㅎㅎ", "ㅠㅠ"):
+        problems.append(f"낱자모가 남았다({jamo.group(0)})")
+    for line in text.split("\n"):
+        if not line.lstrip().startswith("#"):
+            continue
+        head = line.lstrip("#").strip()
+        if "미상" in head:
+            problems.append(f"소제목에 출처 날짜 '미상'이 남았다: {head[:40]}")
+        if head.endswith((",", "·", "—", "-")):
+            problems.append(f"소제목이 기호로 끝난다: {head[:40]}")
+    return list(dict.fromkeys(problems))
+
+
+def content_gate(article: dict, cfg: dict, today: str, lang: str = "ko") -> list[str]:
+    """발행 전 결정적 점검(모델 호출 없음). 통과하면 빈 목록."""
+    body = article.get("body") or ""
+    head = " ".join([article.get("title") or "", article.get("deck") or ""]
+                    + [s for s in (article.get("summary") or []) if isinstance(s, str)])
+    problems: list[str] = []
+    problems += gate_placeholders(body)
+    problems += gate_placeholders(head)
+    problems += gate_source_labels(body)
+    problems += gate_source_labels(head)
+    problems += gate_links(body, cfg)
+    problems += gate_future_dates(body, today, lang)
+    problems += gate_numeric_conflicts(body)
+    problems += gate_broken_text(body)
+    return list(dict.fromkeys(problems))
+
+
+FACTCHECK_PROMPT = """[역할] 당신은 탐사 웹진 '인사이트 브리프'의 사실 검증 담당 편집자다.
+아래 초안을 근거 자료와 하나씩 대조해, 발행해도 되는지 판정한다. 초안을 고쳐 쓰지 말고 판정만 한다.
+
+[오늘] {today}
+
+[초안 — 한국어 기사]
+제목: {title}
+부제: {deck}
+본문:
+{body}
+
+[근거 자료 — 이 목록 밖의 사실은 근거가 없다]
+{sources}
+
+[점검 항목]
+1. 초안의 모든 숫자(금액·비율·건수·기간·인원)가 근거 자료에 있는지 본다.
+   자료에 없는 숫자를 지어냈다면 unsupported_numbers 에 적는다. 계산해서 만든 숫자는 자료 값만으로 그 계산이 성립하는지 확인한다.
+2. {today}보다 뒤의 날짜를 '이미 일어난 일'로 쓴 문장을 future_claims 에 적는다. '예정·계획·전망'으로 쓴 것은 제외한다.
+3. 한 문장 안에서 서로 모순되는 수치(예: '유지'라면서 '상승', 합계가 구성 값의 합과 다름)를 contradictions 에 적는다.
+4. 표의 합계 열이 같은 행의 구성 값과 맞지 않으면 contradictions 에 적는다.
+5. 오타·깨진 문장·남은 템플릿 문구·자료 번호(S1 등)를 typos 에 적는다.
+6. 자료에 없는 기관 인용(> "…" — 기관, 날짜)을 만들어 썼으면 unsupported_numbers 에 적는다.
+
+[판정 기준]
+- unsupported_numbers 가 2개 이상이거나, future_claims·contradictions 가 1개 이상이면 verdict 는 hold.
+- 그 밖에는 pass.
+
+[출력] 아래 키만 가진 JSON 하나만 출력한다. 설명 문장은 넣지 않는다.
+{{"verdict": "pass"|"hold", "unsupported_numbers": [], "future_claims": [], "contradictions": [], "typos": [], "reason": ""}}
+"""
+
+
+def fact_check_pass(article: dict, pool: list[dict], today: str) -> list[str]:
+    """발행 전 팩트체크 패스 — 근거 자료와 대조해 근거 없는 수치·미래 시점을 잡는다.
+
+    모델 호출이 실패하면 결정적 점검만 적용하고 발행을 막지 않는다(할당량 소진은 그대로 올린다).
+    IB_FACTCHECK=off 로 끌 수 있다.
+    """
+    if os.environ.get("IB_FACTCHECK", "on").lower() in ("off", "0", "false", "no"):
+        return []
+    src_lines = []
+    for i, s in enumerate((pool or [])[:5], 1):
+        excerpt = (s.get("excerpt") or "")[:700]
+        if not excerpt:
+            src_lines.append(f"[S{i}] {s.get('title', '')} ({s.get('source') or '출처 미상'}) — 발췌 없음(수치 인용 금지)")
+        else:
+            src_lines.append(f"[S{i}] {s.get('title', '')} ({s.get('source') or '출처 미상'} · {s.get('published') or '날짜 미상'})\n발췌: {excerpt}")
+    prompt = FACTCHECK_PROMPT.format(
+        today=today, title=(article.get("title") or "")[:200], deck=(article.get("deck") or "")[:400],
+        body=(article.get("body") or "")[:6000], sources="\n".join(src_lines) or "(자료 없음)")
+    try:
+        draft, _model = call_gemini(prompt, max_output_tokens=1200, json_mode=True, temperature=0.1, attempts=1)
+        verdict = extract_json(draft)
+    except QuotaExhausted:
+        raise
+    except Exception as exc:  # noqa: BLE001
+        log(f"  · 팩트체크 호출 실패({exc}) — 결정적 점검만 적용")
+        return []
+    if str(verdict.get("verdict", "pass")).lower() != "hold":
+        return []
+    out: list[str] = []
+    for key in ("unsupported_numbers", "future_claims", "contradictions", "typos"):
+        vals = verdict.get(key)
+        if isinstance(vals, list):
+            out += [str(v)[:120] for v in vals if str(v).strip()]
+    reason = str(verdict.get("reason") or "").strip()
+    if reason:
+        out.append("검증자 판정: " + reason[:200])
+    return out or ["검증자 판정: hold"]
+
+
 def make_article(cat_id: str, pool: list[dict], articles: list[dict]) -> dict:
     cfg = CATEGORIES[cat_id]
     today = kst_now().strftime("%Y-%m-%d")
@@ -1441,6 +1743,7 @@ def make_article(cat_id: str, pool: list[dict], articles: list[dict]) -> dict:
         tool_name=tool_name, tool_url=tool_url, channels=channels,
         main_item=f"{pool[0]['title']} ({pool[0].get('source') or '출처'} · {pool[0].get('published') or '날짜 미상'})",
         sources=format_sources(pool), recent=recent_titles(articles, cat_id), article_id=tmp_id,
+        tool_verb=cfg.get("tool_verb", "직접 계산·확인하기"),
     )
     draft, model = call_gemini(prompt)
     data = extract_json(draft)
@@ -1548,7 +1851,7 @@ def make_article(cat_id: str, pool: list[dict], articles: list[dict]) -> dict:
     # 무료 툴·채널 링크는 본문에 반드시 남긴다(모델이 빠뜨리면 문단으로 덧붙인다).
     tool_name, tool_url = cfg["tool"]
     if tool_url not in body:
-        body += f"\n\n직접 계산·확인하기: [{tool_name}]({tool_url})"
+        body += f"\n\n{cfg.get('tool_verb', '직접 계산·확인하기')}: [{tool_name}]({tool_url})"
     for name, desc, url in (cfg.get("channels") or []):
         if url not in body:
             body += f"\n\n더 보기: [{name} — {desc}]({url})"
@@ -1596,6 +1899,17 @@ def make_article(cat_id: str, pool: list[dict], articles: list[dict]) -> dict:
         }
     article["_model"] = model
     article["_image_brief"] = (data.get("image_brief") or "").strip()
+
+    # ---- 발행 전 게이트: 자리표시자·자료 번호·무관 링크·미래 날짜·수치 모순·깨진 문장
+    #      (시험용 고정 원고는 파이프라인 점검용이므로 그대로 통과시킨다)
+    if model != "fake":
+        blocks = content_gate(article, cfg, today, "ko")
+        if blocks:
+            raise QualityHold("; ".join(blocks[:6]))
+        # 근거 자료 대조 팩트체크 패스 — 근거 없는 수치·미래 시점이면 발행 보류
+        holds = fact_check_pass(article, pool, today)
+        if holds:
+            raise QualityHold("팩트체크: " + " | ".join(holds[:6]))
     return article
 
 
@@ -1777,6 +2091,25 @@ def publish(articles_today: list[dict], commit: bool = True, state: dict | None 
     return True
 
 
+def commit_state_only(state: dict, note: str) -> None:
+    """발행 보류만 있던 회차 — 쓴 자료·보류 기록만 커밋한다.
+
+    이걸 커밋해 두지 않으면 러너가 사라질 때 기록도 사라져, 다음 회차가 같은(문제 있는)
+    자료를 다시 집어 또 보류되는 일을 반복한다.
+    """
+    try:
+        state["last_run"] = kst_now().isoformat(timespec="seconds")
+        save_json(STATE, state)
+        git("config", "user.name", "insightbrief-bot")
+        git("config", "user.email", "bot@insightbriefnews.com")
+        git("add", "tools/auto_publish_state.json")
+        if git("commit", "-m", f"Auto-publish: {note}") == 0:
+            if git("push", "origin", "HEAD:main") != 0:
+                log("  · 보류 기록 푸시 실패 — 다음 회차가 다시 시도합니다")
+    except Exception as exc:  # noqa: BLE001
+        log(f"  · 보류 기록 저장 생략: {exc}")
+
+
 def due_slots(state: dict, now: datetime) -> list[tuple[str, str]]:
     """오늘 아직 안 끝난, 시간이 지난 슬롯(키는 'YYYY-MM-DD#HH:MM')."""
     done = state.get("done", {})
@@ -1838,6 +2171,7 @@ def main() -> int:
     articles = load_json(ARTICLES, [])
     made: list[dict] = []
     quota_out = False
+    held = 0
     for key, cat in queue:
         if cat not in CATEGORIES:
             log(f"! 알 수 없는 카테고리 {cat} — 건너뜀")
@@ -1865,6 +2199,15 @@ def main() -> int:
             log(f"! 할당량 소진 — 이번 회차는 여기서 멈춥니다: {exc}")
             quota_out = True
             break
+        except QualityHold as exc:
+            # 발행하지 않고 넘어갑니다. 같은 자료를 다음 회차가 다시 집지 않도록 쓴 자료로 기록합니다.
+            log(f"! {cat} 발행 보류(품질 게이트) — 이 원고는 싣지 않습니다: {exc}")
+            held += 1
+            hold_used = state.setdefault("used", {}).setdefault(today, {}).setdefault(cat, [])
+            for s in pool[:4]:
+                if s.get("url") and s["url"] not in hold_used:
+                    hold_used.append(s["url"])
+            continue
         except Exception as exc:  # noqa: BLE001
             log(f"! {cat} 기사 생성 실패: {exc}")
             continue
@@ -1908,6 +2251,11 @@ def main() -> int:
             log("· 엔진·할당량이 없어 이번 회차는 건너뜁니다 — 다음 회차가 같은 슬롯을 다시 시도합니다(실패 알림 없음).")
             save_json(STATE, state)  # 쓴 자료·슬롯 기록만 남기고 다음 회차로
             return 0
+        if held:
+            # 발행 보류만 있던 회차 — 쓴 자료 기록을 커밋해 두어야 다음 회차가 같은 자료를 다시 집지 않는다.
+            log(f"· 발행 보류 {held}건 — 보류 기록만 커밋하고 끝냅니다.")
+            commit_state_only(state, f"hold x{held}")
+            return 1
         return 1
 
     vmap = {a["id"]: list((a.get("_variants") or {}).keys()) for a in made}
