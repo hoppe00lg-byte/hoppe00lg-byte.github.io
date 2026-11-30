@@ -85,6 +85,10 @@ window.__SITE__ = {
  ],
  "ticker": [
   {
+   "text": "청구서 — 바이오 나일론 원사, 에어백 시장 50조 원의 문턱",
+   "articleId": "taekwang-bio-nylon-airbag-cost-20261130"
+  },
+  {
    "text": "폭발적 공개—AI 연구소가 3억 원 전자암호를 깨뜨리다",
    "articleId": "ai-bombshell-revelations-2026-11-30-20261130"
   },
@@ -95,10 +99,6 @@ window.__SITE__ = {
   {
    "text": "청구서 — 중국 20% 관세와 45% 총세율, 2026년 11월",
    "articleId": "tariff-cost-calculation-nov-2026-20261130"
-  },
-  {
-   "text": "계산서 — 연준 고위 재무책임자 설문과 75% 은행의 준비금 비중 78%",
-   "articleId": "reserve-balance-survey-2026-nov-30-20261130"
   }
  ],
  "editorNote": {
