@@ -1265,7 +1265,7 @@ function renderB() {
 
   /* 가격 비교표 */
   h += '<div class="re-sec-head"><h2>' + esc(t("pHead")) + "</h2></div>";
-  h += '<div class="re-bars"><h4>' + esc(t("pTitle")) + "</h4>";
+  h += '<div class="re-bars">';
   h += bar(t("pGong"), c.gong, "is-ref");
   h += bar(t("pMarket") + (c.marketEst ? " *" : ""), c.market, "is-market");
   h += bar(t("pAuction") + (c.auctionEst ? " *" : ""), c.auction, "is-auction");

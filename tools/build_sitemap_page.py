@@ -790,7 +790,7 @@ def latest_block(lang):
     return "\n".join([
         '<section class="sm-block" id="latest" aria-labelledby="sm-latest">',
         '  <div class="sm-head">',
-        '    <span class="sm-no">05</span>',
+        '    <span class="sm-no">%02d</span>' % (len(SECTIONS) + 1),
         '    <div>',
         f'      <h2 id="sm-latest">{e(d["latest_h2"])}</h2>',
         f'      <p>{e(d["latest_desc"])}</p>',
@@ -822,7 +822,7 @@ def langs_block(lang):
     return "\n".join([
         '<section class="sm-block" id="languages" aria-labelledby="sm-langs">',
         '  <div class="sm-head">',
-        '    <span class="sm-no">06</span>',
+        '    <span class="sm-no">%02d</span>' % (len(SECTIONS) + 2),
         '    <div>',
         f'      <h2 id="sm-langs">{e(d["lang_h2"])}</h2>',
         f'      <p>{e(d["lang_desc"])}</p>',
