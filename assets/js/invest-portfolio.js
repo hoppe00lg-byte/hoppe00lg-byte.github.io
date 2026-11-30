@@ -196,7 +196,7 @@ function printReport() {
     inputs: [[t("lAmount"), won(d.amount)], [t("lMonthly"), won(d.monthly)],
              [t("lYears"), nf(d.years, 0)],
              [t("lExpStock"), pct(d.expS * 100, 1)], [t("lExpBond"), pct(d.expB * 100, 1)],
-             [t("lVol"), pct(last.vol * 100, 2)]]
+             [t("kVol"), pct(last.vol * 100, 2)]]
   });
 }
 
