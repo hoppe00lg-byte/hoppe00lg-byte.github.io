@@ -180,6 +180,59 @@ var STR = {
     flag_refund: "계약금 환불 불가·과도한 위약금 조건",
     flag_tax: "양도세·취득세 부담을 매수자에게 떠넘기거나 미고지",
     /* 기타 */
+    /* 지도·입지 분석 */
+    geoTitle: "실시간 지도·입지 분석",
+    geoSearch: "주소 검색 · 지도 분석",
+    geoNeedAddr: "주소를 먼저 입력하세요.",
+    geoIdle: "주소를 입력하고 ‘주소 검색 · 지도 분석’을 누르면 여기에 지도와 입지 분석이 표시됩니다.",
+    geoLoadingGeo: "주소를 좌표로 바꾸는 중입니다…",
+    geoLoadingOsm: "주변 역·학교·병원·마트·공원을 조회하는 중입니다… (최대 25초)",
+    geoFailTitle: "주소를 찾지 못했습니다",
+    geoFailBody: "‘서울 마포구 아현동’처럼 시·도 + 시·군·구 + 동·읍·면까지 넣어 다시 시도해 보세요. 번지(123-4)는 있어도 되고 없어도 됩니다.",
+    geoFound: "조회된 주소",
+    geoCoordL: "좌표",
+    geoCoord: "{lat}, {lon} · 반경 {r}m",
+    geoCoordIdle: "지도 대기",
+    geoWalk: "도보 {m}분",
+    geoStation: "가장 가까운 역",
+    geoStationNone: "반경 1.2km 내 역 없음",
+    geoBus: "버스정류장",
+    geoCount: "{n}곳",
+    geoSchool: "초·중·고",
+    geoSchoolV: "{n}곳 · 최근접 {name} {d}m",
+    geoSchoolNone: "반경 1.2km 내 학교 미탐지",
+    geoHosp: "병원·의원",
+    geoMart: "마트·시장",
+    geoPark: "공원",
+    geoRoad: "도로 접근성(150m)",
+    geoRoadPaved: "포장도로 {n}개 구간",
+    geoRoadNone: "포장도로 미탐지",
+    geoRoadTrack: "농로·산길 {n}개",
+    geoRoadNote: "도로 접근성은 지도 데이터로 본 참고값입니다. 건축법상 접도(4m 이상) 여부는 토지이음 지적도와 현장 답사로 최종 확인하세요.",
+    geoAreaNote: "정확한 지번 대신 인접 행정동 중심으로 표시했습니다. 필지 위치는 카카오맵 지적편집도나 국토정보플랫폼에서 확인하세요.",
+    geoExactNote: "입력한 주소의 중심 좌표입니다. 필지 경계는 지적도에서 확인하세요.",
+    geoStationAuto: "‘역세권 도보’를 {m}분으로 채우고 입지 점수를 다시 계산했습니다.",
+    geoScAuto: "주변 학교 {n}곳을 반영해 학군을 ‘{s}’로 맞췄습니다.",
+    geoRegionAuto: "주소의 시·도로 권역을 ‘{r}’로 맞췄습니다.",
+    geoOsmNone: "이 위치에서 확인된 시설이 거의 없습니다(산지·농지일 수 있음). 지도와 지적도로 직접 확인하세요.",
+    mapIdle: "주소를 검색하면 이 자리에 지도가 열립니다. 일반·위성 지도로 전환할 수 있습니다.",
+    geoNoLeaflet: "지도 라이브러리를 불러오지 못했습니다. 주소를 검색하면 지도 이미지와 입지 분석은 그대로 표시됩니다.",
+    geoOsmFail: "주변 시설 조회(Overpass)가 지금 혼잡합니다. 지도 위치는 잡혔으니 잠시 뒤 ‘다시 조회’를 눌러 주세요.",
+    geoSourceNote: "주변 시설은 OpenStreetMap Overpass API 실시간 조회 결과입니다. 지도 © OpenStreetMap contributors(ODbL).",
+    geoTime: "조회 {t}",
+    geoRetry: "다시 조회",
+    geoCopyAddr: "주소 복사",
+    geoCopied: "주소를 복사했습니다.",
+    geoKakao: "카카오맵 지적편집도",
+    geoNaver: "네이버 지도",
+    geoOsm: "OpenStreetMap",
+    geoEum: "토지이음",
+    scHigh: "상", scMid: "중", scLow: "하",
+    pGeoH: "지도·입지 분석 (실시간 조회)",
+    pGeoNoData: "주변 시설 조회가 일시 혼잡해 이번 리포트에는 역·학교·도로 분석이 들어가지 못했습니다. 잠시 뒤 페이지에서 ‘다시 조회’를 눌러 다시 출력하세요(지도·좌표는 정상 조회되었습니다).",
+    pGeoNone: "주소를 검색하면 이 지점의 지도와 역·학교·병원·도로 분석이 리포트에 함께 실립니다.",
+    pGeoCap: "지도 © {src} · 중심 {lat}, {lon} · 점선 원은 반경 1.2km",
+    pGeoNote: "역·학교·병원·마트·공원·도로는 OpenStreetMap Overpass API 실시간 조회 결과로, 누락이나 오류가 있을 수 있습니다. 맹지·접도 여부는 토지이음 지적도로 최종 확인하세요.",
     reNo: "—"
   },
 
@@ -326,6 +379,58 @@ var STR = {
     flag_permit: "Land transaction or development permit requirement not disclosed",
     flag_refund: "Deposit non-refundable, excessive penalty clause",
     flag_tax: "Transfer or acquisition tax pushed onto the buyer, undisclosed",
+    geoTitle: "Live map and location analysis",
+    geoSearch: "Search address · map analysis",
+    geoNeedAddr: "Enter an address first.",
+    geoIdle: "Enter an address and press ‘Search address · map analysis’ to see the map and the location analysis here.",
+    geoLoadingGeo: "Turning the address into coordinates…",
+    geoLoadingOsm: "Looking up nearby stations, schools, hospitals, shops and parks… (up to 25 s)",
+    geoFailTitle: "Address not found",
+    geoFailBody: "Try again with province + city or district + neighbourhood, such as ‘Ahyeon-dong, Mapo-gu, Seoul’. A street number is optional.",
+    geoFound: "Matched address",
+    geoCoordL: "Coordinates",
+    geoCoord: "{lat}, {lon} · radius {r}m",
+    geoCoordIdle: "Map idle",
+    geoWalk: "{m} min walk",
+    geoStation: "Nearest station",
+    geoStationNone: "No station within 1.2 km",
+    geoBus: "Bus stops",
+    geoCount: "{n}",
+    geoSchool: "Schools",
+    geoSchoolV: "{n} · nearest {name} {d}m",
+    geoSchoolNone: "No school within 1.2 km",
+    geoHosp: "Hospitals & clinics",
+    geoMart: "Supermarkets & markets",
+    geoPark: "Parks",
+    geoRoad: "Road access (150 m)",
+    geoRoadPaved: "{n} paved road segments",
+    geoRoadNone: "No paved road found",
+    geoRoadTrack: "{n} tracks or paths",
+    geoRoadNote: "Road access here is what map data shows. Legal frontage (4 m or wider) must be confirmed on the land-use map at eum.go.kr and on site.",
+    geoAreaNote: "Shown at the centre of the neighbouring district instead of the exact lot. Check the parcel on the Kakao Map cadastral layer or the national land information platform.",
+    geoExactNote: "This is the centre point of the address you entered. Check parcel boundaries on the cadastral map.",
+    geoStationAuto: "‘Walk to station’ was filled with {m} min and the location score recalculated.",
+    geoScAuto: "School score set to ‘{s}’ from {n} schools nearby.",
+    geoRegionAuto: "Region set to ‘{r}’ from the address.",
+    geoOsmNone: "Almost no facilities were found here (it may be forest or farmland). Check the map and the cadastral map directly.",
+    mapIdle: "Search an address and the map opens here. You can switch between the standard and satellite view.",
+    geoNoLeaflet: "The map library could not be loaded. Searching an address still shows a map image and the location analysis.",
+    geoOsmFail: "The Overpass lookup is busy right now. The map position is ready — press ‘Search again’ in a moment.",
+    geoSourceNote: "Nearby facilities come from a live OpenStreetMap Overpass API query. Map © OpenStreetMap contributors (ODbL).",
+    geoTime: "Checked {t}",
+    geoRetry: "Search again",
+    geoCopyAddr: "Copy address",
+    geoCopied: "Address copied.",
+    geoKakao: "Kakao Map cadastral",
+    geoNaver: "Naver Map",
+    geoOsm: "OpenStreetMap",
+    geoEum: "eum.go.kr",
+    scHigh: "high", scMid: "mid", scLow: "low",
+    pGeoH: "Map and location analysis (live)",
+    pGeoNoData: "The nearby-facility lookup was busy, so this report has no station, school or road analysis. Press ‘Search again’ on the page in a moment and print again; the map and coordinates were resolved.",
+    pGeoNone: "Search an address and the map, station, school and road analysis for that point is added to this report.",
+    pGeoCap: "Map © {src} · centre {lat}, {lon} · dashed circle is a 1.2 km radius",
+    pGeoNote: "Stations, schools, hospitals, shops, parks and roads come from a live OpenStreetMap Overpass API query and may be incomplete. Confirm landlocked status and legal frontage on the land-use map at eum.go.kr.",
     reNo: "—"
   },
 
@@ -472,6 +577,58 @@ var STR = {
     flag_permit: "未告知土地交易许可、开发行为许可的必要性",
     flag_refund: "定金不予退还、违约金过高的条款",
     flag_tax: "将转让税、取得税负担转嫁给买方或不予告知",
+    geoTitle: "实时地图与区位分析",
+    geoSearch: "地址搜索 · 地图分析",
+    geoNeedAddr: "请先输入地址。",
+    geoIdle: "输入地址并点击“地址搜索 · 地图分析”，这里会显示地图与区位分析。",
+    geoLoadingGeo: "正在把地址转换为坐标…",
+    geoLoadingOsm: "正在查询周边车站、学校、医院、超市与公园…（最长 25 秒）",
+    geoFailTitle: "未找到该地址",
+    geoFailBody: "请像“首尔麻浦区阿岘洞”这样写到市·道 + 市·郡·区 + 洞·邑·面再试。门牌号（123-4）可有可无。",
+    geoFound: "匹配地址",
+    geoCoordL: "坐标",
+    geoCoord: "{lat}, {lon} · 半径 {r}m",
+    geoCoordIdle: "地图待机",
+    geoWalk: "步行 {m} 分钟",
+    geoStation: "最近车站",
+    geoStationNone: "1.2 公里内无车站",
+    geoBus: "公交站",
+    geoCount: "{n} 处",
+    geoSchool: "中小学",
+    geoSchoolV: "{n} 处 · 最近 {name} {d}m",
+    geoSchoolNone: "1.2 公里内未发现学校",
+    geoHosp: "医院·诊所",
+    geoMart: "大型超市·市场",
+    geoPark: "公园",
+    geoRoad: "道路可达性（150m）",
+    geoRoadPaved: "铺装道路 {n} 段",
+    geoRoadNone: "未发现铺装道路",
+    geoRoadTrack: "农道·山道 {n} 条",
+    geoRoadNote: "道路可达性仅为地图数据的参考值。建筑法上的临街（4 米以上）须在土地eum地籍图与现场勘察中最终确认。",
+    geoAreaNote: "未定位到具体地号，改以相邻行政洞中心显示。地块位置请在Kakao地图地籍图层或国土信息平台确认。",
+    geoExactNote: "此处为输入地址的中心坐标。地块边界请在地籍图上确认。",
+    geoStationAuto: "已将“到车站步行”填为 {m} 分钟并重新计算区位得分。",
+    geoScAuto: "根据周边 {n} 所学校，将学区设为“{s}”。",
+    geoRegionAuto: "已按地址所属市·道把区域设为“{r}”。",
+    geoOsmNone: "此处几乎未查到设施（可能是山地或农田）。请直接查看地图与地籍图。",
+    mapIdle: "搜索地址后，地图将在此处显示，可切换普通与卫星视图。",
+    geoNoLeaflet: "地图库未能加载。搜索地址后仍会显示地图图片与区位分析。",
+    geoOsmFail: "周边设施查询（Overpass）当前繁忙。地图位置已就绪，请稍后点击“重新查询”。",
+    geoSourceNote: "周边设施来自 OpenStreetMap Overpass API 实时查询。地图 © OpenStreetMap contributors（ODbL）。",
+    geoTime: "查询 {t}",
+    geoRetry: "重新查询",
+    geoCopyAddr: "复制地址",
+    geoCopied: "地址已复制。",
+    geoKakao: "Kakao地图地籍图",
+    geoNaver: "Naver地图",
+    geoOsm: "OpenStreetMap",
+    geoEum: "土地eum",
+    scHigh: "优", scMid: "中", scLow: "差",
+    pGeoH: "地图与区位分析（实时）",
+    pGeoNoData: "周边设施查询暂时繁忙，本次报告未包含车站·学校·道路分析。请稍后在页面点击“重新查询”后再次打印（地图与坐标已正常获取）。",
+    pGeoNone: "搜索地址后，该地点的地图与车站·学校·道路分析会一并列入报告。",
+    pGeoCap: "地图 © {src} · 中心 {lat}, {lon} · 虚线圆为半径 1.2km",
+    pGeoNote: "车站·学校·医院·超市·公园·道路来自 OpenStreetMap Overpass API 实时查询，可能有遗漏或错误。袋地与临街与否请以土地eum地籍图最终确认。",
     reNo: "—"
   },
 
@@ -618,6 +775,58 @@ var STR = {
     flag_permit: "土地取引許可・開発行為許可の必要性を告げない",
     flag_refund: "手付金返還不可・過大な違約金条項",
     flag_tax: "譲渡税・取得税の負担を買主に転嫁、または未告知",
+    geoTitle: "リアルタイム地図・立地分析",
+    geoSearch: "住所検索・地図分析",
+    geoNeedAddr: "先に住所を入力してください。",
+    geoIdle: "住所を入れて「住所検索・地図分析」を押すと、ここに地図と立地分析が表示されます。",
+    geoLoadingGeo: "住所を座標に変換しています…",
+    geoLoadingOsm: "周辺の駅・学校・病院・スーパー・公園を照会しています…（最大25秒）",
+    geoFailTitle: "住所が見つかりませんでした",
+    geoFailBody: "「ソウル麻浦区阿峴洞」のように市・道＋市・郡・区＋洞・邑・面まで入れて再試行してください。番地（123-4）はあってもなくても構いません。",
+    geoFound: "照合した住所",
+    geoCoordL: "座標",
+    geoCoord: "{lat}, {lon} · 半径 {r}m",
+    geoCoordIdle: "地図待機",
+    geoWalk: "徒歩 {m} 分",
+    geoStation: "最寄り駅",
+    geoStationNone: "半径1.2km内に駅なし",
+    geoBus: "バス停",
+    geoCount: "{n} か所",
+    geoSchool: "小・中・高",
+    geoSchoolV: "{n} 校 · 最寄り {name} {d}m",
+    geoSchoolNone: "半径1.2km内に学校なし",
+    geoHosp: "病院・クリニック",
+    geoMart: "大型スーパー・市場",
+    geoPark: "公園",
+    geoRoad: "道路アクセス(150m)",
+    geoRoadPaved: "舗装道路 {n} 区間",
+    geoRoadNone: "舗装道路なし",
+    geoRoadTrack: "農道・山道 {n} 本",
+    geoRoadNote: "道路アクセスは地図データによる参考値です。建築法上の接道（4m以上）は土地eumの地籍図と現地調査で最終確認してください。",
+    geoAreaNote: "正確な地番ではなく隣接する行政洞の中心で表示しました。筆の位置はKakaoマップの地籍図や国土情報プラットフォームで確認してください。",
+    geoExactNote: "入力した住所の中心座標です。筆の境界は地籍図で確認してください。",
+    geoStationAuto: "「駅までの徒歩」を {m} 分にして立地スコアを再計算しました。",
+    geoScAuto: "周辺の学校 {n} 校を反映して学区を「{s}」にしました。",
+    geoRegionAuto: "住所の市・道から圏域を「{r}」に合わせました。",
+    geoOsmNone: "この地点では施設がほとんど見つかりません（山林・農地の可能性）。地図と地籍図で直接確認してください。",
+    mapIdle: "住所を検索するとここに地図が開きます。一般図と衛星図を切り替えられます。",
+    geoNoLeaflet: "地図ライブラリを読み込めませんでした。住所を検索すれば地図画像と立地分析は表示されます。",
+    geoOsmFail: "周辺施設の照会（Overpass）が混雑しています。地図の位置は取得済みです。しばらくして「再照会」を押してください。",
+    geoSourceNote: "周辺施設は OpenStreetMap Overpass API のリアルタイム照会結果です。地図 © OpenStreetMap contributors（ODbL）。",
+    geoTime: "照会 {t}",
+    geoRetry: "再照会",
+    geoCopyAddr: "住所をコピー",
+    geoCopied: "住所をコピーしました。",
+    geoKakao: "Kakaoマップ地籍図",
+    geoNaver: "Naverマップ",
+    geoOsm: "OpenStreetMap",
+    geoEum: "土地eum",
+    scHigh: "上", scMid: "中", scLow: "下",
+    pGeoH: "地図・立地分析（リアルタイム）",
+    pGeoNoData: "周辺施設の照会が一時混雑していたため、このレポートには駅・学校・道路の分析が入っていません。しばらくしてページの「再照会」を押し、もう一度出力してください（地図と座標は取得済みです）。",
+    pGeoNone: "住所を検索すると、この地点の地図と駅・学校・道路の分析がレポートに加わります。",
+    pGeoCap: "地図 © {src} · 中心 {lat}, {lon} · 破線の円は半径1.2km",
+    pGeoNote: "駅・学校・病院・スーパー・公園・道路は OpenStreetMap Overpass API のリアルタイム照会結果で、欠落や誤りがある場合があります。袋地・接道の可否は土地eumの地籍図で最終確認してください。",
     reNo: "—"
   }
 };
@@ -694,12 +903,24 @@ function esc(s) {
     .replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 }
 
-/* 입력 주소를 카카오맵 링크에 붙입니다 */
-function syncAddrLinks(addr) {
-  var links = document.querySelectorAll('a[data-addr-link="map"]');
+/* 입력 주소·좌표를 외부 지도 링크에 붙입니다 */
+function syncAddrLinks(addr, lat, lon) {
   var q = (addr || "").trim();
-  for (var i = 0; i < links.length; i++) {
-    links[i].href = q ? "https://map.kakao.com/?q=" + encodeURIComponent(q) : "https://map.kakao.com/";
+  var qs = q ? encodeURIComponent(q) : "";
+  var i;
+  var links = document.querySelectorAll('a[data-addr-link="map"]');
+  for (i = 0; i < links.length; i++) {
+    links[i].href = q ? "https://map.kakao.com/?q=" + qs : "https://map.kakao.com/";
+  }
+  var nv = document.querySelectorAll('a[data-addr-link="naver"]');
+  for (i = 0; i < nv.length; i++) {
+    nv[i].href = q ? "https://map.naver.com/p/search/" + qs : "https://map.naver.com/";
+  }
+  var om = document.querySelectorAll('a[data-addr-link="osm"]');
+  for (i = 0; i < om.length; i++) {
+    om[i].href = hasLat(lat) && hasLat(lon)
+      ? "https://www.openstreetmap.org/?mlat=" + lat.toFixed(5) + "&mlon=" + lon.toFixed(5) + "#map=16/" + lat.toFixed(5) + "/" + lon.toFixed(5)
+      : "https://www.openstreetmap.org/";
   }
 }
 
@@ -984,7 +1205,7 @@ function renderA() {
   if (br) br.setAttribute("placeholder", t("auto") + " " + brokerRate(s.price).toFixed(1));
   if (rg) rg.setAttribute("placeholder", t("auto") + " " + comma(s.price * 0.0012 + 40));
 
-  syncAddrLinks(s.addr);
+  syncAddrLinks(s.addr, GEO.home && GEO.home.lat, GEO.home && GEO.home.lon);
   window.__reA = { s: s, c: c };
 }
 
@@ -1336,6 +1557,754 @@ function renderB() {
   $("b-out").innerHTML = h;
 }
 
+/* ---------- 지도·입지 분석 (Leaflet · Nominatim/Photon · Overpass API) ----------
+   · 지도 타일: OpenStreetMap 표준 / Esri 위성 (API 키 없음)
+   · 주소 → 좌표: Nominatim → Photon 2단 fallback, 상세 주소가 안 잡히면 동·읍·면 단위로 재검색
+   · 주변 시설: Overpass API (반경 1.2km, 도로는 150m) 쿼리 1회
+   · 인쇄·PDF에는 타일을 캔버스에 그려 넣은 정적 지도를 넣어 확실히 찍히게 합니다.
+   -------------------------------------------------------------------------- */
+var TILE_SETS = {
+  std: { url: "https://tile.openstreetmap.org/{z}/{x}/{y}.png", name: "OpenStreetMap", attr: "© OpenStreetMap contributors" },
+  sat: { url: "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}", name: "Esri World Imagery", attr: "© Esri · Maxar · Earthstar Geographics" }
+};
+/* Overpass 공개 서버 — 앞에서부터 시도하고, 502(대기열 초과)면 잠시 쉬었다 다시 겁니다. */
+var OV_PLAN = [
+  { url: "https://overpass-api.de/api/interpreter", tries: 3, wait: 2500 },
+  { url: "https://maps.mail.ru/osm/tools/overpass/api/interpreter", tries: 2, wait: 1500 },
+  { url: "https://overpass.private.coffee/api/interpreter", tries: 1, wait: 0 },
+  { url: "https://overpass.kumi.systems/api/interpreter", tries: 1, wait: 0 }
+];
+var GEO = { home: null, land: null };
+try { window.__reGeo = GEO; } catch (e) { }
+
+function hasLat(x) { return typeof x === "number" && isFinite(x); }
+function geoInput(mode) { return $(mode === "land" ? "b-addr" : "a-addr"); }
+function geoOut(mode) { return $(mode === "land" ? "b-geo" : "a-geo"); }
+function geoMapEl(mode) { return $(mode === "land" ? "b-map" : "a-map"); }
+function geoCoordEl(mode) { return $(mode === "land" ? "b-coord" : "a-coord"); }
+
+function geoStore(mode) {
+  if (!GEO[mode]) GEO[mode] = { addr: "", lat: null, lon: null, status: "idle", view: "std", ana: null, img: null, map: null };
+  return GEO[mode];
+}
+
+/* --- 지도 초기화·표시 --- */
+function geoInitMap(mode) {
+  var st = geoStore(mode);
+  var el = geoMapEl(mode);
+  if (!el || st.map || typeof L === "undefined") return st.map;
+  try {
+    el.innerHTML = "";
+    st.map = L.map(el, { zoomControl: true, scrollWheelZoom: false, attributionControl: true, worldCopyJump: false });
+    st.tile = L.tileLayer(TILE_SETS[st.view].url, { maxZoom: 19, minZoom: 3, attribution: TILE_SETS[st.view].attr }).addTo(st.map);
+  } catch (e) { st.map = null; return null; }
+  st.viewed = false;
+  return st.map;
+}
+
+function geoSetView(mode, view) {
+  var st = geoStore(mode);
+  st.view = view === "sat" ? "sat" : "std";
+  if (st.map && st.tile) {
+    var oldAttr = st.tile.options.attribution;
+    var newAttr = TILE_SETS[st.view].attr;
+    if (st.map.attributionControl && oldAttr && oldAttr !== newAttr) {
+      st.map.attributionControl.removeAttribution(oldAttr);
+      st.map.attributionControl.addAttribution(newAttr);
+    }
+    st.tile.options.attribution = newAttr;
+    st.tile.setUrl(TILE_SETS[st.view].url);
+  }
+  var btns = document.querySelectorAll('.re-mapbtn[data-map-for="' + mode + '"]');
+  for (var i = 0; i < btns.length; i++) btns[i].classList.toggle("is-on", btns[i].getAttribute("data-map-view") === st.view);
+}
+
+function geoShowOnMap(mode, lat, lon, ana) {
+  var st = geoStore(mode);
+  var m = geoInitMap(mode);
+  if (!m) return false;
+  if (!st.marker) st.marker = L.circleMarker([lat, lon], { radius: 7, color: "#ffffff", weight: 2, fillColor: "#b3261e", fillOpacity: 1 }).addTo(m);
+  else st.marker.setLatLng([lat, lon]);
+  if (!st.ring) st.ring = L.circle([lat, lon], { radius: 1200, color: "#b3261e", weight: 1.5, dashArray: "6 5", fillColor: "#b3261e", fillOpacity: 0.05 }).addTo(m);
+  else st.ring.setLatLng([lat, lon]);
+  if (st.ringSmall) { m.removeLayer(st.ringSmall); st.ringSmall = null; }
+  if (mode === "land") {
+    st.ringSmall = L.circle([lat, lon], { radius: 150, color: "#1f5c8b", weight: 1, dashArray: "3 3", fillColor: "#1f5c8b", fillOpacity: 0.06 }).addTo(m);
+  }
+  if (st.pins) { st.pins.forEach(function (p) { m.removeLayer(p); }); }
+  st.pins = [];
+  if (ana) {
+    (ana.stations || []).forEach(function (s, i) {
+      if (!isFinite(s.lat) || i > 2) return;
+      st.pins.push(L.circleMarker([s.lat, s.lon], { radius: 5, color: "#fff", weight: 1.5, fillColor: "#1f5c8b", fillOpacity: 1 })
+        .bindTooltip(s.name + " · " + s.d + "m", { direction: "top" }).addTo(m));
+    });
+    (ana.schools || []).forEach(function (s, i) {
+      if (!isFinite(s.lat) || i > 2) return;
+      st.pins.push(L.circleMarker([s.lat, s.lon], { radius: 4, color: "#fff", weight: 1.5, fillColor: "#1f7a4d", fillOpacity: 1 })
+        .bindTooltip((s.name || "school") + " · " + s.d + "m", { direction: "top" }).addTo(m));
+    });
+  }
+  try {
+    if (!st.viewed) { m.setView([lat, lon], 15); st.viewed = true; }
+    else m.setView([lat, lon], 15);
+  } catch (e) { }
+  setTimeout(function () { try { m.invalidateSize(); } catch (e) { } }, 60);
+  return true;
+}
+
+function geoCoordText(st) {
+  if (!hasLat(st.lat) || !hasLat(st.lon)) return t("geoCoordIdle");
+  return t("geoCoord", { lat: st.lat.toFixed(5), lon: st.lon.toFixed(5), r: 1200 });
+}
+
+/* --- 공통 유틸 --- */
+function haversine(aLat, aLon, bLat, bLon) {
+  var R = 6371000, dLat = (bLat - aLat) * Math.PI / 180, dLon = (bLon - aLon) * Math.PI / 180;
+  var la1 = aLat * Math.PI / 180, la2 = bLat * Math.PI / 180;
+  var h = Math.sin(dLat / 2) * Math.sin(dLat / 2) + Math.cos(la1) * Math.cos(la2) * Math.sin(dLon / 2) * Math.sin(dLon / 2);
+  return 2 * R * Math.asin(Math.min(1, Math.sqrt(h)));
+}
+function walkMinutes(m) { return Math.max(1, Math.round(m / 75)); }
+function tsNow() { var d = new Date(); return pad2(d.getHours()) + ":" + pad2(d.getMinutes()); }
+function delayMs(ms) { return new Promise(function (r) { setTimeout(r, ms); }); }
+
+function fetchJSON(url, ms) {
+  return new Promise(function (resolve, reject) {
+    var ctrl = null, done = false;
+    var to = setTimeout(function () { if (done) return; done = true; try { if (ctrl) ctrl.abort(); } catch (e) { } reject(new Error("timeout")); }, ms || 9000);
+    var opts = { headers: { "Accept": "application/json" } };
+    try { if (window.AbortController) { ctrl = new AbortController(); opts.signal = ctrl.signal; } } catch (e) { }
+    fetch(url, opts).then(function (r) {
+      if (!r.ok) throw new Error("HTTP " + r.status);
+      return r.json();
+    }).then(function (j) { if (done) return; done = true; clearTimeout(to); resolve(j); })
+      .catch(function (e) { if (done) return; done = true; clearTimeout(to); reject(e); });
+  });
+}
+
+/* --- 시·도 → 제5차 국토종합계획 권역 --- */
+var KR_ISO_REGION = {
+  "KR-11": "sudogwon", "KR-28": "sudogwon", "KR-41": "sudogwon",
+  "KR-30": "chungcheong", "KR-43": "chungcheong", "KR-44": "chungcheong", "KR-50": "chungcheong",
+  "KR-26": "yeongnam", "KR-27": "yeongnam", "KR-31": "yeongnam", "KR-47": "yeongnam", "KR-48": "yeongnam",
+  "KR-29": "honam", "KR-45": "honam", "KR-46": "honam",
+  "KR-42": "gangwon", "KR-49": "jeju"
+};
+var CITY_REGION = {
+  "수원": "sudogwon", "성남": "sudogwon", "고양": "sudogwon", "용인": "sudogwon", "부천": "sudogwon", "안산": "sudogwon",
+  "안양": "sudogwon", "남양주": "sudogwon", "화성": "sudogwon", "평택": "sudogwon", "의정부": "sudogwon", "파주": "sudogwon",
+  "김포": "sudogwon", "광명": "sudogwon", "구리": "sudogwon", "하남": "sudogwon", "이천": "sudogwon", "안성": "sudogwon",
+  "양주": "sudogwon", "포천": "sudogwon", "여주": "sudogwon", "양평": "sudogwon", "가평": "sudogwon", "연천": "sudogwon",
+  "시흥": "sudogwon", "오산": "sudogwon", "과천": "sudogwon", "군포": "sudogwon", "의왕": "sudogwon", "동두천": "sudogwon",
+  "청주": "chungcheong", "충주": "chungcheong", "천안": "chungcheong", "아산": "chungcheong", "제천": "chungcheong", "서산": "chungcheong",
+  "포항": "yeongnam", "경주": "yeongnam", "구미": "yeongnam", "안동": "yeongnam", "창원": "yeongnam", "김해": "yeongnam",
+  "진주": "yeongnam", "양산": "yeongnam", "거제": "yeongnam", "통영": "yeongnam", "김천": "yeongnam", "영주": "yeongnam",
+  "전주": "honam", "군산": "honam", "익산": "honam", "목포": "honam", "여수": "honam", "순천": "honam", "나주": "honam",
+  "춘천": "gangwon", "원주": "gangwon", "강릉": "gangwon", "속초": "gangwon", "평창": "gangwon", "삼척": "gangwon",
+  "서귀포": "jeju"
+};
+
+function detectRegion(text) {
+  var s = String(text || "");
+  if (/서울|인천|경기/.test(s)) return "sudogwon";
+  if (/대전|세종|충청|충북|충남/.test(s)) return "chungcheong";
+  if (/부산|대구|울산|경북|경남|영남/.test(s)) return "yeongnam";
+  if (/광주광역|전남|전북|전라|호남|광주/.test(s)) return "honam";
+  if (/강원/.test(s)) return "gangwon";
+  if (/제주/.test(s)) return "jeju";
+  for (var k in CITY_REGION) {
+    if (Object.prototype.hasOwnProperty.call(CITY_REGION, k) && s.indexOf(k) >= 0) return CITY_REGION[k];
+  }
+  return null;
+}
+
+function applyRegion(mode, region, addr) {
+  if (mode !== "land" || !region) return false;
+  var el = $("b-region");
+  if (!el || el.value === region) return false;
+  el.value = region;
+  return true;
+}
+
+/* --- 지오코딩: Nominatim → Photon --- */
+function qVariants(raw) {
+  var q = String(raw || "").replace(/[(){}<>\[\]]/g, " ").replace(/\s+/g, " ").trim();
+  var out = [q];
+  var toks = q.split(" ");
+  if (toks.length >= 2) {
+    var a = toks.slice(0, toks.length - 1).join(" ");
+    if (out.indexOf(a) < 0) out.push(a);
+  }
+  var m = q.match(/^(.*?[가-힣A-Za-z0-9]+(?:동|읍|면|리|가)(?:\s+\d+-\d+)?)/);
+  if (m && out.indexOf(m[1]) < 0) out.push(m[1]);
+  if (toks.length >= 2) {
+    var b = toks.slice(0, 2).join(" ");
+    if (out.indexOf(b) < 0) out.push(b);
+  }
+  return out.slice(0, 3);
+}
+
+var geoNominatimLast = 0, geoNominatimChain = Promise.resolve();
+function nominatimThrottled(q) {
+  var run = function () {
+    var wait = Math.max(0, 1100 - (Date.now() - geoNominatimLast));
+    return delayMs(wait).then(function () { geoNominatimLast = Date.now(); return nominatimQ(q); });
+  };
+  var p = geoNominatimChain.then(run, run);
+  geoNominatimChain = p.then(function () { }, function () { });
+  return p;
+}
+
+function nominatimQ(q) {
+  var lang = LANG === "ko" ? "ko" : LANG === "zh" ? "zh" : LANG === "ja" ? "ja" : "en";
+  var url = "https://nominatim.openstreetmap.org/search?format=jsonv2&addressdetails=1&limit=5&countrycodes=kr&accept-language=" +
+    lang + "&q=" + encodeURIComponent(q);
+  return fetchJSON(url, 9000).then(function (arr) {
+    if (!arr || !arr.length) return null;
+    var best = arr[0];
+    for (var i = 0; i < arr.length; i++) {
+      var t2 = arr[i].addresstype || arr[i].type || "";
+      if (t2 === "house" || t2 === "building" || t2 === "residential" || (arr[i].address && arr[i].address.house_number)) { best = arr[i]; break; }
+    }
+    var a = arr[0].address || best.address || {};
+    var lat = parseFloat(best.lat), lon = parseFloat(best.lon);
+    if (!isFinite(lat) || !isFinite(lon)) return null;
+    if (a.country_code && a.country_code !== "kr") return null;
+    if (!plausGuess(q, best.display_name)) return null;
+    return {
+      lat: lat, lon: lon, src: "Nominatim",
+      label: best.display_name || "",
+      region: KR_ISO_REGION[a["ISO3166-2-lvl4"]] || detectRegion((best.display_name || "") + " " + q)
+    };
+  }).catch(function () { return null; });
+}
+
+function photonQ(q) {
+  var url = "https://photon.komoot.io/api/?limit=5&q=" + encodeURIComponent(q);
+  return fetchJSON(url, 9000).then(function (d) {
+    var fs = (d && d.features) || [];
+    fs = fs.filter(function (f0) {
+      var pp = f0.properties || {};
+      if (pp.countrycode && pp.countrycode !== "KR") return false;
+      return plausGuess(q, [pp.name, pp.street, pp.city, pp.state].filter(Boolean).join(", "));
+    });
+    if (!fs.length) return null;
+    var f = fs[0], p = f.properties || {}, c = (f.geometry && f.geometry.coordinates) || null;
+    if (!c) return null;
+    var lat = c[1], lon = c[0];
+    if (!isFinite(lat) || !isFinite(lon)) return null;
+    var parts = [];
+    [p.name, [p.street, p.housenumber].filter(Boolean).join(" "), p.district, p.city, p.state, p.country].forEach(function (x) {
+      if (x && parts.indexOf(x) < 0) parts.push(x);
+    });
+    return {
+      lat: lat, lon: lon, src: "Photon",
+      label: parts.join(", "),
+      region: detectRegion([p.state, p.city, p.district].filter(Boolean).join(" ") + " " + q)
+    };
+  }).catch(function () { return null; });
+}
+
+var GEO_HANGUL = /[\uAC00-\uD7A3]/;
+function plausGuess(q, label) {
+  /* 한글로 물었는데 결과에 한글이 없거나, 나라가 한국이 아니면 버립니다. */
+  if (GEO_HANGUL.test(q) && !GEO_HANGUL.test(label || "")) return false;
+  return true;
+}
+function labelHasQuery(label, raw) {
+  var toks = String(raw || "").split(/\s+/).filter(function (s) { return s.length > 1; });
+  if (!toks.length) return false;
+  var last = toks[toks.length - 1].replace(/[(){}]/g, "");
+  if (!last) return false;
+  return String(label || "").indexOf(last) >= 0;
+}
+
+function geocodeAddress(raw) {
+  var vars = qVariants(raw), i = 0;
+  function step() {
+    if (i >= vars.length) return Promise.resolve(null);
+    var q = vars[i], idx = i;
+    i++;
+    return nominatimThrottled(q).then(function (r) {
+      if (r) { r.relaxed = idx > 0; r.query = q; return r; }
+      return photonQ(q).then(function (r2) {
+        if (r2) { r2.relaxed = idx > 0; r2.query = q; return r2; }
+        return step();
+      });
+    });
+  }
+  return step();
+}
+
+/* --- Overpass: 반경 1.2km 시설 + 150m 도로 --- */
+function overpassQL(lat, lon) {
+  var r1 = 1200, r2 = 150, p = lat + "," + lon;
+  return "[out:json][timeout:25];(" +
+    'node(around:' + r1 + "," + p + ')["railway"~"^(station|halt)$"];' +
+    'node(around:' + r1 + "," + p + ')["highway"="bus_stop"];' +
+    'way(around:' + r1 + "," + p + ')["amenity"~"^(school|college|university)$"];' +
+    'node(around:' + r1 + "," + p + ')["amenity"~"^(school|college|university)$"];' +
+    'way(around:' + r1 + "," + p + ')["amenity"~"^(hospital|clinic)$"];' +
+    'node(around:' + r1 + "," + p + ')["amenity"~"^(hospital|clinic)$"];' +
+    'way(around:' + r1 + "," + p + ')["shop"~"^(supermarket|department_store|mall)$"];' +
+    'node(around:' + r1 + "," + p + ')["shop"~"^(supermarket|department_store|mall)$"];' +
+    'way(around:' + r1 + "," + p + ')["amenity"="marketplace"];' +
+    'node(around:' + r1 + "," + p + ')["amenity"="marketplace"];' +
+    'way(around:' + r1 + "," + p + ')["leisure"="park"];' +
+    'node(around:' + r1 + "," + p + ')["leisure"="park"];' +
+    'way(around:' + r2 + "," + p + ')["highway"~"^(trunk|primary|secondary|tertiary|residential|unclassified|living_street|service)$"];' +
+    'way(around:' + r2 + "," + p + ')["highway"~"^(track|path|bridleway)$"];' +
+    ");out center tags;";
+}
+
+function overpassFetch(ep, body, ms) {
+  return new Promise(function (resolve, reject) {
+    var ctrl = null, done = false;
+    var to = setTimeout(function () { if (done) return; done = true; try { if (ctrl) ctrl.abort(); } catch (e) { } reject(new Error("timeout")); }, ms || 12000);
+    var opts = { method: "POST", body: body, headers: { "Content-Type": "application/x-www-form-urlencoded" } };
+    try { if (window.AbortController) { ctrl = new AbortController(); opts.signal = ctrl.signal; } } catch (e) { }
+    fetch(ep, opts).then(function (r) {
+      if (!r.ok) throw new Error("HTTP " + r.status);
+      return r.json();
+    }).then(function (j) { if (done) return; done = true; clearTimeout(to); resolve(j); })
+      .catch(function (e) { if (done) return; done = true; clearTimeout(to); reject(e); });
+  });
+}
+
+function runOverpass(lat, lon) {
+  var body = "data=" + encodeURIComponent(overpassQL(lat, lon));
+  var deadline = Date.now() + 32000;
+  var i = 0, round = 0, empty = null;
+  function step() {
+    if (Date.now() > deadline) return Promise.resolve(empty);
+    if (i >= OV_PLAN.length) {
+      if (empty) return Promise.resolve(empty);
+      return Promise.resolve(null);
+    }
+    var plan = OV_PLAN[i];
+    round++;
+    return overpassFetch(plan.url, body, 9000).then(function (d) {
+      if (d && d.elements && d.elements.length) { try { GEO.lastEp = plan.url; } catch (e) { } return d; }
+      if (d && d.elements) { if (!empty) { empty = d; try { GEO.lastEp = plan.url; } catch (e) { } } }
+      return again(plan);
+    }).catch(function () { return again(plan); });
+  }
+  function again(plan) {
+    if (round < plan.tries && plan.wait && Date.now() + plan.wait < deadline) {
+      return delayMs(plan.wait).then(step);
+    }
+    round = 0;
+    i++;
+    return step();
+  }
+  return step();
+}
+
+function osmName(tg) {
+  if (LANG !== "ko") {
+    var alt = tg["name:" + (LANG === "zh" ? "zh" : LANG === "ja" ? "ja" : "en")];
+    if (alt) return alt;
+  }
+  return tg.name || tg["name:ko"] || "";
+}
+function schoolKind(tg) {
+  var n = tg.name || "";
+  if (/초등학교|초교/.test(n) || tg.school === "elementary" || String(tg["isced:level"] || "") === "1") return "elem";
+  if (/중학교/.test(n) || tg.school === "middle" || String(tg["isced:level"] || "") === "2") return "mid";
+  if (/고등학교|여고|공고|고교/.test(n) || tg.school === "high" || String(tg["isced:level"] || "") === "3") return "high";
+  return "etc";
+}
+
+function analyzeOSM(d, lat, lon) {
+  var a = { stations: [], schools: [], bus: 0, hosp: 0, mart: 0, park: 0, paved: 0, track: 0, total: 0, ts: tsNow() };
+  (d.elements || []).forEach(function (e) {
+    var tg = e.tags || {};
+    a.total++;
+    if (tg.highway === "bus_stop") { a.bus++; return; }
+    var road = tg.highway || "";
+    if (road) {
+      if (/^(trunk|primary|secondary|tertiary|residential|unclassified|living_street|service)$/.test(road)) a.paved++;
+      else if (/^(track|path|footway|bridleway)$/.test(road)) a.track++;
+      return;
+    }
+    var c = e.center ? [e.center.lat, e.center.lon] : (e.lat != null ? [e.lat, e.lon] : null);
+    if (!c) return;
+    var dist = haversine(lat, lon, c[0], c[1]);
+    if (tg.railway === "station" || tg.railway === "halt") {
+      a.stations.push({ name: osmName(tg), d: Math.round(dist), lat: c[0], lon: c[1] });
+    } else if (tg.amenity === "school" || tg.amenity === "college" || tg.amenity === "university") {
+      a.schools.push({ name: osmName(tg), kind: schoolKind(tg), d: Math.round(dist), lat: c[0], lon: c[1] });
+    } else if (tg.amenity === "hospital" || tg.amenity === "clinic") {
+      a.hosp++;
+    } else if (tg.shop === "supermarket" || tg.shop === "department_store" || tg.shop === "mall" || tg.amenity === "marketplace") {
+      a.mart++;
+    } else if (tg.leisure === "park") {
+      a.park++;
+    }
+  });
+  a.stations.sort(function (x, y) { return x.d - y.d; });
+  a.schools.sort(function (x, y) { return x.d - y.d; });
+  a.schoolsAll = a.schools.length;
+  a.stations = a.stations.slice(0, 4);
+  a.schools = a.schools.slice(0, 6);
+  return a;
+}
+
+/* --- 정적 지도(인쇄용 캔버스) --- */
+function lon2tx(lon, z) { return (lon + 180) / 360 * Math.pow(2, z); }
+function lat2ty(lat, z) {
+  var r = lat * Math.PI / 180;
+  return (1 - Math.log(Math.tan(r) + 1 / Math.cos(r)) / Math.PI) / 2 * Math.pow(2, z);
+}
+function tileURL(view, z, x, y) {
+  return TILE_SETS[view].url.replace("{z}", z).replace("{x}", x).replace("{y}", y);
+}
+function loadTileImg(url, ms) {
+  return new Promise(function (resolve) {
+    var im = new Image(), done = false;
+    var to = setTimeout(function () { if (done) return; done = true; resolve(null); }, ms || 6000);
+    try { im.crossOrigin = "anonymous"; } catch (e) { }
+    im.onload = function () { if (done) return; done = true; clearTimeout(to); resolve(im); };
+    im.onerror = function () { if (done) return; done = true; clearTimeout(to); resolve(null); };
+    im.src = url;
+  });
+}
+
+function drawGeoOverlay(ctx, st, ana, W, H, cx, cy, mpp, withTiles) {
+  var rpx = 1200 / mpp;
+  ctx.save();
+  if (withTiles) {
+    ctx.beginPath();
+    ctx.rect(0, 0, W, H);
+    ctx.arc(cx, cy, rpx, 0, Math.PI * 2, true);
+    ctx.fillStyle = "rgba(255,255,255,.28)";
+    ctx.fill("evenodd");
+  }
+  ctx.beginPath(); ctx.arc(cx, cy, rpx, 0, Math.PI * 2);
+  ctx.strokeStyle = "rgba(179,38,30,.85)"; ctx.lineWidth = 2; ctx.setLineDash([8, 6]); ctx.stroke();
+  ctx.setLineDash([]);
+  ctx.beginPath(); ctx.arc(cx, cy, 150 / mpp, 0, Math.PI * 2);
+  ctx.strokeStyle = "rgba(31,92,139,.8)"; ctx.lineWidth = 1.2; ctx.setLineDash([4, 4]); ctx.stroke();
+  ctx.setLineDash([]);
+
+  function dot(lat, lon, color, label, above) {
+    var x = cx + (lon2tx(lon, 15) - lon2tx(st.lon, 15)) * 256;
+    var y = cy + (lat2ty(lat, 15) - lat2ty(st.lat, 15)) * 256;
+    if (x < 4 || y < 4 || x > W - 4 || y > H - 4) return;
+    ctx.beginPath(); ctx.arc(x, y, 6, 0, Math.PI * 2);
+    ctx.fillStyle = color; ctx.fill();
+    ctx.strokeStyle = "#fff"; ctx.lineWidth = 2; ctx.stroke();
+    if (label) {
+      ctx.font = "600 15px 'Noto Sans KR','Pretendard',system-ui,sans-serif";
+      var w = ctx.measureText(label).width + 12;
+      var bx = Math.min(W - w - 4, Math.max(4, x + 9));
+      var by = Math.min(H - 26, Math.max(4, above ? y - 24 : y + 9));
+      ctx.fillStyle = "rgba(255,255,255,.9)";
+      ctx.fillRect(bx, by, w, 21);
+      ctx.fillStyle = "#1a1a1a";
+      ctx.fillText(label, bx + 6, by + 15);
+    }
+  }
+  if (ana) {
+    if (ana.stations && ana.stations[0]) dot(ana.stations[0].lat, ana.stations[0].lon, "#1f5c8b", ana.stations[0].name + " · " + ana.stations[0].d + "m", true);
+    if (ana.schools && ana.schools[0] && ana.schools[0].name) dot(ana.schools[0].lat, ana.schools[0].lon, "#1f7a4d", ana.schools[0].name, false);
+  }
+
+  ctx.beginPath(); ctx.arc(cx, cy, 8, 0, Math.PI * 2);
+  ctx.fillStyle = "#b3261e"; ctx.fill();
+  ctx.strokeStyle = "#fff"; ctx.lineWidth = 3; ctx.stroke();
+
+  var label = String(st.addr || "").slice(0, 46);
+  ctx.font = "700 17px 'Noto Sans KR','Pretendard',system-ui,sans-serif";
+  var lw = Math.min(W - 24, ctx.measureText(label).width + 24);
+  ctx.fillStyle = "rgba(23,20,15,.86)";
+  ctx.fillRect(12, 12, lw, 56);
+  ctx.fillStyle = "#fff";
+  ctx.fillText(label, 24, 34);
+  ctx.font = "500 13px 'Noto Sans KR','Pretendard',system-ui,sans-serif";
+  ctx.fillStyle = "#e7e3dc";
+  ctx.fillText(st.lat.toFixed(5) + ", " + st.lon.toFixed(5) + "  ·  1.2km", 24, 56);
+
+  var barM = 500, barPx = barM / mpp;
+  ctx.strokeStyle = "rgba(23,20,15,.8)"; ctx.lineWidth = 2;
+  ctx.beginPath(); ctx.moveTo(W - 24 - barPx, H - 20); ctx.lineTo(W - 24, H - 20); ctx.stroke();
+  ctx.font = "600 12px 'Noto Sans KR',system-ui,sans-serif";
+  ctx.fillStyle = "rgba(23,20,15,.85)";
+  ctx.fillText(barM + " m", W - 24 - barPx, H - 26);
+  ctx.font = "500 11px system-ui,sans-serif";
+  ctx.fillStyle = "rgba(23,20,15,.7)";
+  ctx.fillText("© " + TILE_SETS[st.view || "std"].name + " contributors", 16, H - 12);
+  ctx.restore();
+}
+
+function schematicMap(st, W, H) {
+  var cv = document.createElement("canvas"); cv.width = W; cv.height = H;
+  var ctx = cv.getContext("2d");
+  ctx.fillStyle = "#f7f8f9"; ctx.fillRect(0, 0, W, H);
+  var cx = W / 2, cy = H / 2, rpx = Math.min(W, H) * 0.42;
+  var mpp = 1200 / rpx;
+  ctx.strokeStyle = "#dfe3e7"; ctx.lineWidth = 1;
+  for (var gx = 0; gx < W; gx += 40) { ctx.beginPath(); ctx.moveTo(gx, 0); ctx.lineTo(gx, H); ctx.stroke(); }
+  for (var gy = 0; gy < H; gy += 40) { ctx.beginPath(); ctx.moveTo(0, gy); ctx.lineTo(W, gy); ctx.stroke(); }
+  [400, 800, 1200].forEach(function (m) {
+    ctx.beginPath(); ctx.arc(cx, cy, m / mpp, 0, Math.PI * 2);
+    ctx.strokeStyle = "rgba(179,38,30,.35)"; ctx.setLineDash([5, 5]); ctx.stroke(); ctx.setLineDash([]);
+    ctx.font = "500 12px system-ui,sans-serif"; ctx.fillStyle = "rgba(80,80,80,.7)";
+    ctx.fillText(m + " m", cx + m / mpp + 4, cy - 4);
+  });
+  drawGeoOverlay(ctx, st, st.ana, W, H, cx, cy, mpp, false);
+  return cv;
+}
+
+function buildMapImage(st, view) {
+  var W = 1180, H = 620, z = 15;
+  var cv = document.createElement("canvas"); cv.width = W; cv.height = H;
+  var ctx = cv.getContext("2d");
+  ctx.fillStyle = "#eef1f5"; ctx.fillRect(0, 0, W, H);
+  var fx = lon2tx(st.lon, z) * 256, fy = lat2ty(st.lat, z) * 256;
+  var ox = fx - W / 2, oy = fy - H / 2;
+  var x0 = Math.floor(ox / 256), x1 = Math.floor((ox + W) / 256);
+  var y0 = Math.floor(oy / 256), y1 = Math.floor((oy + H) / 256);
+  var list = [];
+  for (var tx = x0; tx <= x1; tx++) { for (var ty = y0; ty <= y1; ty++) { list.push([tx, ty]); } }
+  var mpp = 156543.03392 * Math.cos(st.lat * Math.PI / 180) / Math.pow(2, z);
+  return Promise.all(list.map(function (t2) {
+    return loadTileImg(tileURL(view, z, t2[0], t2[1]), 6500).then(function (im) {
+      if (!im) return 0;
+      try { ctx.drawImage(im, Math.round(t2[0] * 256 - ox), Math.round(t2[1] * 256 - oy), 256, 256); return 1; } catch (e) { return 0; }
+    });
+  })).then(function (res) {
+    var ok = 0;
+    for (var i = 0; i < res.length; i++) ok += res[i];
+    var usable = ok >= Math.ceil(list.length * 0.6);
+    if (usable) {
+      drawGeoOverlay(ctx, st, st.ana, W, H, W / 2, H / 2, mpp, true);
+      try { return { url: cv.toDataURL("image/png"), tiles: true }; } catch (e) { /* tainted */ }
+    }
+    var cv2 = schematicMap(st, W, H);
+    try { return { url: cv2.toDataURL("image/png"), tiles: false }; } catch (e2) { return { url: null, tiles: false }; }
+  }).catch(function () {
+    var cv3 = schematicMap(st, W, H);
+    try { return { url: cv3.toDataURL("image/png"), tiles: false }; } catch (e) { return { url: null, tiles: false }; }
+  });
+}
+
+function ensureMapImage(mode) {
+  var st = GEO[mode];
+  if (!st || !hasLat(st.lat) || !hasLat(st.lon)) return Promise.resolve(null);
+  if (st.img) return Promise.resolve(st.img);
+  if (st.imgBusy) return st.imgBusy;
+  st.imgBusy = buildMapImage(st, st.view || "std").then(function (r) {
+    st.imgBusy = null;
+    if (r && r.url) { st.img = r.url; st.imgTiles = !!r.tiles; }
+    var fb = $((mode === "land" ? "b" : "a") + "-mapfb");
+    if (fb && st.img) {
+      fb.src = st.img;
+      if (typeof L === "undefined") {
+        fb.hidden = false;
+        var mp = geoMapEl(mode);
+        if (mp) mp.style.display = "none";
+      }
+    }
+    if (mode === "land") { if (window.__reB) printB(); } else if (window.__reA) { printA(); }
+    renderGeo(mode);
+    return st.img || null;
+  });
+  return st.imgBusy;
+}
+
+/* --- 화면 카드 --- */
+function geoRows(mode) {
+  var st = GEO[mode], a = st && st.ana, rows = [];
+  if (!st || !hasLat(st.lat) || !hasLat(st.lon)) return rows;
+  rows.push({ k: t("geoCoordL"), v: st.lat.toFixed(5) + ", " + st.lon.toFixed(5) });
+  if (st.label) rows.push({ k: t("geoFound"), v: st.label });
+  if (a) {
+    var s0 = a.stations && a.stations[0];
+    rows.push({ k: t("geoStation"), v: s0 ? s0.name + " · " + t("geoWalk", { m: walkMinutes(s0.d) }) + " (" + s0.d + "m)" : t("geoStationNone") });
+    rows.push({ k: t("geoBus"), v: t("geoCount", { n: a.bus }) });
+    var sc = a.schools && a.schools[0];
+    rows.push({ k: t("geoSchool"), v: (a.schoolsAll || 0) > 0 ? t("geoSchoolV", { n: a.schoolsAll, name: sc.name || "—", d: sc.d }) : t("geoSchoolNone") });
+    rows.push({ k: t("geoHosp"), v: t("geoCount", { n: a.hosp }) });
+    rows.push({ k: t("geoMart"), v: t("geoCount", { n: a.mart }) });
+    rows.push({ k: t("geoPark"), v: t("geoCount", { n: a.park }) });
+    if (mode === "land") {
+      var rv = a.paved > 0 ? t("geoRoadPaved", { n: a.paved }) : t("geoRoadNone");
+      if (a.track > 0) rv += " · " + t("geoRoadTrack", { n: a.track });
+      rows.push({ k: t("geoRoad"), v: rv });
+    }
+  }
+  return rows;
+}
+
+function renderGeo(mode) {
+  var el = geoOut(mode), st = GEO[mode];
+  var coord = geoCoordEl(mode);
+  if (!el) return;
+  if (coord) coord.textContent = st ? geoCoordText(st) : t("geoCoordIdle");
+  if (!st || st.status === "idle") {
+    el.innerHTML = '<p class="re-geo-idle">' + esc(t("geoIdle")) + "</p>";
+    return;
+  }
+  var h = "";
+  if (st.status === "geo" || st.status === "osm") {
+    var msg = st.status === "geo" ? t("geoLoadingGeo") : t("geoLoadingOsm");
+    h += '<div class="re-geo-box is-load"><div class="re-geo-head"><b>' + esc(t("geoTitle")) + "</b><span>" + esc(st.addr) + "</span></div>" +
+      '<p class="re-geo-sub"><i class="re-spin"></i>' + esc(msg) + "</p></div>";
+    el.innerHTML = h;
+    return;
+  }
+  if (st.status === "fail") {
+    h += '<div class="re-geo-box is-fail"><div class="re-geo-head"><b>' + esc(t("geoFailTitle")) + "</b><span>" + esc(st.addr) + "</span></div>" +
+      '<p class="re-geo-sub">' + esc(t("geoFailBody")) + "</p>" +
+      '<div class="re-geo-links"><button type="button" data-geo-retry="' + mode + '">' + esc(t("geoRetry")) + "</button>" +
+      '<a href="https://map.kakao.com/?q=' + encodeURIComponent(st.addr || "") + '" target="_blank" rel="noopener noreferrer">' + esc(t("geoKakao")) + "</a></div></div>";
+    el.innerHTML = h;
+    return;
+  }
+  /* 좌표가 잡힌 상태 */
+  var meta = [];
+  if (st.ana && st.ana.ts) meta.push(t("geoTime", { t: st.ana.ts }));
+  if (st.src) meta.push(st.src);
+  h += '<div class="re-geo-box"><div class="re-geo-head"><b>' + esc(t("geoTitle")) + "</b><span>" + esc(meta.join(" · ")) + "</span></div>";
+  if (st.precision === "area") h += '<p class="re-geo-sub">' + esc(t("geoAreaNote")) + "</p>";
+  else h += '<p class="re-geo-sub">' + esc(t("geoExactNote")) + "</p>";
+  if (st.status === "nodata") {
+    h += '<p class="re-geo-note is-warn">' + esc(t("geoOsmFail")) + "</p>";
+  } else if (st.ana && st.ana.total === 0) {
+    h += '<p class="re-geo-note is-warn">' + esc(t("geoOsmNone")) + "</p>";
+  }
+  var rows = geoRows(mode);
+  if (rows.length) {
+    h += '<dl class="re-geo-rows">';
+    rows.forEach(function (r) {
+      h += '<div class="re-geo-row"><dt>' + esc(r.k) + "</dt><dd>" + esc(r.v) + "</dd></div>";
+    });
+    h += "</dl>";
+  }
+  if (st.autowalk) h += '<p class="re-geo-note">' + esc(t("geoStationAuto", { m: st.autowalk })) + "</p>";
+  if (st.autosc) h += '<p class="re-geo-note">' + esc(t("geoScAuto", { n: (st.ana && st.ana.schoolsAll) || 0, s: t("sc" + st.autosc.charAt(0).toUpperCase() + st.autosc.slice(1)) })) + "</p>";
+  if (st.regionAuto) h += '<p class="re-geo-note">' + esc(t("geoRegionAuto", { r: regionName(st.regionAuto) })) + "</p>";
+  if (mode === "land") h += '<p class="re-geo-note">' + esc(t("geoRoadNote")) + "</p>";
+  h += '<p class="re-geo-note">' + esc(t("geoSourceNote")) + "</p>";
+  h += '<div class="re-geo-links">';
+  h += '<a class="is-key" href="' + esc(geoLink("kakao", st)) + '" target="_blank" rel="noopener noreferrer">' + esc(t("geoKakao")) + "</a>";
+  h += '<a href="' + esc(geoLink("naver", st)) + '" target="_blank" rel="noopener noreferrer">' + esc(t("geoNaver")) + "</a>";
+  h += '<a href="' + esc(geoLink("osm", st)) + '" target="_blank" rel="noopener noreferrer">' + esc(t("geoOsm")) + "</a>";
+  if (mode === "land") h += '<a href="https://www.eum.go.kr/" target="_blank" rel="noopener noreferrer">' + esc(t("geoEum")) + "</a>";
+  h += '<button type="button" data-geo-retry="' + mode + '">' + esc(t("geoRetry")) + "</button>";
+  h += '<button type="button" data-geo-copy="' + mode + '">' + esc(t("geoCopyAddr")) + "</button>";
+  h += "</div></div>";
+  el.innerHTML = h;
+}
+
+function geoLink(kind, st) {
+  var a = (st.addr || "").trim();
+  if (kind === "kakao") return a ? "https://map.kakao.com/?q=" + encodeURIComponent(a) : "https://map.kakao.com/";
+  if (kind === "naver") return a ? "https://map.naver.com/p/search/" + encodeURIComponent(a) : "https://map.naver.com/";
+  if (!hasLat(st.lat) || !hasLat(st.lon)) return "https://www.openstreetmap.org/";
+  return "https://www.openstreetmap.org/?mlat=" + st.lat.toFixed(5) + "&mlon=" + st.lon.toFixed(5) + "#map=16/" + st.lat.toFixed(5) + "/" + st.lon.toFixed(5);
+}
+
+/* --- 자동 채우기 --- */
+function applyAutofill(mode) {
+  var st = GEO[mode];
+  if (!st || !st.ana) return;
+  var a = st.ana;
+  if (mode === "home") {
+    var s0 = a.stations && a.stations[0];
+    if (s0 && s0.d <= 1200) {
+      var m = walkMinutes(s0.d);
+      var w = $("a-walk");
+      if (w && String(w.value) !== String(m)) { w.value = m; st.autowalk = m; }
+    } else { st.autowalk = 0; }
+    var sel = $("a-school");
+    if (sel) {
+      var n = a.schoolsAll || 0;
+      var near = (a.schools || []).filter(function (x) { return x.kind === "elem"; })[0];
+      var val = (n >= 6 && near && near.d <= 500) ? "high" : (n >= 3 ? "mid" : "low");
+      if (sel.value !== val) { sel.value = val; st.autosc = val; }
+    }
+    renderA();
+  }
+}
+
+/* --- 주소 검색 실행 --- */
+function runGeo(mode, fromUser) {
+  var st = geoStore(mode);
+  var inp = geoInput(mode);
+  var addr = inp ? inp.value.trim() : "";
+  if (!addr) { toast(t("geoNeedAddr")); if (inp) inp.focus(); return Promise.resolve(false); }
+  if (st.busy) return st.busy === true ? Promise.resolve(false) : st.busy;
+  st.addr = addr;
+  st.lat = null; st.lon = null; st.label = "";
+  st.ana = null; st.img = null; st.imgBusy = null; st.autowalk = 0; st.autosc = null; st.regionAuto = null;
+  st.status = "geo";
+  st.busy = true;
+  st.precision = "";
+  renderGeo(mode);
+  var p = geocodeAddress(addr).then(function (g) {
+    if (!g) {
+      st.status = "fail"; st.busy = false; renderGeo(mode);
+      if (window.__reA && mode === "home") { }
+      return false;
+    }
+    st.lat = g.lat; st.lon = g.lon; st.label = g.label || ""; st.src = g.src;
+    st.precision = (!g.relaxed && labelHasQuery(g.label, addr)) ? "exact" : "area";
+    st.region = g.region || detectRegion(addr + " " + (g.label || ""));
+    st.regionAuto = applyRegion(mode, st.region, addr) ? st.region : null;
+    st.status = "osm";
+    geoShowOnMap(mode, g.lat, g.lon);
+    renderGeo(mode);
+    if (mode === "land") renderB(); else renderA();
+    return runOverpass(g.lat, g.lon).then(function (d) {
+      if (d) { st.ana = analyzeOSM(d, g.lat, g.lon); st.status = "done"; }
+      else { st.ana = null; st.status = "nodata"; }
+      st.busy = false;
+      applyAutofill(mode);
+      if (mode === "land") { renderB(); printB(); } else { renderA(); printA(); }
+      geoSyncLinks(mode);
+      renderGeo(mode);
+      ensureMapImage(mode);
+      return true;
+    }, function () {
+      st.busy = false; st.status = "nodata"; renderGeo(mode); ensureMapImage(mode); return false;
+    });
+  });
+  st.busy = p;
+  return p;
+}
+
+/* 외부 링크를 검색한 주소·좌표에 맞춥니다(카카오맵 지적편집도·네이버지도·OSM·실거래 링크) */
+function geoSyncLinks(mode) {
+  var st = GEO[mode];
+  if (!st) return;
+  syncAddrLinks(st.addr, st.lat, st.lon);
+}
+
+/* 인쇄 리포트 블록 */
+function geoPrintBlock(mode) {
+  var st = GEO[mode];
+  var h = '<div class="p-break"><h2>' + esc(t("pGeoH")) + "</h2>";
+  if (!st || !hasLat(st.lat) || !hasLat(st.lon)) {
+    h += '<p class="p-note">' + esc(t("pGeoNone")) + "</p></div>";
+    return h;
+  }
+  if (st.img) h += '<div class="p-map"><img src="' + st.img + '" alt=""></div>';
+  var src = st.view === "sat" ? "Esri World Imagery" : "OpenStreetMap";
+  h += '<p class="p-note" style="margin:0 0 1.5mm">' + esc(t("pGeoCap", { src: src, lat: st.lat.toFixed(5), lon: st.lon.toFixed(5) })) + "</p>";
+  h += "<table><tbody>";
+  geoRows(mode).forEach(function (r) {
+    h += '<tr><td class="l" style="width:34%">' + esc(r.k) + '</td><td class="n">' + esc(r.v) + "</td></tr>";
+  });
+  h += "</tbody></table>";
+  if (!st.ana) h += '<p class="p-note">' + esc(t("pGeoNoData")) + "</p>";
+  if (st.precision === "area") h += '<p class="p-note">' + esc(t("geoAreaNote")) + "</p>";
+  h += '<p class="p-note">' + esc(t("pGeoNote")) + "</p></div>";
+  return h;
+}
+
 /* ---------- 인쇄 리포트 ---------- */
 function pad2(n) { return n < 10 ? "0" + n : "" + n; }
 function todayStr() {
@@ -1364,6 +2333,7 @@ function printA() {
     "<div><dt>" + esc(t("kScore")) + "</dt><dd>" + c.score + "/100</dd></div>" +
     "</div>";
 
+  h += geoPrintBlock("home");
   h += "<h2>" + esc(t("pS2")) + "</h2><table><thead><tr><th class=\"l\">" + esc(t("hItem")) + "</th><th>" + esc(t("hAmt")) + "</th><th>" + esc(t("hNote")) + "</th></tr></thead><tbody>";
   [["rPrice", s.price], ["rAcq", c.acq], ["rEdu", c.edu], ["rBroker", c.broker], ["rReg", c.reg]].forEach(function (r) {
     h += '<tr><td class="l">' + esc(t(r[0])) + '</td><td class="n">' + comma(r[1]) + "</td><td></td></tr>";
@@ -1432,6 +2402,7 @@ function printB() {
     "<div><dt>" + esc(t("fDev")) + "</dt><dd>" + signPct(c.dev) + "</dd></div>" +
     "</div>";
 
+  h += geoPrintBlock("land");
   h += "<h2>" + esc(t("pS7")) + "</h2><table><tbody>";
   h += '<tr><td class="l" style="width:40%">' + esc(t("rTitle")) + '</td><td class="n">' + c.risk + "/100 · " + esc(t(c.grade)) + "</td></tr>";
   h += '<tr><td class="l">' + esc(t("corrRoad")) + '</td><td class="n">' + esc(s.road === "ok" ? t("corrWhyOk") : s.road === "hyun" ? t("corrWhyHyun") : t("corrWhyNone")) + "</td></tr>";
@@ -1493,8 +2464,20 @@ function currentMode() {
 }
 
 function doPrint() {
-  if (currentMode() === "land") { renderB(); printB(); } else { renderA(); printA(); }
-  try { window.print(); } catch (e) { /* 무시 */ }
+  var mode = currentMode();
+  var ready = Promise.resolve(true);
+  if (!GEO[mode] || !hasLat(GEO[mode].lat)) {
+    ready = runGeo(mode, true);                    /* 아직 검색 전이면 먼저 지도·입지 분석을 채웁니다 */
+  } else if (!GEO[mode].img) {
+    ready = ensureMapImage(mode).then(function () { return true; });
+  }
+  var open = function () {
+    if (currentMode() === "land") { renderB(); printB(); } else { renderA(); printA(); }
+    try { window.print(); } catch (e) { /* 무시 */ }
+  };
+  if (ready && typeof ready.then === "function") {
+    ready.then(open, open);
+  } else open();
 }
 
 /* ---------- 복사 ---------- */
@@ -1651,6 +2634,13 @@ function resetAll() {
   }
   var btns = document.querySelectorAll(".re-preset");
   for (var j = 0; j < btns.length; j++) btns[j].classList.remove("is-on");
+  GEO.home = null; GEO.land = null;
+  var mk = document.querySelectorAll(".re-mapbtn");
+  for (var mi2 = 0; mi2 < mk.length; mi2++) mk[mi2].classList.toggle("is-on", mk[mi2].getAttribute("data-map-view") === "std");
+  var fb1 = $("a-mapfb"), fb2 = $("b-mapfb");
+  if (fb1) fb1.hidden = true;
+  if (fb2) fb2.hidden = true;
+  renderGeo("home"); renderGeo("land");
   renderA(); renderB();
   toast(t("toastReset"));
 }
@@ -1679,6 +2669,7 @@ function boot() {
     pb[k].addEventListener("click", function () {
       var key = this.getAttribute("data-preset");
       for (var m = 0; m < PRESETS.length; m++) if (PRESETS[m].key === key) applyPreset(PRESETS[m]);
+      runGeo("home", true);
     });
   }
 
@@ -1709,6 +2700,40 @@ function boot() {
     });
   }
 
+  /* 주소 검색 · 지도 분석 */
+  var aBtn = $("a-search"), bBtn = $("b-search");
+  if (aBtn) aBtn.addEventListener("click", function () { runGeo("home", true); });
+  if (bBtn) bBtn.addEventListener("click", function () { runGeo("land", true); });
+  [["a-addr", "home"], ["b-addr", "land"]].forEach(function (pair) {
+    var el = $(pair[0]);
+    if (!el) return;
+    el.addEventListener("keydown", function (e) {
+      if (e.key === "Enter" || e.keyCode === 13) { e.preventDefault(); runGeo(pair[1], true); }
+    });
+  });
+  var mv = document.querySelectorAll(".re-mapbtn");
+  for (var mi = 0; mi < mv.length; mi++) {
+    mv[mi].addEventListener("click", function () {
+      var m = this.getAttribute("data-map-for") === "land" ? "land" : "home";
+      geoSetView(m, this.getAttribute("data-map-view"));
+      var st = GEO[m];
+      if (st && hasLat(st.lat)) { st.img = null; ensureMapImage(m); }
+    });
+  }
+  document.addEventListener("click", function (e) {
+    var el = e.target;
+    var rb = el && el.getAttribute ? el.getAttribute("data-geo-retry") : null;
+    if (rb) { runGeo(rb === "land" ? "land" : "home", true); return; }
+    var cb = el && el.getAttribute ? el.getAttribute("data-geo-copy") : null;
+    if (cb) {
+      var stt = GEO[cb === "land" ? "land" : "home"];
+      var v = stt && stt.addr ? stt.addr : "";
+      if (!v) return;
+      try { if (navigator.clipboard) navigator.clipboard.writeText(v); } catch (er) { }
+      toast(t("geoCopied"));
+    }
+  });
+
   /* 버튼 */
   var pr = $("re-print-btn"), cp = $("re-copy-btn"), rs = $("re-reset-btn");
   if (pr) pr.addEventListener("click", doPrint);
@@ -1731,6 +2756,13 @@ function boot() {
   }
   setMode(mode, false);
   renderB();
+  ["home", "land"].forEach(function (mm) {
+    var el = geoMapEl(mm);
+    if (!el) return;
+    if (typeof L === "undefined") el.innerHTML = '<p class="re-mapfbnote">' + esc(t("geoNoLeaflet")) + "</p>";
+    else el.innerHTML = '<p class="re-mapfbnote">' + esc(t("mapIdle")) + "</p>";
+  });
+  renderGeo("home"); renderGeo("land");
   printA(); printB();
 }
 

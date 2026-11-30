@@ -28,7 +28,8 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="../assets/css/style.css?v=20261128a">
 <link rel="stylesheet" href="../assets/css/monetize.css?v=20261123m">
-<link rel="stylesheet" href="../assets/css/realestate.css?v=20261130a">
+<link rel="stylesheet" href="../assets/css/realestate.css?v=20261201a">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -240,14 +241,29 @@
 
     <section class="re-panel" id="re-panel-home" role="tabpanel" data-panel-mode="home" aria-labelledby="re-tab-home" tabindex="0">
       <div class="re-card">
-        <h2><span class="re-n">01</span>住所・団地 <small>プリセットは計算例のための仮の数値です</small></h2>
+        <h2><span class="re-n">01</span>住所・地図 <small>プリセットは計算例のための仮の数値です</small></h2>
         <div class="re-addr-row">
           <div class="re-f">
             <label for="a-addr">住所または団地名</label>
-            <div class="re-inw"><input type="text" id="a-addr" placeholder="例：ソウル麻浦区阿峴洞 ○○マンション" autocomplete="off"></div>
-            <span class="re-hint">住所は計算には使わず、結果・PDFレポートの表題と公式照会リンクにのみ使います。</span>
+            <div class="re-inw re-inw-act">
+              <input type="text" id="a-addr" placeholder="例：ソウル麻浦区阿峴洞 ○○マンション" autocomplete="off" enterkeyhint="search">
+              <button class="re-btn re-btn-primary re-search" type="button" id="a-search" aria-controls="a-geo">住所検索・地図分析</button>
+            </div>
+            <span class="re-hint">住所を入れてボタン（Enterも可）を押すと地図が開き、半径1.2kmの駅・学校・病院・スーパー・公園をリアルタイムで照会し、立地スコアに反映します。</span>
           </div>
         </div>
+        <div class="re-mapwrap">
+          <div class="re-map" id="a-map" role="img" aria-label="住所位置の地図"></div>
+          <img class="re-mapfb" id="a-mapfb" alt="地図画像" hidden>
+          <div class="re-mapbar">
+            <div class="re-mapview" role="group" aria-label="地図の種類">
+              <button class="re-mapbtn is-on" type="button" data-map-view="std" data-map-for="home">一般</button>
+              <button class="re-mapbtn" type="button" data-map-view="sat" data-map-for="home">衛星</button>
+            </div>
+            <span class="re-mapcoord" id="a-coord">地図待機</span>
+          </div>
+        </div>
+        <div class="re-geo" id="a-geo" aria-live="polite"></div>
         <div class="re-presets" aria-label="地域プリセット">
           <button class="re-preset" type="button" data-preset="mapo">ソウル麻浦区阿峴洞</button>
           <button class="re-preset" type="button" data-preset="daechi">ソウル江南区大峙洞</button>
@@ -319,8 +335,29 @@
     <section class="re-panel" id="re-panel-land" role="tabpanel" data-panel-mode="land" aria-labelledby="re-tab-land" tabindex="0" hidden>
       <div class="re-card">
         <h2><span class="re-n">01</span>土地の基本情報 <small>例の値が入っています · 実際の筆の値に変えてください</small></h2>
-        <div class="re-grid re-g2">
-          <div class="re-f re-f-w"><label for="b-addr">土地の住所または地番</label><div class="re-inw"><input type="text" id="b-addr" placeholder="例：京畿 ○○市 ○○邑 ○○里 123-4" autocomplete="off"></div></div>
+        <div class="re-addr-row">
+          <div class="re-f">
+            <label for="b-addr">土地の住所または地番</label>
+            <div class="re-inw re-inw-act">
+              <input type="text" id="b-addr" placeholder="例：京畿 ○○市 ○○邑 ○○里 123-4" autocomplete="off" enterkeyhint="search">
+              <button class="re-btn re-btn-primary re-search" type="button" id="b-search" aria-controls="b-geo">住所検索・地図分析</button>
+            </div>
+            <span class="re-hint">土地の住所を入れて押すと地図が開き、半径150mの舗装道路と半径1.2kmの周辺施設をリアルタイムで照会します。袋地かどうかの最終判断は土地eumの地籍図です。</span>
+          </div>
+        </div>
+        <div class="re-mapwrap">
+          <div class="re-map" id="b-map" role="img" aria-label="土地位置の地図"></div>
+          <img class="re-mapfb" id="b-mapfb" alt="地図画像" hidden>
+          <div class="re-mapbar">
+            <div class="re-mapview" role="group" aria-label="地図の種類">
+              <button class="re-mapbtn is-on" type="button" data-map-view="std" data-map-for="land">一般</button>
+              <button class="re-mapbtn" type="button" data-map-view="sat" data-map-for="land">衛星</button>
+            </div>
+            <span class="re-mapcoord" id="b-coord">地図待機</span>
+          </div>
+        </div>
+        <div class="re-geo" id="b-geo" aria-live="polite"></div>
+        <div class="re-grid re-g2" style="margin-top:11px">
           <div class="re-f"><label for="b-jimok">地目</label><div class="re-inw"><select id="b-jimok">
             <option value="daeji" selected>宅地</option><option value="jeon">田</option><option value="dap">畑（水田）</option>
             <option value="imya">山林</option><option value="jabjong">雑種地</option><option value="road">道路</option>
@@ -502,6 +539,7 @@
       <p><b>不動産規制</b> — LTV・DSR・ストレス金利、複数保有の取得税重課、土地取引許可区域、開発行為許可の要件は政府方針や自治体条例で随時変わります。画面の値を書き換え、最終判断は金融機関・自治体・税務の専門家に確認してください。</p>
       <p><b>個人情報</b> — 住所・金額・所得などの入力値はブラウザ内でのみ計算され、サーバーに送信・保存されません。再読み込みで消えるため、必要な結果は印刷やPDF保存で残してください。</p>
       <p><b>土地診断の限界</b> — 袋地・持分・用途地域の判定は選択した条件に基づくもので、実際の筆の道路・地形・権利関係を確認するものではありません。土地利用計画確認書、登記簿謄本、地籍図、現地確認が必ず先行する必要があります。</p>
+      <p><b>地図・立地データ</b> 住所を検索すると、ブラウザが OpenStreetMap Nominatim・Photon で座標を求め、Overpass API で半径1.2km（道路は150m）の駅・学校・病院・スーパー・公園・道路を照会します。地図タイルと施設情報は © OpenStreetMap contributors（ODbL）で、欠落や誤りがあり現地と異なる場合があります。照会時に公開APIへ送られるのは入力した住所文字列だけで、金額・所得などの他の入力値は送信しません。</p>
     </section>
 
     <p class="re-disclaimer">本ツールは一般的な不動産・土地の意思決定を助ける参考資料であり、鑑定評価・法律・税務・投資助言ではありません。例として入っている金額は計算方法を示すための仮の数値で、実際の相場とは無関係です。契約・融資・投資の決定とその結果の責任は利用者にあります。</p>
@@ -564,7 +602,8 @@
 </footer>
 
 <script src="../assets/js/monetize.js?v=20261129c" defer></script>
-<script src="../assets/js/realestate.js?v=20261130a" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js" defer></script>
+<script src="../assets/js/realestate.js?v=20261201a" defer></script>
 <script src="../assets/js/nav.js?v=20261124c"></script>
 <!-- IB:CHAT-FLOAT -->
 <script src="../assets/js/chat-float.js?v=20261124c" defer></script>

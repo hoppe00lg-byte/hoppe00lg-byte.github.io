@@ -28,7 +28,8 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="../assets/css/style.css?v=20261128a">
 <link rel="stylesheet" href="../assets/css/monetize.css?v=20261123m">
-<link rel="stylesheet" href="../assets/css/realestate.css?v=20261130a">
+<link rel="stylesheet" href="../assets/css/realestate.css?v=20261201a">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -240,14 +241,29 @@
 
     <section class="re-panel" id="re-panel-home" role="tabpanel" data-panel-mode="home" aria-labelledby="re-tab-home" tabindex="0">
       <div class="re-card">
-        <h2><span class="re-n">01</span>地址·小区 <small>预设数值仅为示例，不是真实市价</small></h2>
+        <h2><span class="re-n">01</span>地址·地图 <small>预设数值仅为示例，不是真实市价</small></h2>
         <div class="re-addr-row">
           <div class="re-f">
             <label for="a-addr">地址或小区名称</label>
-            <div class="re-inw"><input type="text" id="a-addr" placeholder="例：首尔麻浦区阿岘洞 ○○公寓" autocomplete="off"></div>
-            <span class="re-hint">地址不参与计算，仅用于结果·PDF 报告标题与官方查询链接。</span>
+            <div class="re-inw re-inw-act">
+              <input type="text" id="a-addr" placeholder="例：首尔麻浦区阿岘洞 ○○公寓" autocomplete="off" enterkeyhint="search">
+              <button class="re-btn re-btn-primary re-search" type="button" id="a-search" aria-controls="a-geo">地址搜索 · 地图分析</button>
+            </div>
+            <span class="re-hint">输入地址后点击按钮（也可按回车），即打开地图并实时查询半径1.2公里内的车站、学校、医院、超市与公园，并计入区位得分。</span>
           </div>
         </div>
+        <div class="re-mapwrap">
+          <div class="re-map" id="a-map" role="img" aria-label="地址位置地图"></div>
+          <img class="re-mapfb" id="a-mapfb" alt="地图图片" hidden>
+          <div class="re-mapbar">
+            <div class="re-mapview" role="group" aria-label="地图类型">
+              <button class="re-mapbtn is-on" type="button" data-map-view="std" data-map-for="home">普通</button>
+              <button class="re-mapbtn" type="button" data-map-view="sat" data-map-for="home">卫星</button>
+            </div>
+            <span class="re-mapcoord" id="a-coord">地图待机</span>
+          </div>
+        </div>
+        <div class="re-geo" id="a-geo" aria-live="polite"></div>
         <div class="re-presets" aria-label="地区预设">
           <button class="re-preset" type="button" data-preset="mapo">首尔麻浦区阿岘洞</button>
           <button class="re-preset" type="button" data-preset="daechi">首尔江南区大峙洞</button>
@@ -319,8 +335,29 @@
     <section class="re-panel" id="re-panel-land" role="tabpanel" data-panel-mode="land" aria-labelledby="re-tab-land" tabindex="0" hidden>
       <div class="re-card">
         <h2><span class="re-n">01</span>土地基本信息 <small>已填入示例数值 · 请换成真实地块数据</small></h2>
-        <div class="re-grid re-g2">
-          <div class="re-f re-f-w"><label for="b-addr">土地地址或地号</label><div class="re-inw"><input type="text" id="b-addr" placeholder="例：京畿 ○○市 ○○邑 ○○里 123-4" autocomplete="off"></div></div>
+        <div class="re-addr-row">
+          <div class="re-f">
+            <label for="b-addr">土地地址或地号</label>
+            <div class="re-inw re-inw-act">
+              <input type="text" id="b-addr" placeholder="例：京畿 ○○市 ○○邑 ○○里 123-4" autocomplete="off" enterkeyhint="search">
+              <button class="re-btn re-btn-primary re-search" type="button" id="b-search" aria-controls="b-geo">地址搜索 · 地图分析</button>
+            </div>
+            <span class="re-hint">输入土地地址并点击，即打开地图，实时查询150米内的铺装道路与1.2公里内的周边设施。袋地与否的最终依据是土地eum地籍图。</span>
+          </div>
+        </div>
+        <div class="re-mapwrap">
+          <div class="re-map" id="b-map" role="img" aria-label="土地位置地图"></div>
+          <img class="re-mapfb" id="b-mapfb" alt="地图图片" hidden>
+          <div class="re-mapbar">
+            <div class="re-mapview" role="group" aria-label="地图类型">
+              <button class="re-mapbtn is-on" type="button" data-map-view="std" data-map-for="land">普通</button>
+              <button class="re-mapbtn" type="button" data-map-view="sat" data-map-for="land">卫星</button>
+            </div>
+            <span class="re-mapcoord" id="b-coord">地图待机</span>
+          </div>
+        </div>
+        <div class="re-geo" id="b-geo" aria-live="polite"></div>
+        <div class="re-grid re-g2" style="margin-top:11px">
           <div class="re-f"><label for="b-jimok">地目</label><div class="re-inw"><select id="b-jimok">
             <option value="daeji" selected>宅地</option><option value="jeon">田</option><option value="dap">畓</option>
             <option value="imya">林地</option><option value="jabjong">杂种地</option><option value="road">道路</option>
@@ -502,6 +539,7 @@
       <p><b>房地产监管</b> — LTV·DSR·压力利率、多套住房取得税加成、土地交易许可区域、开发行为许可要件会随政府政策与地方条例频繁变化。请直接修改画面数值，最终判断请咨询金融机构·地方政府·税务专家。</p>
       <p><b>个人信息</b> — 地址·金额·收入等输入值仅在浏览器内计算，不会传输或保存到服务器。刷新即消失，需要的结果请打印或保存为 PDF。</p>
       <p><b>土地诊断的局限</b> — 袋地·份额·用途地区判定依据您选择的条件，不能代替核实实际地块的道路·地形·权利关系。土地利用计划确认书、登记簿副本、地籍图与现场查看必须先行。</p>
+      <p><b>地图与区位数据</b> 搜索地址时，浏览器通过 OpenStreetMap Nominatim·Photon 查找坐标，并用 Overpass API 查询半径1.2公里（道路150米）内的车站、学校、医院、超市、公园与道路。地图片与设施信息来自 © OpenStreetMap contributors（ODbL），可能有遗漏或错误，与现场情况不同。查询时仅向这些公开API发送您输入的地址字符串，金额、收入等其他输入值不会发送。</p>
     </section>
 
     <p class="re-disclaimer">本工具是一般房地产·土地决策的参考资料，不是鉴定评估·法律·税务·投资建议。示例填入的金额仅为说明计算方法的虚拟数值，与实际市价无关。合同·贷款·投资决定及其结果由使用者承担。</p>
@@ -564,7 +602,8 @@
 </footer>
 
 <script src="../assets/js/monetize.js?v=20261129c" defer></script>
-<script src="../assets/js/realestate.js?v=20261130a" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js" defer></script>
+<script src="../assets/js/realestate.js?v=20261201a" defer></script>
 <script src="../assets/js/nav.js?v=20261124c"></script>
 <!-- IB:CHAT-FLOAT -->
 <script src="../assets/js/chat-float.js?v=20261124c" defer></script>

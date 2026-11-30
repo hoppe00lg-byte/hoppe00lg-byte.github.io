@@ -167,6 +167,49 @@
 .re-plan .re-plan-cmp .bad{color:var(--accent);font-weight:800}
 .re-plan .re-plan-cmp .ok{color:#1f7a4d;font-weight:800}
 
+/* 지도 · 입지 분석 */
+.re-inw-act{display:flex;gap:6px;align-items:stretch}
+.re-inw-act input{flex:1 1 auto;min-width:0}
+.re-search{flex:none;white-space:nowrap;padding:8px 12px;font-size:12px}
+.re-mapwrap{position:relative;margin-top:9px;border:1px solid var(--rule-2);background:#e8eaee}
+.re-map{height:clamp(240px,42vw,360px);width:100%;background:#e8eaee}
+.re-map .leaflet-container{font-family:var(--sans);background:#e8eaee}
+.re-map .leaflet-control-attribution{font-size:9px;background:rgba(255,255,255,.82);padding:0 4px}
+.re-mapbar{display:flex;align-items:center;gap:8px;padding:5px 7px;border-top:1px solid var(--rule);background:#fff}
+.re-mapview{display:flex;border:1px solid var(--rule-2);flex:none}
+.re-mapbtn{border:0;background:#fff;padding:4px 10px;font-family:var(--sans);font-size:11px;font-weight:700;color:var(--ink-2);cursor:pointer;border-radius:0}
+.re-mapbtn+.re-mapbtn{border-left:1px solid var(--rule-2)}
+.re-mapbtn.is-on{background:var(--ink);color:#fff}
+.re-mapbtn:hover{background:var(--paper-2)}
+.re-mapbtn.is-on:hover{background:#000}
+.re-mapcoord{margin-left:auto;font-family:var(--mono);font-size:10px;color:var(--muted);letter-spacing:.02em;text-align:right;line-height:1.35}
+.re-mapfb{display:block;width:100%;height:auto}
+.re-mapfb[hidden]{display:none}
+.re-mapfbnote{margin:0;padding:clamp(28px,6vw,64px) 16px;text-align:center;font-size:11.5px;color:var(--muted);line-height:1.7;word-break:keep-all}
+.re-geo{margin-top:9px}
+.re-geo-idle{border:1px dashed var(--rule-2);background:var(--paper-2);padding:10px 12px;font-size:11.5px;color:var(--muted);line-height:1.65;word-break:keep-all}
+.re-geo-box{border:1px solid var(--rule-2);border-left:4px solid var(--ink);background:#fff;padding:10px 12px}
+.re-geo-box.is-load{border-left-color:#b8791f;background:#fdf8ee}
+.re-geo-box.is-fail{border-left-color:var(--accent);background:#fdf2f1}
+.re-geo-head{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin-bottom:7px}
+.re-geo-head b{font-family:var(--serif);font-size:13.5px;font-weight:800;letter-spacing:-.02em}
+.re-geo-head span{margin-left:auto;font-family:var(--mono);font-size:9.5px;color:var(--muted);letter-spacing:.02em}
+.re-geo-sub{font-size:10.5px;color:var(--ink-3);line-height:1.55;margin:0 0 7px;word-break:keep-all}
+.re-geo-rows{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:0 16px}
+.re-geo-row{display:flex;gap:8px;font-size:11.5px;line-height:1.55;border-bottom:1px dotted var(--rule);padding:4px 0}
+.re-geo-row dt{flex:none;width:104px;color:var(--ink-3);font-weight:700;font-size:10.5px}
+.re-geo-row dd{margin:0;min-width:0;color:var(--ink-2);word-break:keep-all}
+.re-geo-row dd b{font-weight:800;color:var(--ink)}
+.re-geo-row dd em{font-style:normal;font-family:var(--mono);font-size:10.5px;color:var(--ink-3)}
+.re-geo-note{margin-top:7px;font-size:10px;color:var(--muted);line-height:1.6;word-break:keep-all}
+.re-geo-note.is-warn{color:#8a5a12}
+.re-geo-links{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.re-geo-links a,.re-geo-links button{display:inline-flex;align-items:center;gap:4px;border:1px solid var(--rule-2);background:#fff;padding:4px 9px;font-family:var(--sans);font-size:10.5px;font-weight:700;color:var(--ink-2);cursor:pointer;border-radius:0;transition:border-color .12s,background .12s}
+.re-geo-links a:hover,.re-geo-links button:hover{border-color:var(--ink);background:#fcfcfd;color:var(--ink)}
+.re-geo-links a.is-key{border-color:var(--ink)}
+.re-spin{display:inline-block;width:11px;height:11px;border:2px solid var(--rule-2);border-top-color:var(--ink);border-radius:50%;animation:re-spin .8s linear infinite;vertical-align:-1px;margin-right:5px}
+@keyframes re-spin{to{transform:rotate(360deg)}}
+
 /* 링크 카드 */
 .re-links{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:8px;margin-top:4px}
 .re-link{border:1px solid var(--rule-2);background:#fff;padding:10px 12px;display:block;transition:border-color .13s,background .13s}
@@ -271,4 +314,7 @@
   #re-print .p-two > div{flex:1;min-width:0}
   #re-print .p-foot{margin-top:4mm;border-top:1px solid #999;padding-top:2mm;font-size:6.9pt;color:#555;line-height:1.5}
   #re-print .p-break{break-inside:avoid}
+  #re-print .p-map{border:1px solid #8f949b;margin:0 0 1.5mm;line-height:0}
+  #re-print .p-map img{display:block;width:100%;height:auto}
+  #re-print .p-geo-v{font-family:var(--mono)}
 }

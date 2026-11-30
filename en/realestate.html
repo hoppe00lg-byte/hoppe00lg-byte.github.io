@@ -28,7 +28,8 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="../assets/css/style.css?v=20261128a">
 <link rel="stylesheet" href="../assets/css/monetize.css?v=20261123m">
-<link rel="stylesheet" href="../assets/css/realestate.css?v=20261130a">
+<link rel="stylesheet" href="../assets/css/realestate.css?v=20261201a">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -240,14 +241,29 @@
 
     <section class="re-panel" id="re-panel-home" role="tabpanel" data-panel-mode="home" aria-labelledby="re-tab-home" tabindex="0">
       <div class="re-card">
-        <h2><span class="re-n">01</span>Address and complex <small>Presets are illustrative numbers, not real prices</small></h2>
+        <h2><span class="re-n">01</span>Address & map <small>Presets are illustrative numbers, not real prices</small></h2>
         <div class="re-addr-row">
           <div class="re-f">
             <label for="a-addr">Address or complex name</label>
-            <div class="re-inw"><input type="text" id="a-addr" placeholder="e.g. ○○ apartment, Ahyeon-dong, Mapo-gu, Seoul" autocomplete="off"></div>
-            <span class="re-hint">The address is not used in the calculation — only in the report title and the official lookup links.</span>
+            <div class="re-inw re-inw-act">
+              <input type="text" id="a-addr" placeholder="e.g. ○○ apartment, Ahyeon-dong, Mapo-gu, Seoul" autocomplete="off" enterkeyhint="search">
+              <button class="re-btn re-btn-primary re-search" type="button" id="a-search" aria-controls="a-geo">Search address · map analysis</button>
+            </div>
+            <span class="re-hint">Press the button (Enter works too) to open the map and look up stations, schools, hospitals, shops and parks within 1.2 km in real time; the location score is recalculated.</span>
           </div>
         </div>
+        <div class="re-mapwrap">
+          <div class="re-map" id="a-map" role="img" aria-label="Map of the address"></div>
+          <img class="re-mapfb" id="a-mapfb" alt="Map image" hidden>
+          <div class="re-mapbar">
+            <div class="re-mapview" role="group" aria-label="Map type">
+              <button class="re-mapbtn is-on" type="button" data-map-view="std" data-map-for="home">Map</button>
+              <button class="re-mapbtn" type="button" data-map-view="sat" data-map-for="home">Satellite</button>
+            </div>
+            <span class="re-mapcoord" id="a-coord">Map idle</span>
+          </div>
+        </div>
+        <div class="re-geo" id="a-geo" aria-live="polite"></div>
         <div class="re-presets" aria-label="Region presets">
           <button class="re-preset" type="button" data-preset="mapo">Ahyeon-dong, Mapo-gu, Seoul</button>
           <button class="re-preset" type="button" data-preset="daechi">Daechi-dong, Gangnam-gu, Seoul</button>
@@ -319,8 +335,29 @@
     <section class="re-panel" id="re-panel-land" role="tabpanel" data-panel-mode="land" aria-labelledby="re-tab-land" tabindex="0" hidden>
       <div class="re-card">
         <h2><span class="re-n">01</span>Land basics <small>Example values are filled in — replace them with your own parcel</small></h2>
-        <div class="re-grid re-g2">
-          <div class="re-f re-f-w"><label for="b-addr">Land address or parcel number</label><div class="re-inw"><input type="text" id="b-addr" placeholder="e.g. 123-4, ○○-ri, ○○-eup, ○○-si, Gyeonggi" autocomplete="off"></div></div>
+        <div class="re-addr-row">
+          <div class="re-f">
+            <label for="b-addr">Land address or parcel number</label>
+            <div class="re-inw re-inw-act">
+              <input type="text" id="b-addr" placeholder="e.g. 123-4, ○○-ri, ○○-eup, ○○-si, Gyeonggi" autocomplete="off" enterkeyhint="search">
+              <button class="re-btn re-btn-primary re-search" type="button" id="b-search" aria-controls="b-geo">Search address · map analysis</button>
+            </div>
+            <span class="re-hint">Enter the land address and press the button to open the map and look up paved roads within 150 m and facilities within 1.2 km in real time. The final word on landlocked status is the cadastral map at eum.go.kr.</span>
+          </div>
+        </div>
+        <div class="re-mapwrap">
+          <div class="re-map" id="b-map" role="img" aria-label="Map of the land parcel"></div>
+          <img class="re-mapfb" id="b-mapfb" alt="Map image" hidden>
+          <div class="re-mapbar">
+            <div class="re-mapview" role="group" aria-label="Map type">
+              <button class="re-mapbtn is-on" type="button" data-map-view="std" data-map-for="land">Map</button>
+              <button class="re-mapbtn" type="button" data-map-view="sat" data-map-for="land">Satellite</button>
+            </div>
+            <span class="re-mapcoord" id="b-coord">Map idle</span>
+          </div>
+        </div>
+        <div class="re-geo" id="b-geo" aria-live="polite"></div>
+        <div class="re-grid re-g2" style="margin-top:11px">
           <div class="re-f"><label for="b-jimok">Land category</label><div class="re-inw"><select id="b-jimok">
             <option value="daeji" selected>Building site</option><option value="jeon">Dry field</option><option value="dap">Paddy field</option>
             <option value="imya">Forest</option><option value="jabjong">Miscellaneous</option><option value="road">Road</option>
@@ -502,6 +539,7 @@
       <p><b>Property rules</b> — LTV, DSR, the stress rate, multi-home acquisition tax surcharges, land transaction permit zones and development permit requirements change with government policy and local ordinances. Overwrite the values on screen and confirm the final judgement with your lender, municipality and tax adviser.</p>
       <p><b>Privacy</b> — Address, amounts and income are calculated only inside your browser and are never sent or stored. They disappear on reload, so keep any result you need by printing or saving a PDF.</p>
       <p><b>Limits of the land check</b> — The landlocked, share and zoning verdicts follow the conditions you selected; they do not verify the actual road, terrain or rights of the parcel. The land-use plan certificate, registry copy, cadastral map and a site visit must come first.</p>
+      <p><b>Map and location data</b> When you search an address, your browser resolves the coordinates with OpenStreetMap Nominatim and Photon, then queries stations, schools, hospitals, shops, parks and roads within 1.2 km (roads within 150 m) through the Overpass API. Map tiles and facility data are © OpenStreetMap contributors (ODbL) and may be incomplete or wrong compared with the site. Only the address string you typed is sent to those public APIs; amounts and income are not.</p>
     </section>
 
     <p class="re-disclaimer">This tool is a reference for ordinary property and land decisions and is not an appraisal, legal, tax or investment advice. The amounts filled in as examples are illustrative figures to show how the calculation works and have nothing to do with actual prices. Decisions and their consequences remain with the user.</p>
@@ -564,7 +602,8 @@
 </footer>
 
 <script src="../assets/js/monetize.js?v=20261129c" defer></script>
-<script src="../assets/js/realestate.js?v=20261130a" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js" defer></script>
+<script src="../assets/js/realestate.js?v=20261201a" defer></script>
 <script src="../assets/js/nav.js?v=20261124c"></script>
 <!-- IB:CHAT-FLOAT -->
 <script src="../assets/js/chat-float.js?v=20261124c" defer></script>
