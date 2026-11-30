@@ -292,7 +292,7 @@ HISTORY = {"data": None}
 # 모았고(2026-11-28), 푸터에서는 같은 링크를 걷어냈습니다. 여기서는 전문 메뉴만 확인합니다.
 NAV_REQUIRED = ("market.html", "salary.html", "tax.html", "biz.html",
                 "forms.html", "law.html", "seller.html", "freight.html",
-                "sourcing.html", "mfg-cost.html", "resell.html", "review-reply.html", "exhibitions.html",
+                "sourcing.html", "realestate.html", "mfg-cost.html", "resell.html", "review-reply.html", "exhibitions.html",
                 "insurance.html", "sitemap.html", "about.html", "ad.html", "contact.html",
                 "saju.html", "lotto.html", "music.html", "creator.html", "adsense.html", "margin-kr.html", "visa-work.html", "style.html", "links.html")
 
@@ -575,6 +575,7 @@ def write_sitemap(site, articles):
         ("visa-work.html", "0.9"),
         ("style.html", "0.8"),
         ("freight.html", "0.8"),
+        ("realestate.html", "0.8"),
         ("review-reply.html", "0.9"),
         ("sourcing.html", "0.8"),
         ("mfg-cost.html", "0.8"),
