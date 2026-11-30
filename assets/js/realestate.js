@@ -232,6 +232,7 @@ var STR = {
     pGeoH: "지도·입지 분석 (실시간 조회)",
     pGeoNoData: "주변 시설 조회가 일시 혼잡해 이번 리포트에는 역·학교·도로 분석이 들어가지 못했습니다. 잠시 뒤 페이지에서 ‘다시 조회’를 눌러 다시 출력하세요(지도·좌표는 정상 조회되었습니다).",
     pGeoNone: "주소를 검색하면 이 지점의 지도와 역·학교·병원·도로 분석이 리포트에 함께 실립니다.",
+    pGeoCapNoImg: "중심 좌표 {lat}, {lon} (지도 이미지는 still 생성 중이어서 이번 출력에는 빠졌습니다. 페이지에서 다시 출력하면 포함됩니다.)",
     pGeoCap: "지도 © {src} · 중심 {lat}, {lon} · 점선 원은 반경 1.2km",
     pGeoNote: "역·학교·병원·마트·공원·도로는 OpenStreetMap Overpass API 실시간 조회 결과로, 누락이나 오류가 있을 수 있습니다. 맹지·접도 여부는 토지이음 지적도로 최종 확인하세요.",
     reNo: "—"
@@ -431,6 +432,7 @@ var STR = {
     pGeoH: "Map and location analysis (live)",
     pGeoNoData: "The nearby-facility lookup was busy, so this report has no station, school or road analysis. Press ‘Search again’ on the page in a moment and print again; the map and coordinates were resolved.",
     pGeoNone: "Search an address and the map, station, school and road analysis for that point is added to this report.",
+    pGeoCapNoImg: "Centre {lat}, {lon} — the map image was still rendering, so this print has no map. Print again from the page to include it.",
     pGeoCap: "Map © {src} · centre {lat}, {lon} · dashed circle is a 1.2 km radius",
     pGeoNote: "Stations, schools, hospitals, shops, parks and roads come from a live OpenStreetMap Overpass API query and may be incomplete. Confirm landlocked status and legal frontage on the land-use map at eum.go.kr.",
     reNo: "—"
@@ -630,6 +632,7 @@ var STR = {
     pGeoH: "地图与区位分析（实时）",
     pGeoNoData: "周边设施查询暂时繁忙，本次报告未包含车站·学校·道路分析。请稍后在页面点击“重新查询”后再次打印（地图与坐标已正常获取）。",
     pGeoNone: "搜索地址后，该地点的地图与车站·学校·道路分析会一并列入报告。",
+    pGeoCapNoImg: "中心坐标 {lat}, {lon} — 地图图片仍在生成，本次输出未包含地图。请在页面再次打印。",
     pGeoCap: "地图 © {src} · 中心 {lat}, {lon} · 虚线圆为半径 1.2km",
     pGeoNote: "车站·学校·医院·超市·公园·道路来自 OpenStreetMap Overpass API 实时查询，可能有遗漏或错误。袋地与临街与否请以土地eum地籍图最终确认。",
     reNo: "—"
@@ -829,6 +832,7 @@ var STR = {
     pGeoH: "地図・立地分析（リアルタイム）",
     pGeoNoData: "周辺施設の照会が一時混雑していたため、このレポートには駅・学校・道路の分析が入っていません。しばらくしてページの「再照会」を押し、もう一度出力してください（地図と座標は取得済みです）。",
     pGeoNone: "住所を検索すると、この地点の地図と駅・学校・道路の分析がレポートに加わります。",
+    pGeoCapNoImg: "中心座標 {lat}, {lon} — 地図画像の生成中だったため、この出力には地図が入っていません。ページから再度出力してください。",
     pGeoCap: "地図 © {src} · 中心 {lat}, {lon} · 破線の円は半径1.2km",
     pGeoNote: "駅・学校・病院・スーパー・公園・道路は OpenStreetMap Overpass API のリアルタイム照会結果で、欠落や誤りがある場合があります。袋地・接道の可否は土地eumの地籍図で最終確認してください。",
     reNo: "—"
@@ -2320,9 +2324,13 @@ function geoPrintBlock(mode) {
     h += '<p class="p-note">' + esc(t("pGeoNone")) + "</p></div>";
     return h;
   }
-  if (st.img) h += '<div class="p-map"><img src="' + st.img + '" alt=""></div>';
   var src = st.view === "sat" ? "Esri World Imagery" : "OpenStreetMap";
-  h += '<p class="p-note" style="margin:0 0 1.5mm">' + esc(t("pGeoCap", { src: src, lat: st.lat.toFixed(5), lon: st.lon.toFixed(5) })) + "</p>";
+  if (st.img) {
+    h += '<div class="p-map"><img src="' + st.img + '" alt=""></div>';
+    h += '<p class="p-note" style="margin:0 0 1.5mm">' + esc(t("pGeoCap", { src: src, lat: st.lat.toFixed(5), lon: st.lon.toFixed(5) })) + "</p>";
+  } else {
+    h += '<p class="p-note">' + esc(t("pGeoCapNoImg", { lat: st.lat.toFixed(5), lon: st.lon.toFixed(5) })) + "</p>";
+  }
   h += "<table><tbody>";
   geoRows(mode).forEach(function (r) {
     h += '<tr><td class="l" style="width:34%">' + esc(r.k) + '</td><td class="n">' + esc(r.v) + "</td></tr>";
