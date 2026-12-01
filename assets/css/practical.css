@@ -188,3 +188,10 @@
   .o27-v{font-size:16px}
   .o27-tbl{font-size:10.5px;min-width:520px}
 }
+/* 2027 outlook table: fixed layout so the note column keeps its width */
+.o27-tbl{table-layout:fixed}
+.o27-tbl th,.o27-tbl td{white-space:normal}
+.o27-tbl th:nth-child(1),.o27-tbl td:nth-child(1){width:21%}
+.o27-tbl th:nth-child(2),.o27-tbl td:nth-child(2){width:9%}
+.o27-tbl th:nth-child(3),.o27-tbl td:nth-child(3){width:23%}
+@media(max-width:560px){.o27-tbl th:nth-child(1),.o27-tbl td:nth-child(1){width:26%}}
