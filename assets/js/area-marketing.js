@@ -99,7 +99,7 @@
     var stores = base[3];
     var perStore = stores ? monthWon / stores : 0;
     var seoul = D.a[ind];
-    var share = isGu(gu) && seoul[0] ? (mMan / seoul[0] * 100) : null;
+    var share = (isGu(gu) || gu === 'SEOUL') && seoul[0] ? (mMan / seoul[0] * 100) : null;
 
     var rank = 0;
     if (isGu(gu)) {
@@ -192,6 +192,12 @@
   }
 
   var CH = [];
+  function snsKey() {
+    for (var i = 0; i < CH.length; i++) {
+      if (CH[i].key === 'insta' || CH[i].key === 'dangn') return CH[i].key;
+    }
+    return 'insta';
+  }
   function copyBlocks(c) {
     var it = items(c.ind);
     var m = {
@@ -235,8 +241,8 @@
     }).join('');
     var hi = c.hoursTop[0][0], second = c.hoursTop[1][0];
     var slots = c.hours.map(function (v, i) {
-      var txt = i === hi ? tpl('slot_peak', { hour: S.hoursLong[i], pct: v.toFixed(0) }) :
-        (i === second ? tpl('slot_second', { hour: S.hoursLong[i] }) : tpl('slot_off', { hour: S.hoursLong[i] }));
+      var txt = i === hi ? tpl('slot_peak', {}) :
+        (i === second ? tpl('slot_second', {}) : (v < 8 ? tpl('slot_off', {}) : tpl('slot_mid', {})));
       return '<dl class="am-slot' + (i === hi ? ' am-slot-hi' : '') + '"><dt>' + S.hoursLong[i] + ' · ' + v.toFixed(0) + '%</dt><dd>' + txt + '</dd></dl>';
     }).join('');
     return '<div class="am-cal">' + rows + '</div><div class="am-slots">' + slots + '</div>';
@@ -246,7 +252,7 @@
     var keys = ['ck1', 'ck2', 'ck3', 'ck4', 'ck5', 'ck6', 'ck7', 'ck8'];
     var map = {
       hour: S.hoursLong[c.hoursTop[0][0]], day: S.daysLong[c.daysTop[0][0]],
-      age: S.ages[c.agesTop[0][0]], ch1: S.channels[CH[0].key], ch2: S.channels[CH[1].key],
+      age: S.ages[c.agesTop[0][0]], ch1: S.channels.naver, ch2: S.channels[snsKey()],
       item1: (items(c.ind)[0] || ''), aov: num(c.aov) + ui.u_won, ind: S.ind[c.ind] || c.ind
     };
     return '<ul class="am-chk">' + keys.map(function (k, i) {
