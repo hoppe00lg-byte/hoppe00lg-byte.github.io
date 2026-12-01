@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-01T07:40:00+09:00",
-  "asOf": "2026-11-30",
-  "asOfNote": "11월 월간 결산(12월 1일 발행) 기준입니다. 일간·주간 표는 11월 27일(금) 마감값을 그대로 두었고, 월간 표(periods.monthly)는 10월 확정치와 11월 월평균·월말 확정치로 전면 교체했습니다. 유가는 EIA 일별 현물 월평균(WTI 90.43·브렌트 95.04달러, 11/24까지 17거래일)이라 11/25~27분은 다음 갱신에서 반영됩니다. LME·금은 Westmetall 11월 확정 월평균, 두바이는 Platts 월평균(11/27까지), 나프타는 CommodityScope 11월 평균입니다. 중국 석유화학은 100ppi 11월 월간표(10/31→11/30)를 썼습니다. 곡물은 FAO 10월 지수(11/6 발표)와 10월 통관 수입단가가 최신이고 11월 지수는 12월 4일 발표됩니다. 재생원자재는 한국환경공단 2026년 11월분(11/10 조사, 11/25 게시)이 최신이며 다음 공표는 12월 28일입니다.",
+  "updatedAt": "2026-12-01T11:15:00+09:00",
+  "asOf": "2026-12-01",
+  "asOfNote": "12월 1일(화) 오전 11시 기준입니다. 환율은 한국수출입은행 12/1 고시 매매기준율(원·달러 1,333.70원·원·엔 835.39원·원·위안 199.92원)로 바꿨고, 유가는 11/30 뉴욕 정산가(WTI 1월물 82.40달러, 브렌트는 최근월 2월물 90.44달러 — 1월물은 95.66달러로 만기)입니다. LME·SHFE·DCE·ZCE·BDI·CBOT는 11/30 마감값, 중국 현물(SunSirs)은 11/30 기준, 조달청은 12/1 공고입니다. 나프타(CommodityScope)·SCFI·CCFI·KCIA 분기(3분기)·FAO(10월)·통관 수입단가(10월)·KAMIS는 새 공표가 없어 이전 기준일을 유지했습니다. 재생원자재는 2026년 11월분(11/10 조사·11/25 게시)이 최신이고 다음 공표는 12월 28일입니다.",
   "periods": {
     "default": "daily",
     "tabs": [
@@ -28,41 +28,41 @@
     ],
     "daily": {
       "label": "일간",
-      "asOf": "2026-11-28",
-      "range": "2026-11-28",
-      "badge": "주말 기준 (금요일 종가)",
-      "summary": "11월 28일(토) 기준입니다. 국내외 시장이 주말 휴장이라 환율은 11/27 고시(원·달러 1,342.70원·원·엔 842.95원·원·위안 201.43원)를 유지했고, 유가는 11/27 정산가로 마감했습니다 — WTI 1월물 83.08달러(−0.7%)·브렌트 95.44달러(−1.2%)·두바이유 89.00달러(+2.3%)입니다. 브렌트는 호르무즈 해협 유조선 피격 우려로 장중 11월 9일 이후 최고치까지 올랐다가 주말을 앞두고 차익 실현이 나왔고, 주간으로는 3% 올랐습니다. 귀금속은 금 3,653.50달러(+1.0%)·은 43.75달러(+1.7%)로 강세를 이었습니다. LME는 구리 3개월 12,330달러(+3.1%)·주석 현물 40,275달러(+4.8%)로 비철이 일제히 반등했고, 상하이 구리도 93,660위안(+4.9%)으로 동조했습니다. 중국 현물은 PP +1.8%·LDPE +1.0%로 플라스틱이 올랐고 PC·PMMA는 보합입니다. 해운은 SCFI가 3,569.54(+1.9%)로 3주 하락을 끊었고 CCFI는 1,906.81(−0.9%), BDI는 3,137(−0.5%)입니다.",
+      "asOf": "2026-12-01",
+      "range": "2026-12-01",
+      "badge": "12월 1일 11시 기준",
+      "summary": "12월 첫 거래일 오전 기준입니다. 원화가 달러 대비 0.7% 강세로 출발해 수출입은행 12/1 고시가 원·달러 1,333.70원(11/30 1,341.10원)·원·엔 835.39원·원·위안 199.92원입니다. 유가는 11/30 뉴욕에서 혼조로 마감했습니다 — WTI 1월물 82.40달러(−0.8%)로 11월 한 달 21% 빠져 2020년 3월 이후 최대 월간 하락을 기록했고, 브렌트는 1월물이 95.66달러로 만기하고 최근월 2월물이 90.44달러(−0.4%)로 넘어왔습니다. 두바이유는 88.10달러(−1.0%)입니다. OPEC+가 2027년 생산 기준선 결정을 내년 6월로 미루면서 중동 수출 회복·공급과잉 우려가 다시 가격을 눌렀습니다. 귀금속은 금 3,601달러(−1.4%)·은 42.86달러(−2.0%)로 3,650달러대에서 밀렸고, LME는 구리 3개월 12,173달러(−1.3%)·알루미늄 2,806달러(−1.0%)로 지난주 급등분을 되돌렸습니다(아연 +1.0%). 조달청 방출가는 구리 1,799만원(−2.3%)·알루미늄 460만원(−0.7%)으로 내렸습니다. 중국 현물은 LDPE +2.5%·ABS +1.0%로 플라스틱이 오른 반면 프로필렌 −4.1%·톨루엔 −2.5%로 기초유분이 약했고, 중국 선물은 PP +2.5%·메탄올 +3.9%로 반등했습니다. 해운은 BDI가 3,079(−1.9%)로 내렸지만 11월 한 달로는 13.4% 올랐습니다.",
       "historyStart": "2026-11-22"
     },
     "weekly": {
       "label": "주간",
-      "asOf": "2026-11-27",
-      "range": "2026-11-23 ~ 2026-11-27",
-      "badge": "직전 주 금요일 대비",
-      "summary": "11월 넷째 주(11/23~11/27) 마감입니다. 직전 주 금요일(11/20) 종가와 비교하면 브렌트가 92.57→95.44달러로 3.1% 올라 11월 첫 주간 상승을 기록했고, WTI는 83.41→83.08달러로 0.4% 내렸습니다(브렌트−WTI 차 12.36달러). 두바이유는 87.41→89.00달러(+1.8%), 나프타 CFR Japan은 805.88→827.25달러(+2.6%), 원화는 달러 대비 0.9% 약세(1,330.80→1,342.70원)입니다. 귀금속은 금 +3.2%·은 +5.7%로 3주 만에 반등했고(주중 금 3,426달러·은 38.09달러까지 밀렸다가 회복), LME는 알루미늄 현물이 −6.3%로 가장 약했지만 3개월물은 +0.1%로, 하락이 가격이 아니라 현물-3개월 역전(353→147.50달러) 청산이었음을 보여줬습니다. 구리 현물 +0.7%·니켈 +2.8%·아연 +0.2%입니다. 중국 석유화학 현물은 PP −5.1%·PC −2.6%·벤젠 −1.7%로 약세를 이어갔고, PP 주력 선물은 12.4% 빠져 현물 낙폭의 두 배를 넘었습니다. BDI는 2,898→3,137포인트로 8.3%(케이프 +11.6%·파나막스 +8.2%) 올랐고, SCFI는 11/27 3,569.54로 직전 주(3,503.78)보다 1.9% 올랐습니다.",
+      "asOf": "2026-12-01",
+      "range": "2026-11-30 ~ 2026-12-04",
+      "badge": "직전 금요일(11/27) 대비",
+      "summary": "12월 첫 주(11/30~12/4)가 월요일 하루 거래로 시작됐습니다. 직전 금요일(11/27)과 비교하면 WTI 1월물이 83.08→82.40달러(−0.8%)로 밀렸고, 브렌트는 최근월 2월물 기준 90.84→90.44달러(−0.4%)입니다(1월물은 만기일 95.66달러에 마지막 정산). 두바이유 89.00→88.10달러(−1.0%), 원화는 달러 대비 0.7% 강세(1,342.70→1,333.70원)입니다. 금속은 LME 구리 현물 12,311.50→12,177.00달러(−1.1%)·알루미늄 2,983.00→2,929.00달러(−1.8%)로 지난주 급등분을 되돌렸고 아연만 +1.0% 올랐습니다. 귀금속은 금 3,653.00→3,601.06달러(−1.4%)·은 43.62→42.855달러(−1.8%)로 내렸습니다. 중국 석유화학은 PP −0.9%·벤젠·PC 보합으로 진정됐지만 프로필렌은 −4.1%로 약세를 이었습니다. 해운은 BDI가 3,137→3,079(−1.9%)로 하루 밀렸지만 11월 한 달로는 13.4% 올랐습니다.",
       "highlights": [
         {
-          "title": "브렌트 95.44달러 — 11월 첫 주간 상승, 호르무즈 다시 부각",
-          "text": "브렌트 1월물이 11/27 95.44달러로 마감해 한 주 동안 3.1% 올랐습니다(3주 연속 하락 마감). 쿠플러 집계로 호르무즈 통과 물량이 전쟁 전의 31% 수준이고, 사우디 자잔 정유공장이 11/26 피격으로 일부 가동을 멈췄습니다. 11/29 OPEC+는 2027년 1분기 목표를 그대로 두고 생산능력 기준선 결정을 2027년 6월로 미뤘습니다. WTI는 83.08달러로 주간 0.4% 내렸습니다."
+          "title": "브렌트 90.44달러는 2월물 — 1월물 95.66달러는 만기",
+          "text": "브렌트 1월물이 11/30 만기로 95.66달러(전일 대비 +0.22달러)에 마지막 정산하고, 최근월이 2월물로 바뀌었습니다. 2월물은 90.84→90.44달러(−0.4%)로, 화면에서 5달러 넘게 내려온 것처럼 보이는 것은 월물 교체에 따른 것입니다. 1월물과 2월물 차이(약 5.2달러)는 만기 직전의 백워데이션이 지난주 4.6달러에서 조금 더 벌어진 것입니다. 브렌트는 11월 한 달 19% 가까이 하락했습니다."
         },
         {
-          "title": "알루미늄 −6.3%는 가격이 아니라 역전 청산",
-          "text": "LME 알루미늄 현물이 3,184.50→2,983.00달러로 6.3% 내렸지만 3개월물은 2,835.50달러로 0.1% 올랐습니다. 현물이 3개월물보다 비싼 역전이 353달러에서 147.50달러로 줄어든 것이 하락의 전부입니다. LME가 11/25 대출 규칙 기준을 가용재고의 50%에서 30%로 낮춘 영향입니다. 창고 재고는 215,625톤으로 19년 최저이고 42.5%(9만2,000톤)가 한국 창고에 있습니다."
+          "title": "WTI 82.40달러, 11월 −21% — 2020년 3월 이후 최대 월간 하락",
+          "text": "WTI 1월물이 11/30 82.40달러로 정산해 한 달 동안 21% 가까이 빠졌습니다. 중동 수출이 회복되고 IEA가 4분기부터 공급과잉을 전망한 데다, 주말 OPEC+가 이라크의 생산능력 이견으로 2027년 목표 결정을 내년 6월 6일로 미루면서 방향을 잃었습니다. 12/1 아시아장에서는 트럼프 대통령이 \"이란 군사행동은 지금 필요 없다\"고 말한 것이 약세를 더했습니다."
         },
         {
-          "title": "중국 PP 현물 −5.1%, 주력 선물은 −12.4%",
-          "text": "중국 PP 현물이 10,083.33→9,566.67위안으로 5.1% 내렸고, 같은 기간 주력 선물은 10,083→8,828위안으로 12.4% 빠졌습니다. 11/26 9,400위안까지 밀렸다가 금요일 1.77% 반등했습니다. PC는 14,116.67→13,750위안(−2.6%)으로 목·금 보합이었고, 벤젠은 −1.7%입니다."
+          "title": "금 3,601달러·은 42.86달러 — 3,650달러대에서 밀림",
+          "text": "12/1 오전 현물 금은 3,601.06달러로 11/28 3,653.50달러에서 1.4% 내렸고, 은이 42.855달러로 2.0% 밀렸습니다. COMEX 금 1월물도 11/30 3,618.50달러로 마감해 11/27 3,639.60달러에서 내렸습니다. 안전자산 수요가 유가·주식 조정과 함께 힘을 잃은 하루였습니다."
         },
         {
-          "title": "양산 구리 프리미엄 500→320달러, 재고는 두 시장 동시 증가",
-          "text": "SMM 양산 워런트 프리미엄이 사상 최고 500달러에서 320달러로 내려왔습니다. LME 구리 재고는 337,925톤으로 한 주에 6,950톤, 상하이 재고는 35,477톤으로 4,631톤 늘었습니다. 현물은 12,230.50→12,311.50달러(+0.7%)로 상승폭이 제한됐습니다."
+          "title": "구리 −1.1%·재고 7,850톤 증가, 양산 프리미엄은 340달러로 반등",
+          "text": "LME 구리 3개월이 11/30 12,173.00달러로 1.3% 내렸고 현물은 12,177.00달러입니다. LME 재고가 338,325→346,175톤으로 한 주 새 7,850톤 늘었습니다. 다만 SMM 양산 워런트 프리미엄은 320→340달러로 올라 12월 중순 이전 도착 화물에 수요가 몰렸습니다. 상하이 구리(SHFE)도 92,620위안으로 1.1% 내렸습니다."
         }
       ],
       "groups": [
         {
           "label": "ENERGY & FX — 유가·환율",
-          "prevHeader": "직전 주 금요일(11/20)",
-          "nowHeader": "이번 주(11/27)",
+          "prevHeader": "직전 금요일(11/27)",
+          "nowHeader": "이번 주 최신",
           "rows": [
             {
               "code": "WTI",
@@ -71,30 +71,30 @@
               "grade": "2027년 1월물",
               "unit": "USD/bbl",
               "decimals": 2,
-              "prev": 83.41,
-              "price": 83.08,
-              "changePct": -0.4,
-              "change": -0.33,
-              "note": "1월물 11/20 정산 83.41달러 → 11/27 정산 83.08달러.",
-              "date": "2026-11-27",
-              "sourceName": "시나파이낸스 NYMEX 실시간 시세",
-              "sourceUrl": "https://finance.sina.com.cn/futures/quotes/CL.shtml"
+              "prev": 83.08,
+              "price": 82.4,
+              "changePct": -0.82,
+              "change": -0.68,
+              "note": "1월물 11/27 정산 83.08달러 → 11/30 정산 82.40달러.",
+              "date": "2026-11-30",
+              "sourceName": "로이터·CNBC 인용 NYMEX 정산가",
+              "sourceUrl": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html"
             },
             {
               "code": "BRENT",
               "name": "브렌트",
               "nameEn": "북해 브렌트유",
-              "grade": "2027년 1월물",
+              "grade": "2027년 2월물 (최근월)",
               "unit": "USD/bbl",
               "decimals": 2,
-              "prev": 92.57,
-              "price": 95.44,
-              "changePct": 3.1,
-              "change": 2.87,
-              "note": "1월물 11/20 92.57달러 → 11/27 95.44달러.",
-              "date": "2026-11-27",
-              "sourceName": "시나파이낸스 ICE 실시간 시세",
-              "sourceUrl": "https://finance.sina.com.cn/futures/quotes/OIL.shtml"
+              "prev": 90.84,
+              "price": 90.44,
+              "changePct": -0.44,
+              "change": -0.4,
+              "note": "2월물(최근월) 11/27 90.84달러 → 11/30 90.44달러. 1월물은 11/30 95.66달러에 만기했습니다.",
+              "date": "2026-11-30",
+              "sourceName": "로이터·마켓워치 인용 ICE 브렌트 정산가",
+              "sourceUrl": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html"
             },
             {
               "code": "DUBAI",
@@ -103,12 +103,12 @@
               "grade": "현물(싱가포르 추정가)",
               "unit": "USD/bbl",
               "decimals": 2,
-              "prev": 87.41,
-              "price": 89.0,
-              "changePct": 1.82,
-              "change": 1.59,
-              "note": "오피넷 11/20 87.41달러 → 11/27 89.00달러.",
-              "date": "2026-11-27",
+              "prev": 89.0,
+              "price": 88.1,
+              "changePct": -1.01,
+              "change": -0.9,
+              "note": "오피넷 11/27 89.00달러 → 11/30 88.10달러.",
+              "date": "2026-11-30",
               "sourceName": "오피넷(한국석유공사) 국제원유 가격",
               "sourceUrl": "https://www.opinet.co.kr/gloptotSelect.do"
             },
@@ -119,11 +119,11 @@
               "grade": "CFR Japan 공개 평가가",
               "unit": "USD/t",
               "decimals": 2,
-              "prev": 805.88,
+              "prev": 827.25,
               "price": 827.25,
-              "changePct": 2.65,
-              "change": 21.37,
-              "note": "11/20 805.88달러 → 11/27 CFR Japan 평가가 827.25달러(+6.00달러). 11/26 MOPJ는 821.25달러.",
+              "changePct": 0.0,
+              "change": 0.0,
+              "note": "11/30 평가가 공표되지 않아 11/27 827.25달러를 유지했습니다.",
               "date": "2026-11-27",
               "sourceName": "CommodityScope 나프타 CFR Japan 평가가",
               "sourceUrl": "https://commodityscope.com/prices/japan-cfr-naphtha"
@@ -135,21 +135,21 @@
               "grade": "매매기준율",
               "unit": "원",
               "decimals": 2,
-              "prev": 1330.8,
-              "price": 1342.7,
-              "changePct": 0.89,
-              "change": 11.9,
-              "note": "11/20 고시 1,330.80원 → 11/27 고시 1,342.70원.",
-              "date": "2026-11-27",
+              "prev": 1342.7,
+              "price": 1333.7,
+              "changePct": -0.67,
+              "change": -9.0,
+              "note": "11/27 고시 1,342.70원 → 12/1 고시 1,333.70원.",
+              "date": "2026-12-01",
               "sourceName": "한국수출입은행 고시 매매기준율",
-              "sourceUrl": "https://www.koreaexim.go.kr/ir/HPHKIR020M01?apino=2&viewtype=C"
+              "sourceUrl": "https://www.koreaexim.go.kr/wg/HPHKWG057M01"
             }
           ]
         },
         {
           "label": "METALS — 금속·귀금속",
-          "prevHeader": "직전 주 금요일(11/20)",
-          "nowHeader": "이번 주(11/27)",
+          "prevHeader": "직전 금요일(11/27)",
+          "nowHeader": "이번 주 최신",
           "rows": [
             {
               "code": "AU",
@@ -158,14 +158,14 @@
               "grade": "현물 XAU/USD",
               "unit": "USD/oz",
               "decimals": 2,
-              "prev": 3538.19,
-              "price": 3653.0,
-              "changePct": 3.24,
-              "change": 114.81,
-              "note": "11/20 3,538.19달러 → 11/27 뉴욕 현물 마감 3,653.00달러. 주중 3,426달러(15개월 최저) 뒤 3주 만에 주간 상승.",
-              "date": "2026-11-27",
-              "sourceName": "GoldPrice.com 실시간 현물",
-              "sourceUrl": "https://www.goldprice.com/"
+              "prev": 3653.0,
+              "price": 3601.06,
+              "changePct": -1.42,
+              "change": -51.94,
+              "note": "11/27 현물 마감 3,653.00달러 → 12/1 현물 3,601.06달러. COMEX 1월물 11/30 3,618.50달러.",
+              "date": "2026-12-01",
+              "sourceName": "Swissquote 실시간 현물",
+              "sourceUrl": "https://forex-data-feed.swissquote.com/public-quotes/bboquotes/instrument/XAU/USD"
             },
             {
               "code": "AG",
@@ -174,14 +174,14 @@
               "grade": "현물 XAG/USD",
               "unit": "USD/oz",
               "decimals": 2,
-              "prev": 41.26,
-              "price": 43.62,
-              "changePct": 5.72,
-              "change": 2.36,
-              "note": "11/20 41.26달러 → 11/27 뉴욕 현물 마감 43.62달러(+2.36달러). 11/25 38.09달러 저점 뒤 3일 연속 상승.",
-              "date": "2026-11-27",
-              "sourceName": "GoldPrice.com 실시간 현물",
-              "sourceUrl": "https://www.goldprice.com/"
+              "prev": 43.62,
+              "price": 42.855,
+              "changePct": -1.75,
+              "change": -0.77,
+              "note": "11/27 43.62달러 → 12/1 42.855달러. COMEX 은 11/30 42.895달러.",
+              "date": "2026-12-01",
+              "sourceName": "Swissquote 실시간 현물",
+              "sourceUrl": "https://forex-data-feed.swissquote.com/public-quotes/bboquotes/instrument/XAU/USD"
             },
             {
               "code": "CU",
@@ -190,12 +190,12 @@
               "grade": "LME 현물 결제가",
               "unit": "USD/t",
               "decimals": 2,
-              "prev": 12230.5,
-              "price": 12311.5,
-              "changePct": 0.66,
-              "change": 81.0,
-              "note": "LME 현물 11/20 12,230.50달러 → 11/27 12,311.50달러.",
-              "date": "2026-11-27",
+              "prev": 12311.5,
+              "price": 12177.0,
+              "changePct": -1.09,
+              "change": -134.5,
+              "note": "LME 현물 11/27 12,311.50달러 → 11/30 12,177.00달러.",
+              "date": "2026-11-30",
               "sourceName": "한국물가정보(KPI) LME 현물 시세",
               "sourceUrl": "https://www.kpi.or.kr/www/lme.asp?CFG_CD=con_09"
             },
@@ -206,12 +206,12 @@
               "grade": "LME 현물 결제가",
               "unit": "USD/t",
               "decimals": 2,
-              "prev": 3184.5,
-              "price": 2983.0,
-              "changePct": -6.33,
-              "change": -201.5,
-              "note": "LME 현물 11/20 3,184.50달러 → 11/27 2,983.00달러.",
-              "date": "2026-11-27",
+              "prev": 2983.0,
+              "price": 2929.0,
+              "changePct": -1.81,
+              "change": -54.0,
+              "note": "LME 현물 11/27 2,983.00달러 → 11/30 2,929.00달러.",
+              "date": "2026-11-30",
               "sourceName": "한국물가정보(KPI) LME 현물 시세",
               "sourceUrl": "https://www.kpi.or.kr/www/lme.asp?CFG_CD=con_09"
             },
@@ -222,12 +222,12 @@
               "grade": "LME 현물 결제가",
               "unit": "USD/t",
               "decimals": 2,
-              "prev": 3670.0,
-              "price": 3677.0,
-              "changePct": 0.19,
-              "change": 7.0,
-              "note": "LME 현물 11/20 3,670.00달러 → 11/27 3,677.00달러.",
-              "date": "2026-11-27",
+              "prev": 3677.0,
+              "price": 3715.0,
+              "changePct": 1.03,
+              "change": 38.0,
+              "note": "LME 현물 11/27 3,677.00달러 → 11/30 3,715.00달러.",
+              "date": "2026-11-30",
               "sourceName": "한국물가정보(KPI) LME 현물 시세",
               "sourceUrl": "https://www.kpi.or.kr/www/lme.asp?CFG_CD=con_09"
             },
@@ -238,12 +238,12 @@
               "grade": "LME 현물 결제가",
               "unit": "USD/t",
               "decimals": 2,
-              "prev": 15310.0,
-              "price": 15745.0,
-              "changePct": 2.84,
-              "change": 435.0,
-              "note": "LME 현물 11/20 15,310.00달러 → 11/27 15,745.00달러.",
-              "date": "2026-11-27",
+              "prev": 15745.0,
+              "price": 15720.0,
+              "changePct": -0.16,
+              "change": -25.0,
+              "note": "LME 현물 11/27 15,745.00달러 → 11/30 15,720.00달러.",
+              "date": "2026-11-30",
               "sourceName": "한국물가정보(KPI) LME 현물 시세",
               "sourceUrl": "https://www.kpi.or.kr/www/lme.asp?CFG_CD=con_09"
             }
@@ -251,8 +251,8 @@
         },
         {
           "label": "PETROCHEM — 석유화학·플라스틱 (중국 현물)",
-          "prevHeader": "직전 주 금요일(11/20)",
-          "nowHeader": "이번 주(11/27)",
+          "prevHeader": "직전 금요일(11/27)",
+          "nowHeader": "이번 주 최신",
           "rows": [
             {
               "code": "BZ",
@@ -261,12 +261,12 @@
               "grade": "중국 순수 벤젠 현물",
               "unit": "RMB/t",
               "decimals": 2,
-              "prev": 7536.67,
+              "prev": 7410.0,
               "price": 7410.0,
-              "change": -126.67,
-              "changePct": -1.68,
-              "note": "중국 현물 11/20 7,536.67위안 → 11/27 7,410.00위안.",
-              "date": "2026-11-27",
+              "change": 0.0,
+              "changePct": 0.0,
+              "note": "중국 현물 11/27 7,410.00위안 → 11/30 7,410.00위안(보합).",
+              "date": "2026-11-30",
               "sourceName": "SunSirs·同花顺 중국 현물가",
               "sourceUrl": "https://www.sunsirs.com/"
             },
@@ -277,12 +277,12 @@
               "grade": "중국 PP 현물",
               "unit": "RMB/t",
               "decimals": 2,
-              "prev": 10083.33,
-              "price": 9566.67,
-              "change": -516.66,
-              "changePct": -5.12,
-              "note": "중국 현물 11/20 10,083.33위안 → 11/27 9,566.67위안.",
-              "date": "2026-11-27",
+              "prev": 9566.67,
+              "price": 9483.33,
+              "change": -83.34,
+              "changePct": -0.87,
+              "note": "중국 현물 11/27 9,566.67위안 → 11/30 9,483.33위안.",
+              "date": "2026-11-30",
               "sourceName": "SunSirs·同花顺 중국 현물가",
               "sourceUrl": "https://www.sunsirs.com/"
             },
@@ -293,12 +293,12 @@
               "grade": "중국 PC 현물",
               "unit": "RMB/t",
               "decimals": 2,
-              "prev": 14116.67,
+              "prev": 13750.0,
               "price": 13750.0,
-              "change": -366.67,
-              "changePct": -2.6,
-              "note": "중국 현물 11/20 14,116.67위안 → 11/27 13,750.00위안(보합).",
-              "date": "2026-11-27",
+              "change": 0.0,
+              "changePct": 0.0,
+              "note": "중국 현물 11/27 13,750.00위안 → 11/30 13,750.00위안(보합).",
+              "date": "2026-11-30",
               "sourceName": "SunSirs·隆众资讯 중국 현물가",
               "sourceUrl": "https://www.sunsirs.com/"
             }
@@ -306,8 +306,8 @@
         },
         {
           "label": "SHIPPING & GRAINS — 해운·곡물",
-          "prevHeader": "직전 주 금요일(11/20)",
-          "nowHeader": "이번 주(11/27)",
+          "prevHeader": "직전 금요일(11/27)",
+          "nowHeader": "이번 주 최신",
           "rows": [
             {
               "code": "BDI",
@@ -316,14 +316,14 @@
               "grade": "발틱 건화물",
               "unit": "포인트",
               "decimals": 0,
-              "prev": 2898,
-              "price": 3137,
-              "changePct": 8.25,
-              "change": 239,
-              "note": "11/20 2,898포인트 → 11/27 3,137포인트.",
-              "date": "2026-11-27",
-              "sourceName": "발틱해운거래소 (Reuters·TradingEconomics 정리)",
-              "sourceUrl": "https://ko.tradingeconomics.com/commodity/baltic"
+              "prev": 3137,
+              "price": 3079,
+              "changePct": -1.85,
+              "change": -58,
+              "note": "발틱 지수 11/27 3,137 → 11/30 3,079포인트.",
+              "date": "2026-11-30",
+              "sourceName": "발틱해운거래소 (로이터·TradingEconomics 정리)",
+              "sourceUrl": "https://www.balticexchange.com/en/data-services/marketinformation0.html"
             },
             {
               "code": "BCI",
@@ -332,14 +332,14 @@
               "grade": "케이프사이즈",
               "unit": "포인트",
               "decimals": 0,
-              "prev": 4502,
-              "price": 5023,
-              "changePct": 11.57,
-              "change": 521,
-              "note": "11/20 4,502포인트 → 11/27 5,023포인트.",
-              "date": "2026-11-27",
-              "sourceName": "Hellenic Shipping News 주간 발틱 지수 리포트(47주차)",
-              "sourceUrl": "https://www.hellenicshippingnews.com/wp-content/uploads/2026/11/ADVANCED-MARKET-REPORT-WEEK-47.pdf"
+              "prev": 5023,
+              "price": 4846,
+              "changePct": -3.52,
+              "change": -177,
+              "note": "발틱 케이프사이즈 11/27 5,023 → 11/30 4,846포인트.",
+              "date": "2026-11-30",
+              "sourceName": "발틱해운거래소 (로이터·TradingEconomics 정리)",
+              "sourceUrl": "https://www.balticexchange.com/en/data-services/marketinformation0.html"
             },
             {
               "code": "BPI",
@@ -348,14 +348,14 @@
               "grade": "파나막스",
               "unit": "포인트",
               "decimals": 0,
-              "prev": 2140,
-              "price": 2315,
-              "changePct": 8.18,
-              "change": 175,
-              "note": "11/20 2,140포인트 → 11/27 2,315포인트.",
-              "date": "2026-11-27",
-              "sourceName": "Hellenic Shipping News 주간 발틱 지수 리포트(47주차)",
-              "sourceUrl": "https://www.hellenicshippingnews.com/wp-content/uploads/2026/11/ADVANCED-MARKET-REPORT-WEEK-47.pdf"
+              "prev": 2315,
+              "price": 2345,
+              "changePct": 1.3,
+              "change": 30,
+              "note": "발틱 파나막스 11/27 2,315 → 11/30 2,345포인트.",
+              "date": "2026-11-30",
+              "sourceName": "발틱해운거래소 (로이터·TradingEconomics 정리)",
+              "sourceUrl": "https://www.balticexchange.com/en/data-services/marketinformation0.html"
             },
             {
               "code": "BSI",
@@ -364,14 +364,14 @@
               "grade": "수프라막스",
               "unit": "포인트",
               "decimals": 0,
-              "prev": 1810,
-              "price": 1818,
-              "changePct": 0.44,
-              "change": 8,
-              "note": "11/20 1,810포인트 → 11/27 1,818포인트.",
-              "date": "2026-11-27",
-              "sourceName": "Hellenic Shipping News 주간 발틱 지수 리포트(47주차)",
-              "sourceUrl": "https://www.hellenicshippingnews.com/wp-content/uploads/2026/11/ADVANCED-MARKET-REPORT-WEEK-47.pdf"
+              "prev": 1818,
+              "price": 1814,
+              "changePct": -0.22,
+              "change": -4,
+              "note": "발틱 수프라막스 11/27 1,818 → 11/30 1,814포인트.",
+              "date": "2026-11-30",
+              "sourceName": "발틱해운거래소 (로이터·TradingEconomics 정리)",
+              "sourceUrl": "https://www.balticexchange.com/en/data-services/marketinformation0.html"
             },
             {
               "code": "ZS",
@@ -380,52 +380,32 @@
               "grade": "CBOT 1월물",
               "unit": "¢/bu",
               "decimals": 2,
-              "prev": 1220.75,
-              "price": 1266.25,
-              "changePct": 3.73,
-              "change": 45.5,
-              "note": "CBOT 대두 1월물 11/20 1,220.75센트 → 11/27 1,266.25센트.",
-              "date": "2026-11-27",
-              "sourceName": "CME CBOT 종가 (KOIMA·Reuters 정리)",
-              "sourceUrl": "https://www.koimaindex.com/koimaindex/koima/price/retrieveList.do"
+              "prev": 1266.25,
+              "price": 1261.0,
+              "changePct": -0.41,
+              "change": -5.25,
+              "note": "CBOT 대두 1월물 11/27 1,266.25센트 → 11/30 1,261.00센트.",
+              "date": "2026-11-30",
+              "sourceName": "CBOT 대두 1월물 종가 (ATFIS 정리)",
+              "sourceUrl": "https://www.atfis.or.kr/home/commodity.do"
             }
           ]
         }
       ],
       "chips": {
-        "label": "석유화학 일간 (SunSirs 중국 현물 · 11/27)",
-        "note": "SunSirs 11/27 현물 가격 등락률입니다(11/28 조회). 톨루엔·PC·PMMA는 보합입니다.",
+        "label": "석유화학 일간 (SunSirs 중국 현물 · 11/30)",
+        "note": "SunSirs 11/30 현물 가격 등락률입니다(12/1 조회). 벤젠·PC·PMMA·HDPE·PVC는 보합입니다.",
         "items": [
           {
-            "name": "PP",
-            "changePct": 1.77
-          },
-          {
-            "name": "프로필렌",
-            "changePct": 1.64
-          },
-          {
             "name": "LDPE",
-            "changePct": 0.95
-          },
-          {
-            "name": "벤젠",
-            "changePct": 0.36
+            "changePct": 2.52
           },
           {
             "name": "ABS",
-            "changePct": 0.15
+            "changePct": 1.02
           },
           {
-            "name": "HDPE",
-            "changePct": 0.12
-          },
-          {
-            "name": "PVC",
-            "changePct": 0.1
-          },
-          {
-            "name": "톨루엔",
+            "name": "벤젠",
             "changePct": 0.0
           },
           {
@@ -435,13 +415,33 @@
           {
             "name": "PMMA",
             "changePct": 0.0
+          },
+          {
+            "name": "HDPE",
+            "changePct": 0.0
+          },
+          {
+            "name": "PVC",
+            "changePct": 0.0
+          },
+          {
+            "name": "PP",
+            "changePct": -0.87
+          },
+          {
+            "name": "톨루엔",
+            "changePct": -2.51
+          },
+          {
+            "name": "프로필렌",
+            "changePct": -4.11
           }
         ],
         "sourceName": "SunSirs 중국 현물가",
         "sourceUrl": "https://www.sunsirs.com/kr/sdetail-day--.html"
       },
-      "prevHeader": "직전 주 금요일(11/20)",
-      "nowHeader": "이번 주(11/27)"
+      "prevHeader": "직전 금요일(11/27)",
+      "nowHeader": "이번 주 최신"
     },
     "monthly": {
       "label": "월간",
@@ -1669,23 +1669,23 @@
   },
   "weeklyTrend": [
     {
-      "name": "브렌트",
-      "changePct": 3.1,
-      "unit": "주간"
-    },
-    {
-      "name": "은",
-      "changePct": 5.72,
+      "name": "프로필렌",
+      "changePct": -4.11,
       "unit": "주간"
     },
     {
       "name": "알루미늄",
-      "changePct": -6.33,
+      "changePct": -1.81,
       "unit": "주간"
     },
     {
-      "name": "중국 PP",
-      "changePct": -5.12,
+      "name": "은",
+      "changePct": -1.75,
+      "unit": "주간"
+    },
+    {
+      "name": "금",
+      "changePct": -1.42,
       "unit": "주간"
     }
   ],
@@ -1694,124 +1694,124 @@
       "id": "wti",
       "code": "WTI",
       "name": "서부 텍사스 중질유",
-      "price": 83.08,
+      "price": 82.4,
       "unit": "USD/bbl",
       "decimals": 2,
-      "change": -0.6,
-      "changePct": -0.72,
-      "changeBasis": "전일(11/25) 정산가 대비 — 11/26 추수감사절 휴장",
+      "change": -0.68,
+      "changePct": -0.82,
+      "changeBasis": "전일(11/27) 정산가 대비",
       "contract": "2027년 1월물",
-      "date": "2026-11-27",
-      "sourceName": "로이터·신화통신 NYMEX 정산가 (야후 파이낸스 CL=F와 일치)",
-      "sourceUrl": "https://finance.yahoo.com/quote/CL=F",
-      "note": "WTI 1월물 11/27 정산 83.08달러가 최신 정산가입니다(추수감사절 휴장으로 11/25 83.68달러와 비교해 0.60달러·0.72% 하락). 11/30 아시아 전자장에서는 83달러대 중반(83.29달러, 전일 정산 대비 +0.25%)에 거래됐습니다. WTI 1월물 만기는 12월 중순이라 아직 롤오버 전입니다."
+      "date": "2026-11-30",
+      "sourceName": "로이터·CNBC 인용 NYMEX 11/30 정산가",
+      "sourceUrl": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html",
+      "note": "WTI 1월물이 11/30 82.40달러로 정산했습니다(11/27 83.08달러, 0.68달러·0.82% 하락). 11월 한 달로는 21% 가까이 빠져 2020년 3월 이후 가장 큰 월간 하락입니다. 주말 OPEC+가 2027년 생산능력 기준선 결정을 내년 6월로 미루자 중동 수출 회복·공급과잉 우려가 다시 부각됐고, 12/1 아시아장에서는 트럼프 대통령의 \"이란 군사행동은 지금 필요 없다\" 발언으로 약세를 이어갔습니다. 1월물 만기는 12월 21일입니다."
     },
     {
       "id": "brent",
       "code": "BRENT",
       "name": "북해 브렌트유",
-      "price": 95.44,
+      "price": 90.44,
       "unit": "USD/bbl",
       "decimals": 2,
-      "change": -1.13,
-      "changePct": -1.17,
-      "changeBasis": "전일(11/25) 정산가 대비 — 11/26 휴장",
-      "contract": "2027년 1월물 (11/30 만기)",
-      "date": "2026-11-27",
-      "sourceName": "로이터·신화통신 ICE 브렌트 정산가",
-      "sourceUrl": "https://www.cnbc.com/2026/11/27/brent-oil-wti-hormuz-middle-east.html",
-      "note": "브렌트 1월물 11/27 정산 95.44달러(−1.13달러, −1.2%)가 최신 정산가입니다. 1월물은 11월 30일이 마지막 거래일로, 11/30 아시아장에서 94.90달러에 거래됐습니다. 신규 근월물인 2월물은 11/27 90.84달러로 마감했고 11/30 아시아장 91.03달러입니다. 1월물과 2월물 차이(약 4.6달러)는 백워데이션이며, 12월 1일부터 대부분의 화면이 2월물로 바뀌기 때문에 브렌트가 약 4.6달러 낮게 보이는 것은 가격 하락이 아니라 롤오버입니다."
+      "change": -0.4,
+      "changePct": -0.44,
+      "changeBasis": "전일(11/27) 2월물 종가 대비",
+      "contract": "2027년 2월물 (최근월)",
+      "date": "2026-11-30",
+      "sourceName": "로이터·마켓워치 인용 ICE 브렌트 11/30 정산가",
+      "sourceUrl": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html",
+      "note": "브렌트는 11/30 1월물이 만기로 95.66달러에 마지막 정산했고, 표 기준을 최근월인 2월물로 바꿨습니다. 2월물은 11/27 90.84달러에서 11/30 90.44달러로 0.40달러(0.44%) 내렸습니다. 화면에서 브렌트가 95달러대에서 90달러대로 내려온 것처럼 보이는 것은 가격 하락이 아니라 1월물 만기·월물 교체 때문입니다. 브렌트는 11월 한 달 19% 가까이 하락했습니다."
     },
     {
       "id": "dubai",
       "code": "DUBAI",
       "name": "두바이유",
-      "price": 89.0,
+      "price": 88.1,
       "unit": "USD/bbl",
       "decimals": 2,
-      "change": 2.0,
-      "changePct": 2.3,
-      "changeBasis": "전일(11/26) 대비",
+      "change": -0.9,
+      "changePct": -1.01,
+      "changeBasis": "전일(11/27) 대비",
       "contract": "현물 (싱가포르 거래 추정가)",
-      "date": "2026-11-27",
+      "date": "2026-11-30",
       "sourceName": "오피넷(한국석유공사) 국제원유 가격",
       "sourceUrl": "https://www.opinet.co.kr/gloptotSelect.do",
-      "note": "오피넷 고시 11/27 89.00달러가 최신입니다(11/26 87.00달러, +2.00달러·+2.3%). 오피넷은 화~토에 조사해 익일 게시하므로 11/28~29 현지 가격은 12/1(화)에 올라옵니다. 같은 표의 11/27 브렌트 선물 95.44달러, WTI 선물 83.08달러입니다."
+      "note": "오피넷 고시 11/30 88.10달러가 최신입니다(11/27 89.00달러, 0.90달러·1.0% 하락). 오피넷은 화~토에 조사해 익일 게시하므로 주말(11/28~29)분은 없고, 11/30분은 12/2(수)에 올라옵니다. 같은 표의 11/30 브렌트 선물 95.66달러(1월물 만기), WTI 선물 82.40달러입니다."
     },
     {
       "id": "usdkrw",
       "code": "USD/KRW",
       "name": "원·달러",
-      "price": 1341.1,
+      "price": 1333.7,
       "unit": "원",
       "decimals": 2,
-      "change": -1.6,
-      "changePct": -0.12,
-      "changeBasis": "전일 고시(11/27) 대비",
-      "date": "2026-11-30",
+      "change": -7.4,
+      "changePct": -0.55,
+      "changeBasis": "전일 고시(11/30) 대비",
+      "date": "2026-12-01",
       "sourceName": "한국수출입은행 고시 매매기준율",
       "sourceUrl": "https://www.koreaexim.go.kr/wg/HPHKWG057M01",
-      "note": "한국수출입은행 11/30 고시 매매기준율 1,341.10원(11/27 1,342.70원, 1.60원 하락·0.12%). 11/30 장중 서울외환시장은 오전 9시15분 1,336.10원까지 내렸다가 되돌림이 있었고, 은행 고시(하나은행)는 1,341.30원입니다."
+      "note": "한국수출입은행 12/1 고시 매매기준율 1,333.70원입니다(11/30 1,341.10원, 7.40원 하락·0.55%). 12/1 서울외환시장은 1,330원 안팎에서 거래됐고 은행 1회차 고시는 1,326~1,328원대입니다(우리은행 1,328.00원·부산은행 1,326.65원). 고시는 전일 시장의 가중평균이라 창구 고시와 차이가 있습니다."
     },
     {
       "id": "jpykrw100",
       "code": "JPY/KRW",
       "name": "원·엔 (100엔)",
-      "price": 840.92,
+      "price": 835.39,
       "unit": "원/100엔",
       "decimals": 2,
-      "change": -2.03,
-      "changePct": -0.24,
-      "changeBasis": "전일 고시(11/27) 대비",
-      "date": "2026-11-30",
+      "change": -5.53,
+      "changePct": -0.66,
+      "changeBasis": "전일 고시(11/30) 대비",
+      "date": "2026-12-01",
       "sourceName": "한국수출입은행 고시 매매기준율",
       "sourceUrl": "https://www.koreaexim.go.kr/wg/HPHKWG057M01",
-      "note": "100엔 기준. 11/30 고시 840.92원(11/27 842.95원, 2.03원 하락)."
+      "note": "100엔 기준. 12/1 고시 835.39원입니다(11/30 840.92원, 5.53원 하락)."
     },
     {
       "id": "cnykrw",
       "code": "CNY/KRW",
       "name": "원·위안",
-      "price": 201.24,
+      "price": 199.92,
       "unit": "원/위안",
       "decimals": 2,
-      "change": -0.19,
-      "changePct": -0.09,
-      "changeBasis": "전일 고시(11/27) 대비",
-      "date": "2026-11-30",
+      "change": -1.32,
+      "changePct": -0.66,
+      "changeBasis": "전일 고시(11/30) 대비",
+      "date": "2026-12-01",
       "sourceName": "한국수출입은행 고시 매매기준율",
       "sourceUrl": "https://www.koreaexim.go.kr/wg/HPHKWG057M01",
-      "note": "위안화(CNH) 기준. 11/30 고시 201.24원(11/27 201.43원, 0.19원 하락)."
+      "note": "위안화(CNH) 기준. 12/1 고시 199.92원입니다(11/30 201.24원, 1.32원 하락)."
     },
     {
       "id": "btc",
       "code": "BTC",
       "name": "비트코인",
-      "price": 59842,
+      "price": 59547,
       "unit": "USD",
       "decimals": 0,
-      "change": 534,
-      "changePct": 0.9,
-      "changeBasis": "24시간 대비 (코인게코, 11/30 11:13)",
-      "date": "2026-11-30",
+      "change": -373.0,
+      "changePct": -0.62,
+      "changeBasis": "24시간 대비 (코인게코, 12/1 11:15)",
+      "date": "2026-12-01",
       "sourceName": "코인게코(CoinGecko) 현물 시세",
       "sourceUrl": "https://www.coingecko.com/en/coins/bitcoin",
-      "note": "코인게코 달러 현물 59,841.53달러(24시간 +0.9%, 7일 +2.2%, 24시간 범위 58,318~60,870달러). 같은 시각 업비트 원화 81,377,000원(−0.10%), 김치프리미엄 +1.48%입니다."
+      "note": "코인게코 달러 현물 59,547달러(24시간 -0.62%). 같은 시각 원화 78,952,796원으로, 매매기준율(1,333.70원)로 환산한 달러 가격보다 0.59% 낮습니다(역프리미엄)."
     },
     {
       "id": "eth",
       "code": "ETH",
       "name": "이더리움",
-      "price": 1651,
+      "price": 1667,
       "unit": "USD",
       "decimals": 0,
-      "change": 7,
-      "changePct": 0.4,
-      "changeBasis": "24시간 대비 (코인게코, 11/30 11:14)",
-      "date": "2026-11-30",
+      "change": 14.26,
+      "changePct": 0.86,
+      "changeBasis": "24시간 대비 (코인게코, 12/1 11:15)",
+      "date": "2026-12-01",
       "sourceName": "코인게코(CoinGecko) 현물 시세",
       "sourceUrl": "https://www.coingecko.com/en/coins/ethereum",
-      "note": "코인게코 달러 현물 1,650.79달러(24시간 +0.4%, 7일 +3.8%). 같은 시각 업비트 원화 2,246,000원(−0.09%), 김치프리미엄 +1.87%입니다."
+      "note": "코인게코 달러 현물 1,667.15달러(24시간 +0.86%). 같은 시각 원화 2,210,480원으로, 김치프리미엄은 -0.58%입니다."
     }
   ],
   "commodities": [
@@ -1821,15 +1821,15 @@
       "nameEn": "Gold",
       "group": "metal",
       "grade": "현물 1트로이온스",
-      "price": 3653.5,
+      "price": 3601.06,
       "unit": "USD/oz",
-      "change": 37.04,
-      "changePct": 1.02,
-      "changeBasis": "전일(11/27) 스냅샷 대비",
-      "date": "2026-11-27",
+      "change": -52.44,
+      "changePct": -1.44,
+      "changeBasis": "직전 스냅샷(11/28 11:10) 대비",
+      "date": "2026-12-01",
       "sourceName": "Swissquote 실시간 현물(XAU/USD)",
       "sourceUrl": "https://forex-data-feed.swissquote.com/public-quotes/bboquotes/instrument/XAU/USD",
-      "note": "Swissquote 현물 3,653.50달러(11/28 11:10, 매수·매도 중간값). 전일 오전 3,616.46달러보다 1.0% 올랐습니다. COMEX 금 1월물 11/27 종가는 3,668.50달러입니다."
+      "note": "Swissquote 현물 3,601.06달러(12/1 11:15, 매수·매도 중간값)로 11/28 오전 3,653.50달러에서 1.4% 내렸습니다. COMEX 금 1월물은 11/30 3,618.50달러로 마감했고(11/27 3,639.60달러, −0.6%), 12/1 아시아장에서 3,600달러선까지 밀렸습니다."
     },
     {
       "code": "AG",
@@ -1837,15 +1837,15 @@
       "nameEn": "Silver",
       "group": "metal",
       "grade": "현물 1트로이온스",
-      "price": 43.75,
+      "price": 42.855,
       "unit": "USD/oz",
-      "change": 0.74,
-      "changePct": 1.72,
-      "changeBasis": "전일(11/27) 스냅샷 대비",
-      "date": "2026-11-27",
+      "change": -0.9,
+      "changePct": -2.05,
+      "changeBasis": "직전 스냅샷(11/28 11:10) 대비",
+      "date": "2026-12-01",
       "sourceName": "Swissquote 실시간 현물(XAG/USD)",
-      "sourceUrl": "https://forex-data-feed.swissquote.com/public-quotes/bboquotes/instrument/XAG/USD",
-      "note": "Swissquote 현물 43.75달러(11/28 11:10). 전일 오전 43.01달러 대비 1.7% 상승, 한 주 동안 6.0% 올랐습니다."
+      "sourceUrl": "https://forex-data-feed.swissquote.com/public-quotes/bboquotes/instrument/XAU/USD",
+      "note": "Swissquote 현물 42.855달러(12/1 11:15)로 11/28 43.75달러에서 2.0% 내렸습니다. COMEX 은은 11/30 42.895달러로 마감했습니다(11/27 43.167달러)."
     },
     {
       "code": "CU",
@@ -1853,15 +1853,15 @@
       "nameEn": "Copper",
       "group": "metal",
       "grade": "LME 3개월 선물",
-      "price": 12330.0,
+      "price": 12173.0,
       "unit": "USD/t",
-      "change": 370.0,
-      "changePct": 3.09,
-      "changeBasis": "전일(11/26) 공식가 대비",
-      "date": "2026-11-27",
+      "change": -157.0,
+      "changePct": -1.27,
+      "changeBasis": "전일(11/27) 공식가 대비",
+      "date": "2026-11-30",
       "sourceName": "LME 공식가 (웨스트메탈 Westmetall 표)",
       "sourceUrl": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Cu_cash",
-      "note": "LME 구리 3개월 선물 11/27 공식가 12,330.00달러(11/26 11,960.00달러, +3.1%). 현물 결제가는 12,311.50달러이고 재고는 338,325톤입니다. 11/25 11,758달러에서 이틀 만에 4.9% 올랐습니다."
+      "note": "LME 구리 3개월 11/30 공식가 12,173.00달러입니다(11/27 12,330.00달러, 157.00달러·1.3% 하락). 현물 결제가는 12,177.00달러이고 재고는 346,175톤(+7,850톤)입니다."
     },
     {
       "code": "AL",
@@ -1869,15 +1869,15 @@
       "nameEn": "Aluminum",
       "group": "metal",
       "grade": "LME 3개월 선물",
-      "price": 2835.5,
+      "price": 2806.0,
       "unit": "USD/t",
-      "change": 15.0,
-      "changePct": 0.53,
-      "changeBasis": "전일(11/26) 공식가 대비",
-      "date": "2026-11-27",
+      "change": -29.5,
+      "changePct": -1.04,
+      "changeBasis": "전일(11/27) 공식가 대비",
+      "date": "2026-11-30",
       "sourceName": "LME 공식가 (웨스트메탈 Westmetall 표)",
       "sourceUrl": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Al_cash",
-      "note": "LME 알루미늄 3개월 선물 11/27 공식가 2,835.50달러(11/26 2,820.50달러, +0.5%). 현물 결제가 2,983.00달러, 재고 215,625톤입니다."
+      "note": "LME 알루미늄 3개월 11/30 공식가 2,806.00달러입니다(11/27 2,835.50달러, 29.50달러·1.0% 하락). 현물 결제가는 2,929.00달러이고 재고는 215,025톤(−600톤)입니다."
     },
     {
       "code": "ZN",
@@ -1885,16 +1885,16 @@
       "nameEn": "Zinc",
       "group": "metal",
       "grade": "LME 현물 (공식 Cash)",
-      "price": 3677.0,
+      "price": 3715.0,
       "unit": "USD/t",
       "decimals": 1,
-      "change": 31.0,
-      "changePct": 0.85,
-      "changeBasis": "전일(11/26) 공식가 대비",
-      "date": "2026-11-27",
+      "change": 38.0,
+      "changePct": 1.03,
+      "changeBasis": "전일(11/27) 공식가 대비",
+      "date": "2026-11-30",
       "sourceName": "LME 공식가 (웨스트메탈 Westmetall 표)",
       "sourceUrl": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Zn_cash",
-      "note": "LME 아연 현물 결제가 11/27 3,677.00달러(11/26 3,646.00달러, +0.9%). 3개월 선물은 3,565.00달러입니다."
+      "note": "LME 아연 현물 결제가 11/30 3,715.00달러입니다(11/27 3,677.00달러, 38.00달러·1.0% 상승). 3개월 선물은 3,592.50달러입니다."
     },
     {
       "code": "PB",
@@ -1902,16 +1902,16 @@
       "nameEn": "Lead",
       "group": "metal",
       "grade": "LME 현물 (공식 Cash)",
-      "price": 1840.0,
+      "price": 1835.0,
       "unit": "USD/t",
       "decimals": 1,
-      "change": -4.0,
-      "changePct": -0.22,
-      "changeBasis": "전일(11/26) 공식가 대비",
-      "date": "2026-11-27",
+      "change": -5.0,
+      "changePct": -0.27,
+      "changeBasis": "전일(11/27) 공식가 대비",
+      "date": "2026-11-30",
       "sourceName": "LME 공식가 (웨스트메탈 Westmetall 표)",
       "sourceUrl": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Pb_cash",
-      "note": "LME 납 현물 결제가 11/27 1,840.00달러(11/26 1,844.00달러, −0.2%). 3개월 선물은 1,871.00달러입니다."
+      "note": "LME 납 현물 결제가 11/30 1,835.00달러입니다(11/27 1,840.00달러, 0.3% 하락). 3개월 선물은 1,860.00달러입니다."
     },
     {
       "code": "NI",
@@ -1919,16 +1919,16 @@
       "nameEn": "Nickel",
       "group": "metal",
       "grade": "LME 현물 (공식 Cash)",
-      "price": 15745.0,
+      "price": 15720.0,
       "unit": "USD/t",
       "decimals": 1,
-      "change": 80.0,
-      "changePct": 0.51,
-      "changeBasis": "전일(11/26) 공식가 대비",
-      "date": "2026-11-27",
+      "change": -25.0,
+      "changePct": -0.16,
+      "changeBasis": "전일(11/27) 공식가 대비",
+      "date": "2026-11-30",
       "sourceName": "LME 공식가 (웨스트메탈 Westmetall 표)",
       "sourceUrl": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Ni_cash",
-      "note": "LME 니켈 현물 결제가 11/27 15,745.00달러(11/26 15,665.00달러, +0.5%). 3개월 선물은 15,845.00달러입니다."
+      "note": "LME 니켈 현물 결제가 11/30 15,720.00달러입니다(11/27 15,745.00달러, 보합권). 3개월 선물은 15,850.00달러입니다."
     },
     {
       "code": "SN",
@@ -1936,16 +1936,16 @@
       "nameEn": "Tin",
       "group": "metal",
       "grade": "LME 현물 (공식 Cash)",
-      "price": 40275.0,
+      "price": 40525.0,
       "unit": "USD/t",
       "decimals": 1,
-      "change": 1850.0,
-      "changePct": 4.81,
-      "changeBasis": "전일(11/26) 공식가 대비",
-      "date": "2026-11-27",
+      "change": 250.0,
+      "changePct": 0.62,
+      "changeBasis": "전일(11/27) 공식가 대비",
+      "date": "2026-11-30",
       "sourceName": "LME 공식가 (웨스트메탈 Westmetall 표)",
       "sourceUrl": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Sn_cash",
-      "note": "LME 주석 현물 결제가 11/27 40,275.00달러(11/26 38,425.00달러, +4.8%). 3개월 선물은 40,200.00달러입니다."
+      "note": "LME 주석 현물 결제가 11/30 40,525.00달러입니다(11/27 40,275.00달러, 0.6% 상승). 3개월 선물은 40,000.00달러이고 재고는 3,625톤입니다."
     },
     {
       "code": "CU-PPS",
@@ -1953,16 +1953,16 @@
       "nameEn": "Copper · PPS",
       "group": "metal",
       "grade": "비축물자 판매가 (부가세 포함)",
-      "price": 18420000,
+      "price": 17990000,
       "unit": "원/톤",
       "decimals": 0,
-      "change": 520000,
-      "changePct": 2.91,
-      "changeBasis": "11/27 방출가 대비",
-      "date": "2026-11-30",
-      "sourceName": "조달청 비축물자 원자재 판매가격",
+      "change": -430000,
+      "changePct": -2.33,
+      "changeBasis": "직전 공고(11/30) 대비",
+      "date": "2026-12-01",
+      "sourceName": "조달청 비축물자 방출가 (판매기간 2026.12.01)",
       "sourceUrl": "https://www.pps.go.kr/bichuk/index.do",
-      "note": "판매기간이 2026.11.30인 공고 기준 구리(99.99%이상) 18,420,000원/톤(11/27 17,900,000원, +2.9%). 다만 주간 판매한도 소진으로 11/26~12/1 구리 상시방출은 중단 공지가 함께 떠 있어, 표시가격이 곧 구매 가능물량은 아닙니다."
+      "note": "판매기간이 2026.12.01인 공고 기준 구리(99.99%이상) 17,990,000원/톤입니다(11/30 18,420,000원, 43만원 하락). 업체별 한도 40톤/주로, 주간 한도 소진에 따른 상시방출 중단 공지가 함께 있습니다."
     },
     {
       "code": "AL-PPS",
@@ -1970,16 +1970,16 @@
       "nameEn": "Aluminum · PPS",
       "group": "metal",
       "grade": "비축물자 판매가 (부가세 포함)",
-      "price": 4630000,
+      "price": 4600000,
       "unit": "원/톤",
       "decimals": 0,
-      "change": -170000,
-      "changePct": -3.54,
-      "changeBasis": "11/27 방출가 대비",
-      "date": "2026-11-30",
-      "sourceName": "조달청 비축물자 원자재 판매가격",
+      "change": -30000,
+      "changePct": -0.65,
+      "changeBasis": "직전 공고(11/30) 대비",
+      "date": "2026-12-01",
+      "sourceName": "조달청 비축물자 방출가 (판매기간 2026.12.01)",
       "sourceUrl": "https://www.pps.go.kr/bichuk/index.do",
-      "note": "알루미늄(서구산) 4,630,000원/톤(11/27 4,800,000원, −3.5%), 비서구산 4,610,000원. 업체별 한도는 두 원산지 통합 주 40톤입니다."
+      "note": "알루미늄(서구산) 4,600,000원/톤(11/30 4,630,000원, 3만원 하락), 비서구산은 4,570,000원입니다. 업체별 한도는 두 원산지 통합 40톤/주입니다."
     },
     {
       "code": "PB-PPS",
@@ -1987,16 +1987,16 @@
       "nameEn": "Lead · PPS",
       "group": "metal",
       "grade": "비축물자 판매가 (부가세 포함)",
-      "price": 2950000,
+      "price": 2920000,
       "unit": "원/톤",
       "decimals": 0,
-      "change": -40000,
-      "changePct": -1.34,
-      "changeBasis": "11/27 방출가 대비",
-      "date": "2026-11-30",
-      "sourceName": "조달청 비축물자 원자재 판매가격",
+      "change": -30000,
+      "changePct": -1.02,
+      "changeBasis": "직전 공고(11/30) 대비",
+      "date": "2026-12-01",
+      "sourceName": "조달청 비축물자 방출가 (판매기간 2026.12.01)",
       "sourceUrl": "https://www.pps.go.kr/bichuk/index.do",
-      "note": "납(99.99%이상) 2,950,000원/톤(11/27 2,990,000원, −1.3%)."
+      "note": "납(99.99%이상) 2,920,000원/톤입니다(11/30 2,950,000원, 3만원 하락)."
     },
     {
       "code": "SN-PPS",
@@ -2013,7 +2013,7 @@
       "date": "2026-11-26",
       "sourceName": "조달청 비축물자 원자재 판매가격",
       "sourceUrl": "https://www.pps.go.kr/bichuk/index.do",
-      "note": "주석(99.90%이상)은 구매물량 입고 지연으로 11/27부터 상시방출이 중단돼 11/30 공고에도 없습니다. 마지막 공고값 11/26 56,380,000원을 그대로 둡니다."
+      "note": "주석(99.90%이상)은 구매물량 입고 지연으로 11/27부터 상시방출이 중단돼 12/1 공고에도 없습니다. 마지막 공고값(11/26 56,380,000원/톤)을 유지합니다."
     },
     {
       "code": "NAP",
@@ -2029,7 +2029,7 @@
       "date": "2026-11-27",
       "sourceName": "CommodityScope 나프타 CFR Japan 평가가",
       "sourceUrl": "https://commodityscope.com/markets/naphtha-japan-cfr",
-      "note": "CFR Japan 평가가 11/27 827.25달러/톤(+6.00, +0.7%). 11/26 821.25달러에서 이틀 연속 올랐고, 11/25 저점 801.25달러 대비 3.2% 높습니다."
+      "note": "CommodityScope CFR Japan 공개 평가가는 11/27 827.25달러/톤이 최신입니다(11/26 821.25달러, +6.00달러). 11/30·12/1 평가는 아직 공표되지 않아 값을 유지했고, 12월물 선도는 821달러·1월물 801.50달러로 하락을 가리킵니다."
     },
     {
       "code": "NAP-SG",
@@ -2046,7 +2046,7 @@
       "date": "2026-11-27",
       "sourceName": "오피넷(한국석유공사) 국제 석유제품 가격",
       "sourceUrl": "https://www.opinet.co.kr/glopopdSelect.do",
-      "note": "오피넷 싱가포르 나프타 현물 11/27 88.76달러/배럴(11/26 88.09달러). 같은 표의 휘발유 94.37·경유 139.09달러입니다."
+      "note": "오피넷 싱가포르 나프타 현물은 11/27 88.76달러/배럴이 최신 공개값입니다(11/26 88.09달러). 같은 표의 11/27 휘발유 94.37·경유 139.09달러입니다."
     },
     {
       "code": "C2",
@@ -2070,15 +2070,15 @@
       "nameEn": "Propylene",
       "group": "petrochem",
       "grade": "1급",
-      "price": 9479.0,
+      "price": 9089.0,
       "unit": "RMB/t",
-      "change": 152.5,
-      "changePct": 1.64,
-      "changeBasis": "전일(11/26) 대비",
-      "date": "2026-11-27",
+      "change": -390.0,
+      "changePct": -4.11,
+      "changeBasis": "전일(11/27) 대비",
+      "date": "2026-11-30",
       "sourceName": "SunSirs 중국 현물가",
       "sourceUrl": "https://www.sunsirs.com/kr/sdetail-day--.html",
-      "note": "중국 프로필렌 11/27 9,479.00위안(11/26 9,326.50위안)."
+      "note": "11/30 9,089.00위안입니다(11/27 9,479.00위안, 390위안·4.1% 하락). 11월 내내 약세로, 월간 낙폭이 20%를 넘습니다."
     },
     {
       "code": "BZ",
@@ -2088,13 +2088,13 @@
       "grade": "1급 (순도 99.90% 이상)",
       "price": 7410.0,
       "unit": "RMB/t",
-      "change": 26.67,
-      "changePct": 0.36,
-      "changeBasis": "전일(11/26) 대비",
-      "date": "2026-11-27",
+      "change": 0.0,
+      "changePct": 0.0,
+      "changeBasis": "전일(11/27) 대비",
+      "date": "2026-11-30",
       "sourceName": "SunSirs 중국 현물가",
       "sourceUrl": "https://www.sunsirs.com/kr/sdetail-day--.html",
-      "note": "중국 순수 벤젠 11/27 7,410.00위안(11/26 7,383.33위안)."
+      "note": "11/30 7,410.00위안으로 11/27과 같습니다(보합)."
     },
     {
       "code": "TOL",
@@ -2102,15 +2102,15 @@
       "nameEn": "Toluene",
       "group": "petrochem",
       "grade": "1급",
-      "price": 6016.67,
+      "price": 5833.33,
       "unit": "RMB/t",
-      "change": 0.0,
-      "changePct": 0.0,
-      "changeBasis": "전일(11/26) 대비",
-      "date": "2026-11-27",
+      "change": -150.0,
+      "changePct": -2.51,
+      "changeBasis": "전일(11/27) 대비",
+      "date": "2026-11-30",
       "sourceName": "SunSirs 중국 현물가",
       "sourceUrl": "https://www.sunsirs.com/kr/sdetail-day--.html",
-      "note": "중국 톨루엔 11/27 기준가 6,016.67위안으로 11/26과 같습니다(보합)."
+      "note": "11/30 5,833.33위안(11/27 5,983.33위안, −2.5%). 직전 표의 6,016.67위안은 11/26 값이었습니다."
     },
     {
       "code": "SM",
@@ -2118,15 +2118,15 @@
       "nameEn": "Styrene Monomer",
       "group": "petrochem",
       "grade": "1급 (순도 99.8% 이상)",
-      "price": 9136.0,
+      "price": 9060.0,
       "unit": "RMB/t",
-      "change": -174.0,
-      "changePct": -1.87,
-      "changeBasis": "전일(11/26) 대비",
-      "date": "2026-11-27",
+      "change": -76.0,
+      "changePct": -0.83,
+      "changeBasis": "전일(11/27) 대비",
+      "date": "2026-11-30",
       "sourceName": "SunSirs 중국 현물가",
       "sourceUrl": "https://www.sunsirs.com/kr/sdetail-day--.html",
-      "note": "중국 스티렌모노머 11/27 9,136.00위안(11/26 9,310.00위안, −1.9%). 폴리스티렌(PS)은 11,100위안 보합입니다."
+      "note": "11/30 9,060.00위안(11/27 9,136.00위안, −0.8%). 폴리스티렌(PS)은 11,100위안 보합입니다."
     },
     {
       "code": "PC",
@@ -2138,11 +2138,11 @@
       "unit": "RMB/t",
       "change": 0.0,
       "changePct": 0.0,
-      "changeBasis": "전일(11/26) 대비",
-      "date": "2026-11-27",
+      "changeBasis": "전일(11/27) 대비",
+      "date": "2026-11-30",
       "sourceName": "SunSirs 중국 현물가",
       "sourceUrl": "https://www.sunsirs.com/kr/sdetail-day--.html",
-      "note": "중국 폴리카보네이트 11/27 13,750.00위안으로 11/26과 같습니다."
+      "note": "11/30 13,750.00위안으로 보합입니다."
     },
     {
       "code": "PMMA",
@@ -2154,11 +2154,11 @@
       "unit": "RMB/t",
       "change": 0.0,
       "changePct": 0.0,
-      "changeBasis": "전일(11/26) 대비",
-      "date": "2026-11-27",
+      "changeBasis": "전일(11/27) 대비",
+      "date": "2026-11-30",
       "sourceName": "SunSirs 중국 현물가",
       "sourceUrl": "https://www.sunsirs.com/kr/sdetail-day--.html",
-      "note": "중국 PMMA 11/27 기준가 14,733.33위안으로 11/26과 같습니다."
+      "note": "11/30 14,733.33위안으로 보합입니다."
     },
     {
       "code": "PP",
@@ -2166,15 +2166,15 @@
       "nameEn": "PP",
       "group": "petrochem",
       "grade": "L5E89 (라피아)",
-      "price": 9566.67,
+      "price": 9483.33,
       "unit": "RMB/t",
-      "change": 166.67,
-      "changePct": 1.77,
-      "changeBasis": "전일(11/26) 대비",
-      "date": "2026-11-27",
+      "change": -83.34,
+      "changePct": -0.87,
+      "changeBasis": "전일(11/27) 대비",
+      "date": "2026-11-30",
       "sourceName": "SunSirs 중국 현물가",
       "sourceUrl": "https://www.sunsirs.com/kr/sdetail-day--.html",
-      "note": "중국 PP 11/27 9,566.67위안(11/26 9,400.00위안)."
+      "note": "11/30 9,483.33위안(11/27 9,566.67위안, −0.9%). 11/26 9,400위안 저점 뒤 반등분을 반납했습니다."
     },
     {
       "code": "LDPE",
@@ -2182,15 +2182,15 @@
       "nameEn": "LDPE",
       "group": "petrochem",
       "grade": "2426H (필름)",
-      "price": 10600.0,
+      "price": 10866.67,
       "unit": "RMB/t",
-      "change": 100.0,
-      "changePct": 0.95,
-      "changeBasis": "전일(11/26) 대비",
-      "date": "2026-11-27",
+      "change": 266.67,
+      "changePct": 2.52,
+      "changeBasis": "전일(11/27) 대비",
+      "date": "2026-11-30",
       "sourceName": "SunSirs 중국 현물가",
       "sourceUrl": "https://www.sunsirs.com/kr/sdetail-day--.html",
-      "note": "중국 LDPE 11/27 10,600.00위안(11/26 10,500.00위안)."
+      "note": "11/30 10,866.67위안(11/27 10,600.00위안, +2.5%)으로 플라스틱 가운데 가장 크게 올랐습니다."
     },
     {
       "code": "HDPE",
@@ -2200,13 +2200,13 @@
       "grade": "5000S (사출)",
       "price": 10050.0,
       "unit": "RMB/t",
-      "change": 12.5,
-      "changePct": 0.12,
-      "changeBasis": "전일(11/26) 대비",
-      "date": "2026-11-27",
+      "change": 0.0,
+      "changePct": 0.0,
+      "changeBasis": "전일(11/27) 대비",
+      "date": "2026-11-30",
       "sourceName": "SunSirs 중국 현물가",
       "sourceUrl": "https://www.sunsirs.com/kr/sdetail-day--.html",
-      "note": "중국 HDPE 11/27 10,050.00위안(11/26 10,037.50위안)."
+      "note": "11/30 10,050.00위안으로 보합입니다."
     },
     {
       "code": "ABS",
@@ -2214,15 +2214,15 @@
       "nameEn": "ABS",
       "group": "petrochem",
       "grade": "일반 등급",
-      "price": 11416.67,
+      "price": 11533.33,
       "unit": "RMB/t",
-      "change": 16.67,
-      "changePct": 0.15,
-      "changeBasis": "전일(11/26) 대비",
-      "date": "2026-11-27",
+      "change": 116.66,
+      "changePct": 1.02,
+      "changeBasis": "전일(11/27) 대비",
+      "date": "2026-11-30",
       "sourceName": "SunSirs 중국 현물가",
       "sourceUrl": "https://www.sunsirs.com/kr/sdetail-day--.html",
-      "note": "중국 ABS 11/27 11,416.67위안(11/26 11,400.00위안)."
+      "note": "11/30 11,533.33위안(11/27 11,416.67위안, +1.0%)."
     },
     {
       "code": "PVC",
@@ -2232,13 +2232,13 @@
       "grade": "SG5",
       "price": 5085.0,
       "unit": "RMB/t",
-      "change": 5.0,
-      "changePct": 0.1,
-      "changeBasis": "전일(11/26) 대비",
-      "date": "2026-11-27",
+      "change": 0.0,
+      "changePct": 0.0,
+      "changeBasis": "전일(11/27) 대비",
+      "date": "2026-11-30",
       "sourceName": "SunSirs 중국 현물가",
       "sourceUrl": "https://www.sunsirs.com/kr/sdetail-day--.html",
-      "note": "중국 PVC 11/27 5,085.00위안(11/26 5,080.00위안)."
+      "note": "11/30 5,085.00위안으로 보합입니다."
     },
     {
       "code": "BDI",
@@ -2246,16 +2246,16 @@
       "nameEn": "Baltic Dry Index",
       "group": "shipping",
       "grade": "종합지수 (케이프 40% · 파나막스 30% · 수프라막스 30%)",
-      "price": 3137,
+      "price": 3079,
       "unit": "포인트",
       "decimals": 0,
-      "change": -15,
-      "changePct": -0.48,
-      "changeBasis": "전일(11/26) 대비",
-      "date": "2026-11-27",
-      "sourceName": "발틱해운거래소(Reuters 인용)",
-      "sourceUrl": "https://www.balticexchange.com/en/data-services/market-information0/dry-indices.html",
-      "note": "발틱 건화물운임지수 11/27 3,137포인트(−15, −0.48%). 금요일은 케이프사이즈가 1.5% 밀리며 소폭 내렸지만 주간으로는 4.6% 올랐습니다. 케이프 5,023(−77)·파나막스 2,315(+42)·수프라막스 1,818(+2)."
+      "change": -58,
+      "changePct": -1.85,
+      "changeBasis": "전일(11/27) 대비",
+      "date": "2026-11-30",
+      "sourceName": "발틱해운거래소 (로이터·TradingEconomics 정리)",
+      "sourceUrl": "https://www.balticexchange.com/en/data-services/marketinformation0.html",
+      "note": "11/30 3,079포인트(11/27 3,137, −58·−1.9%). 케이프사이즈가 3.5% 밀렸지만 11월 한 달로는 13.4% 올랐습니다."
     },
     {
       "code": "BCI",
@@ -2263,16 +2263,16 @@
       "nameEn": "Capesize Index",
       "group": "shipping",
       "grade": "15만t급 철광석·석탄",
-      "price": 5023,
+      "price": 4846,
       "unit": "포인트",
       "decimals": 0,
-      "change": -77,
-      "changePct": -1.51,
-      "changeBasis": "전일(11/26) 대비",
-      "date": "2026-11-27",
-      "sourceName": "발틱해운거래소(Reuters 인용)",
-      "sourceUrl": "https://www.balticexchange.com/en/data-services/market-information0/dry-indices.html",
-      "note": "발틱 케이프사이즈 11/27 5,023포인트(-77)."
+      "change": -177,
+      "changePct": -3.52,
+      "changeBasis": "전일(11/27) 대비",
+      "date": "2026-11-30",
+      "sourceName": "발틱해운거래소 (로이터·TradingEconomics 정리)",
+      "sourceUrl": "https://www.balticexchange.com/en/data-services/marketinformation0.html",
+      "note": "11/30 4,846포인트(−177·−3.5%). 11월 +17.5%, 평균 일대선료는 4만 달러대입니다."
     },
     {
       "code": "BPI",
@@ -2280,16 +2280,16 @@
       "nameEn": "Panamax Index",
       "group": "shipping",
       "grade": "6~7만t급 곡물·석탄",
-      "price": 2315,
+      "price": 2345,
       "unit": "포인트",
       "decimals": 0,
-      "change": 42,
-      "changePct": 1.85,
-      "changeBasis": "전일(11/26) 대비",
-      "date": "2026-11-27",
-      "sourceName": "발틱해운거래소(Reuters 인용)",
-      "sourceUrl": "https://www.balticexchange.com/en/data-services/market-information0/dry-indices.html",
-      "note": "발틱 파나막스 11/27 2,315포인트(+42)."
+      "change": 30,
+      "changePct": 1.3,
+      "changeBasis": "전일(11/27) 대비",
+      "date": "2026-11-30",
+      "sourceName": "발틱해운거래소 (로이터·TradingEconomics 정리)",
+      "sourceUrl": "https://www.balticexchange.com/en/data-services/marketinformation0.html",
+      "note": "11/30 2,345포인트(+30·+1.3%). 11월 +24.1%로 세 선형 가운데 가장 강했습니다."
     },
     {
       "code": "BSI",
@@ -2297,16 +2297,16 @@
       "nameEn": "Supramax Index",
       "group": "shipping",
       "grade": "4.8~6만t급",
-      "price": 1818,
+      "price": 1814,
       "unit": "포인트",
       "decimals": 0,
-      "change": 2,
-      "changePct": 0.11,
-      "changeBasis": "전일(11/26) 대비",
-      "date": "2026-11-27",
-      "sourceName": "발틱해운거래소(Reuters 인용)",
-      "sourceUrl": "https://www.balticexchange.com/en/data-services/market-information0/dry-indices.html",
-      "note": "발틱 수프라막스 11/27 1,818포인트(+2)."
+      "change": -4,
+      "changePct": -0.22,
+      "changeBasis": "전일(11/27) 대비",
+      "date": "2026-11-30",
+      "sourceName": "발틱해운거래소 (로이터·TradingEconomics 정리)",
+      "sourceUrl": "https://www.balticexchange.com/en/data-services/marketinformation0.html",
+      "note": "11/30 1,814포인트(−4·−0.2%). 11월에는 2.7% 내렸습니다."
     },
     {
       "code": "FAO-FPI",
@@ -2399,16 +2399,16 @@
       "nameEn": "Wheat",
       "group": "agri",
       "grade": "CME CBOT 선물 · 2027년 3월물",
-      "price": 591.0,
+      "price": 589.0,
       "unit": "¢/bu",
       "decimals": 2,
-      "change": 3.5,
-      "changePct": 0.6,
-      "changeBasis": "직전 거래일(11/25) 종가 대비 — 11/26 휴장",
-      "date": "2026-11-27",
-      "sourceName": "야후 파이낸스 CBOT 소맥 3월물(ZWH27)",
-      "sourceUrl": "https://finance.yahoo.com/quote/ZWH27.CBT",
-      "note": "CBOT 소맥 3월물(2027년) 11/27 종가 591.00센트(11/25 587.50센트, +0.6%). 추수감사절(11/26) 휴장 뒤 금요일 거래는 반나절장이었습니다."
+      "change": -2.0,
+      "changePct": -0.34,
+      "changeBasis": "전일(11/27) 종가 대비",
+      "date": "2026-11-30",
+      "sourceName": "CBOT 소맥 3월물 종가 (MoneyDJ 정리)",
+      "sourceUrl": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=78eb7022-e7bb-49a3-aff8-b07037c3218c",
+      "note": "CBOT 소맥 3월물 11/30 종가 589.00센트입니다(11/27 591.00센트, −0.3%). 11월 한 달로는 4.7% 내렸습니다."
     },
     {
       "code": "ZC",
@@ -2425,7 +2425,7 @@
       "date": "2026-11-27",
       "sourceName": "야후 파이낸스 CBOT 옥수수 3월물(ZCK27)",
       "sourceUrl": "https://finance.yahoo.com/quote/ZCK27.CBT",
-      "note": "CBOT 옥수수 3월물(2027년) 11/27 종가 472.75센트(11/25 465.75센트, +1.5%). 12월물은 446.75센트로 계약월 차이가 있습니다."
+      "note": "CBOT 옥수수 3월물 11/30 종가는 출처마다 456.25~456.75센트로 엇갈리고 등락률도 12월물 기준(−1.4%)과 맞지 않아 확정치를 확인하지 못했습니다. 추정하지 않고 11/27 값(472.75센트)을 유지합니다. 12월물은 11/30 440.50센트(−1.4%)입니다."
     },
     {
       "code": "ZS",
@@ -2433,16 +2433,16 @@
       "nameEn": "Soybeans",
       "group": "agri",
       "grade": "CME CBOT 선물 · 2027년 1월물",
-      "price": 1266.25,
+      "price": 1261.0,
       "unit": "¢/bu",
       "decimals": 2,
-      "change": 22.25,
-      "changePct": 1.79,
-      "changeBasis": "직전 거래일(11/25) 종가 대비 — 11/26 휴장",
-      "date": "2026-11-27",
-      "sourceName": "야후 파이낸스 CBOT 대두 1월물(ZSF27)",
-      "sourceUrl": "https://finance.yahoo.com/quote/ZSF27.CBT",
-      "note": "CBOT 대두 1월물 11/27 종가 1,266.25센트(11/25 1,244.00센트, +1.8%)."
+      "change": -5.25,
+      "changePct": -0.41,
+      "changeBasis": "전일(11/27) 종가 대비",
+      "date": "2026-11-30",
+      "sourceName": "CBOT 대두 1월물 종가 (ATFIS 정리)",
+      "sourceUrl": "https://www.atfis.or.kr/home/commodity.do",
+      "note": "CBOT 대두 1월물 11/30 종가 1,261.00센트입니다(11/27 1,266.25센트, −0.4%). 대두박 강세·대두유 약세가 갈렸습니다."
     },
     {
       "code": "SHFE-CU",
@@ -2450,16 +2450,16 @@
       "nameEn": "Copper · SHFE",
       "group": "chinafutures",
       "grade": "cu2701 (2027년 1월물) 주력 계약",
-      "price": 93660,
+      "price": 92620,
       "unit": "RMB/t",
       "decimals": 0,
-      "change": 4360,
-      "changePct": 4.88,
-      "changeBasis": "전일(11/26) 정산가 대비",
-      "date": "2026-11-27",
-      "sourceName": "시나파이낸스 중국 선물 지연시세",
-      "sourceUrl": "https://finance.sina.com.cn/futures/quotes/SHFE-CU.shtml",
-      "note": "SHFE 구리 주력 11/27 종가 93,660위안. 11/26 정산 89,300위안 대비 4.9% 올랐습니다. LME 구리 급등과 같은 흐름입니다."
+      "change": -1040,
+      "changePct": -1.11,
+      "changeBasis": "전일(11/27) 종가 대비",
+      "date": "2026-11-30",
+      "sourceName": "시나파이낸스 일별 K선 (주력 계약 종가)",
+      "sourceUrl": "https://stock.finance.sina.com.cn/futures/api/jsonp.php/var%20_SHFECU=/InnerFuturesNewService.getDailyKLine?symbol=",
+      "note": "SHFE 구리 주력 11/30 종가 92,620입니다(11/27 93,660)."
     },
     {
       "code": "SHFE-AL",
@@ -2467,16 +2467,16 @@
       "nameEn": "Aluminum · SHFE",
       "group": "chinafutures",
       "grade": "al2701 (2027년 1월물) 주력 계약",
-      "price": 21510,
+      "price": 21175,
       "unit": "RMB/t",
       "decimals": 0,
-      "change": 430,
-      "changePct": 2.04,
-      "changeBasis": "전일(11/26) 정산가 대비",
-      "date": "2026-11-27",
-      "sourceName": "시나파이낸스 중국 선물 지연시세",
-      "sourceUrl": "https://finance.sina.com.cn/futures/quotes/SHFE-AL.shtml",
-      "note": "SHFE 알루미늄 11/27 종가 21,510위안(11/26 정산 21,080위안, +2.0%)."
+      "change": -335,
+      "changePct": -1.56,
+      "changeBasis": "전일(11/27) 종가 대비",
+      "date": "2026-11-30",
+      "sourceName": "시나파이낸스 일별 K선 (주력 계약 종가)",
+      "sourceUrl": "https://stock.finance.sina.com.cn/futures/api/jsonp.php/var%20_SHFEAL=/InnerFuturesNewService.getDailyKLine?symbol=",
+      "note": "SHFE 알루미늄 11/30 종가 21,175입니다(11/27 21,510)."
     },
     {
       "code": "SHFE-SC",
@@ -2484,16 +2484,16 @@
       "nameEn": "Crude Oil · INE/SHFE",
       "group": "chinafutures",
       "grade": "sc2701 (2027년 1월물) 주력 계약",
-      "price": 602.4,
+      "price": 598.1,
       "unit": "RMB/bbl",
       "decimals": 1,
-      "change": 9.1,
-      "changePct": 1.53,
-      "changeBasis": "전일(11/26) 정산가 대비",
-      "date": "2026-11-27",
-      "sourceName": "시나파이낸스 중국 선물 지연시세",
-      "sourceUrl": "https://finance.sina.com.cn/futures/quotes/SHFE-SC.shtml",
-      "note": "상하이 원유(SC) 11/27 종가 602.40위안(11/26 정산 593.30위안, +1.5%). 국제유가 강세를 따라 600위안을 넘었습니다."
+      "change": -4.3,
+      "changePct": -0.71,
+      "changeBasis": "전일(11/27) 종가 대비",
+      "date": "2026-11-30",
+      "sourceName": "시나파이낸스 일별 K선 (주력 계약 종가)",
+      "sourceUrl": "https://stock.finance.sina.com.cn/futures/api/jsonp.php/var%20_SHFESC=/InnerFuturesNewService.getDailyKLine?symbol=",
+      "note": "상하이 원유(SC) 11/30 종가 598.1입니다(11/27 602.4)."
     },
     {
       "code": "DCE-PP",
@@ -2501,16 +2501,16 @@
       "nameEn": "PP · DCE",
       "group": "chinafutures",
       "grade": "pp2701 (2027년 1월물) 주력 계약",
-      "price": 8828,
+      "price": 9049,
       "unit": "RMB/t",
       "decimals": 0,
-      "change": 47,
-      "changePct": 0.54,
-      "changeBasis": "전일(11/26) 정산가 대비",
-      "date": "2026-11-27",
-      "sourceName": "시나파이낸스 중국 선물 지연시세",
-      "sourceUrl": "https://finance.sina.com.cn/futures/quotes/DCE-PP.shtml",
-      "note": "DCE PP 11/27 종가 8,828위안(11/26 정산 8,781위안, +0.5%)."
+      "change": 221,
+      "changePct": 2.5,
+      "changeBasis": "전일(11/27) 종가 대비",
+      "date": "2026-11-30",
+      "sourceName": "시나파이낸스 일별 K선 (주력 계약 종가)",
+      "sourceUrl": "https://stock.finance.sina.com.cn/futures/api/jsonp.php/var%20_DCEPP=/InnerFuturesNewService.getDailyKLine?symbol=",
+      "note": "DCE PP 11/30 종가 9,049입니다(11/27 8,828)."
     },
     {
       "code": "DCE-L",
@@ -2518,16 +2518,16 @@
       "nameEn": "LLDPE · DCE",
       "group": "chinafutures",
       "grade": "l2701 (2027년 1월물) 주력 계약",
-      "price": 8331,
+      "price": 8576,
       "unit": "RMB/t",
       "decimals": 0,
-      "change": 80,
-      "changePct": 0.97,
-      "changeBasis": "전일(11/26) 정산가 대비",
-      "date": "2026-11-27",
-      "sourceName": "시나파이낸스 중국 선물 지연시세",
-      "sourceUrl": "https://finance.sina.com.cn/futures/quotes/DCE-L.shtml",
-      "note": "DCE LLDPE 11/27 종가 8,331위안(11/26 정산 8,251위안, +1.0%)."
+      "change": 245,
+      "changePct": 2.94,
+      "changeBasis": "전일(11/27) 종가 대비",
+      "date": "2026-11-30",
+      "sourceName": "시나파이낸스 일별 K선 (주력 계약 종가)",
+      "sourceUrl": "https://stock.finance.sina.com.cn/futures/api/jsonp.php/var%20_DCEL=/InnerFuturesNewService.getDailyKLine?symbol=",
+      "note": "DCE LLDPE 11/30 종가 8,576입니다(11/27 8,331)."
     },
     {
       "code": "DCE-V",
@@ -2535,16 +2535,16 @@
       "nameEn": "PVC · DCE",
       "group": "chinafutures",
       "grade": "v2701 (2027년 1월물) 주력 계약",
-      "price": 5049,
+      "price": 5052,
       "unit": "RMB/t",
       "decimals": 0,
-      "change": -4,
-      "changePct": -0.08,
-      "changeBasis": "전일(11/26) 정산가 대비",
-      "date": "2026-11-27",
-      "sourceName": "시나파이낸스 중국 선물 지연시세",
-      "sourceUrl": "https://finance.sina.com.cn/futures/quotes/DCE-V.shtml",
-      "note": "DCE PVC 11/27 종가 5,049위안(11/26 정산 5,053위안)으로 보합권입니다."
+      "change": 3,
+      "changePct": 0.06,
+      "changeBasis": "전일(11/27) 종가 대비",
+      "date": "2026-11-30",
+      "sourceName": "시나파이낸스 일별 K선 (주력 계약 종가)",
+      "sourceUrl": "https://stock.finance.sina.com.cn/futures/api/jsonp.php/var%20_DCEV=/InnerFuturesNewService.getDailyKLine?symbol=",
+      "note": "DCE PVC 11/30 종가 5,052입니다(11/27 5,049)."
     },
     {
       "code": "DCE-EG",
@@ -2552,16 +2552,16 @@
       "nameEn": "EG · DCE",
       "group": "chinafutures",
       "grade": "eg2701 (2027년 1월물) 주력 계약",
-      "price": 5268,
+      "price": 5293,
       "unit": "RMB/t",
       "decimals": 0,
-      "change": 43,
-      "changePct": 0.82,
-      "changeBasis": "전일(11/26) 정산가 대비",
-      "date": "2026-11-27",
-      "sourceName": "시나파이낸스 중국 선물 지연시세",
-      "sourceUrl": "https://finance.sina.com.cn/futures/quotes/DCE-EG.shtml",
-      "note": "DCE 모노에틸렌글리콜 11/27 종가 5,268위안(11/26 정산 5,225위안, +0.8%)."
+      "change": 25,
+      "changePct": 0.47,
+      "changeBasis": "전일(11/27) 종가 대비",
+      "date": "2026-11-30",
+      "sourceName": "시나파이낸스 일별 K선 (주력 계약 종가)",
+      "sourceUrl": "https://stock.finance.sina.com.cn/futures/api/jsonp.php/var%20_DCEEG=/InnerFuturesNewService.getDailyKLine?symbol=",
+      "note": "DCE 모노에틸렌글리콜 11/30 종가 5,293입니다(11/27 5,268)."
     },
     {
       "code": "ZCE-TA",
@@ -2569,16 +2569,16 @@
       "nameEn": "PTA · ZCE",
       "group": "chinafutures",
       "grade": "TA701 (2027년 1월물) 주력 계약",
-      "price": 6086,
+      "price": 6064,
       "unit": "RMB/t",
       "decimals": 0,
-      "change": -10,
-      "changePct": -0.16,
-      "changeBasis": "전일(11/26) 정산가 대비",
-      "date": "2026-11-27",
-      "sourceName": "시나파이낸스 중국 선물 지연시세",
-      "sourceUrl": "https://finance.sina.com.cn/futures/quotes/ZCE-TA.shtml",
-      "note": "ZCE PTA 11/27 종가 6,086위안(11/26 정산 6,096위안, −0.2%)."
+      "change": -22,
+      "changePct": -0.36,
+      "changeBasis": "전일(11/27) 종가 대비",
+      "date": "2026-11-30",
+      "sourceName": "시나파이낸스 일별 K선 (주력 계약 종가)",
+      "sourceUrl": "https://stock.finance.sina.com.cn/futures/api/jsonp.php/var%20_ZCETA=/InnerFuturesNewService.getDailyKLine?symbol=",
+      "note": "ZCE PTA 11/30 종가 6,064입니다(11/27 6,086)."
     },
     {
       "code": "ZCE-MA",
@@ -2586,16 +2586,16 @@
       "nameEn": "Methanol · ZCE",
       "group": "chinafutures",
       "grade": "MA701 (2027년 1월물) 주력 계약",
-      "price": 3126,
+      "price": 3248,
       "unit": "RMB/t",
       "decimals": 0,
-      "change": -50,
-      "changePct": -1.57,
-      "changeBasis": "전일(11/26) 정산가 대비",
-      "date": "2026-11-27",
-      "sourceName": "시나파이낸스 중국 선물 지연시세",
-      "sourceUrl": "https://finance.sina.com.cn/futures/quotes/ZCE-MA.shtml",
-      "note": "ZCE 메탄올 11/27 종가 3,126위안(11/26 정산 3,176위안, −1.6%)으로 내렸습니다."
+      "change": 122,
+      "changePct": 3.9,
+      "changeBasis": "전일(11/27) 종가 대비",
+      "date": "2026-11-30",
+      "sourceName": "시나파이낸스 일별 K선 (주력 계약 종가)",
+      "sourceUrl": "https://stock.finance.sina.com.cn/futures/api/jsonp.php/var%20_ZCEMA=/InnerFuturesNewService.getDailyKLine?symbol=",
+      "note": "ZCE 메탄올 11/30 종가 3,248입니다(11/27 3,126)."
     },
     {
       "code": "SCFI",
@@ -2612,7 +2612,7 @@
       "date": "2026-11-27",
       "sourceName": "상하이해운거래소(SSE) SCFI",
       "sourceUrl": "https://en.sse.net.cn/indices/scfinew.jsp",
-      "note": "11/20 3,503.78 → 11/27 3,569.54(+65.76, +1.9%). 3주 연속 하락을 끊고 반등했습니다. 유럽 2,435달러(+182)·지중해 4,261달러(+583)·남미 3,612달러(+502)·중동 6,786달러(+116)는 올랐고, 미주 동안 8,262달러(−514)·미주 서안 6,357달러(−354)는 내렸습니다."
+      "note": "11/20 3,503.78 → 11/27 3,569.54(+65.76, +1.9%). 3주 연속 하락을 끊고 반등했습니다. 유럽 2,435달러(+182)·지중해 4,261달러(+583)·남미 3,612달러(+502)·중동 6,786달러(+116)는 올랐고, 미주 동안 8,262달러(−514)·미주 서안 6,357달러(−354)는 내렸습니다. 12/4(금) 발표분이 다음 갱신 대상입니다."
     },
     {
       "code": "CCFI",
@@ -2629,7 +2629,7 @@
       "date": "2026-11-27",
       "sourceName": "상하이해운거래소(SSE) CCFI",
       "sourceUrl": "https://en.sse.net.cn/indices/ccfinew.jsp",
-      "note": "11/20 1,923.21 → 11/27 1,906.81(−16.40, −0.9%). SCFI와 달리 소폭 내렸습니다."
+      "note": "11/20 1,923.21 → 11/27 1,906.81(−16.40, −0.9%). SCFI와 달리 소폭 내렸습니다. 12/4(금) 발표분이 다음 갱신 대상입니다."
     },
     {
       "code": "CU-KOMIS",
@@ -2637,16 +2637,16 @@
       "nameEn": "Copper · LME Cash",
       "group": "metal",
       "grade": "LME 현물(Cash) 고시 · 1일 1회",
-      "price": 12311.5,
+      "price": 12177.0,
       "unit": "USD/t",
       "decimals": 2,
-      "change": 346.5,
-      "changePct": 2.9,
-      "changeBasis": "전일(11/26) 현물 결제가 대비",
-      "date": "2026-11-27",
-      "sourceName": "LME 현물 결제가 (웨스트메탈 Westmetall 표)",
+      "change": -134.5,
+      "changePct": -1.09,
+      "changeBasis": "전일(11/27) 현물 대비",
+      "date": "2026-11-30",
+      "sourceName": "LME 공식 현물 결제가 (웨스트메탈 표)",
       "sourceUrl": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Cu_cash",
-      "note": "LME 구리 현물 결제가 11/27 12,311.50달러(11/26 11,965.00달러, +2.9%)."
+      "note": "LME 구리 현물 결제가 11/30 12,177.00달러(11/27 12,311.50달러, −1.1%)."
     },
     {
       "code": "AL-KOMIS",
@@ -2654,16 +2654,16 @@
       "nameEn": "Aluminum · LME Cash",
       "group": "metal",
       "grade": "LME 현물(Cash) 고시 · 1일 1회",
-      "price": 2983.0,
+      "price": 2929.0,
       "unit": "USD/t",
       "decimals": 2,
-      "change": 3.0,
-      "changePct": 0.1,
-      "changeBasis": "전일(11/26) 현물 결제가 대비",
-      "date": "2026-11-27",
-      "sourceName": "LME 현물 결제가 (웨스트메탈 Westmetall 표)",
+      "change": -54.0,
+      "changePct": -1.81,
+      "changeBasis": "전일(11/27) 현물 대비",
+      "date": "2026-11-30",
+      "sourceName": "LME 공식 현물 결제가 (웨스트메탈 표)",
       "sourceUrl": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Al_cash",
-      "note": "LME 알루미늄 현물 결제가 11/27 2,983.00달러(11/26 2,980.00달러). 11/20 3,184.50달러에서 한 주 6.3% 내렸습니다."
+      "note": "LME 알루미늄 현물 결제가 11/30 2,929.00달러(11/27 2,983.00달러, −1.8%). 현물-3개월 역전은 123달러입니다."
     },
     {
       "code": "CU-YANGSHAN",
@@ -2671,16 +2671,16 @@
       "nameEn": "Yangshan Premium",
       "group": "metal",
       "grade": "SMM 양산 워런트 프리미엄 평가 (B/L 270위안, EQ CIF 140달러)",
-      "price": 320.0,
+      "price": 340.0,
       "unit": "USD/t",
       "decimals": 0,
-      "change": -130.0,
-      "changePct": -28.89,
-      "changeBasis": "11/23 450달러 대비",
-      "date": "2026-11-27",
-      "sourceName": "SMM(Shanghai Metals Market) 공개 기사",
-      "sourceUrl": "https://news.metal.com/newscontent/FG47TRGJCDV3IOBZBW5ZJMCYATAL2DNZGLDD37I-domestic-trade-premiums-pull-back-market-wait-and-see-sentiment-intensifies-market-offers-retreat-smm-yangshan-spot-copper",
-      "note": "SMM 양산 워런트 프리미엄이 11/23 450달러 → 11/24 390달러 → 11/26·27 320달러로 내렸습니다(주간 −28.9%). B/L 프리미엄은 270위안, EQ 동(CIF)은 140달러입니다."
+      "change": 20.0,
+      "changePct": 6.25,
+      "changeBasis": "전일(11/27) 대비",
+      "date": "2026-11-30",
+      "sourceName": "SMM 양산 구리 프리미엄 (공개 기사)",
+      "sourceUrl": "https://news.metal.com/newscontent/LFEMQJH3OOHVWKMRQ6JRAX55FH7NFA6IIQDMGWQ-near-month-and-forward-month-cargo-demand-diverges-imported-copper-premiums-show-backwardation-smm-yangshan-spot-copper",
+      "note": "SMM 11/30 양산 워런트 프리미엄 평균이 320→340달러/톤으로 20달러 올랐습니다(범위 280~400달러). B/L 평균은 280위안(+10), EQ동(CIF)은 140달러(보합)입니다. 12월 중순 이전 도착 화물에 수요가 몰리며 근월·원월 프리미엄이 벌어졌습니다."
     },
     {
       "code": "KCIA-C2",
@@ -2838,31 +2838,31 @@
   ],
   "notes": [
     "모든 가격은 무료 공개 출처에서 확인된 값입니다. 유료 지수 전용 품목은 추정하지 않고 표기하지 않았습니다.",
-    "LME 아연·납·니켈·주석은 LME 공식 현물(Cash) 결제가(11/27: 아연 3,677.00·납 1,840.00·니켈 15,745.00·주석 40,275.00달러)이고, 표의 구리·알루미늄은 3개월 선물 공식가(11/27: 구리 12,330.00·알루미늄 2,835.50달러)라 기준이 다릅니다. 추수감사절로 비어 있던 11/26 공식가(구리 11,960.00·알루미늄 2,820.50달러)도 이번에 함께 확인해 등락 기준으로 썼습니다. 출처는 LME 공식가를 그대로 옮긴 웨스트메탈(Westmetall) 표입니다.",
+    "LME 아연·납·니켈·주석은 LME 공식 현물(Cash) 결제가(11/30: 아연 3,715.00·납 1,835.00·니켈 15,720.00·주석 40,525.00달러)이고, 표의 구리·알루미늄은 3개월 선물 공식가(11/30: 구리 12,173.00·알루미늄 2,806.00달러)라 기준이 다릅니다. 구리 재고는 346,175톤(+7,850), 알루미늄은 215,025톤(−600)입니다. 출처는 LME 공식가를 그대로 옮긴 웨스트메탈(Westmetall) 표입니다.",
     "석유화학·플라스틱 원료는 중국 국내 현물가(위안/톤)로, 한국 수입 협상가와는 등급·물량·운임에 따라 차이가 있습니다.",
-    "나프타는 두 가지로 실었습니다. CFR Japan(MOPJ) 공개 평가가는 827.25달러/톤(11/27, +0.7%)이고, 오피넷(한국석유공사) 국제 석유제품 가격의 싱가포르 현물은 88.76달러/배럴(11/27, 전일 88.09달러)입니다. 단위가 달라 직접 비교할 수 없습니다.",
-    "BDI·케이프사이즈·파나막스·수프라막스는 발틱해운거래소 지수로 11월 27일(금) 종가입니다(BDI 3,137·BCI 5,023·BPI 2,315·BSI 1,818). 금요일 하루는 소폭 내렸지만 주간으로 BDI 4.6%·케이프 5.1%·파나막스 7.7% 올랐습니다.",
+    "나프타는 두 가지로 실었습니다. CFR Japan(MOPJ) 공개 평가가는 827.25달러/톤(11/27, +0.7%)이 최신이고 11/30·12/1 평가는 아직 공표되지 않았습니다. 오피넷(한국석유공사) 국제 석유제품 가격의 싱가포르 현물은 88.76달러/배럴(11/27)입니다. 단위가 달라 직접 비교할 수 없습니다.",
+    "BDI·케이프사이즈·파나막스·수프라막스는 발틱해운거래소 지수로 11월 30일(월) 종가입니다(BDI 3,079·BCI 4,846·BPI 2,345·BSI 1,814). 월요일 하루 BDI −1.9%였지만 11월 한 달로는 BDI +13.4%·케이프 +17.5%·파나막스 +24.1%·수프라막스 −2.7%입니다.",
     "FAO 식량·곡물가격지수는 월간 지수로 2026년 10월 값(11월 6일 발표)입니다. FAO 발표는 식량 133.9(−1.6포인트, −1.2%), 곡물 116.8(−5.5포인트, −4.5%)이며, KREI 화면 표기(식량 −1.7포인트)와 소폭 차이가 있습니다.",
-    "CBOT 소맥·옥수수는 2027년 3월물, 대두는 1월물 종가를 센트/부셸로 실었습니다. 11월 26일 추수감사절 휴장으로 11월 25일 종가와 비교했고, 11월 27일은 반나절장으로 마감했습니다. 국내 수입단가는 농수산물무역정보의 2026년 10월 통관 기준 달러/톤입니다.",
+    "CBOT 소맥·옥수수는 2027년 3월물, 대두는 1월물 종가를 센트/부셸로 실었습니다. 11/30은 소맥 3월물 589.00센트(−0.3%)·대두 1월물 1,261.00센트(−0.4%)로 내렸고, 옥수수 3월물은 출처 간 값이 엇갈려(456.25~456.75센트) 11/27 값(472.75센트)을 유지했습니다(12월물은 440.50센트, −1.4%). 국내 수입단가는 농수산물무역정보의 2026년 10월 통관 기준 달러/톤입니다.",
     "크립토는 24시간 거래로 기준일이 다릅니다. 가격·등락률은 코인게코(CoinGecko) 달러 현물과 24시간 변동률이고, 원화 가격은 같은 시각 업비트 원화 마켓 기준입니다.",
     "LME 구리·알루미늄은 3개월 선물가를 기준으로 하고, 현물 결제가는 각 항목 비고에 적었습니다.",
-    "조달청 비축물자 방출가는 부가세 포함·등록 실수요업체 한도 내 판매가로, LME 국제시세와 직접 비교할 수 없습니다. 판매기간이 2026.11.30인 공고가 최신이며(구리 1,842만원·알루미늄 서구산 463만원·납 295만원), 주석은 11/27부터 상시방출이 중단돼 공고에 없어 11/26 값을 유지했습니다. 구리도 주간 한도 소진으로 11/26~12/1 상시방출 중단 공지가 함께 있습니다.",
+    "조달청 비축물자 방출가는 부가세 포함·등록 실수요업체 한도 내 판매가로, LME 국제시세와 직접 비교할 수 없습니다. 판매기간이 2026.12.01인 공고가 최신이며(구리 1,799만원·알루미늄 서구산 460만원·비서구산 457만원·납 292만원), 주석은 11/27부터 상시방출이 중단돼 공고에 없어 11/26 값을 유지했습니다. 구리도 주간 한도 소진으로 상시방출 중단 공지가 함께 있습니다.",
     "한국석유화학협회(KPIA) 원료·수지 가격은 무료로 확인할 수 없어 넣지 않았습니다. kpia.or.kr은 접속 오류(500·503)가 나고 협회 자료가 kcia.kr(한국화학산업협회)로 옮겨졌으며, 협회 가격·통계 DB는 유료 이용자(연 120만원, 기기 2대) 전용입니다. 추정치는 넣지 않았습니다.",
-    "환율은 한국수출입은행 고시 매매기준율(영업일 1회, 오전 11시 전후 고시)이며, 은행 창구·카드 결제 환율과는 다릅니다. 11월 30일 고시는 원·달러 1,341.10원·원·엔 840.92원·원·위안 201.24원입니다.",
-    "중국 선물은 상하이선물거래소(SHFE)·다롄상품거래소(DCE)·정저우상품거래소(ZCE) 주력 계약을 시나파이낸스 지연시세로 읽은 값입니다. 11월 27일 종가이고, 전일 값은 11월 26일 정산가입니다.",
+    "환율은 한국수출입은행 고시 매매기준율(영업일 1회, 오전 11시 전후 고시)이며, 은행 창구·카드 결제 환율과는 다릅니다. 12월 1일 고시는 원·달러 1,333.70원·원·엔 835.39원·원·위안 199.92원입니다(11/30 1,341.10·840.92·201.24원).",
+    "중국 선물은 상하이선물거래소(SHFE)·다롄상품거래소(DCE)·정저우상품거래소(ZCE) 주력 계약을 시나파이낸스 지연시세로 읽은 값입니다. 11월 30일 종가이고, 전일 값은 11월 27일 종가입니다.",
     "SHFE 구리·알루미늄은 위안/톤, 상하이 원유(SC)는 위안/배럴입니다. LME 달러 표기와 환율·부가세·등급이 달라 직접 비교할 수 없습니다.",
-    "DCE PP·LLDPE·PVC·EG와 ZCE PTA·메탄올의 등락액은 11월 26일 정산가와의 차이로 계산했습니다.",
+    "DCE PP·LLDPE·PVC·EG와 ZCE PTA·메탄올의 등락액은 11월 27일 종가와의 차이로 계산했습니다.",
     "SCFI·CCFI는 상하이해운거래소(SSE)가 매주 금요일 발표하는 컨테이너 운임지수입니다. 종합지수만 공개되고 항로별 세부지수는 유료 구독자에게 제공됩니다.",
-    "SMM 양산 구리 프리미엄은 SMM 공개 기사에 명시된 수치를 실었습니다(11/27 워런트 평균 320달러/톤, 11/23 450달러에서 하락). 대시보드 값은 로그인 후에만 보입니다.",
+    "SMM 양산 구리 프리미엄은 SMM 공개 기사에 명시된 수치를 실었습니다(11/30 워런트 평균 340달러/톤, 전일 320달러에서 20달러 상승). B/L 평균은 280위안(+10), EQ동(CIF)은 140달러(보합)입니다. 대시보드 값은 로그인 후에만 보입니다.",
     "KOMIS(한국자원정보서비스) 화면은 이번 갱신에서도 값을 확인하지 못해, LME 공식 고시를 그대로 옮긴 웨스트메탈(Westmetall) 표로 비철 6종을 채웠습니다. 현물 결제가와 3개월 선물가를 구분해 표기했습니다.",
     "지표누리 석유화학 원자재 가격은 한국화학산업협회(KCIA) 조사로 2012년부터 CFR 동북아시아 기준이며, 공개 표의 최신값은 2026년 3분기 평균(10월 30일 갱신)입니다. 국내 원화 실거래가가 아닙니다.",
-    "KAMIS 도매가는 도매시장 중도매인 판매가격(전국 평균)으로 11월 27일 조사분까지 확인했습니다(쌀 상품 20kg 59,640원, 11/13 이후 같음). 콩(흰콩 국산 40kg)은 11/27 223,200원으로 11/20 225,200원에서 내렸습니다. 11/30 조사분은 오전 11시 기준으로 아직 게시되지 않았습니다.",
+    "KAMIS 도매가는 도매시장 중도매인 판매가격(전국 평균)으로 11월 27일 조사분까지 확인했습니다(쌀 상품 20kg 59,640원, 11/13 이후 같음). 콩(흰콩 국산 40kg)은 11/27 223,200원입니다. 11/30·12/1 조사분은 오전 11시 기준으로 아직 게시되지 않았습니다.",
     "한국은행 생산자물가지수·수입물가지수는 2026년 10월 잠정치(2020=100)입니다. 생산자물가는 11월 20일, 수입물가지수는 11월 13일 발표됐습니다.",
     "관세청 수출입무역통계(tradedata.go.kr)의 품목·HS코드별 최근월 수입단가는 공개 첫 화면에서 확인되지 않아 이번 갱신에 넣지 않았습니다.",
     "SCI99(intl.sci99.com)의 가동률·재고 지표는 유료 회원 전용이어서 넣지 못했습니다. 같은 사이트 공개 가격센터의 PP·LLDPE 값은 기존 중국 현물(SunSirs)과 품목이 겹쳐 표에 넣지 않았습니다.",
     "한국비철금속협회(nonferrous.or.kr)는 LME 6개 비철금속(구리·알루미늄·아연·납·니켈·주석) 현물 시세와 월평균, 아연괴 내수 판매가격을 공개합니다. 아연괴 내수가는 고려아연이 제공하는 부가세 별도 국내 유통 기준가입니다.",
     "협회 사이트의 LME 재고량, 귀금속(금·은) 시세, 주간·월간 시황 코멘트는 공개 메뉴에서 확인하지 못했습니다. 통계정보의 비철통계·가격정보 게시판 하위 통계 화면은 서버 오류(VBScript 800a0009)로 열리지 않아, 게시글로 올라온 가격·통계 자료만 사용했습니다.",
     "재생원자재는 한국환경공단 「재활용가능자원 가격조사」(국가승인통계 제392001호)의 월간 공시값입니다. 매월 10일 조사·26일 공표이고, 단위는 원/kg(부가가치세 포함, 물류비 제외)이며 전국 평균입니다. 폐지·철스크랩은 중간가공업체의 미가공 원료 매입가, 폐플라스틱·폐유리병·폐금속캔은 중간가공 후 판매가라서 같은 품목이라도 실제 거래가와 다를 수 있습니다. 2026년 11월분은 11월 25일 순환자원정보센터에 게시됐고 ABS 플레이크는 미공표(―)라 표에서 뺐습니다.",
-    "중국 현물은 SunSirs 일일 리스트(11/27) 값입니다. PP 9,566.67위안(+1.8%), LDPE 10,600.00위안(+1.0%), HDPE 10,050.00위안(+0.1%), PVC 5,085.00위안(+0.1%), 벤젠 7,410.00위안(+0.4%)입니다. 스티렌모노머는 11/27 9,136.00위안(−1.9%)으로 이번에 정정했고, 톨루엔·PMMA·PC는 보합입니다. SunSirs 11/28분(중국 토요일) 값은 공개되지 않았습니다."
+    "중국 현물은 SunSirs 일일 리스트(11/30) 값입니다. PP 9,483.33위안(−0.9%), LDPE 10,866.67위안(+2.5%), HDPE 10,050.00위안(보합), PVC 5,085.00위안(보합), ABS 11,533.33위안(+1.0%), 벤젠 7,410.00위안(보합), 톨루엔 5,833.33위안(−2.5%), 프로필렌 9,089.00위안(−4.1%)입니다. PC·PMMA는 보합입니다."
   ]
 }

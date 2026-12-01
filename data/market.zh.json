@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-01T07:40:00+09:00",
- "asOf": "2026-11-30",
- "asOfNote": "基于 11 月月度结算（12 月 1 日发布）。对于日表和周表，11 月 27 日星期五的收盘值保持原样，而对于月表（periods.monthly），则完全替换为 10 月的确认值以及 11 月的月平均值和月末确认值。油价为EIA每日现货月平均值（WTI 90.43，布伦特95.04美元，截至11/24的17个交易日），因此11/25-27将反映在下次更新中。 LME 和黄金是 Westmetal 确认的 11 月份月平均值，迪拜的月平均值是 Platts 的月平均值（截至 11 月 27 日），石脑油是 CommodityScope 的 11 月份平均值。 11月中国石化行业PPI创月度历史新高（10/31 → 11/30）。谷物方面，FAO 10月指数（11月6日公布）和10月清关进口价格为最新，11月指数于12月4日公布。再生原料方面，韩国环境公社2026年11月数据（11/10调查，11/25公布）为最新，下次公布为12月28日。",
+ "updatedAt": "2026-12-01T11:15:00+09:00",
+ "asOf": "2026-12-01",
+ "asOfNote": "截至 12 月 1 日星期二上午 11 点。汇率变更为韩国进出口银行12月1日公布的交易基准汇率（韩元/美元1,333.70韩元、韩元/日元835.39韩元、韩元/人民币199.92韩元），油价变更为11/30纽约结算价（WTI 1月合约82.40美元、布伦特2月合约90.44美元，最近一个月—1月）合同）。 （到期价格为 95.66 美元）。 LME·SHFE·DCE·ZCE·BDI·CBOT收盘价为11/30，中国现货（SunSirs）为11/30标准，公共采购局为12/1公告。 石脑油 (CommodityScope)、SCFI、CCFI、KCIA 季度（第三季度）、FAO（10 月）、清关进口价格（10 月）和 KAMIS 维持之前的基准日期，因为没有新的公告。再生原料最新信息截至2026年11月（11/10调查，11/25发布），下次公告将于12月28日公布。",
  "periods": {
   "default": "daily",
   "tabs": [
@@ -28,41 +28,41 @@
   ],
   "daily": {
    "label": "日线",
-   "asOf": "2026-11-28",
-   "range": "2026-11-28",
-   "badge": "基于周末（周五收盘价）",
-   "summary": "截至 11 月 28 日星期六。由于周末国内外市场休市，汇率维持在11/27公告的水平（韩元/美元1,342.70韩元，韩元/日元842.95韩元，韩元/人民币201.43韩元），油价收于11/27结算价——WTI 1月合约83.08美元（-0.7%），布伦特原油。其价格为 95.44 美元（−1.2%），迪拜原油价格为 89.00 美元（+2.3%）。由于担心霍尔木兹海峡油轮遇袭事件，布伦特原油价格升至 11 月 9 日以来最高盘中高位，但周末前出现获利了结，全周上涨 3%。贵金属走强，黄金报 3,653.50 美元（+1.0%），白银报 43.75 美元（+1.7%）。 LME方面，有色金属同步反弹，3个月期铜报12,330美元（+3.1%），锡现货报40,275美元（+4.8%），沪铜也紧随其后报93,660元（+4.9%）。在中国现货方面，塑料PP上涨1.8%，LDPE上涨1.0%，而PC和PMMA则持平。航运业打破了连续三周的下跌，SCFI 为 3,569.54（+1.9%），CCFI 为 1,906.81（-0.9%），BDI 为 3,137（-0.5%）。",
+   "asOf": "2026-12-01",
+   "range": "2026-12-01",
+   "badge": "截至12月1日11:00",
+   "summary": "截至12月第一个交易日上午。韩元兑美元开盘强势上涨0.7%，进出口银行12月1日公布价格为1,333.70韩元/美元(11/30 1,341.10韩元)，韩元/日元835.39韩元，韩元/人民币199.92韩元。纽约油价 11 月 30 日收盘涨跌互现——WTI 1 月合约 11 月下跌 21% 至 82.40 美元（-0.8%），创下 2020 年 3 月以来最大月度跌幅，而布伦特 1 月合约到期价格为 95.66 美元，最近的 2 月合约跌至 90.44 美元（-0.4%）。迪拜原油价格为 88.10 美元 (−1.0%)。随着OPEC+将2027年产量基准的决定推迟至明年6月，对中东出口复苏和供应过剩的担忧再次打压价格。贵金属从3,650美元区间回落，黄金报3,601美元(-1.4%)，白银报42.86美元(-2.0%)，LME恢复了上周的大幅上涨，3个月期铜报12,173美元(-1.3%)，铝报2,806美元(-1.0%)(锌+1.0%)。公共采购院的铜排放价格降低至1,799万韩元（-2.3%），铝排放价格降低至460万韩元（-0.7%）。中国现货方面，塑料上涨至LDPE +2.5%和ABS +1.0%，基础油含量疲软至丙烯-4.1%和甲苯-2.5%，中国期货反弹至PP +2.5%和甲醇+3.9%。航运方面，BDI 跌至 3,079（-1.9%），但 11 月份上涨 13.4%。",
    "historyStart": "2026-11-22"
   },
   "weekly": {
    "label": "周",
-   "asOf": "2026-11-27",
-   "range": "2026-11-23 ~ 2026-11-27",
-   "badge": "与上周五相比",
-   "summary": "截止日期为11月第四周（11/23~11/27）。与上周五（11/20）收盘价相比，布伦特原油期货价格从92.57美元上涨3.1%至95.44美元，创下11月第一周的涨幅，WTI原油期货价格下跌0.4%从83.41美元至83.08美元（布伦特-WTI价差为12.36美元）。迪拜石油为 87.41 → 89.00 美元（+1.8%），石脑油 CFR 日本为 805.88 → 827.25 美元（+2.6%），韩元比美元弱 0.9%（1,330.80 → 1,342.70 韩元）。贵金属三周反弹，黄金+3.2%，白银+5.7%（周内黄金被推至3426美元，白银为38.09美元，随后回升），LME铝现货最弱为-6.3%，但3个月合约+0.1%，显示下跌的不是价格而是现货3个月反转的清算（353 → 147.50 美元）。现货铜+0.7%，镍+2.8%，锌+0.2%。中国石化现货价格继续走弱，PP -5.1%、PC -2.6%、苯 -1.7%，而PP主力期货下跌12.4%，是现货跌幅的两倍多。 11月27日，BDI上涨8.3%（开普型+11.6%，巴拿马型+8.2%）从2,898点至3,137点，SCFI较前一周（3,503.78点）上涨1.9%至3,569.54点。",
+   "asOf": "2026-12-01",
+   "range": "2026-11-30 ~ 2026-12-04",
+   "badge": "与上周五（11/27）相比",
+   "summary": "12月的第一周（11/30至12/4）从周一开始进行单日交易。与上周五（11/27）相比，WTI 1 月合约从 83.08 回推至 82.40 美元（-0.8%），布伦特原油价格以最近一个月 2 月合约为基础为 90.84 → 90.44 美元（-0.4%）（1 月合约到期日最后结算价为 95.66 美元）。迪拜原油价格为 89.00 → 88.10 美元（−1.0%），韩元兑美元升值 0.7%（1,342.70 → 1,333.70 韩元）。金属价格恢复了上周 LME 铜现货 12,311.50 → 12,177.00 美元（-1.1%）和铝 2,983.00 → 2,929.00 美元（-1.8%）的大幅上涨，只有锌上涨 +1.0%。贵金属从黄金 3,653.00 跌至 3,601.06 美元（-1.4%），白银从 43.62 跌至 42.855 美元（-1.8%）。中国石化产品的PP、苯和PC价格平静至-0.9%，但丙烯走弱至-4.1%。航运方面，BDI 一天从 3,137 跌至 3,079（-1.9%），但 11 月上涨 13.4%。",
    "highlights": [
     {
-     "title": "布伦特原油95.44美元——11月第一周上涨，霍尔木兹海峡再次脱颖而出",
-     "text": "布伦特1月合约11月27日收于95.44美元，本周上涨3.1%（连续3周收盘下跌）。据库普勒统计，经过霍尔木兹的交通量为战前水平的31%，沙特吉赞炼油厂因11/26袭击事件已部分停止运营。 11月29日OPEC+维持2027年第一季度目标不变，并将产能基线决定推迟至2027年6月。WTI本周下跌0.4%至83.08美元。"
+     "title": "布伦特原油 2 月合约 90.44 美元 — 1 月合约 95.66 美元到期",
+     "text": "布伦特一月合约于11月30日到期，最终结算价为95.66美元（较前一日+0.22美元），最近月份改为2月。 2月合约从90.84美元跌至90.44美元（-0.4%），屏幕上看起来下跌超过5美元的事实是由于更换了月度合约。 1 月和 2 月合约之间的差异（约 5.2 美元）是到期前现货溢价较上周的 4.6 美元略有增加。 11 月份布伦特原油价格下跌近 19%。"
     },
     {
-     "title": "铝-6.3%不是价格，而是反向平仓",
-     "text": "LME铝现货下跌6.3%，从3,184.50美元下跌至2,983.00美元，但3个月合约上涨0.1%至2,835.50美元。下跌完全是逆转，即现货价格比 3 个月合约更贵，从 353 美元跌至 147.50 美元。这是由于 LME 将 11/25 贷款规则阈值从可用库存的 50% 降低至 30%。仓库库存为215,625吨，为19年来最低，其中韩国仓库占42.5%（92,000吨）。"
+     "title": "11 月 WTI 价格为 82.40 美元，-21%——自 2020 年 3 月以来最大月度跌幅",
+     "text": "WTI 1月合约11月30日结算价为82.40美元，一个月内下跌近21%。对中东的出口正在复苏，IEA预测从第四季度开始供应过剩，而OPEC+因伊拉克产能差异而将2027年目标的决定推迟至明年6月6日，从而在周末失去了方向。 12月1日亚洲时段，特朗普总统表示“现在不需要对伊朗采取军事行动”，加剧了市场的疲软。"
     },
     {
-     "title": "中国PP现货-5.1%，主要期货-12.4%",
-     "text": "中国PP现货价格从10,083.33→9,566.67元下跌5.1%，同期主力期货价格从10,083→8,828元下跌12.4%。 11月26日跌至9400元，但周五反弹1.77%。 PC周四周五持平，从14,116.67元至13,750元（-2.6%），苯为-1.7%。"
+     "title": "黄金 3,601 美元，白银 42.86 美元——脱离 3,650 美元的范围",
+     "text": "12月1日上午现货黄金报3601.06美元，较11月28日的3653.50美元下跌1.4%，白银下跌2.0%至42.855美元。 COMEX 黄金 1 月合约也于 11 月 30 日收于 3,618.50 美元，低于 11/27 日的 3,639.60 美元。这一天，随着油价和股票的调整，对安全资产的需求失去了动力。"
     },
     {
-     "title": "量产铜升水500→320美元，两市库存同步增加",
-     "text": "SMM量产权证溢价从历史高位500美元跌至320美元。 LME铜库存本周增加6,950吨至337,925吨，上海库存增加4,631吨至35,477吨。现货价格涨幅有限，从 12,230.50 美元升至 12,311.50 美元（+0.7%）。"
+     "title": "铜-1.1%，库存增加7850吨，量产溢价反弹至340美元",
+     "text": "11 月 30 日，LME 3 个月期铜下跌 1.3%，至 12,173.00 美元，现货价为 12,177.00 美元。 LME库存一周增加7,850吨，从338,325吨增至346,175吨。不过，SMM量产仓单溢价从320美元上涨至340美元，带动了12月中旬之前到货的需求。上海铜（SHFE）也下跌1.1%至92,620元。"
     }
    ],
    "groups": [
     {
      "label": "能源与外汇 — 石油价格和汇率",
-     "prevHeader": "上周星期五 (11/20)",
-     "nowHeader": "本周（11/27）",
+     "prevHeader": "上周五 (11/27)",
+     "nowHeader": "本周最新",
      "rows": [
       {
        "code": "WTI",
@@ -71,30 +71,30 @@
        "grade": "2027年1月合同",
        "unit": "USD/bbl",
        "decimals": 2,
-       "prev": 83.41,
-       "price": 83.08,
-       "changePct": -0.4,
-       "change": -0.33,
-       "note": "1 月合约 11/20 结算价 83.41 美元 → 11/27 结算价 83.08 美元。",
-       "date": "2026-11-27",
-       "sourceName": "新浪财经 NYMEX 实时行情",
-       "sourceUrl": "https://finance.sina.com.cn/futures/quotes/CL.shtml"
+       "prev": 83.08,
+       "price": 82.4,
+       "changePct": -0.82,
+       "change": -0.68,
+       "note": "1 月合约 11/27 结算价 83.08 美元 → 11/30 结算价 82.40 美元。",
+       "date": "2026-11-30",
+       "sourceName": "路透社和 CNBC 引用的 NYMEX 结算价",
+       "sourceUrl": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html"
       },
       {
        "code": "BRENT",
        "name": "布伦特",
        "nameEn": "北海布伦特原油",
-       "grade": "2027年1月合同",
+       "grade": "2027 年 2 月（最早月份）",
        "unit": "USD/bbl",
        "decimals": 2,
-       "prev": 92.57,
-       "price": 95.44,
-       "changePct": 3.1,
-       "change": 2.87,
-       "note": "1 月合约 11/20 92.57 美元 → 11/27 95.44 美元。",
-       "date": "2026-11-27",
-       "sourceName": "新浪财经ICE实时价格",
-       "sourceUrl": "https://finance.sina.com.cn/futures/quotes/OIL.shtml"
+       "prev": 90.84,
+       "price": 90.44,
+       "changePct": -0.44,
+       "change": -0.4,
+       "note": "二月合约（最早月份）11/27 $90.84 → 11/30 $90.44。一月合约于 11 月 30 日到期，价格为 95.66 美元。",
+       "date": "2026-11-30",
+       "sourceName": "路透社和市场观察引用的ICE布伦特原油结算价",
+       "sourceUrl": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html"
       },
       {
        "code": "DUBAI",
@@ -103,12 +103,12 @@
        "grade": "现货（新加坡预估价）",
        "unit": "USD/bbl",
        "decimals": 2,
-       "prev": 87.41,
-       "price": 89.0,
-       "changePct": 1.82,
-       "change": 1.59,
-       "note": "Offinet 11/20 $87.41 → 11/27 $89.00。",
-       "date": "2026-11-27",
+       "prev": 89.0,
+       "price": 88.1,
+       "changePct": -1.01,
+       "change": -0.9,
+       "note": "Offinet 11/27 $89.00 → 11/30 $88.10。",
+       "date": "2026-11-30",
        "sourceName": "Offinet（韩国国家石油公司）国际原油价格",
        "sourceUrl": "https://www.opinet.co.kr/gloptotSelect.do"
       },
@@ -119,11 +119,11 @@
        "grade": "CFR日本公开评估价",
        "unit": "USD/t",
        "decimals": 2,
-       "prev": 805.88,
+       "prev": 827.25,
        "price": 827.25,
-       "changePct": 2.65,
-       "change": 21.37,
-       "note": "11/20 805.88 美元 → 11/27 CFR 日本估价 827.25 美元（+6.00 美元）。 11/26 MOPJ 为 821.25 美元。",
+       "changePct": 0.0,
+       "change": 0.0,
+       "note": "11/30 估值尚未公布，因此 11/27 仍维持在 827.25 美元。",
        "date": "2026-11-27",
        "sourceName": "CommodityScope 石脑油 CFR 日本评估价",
        "sourceUrl": "https://commodityscope.com/prices/japan-cfr-naphtha"
@@ -135,21 +135,21 @@
        "grade": "基准汇率",
        "unit": "韩元",
        "decimals": 2,
-       "prev": 1330.8,
-       "price": 1342.7,
-       "changePct": 0.89,
-       "change": 11.9,
-       "note": "11/20通知1,330.80韩元 → 11/27通知1,342.70韩元。",
-       "date": "2026-11-27",
+       "prev": 1342.7,
+       "price": 1333.7,
+       "changePct": -0.67,
+       "change": -9.0,
+       "note": "11/27通知1,342.70韩元 → 12/1通知1,333.70韩元。",
+       "date": "2026-12-01",
        "sourceName": "韩国进出口银行公布销售标准费率",
-       "sourceUrl": "https://www.koreaexim.go.kr/ir/HPHKIR020M01?apino=2&viewtype=C"
+       "sourceUrl": "https://www.koreaexim.go.kr/wg/HPHKWG057M01"
       }
      ]
     },
     {
      "label": "金属 — 金属和贵金属",
-     "prevHeader": "上周星期五 (11/20)",
-     "nowHeader": "本周（11/27）",
+     "prevHeader": "上周五 (11/27)",
+     "nowHeader": "本周最新",
      "rows": [
       {
        "code": "AU",
@@ -158,14 +158,14 @@
        "grade": "现货黄金/美元",
        "unit": "USD/oz",
        "decimals": 2,
-       "prev": 3538.19,
-       "price": 3653.0,
-       "changePct": 3.24,
-       "change": 114.81,
-       "note": "11/20 $3,538.19 → 11/27 纽约现货收盘价 $3,653.00。本周触及 3,426 美元（15 个月低点）后，三周内首次出现每周上涨。",
-       "date": "2026-11-27",
-       "sourceName": "GoldPrice.com 实时现货",
-       "sourceUrl": "https://www.goldprice.com/"
+       "prev": 3653.0,
+       "price": 3601.06,
+       "changePct": -1.42,
+       "change": -51.94,
+       "note": "11/27 现货收盘价 3,653.00 美元 → 12/1 现货收盘价 3,601.06 美元。 COMEX 1 月合约 11/30 3,618.50 美元。",
+       "date": "2026-12-01",
+       "sourceName": "瑞讯实时现货",
+       "sourceUrl": "https://forex-data-feed.swissquote.com/public-quotes/bboquotes/instrument/XAU/USD"
       },
       {
        "code": "AG",
@@ -174,14 +174,14 @@
        "grade": "现货 XAG/美元",
        "unit": "USD/oz",
        "decimals": 2,
-       "prev": 41.26,
-       "price": 43.62,
-       "changePct": 5.72,
-       "change": 2.36,
-       "note": "11/20 41.26 美元 → 11/27 纽约现货收盘价 43.62 美元（+2.36 美元）。 11月25日触及38.09美元低点后，连续三天上涨。",
-       "date": "2026-11-27",
-       "sourceName": "GoldPrice.com 实时现货",
-       "sourceUrl": "https://www.goldprice.com/"
+       "prev": 43.62,
+       "price": 42.855,
+       "changePct": -1.75,
+       "change": -0.77,
+       "note": "11/27 $43.62 → 12/1 $42.855。 COMEX 白银 11/30 42.895 美元。",
+       "date": "2026-12-01",
+       "sourceName": "瑞讯实时现货",
+       "sourceUrl": "https://forex-data-feed.swissquote.com/public-quotes/bboquotes/instrument/XAU/USD"
       },
       {
        "code": "CU",
@@ -190,12 +190,12 @@
        "grade": "LME现货结算价",
        "unit": "USD/t",
        "decimals": 2,
-       "prev": 12230.5,
-       "price": 12311.5,
-       "changePct": 0.66,
-       "change": 81.0,
-       "note": "LME 现货 11/20 12,230.50 美元 → 11/27 12,311.50 美元。",
-       "date": "2026-11-27",
+       "prev": 12311.5,
+       "price": 12177.0,
+       "changePct": -1.09,
+       "change": -134.5,
+       "note": "LME 现货 11/27 12,311.50 美元 → 11/30 12,177.00 美元。",
+       "date": "2026-11-30",
        "sourceName": "韩国价格信息（KPI）LME现货价格",
        "sourceUrl": "https://www.kpi.or.kr/www/lme.asp?CFG_CD=con_09"
       },
@@ -206,12 +206,12 @@
        "grade": "LME现货结算价",
        "unit": "USD/t",
        "decimals": 2,
-       "prev": 3184.5,
-       "price": 2983.0,
-       "changePct": -6.33,
-       "change": -201.5,
-       "note": "LME 现货 11/20 $3,184.50 → 11/27 $2,983.00。",
-       "date": "2026-11-27",
+       "prev": 2983.0,
+       "price": 2929.0,
+       "changePct": -1.81,
+       "change": -54.0,
+       "note": "LME 现货 11/27 $2,983.00 → 11/30 $2,929.00。",
+       "date": "2026-11-30",
        "sourceName": "韩国价格信息（KPI）LME现货价格",
        "sourceUrl": "https://www.kpi.or.kr/www/lme.asp?CFG_CD=con_09"
       },
@@ -222,12 +222,12 @@
        "grade": "LME现货结算价",
        "unit": "USD/t",
        "decimals": 2,
-       "prev": 3670.0,
-       "price": 3677.0,
-       "changePct": 0.19,
-       "change": 7.0,
-       "note": "LME 现货 11/20 $3,670.00 → 11/27 $3,677.00。",
-       "date": "2026-11-27",
+       "prev": 3677.0,
+       "price": 3715.0,
+       "changePct": 1.03,
+       "change": 38.0,
+       "note": "LME 现货 11/27 3,677.00 美元 → 11/30 3,715.00 美元。",
+       "date": "2026-11-30",
        "sourceName": "韩国价格信息（KPI）LME现货价格",
        "sourceUrl": "https://www.kpi.or.kr/www/lme.asp?CFG_CD=con_09"
       },
@@ -238,12 +238,12 @@
        "grade": "LME现货结算价",
        "unit": "USD/t",
        "decimals": 2,
-       "prev": 15310.0,
-       "price": 15745.0,
-       "changePct": 2.84,
-       "change": 435.0,
-       "note": "LME 现货 11/20 15,310.00 美元 → 11/27 15,745.00 美元。",
-       "date": "2026-11-27",
+       "prev": 15745.0,
+       "price": 15720.0,
+       "changePct": -0.16,
+       "change": -25.0,
+       "note": "LME 现货 11/27 15,745.00 美元 → 11/30 15,720.00 美元。",
+       "date": "2026-11-30",
        "sourceName": "韩国价格信息（KPI）LME现货价格",
        "sourceUrl": "https://www.kpi.or.kr/www/lme.asp?CFG_CD=con_09"
       }
@@ -251,8 +251,8 @@
     },
     {
      "label": "PETROCHEM — 石化和塑料（中国现货）",
-     "prevHeader": "上周星期五 (11/20)",
-     "nowHeader": "本周（11/27）",
+     "prevHeader": "上周五 (11/27)",
+     "nowHeader": "本周最新",
      "rows": [
       {
        "code": "BZ",
@@ -261,12 +261,12 @@
        "grade": "中国纯苯现货",
        "unit": "RMB/t",
        "decimals": 2,
-       "prev": 7536.67,
+       "prev": 7410.0,
        "price": 7410.0,
-       "change": -126.67,
-       "changePct": -1.68,
-       "note": "中国现货11/20 7,536.67元→11/27 7,410.00元。",
-       "date": "2026-11-27",
+       "change": 0.0,
+       "changePct": 0.0,
+       "note": "中国现货11/27 7,410.00元→11/30 7,410.00元（持平）。",
+       "date": "2026-11-30",
        "sourceName": "SunSirs·同花顺中国现货价格",
        "sourceUrl": "https://www.sunsirs.com/"
       },
@@ -277,12 +277,12 @@
        "grade": "中国PP现货",
        "unit": "RMB/t",
        "decimals": 2,
-       "prev": 10083.33,
-       "price": 9566.67,
-       "change": -516.66,
-       "changePct": -5.12,
-       "note": "中国现货11/20 10,083.33元→11/27 9,566.67元。",
-       "date": "2026-11-27",
+       "prev": 9566.67,
+       "price": 9483.33,
+       "change": -83.34,
+       "changePct": -0.87,
+       "note": "中国现货11/27 9,566.67元→11/30 9,483.33元。",
+       "date": "2026-11-30",
        "sourceName": "SunSirs·同花顺中国现货价格",
        "sourceUrl": "https://www.sunsirs.com/"
       },
@@ -293,12 +293,12 @@
        "grade": "中国PC现货",
        "unit": "RMB/t",
        "decimals": 2,
-       "prev": 14116.67,
+       "prev": 13750.0,
        "price": 13750.0,
-       "change": -366.67,
-       "changePct": -2.6,
-       "note": "中国现货11/20 14,116.67元→11/27 13,750.00元（持平）。",
-       "date": "2026-11-27",
+       "change": 0.0,
+       "changePct": 0.0,
+       "note": "中国现货11/27 13,750.00元→11/30 13,750.00元（持平）。",
+       "date": "2026-11-30",
        "sourceName": "太阳先生·隆众资讯中国现货价格",
        "sourceUrl": "https://www.sunsirs.com/"
       }
@@ -306,8 +306,8 @@
     },
     {
      "label": "运输和谷物 — 运输和谷物",
-     "prevHeader": "上周星期五 (11/20)",
-     "nowHeader": "本周（11/27）",
+     "prevHeader": "上周五 (11/27)",
+     "nowHeader": "本周最新",
      "rows": [
       {
        "code": "BDI",
@@ -316,14 +316,14 @@
        "grade": "波罗的海干货",
        "unit": "点",
        "decimals": 0,
-       "prev": 2898,
-       "price": 3137,
-       "changePct": 8.25,
-       "change": 239,
-       "note": "11/20 2,898 点 → 11/27 3,137 点。",
-       "date": "2026-11-27",
-       "sourceName": "波罗的海航运交易所（路透社·TradingEconomics整理）",
-       "sourceUrl": "https://ko.tradingeconomics.com/commodity/baltic"
+       "prev": 3137,
+       "price": 3079,
+       "changePct": -1.85,
+       "change": -58,
+       "note": "波罗的海指数 11/27 3,137 → 11/30 3,079 点。",
+       "date": "2026-11-30",
+       "sourceName": "波罗的海航运交易所（路透社和TradingEconomics整理）",
+       "sourceUrl": "https://www.balticexchange.com/en/data-services/marketinformation0.html"
       },
       {
        "code": "BCI",
@@ -332,14 +332,14 @@
        "grade": "海岬型船",
        "unit": "点",
        "decimals": 0,
-       "prev": 4502,
-       "price": 5023,
-       "changePct": 11.57,
-       "change": 521,
-       "note": "11/20 4,502 点 → 11/27 5,023 点。",
-       "date": "2026-11-27",
-       "sourceName": "希腊航运新闻每周波罗的海指数报告（第 47 周）",
-       "sourceUrl": "https://www.hellenicshippingnews.com/wp-content/uploads/2026/11/ADVANCED-MARKET-REPORT-WEEK-47.pdf"
+       "prev": 5023,
+       "price": 4846,
+       "changePct": -3.52,
+       "change": -177,
+       "note": "波罗的海海岬型船 11/27 5,023 → 11/30 4,846 点。",
+       "date": "2026-11-30",
+       "sourceName": "波罗的海航运交易所（路透社和TradingEconomics整理）",
+       "sourceUrl": "https://www.balticexchange.com/en/data-services/marketinformation0.html"
       },
       {
        "code": "BPI",
@@ -348,14 +348,14 @@
        "grade": "巴拿马型",
        "unit": "点",
        "decimals": 0,
-       "prev": 2140,
-       "price": 2315,
-       "changePct": 8.18,
-       "change": 175,
-       "note": "11/20 2,140 点 → 11/27 2,315 点。",
-       "date": "2026-11-27",
-       "sourceName": "希腊航运新闻每周波罗的海指数报告（第 47 周）",
-       "sourceUrl": "https://www.hellenicshippingnews.com/wp-content/uploads/2026/11/ADVANCED-MARKET-REPORT-WEEK-47.pdf"
+       "prev": 2315,
+       "price": 2345,
+       "changePct": 1.3,
+       "change": 30,
+       "note": "波罗的海巴拿马型 11/27 2,315 → 11/30 2,345 点。",
+       "date": "2026-11-30",
+       "sourceName": "波罗的海航运交易所（路透社和TradingEconomics整理）",
+       "sourceUrl": "https://www.balticexchange.com/en/data-services/marketinformation0.html"
       },
       {
        "code": "BSI",
@@ -364,14 +364,14 @@
        "grade": "超灵便型散货船",
        "unit": "点",
        "decimals": 0,
-       "prev": 1810,
-       "price": 1818,
-       "changePct": 0.44,
-       "change": 8,
-       "note": "11/20 1,810 点 → 11/27 1,818 点。",
-       "date": "2026-11-27",
-       "sourceName": "希腊航运新闻每周波罗的海指数报告（第 47 周）",
-       "sourceUrl": "https://www.hellenicshippingnews.com/wp-content/uploads/2026/11/ADVANCED-MARKET-REPORT-WEEK-47.pdf"
+       "prev": 1818,
+       "price": 1814,
+       "changePct": -0.22,
+       "change": -4,
+       "note": "波罗的海超灵便型船舶 11/27 1,818 → 11/30 1,814 点。",
+       "date": "2026-11-30",
+       "sourceName": "波罗的海航运交易所（路透社和TradingEconomics整理）",
+       "sourceUrl": "https://www.balticexchange.com/en/data-services/marketinformation0.html"
       },
       {
        "code": "ZS",
@@ -380,52 +380,32 @@
        "grade": "CBOT 1月合约",
        "unit": "¢/bu",
        "decimals": 2,
-       "prev": 1220.75,
-       "price": 1266.25,
-       "changePct": 3.73,
-       "change": 45.5,
-       "note": "CBOT 大豆 1 月合约 11/20 1,220.75 美分 → 11/27 1,266.25 美分。",
-       "date": "2026-11-27",
-       "sourceName": "CME CBOT收盘价（KOIMA·路透社摘要）",
-       "sourceUrl": "https://www.koimaindex.com/koimaindex/koima/price/retrieveList.do"
+       "prev": 1266.25,
+       "price": 1261.0,
+       "changePct": -0.41,
+       "change": -5.25,
+       "note": "CBOT 大豆 1 月合约 11/27 1,266.25 美分 → 11/30 1,261.00 美分。",
+       "date": "2026-11-30",
+       "sourceName": "CBOT 大豆 1 月合约收盘价（ATFIS 摘要）",
+       "sourceUrl": "https://www.atfis.or.kr/home/commodity.do"
       }
      ]
     }
    ],
    "chips": {
-    "label": "石化日报（SunSirs中国现货·11/27）",
-    "note": "《太阳先生》11/27现货价格波动率（11/28查看）。甲苯、PC和PMMA类似。",
+    "label": "石化日报（SunSirs中国现货·11/30）",
+    "note": "《太阳先生》11/30现货价格波动率（12/1查看）。苯、PC、PMMA、HDPE、PVC均呈扁平状。",
     "items": [
      {
-      "name": "PP",
-      "changePct": 1.77
-     },
-     {
-      "name": "丙烯",
-      "changePct": 1.64
-     },
-     {
       "name": "LDPE",
-      "changePct": 0.95
-     },
-     {
-      "name": "苯",
-      "changePct": 0.36
+      "changePct": 2.52
      },
      {
       "name": "ABS",
-      "changePct": 0.15
+      "changePct": 1.02
      },
      {
-      "name": "HDPE",
-      "changePct": 0.12
-     },
-     {
-      "name": "PVC",
-      "changePct": 0.1
-     },
-     {
-      "name": "甲苯",
+      "name": "苯",
       "changePct": 0.0
      },
      {
@@ -435,13 +415,33 @@
      {
       "name": "PMMA",
       "changePct": 0.0
+     },
+     {
+      "name": "HDPE",
+      "changePct": 0.0
+     },
+     {
+      "name": "PVC",
+      "changePct": 0.0
+     },
+     {
+      "name": "PP",
+      "changePct": -0.87
+     },
+     {
+      "name": "甲苯",
+      "changePct": -2.51
+     },
+     {
+      "name": "丙烯",
+      "changePct": -4.11
      }
     ],
     "sourceName": "太阳先生中国现货价格",
     "sourceUrl": "https://www.sunsirs.com/kr/sdetail-day--.html"
    },
-   "prevHeader": "上周星期五 (11/20)",
-   "nowHeader": "本周（11/27）"
+   "prevHeader": "上周五 (11/27)",
+   "nowHeader": "本周最新"
   },
   "monthly": {
    "label": "每月",
@@ -1669,23 +1669,23 @@
  },
  "weeklyTrend": [
   {
-   "name": "布伦特",
-   "changePct": 3.1,
-   "unit": "周"
-  },
-  {
-   "name": "银",
-   "changePct": 5.72,
+   "name": "丙烯",
+   "changePct": -4.11,
    "unit": "周"
   },
   {
    "name": "铝",
-   "changePct": -6.33,
+   "changePct": -1.81,
    "unit": "周"
   },
   {
-   "name": "中文PP",
-   "changePct": -5.12,
+   "name": "银",
+   "changePct": -1.75,
+   "unit": "周"
+  },
+  {
+   "name": "黄金",
+   "changePct": -1.42,
    "unit": "周"
   }
  ],
@@ -1694,124 +1694,124 @@
    "id": "wti",
    "code": "WTI",
    "name": "西德克萨斯中质原油",
-   "price": 83.08,
+   "price": 82.4,
    "unit": "USD/bbl",
    "decimals": 2,
-   "change": -0.6,
-   "changePct": -0.72,
-   "changeBasis": "与前一日结算价（11/25）相比——11/26感恩节收盘",
+   "change": -0.68,
+   "changePct": -0.82,
+   "changeBasis": "与前一日结算价相比（11/27）",
    "contract": "2027年1月合同",
-   "date": "2026-11-27",
-   "sourceName": "路透社/新华社 NYMEX 结算价（与雅虎财经 CL=F 一致）",
-   "sourceUrl": "https://finance.yahoo.com/quote/CL=F",
-   "note": "WTI 1月11/27结算价最新结算价为83.08美元（由于感恩节假期，较11/25美元83.68美元下跌0.60美元，跌幅为0.72%）。 11 月 30 日，其在亚洲电子市场的交易价格为 83 美元中间区间（83.29 美元，较前一交易日结算价上涨 0.25%）。 1月WTI合约的到期日为12月中旬，因此尚未展期。"
+   "date": "2026-11-30",
+   "sourceName": "路透社和 CNBC 引用的 NYMEX 11/30 结算价",
+   "sourceUrl": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html",
+   "note": "11/30 WTI 1 月合约结算价为 82.40 美元（11/27 为 83.08 美元，下跌 0.68 美元·0.82%）。 11月下跌近21%，创2020年3月以来最大单月跌幅。周末，随着OPEC+将2027年产能基准的决定推迟至明年6月，对中东出口复苏和供应过剩的担忧重新浮现，而12月1日亚洲市场，因特朗普总统表示“现在没有必要对伊朗采取军事行动”，疲软持续。一月份的合同将于12月21日到期。"
   },
   {
    "id": "brent",
    "code": "BRENT",
    "name": "北海布伦特原油",
-   "price": 95.44,
+   "price": 90.44,
    "unit": "USD/bbl",
    "decimals": 2,
-   "change": -1.13,
-   "changePct": -1.17,
-   "changeBasis": "与前一日结算价相比（11/25） — 11/26 收盘",
-   "contract": "2027 年 1 月合同（11/30 到期）",
-   "date": "2026-11-27",
-   "sourceName": "路透社/新华社 ICE布伦特原油结算价",
-   "sourceUrl": "https://www.cnbc.com/2026/11/27/brent-oil-wti-hormuz-middle-east.html",
-   "note": "布伦特 1 月合约 11 月 27 日最新结算价为 95.44 美元（−1.13 美元，−1.2%）。 1月合约的最后一个交易日是11月30日，11月30日亚洲市场的交易价格为94.90美元。 2月合约，即新近月合约，11月27日收盘于90.84美元，11月30日亚洲市场收盘于91.03美元。 1 月和 2 月合约之间的差异（约 4.6 美元）是现货溢价，并且由于大多数屏幕从 12 月 1 日起改为 2 月合约，布伦特原油价格出现约 4.6 美元下跌的原因不是价格下跌，而是展期。"
+   "change": -0.4,
+   "changePct": -0.44,
+   "changeBasis": "与前一日（11/27）2月合约收盘价相比",
+   "contract": "2027 年 2 月（最早月份）",
+   "date": "2026-11-30",
+   "sourceName": "路透和市场观察报出的 ICE 布伦特 11/30 结算价",
+   "sourceUrl": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html",
+   "note": "布伦特原油最后结算价为 95.66 美元，1 月到期日为 11 月 30 日，结算基准更改为最近一个月的 2 月。 2 月合约从 11/27 的 90.84 美元下跌 0.40 美元（0.44%）至 11/30 的 90.44 美元。屏幕上出现布伦特原油从95美元区间跌至90美元区间的原因并不是因为价格下跌，而是因为1月合约到期和月度合约交换。 11 月份布伦特原油价格下跌近 19%。"
   },
   {
    "id": "dubai",
    "code": "DUBAI",
    "name": "迪拜石油公司",
-   "price": 89.0,
+   "price": 88.1,
    "unit": "USD/bbl",
    "decimals": 2,
-   "change": 2.0,
-   "changePct": 2.3,
-   "changeBasis": "与前一天相比（11/26）",
+   "change": -0.9,
+   "changePct": -1.01,
+   "changeBasis": "与前一天相比（11/27）",
    "contract": "现货（预计新加坡成交价）",
-   "date": "2026-11-27",
+   "date": "2026-11-30",
    "sourceName": "Offinet（韩国国家石油公司）国际原油价格",
    "sourceUrl": "https://www.opinet.co.kr/gloptotSelect.do",
-   "note": "Offinet 通知 11/27 $89.00 是最新的 (11/26 $87.00, +$2.00·+2.3%)。 Offinet 会在周二和周六进行研究，并在第二天发布，因此 11/28-29 的当地价格将在 12/1（周二）发布。在同一张表中，11/27 布伦特原油期货价格为 95.44 美元，WTI 期货价格为 83.08 美元。"
+   "note": "Offinet通知11/30 $88.10是最新的（11/27 $89.00，下降$0.90·1.0%）。 Offinet周二周六进行调研，第二天发布，所以没有周末（11/28-29）信息，11/30信息发布于12/2（周三）。在同一张表中，11/30 布伦特原油期货价格为 95.66 美元（一月到期），WTI 期货价格为 82.40 美元。"
   },
   {
    "id": "usdkrw",
    "code": "USD/KRW",
    "name": "韩元·美元",
-   "price": 1341.1,
+   "price": 1333.7,
    "unit": "韩元",
    "decimals": 2,
-   "change": -1.6,
-   "changePct": -0.12,
-   "changeBasis": "准备前一天的通知（11/27）",
-   "date": "2026-11-30",
+   "change": -7.4,
+   "changePct": -0.55,
+   "changeBasis": "准备前一天的通知（11/30）",
+   "date": "2026-12-01",
    "sourceName": "韩国进出口银行公布销售标准费率",
    "sourceUrl": "https://www.koreaexim.go.kr/wg/HPHKWG057M01",
-   "note": "韩国进出口银行公布的11/30交易基准汇率为1,341.10韩元(11/27为1,342.70韩元，下跌1.60韩元，0.12%)。 11月30日，首尔外汇市场上午9点15分跌至1,336.10韩元，随后反转，银行公告（韩亚银行）报1,341.30韩元。"
+   "note": "韩国进出口银行12月1日公布的交易基准汇率为1,333.70韩元（11月30日1,341.10韩元，下跌7.40韩元，0.55%）。 12月1日首尔外汇市场交易在1,330韩元左右，第一轮银行公告在1,326~1,328韩元区间（友利银行1,328.00韩元，釜山银行1,326.65韩元）。该通知与窗口通知不同，因为它是前一天市场的加权平均值。"
   },
   {
    "id": "jpykrw100",
    "code": "JPY/KRW",
    "name": "元·日元（100日元）",
-   "price": 840.92,
+   "price": 835.39,
    "unit": "韩元/100日元",
    "decimals": 2,
-   "change": -2.03,
-   "changePct": -0.24,
-   "changeBasis": "准备前一天的通知（11/27）",
-   "date": "2026-11-30",
+   "change": -5.53,
+   "changePct": -0.66,
+   "changeBasis": "准备前一天的通知（11/30）",
+   "date": "2026-12-01",
    "sourceName": "韩国进出口银行公布销售标准费率",
    "sourceUrl": "https://www.koreaexim.go.kr/wg/HPHKWG057M01",
-   "note": "以100日元为基准。 11/30通知840.92韩元（11/27 842.95韩元，下降2.03韩元）。"
+   "note": "以 100 日元为基准。 12/1公布的价格为835.39韩元（11/30 840.92韩元，下降5.53韩元）。"
   },
   {
    "id": "cnykrw",
    "code": "CNY/KRW",
    "name": "韩元，元",
-   "price": 201.24,
+   "price": 199.92,
    "unit": "韩元/元",
    "decimals": 2,
-   "change": -0.19,
-   "changePct": -0.09,
-   "changeBasis": "准备前一天的通知（11/27）",
-   "date": "2026-11-30",
+   "change": -1.32,
+   "changePct": -0.66,
+   "changeBasis": "准备前一天的通知（11/30）",
+   "date": "2026-12-01",
    "sourceName": "韩国进出口银行公布销售标准费率",
    "sourceUrl": "https://www.koreaexim.go.kr/wg/HPHKWG057M01",
-   "note": "以人民币 (CNH) 为基础。 11/30通知201.24韩元（11/27 201.43韩元，下降0.19韩元）。"
+   "note": "以人民币 (CNH) 为基础。 12/1公布的价格为199.92韩元（11/30 201.24韩元，下降1.32韩元）。"
   },
   {
    "id": "btc",
    "code": "BTC",
    "name": "比特币",
-   "price": 59842,
+   "price": 59547,
    "unit": "USD",
    "decimals": 0,
-   "change": 534,
-   "changePct": 0.9,
-   "changeBasis": "24小时比较（CoinGecko，11/30 11:13）",
-   "date": "2026-11-30",
+   "change": -373.0,
+   "changePct": -0.62,
+   "changeBasis": "24小时比较（CoinGecko，12月1日 11:15）",
+   "date": "2026-12-01",
    "sourceName": "CoinGecko 现货价格",
    "sourceUrl": "https://www.coingecko.com/en/coins/bitcoin",
-   "note": "CoinGecko 美元现货价格为 59,841.53 美元（24 小时 +0.9%，7 天 +2.2%，24 小时范围 $58,318 - $60,870）。与此同时，Upbit 韩元为 81,377,000 韩元（−0.10%），泡菜溢价为 +1.48%。"
+   "note": "CoinGecko 美元现货 59,547 美元（24 小时内-0.62%）。同时，为78,952,796韩元，比换算成交易标准汇率的美元价格（1,333.70韩元）低0.59%（反向溢价）。"
   },
   {
    "id": "eth",
    "code": "ETH",
    "name": "以太坊",
-   "price": 1651,
+   "price": 1667,
    "unit": "USD",
    "decimals": 0,
-   "change": 7,
-   "changePct": 0.4,
-   "changeBasis": "24小时比较（CoinGecko，11/30 11:14）",
-   "date": "2026-11-30",
+   "change": 14.26,
+   "changePct": 0.86,
+   "changeBasis": "24小时比较（CoinGecko，12月1日 11:15）",
+   "date": "2026-12-01",
    "sourceName": "CoinGecko 现货价格",
    "sourceUrl": "https://www.coingecko.com/en/coins/ethereum",
-   "note": "CoinGecko 美元现货 1,650.79 美元（24 小时 +0.4%，7 天 +3.8%）。与此同时，Upbit 韩元为 2,246,000 韩元（−0.09%），泡菜溢价为 +1.87%。"
+   "note": "CoinGecko 美元现货 1,667.15 美元（24 小时内上涨 0.86%）。与此同时，韩元为2,210,480韩元，泡菜溢价为-0.58%。"
   }
  ],
  "commodities": [
@@ -1821,15 +1821,15 @@
    "nameEn": "Gold",
    "group": "metal",
    "grade": "1 金衡盎司现货",
-   "price": 3653.5,
+   "price": 3601.06,
    "unit": "USD/oz",
-   "change": 37.04,
-   "changePct": 1.02,
-   "changeBasis": "与前一天的快照相比（11/27）",
-   "date": "2026-11-27",
+   "change": -52.44,
+   "changePct": -1.44,
+   "changeBasis": "与上一个快照相比 (11/28 11:10)",
+   "date": "2026-12-01",
    "sourceName": "瑞讯实时现货（XAU/美元）",
    "sourceUrl": "https://forex-data-feed.swissquote.com/public-quotes/bboquotes/instrument/XAU/USD",
-   "note": "瑞讯现货 3,653.50 美元（11/28 11:10，买入/卖出中位价）。较前一早的 3,616.46 美元上涨 1.0%。 COMEX 黄金 1 月合约 11 月 27 日收盘价为 3,668.50 美元。"
+   "note": "瑞讯现货价格为 3,601.06 美元（12 月 1 日 11:15，买入/卖出中位价），较上午 11 月 28 日的 3,653.50 美元下跌 1.4%。 COMEX 黄金 1 月合约 11 月 30 日收于 3,618.50 美元（11/27 为 3,639.60 美元，-0.6%），并于 12 月 1 日在亚洲市场被推升至 3,600 美元水平。"
   },
   {
    "code": "AG",
@@ -1837,15 +1837,15 @@
    "nameEn": "Silver",
    "group": "metal",
    "grade": "1 金衡盎司现货",
-   "price": 43.75,
+   "price": 42.855,
    "unit": "USD/oz",
-   "change": 0.74,
-   "changePct": 1.72,
-   "changeBasis": "与前一天的快照相比（11/27）",
-   "date": "2026-11-27",
+   "change": -0.9,
+   "changePct": -2.05,
+   "changeBasis": "与上一个快照相比 (11/28 11:10)",
+   "date": "2026-12-01",
    "sourceName": "瑞讯实时现货（XAG/美元）",
-   "sourceUrl": "https://forex-data-feed.swissquote.com/public-quotes/bboquotes/instrument/XAG/USD",
-   "note": "瑞讯现货 43.75 美元（11/28 11:10）。较前一早的 43.01 美元上涨 1.7%，一周上涨 6.0%。"
+   "sourceUrl": "https://forex-data-feed.swissquote.com/public-quotes/bboquotes/instrument/XAU/USD",
+   "note": "瑞讯现货价格为 42.855 美元（12 月 1 日 11:15），较 11 月 28 日的 43.75 美元下跌 2.0%。 COMEX 白银于 11 月 30 日收于 42.895 美元（11 月 27 日收于 43.167 美元）。"
   },
   {
    "code": "CU",
@@ -1853,15 +1853,15 @@
    "nameEn": "Copper",
    "group": "metal",
    "grade": "LME 3 个月期货",
-   "price": 12330.0,
+   "price": 12173.0,
    "unit": "USD/t",
-   "change": 370.0,
-   "changePct": 3.09,
-   "changeBasis": "与前一日官方价格相比（11/26）",
-   "date": "2026-11-27",
+   "change": -157.0,
+   "changePct": -1.27,
+   "changeBasis": "与前一天（11/27）官方价格相比",
+   "date": "2026-11-30",
    "sourceName": "LME官方价格（Westmetal表）",
    "sourceUrl": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Cu_cash",
-   "note": "LME 铜 3 个月期货 11/27 官方价格 12,330.00 美元（11/26 11,960.00 美元，+3.1%）。现货结算价为12,311.50美元，库存为338,325吨。从 11 月 25 日的 11,758 美元开始，两天内上涨了 4.9%。"
+   "note": "11/30 LME 铜 3 个月官方价格为 12,173.00 美元（11/27 12,330.00 美元，157.00 美元，下跌 1.3%）。现货结算价为12,177.00美元，库存为346,175吨（+7,850吨）。"
   },
   {
    "code": "AL",
@@ -1869,15 +1869,15 @@
    "nameEn": "Aluminum",
    "group": "metal",
    "grade": "LME 3 个月期货",
-   "price": 2835.5,
+   "price": 2806.0,
    "unit": "USD/t",
-   "change": 15.0,
-   "changePct": 0.53,
-   "changeBasis": "与前一日官方价格相比（11/26）",
-   "date": "2026-11-27",
+   "change": -29.5,
+   "changePct": -1.04,
+   "changeBasis": "与前一天（11/27）官方价格相比",
+   "date": "2026-11-30",
    "sourceName": "LME官方价格（Westmetal表）",
    "sourceUrl": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Al_cash",
-   "note": "LME 铝 3 个月期货 11/27 官方价格 2,835.50 美元（11/26 2,820.50 美元，+0.5%）。现货付款为2,983.00美元，库存为215,625吨。"
+   "note": "11月30日LME铝3个月官方价格为2,806.00美元（11月27日2,835.50美元，下跌29.50美元·1.0%）。现货结算价为 2,929.00 美元，库存为 215,025 吨（−600 吨）。"
   },
   {
    "code": "ZN",
@@ -1885,16 +1885,16 @@
    "nameEn": "Zinc",
    "group": "metal",
    "grade": "LME 现货（官方现金）",
-   "price": 3677.0,
+   "price": 3715.0,
    "unit": "USD/t",
    "decimals": 1,
-   "change": 31.0,
-   "changePct": 0.85,
-   "changeBasis": "与前一日官方价格相比（11/26）",
-   "date": "2026-11-27",
+   "change": 38.0,
+   "changePct": 1.03,
+   "changeBasis": "与前一天（11/27）官方价格相比",
+   "date": "2026-11-30",
    "sourceName": "LME官方价格（Westmetal表）",
    "sourceUrl": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Zn_cash",
-   "note": "LME 锌现货结算价 11/27 3,677.00 美元（11/26 3,646.00 美元，+0.9%）。 3 个月的期货付款为 3,565.00 美元。"
+   "note": "11/30 LME 锌现货结算价为 3,715.00 美元（11/27 为 3,677.00 美元，上涨 38.00 美元·1.0%）。 3 个月期期货合约价格为 3,592.50 美元。"
   },
   {
    "code": "PB",
@@ -1902,16 +1902,16 @@
    "nameEn": "Lead",
    "group": "metal",
    "grade": "LME 现货（官方现金）",
-   "price": 1840.0,
+   "price": 1835.0,
    "unit": "USD/t",
    "decimals": 1,
-   "change": -4.0,
-   "changePct": -0.22,
-   "changeBasis": "与前一日官方价格相比（11/26）",
-   "date": "2026-11-27",
+   "change": -5.0,
+   "changePct": -0.27,
+   "changeBasis": "与前一天（11/27）官方价格相比",
+   "date": "2026-11-30",
    "sourceName": "LME官方价格（Westmetal表）",
    "sourceUrl": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Pb_cash",
-   "note": "LME 铅现货结算价 11/27 1,840.00 美元（11/26 1,844.00 美元，-0.2%）。 3 个月的期货付款为 1,871.00 美元。"
+   "note": "11月30日LME铅现货结算价为1,835.00美元（11月27日为1,840.00美元，下跌0.3%）。 3 个月期货价格为 1,860.00 美元。"
   },
   {
    "code": "NI",
@@ -1919,16 +1919,16 @@
    "nameEn": "Nickel",
    "group": "metal",
    "grade": "LME 现货（官方现金）",
-   "price": 15745.0,
+   "price": 15720.0,
    "unit": "USD/t",
    "decimals": 1,
-   "change": 80.0,
-   "changePct": 0.51,
-   "changeBasis": "与前一日官方价格相比（11/26）",
-   "date": "2026-11-27",
+   "change": -25.0,
+   "changePct": -0.16,
+   "changeBasis": "与前一天（11/27）官方价格相比",
+   "date": "2026-11-30",
    "sourceName": "LME官方价格（Westmetal表）",
    "sourceUrl": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Ni_cash",
-   "note": "LME 镍现货结算价 11/27 15,745.00 美元（11/26 15,665.00 美元，+0.5%）。 3 个月期货金额为 15,845.00 美元。"
+   "note": "11月30日LME镍现货结算价为15,720.00美元（11月27日为15,745.00美元，持平）。 3 个月的期货付款为 15,850.00 美元。"
   },
   {
    "code": "SN",
@@ -1936,16 +1936,16 @@
    "nameEn": "Tin",
    "group": "metal",
    "grade": "LME 现货（官方现金）",
-   "price": 40275.0,
+   "price": 40525.0,
    "unit": "USD/t",
    "decimals": 1,
-   "change": 1850.0,
-   "changePct": 4.81,
-   "changeBasis": "与前一日官方价格相比（11/26）",
-   "date": "2026-11-27",
+   "change": 250.0,
+   "changePct": 0.62,
+   "changeBasis": "与前一天（11/27）官方价格相比",
+   "date": "2026-11-30",
    "sourceName": "LME官方价格（Westmetal表）",
    "sourceUrl": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Sn_cash",
-   "note": "LME锡现货结算价11/27 $40,275.00 (11/26 $38,425.00, +4.8%)。 3 个月的期货金额为 40,200.00 美元。"
+   "note": "11/30 LME锡现货结算价为40,525.00美元（11/27为40,275.00美元，上涨0.6%）。三个月期货价格为 40,000.00 美元，库存为 3,625 吨。"
   },
   {
    "code": "CU-PPS",
@@ -1953,16 +1953,16 @@
    "nameEn": "Copper · PPS",
    "group": "metal",
    "grade": "库存商品售价（含增值税）",
-   "price": 18420000,
+   "price": 17990000,
    "unit": "韩元/吨",
    "decimals": 0,
-   "change": 520000,
-   "changePct": 2.91,
-   "changeBasis": "与 11/27 发行价相比",
-   "date": "2026-11-30",
-   "sourceName": "公共采购部门库存原材料的销售价格",
+   "change": -430000,
+   "changePct": -2.33,
+   "changeBasis": "与之前的公告（11/30）相比",
+   "date": "2026-12-01",
+   "sourceName": "公共采购处库存发布价格（销售期2026.12.01）",
    "sourceUrl": "https://www.pps.go.kr/bichuk/index.do",
-   "note": "铜（99.99%以上）18,420,000韩元/吨（11/27 17,900,000韩元，+2.9%）根据公告，销售期为2026年11月30日。但由于周限售完，11/26至12/1有暂停常规铜发布的通知，因此显示的价格并不能立即反映可供购买的数量。"
+   "note": "根据公告，销售期为2026年12月01日，铜（99.99%以上）为17,990,000韩元/吨（11/30为18,420,000韩元，下跌430,000韩元）。每家公司的限量为40吨/周，每周限量用完随时有停止排放的通知。"
   },
   {
    "code": "AL-PPS",
@@ -1970,16 +1970,16 @@
    "nameEn": "Aluminum · PPS",
    "group": "metal",
    "grade": "库存商品售价（含增值税）",
-   "price": 4630000,
+   "price": 4600000,
    "unit": "韩元/吨",
    "decimals": 0,
-   "change": -170000,
-   "changePct": -3.54,
-   "changeBasis": "与 11/27 发行价相比",
-   "date": "2026-11-30",
-   "sourceName": "公共采购部门库存原材料的销售价格",
+   "change": -30000,
+   "changePct": -0.65,
+   "changeBasis": "与之前的公告（11/30）相比",
+   "date": "2026-12-01",
+   "sourceName": "公共采购处库存发布价格（销售期2026.12.01）",
    "sourceUrl": "https://www.pps.go.kr/bichuk/index.do",
-   "note": "铝（西方制造）4,630,000韩元/吨（11/27 4,800,000韩元，-3.5%），非西方制造4,610,000韩元。每家公司的限制为每周 40 吨来自两个来源的总和。"
+   "note": "铝（西方制造）为4,600,000韩元/吨（11/30为4,630,000韩元，下降30,000韩元），非西方制造为4,570,000韩元。每个公司对两个来源地的总产量限制为 40 吨/周。"
   },
   {
    "code": "PB-PPS",
@@ -1987,16 +1987,16 @@
    "nameEn": "Lead · PPS",
    "group": "metal",
    "grade": "库存商品售价（含增值税）",
-   "price": 2950000,
+   "price": 2920000,
    "unit": "韩元/吨",
    "decimals": 0,
-   "change": -40000,
-   "changePct": -1.34,
-   "changeBasis": "与 11/27 发行价相比",
-   "date": "2026-11-30",
-   "sourceName": "公共采购部门库存原材料的销售价格",
+   "change": -30000,
+   "changePct": -1.02,
+   "changeBasis": "与之前的公告（11/30）相比",
+   "date": "2026-12-01",
+   "sourceName": "公共采购处库存发布价格（销售期2026.12.01）",
    "sourceUrl": "https://www.pps.go.kr/bichuk/index.do",
-   "note": "铅（99.99%以上）2,950,000韩元/吨（11/27 2,990,000韩元，-1.3%）。"
+   "note": "铅（99.99%以上）为2,920,000韩元/吨（11/30 2,950,000韩元，下降30,000韩元）。"
   },
   {
    "code": "SN-PPS",
@@ -2013,7 +2013,7 @@
    "date": "2026-11-26",
    "sourceName": "公共采购部门库存原材料的销售价格",
    "sourceUrl": "https://www.pps.go.kr/bichuk/index.do",
-   "note": "锡（超过99.90%）由于采购量接收延迟，已从11/27起停止定期发布，因此甚至没有出现在11/30公告中。 11月26日最后公布的价值56,380,000韩元保持原样。"
+   "note": "锡（99.90%或以上）由于收到采购数量的延迟而从11/27起停产，因此甚至没有出现在12/1公告中。维持最后公布的价格（11/26 56,380,000 韩元/吨）。"
   },
   {
    "code": "NAP",
@@ -2029,7 +2029,7 @@
    "date": "2026-11-27",
    "sourceName": "CommodityScope 石脑油 CFR 日本评估价",
    "sourceUrl": "https://commodityscope.com/markets/naphtha-japan-cfr",
-   "note": "CFR 日本 11 月 27 日估价为 827.25 美元/吨（+6.00，+0.7%）。从11/26的821.25美元连续两日上涨，较11/25的低点801.25美元上涨3.2%。"
+   "note": "最新的CommodityScope CFR 日本公开估价为11/27 827.25 美元/吨（11/26 821.25 美元，+6.00 美元）。 11/30 和 12/1 评估尚未公布，因此价格维持不变，12 月期货远期表明跌至 821 美元，1 月期货跌至 801.50 美元。"
   },
   {
    "code": "NAP-SG",
@@ -2046,7 +2046,7 @@
    "date": "2026-11-27",
    "sourceName": "Offinet（韩国国家石油公司）国际石油产品价格",
    "sourceUrl": "https://www.opinet.co.kr/glopopdSelect.do",
-   "note": "Offinet 新加坡石脑油现货 11/27 88.76 美元/桶（11/26 88.09 美元）。在同一张表中，汽油为 94.37 美元，柴油为 139.09 美元。"
+   "note": "Offinet新加坡石脑油现货价格11/27为88.76美元/桶，为最新公布价格（11/26为88.09美元）。同表中，11/27 汽油为 94.37，柴油为 139.09 美元。"
   },
   {
    "code": "C2",
@@ -2070,15 +2070,15 @@
    "nameEn": "Propylene",
    "group": "petrochem",
    "grade": "一年级",
-   "price": 9479.0,
+   "price": 9089.0,
    "unit": "RMB/t",
-   "change": 152.5,
-   "changePct": 1.64,
-   "changeBasis": "与前一天相比（11/26）",
-   "date": "2026-11-27",
+   "change": -390.0,
+   "changePct": -4.11,
+   "changeBasis": "与前一天相比（11/27）",
+   "date": "2026-11-30",
    "sourceName": "太阳先生中国现货价格",
    "sourceUrl": "https://www.sunsirs.com/kr/sdetail-day--.html",
-   "note": "中国丙烯11/27 9,479.00元(11/26 9,326.50元)。"
+   "note": "11/30 9,089.00元（11/27 9,479.00元，下跌390元，跌幅4.1%）。整个11月表现疲软，月度亏损超过20%。"
   },
   {
    "code": "BZ",
@@ -2088,13 +2088,13 @@
    "grade": "1 级（纯度 99.90% 或更高）",
    "price": 7410.0,
    "unit": "RMB/t",
-   "change": 26.67,
-   "changePct": 0.36,
-   "changeBasis": "与前一天相比（11/26）",
-   "date": "2026-11-27",
+   "change": 0.0,
+   "changePct": 0.0,
+   "changeBasis": "与前一天相比（11/27）",
+   "date": "2026-11-30",
    "sourceName": "太阳先生中国现货价格",
    "sourceUrl": "https://www.sunsirs.com/kr/sdetail-day--.html",
-   "note": "中国纯苯11/27 7,410.00元(11/26 7,383.33元)。"
+   "note": "11/30 7,410.00元，与11/27持平。"
   },
   {
    "code": "TOL",
@@ -2102,15 +2102,15 @@
    "nameEn": "Toluene",
    "group": "petrochem",
    "grade": "一年级",
-   "price": 6016.67,
+   "price": 5833.33,
    "unit": "RMB/t",
-   "change": 0.0,
-   "changePct": 0.0,
-   "changeBasis": "与前一天相比（11/26）",
-   "date": "2026-11-27",
+   "change": -150.0,
+   "changePct": -2.51,
+   "changeBasis": "与前一天相比（11/27）",
+   "date": "2026-11-30",
    "sourceName": "太阳先生中国现货价格",
    "sourceUrl": "https://www.sunsirs.com/kr/sdetail-day--.html",
-   "note": "中国甲苯11/27标准价格为6,016.67元，与11/26持平（一致）。"
+   "note": "11/30 5,833.33元（11/27 5,983.33元，-2.5%）。上表中的6,016.67元是11/26的值。"
   },
   {
    "code": "SM",
@@ -2118,15 +2118,15 @@
    "nameEn": "Styrene Monomer",
    "group": "petrochem",
    "grade": "1 级（纯度 99.8% 或更高）",
-   "price": 9136.0,
+   "price": 9060.0,
    "unit": "RMB/t",
-   "change": -174.0,
-   "changePct": -1.87,
-   "changeBasis": "与前一天相比（11/26）",
-   "date": "2026-11-27",
+   "change": -76.0,
+   "changePct": -0.83,
+   "changeBasis": "与前一天相比（11/27）",
+   "date": "2026-11-30",
    "sourceName": "太阳先生中国现货价格",
    "sourceUrl": "https://www.sunsirs.com/kr/sdetail-day--.html",
-   "note": "中国苯乙烯单体11/27 9,136.00元（11/26 9,310.00元，-1.9%）。聚苯乙烯（PS）持平于11,100元。"
+   "note": "11/30 9,060.00元（11/27 9,136.00元，-0.8%）。聚苯乙烯（PS）持平于11,100元。"
   },
   {
    "code": "PC",
@@ -2138,11 +2138,11 @@
    "unit": "RMB/t",
    "change": 0.0,
    "changePct": 0.0,
-   "changeBasis": "与前一天相比（11/26）",
-   "date": "2026-11-27",
+   "changeBasis": "与前一天相比（11/27）",
+   "date": "2026-11-30",
    "sourceName": "太阳先生中国现货价格",
    "sourceUrl": "https://www.sunsirs.com/kr/sdetail-day--.html",
-   "note": "中国聚碳酸酯11/27 13,750.00元，等于11/26。"
+   "note": "11/30 持平，为13,750.00元。"
   },
   {
    "code": "PMMA",
@@ -2154,11 +2154,11 @@
    "unit": "RMB/t",
    "change": 0.0,
    "changePct": 0.0,
-   "changeBasis": "与前一天相比（11/26）",
-   "date": "2026-11-27",
+   "changeBasis": "与前一天相比（11/27）",
+   "date": "2026-11-30",
    "sourceName": "太阳先生中国现货价格",
    "sourceUrl": "https://www.sunsirs.com/kr/sdetail-day--.html",
-   "note": "中国PMMA 11/27标准价格为14,733.33元，与11/26持平。"
+   "note": "11/30持平于14733.33元。"
   },
   {
    "code": "PP",
@@ -2166,15 +2166,15 @@
    "nameEn": "PP",
    "group": "petrochem",
    "grade": "L5E89（拉菲草）",
-   "price": 9566.67,
+   "price": 9483.33,
    "unit": "RMB/t",
-   "change": 166.67,
-   "changePct": 1.77,
-   "changeBasis": "与前一天相比（11/26）",
-   "date": "2026-11-27",
+   "change": -83.34,
+   "changePct": -0.87,
+   "changeBasis": "与前一天相比（11/27）",
+   "date": "2026-11-30",
    "sourceName": "太阳先生中国现货价格",
    "sourceUrl": "https://www.sunsirs.com/kr/sdetail-day--.html",
-   "note": "中国PP 11/27 9,566.67元（11/26 9,400.00元）。"
+   "note": "11/30 9,483.33元（11/27 9,566.67元，-0.9%）。 11月26日触及9400元低点后，反弹回归。"
   },
   {
    "code": "LDPE",
@@ -2182,15 +2182,15 @@
    "nameEn": "LDPE",
    "group": "petrochem",
    "grade": "2426H（电影）",
-   "price": 10600.0,
+   "price": 10866.67,
    "unit": "RMB/t",
-   "change": 100.0,
-   "changePct": 0.95,
-   "changeBasis": "与前一天相比（11/26）",
-   "date": "2026-11-27",
+   "change": 266.67,
+   "changePct": 2.52,
+   "changeBasis": "与前一天相比（11/27）",
+   "date": "2026-11-30",
    "sourceName": "太阳先生中国现货价格",
    "sourceUrl": "https://www.sunsirs.com/kr/sdetail-day--.html",
-   "note": "中国LDPE 11/27 10,600.00 元 (11/26 10,500.00 元)。"
+   "note": "塑料中涨幅最大，11/30 为 10,866.67 元（11/27 10,600.00 元，+2.5%）。"
   },
   {
    "code": "HDPE",
@@ -2200,13 +2200,13 @@
    "grade": "5000S（注射）",
    "price": 10050.0,
    "unit": "RMB/t",
-   "change": 12.5,
-   "changePct": 0.12,
-   "changeBasis": "与前一天相比（11/26）",
-   "date": "2026-11-27",
+   "change": 0.0,
+   "changePct": 0.0,
+   "changeBasis": "与前一天相比（11/27）",
+   "date": "2026-11-30",
    "sourceName": "太阳先生中国现货价格",
    "sourceUrl": "https://www.sunsirs.com/kr/sdetail-day--.html",
-   "note": "中国HDPE 11/27 10,050.00元(11/26 10,037.50元)。"
+   "note": "11/30，持平于10,050.00元。"
   },
   {
    "code": "ABS",
@@ -2214,15 +2214,15 @@
    "nameEn": "ABS",
    "group": "petrochem",
    "grade": "正常评级",
-   "price": 11416.67,
+   "price": 11533.33,
    "unit": "RMB/t",
-   "change": 16.67,
-   "changePct": 0.15,
-   "changeBasis": "与前一天相比（11/26）",
-   "date": "2026-11-27",
+   "change": 116.66,
+   "changePct": 1.02,
+   "changeBasis": "与前一天相比（11/27）",
+   "date": "2026-11-30",
    "sourceName": "太阳先生中国现货价格",
    "sourceUrl": "https://www.sunsirs.com/kr/sdetail-day--.html",
-   "note": "中国ABS 11/27 11,416.67 元（11/26 11,400.00 元）。"
+   "note": "11/30 11,533.33元（11/27 11,416.67元，+1.0%）。"
   },
   {
    "code": "PVC",
@@ -2232,13 +2232,13 @@
    "grade": "SG5",
    "price": 5085.0,
    "unit": "RMB/t",
-   "change": 5.0,
-   "changePct": 0.1,
-   "changeBasis": "与前一天相比（11/26）",
-   "date": "2026-11-27",
+   "change": 0.0,
+   "changePct": 0.0,
+   "changeBasis": "与前一天相比（11/27）",
+   "date": "2026-11-30",
    "sourceName": "太阳先生中国现货价格",
    "sourceUrl": "https://www.sunsirs.com/kr/sdetail-day--.html",
-   "note": "中国PVC 11/27 5,085.00元(11/26 5,080.00元)。"
+   "note": "11/30 持平于5,085.00元。"
   },
   {
    "code": "BDI",
@@ -2246,16 +2246,16 @@
    "nameEn": "Baltic Dry Index",
    "group": "shipping",
    "grade": "综合指数（海角型 40%、巴拿马型 30%、超灵便型 30%）",
-   "price": 3137,
+   "price": 3079,
    "unit": "点",
    "decimals": 0,
-   "change": -15,
-   "changePct": -0.48,
-   "changeBasis": "与前一天相比（11/26）",
-   "date": "2026-11-27",
-   "sourceName": "波罗的海航运交易所（路透社援引）",
-   "sourceUrl": "https://www.balticexchange.com/en/data-services/market-information0/dry-indices.html",
-   "note": "波罗的海干散货运价指数11/27 3,137点（-15，-0.48%）。周五，海岬型船小幅下跌，下跌 1.5%，但本周上涨 4.6%。好望角型 5,023 (−77)、巴拿马型 2,315 (+42)、超灵便型 1,818 (+2)。"
+   "change": -58,
+   "changePct": -1.85,
+   "changeBasis": "与前一天相比（11/27）",
+   "date": "2026-11-30",
+   "sourceName": "波罗的海航运交易所（路透社和TradingEconomics整理）",
+   "sourceUrl": "https://www.balticexchange.com/en/data-services/marketinformation0.html",
+   "note": "11/30 3,079 点（11/27 3,137，-58·-1.9%）。 11 月份海岬型船下跌 3.5%，但上涨 13.4%。"
   },
   {
    "code": "BCI",
@@ -2263,16 +2263,16 @@
    "nameEn": "Capesize Index",
    "group": "shipping",
    "grade": "15万吨铁矿石和煤炭",
-   "price": 5023,
+   "price": 4846,
    "unit": "点",
    "decimals": 0,
-   "change": -77,
-   "changePct": -1.51,
-   "changeBasis": "与前一天相比（11/26）",
-   "date": "2026-11-27",
-   "sourceName": "波罗的海航运交易所（路透社援引）",
-   "sourceUrl": "https://www.balticexchange.com/en/data-services/market-information0/dry-indices.html",
-   "note": "波罗的海海岬型船 11/27 5,023 点 (-77)。"
+   "change": -177,
+   "changePct": -3.52,
+   "changeBasis": "与前一天相比（11/27）",
+   "date": "2026-11-30",
+   "sourceName": "波罗的海航运交易所（路透社和TradingEconomics整理）",
+   "sourceUrl": "https://www.balticexchange.com/en/data-services/marketinformation0.html",
+   "note": "11/30 4,846点（-177·-3.5%）。 11月+17.5%，平均线路费在4万美元左右。"
   },
   {
    "code": "BPI",
@@ -2280,16 +2280,16 @@
    "nameEn": "Panamax Index",
    "group": "shipping",
    "grade": "6万吨至7万吨粮食和煤炭",
-   "price": 2315,
+   "price": 2345,
    "unit": "点",
    "decimals": 0,
-   "change": 42,
-   "changePct": 1.85,
-   "changeBasis": "与前一天相比（11/26）",
-   "date": "2026-11-27",
-   "sourceName": "波罗的海航运交易所（路透社援引）",
-   "sourceUrl": "https://www.balticexchange.com/en/data-services/market-information0/dry-indices.html",
-   "note": "波罗的海巴拿马型船 11/27 2,315 点 (+42)。"
+   "change": 30,
+   "changePct": 1.3,
+   "changeBasis": "与前一天相比（11/27）",
+   "date": "2026-11-30",
+   "sourceName": "波罗的海航运交易所（路透社和TradingEconomics整理）",
+   "sourceUrl": "https://www.balticexchange.com/en/data-services/marketinformation0.html",
+   "note": "11/30 2,345 点 (+30·+1.3%)。 11 月是三个线性中最强的，增长了 24.1%。"
   },
   {
    "code": "BSI",
@@ -2297,16 +2297,16 @@
    "nameEn": "Supramax Index",
    "group": "shipping",
    "grade": "48,000 至 60,000 吨",
-   "price": 1818,
+   "price": 1814,
    "unit": "点",
    "decimals": 0,
-   "change": 2,
-   "changePct": 0.11,
-   "changeBasis": "与前一天相比（11/26）",
-   "date": "2026-11-27",
-   "sourceName": "波罗的海航运交易所（路透社援引）",
-   "sourceUrl": "https://www.balticexchange.com/en/data-services/market-information0/dry-indices.html",
-   "note": "波罗的海超灵便型船舶 11/27 1,818 点 (+2)。"
+   "change": -4,
+   "changePct": -0.22,
+   "changeBasis": "与前一天相比（11/27）",
+   "date": "2026-11-30",
+   "sourceName": "波罗的海航运交易所（路透社和TradingEconomics整理）",
+   "sourceUrl": "https://www.balticexchange.com/en/data-services/marketinformation0.html",
+   "note": "11/30 1,814 点 (-4·-0.2%)。 11 月份下跌 2.7%。"
   },
   {
    "code": "FAO-FPI",
@@ -2399,16 +2399,16 @@
    "nameEn": "Wheat",
    "group": "agri",
    "grade": "芝加哥商品交易所 CBOT 期货 2027 年 3 月",
-   "price": 591.0,
+   "price": 589.0,
    "unit": "¢/bu",
    "decimals": 2,
-   "change": 3.5,
-   "changePct": 0.6,
-   "changeBasis": "与前一交易日收盘价（11/25）相比 — 11/26 收盘",
-   "date": "2026-11-27",
-   "sourceName": "雅虎财经 CBOT 小麦三月合约 (ZWH27)",
-   "sourceUrl": "https://finance.yahoo.com/quote/ZWH27.CBT",
-   "note": "CBOT小麦3月合约（2027）11/27收盘价591.00美分（11/25 587.50美分，+0.6%）。周五交易是感恩节假期后的半天（11/26）。"
+   "change": -2.0,
+   "changePct": -0.34,
+   "changeBasis": "与前一日收盘价相比（11/27）",
+   "date": "2026-11-30",
+   "sourceName": "CBOT小麦3月收盘价（MoneyDJ汇总）",
+   "sourceUrl": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=78eb7022-e7bb-49a3-aff8-b07037c3218c",
+   "note": "CBOT 小麦 3 月合约 11 月 30 日收于 589.00 美分（11/27 591.00 美分，-0.3%）。 11月份下跌4.7%。"
   },
   {
    "code": "ZC",
@@ -2425,7 +2425,7 @@
    "date": "2026-11-27",
    "sourceName": "雅虎财经 CBOT 玉米三月合约 (ZCK27)",
    "sourceUrl": "https://finance.yahoo.com/quote/ZCK27.CBT",
-   "note": "CBOT玉米3月合约（2027）11/27收盘价472.75美分（11/25 465.75美分，+1.5%）。 12月合约价格为446.75美分，这是合约月份的差价。"
+   "note": "CBOT玉米3月11/30收盘价根据来源不同在456.25至456.75美分之间波动，波动幅度与12月合约标准（-1.4%）不符，因此最终价格无法确定。在不进行推断的情况下，我们保留 11/27 值（472.75 美分）。 12 月合约为 11/30，价格为 440.50 美分 (-1.4%)。"
   },
   {
    "code": "ZS",
@@ -2433,16 +2433,16 @@
    "nameEn": "Soybeans",
    "group": "agri",
    "grade": "CME CBOT 期货·2027 年 1 月",
-   "price": 1266.25,
+   "price": 1261.0,
    "unit": "¢/bu",
    "decimals": 2,
-   "change": 22.25,
-   "changePct": 1.79,
-   "changeBasis": "与前一交易日收盘价（11/25）相比 — 11/26 收盘",
-   "date": "2026-11-27",
-   "sourceName": "雅虎财经 CBOT 大豆一月合约 (ZSF27)",
-   "sourceUrl": "https://finance.yahoo.com/quote/ZSF27.CBT",
-   "note": "CBOT 大豆 1 月合约 11/27 收盘价 1,266.25 美分（11/25 1,244.00 美分，+1.8%）。"
+   "change": -5.25,
+   "changePct": -0.41,
+   "changeBasis": "与前一日收盘价相比（11/27）",
+   "date": "2026-11-30",
+   "sourceName": "CBOT 大豆 1 月合约收盘价（ATFIS 摘要）",
+   "sourceUrl": "https://www.atfis.or.kr/home/commodity.do",
+   "note": "CBOT 大豆 1 月合约 11 月 30 日收于 1,261.00 美分（11/27 1,266.25 美分，-0.4%）。豆粕强势和豆油弱势分化。"
   },
   {
    "code": "SHFE-CU",
@@ -2450,16 +2450,16 @@
    "nameEn": "Copper · SHFE",
    "group": "chinafutures",
    "grade": "cu2701（2027年1月）主力合约",
-   "price": 93660,
+   "price": 92620,
    "unit": "RMB/t",
    "decimals": 0,
-   "change": 4360,
-   "changePct": 4.88,
-   "changeBasis": "与前一日结算价相比（11/26）",
-   "date": "2026-11-27",
-   "sourceName": "新浪财经 中国期货延迟报价",
-   "sourceUrl": "https://finance.sina.com.cn/futures/quotes/SHFE-CU.shtml",
-   "note": "SHFE铜旗舰11/27收盘价93660元。较11/26结算价8.93万元上涨4.9%。这与LME铜价飙升的趋势相同。"
+   "change": -1040,
+   "changePct": -1.11,
+   "changeBasis": "与前一日收盘价相比（11/27）",
+   "date": "2026-11-30",
+   "sourceName": "新浪财经日K线（主力合约收盘价）",
+   "sourceUrl": "https://stock.finance.sina.com.cn/futures/api/jsonp.php/var%20_SHFECU=/InnerFuturesNewService.getDailyKLine?symbol=",
+   "note": "SHFE铜旗舰11/30收盘价为92,620（11/27 93,660）。"
   },
   {
    "code": "SHFE-AL",
@@ -2467,16 +2467,16 @@
    "nameEn": "Aluminum · SHFE",
    "group": "chinafutures",
    "grade": "al2701（2027年1月）主力合约",
-   "price": 21510,
+   "price": 21175,
    "unit": "RMB/t",
    "decimals": 0,
-   "change": 430,
-   "changePct": 2.04,
-   "changeBasis": "与前一日结算价相比（11/26）",
-   "date": "2026-11-27",
-   "sourceName": "新浪财经 中国期货延迟报价",
-   "sourceUrl": "https://finance.sina.com.cn/futures/quotes/SHFE-AL.shtml",
-   "note": "上期铝11/27收盘价21,510元（11/26结算价21,080元，+2.0%）。"
+   "change": -335,
+   "changePct": -1.56,
+   "changeBasis": "与前一日收盘价相比（11/27）",
+   "date": "2026-11-30",
+   "sourceName": "新浪财经日K线（主力合约收盘价）",
+   "sourceUrl": "https://stock.finance.sina.com.cn/futures/api/jsonp.php/var%20_SHFEAL=/InnerFuturesNewService.getDailyKLine?symbol=",
+   "note": "上海期铝11/30收盘价为21,175（11/27 21,510）。"
   },
   {
    "code": "SHFE-SC",
@@ -2484,16 +2484,16 @@
    "nameEn": "Crude Oil · INE/SHFE",
    "group": "chinafutures",
    "grade": "sc2701（2027年1月）主力合约",
-   "price": 602.4,
+   "price": 598.1,
    "unit": "RMB/bbl",
    "decimals": 1,
-   "change": 9.1,
-   "changePct": 1.53,
-   "changeBasis": "与前一日结算价相比（11/26）",
-   "date": "2026-11-27",
-   "sourceName": "新浪财经 中国期货延迟报价",
-   "sourceUrl": "https://finance.sina.com.cn/futures/quotes/SHFE-SC.shtml",
-   "note": "上海原油（SC）11/27收盘价602.40元（11/26结算价593.30元，+1.5%）。跟随国际油价走强，突破600元。"
+   "change": -4.3,
+   "changePct": -0.71,
+   "changeBasis": "与前一日收盘价相比（11/27）",
+   "date": "2026-11-30",
+   "sourceName": "新浪财经日K线（主力合约收盘价）",
+   "sourceUrl": "https://stock.finance.sina.com.cn/futures/api/jsonp.php/var%20_SHFESC=/InnerFuturesNewService.getDailyKLine?symbol=",
+   "note": "上海原油（SC）11/30收盘价为598.1（11/27 602.4）。"
   },
   {
    "code": "DCE-PP",
@@ -2501,16 +2501,16 @@
    "nameEn": "PP · DCE",
    "group": "chinafutures",
    "grade": "pp2701（2027年1月）主力合约",
-   "price": 8828,
+   "price": 9049,
    "unit": "RMB/t",
    "decimals": 0,
-   "change": 47,
-   "changePct": 0.54,
-   "changeBasis": "与前一日结算价相比（11/26）",
-   "date": "2026-11-27",
-   "sourceName": "新浪财经 中国期货延迟报价",
-   "sourceUrl": "https://finance.sina.com.cn/futures/quotes/DCE-PP.shtml",
-   "note": "大商所PP 11/27收盘价8,828元（11/26结算价8,781元，+0.5%）。"
+   "change": 221,
+   "changePct": 2.5,
+   "changeBasis": "与前一日收盘价相比（11/27）",
+   "date": "2026-11-30",
+   "sourceName": "新浪财经日K线（主力合约收盘价）",
+   "sourceUrl": "https://stock.finance.sina.com.cn/futures/api/jsonp.php/var%20_DCEPP=/InnerFuturesNewService.getDailyKLine?symbol=",
+   "note": "大商所PP 11/30收盘价为9,049（11/27 8,828）。"
   },
   {
    "code": "DCE-L",
@@ -2518,16 +2518,16 @@
    "nameEn": "LLDPE · DCE",
    "group": "chinafutures",
    "grade": "l2701（2027年1月）主力合约",
-   "price": 8331,
+   "price": 8576,
    "unit": "RMB/t",
    "decimals": 0,
-   "change": 80,
-   "changePct": 0.97,
-   "changeBasis": "与前一日结算价相比（11/26）",
-   "date": "2026-11-27",
-   "sourceName": "新浪财经 中国期货延迟报价",
-   "sourceUrl": "https://finance.sina.com.cn/futures/quotes/DCE-L.shtml",
-   "note": "大商所LLDPE 11/27收盘价8,331元（11/26结算价8,251元，+1.0%）。"
+   "change": 245,
+   "changePct": 2.94,
+   "changeBasis": "与前一日收盘价相比（11/27）",
+   "date": "2026-11-30",
+   "sourceName": "新浪财经日K线（主力合约收盘价）",
+   "sourceUrl": "https://stock.finance.sina.com.cn/futures/api/jsonp.php/var%20_DCEL=/InnerFuturesNewService.getDailyKLine?symbol=",
+   "note": "大商所 LLDPE 11/30 收盘价为 8,576 (11/27 8,331)。"
   },
   {
    "code": "DCE-V",
@@ -2535,16 +2535,16 @@
    "nameEn": "PVC · DCE",
    "group": "chinafutures",
    "grade": "v2701（2027年1月）主力合约",
-   "price": 5049,
+   "price": 5052,
    "unit": "RMB/t",
    "decimals": 0,
-   "change": -4,
-   "changePct": -0.08,
-   "changeBasis": "与前一日结算价相比（11/26）",
-   "date": "2026-11-27",
-   "sourceName": "新浪财经 中国期货延迟报价",
-   "sourceUrl": "https://finance.sina.com.cn/futures/quotes/DCE-V.shtml",
-   "note": "大商所PVC持平，11/27收盘价5,049元（11/26结算价5,053元）。"
+   "change": 3,
+   "changePct": 0.06,
+   "changeBasis": "与前一日收盘价相比（11/27）",
+   "date": "2026-11-30",
+   "sourceName": "新浪财经日K线（主力合约收盘价）",
+   "sourceUrl": "https://stock.finance.sina.com.cn/futures/api/jsonp.php/var%20_DCEV=/InnerFuturesNewService.getDailyKLine?symbol=",
+   "note": "大商所PVC 11/30收盘价为5,052（11/27 5,049）。"
   },
   {
    "code": "DCE-EG",
@@ -2552,16 +2552,16 @@
    "nameEn": "EG · DCE",
    "group": "chinafutures",
    "grade": "eg2701（2027年1月）主力合约",
-   "price": 5268,
+   "price": 5293,
    "unit": "RMB/t",
    "decimals": 0,
-   "change": 43,
-   "changePct": 0.82,
-   "changeBasis": "与前一日结算价相比（11/26）",
-   "date": "2026-11-27",
-   "sourceName": "新浪财经 中国期货延迟报价",
-   "sourceUrl": "https://finance.sina.com.cn/futures/quotes/DCE-EG.shtml",
-   "note": "大商所乙二醇11/27收盘价5,268元(11/26结算价5,225元，+0.8%)。"
+   "change": 25,
+   "changePct": 0.47,
+   "changeBasis": "与前一日收盘价相比（11/27）",
+   "date": "2026-11-30",
+   "sourceName": "新浪财经日K线（主力合约收盘价）",
+   "sourceUrl": "https://stock.finance.sina.com.cn/futures/api/jsonp.php/var%20_DCEEG=/InnerFuturesNewService.getDailyKLine?symbol=",
+   "note": "大商所乙二醇11/30收盘价为5,293（11/27 5,268）。"
   },
   {
    "code": "ZCE-TA",
@@ -2569,16 +2569,16 @@
    "nameEn": "PTA · ZCE",
    "group": "chinafutures",
    "grade": "TA701（2027年1月）主力合约",
-   "price": 6086,
+   "price": 6064,
    "unit": "RMB/t",
    "decimals": 0,
-   "change": -10,
-   "changePct": -0.16,
-   "changeBasis": "与前一日结算价相比（11/26）",
-   "date": "2026-11-27",
-   "sourceName": "新浪财经 中国期货延迟报价",
-   "sourceUrl": "https://finance.sina.com.cn/futures/quotes/ZCE-TA.shtml",
-   "note": "郑商所PTA 11/27收盘价6,086元（11/26结算价6,096元，-0.2%）。"
+   "change": -22,
+   "changePct": -0.36,
+   "changeBasis": "与前一日收盘价相比（11/27）",
+   "date": "2026-11-30",
+   "sourceName": "新浪财经日K线（主力合约收盘价）",
+   "sourceUrl": "https://stock.finance.sina.com.cn/futures/api/jsonp.php/var%20_ZCETA=/InnerFuturesNewService.getDailyKLine?symbol=",
+   "note": "郑商所 PTA 11/30 收盘价为 6,064 (11/27 6,086)。"
   },
   {
    "code": "ZCE-MA",
@@ -2586,16 +2586,16 @@
    "nameEn": "Methanol · ZCE",
    "group": "chinafutures",
    "grade": "MA701（2027年1月）主力合约",
-   "price": 3126,
+   "price": 3248,
    "unit": "RMB/t",
    "decimals": 0,
-   "change": -50,
-   "changePct": -1.57,
-   "changeBasis": "与前一日结算价相比（11/26）",
-   "date": "2026-11-27",
-   "sourceName": "新浪财经 中国期货延迟报价",
-   "sourceUrl": "https://finance.sina.com.cn/futures/quotes/ZCE-MA.shtml",
-   "note": "郑商所甲醇11/27收盘价下调至3,126元（11/26结算价3,176元，-1.6%）。"
+   "change": 122,
+   "changePct": 3.9,
+   "changeBasis": "与前一日收盘价相比（11/27）",
+   "date": "2026-11-30",
+   "sourceName": "新浪财经日K线（主力合约收盘价）",
+   "sourceUrl": "https://stock.finance.sina.com.cn/futures/api/jsonp.php/var%20_ZCEMA=/InnerFuturesNewService.getDailyKLine?symbol=",
+   "note": "郑商所甲醇11/30收盘价为3,248（11/27 3,126）。"
   },
   {
    "code": "SCFI",
@@ -2612,7 +2612,7 @@
    "date": "2026-11-27",
    "sourceName": "上海航运交易所（上交所）SCFI",
    "sourceUrl": "https://en.sse.net.cn/indices/scfinew.jsp",
-   "note": "11/20 3,503.78 → 11/27 3,569.54（+65.76，+1.9%）。打破了连续三周的跌势并出现反弹。欧洲上涨2,435美元(+182)，地中海上涨4,261美元(+583)，南美洲上涨3,612美元(+502)，中东上涨6,786美元(+116)，而美洲上涨8,262美元(-514)，美国西海岸下跌6,357美元(-354)。"
+   "note": "11/20 3,503.78 → 11/27 3,569.54（+65.76，+1.9%）。打破了连续三周的跌势并出现反弹。欧洲上涨2,435美元(+182)，地中海上涨4,261美元(+583)，南美洲上涨3,612美元(+502)，中东上涨6,786美元(+116)，而美洲上涨8,262美元(-514)，美国西海岸下跌6,357美元(-354)。 12 月 4 日星期五的公告以下次更新为准。"
   },
   {
    "code": "CCFI",
@@ -2629,7 +2629,7 @@
    "date": "2026-11-27",
    "sourceName": "上海航运交易所 (SSE) CCFI",
    "sourceUrl": "https://en.sse.net.cn/indices/ccfinew.jsp",
-   "note": "11/20 1,923.21 → 11/27 1,906.81（−16.40，−0.9%）。与 SCFI 不同的是，它略有下降。"
+   "note": "11/20 1,923.21 → 11/27 1,906.81（−16.40，−0.9%）。与 SCFI 不同的是，它略有下降。 12 月 4 日星期五的公告以下次更新为准。"
   },
   {
    "code": "CU-KOMIS",
@@ -2637,16 +2637,16 @@
    "nameEn": "Copper · LME Cash",
    "group": "metal",
    "grade": "LME现货（现金）通知，每天一次",
-   "price": 12311.5,
+   "price": 12177.0,
    "unit": "USD/t",
    "decimals": 2,
-   "change": 346.5,
-   "changePct": 2.9,
-   "changeBasis": "与前一日现货结算价相比（11/26）",
-   "date": "2026-11-27",
-   "sourceName": "LME现货结算价（Westmetal表）",
+   "change": -134.5,
+   "changePct": -1.09,
+   "changeBasis": "与前一日现货价格相比（11/27）",
+   "date": "2026-11-30",
+   "sourceName": "LME官方现货结算价（Westmetal表）",
    "sourceUrl": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Cu_cash",
-   "note": "LME铜现货结算价11/27 12,311.50美元（11/26 11,965.00美元，+2.9%）。"
+   "note": "LME铜现货结算价11/30 12,177.00美元（11/27 12,311.50美元，-1.1%）。"
   },
   {
    "code": "AL-KOMIS",
@@ -2654,16 +2654,16 @@
    "nameEn": "Aluminum · LME Cash",
    "group": "metal",
    "grade": "LME现货（现金）通知，每天一次",
-   "price": 2983.0,
+   "price": 2929.0,
    "unit": "USD/t",
    "decimals": 2,
-   "change": 3.0,
-   "changePct": 0.1,
-   "changeBasis": "与前一日现货结算价相比（11/26）",
-   "date": "2026-11-27",
-   "sourceName": "LME现货结算价（Westmetal表）",
+   "change": -54.0,
+   "changePct": -1.81,
+   "changeBasis": "与前一日现货价格相比（11/27）",
+   "date": "2026-11-30",
+   "sourceName": "LME官方现货结算价（Westmetal表）",
    "sourceUrl": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Al_cash",
-   "note": "LME铝现货结算价11/27 $2,983.00 (11/26 $2,980.00)。 11/20 至 3,184.50 美元，本周下跌 6.3%。"
+   "note": "LME 铝现货结算价 11/30 2,929.00 美元（11/27 2,983.00 美元，-1.8%）。即期 3 个月反转价为 123 美元。"
   },
   {
    "code": "CU-YANGSHAN",
@@ -2671,16 +2671,16 @@
    "nameEn": "Yangshan Premium",
    "group": "metal",
    "grade": "SMM量产仓单溢价评估（B/L 270元，EQ CIF 140美元）",
-   "price": 320.0,
+   "price": 340.0,
    "unit": "USD/t",
    "decimals": 0,
-   "change": -130.0,
-   "changePct": -28.89,
-   "changeBasis": "11/23 对比 450 美元",
-   "date": "2026-11-27",
-   "sourceName": "SMM（上海有色金属市场）公众号文章",
-   "sourceUrl": "https://news.metal.com/newscontent/FG47TRGJCDV3IOBZBW5ZJMCYATAL2DNZGLDD37I-domestic-trade-premiums-pull-back-market-wait-and-see-sentiment-intensifies-market-offers-retreat-smm-yangshan-spot-copper",
-   "note": "SMM量产权证溢价从11/23的450美元→11/24的390美元→11/26·27的320美元（周-28.9%）。提单溢价270元，EQ东（CIF）140美元。"
+   "change": 20.0,
+   "changePct": 6.25,
+   "changeBasis": "与前一天相比（11/27）",
+   "date": "2026-11-30",
+   "sourceName": "SMM量产铜溢价（公开文章）",
+   "sourceUrl": "https://news.metal.com/newscontent/LFEMQJH3OOHVWKMRQ6JRAX55FH7NFA6IIQDMGWQ-near-month-and-forward-month-cargo-demand-diverges-imported-copper-premiums-show-backwardation-smm-yangshan-spot-copper",
+   "note": "SMM 11/30量产仓单溢价平均上涨20美元，从320美元上涨至340美元/吨（区间280-400美元）。平均B/L为280元（+10），EQ dong（CIF）为140美元（平价）。由于需求集中在12月中旬之前抵达的货物，近月和远月升水有所增加。"
   },
   {
    "code": "KCIA-C2",
@@ -2838,31 +2838,31 @@
  ],
  "notes": [
   "所有价格均由免费和公共来源确认。付费的仅索引项目不会被估计，也不会被指示。",
-  "LME锌、铅、镍、锡为LME官方现货（现金）结算价（11/27：锌3,677.00、铅1,840.00、镍15,745.00、锡40,275.00美元），表中铜、铝为3个月期货官方价（11/27：铜） 12,330.00·铝$2,835.50)，所以标准不同。由于感恩节而空出的11/26官方价格（铜11,960.00，铝2,820.50美元）这次也被检查，并作为波动的基础。来源为 Westmetal 表，该表是 LME 官方价格的直接翻译。",
+  "LME锌、铅、镍、锡为LME官方现货（现金）结算价（11/30：锌3,715.00、铅1,835.00、镍15,720.00、锡40,525.00美元），表中铜、铝为3个月期货官方价（11/30：铜） 12,173.00·铝$2,806.00)，所以标准不同。铜库存为 346,175 吨（+7,850），铝库存为 215,025 吨（-600）。来源为 Westmetal 表，该表是 LME 官方价格的直接翻译。",
   "石化和塑料原材料按中国国内现货价格（元/吨）定价，根据等级、数量和运费与韩国进口谈判者有所不同。",
-  "北美自由贸易协定以两种方式实施。 CFR日本（MOPJ）公开估价为827.25美元/吨（11/27，+0.7%），Offinet（韩国国家石油公司）国际石油产品新加坡现货价格为88.76美元/桶（11/27，前一日88.09美元）。单位不同，不能直接比较。",
-  "BDI、好望角型船、巴拿马型船和超灵便型船是波罗的海航运交易所指数，是 11 月 27 日星期五的收盘价（BDI 3,137、BCI 5,023、BPI 2,315、BSI 1,818）。周五小幅下跌，但本周 BDI 上涨 4.6%，好望角型船上涨 5.1%，巴拿马型船上涨 7.7%。",
+  "北美自由贸易协定以两种方式实施。最新CFR日本（MOPJ）公开估价为827.25美元/吨（11/27，+0.7%），11/30·12/1估价尚未公布。 Offinet（韩国国家石油公司）新加坡国际石油产品价格为88.76美元/桶（11/27）。单位不同，不能直接比较。",
+  "BDI、好望角型船、巴拿马型船和超灵便型船是波罗的海航运交易所指数，是 11 月 30 日星期一的收盘价（BDI 3,079、BCI 4,846、BPI 2,345、BSI 1,814）。周一，BDI 为-1.9%，但 11 月份 BDI 为+13.4%，好望角型船为+17.5%，巴拿马型船为+24.1%，超灵便型船为-2.7%。",
   "粮农组织食品和谷物价格指数为月度指数，为2026年10月值（11月6日公布）。粮农组织公布的食品得分为 133.9（-1.6 点，-1.2%），谷物得分为 116.8（-5.5 点，-4.5%），与 KREI 屏幕显示（食品为-1.7 点）略有不同。",
-  "CBOT 小麦和玉米按 2027 年 3 月合约装载，大豆按 1 月合约价格装载，单位为美分/蒲式耳。由于11月26日感恩节假期，我们将收盘价与11月25日收盘价进行了比较，并以11月27日为半天收盘。国内进口价格为美元/吨，以农渔产品贸易信息2026年10月清关为准。",
+  "CBOT 小麦和玉米按 2027 年 3 月合约装载，大豆按 1 月合约收盘价（美分/蒲式耳）装载。 11/30 月，3 月小麦跌至 589.00 美分（-0.3%），1 月大豆跌至 1,261.00 美分（-0.4%），3 月玉米合约因不同来源价格（456.25~456.75 美分）（12 月合约）的混合价格维持在 11/27 价格（472.75 美分）。 440.50 美分，-1.4%）。国内进口价格为美元/吨，以农渔产品贸易信息2026年10月清关为准。",
   "加密货币每天 24 小时进行交易，并且有不同的参考日。价格和波动率基于CoinGecko美元现货和24小时波动率，韩元价格同时基于Upbit韩元市场。",
   "LME铜和铝以3个月期货价格为基础，现货结算价格写在每项附注中。",
-  "公共采购部门的库存释放价格包含增值税，是注册实际消费者限额内的销售价格，不能与LME国际价格直接比较。最新公告是销售期为2026.11.30（铜1842万韩元，西源铝463万韩元，铅295万韩元），锡从11/27开始停止定期释放，所以不在公告中，所以维持11/26值。另有通知称，由于周限已用尽，11月26日至12月1日暂停常规铜投放。",
+  "政府采购部门的库存释放价格包含增值税，是注册实际用户限额内的销售价格，不能与LME国际价格直接比较。销售期为2026.12.01的最新公告为（西部地区铜1799万韩元、铝460万韩元、非西部地区457万韩元、铅292万韩元），锡从11/27起停止定期投放，因此不在公告中，因此维持11/26值。因周限已用完，还有暂停定期铜发布的通知。",
   "韩国石油化学协会（KPIA）原材料和树脂价格不包括在内，因为它们无法免费检查。 kpia.or.kr出现连接错误（500·503），协会的数据被转移到kcia.kr（韩国化学工业协会），并且协会的价格和统计数据库仅适用于付费用户（每年120万韩元，2台设备）。没有包括估计值。",
-  "汇率为韩国进出口银行公布的交易标准汇率（每个工作日上午11点左右公布一次），与银行柜台和银行卡支付的汇率不同。 11月30日的通知为韩元/美元1,341.10韩元，韩元/日元840.92韩元，韩元/人民币201.24韩元。",
-  "中国期货是上海期货交易所（SHFE）、大连商品交易所（DCE）、郑州商品交易所（ZCE）主力合约按新浪财经延迟价读取的价值。收盘价为11月27日，前一日值为11月26日结算价。",
+  "汇率为韩国进出口银行公布的交易标准汇率（每个工作日上午11点左右公布一次），与银行柜台和卡支付的汇率不同。 12月1日的通知为：美元兑1,333.70韩元、日元兑835.39韩元、人民币兑199.92韩元（11/30 1,341.10、840.92、201.24韩元）。",
+  "中国期货是上海期货交易所（SHFE）、大连商品交易所（DCE）、郑州商品交易所（ZCE）主力合约按新浪财经延迟价读取的价值。收盘价为11月30日，前一日值为11月27日收盘价。",
   "SHFE铜/铝为元/吨，上海原油(SC)为元/桶。 LME 美元符号和汇率、增值税和评级不同，因此无法直接比较。",
-  "大商所PP·LLDPE·PVC·EG、郑商所PTA·甲醇波动按11月26日结算价差价计算。",
+  "大商所PP·LLDPE·PVC·EG、郑商所PTA·甲醇波动按11月27日收盘价差值计算。",
   "SCFI·CCFI是上海航运交易所（SSE）每周五发布的集装箱运价指数。仅发布综合指数，向付费订阅者提供各航线的详细指数。",
-  "SMM生产铜溢价采用SMM公开文章中指定的数字（11/27权证均价为320美元/吨，较11/23年的450美元有所下调）。仪表板值仅在登录后可见。",
+  "SMM生产铜溢价为SMM公开文章中规定的数字（11/30仓单均价340美元/吨，较前一交易日320美元上涨20美元）。平均B/L为280元（+10），EQ dong（CIF）为140美元（平价）。仪表板值仅在登录后可见。",
   "KOMIS（韩国资源信息服务）屏幕即使在本次更新中也无法确认数值，因此6种有色金属都用Westmetal表填写，该表直接复制自LME官方通知。现货结算价和3个月期货价格分别显示。",
   "Nuri石化原料价格指数根据韩国化学工业协会（KCIA）的调查，自2012年以来以CFR东北亚为基础，公开表中的最新值为2026年第三季度的平均值（10月30日更新）。这不是国内韩元的实际价格。",
-  "KAMIS批发价是截至11月27日确认的批发市场中间商销售价格（全国平均）（20公斤大米产品59,640韩元，自11/13以来保持不变）。豆类（40公斤国产白豆）11月27日的价格为223,200韩元，低于11/20的225,200韩元。截至上午 11 点，11 月 30 日的调查尚未发布。",
+  "KAMIS批发价是截至11月27日确认的批发市场中间商销售价格（全国平均）（20公斤大米产品为59,640韩元，自11/13以来一直如此）。豆类(40公斤国产白豆)11/27为223,200韩元。截至上午 11 点，11/30·12/1 的调查尚未发布。",
   "韩国银行生产者物价指数和进口物价指数为2026年10月暂值（2020年=100）。生产者价格指数于11月20日公布，进口价格指数于11月13日公布。",
   "韩国关税厅进出口贸易统计数据(tradedata.go.kr)中最近一个月按品目的进口单价和HS编码未在第一个公共屏幕上确认，因此未包含在本次更新中。",
   "SCI99（intl.sci99.com）的开工率和库存指标未包含在内，因为它们仅适用于付费会员。来自同一网站的公开价格中心的PP·LLDPE值未包含在表中，因为该项目与现有的中国现货产品（SunSirs）重叠。",
   "韩国有色金属协会(nonferrous.or.kr)披露了LME六种有色金属(铜、铝、锌、铅、镍、锡)的现货价格以及锌锭的月均价格和国内销售价格。国内锌锭价格为韩国锌业公司提供的不含增值税的标准国内分销价格。",
   "公共菜单中无法确认协会网站上的 LME 库存、贵金属（黄金和白银）价格以及每周和每月的市场状况评论。由于服务器错误（VBScript 800a0009），有色金属统计及价格信息公告牌的统计信息子统计画面无法打开，因此仅使用公告牌中发布的价格和统计数据。",
   "再生原材料是韩国环境公社“可再生资源价格调查”（国家批准统计第392001号）每月公布的数值。每月10日调查，26日公布，单位为韩元/kg（含增值税，不含物流费用），为全国平均水平。废纸、废钢是中间加工企业未加工原材料的采购价，废塑料、废玻璃瓶、废金属罐是中间加工后的销售价，所以即使是同一种商品，实际成交价格也可能不同。 2026 年 11 月版本于 11 月 25 日发布在循环资源信息中心，ABS 薄片因未公布而从表中省略 (-)。",
-  "中文现货是《太阳先生》每日榜单（11/27）值。 PP 9,566.67元（+1.8%）、LDPE 10,600.00元（+1.0%）、HDPE 10,050.00元（+0.1%）、PVC 5,085.00元（+0.1%）、苯 7,410.00元（+0.4%）。 11/27苯乙烯单体修正至9,136.00元（-1.9%），甲苯、PMMA、PC持平。 《太阳爵士》11/28 分钟（中国星期六） 价值未透露。"
+  "中文现货是《太阳先生》每日榜单（11/30）值。 PP 9,483.33元(-0.9%)、LDPE 10,866.67元(+2.5%)、HDPE 10,050.00元(持平)、PVC 5,085.00元(持平)、ABS 11,533.33元(+1.0%)、苯7,410.00元(持平)、甲苯5,833.33元（-2.5%），丙烯9,089.00元（-4.1%）。 PC·PMMA呈扁平状。"
  ]
 }
