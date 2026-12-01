@@ -912,7 +912,7 @@ def build_lang_articles(lang, site, articles):
         write(os.path.join(out_dir, a["id"] + ".html"), page)
         made.add(a["id"] + ".html")
     for name in sorted(os.listdir(out_dir)):
-        if name.endswith(".html") and name not in made:
+        if name.endswith(".html") and name not in made and name != "index.html":  # index.html 은 기사 아카이브(tools/build_archive_pages.py)
             p = os.path.join(out_dir, name)
             try:
                 with open(p, encoding="utf-8") as f:

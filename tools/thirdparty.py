@@ -65,7 +65,7 @@ def prefix_for(rel_path):
 def head_block(prefix):
     return (
         f'{VENDOR_MARK}\n'
-        f'<!-- Google Analytics 4 (insightbriefnews.com 웹 스트림) -->\n'
+        f'<!-- Google Analytics 4 (insightbriefnews.com web stream) -->\n'
         f'<script async src="https://www.googletagmanager.com/gtag/js?id={GA4_ID}"></script>\n'
         f'<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}'
         f'gtag("js",new Date());gtag("config","{GA4_ID}");</script>\n'

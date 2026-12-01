@@ -166,7 +166,7 @@ SECTIONS = [
                  "zh": "以数据和访谈追踪经济·金融、贸易·原材料、AI·科技、灾难·安全现场。",
                  "ja": "経済・金融、貿易・原材料、AI・テック、災害・安全の現場をデータとインタビューで追います。"},
         "items": [
-            {"href": "./",
+            {"href": "a/",
              "title": {"ko": "전체 기사", "en": "All stories", "zh": "全部报道", "ja": "すべての記事"},
              "desc": {"ko": "발행한 모든 리포트를 최신순으로 봅니다.",
                       "en": "Every report we have published, newest first.",
@@ -863,7 +863,7 @@ def latest_block(lang):
         '  <ol class="sm-latest">',
         "\n".join(rows),
         '  </ol>',
-        f'  <a class="sm-more" href="./">{e(d["latest_more"])} →</a>',
+        f'  <a class="sm-more" href="a/">{e(d["latest_more"])} →</a>',
         f'  <p class="sm-note">{d["xml_note"]}</p>',
         '</section>',
     ])

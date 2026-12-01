@@ -726,6 +726,7 @@ def write_sitemap(site, articles):
         ("sea.html", "0.8"),
         ("sitemap.html", "0.6"),
         ("pro.html", "0.6"),
+        ("a/", "0.9"),
         ("ad.html", "0.5"),
         ("about.html", "0.4"),
         ("contact.html", "0.4"),
@@ -983,7 +984,7 @@ def write_article_pages(site, articles):
 
     # 기사에서 빠진 id의 옛 페이지는 정리합니다(빌드가 만든 파일만).
     for name in sorted(os.listdir(out_dir)):
-        if not name.endswith(".html") or name in made or name in redirects:
+        if not name.endswith(".html") or name in made or name in redirects or name == "index.html":
             continue
         path = os.path.join(out_dir, name)
         try:
@@ -1181,6 +1182,13 @@ def main():
     except Exception as e:
         warnings.append(f"사이트맵 페이지를 만들지 못했습니다: {e}")
     write_article_pages(site, articles)
+    # 기사 아카이브(4개국어 /a/) — 폴더 주소(/a/)가 404 가 되지 않도록 매 빌드마다 다시 씁니다.
+    try:
+        sys.path.insert(0, os.path.join(ROOT, "tools"))
+        import build_archive_pages
+        print("  기사 아카이브: " + " · ".join(build_archive_pages.build()))
+    except Exception as e:
+        warnings.append(f"기사 아카이브 페이지를 만들지 못했습니다: {e}")
     write_og(site)
     print("\n생성 완료: data/*.fallback.js, a/*.html, feed.xml, sitemap.xml, robots.txt, assets/img/og.png")
 
