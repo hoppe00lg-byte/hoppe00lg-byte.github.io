@@ -51,15 +51,19 @@ body.st{background:#fff}
 .st-hero__cta{display:flex;flex-wrap:wrap;gap:10px}
 
 /* hero sticker cluster */
-.st-hero__art{position:relative;min-height:clamp(240px,36vw,380px)}
+.st-hero__art{
+  display:grid;grid-template-columns:1fr 1fr;gap:8px 4px;
+  align-items:center;justify-items:center;
+}
 .st-hero__art img{
-  position:absolute;height:auto;filter:drop-shadow(0 18px 30px rgba(0,0,0,.45));
+  width:100%;max-width:200px;height:auto;
+  filter:drop-shadow(0 16px 26px rgba(0,0,0,.5));
   animation:st-float 7s ease-in-out infinite;
 }
-.st-hero__art img:nth-child(1){width:46%;left:2%;top:6%;animation-delay:-1.2s}
-.st-hero__art img:nth-child(2){width:40%;right:0;top:0}
-.st-hero__art img:nth-child(3){width:42%;left:14%;bottom:0;animation-delay:-3.4s}
-.st-hero__art img:nth-child(4){width:38%;right:6%;bottom:4%;animation-delay:-2.2s}
+.st-hero__art img:nth-child(1){animation-delay:-1.2s}
+.st-hero__art img:nth-child(2){animation-delay:-3.4s}
+.st-hero__art img:nth-child(3){animation-delay:-2.2s}
+.st-hero__art img:nth-child(4){animation-delay:-4.6s}
 @keyframes st-float{
   0%,100%{transform:translateY(0) rotate(-1.5deg)}
   50%{transform:translateY(-12px) rotate(1.5deg)}
@@ -145,7 +149,6 @@ body.st{background:#fff}
 
 /* ---------------- SET INTRO ---------------- */
 .st-sets{
-  max-width:var(--wrap-wide);margin:0 auto;padding:0 var(--pad-x) clamp(10px,2vw,20px);
   display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
 }
 .st-set{
@@ -246,11 +249,8 @@ body.st{background:#fff}
 
 @media (max-width:860px){
   .st-hero__in{grid-template-columns:1fr}
-  .st-hero__art{min-height:220px;order:-1}
-  .st-hero__art img:nth-child(1){width:38%;left:0;top:0}
-  .st-hero__art img:nth-child(2){width:34%}
-  .st-hero__art img:nth-child(3){width:35%;left:24%}
-  .st-hero__art img:nth-child(4){width:32%}
+  .st-hero__art{order:-1;grid-template-columns:repeat(4,1fr);gap:0}
+  .st-hero__art img{max-width:120px}
   .st-bar{top:0}
   .st-grid{grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:8px}
   .st-card__label{font-size:12px}
