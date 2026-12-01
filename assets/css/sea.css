@@ -607,3 +607,23 @@
 .pod .shorts{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));column-gap:26px}
 .pod .mv__all{margin-top:16px}
 @media(max-width:640px){.pod .shorts{grid-template-columns:1fr}}
+
+/* ---------------- FREE STICKER CHIP (hero) ---------------- */
+.sticker-chip{
+  display:inline-flex;align-items:center;gap:10px;max-width:100%;
+  margin:20px 0 0;padding:5px 18px 5px 5px;
+  border:1px solid rgba(255,255,255,.3);border-radius:999px;
+  background:rgba(255,255,255,.07);color:#fff;text-decoration:none;
+  font-size:13px;font-weight:600;letter-spacing:.01em;line-height:1.2;
+  transition:background .18s,color .18s,border-color .18s;
+}
+.sticker-chip:hover{background:#fff;color:var(--ink);border-color:#fff}
+.sticker-chip img{
+  width:64px;height:64px;flex:none;display:block;object-fit:contain;
+  filter:drop-shadow(0 6px 12px rgba(0,0,0,.4));
+}
+.sticker-chip span{display:block;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media (max-width:480px){
+  .sticker-chip{font-size:12px;gap:8px;padding:4px 14px 4px 4px;margin-top:16px}
+  .sticker-chip img{width:52px;height:52px}
+}
