@@ -199,6 +199,23 @@ def header_footer(lang):
     seg = seg.replace('data-tool="geo"', 'data-tool="area"')
     seg = seg.replace('data-nav-key="geo" class="is-active" aria-current="page"', 'data-nav-key="geo"')
     seg = re.sub(r'<a href="area-marketing\.html"[^>]*data-nav-key="area"[^>]*>[^<]*</a>', '', seg)
+    # 언어 전환 링크를 이 페이지로
+    FROM_HL = {'ko': 'ko', 'en': 'en', 'zh-Hans': 'zh', 'ja': 'ja'}
+    TO_HL = {'ko': 'ko', 'en': 'en', 'zh': 'zh-Hans', 'ja': 'ja'}
+    BASE = {'ko': 'area-marketing.html', 'en': 'en/area-marketing.html',
+            'zh': 'zh/area-marketing.html', 'ja': 'ja/area-marketing.html'}
+
+    def _lang(m):
+        lk = FROM_HL[m.group(1)]
+        if lang == 'ko':
+            href = BASE[lk]
+        elif lk == lang:
+            href = 'area-marketing.html'
+        else:
+            href = '../' + BASE[lk]
+        return '<a href="%s" hreflang="%s"' % (href, TO_HL[lk])
+
+    seg = re.sub(r'<a href="[^"]*" hreflang="(ko|en|zh-Hans|ja)"', _lang, seg)
     # geo 링크 뒤에 새 메뉴 삽입
     i = seg.index('data-nav-key="geo"')
     j = seg.index('</a>', i) + 4
