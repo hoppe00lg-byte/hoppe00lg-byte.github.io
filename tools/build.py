@@ -708,6 +708,7 @@ def write_sitemap(site, articles):
         ("portfolio.html", "0.8"),
         ("review-reply.html", "0.9"),
         ("geo.html", "0.9"),
+        ("area-marketing.html", "0.9"),
         ("sourcing.html", "0.8"),
         ("mfg-cost.html", "0.8"),
         ("resell.html", "0.8"),
