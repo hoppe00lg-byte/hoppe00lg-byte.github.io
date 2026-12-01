@@ -57,7 +57,7 @@ HEAD = '''<!DOCTYPE html>
 <link rel="stylesheet" href="assets/css/style.css?v=20261128a">
 <link rel="stylesheet" href="assets/css/monetize.css?v=20261123m">
 <link rel="stylesheet" href="assets/css/invest.css?v=20261130a">
-<link rel="stylesheet" href="assets/css/area.css?v=20261201c">
+<link rel="stylesheet" href="assets/css/area.css?v=20261201d">
 <script type="application/ld+json">
 {ld}
 </script>
@@ -166,7 +166,7 @@ MAIN = '''<main id="main" class="iv-main">
 
 TAIL = '''<script src="assets/js/monetize.js?v=20261129c" defer></script>
 <script src="assets/js/invest-core.js?v=20261130a" defer></script>
-<script src="assets/js/area-marketing.js?v=20261201c" defer></script>
+<script src="assets/js/area-marketing.js?v=20261201d" defer></script>
 <script src="assets/js/nav.js?v=20261124c"></script>
 <!-- IB:CHAT-FLOAT -->
 <script src="assets/js/chat-float.js?v=20261124c" defer></script>
