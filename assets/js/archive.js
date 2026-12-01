@@ -68,11 +68,15 @@
     for (j = 0; j < months.length; j++) {
       var node = months[j].nextElementSibling;
       var any = false;
+      var cnt = 0;
       while (node && !node.classList.contains('arc-month')) {
-        if (node.classList.contains('arc-item') && !node.hidden) { any = true; break; }
+        if (node.classList.contains('arc-item') && !node.hidden) { any = true; cnt++; }
         node = node.nextElementSibling;
       }
       months[j].hidden = !any;
+      /* 달 제목의 편수도 거른 결과에 맞춰 다시 씁니다(113편 → 38편). */
+      var unit = months[j].querySelector('span');
+      if (unit && any) unit.textContent = unit.textContent.replace(/[\d,]+/, String(cnt));
     }
     if (empty) empty.hidden = shown > 0;
     document.documentElement.setAttribute('data-arc-cat', cat);
