@@ -47,7 +47,7 @@ HEAD_END = "<!-- /IB:I18N-HEAD -->"
 SWITCH_MARK = "<!-- IB:I18N-SWITCH -->"
 SWITCH_END = "<!-- /IB:I18N-SWITCH -->"
 
-TR_ATTRS = {"placeholder", "aria-label", "title", "alt", "content", "value", "data-empty",
+TR_ATTRS = {"placeholder", "aria-label", "title", "alt", "content", "value", "data-empty", "data-ask",
             # 셀러 도구: 버튼이 채워 넣는 값(배지 문구·타깃 예시)도 언어판에서 번역합니다.
             "data-badge", "data-fill"}
 

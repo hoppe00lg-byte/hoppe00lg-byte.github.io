@@ -577,6 +577,7 @@ TEMPLATE = r"""<!DOCTYPE html>
 
 <footer class="site-footer" id="site-footer">
   <div class="container">
+    <nav class="f-legal" aria-label="[[legalAria]]"><a href="about.html">[[legalAbout]]</a><a href="privacy.html">[[legalPrivacy]]</a><a href="affiliate-disclosure.html">[[legalAffiliate]]</a><a href="contact.html">[[legalContact]]</a></nav>
     <div class="f-top">
       <div class="f-brand">
         <div class="mark-line"><i></i><span>[[tagline]]</span></div>
@@ -739,6 +740,7 @@ EN = {
     "disclaimer": "<strong>This is a reference tool built on published federal rates and the data you enter — not tax or accounting advice.</strong> Actual tax depends on book-tax adjustments, credits, carryforwards and state rules. Returns must be filed with the IRS or a state portal; this page does not file anything. Owner-draw and missing-document warnings use simple rules and may differ from an examiner's view. Your data stays in this browser.",
     "footerAbout": "Insight Brief is an independent research magazine covering economy, trade, technology and safety with data and interviews. It is not a registered newspaper.",
     "footerSections": "Sections", "footerMedia": "Media", "footerAboutLink": "About & principles", "footerTip": "Reader tips",
+    "legalAria": "Policy and contact links", "legalAbout": "About us", "legalPrivacy": "Privacy policy", "legalAffiliate": "Affiliate Disclosure", "legalContact": "Contact",
     "footerAd": "Advertising rates", "footerContact": "Contact",
     "footerNotice": "This magazine is an independent outlet not registered as a newspaper. Reproduction of articles and photographs is prohibited. Sponsored content is labelled.",
 }
@@ -837,6 +839,7 @@ ZH = {
     "disclaimer": "<strong>本工具依据公开税率与您录入的数据做参考测算，不构成税务或会计意见。</strong>实际税额取决于纳税调整、亏损弥补、税收优惠与地方政策。申报须在电子税务局办理，本页不代为申报。股东借款与缺票提示按简易规则判断，可能与主管税务机关认定不同。所有数据只保存在本浏览器。",
     "footerAbout": "洞察简报是以数据与访谈追踪经济、贸易、技术与安全的独立研究媒体，不是注册报刊。",
     "footerSections": "栏目", "footerMedia": "媒体", "footerAboutLink": "关于与编辑原则", "footerTip": "读者线索",
+    "legalAria": "政策与联系链接", "legalAbout": "关于我们", "legalPrivacy": "隐私政策", "legalAffiliate": "联盟营销披露", "legalContact": "联系",
     "footerAd": "广告价格", "footerContact": "联系",
     "footerNotice": "本刊为未注册的独立媒体，文章与图片禁止转载。赞助内容标注为广告。",
 }
@@ -935,6 +938,7 @@ JA = {
     "disclaimer": "<strong>このツールは公表税率と入力データによる参考計算であり、税務・会計の助言ではありません。</strong>実際の税額は税務調整・税額控除・繰越欠損金・自治体の制度で変わります。申告はe-Tax等で行う必要があり、本ページは申告を行いません。代表者貸付や証憑不足の警告は簡易ルールによるもので、税務署の判断と異なる場合があります。データはこのブラウザにのみ保存されます。",
     "footerAbout": "インサイトブリーフは経済・貿易・テクノロジー・安全をデータと取材で追う独立系リサーチ誌です。新聞としての登録はありません。",
     "footerSections": "セクション", "footerMedia": "メディア", "footerAboutLink": "概要・編集方針", "footerTip": "読者の情報提供",
+    "legalAria": "ポリシー・お問い合わせリンク", "legalAbout": "会社紹介", "legalPrivacy": "プライバシーポリシー", "legalAffiliate": "アフィリエイト開示", "legalContact": "お問い合わせ",
     "footerAd": "広告料金", "footerContact": "お問い合わせ",
     "footerNotice": "本誌は新聞登録のない独立メディアです。記事・写真の無断転載を禁じます。提供コンテンツは広告と表示します。",
 }

@@ -738,6 +738,8 @@ def write_sitemap(site, articles):
         ("ad.html", "0.5"),
         ("about.html", "0.4"),
         ("contact.html", "0.4"),
+        ("privacy.html", "0.3"),
+        ("affiliate-disclosure.html", "0.3"),
     ]
     groups = [(path, today, prio, list(LANG_FOLDER)) for path, prio in pages]
     # 기사는 그 기사가 실제로 발행된 언어만 사이트맵·hreflang 에 넣습니다.
