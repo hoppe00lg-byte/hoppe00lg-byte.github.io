@@ -524,6 +524,9 @@ def inject_shell(src, page_lang, path_rel, page_file, canonical_url=None, og_loc
     src = src.replace("</head>", head_block(page_lang, path_rel, page_file, locales=locales) + "\n</head>", 1)
 
     # 상단 언어 전환기
+    if page_lang != "ko":
+        # 셸 안의 기사 절대 링크(/a/…)가 한국어판으로 가던 문제 — 그 언어의 기사로 보냅니다.
+        src = re.sub(r'href="/a/([^"]+)"', lambda m: f'href="/{page_lang}/a/{m.group(1)}"', src)
     if '<div class="tb-right">' in src:
         src = src.replace('<div class="tb-right">',
                           '<div class="tb-right">' + switch_block(page_lang, path_rel, page_file, locales=locales), 1)
