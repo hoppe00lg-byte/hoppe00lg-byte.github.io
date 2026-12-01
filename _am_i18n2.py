@@ -5,9 +5,14 @@ COPY = {
 'ko': {
  'repMeta': '기준 {period} · 출처 {src} · 이번 달 목표 {goal}',
  's1_lead': '{region} {ind}는 {age} 손님이 {agePct}%로 가장 많고, 결제는 {day} {hour}에 가장 몰립니다. 여성 비중은 {female}%입니다.',
+
+ 's2_base': '{region} {ind} 상권에 점포가 {stores}곳 있습니다. 분기 개업률 {op}%, 폐업률 {cl}%, 프랜차이즈 비중 {fr}%입니다.',
+ 'seg_share': '이 지역 매출은 서울 같은 업종의 {share}%로 25개 구 중 {rank}위입니다.',
+ 'seg_city': '서울 전체 같은 업종 매출을 기준선으로 삼았습니다.',
+ 'seg_type': '선택한 {ty}의 업종 매출 비중은 {typeShare}%입니다.',
  's2_lead': '{region} {ind} 상권에 점포가 {stores}곳 있습니다. 분기 개업률 {op}%, 폐업률 {cl}%, 프랜차이즈 비중 {fr}%입니다. 이 지역 매출은 서울 같은 업종의 {share}%로 25개 구 중 {rank}위이고, {ty} 비중은 {typeShare}%입니다.',
  's2_lead_all': '{region} {ind} 상권에 점포가 {stores}곳 있습니다. 분기 개업률 {op}%, 폐업률 {cl}%, 프랜차이즈 비중 {fr}%입니다. 이 지역 매출은 서울 같은 업종의 {share}%로 25개 구 중 {rank}위입니다.',
- 's2_lead_risk': '{region} {ind}는 폐업률 {cl}%가 개업률 {op}%보다 높아 점포가 줄어드는 구간입니다. 새로 들어가기보다 기존 손님을 붙잡는 쪽이 유리합니다. 점포 {stores}곳, 프랜차이즈 {fr}%입니다.',
+ 's2_risk': '{region} {ind}는 폐업률 {cl}%가 개업률 {op}%보다 높아 점포가 줄어드는 구간입니다. 새로 들어가기보다 기존 손님을 붙잡는 쪽이 유리합니다. 점포 {stores}곳, 프랜차이즈 {fr}%입니다.',
  's3_lead': '{region} {ind}에서 실제로 가장 많이 결제된 품목입니다. 뒤에 붙은 태그는 이 지역 소비 구조에서 뽑은 특징입니다.',
  's4_lead': '피크는 {day} {hour}입니다. 피크 요일에 매출을 몰고 비는 날은 재방문으로 채웁니다. 이번 달 목표는 {goal}입니다.',
  'day_main': '<b>메인 프로모션</b> — {day} {hour} 한정 세트와 쿠폰을 걸고, 같은 시간을 모든 채널에 알립니다.',
@@ -51,9 +56,14 @@ COPY = {
 'en': {
  'repMeta': 'Period {period} · Source {src} · Goal {goal}',
  's1_lead': '{region} {ind} is led by {age} at {agePct}%, and payments peak on {day} {hour}. Women account for {female}% of spending.',
+
+ 's2_base': '{region} has {stores} {ind} stores. Last quarter the opening rate was {op}%, the closing rate {cl}%, and franchises made up {fr}%.',
+ 'seg_share': 'The district accounts for {share}% of the trade across Seoul and ranks {rank} of 25.',
+ 'seg_city': 'The Seoul-wide figure for the trade is used as the baseline.',
+ 'seg_type': 'The chosen {ty} accounts for {typeShare}% of the trade revenue.',
  's2_lead': '{region} has {stores} {ind} stores. Last quarter the opening rate was {op}%, the closing rate {cl}%, and franchises made up {fr}%. The district accounts for {share}% of the trade across Seoul (rank {rank} of 25), and {ty} contributes {typeShare}%.',
  's2_lead_all': '{region} has {stores} {ind} stores. Last quarter the opening rate was {op}%, the closing rate {cl}%, and franchises made up {fr}%. The district accounts for {share}% of the trade across Seoul (rank {rank} of 25).',
- 's2_lead_risk': 'In {region} the closing rate ({cl}%) is above the opening rate ({op}%), so the store count is shrinking. Holding existing customers beats opening new. {stores} stores, {fr}% franchises.',
+ 's2_risk': 'In {region} the closing rate ({cl}%) is above the opening rate ({op}%), so the store count is shrinking. Holding existing customers beats opening new. {stores} stores, {fr}% franchises.',
  's3_lead': 'These are the items actually paid for most in {region} {ind}. The tags after them are traits drawn from the local spending mix.',
  's4_lead': 'The peak is {day} {hour}. Concentrate sales on the peak day and fill the quiet days with repeat visits. This month runs on {goal}.',
  'day_main': '<b>Main promotion</b> — run a {day} {hour} set or coupon and announce the same window on every channel.',
@@ -97,9 +107,14 @@ COPY = {
 'ja': {
  'repMeta': '基準 {period} · 出典 {src} · 今月の目標 {goal}',
  's1_lead': '{region} {ind}は{age}が{agePct}%で最も多く、決済は{day} {hour}に集中します。女性比率は{female}%です。',
+
+ 's2_base': '{region}の{ind}は店舗{stores}軒。直近四半期の開業率{op}%、廃業率{cl}%、フランチャイズ比率{fr}%です。',
+ 'seg_share': '売上はソウル同業種の{share}%で、25区中{rank}位です。',
+ 'seg_city': 'ソウル全体の同業種売上を基準線としています。',
+ 'seg_type': '選択した{ty}の業種売上比率は{typeShare}%です。',
  's2_lead': '{region}の{ind}は店舗{stores}軒。直近四半期の開業率{op}%、廃業率{cl}%、フランチャイズ比率{fr}%です。売上はソウル同業種の{share}%（25区中{rank}位）、{ty}の比率は{typeShare}%です。',
  's2_lead_all': '{region}の{ind}は店舗{stores}軒。直近四半期の開業率{op}%、廃業率{cl}%、フランチャイズ比率{fr}%です。売上はソウル同業種の{share}%（25区中{rank}位）です。',
- 's2_lead_risk': '{region}の{ind}は廃業率{cl}%が開業率{op}%を上回り、店舗が減っている局面です。新規参入より既存客の維持が有利です。店舗{stores}軒、フランチャイズ{fr}%。',
+ 's2_risk': '{region}の{ind}は廃業率{cl}%が開業率{op}%を上回り、店舗が減っている局面です。新規参入より既存客の維持が有利です。店舗{stores}軒、フランチャイズ{fr}%。',
  's3_lead': '{region} {ind}で実際に最も決済された品目です。後ろのタグはこの地域の消費構造から出た特徴です。',
  's4_lead': 'ピークは{day} {hour}です。ピーク曜日に売上を集中させ、空く日はリピートで埋めます。今月の目標は{goal}です。',
  'day_main': '<b>メインプロモ</b> — {day} {hour}限定のセットとクーポンを用意し、同じ時間を全チャネルで告知します。',
@@ -143,9 +158,14 @@ COPY = {
 'zh': {
  'repMeta': '基准 {period} · 来源 {src} · 本月目标 {goal}',
  's1_lead': '{region}{ind}以{age}为主，占{agePct}%，刷卡高峰在{day}{hour}。女性占比{female}%。',
+
+ 's2_base': '{region}的{ind}有{stores}家门店。最近一季开业率{op}%、停业率{cl}%、加盟占比{fr}%。',
+ 'seg_share': '该区销售额占首尔同业的{share}%，在25区中排第{rank}位。',
+ 'seg_city': '以首尔整体同业销售额为基准。',
+ 'seg_type': '所选{ty}在该行业销售中占{typeShare}%。',
  's2_lead': '{region}的{ind}有{stores}家门店。最近一季开业率{op}%、停业率{cl}%、加盟占比{fr}%。该区销售额占首尔同业的{share}%（25区中第{rank}位），{ty}占比{typeShare}%。',
  's2_lead_all': '{region}的{ind}有{stores}家门店。最近一季开业率{op}%、停业率{cl}%、加盟占比{fr}%。该区销售额占首尔同业的{share}%（25区中第{rank}位）。',
- 's2_lead_risk': '{region}的{ind}停业率{cl}%高于开业率{op}%，门店正在减少。与其新开店，不如守住老顾客。门店{stores}家，加盟{fr}%。',
+ 's2_risk': '{region}的{ind}停业率{cl}%高于开业率{op}%，门店正在减少。与其新开店，不如守住老顾客。门店{stores}家，加盟{fr}%。',
  's3_lead': '这是{region}{ind}实际刷卡最多的品项。后面的标签来自当地消费结构。',
  's4_lead': '高峰是{day}{hour}。把销售集中到高峰日，空闲日用复购填补。本月目标是{goal}。',
  'day_main': '<b>主促销</b> — 推出{day}{hour}限定的套餐与优惠券，并在所有渠道统一告知同一时段。',

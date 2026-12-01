@@ -297,13 +297,17 @@
 
     /* 02 */
     out.push('<section class="am-sec"><h4><span class="am-n">02</span>' + ui.s2_t + '<small>' + ui.s2_s + '</small></h4>');
-    var s2key = (c.ty < 0) ? 's2_lead_all' : ((c.cl > c.op + 0.5) ? 's2_lead_risk' : 's2_lead');
-    out.push('<p class="am-lead">' + tpl(s2key, {
-      ind: S.ind[c.ind] || c.ind, region: regionLabel(), stores: num(c.stores),
+    var s2map = {
+      ind: S.ind[c.ind], region: regionLabel(), stores: num(c.stores),
       op: c.op.toFixed(1), cl: c.cl.toFixed(1), fr: c.fr.toFixed(0),
-      share: c.share != null ? c.share.toFixed(1) : '—', rank: c.rank, typeShare: c.typeShare.toFixed(0),
-      ty: c.ty >= 0 ? S.ty[c.ty] : ui.ty_all
-    }) + '</p>');
+      share: c.share != null ? c.share.toFixed(1) : '', rank: c.rank,
+      typeShare: c.typeShare.toFixed(0), ty: c.ty >= 0 ? S.ty[c.ty] : ''
+    };
+    var s2lead = tpl((c.cl > c.op + 0.5) ? 's2_risk' : 's2_base', s2map);
+    if (c.rank) s2lead += ' ' + tpl('seg_share', s2map);
+    else if (c.gu === 'SEOUL') s2lead += ' ' + tpl('seg_city', s2map);
+    if (c.ty >= 0) s2lead += ' ' + tpl('seg_type', s2map);
+    out.push('<p class="am-lead">' + s2lead + '</p>');
     var rows = [
       [ui.r_stores, num(c.stores) + ui.u_gae, ui.r_stores_s],
       [ui.r_perstore, won(c.perStore) + ' / ' + ui.u_month, ui.r_perstore_s],
