@@ -161,3 +161,11 @@
   .gl-stamp{white-space:normal;text-align:right;max-width:52%}
   .gl-head-side{flex-wrap:wrap;gap:4px 10px}
 }
+
+@media (max-width:680px){
+  /* long localized product names must be allowed to shrink, not push the row */
+  .mk-table tr{grid-template-columns:minmax(0,1fr) auto}
+  .mk-table tbody th,.mk-table .mk-name,.mk-table .mk-grade,.mk-table .mk-note{min-width:0;overflow-wrap:anywhere}
+  .gl-fact{grid-template-columns:78px minmax(0,1fr)}
+  .gl-fact dt,.gl-fact dd,.gl-text p,.gl-src,.gl-caution{overflow-wrap:anywhere}
+}
