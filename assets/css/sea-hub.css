@@ -309,3 +309,39 @@
   .story__row{grid-template-columns:minmax(0,1fr)}
   .bgm__badge{font-size:9.5px;padding:6px 9px}
 }
+
+/* =========================================================
+   02. COMMERCIAL LICENSE CTA (BGM section)
+   ========================================================= */
+.lic{
+  display:grid;grid-template-columns:1.55fr 1fr;gap:clamp(18px,2.4vw,34px);
+  align-items:center;margin-top:clamp(22px,3vw,34px);
+  padding:clamp(22px,3vw,34px);
+  background:linear-gradient(135deg,#0d1930 0%,#14243f 55%,#0f2036 100%);
+  color:#fff;border:1px solid rgba(255,255,255,.08);
+}
+.lic__kicker{
+  font-family:var(--display);font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;
+  color:#7fb0e0;margin:0 0 10px;
+}
+.lic__title{font-family:var(--serif,"Noto Serif KR",serif);font-size:clamp(19px,2.3vw,24px);line-height:1.42;margin:0 0 10px;color:#fff;font-weight:500}
+.lic__text{font-size:13.5px;line-height:1.8;color:#c4d3e6;margin:0 0 14px;max-width:52ch}
+.lic__list{display:grid;gap:7px;margin:0;padding:0;list-style:none}
+.lic__list li{position:relative;padding-left:16px;font-size:12.5px;color:#9fb3cc}
+.lic__list li::before{content:"";position:absolute;left:0;top:.6em;width:5px;height:5px;border-radius:50%;background:#5f9fd8}
+.lic__cta{display:flex;flex-direction:column;gap:10px;align-items:stretch}
+.lic__state{
+  align-self:flex-start;font-family:var(--display);font-size:10px;letter-spacing:.14em;text-transform:uppercase;
+  color:#8fb6dd;border:1px solid rgba(140,180,220,.35);padding:6px 10px;
+}
+.lic__btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;width:100%;
+  padding:13px 18px;background:#fff;color:#0d1930;font-weight:600;font-size:13.5px;text-decoration:none;
+  transition:transform .18s ease,background .18s ease;
+}
+.lic__btn:hover{background:#e7effa;transform:translateY(-1px)}
+.lic__price{margin:0;font-size:12px;color:#8ea6c4;text-align:center}
+@media (max-width:760px){
+  .lic{grid-template-columns:1fr;padding:22px 20px}
+  .lic__cta{align-items:stretch}
+} 
