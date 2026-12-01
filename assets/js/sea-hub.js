@@ -139,6 +139,7 @@
       storyConsent: '사연이 다음 곡 가사와 팟캐스트 소재로 쓰일 수 있음에 동의합니다.',
       storySend: '사연 보내기',
       storySending: '보내는 중…',
+      storySlow: '아직 보내는 중이에요. 이 화면을 닫지 말고 조금만 기다려 주세요.',
       storyDone: '도착했어요. 다음 곡에서 만나요.',
       storyFail: '보내지 못했어요. 잠시 뒤 다시 시도해 주세요.',
       storyMail: '메일로 보내기',
@@ -187,6 +188,7 @@
       storyConsent: 'I agree that my story may be used as material for the next song’s lyrics and the podcast.',
       storySend: 'Send my story',
       storySending: 'Sending…',
+      storySlow: 'Still sending — please keep this page open a moment.',
       storyDone: 'It arrived. See you in the next song.',
       storyFail: 'Could not send. Please try again in a moment.',
       storyMail: 'Send by email',
@@ -235,6 +237,7 @@
       storyConsent: 'この物語が次の曲の歌詞とポッドキャストの素材に使われることに同意します。',
       storySend: '物語を送る',
       storySending: '送信中…',
+      storySlow: 'まだ送信中です。この画面を閉じずにもう少しお待ちください。',
       storyDone: '届きました。次の曲で会いましょう。',
       storyFail: '送れませんでした。少し後でもう一度お試しください。',
       storyMail: 'メールで送る',
@@ -283,6 +286,7 @@
       storyConsent: '我同意这个故事可能被用作下一首歌的歌词和播客素材。',
       storySend: '发送故事',
       storySending: '发送中…',
+      storySlow: '还在发送，请保持此页面打开稍等。',
       storyDone: '已收到。下一首歌里见。',
       storyFail: '发送失败，请稍后再试。',
       storyMail: '用邮件发送',
@@ -680,6 +684,9 @@
 
       if (sendBtn) sendBtn.disabled = true;
       say(t('storySending'));
+      var slow = setTimeout(function () {
+        if (statusEl && !statusEl.classList.contains('is-ok') && !statusEl.classList.contains('is-bad')) say(t('storySlow'));
+      }, 20000);
 
       fetch(ENDPOINT, { method: 'POST', headers: { Accept: 'application/json' }, body: fd })
         .then(function (r) { return r.text().then(function (tx) {
@@ -688,10 +695,12 @@
           return d;
         }); })
         .then(function () {
+          clearTimeout(slow);
           storyForm.reset();
           say(t('storyDone'), 'ok');
         })
         .catch(function () {
+          clearTimeout(slow);
           say(t('storyFail'), 'bad');
           if (statusEl && !statusEl.querySelector('.story__mail')) {
             var a = el('a', 'story__mail', t('storyMail'));
