@@ -169,3 +169,22 @@
   .gl-fact{grid-template-columns:78px minmax(0,1fr)}
   .gl-fact dt,.gl-fact dd,.gl-text p,.gl-src,.gl-caution{overflow-wrap:anywhere}
 }
+
+/* 2027 outlook consensus (market.html) */
+.o27 .o27-sum{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:14px 0 6px}
+.o27-card{border:1px solid var(--rule);background:var(--paper-2);border-radius:10px;padding:11px 12px;min-width:0}
+.o27-k{display:block;font-size:11px;color:var(--muted);font-weight:600;letter-spacing:.02em;overflow-wrap:anywhere}
+.o27-v{display:block;font-size:19px;font-weight:800;margin:3px 0 2px;font-variant-numeric:tabular-nums;overflow-wrap:anywhere;line-height:1.2}
+.o27-n{display:block;font-size:11.5px;color:var(--muted);line-height:1.5;overflow-wrap:anywhere}
+.o27-h3{font-size:15px;font-weight:800;margin:22px 0 0;letter-spacing:-.01em}
+.o27-tbl{min-width:560px}
+.o27-tbl th:first-child,.o27-tbl td:first-child{min-width:104px;white-space:normal}
+.o27-tbl td{vertical-align:top}
+.o27-tbl td:last-child{white-space:normal;min-width:150px;text-align:left;color:var(--muted)}
+.o27-imp{margin:8px 0 0;padding-left:19px;font-size:12.8px;line-height:1.68}
+.o27-imp li{margin:6px 0;overflow-wrap:anywhere}
+.o27-imp b{font-weight:800}
+@media(max-width:560px){
+  .o27-v{font-size:16px}
+  .o27-tbl{font-size:10.5px;min-width:520px}
+}
