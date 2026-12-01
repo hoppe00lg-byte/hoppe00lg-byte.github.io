@@ -1,0 +1,25 @@
+/* =========================================================
+   SEA — WORLD TOUR (sea-worldtour.html, Vol.2)
+   Loaded after sea-photobook.css — overrides only.
+   No localizable text lives in this file.
+   ========================================================= */
+
+/* hero: the Eiffel Tower cut, warmer grade than the Vol.1 hero */
+.wt .pb-hero__img{
+  background-image:url("../img/sea/worldtour/full/et-01.jpg");
+  background-position:50% 28%;
+  filter:saturate(1.02) brightness(.94);
+}
+.wt .pb-hero h1{font-size:clamp(40px,8.2vw,104px)}
+.wt .pb-hero{min-height:clamp(440px,70vh,680px)}
+
+/* continent tabs get a little more air — four long names */
+.wt .pb-tab{padding:15px 13px}
+
+/* closing block: no goods section after it */
+.wt-next{border-top:1px solid var(--rule)}
+
+@media (max-width:560px){
+  .wt .pb-hero__meta{grid-template-columns:repeat(2,auto);gap:10px 26px}
+  .wt .pb-tab{font-size:11px;letter-spacing:.08em;padding:14px 10px}
+}

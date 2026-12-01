@@ -201,6 +201,48 @@ ja = {
  "readMinutes": 9,
 }
 
+en["author"] = "INSIGHT BRIEF Editorial Desk"
+en["authorRole"] = "Economy & Commodities Team"
+en["disclaimer"] = "This article summarises 2027 outlooks that institutions published up to December 2, 2026. It is not investment advice or a basis for trading decisions. Forecasts can be revised after publication, and actual exchange rates, oil and metal prices depend heavily on geopolitics and monetary policy."
+en["factCheck"] = {
+ "title": "Fact check and sources",
+ "note": "This article uses only institutional releases public as of December 2, 2026. The median of 1,323 for the eight annual USD/KRW forecasts (iM 1,280, Hanwha 1,300, Kyobo 1,310, KB 1,320, KIET 1,325, Heungkuk 1,327, Shinhan 1,330, Sangsangin 1,400) is the average of the two middle values, 1,320 and 1,325. The Brent median of 83 is the average of the two middle values of EIA 85.78, Goldman Sachs 88, Bank of America 80 and World Bank 79. Morgan Stanley's 75 is a Q4 2027 figure, not an annual average, so it is excluded from the median; Goldman Sachs' 1,280 is a year-end figure and is excluded from the eight annual averages. The Bank of Korea and KDI published no FX forecast, and Hyundai Research Institute gave growth only. Samsung Global Research and LG Business Research have no verified 2027 outlook, so they are marked as not yet published. Kiwoom Securities gave a direction without an annual number and is marked as not provided. Figures may be revised after publication, and this article is not investment advice.",
+ "sources": [
+  {"name": "Exchange rate", "note": "Bank of Korea 2026-11-26 / KDI 2026-11-18 / KIET 2026-11-23 / KB Kookmin Bank 2026-11-26 / Kyobo Securities 2026-10-27 / 2027 outlooks from Shinhan, Hanwha, iM, Heungkuk, Sangsangin and Kiwoom in Oct-Nov 2026 / Goldman Sachs 2026-11-24"},
+  {"name": "Oil", "note": "US EIA STEO 2026-11-10 / Goldman Sachs 2026-11-15 and 11-21 / Bank of America 2026-11-23 / JPMorgan 2026-11-23 / World Bank CMO 2026-10-28 / Dubai assumptions from KDI and KIET"},
+  {"name": "Metals", "note": "World Bank CMO 2026-10-28 / Goldman Sachs mid-November 2026 / JPMorgan 2026-11-24 / Morgan Stanley Nov 2026 / ICSG outlook October 2026"},
+  {"name": "Not yet published", "note": "LG Business Research report list (latest 2025-12-22) / Hyundai Research Institute Economic Weekly 26-17 (2026-09-11) / Samsung Global Research public materials"},
+ ],
+}
+
+zh["author"] = "INSIGHT BRIEF 编辑部"
+zh["authorRole"] = "经济与大宗商品组"
+zh["disclaimer"] = "本文整理截至2026年12月2日各机构公开发布的2027年展望，不构成投资建议或买卖依据。预测在发布后可能被修改，实际汇率、油价与金属价格会因地缘政治和货币政策大幅变化。"
+zh["factCheck"] = {
+ "title": "事实核查与来源",
+ "note": "本文仅使用截至2026年12月2日公开的机构发布资料。美元/韩元年均值8家（iM 1,280、韩华1,300、教保1,310、KB 1,320、KIET 1,325、兴国1,327、新韩1,330、Sangsangin 1,400）的中位数1,323，是排序后中间两个值（1,320与1,325）的平均。布伦特中位数83，是EIA 85.78、高盛88、美国银行80、世界银行79四个值的中间两个值平均。摩根士丹利75为2027年四季度预测而非年均，故未计入中位数；高盛1,280为年末预测，未计入8家年均值。韩国银行与KDI未公开汇率预测，现代经济研究院只给出增长率。三星全球研究所与LG经营研究院未查到2027年展望，标注为未发布。Kiwoom证券未给年均值，标注为未提供。数据发布后可能修订，本文不构成投资建议。",
+ "sources": [
+  {"name": "汇率", "note": "韩国银行2026-11-26 / KDI 2026-11-18 / KIET 2026-11-23 / KB国民银行2026-11-26 / 教保证券2026-10-27 / 新韩、韩华、iM、兴国、Sangsangin、Kiwoom 2026年10—11月展望 / 高盛2026-11-24"},
+  {"name": "油价", "note": "美国EIA STEO 2026-11-10 / 高盛2026-11-15、11-21 / 美国银行2026-11-23 / 摩根大通2026-11-23 / 世界银行CMO 2026-10-28 / KDI与KIET的迪拜油价假设"},
+  {"name": "金属", "note": "世界银行CMO 2026-10-28 / 高盛2026年11月中旬 / 摩根大通2026-11-24 / 摩根士丹利2026年11月 / ICSG 2026年10月展望"},
+  {"name": "未发布", "note": "LG经营研究院报告列表（最新2025-12-22）/ 现代经济研究院《经济周评》26-17号（2026-09-11）/ 三星全球研究所公开资料"},
+ ],
+}
+
+ja["author"] = "INSIGHT BRIEF 編集部"
+ja["authorRole"] = "経済・商品チーム"
+ja["disclaimer"] = "本記事は2026年12月2日までに各機関が公表した2027年見通しを整理したものであり、投資勧誘や売買判断の根拠ではありません。見通しは公表後に修正されることがあり、実際の為替・原油・金属価格は地政学と金融政策により大きく変わります。"
+ja["factCheck"] = {
+ "title": "ファクトチェックと出典",
+ "note": "本記事は2026年12月2日までに公開された機関発表のみを使っています。ドル/ウォン年平均8機関（iM 1,280、ハンファ1,300、教保1,310、KB 1,320、KIET 1,325、興国1,327、新韓1,330、Sangsangin 1,400）の中央値1,323は、大きい順に並べた中央2値（1,320と1,325）の平均です。ブレントの中央値83は、EIA 85.78、ゴールドマン・サックス88、バンク・オブ・アメリカ80、世界銀行79の中央2値の平均です。モルガン・スタンレーの75は年平均ではなく2027年第4四半期の見通しのため中央値から除きました。ゴールドマン・サックスの1,280も年末見通しのため年平均8機関から外しました。韓国銀行とKDIは為替見通しを公表しておらず、現代経済研究院は成長率のみです。サムスングローバルリサーチとLG経営研究院の2027年見通しは確認できず「未公表」と表記しました。キウム証券は年平均の数値がなく「未提示」としています。数値は公表後に改定されることがあり、本記事は投資勧誘ではありません。",
+ "sources": [
+  {"name": "為替", "note": "韓国銀行2026-11-26 / KDI 2026-11-18 / KIET 2026-11-23 / KB国民銀行2026-11-26 / 教保証券2026-10-27 / 新韓・ハンファ・iM・興国・Sangsangin・キウムの2026年10～11月見通し / ゴールドマン・サックス2026-11-24"},
+  {"name": "原油", "note": "米EIA STEO 2026-11-10 / ゴールドマン・サックス2026-11-15・11-21 / バンク・オブ・アメリカ2026-11-23 / JPモルガン2026-11-23 / 世界銀行CMO 2026-10-28 / KDI・KIETのドバイ前提"},
+  {"name": "金属", "note": "世界銀行CMO 2026-10-28 / ゴールドマン・サックス2026年11月中旬 / JPモルガン2026-11-24 / モルガン・スタンレー2026年11月 / ICSG 2026年10月見通し"},
+  {"name": "未公表", "note": "LG経営研究院の報告書一覧（最新2025-12-22）/ 現代経済研究院「経済週評」26-17号（2026-09-11）/ サムスングローバルリサーチ公開資料"},
+ ],
+}
+
 
 def fix_currency(obj):
     if isinstance(obj, str):

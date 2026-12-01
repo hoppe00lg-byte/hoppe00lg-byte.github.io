@@ -326,6 +326,14 @@ def apply_native(b: dict, block: dict, lang: str) -> None:
         b["tags"] = [t for t in block["tags"] if isinstance(t, str)][:10]
     if isinstance(block.get("cover"), dict) and block["cover"].get("label"):
         b["cover"] = block["cover"]
+    if block.get("author"):
+        b["author"] = block["author"].strip()
+    if block.get("authorRole"):
+        b["authorRole"] = block["authorRole"].strip()
+    if block.get("disclaimer"):
+        b["disclaimer"] = block["disclaimer"].strip()
+    if isinstance(block.get("factCheck"), dict) and block["factCheck"].get("note"):
+        b["factCheck"] = block["factCheck"]
     if block.get("readMinutes"):
         try:
             b["readMinutes"] = int(block["readMinutes"])
