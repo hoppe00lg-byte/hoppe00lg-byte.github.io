@@ -595,3 +595,14 @@
   .pb-promo__tx > span{font-size:10.5px}
   .pb-promo__go{padding:8px 11px;font-size:9.5px;letter-spacing:.1em}
 }
+
+/* ---------------- PODCAST ---------------- */
+.pod{margin-top:32px;padding-top:22px;border-top:1px solid rgba(255,255,255,.12)}
+.pod h3{
+  font-family:var(--display);font-size:11px;letter-spacing:.22em;text-transform:uppercase;
+  color:rgba(255,255,255,.5);
+  padding-bottom:10px;border-bottom:1px solid rgba(255,255,255,.16);
+}
+.pod .shorts{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));column-gap:26px}
+.pod .mv__all{margin-top:16px}
+@media(max-width:640px){.pod .shorts{grid-template-columns:1fr}}
