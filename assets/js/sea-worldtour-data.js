@@ -1,11 +1,11 @@
 /* =========================================================
-   SEA — WORLD TOUR photobook data (Vol.2 · 100 cuts · 2026-12-02)
+   SEA — WORLD TOUR photobook data (Vol.2 · 125 cuts · 2026-12-02)
    Generated from work/_wt/prompts.py. Files: assets/img/sea/worldtour/{full,thumb}/{id}.jpg
    ========================================================= */
 window.SEA_WORLDTOUR = {
   "updated": "2026-12-02",
   "vol": 2,
-  "total": 100,
+  "total": 125,
   "base": "img/sea/worldtour/",
   "slug": "SEAWorldTour",
   "title": "SEA World Tour",
@@ -20,10 +20,10 @@ window.SEA_WORLDTOUR = {
         "ja": "ヨーロッパ"
       },
       "desc": {
-        "ko": "에펠탑의 노을부터 카를교의 새벽 안개까지. 유럽 25개 명소에서 찍은 25컷.",
-        "en": "From the Eiffel Tower at sunset to the fog on Charles Bridge. Twenty-five cuts across Europe.",
-        "zh": "从埃菲尔铁塔的黄昏到查理大桥的晨雾。欧洲25个名胜的25张照片。",
-        "ja": "エッフェル塔の夕日からカレル橋の朝霧まで。ヨーロッパ25の名所で撮った25カット。"
+        "ko": "에펠탑의 노을부터 카를교의 새벽 안개, 아이슬란드의 온천까지. 유럽 28개 명소에서 찍은 28컷.",
+        "en": "From the Eiffel Tower at sunset to fog on Charles Bridge and Iceland's hot springs. Twenty-eight cuts across Europe.",
+        "zh": "从埃菲尔铁塔的黄昏到查理大桥的晨雾、冰岛的温泉。欧洲28处名胜的28张。",
+        "ja": "エッフェル塔の夕日からカレル橋の朝霧、アイスランドの温泉まで。ヨーロッパ28の名所で撮った28カット。"
       }
     },
     {
@@ -36,15 +36,31 @@ window.SEA_WORLDTOUR = {
         "ja": "アジア・韓国"
       },
       "desc": {
-        "ko": "시부야의 밤, 교토의 새벽, 그리고 경복궁의 가을. 가까운 곳의 낯선 표정 25컷.",
-        "en": "Shibuya at night, Kyoto at dawn, Gyeongbokgung in autumn. Twenty-five cuts close to home.",
-        "zh": "涩谷的夜、京都的黎明，以及景福宫的秋天。近处陌生表情的25张。",
-        "ja": "渋谷の夜、京都の夜明け、そして景福宮の秋。近くて遠い表情の25カット。"
+        "ko": "시부야의 밤, 교토의 새벽, 경복궁의 가을, 그리고 앙코르와트의 일출. 아시아 29컷.",
+        "en": "Shibuya at night, Kyoto at dawn, Gyeongbokgung in autumn and Angkor Wat at sunrise. Twenty-nine cuts across Asia.",
+        "zh": "涩谷的夜、京都的黎明、景福宫的秋天，以及吴哥窟的日出。亚洲29张。",
+        "ja": "渋谷の夜、京都の夜明け、景福宮の秋、そしてアンコール・ワットの日の出。アジア29カット。"
+      }
+    },
+    {
+      "id": "china",
+      "no": "03",
+      "name": {
+        "ko": "중국",
+        "en": "China",
+        "zh": "中国",
+        "ja": "中国"
+      },
+      "desc": {
+        "ko": "상하이의 밤부터 둔황의 사막, 장자제의 봉우리까지. 중국 대륙 14곳의 명소에서 찍은 14컷.",
+        "en": "From a Shanghai night to the Dunhuang dunes and the pillars of Zhangjiajie. Fourteen cuts across China.",
+        "zh": "从上海的夜到敦煌的沙漠、张家界的石峰。中国大陆14处名胜的14张。",
+        "ja": "上海の夜から敦煌の砂漠、張家界の石柱まで。中国大陸14か所の名所で撮った14カット。"
       }
     },
     {
       "id": "americas",
-      "no": "03",
+      "no": "04",
       "name": {
         "ko": "미주",
         "en": "Americas",
@@ -52,15 +68,15 @@ window.SEA_WORLDTOUR = {
         "ja": "アメリカ"
       },
       "desc": {
-        "ko": "타임스퀘어의 네온에서 파타고니아의 바람까지, 두 대륙을 가로지른 25컷.",
-        "en": "From Times Square neon to the wind of Patagonia. Twenty-five cuts across two continents.",
-        "zh": "从时代广场的霓虹到巴塔哥尼亚的风。横跨两大陆的25张。",
-        "ja": "タイムズスクエアのネオンからパタゴニアの風まで。二大陸を横断する25カット。"
+        "ko": "타임스퀘어의 네온에서 파타고니아의 바람, 치첸이트사와 카르타헤나까지. 미주 28컷.",
+        "en": "From Times Square neon to the wind of Patagonia, Chichén Itzá and Cartagena. Twenty-eight cuts across two continents.",
+        "zh": "从时代广场的霓虹到巴塔哥尼亚的风、奇琴伊察与卡塔赫纳。横跨两大陆的28张。",
+        "ja": "タイムズスクエアのネオンからパタゴニアの風、チチェン・イッツァとカルタヘナまで。二大陸を横断する28カット。"
       }
     },
     {
       "id": "mea",
-      "no": "04",
+      "no": "05",
       "name": {
         "ko": "중동·아프리카·오세아니아",
         "en": "Middle East · Africa · Oceania",
@@ -68,10 +84,10 @@ window.SEA_WORLDTOUR = {
         "ja": "中東・アフリカ・オセアニア"
       },
       "desc": {
-        "ko": "카파도키아의 열기구, 사하라의 별, 시드니의 하얀 조개껍질. 가장 먼 곳의 25컷.",
-        "en": "Cappadocia balloons, Sahara stars, Sydney's white shells. Twenty-five cuts from the farthest places.",
-        "zh": "卡帕多奇亚的热气球、撒哈拉的星、悉尼的白色贝壳。最远之处的25张。",
-        "ja": "カッパドキアの気球、サハラの星、シドニーの白い貝殻。いちばん遠い場所の25カット。"
+        "ko": "카파도키아의 열기구, 사하라의 별, 시드니의 하얀 조개껍질, 울룰루의 노을. 가장 먼 곳의 26컷.",
+        "en": "Cappadocia balloons, Sahara stars, Sydney's white shells and Uluru at sunset. Twenty-six cuts from the farthest places.",
+        "zh": "卡帕多奇亚的热气球、撒哈拉的星、悉尼的白色贝壳、乌鲁鲁的日落。最远之处的26张。",
+        "ja": "カッパドキアの気球、サハラの星、シドニーの白い貝殻、ウルルの夕日。いちばん遠い場所の26カット。"
       }
     }
   ],
@@ -1674,6 +1690,406 @@ window.SEA_WORLDTOUR = {
         "en": "Fish swam below her feet.",
         "zh": "鱼在脚下游过。",
         "ja": "足元の下を、魚が泳いでいく。"
+      }
+    },
+    {
+      "id": "cn-01",
+      "c": "china",
+      "t": {
+        "ko": "상하이 와이탄, 루자쭈이",
+        "en": "The Bund & Lujiazui",
+        "zh": "外滩·陆家嘴",
+        "ja": "外灘、陸家嘴"
+      },
+      "cap": {
+        "ko": "강 건너 마천루가 물 위로 길게 늘어졌다.",
+        "en": "Across the river, the towers stretched long on the water.",
+        "zh": "对岸的高楼在水面上拉得很长。",
+        "ja": "川の向こうの高層ビルが、水面に長く伸びていた。"
+      }
+    },
+    {
+      "id": "cn-02",
+      "c": "china",
+      "t": {
+        "ko": "만리장성, 새벽",
+        "en": "Great Wall at Dawn",
+        "zh": "长城·黎明",
+        "ja": "万里の長城、夜明け"
+      },
+      "cap": {
+        "ko": "성벽이 산등성이를 따라 끝없이 이어졌다.",
+        "en": "The wall ran on along the ridges without end.",
+        "zh": "城墙沿着山脊无尽延伸。",
+        "ja": "城壁が尾根に沿って、どこまでも続く。"
+      }
+    },
+    {
+      "id": "cn-03",
+      "c": "china",
+      "t": {
+        "ko": "자금성, 가을",
+        "en": "Forbidden City in Autumn",
+        "zh": "紫禁城·秋",
+        "ja": "紫禁城、秋"
+      },
+      "cap": {
+        "ko": "붉은 담장 위로 가을 햇빛이 내려앉았다.",
+        "en": "Autumn light settled on the vermilion walls.",
+        "zh": "秋阳落在朱红宫墙上。",
+        "ja": "朱色の壁に、秋の日差しが降りた。"
+      }
+    },
+    {
+      "id": "cn-04",
+      "c": "china",
+      "t": {
+        "ko": "시안 성벽, 자전거",
+        "en": "Xi'an City Wall by Bike",
+        "zh": "西安城墙骑行",
+        "ja": "西安の城壁、自転車"
+      },
+      "cap": {
+        "ko": "성벽 위에서 자전거를 달렸다.",
+        "en": "She rode the length of the old city wall.",
+        "zh": "她在城墙上骑着自行车。",
+        "ja": "城壁の上を、自転車で走る。"
+      }
+    },
+    {
+      "id": "cn-05",
+      "c": "china",
+      "t": {
+        "ko": "시안 대안탑",
+        "en": "Giant Wild Goose Pagoda",
+        "zh": "大雁塔",
+        "ja": "大雁塔"
+      },
+      "cap": {
+        "ko": "천 년의 탑 아래로 아침이 내려왔다.",
+        "en": "Morning came down beneath a thousand-year pagoda.",
+        "zh": "千年古塔下，清晨降临。",
+        "ja": "千年の塔の下へ、朝が降りてくる。"
+      }
+    },
+    {
+      "id": "cn-06",
+      "c": "china",
+      "t": {
+        "ko": "장자제, 유리다리",
+        "en": "Zhangjiajie Glass Bridge",
+        "zh": "张家界玻璃桥",
+        "ja": "張家界のガラス橋"
+      },
+      "cap": {
+        "ko": "유리 아래로 협곡이 아득했다.",
+        "en": "The canyon fell away beneath the glass.",
+        "zh": "玻璃之下，峡谷深不见底。",
+        "ja": "ガラスの下に、峡谷が広がっていた。"
+      }
+    },
+    {
+      "id": "cn-07",
+      "c": "china",
+      "t": {
+        "ko": "장자제, 봉우리",
+        "en": "Zhangjiajie Pillars",
+        "zh": "张家界石峰",
+        "ja": "張家界の石柱"
+      },
+      "cap": {
+        "ko": "봉우리가 안개 위로 떠 있었다.",
+        "en": "The pillars floated above the fog.",
+        "zh": "石峰浮在雾上。",
+        "ja": "石柱が、霧の上に浮かんでいた。"
+      }
+    },
+    {
+      "id": "cn-08",
+      "c": "china",
+      "t": {
+        "ko": "구이린, 리강",
+        "en": "Li River, Guilin",
+        "zh": "桂林漓江",
+        "ja": "桂林、漓江"
+      },
+      "cap": {
+        "ko": "뗏목 위에서 산이 물에 비쳤다.",
+        "en": "From the raft, the peaks mirrored in the river.",
+        "zh": "竹筏上，群山映入江中。",
+        "ja": "筏の上から、山が川に映る。"
+      }
+    },
+    {
+      "id": "cn-09",
+      "c": "china",
+      "t": {
+        "ko": "충칭, 홍야동",
+        "en": "Hongyadong, Chongqing",
+        "zh": "重庆洪崖洞",
+        "ja": "重慶、洪崖洞"
+      },
+      "cap": {
+        "ko": "절벽을 따라 집들이 불을 밝혔다.",
+        "en": "Houses lit up one by one up the cliff.",
+        "zh": "房屋沿着崖壁一盏盏亮起。",
+        "ja": "崖に沿って、家々が灯りをともす。"
+      }
+    },
+    {
+      "id": "cn-10",
+      "c": "china",
+      "t": {
+        "ko": "청두, 판다 기지",
+        "en": "Chengdu Panda Base",
+        "zh": "成都熊猫基地",
+        "ja": "成都、パンダ基地"
+      },
+      "cap": {
+        "ko": "대나무를 먹는 판다 옆에서 웃었다.",
+        "en": "Beside a bamboo-eating panda, she laughed.",
+        "zh": "在吃竹子的熊猫旁边笑了。",
+        "ja": "竹を食べるパンダの隣で、笑った。"
+      }
+    },
+    {
+      "id": "cn-11",
+      "c": "china",
+      "t": {
+        "ko": "항저우, 서호",
+        "en": "West Lake, Hangzhou",
+        "zh": "杭州西湖",
+        "ja": "杭州、西湖"
+      },
+      "cap": {
+        "ko": "안개 낀 호수 끝에 탑이 보였다.",
+        "en": "A pagoda showed at the misty end of the lake.",
+        "zh": "雾中湖的尽头，有一座塔。",
+        "ja": "霧の湖の果てに、塔が見えた。"
+      }
+    },
+    {
+      "id": "cn-12",
+      "c": "china",
+      "t": {
+        "ko": "하얼빈, 성소피아",
+        "en": "St. Sophia, Harbin",
+        "zh": "哈尔滨圣索菲亚",
+        "ja": "ハルビン、聖ソフィア"
+      },
+      "cap": {
+        "ko": "눈 내리는 성당 앞에서.",
+        "en": "In the snow in front of the cathedral.",
+        "zh": "下雪的教堂前。",
+        "ja": "雪の大聖堂の前で。"
+      }
+    },
+    {
+      "id": "cn-13",
+      "c": "china",
+      "t": {
+        "ko": "마카오, 성 바울",
+        "en": "Ruins of St. Paul's",
+        "zh": "澳门大三巴",
+        "ja": "マカオ、聖パウロ堂跡"
+      },
+      "cap": {
+        "ko": "돌계단 위로 오래된 성벽이 서 있었다.",
+        "en": "The old facade stood above the stone steps.",
+        "zh": "古老的石壁立在石阶之上。",
+        "ja": "石段の上に、古い壁が立っていた。"
+      }
+    },
+    {
+      "id": "cn-14",
+      "c": "china",
+      "t": {
+        "ko": "둔황, 명사산",
+        "en": "Mingsha Dunes, Dunhuang",
+        "zh": "敦煌鸣沙山",
+        "ja": "敦煌、鳴沙山"
+      },
+      "cap": {
+        "ko": "모래 능선 끝으로 해가 지고 있었다.",
+        "en": "The sun was going down at the end of the dune line.",
+        "zh": "太阳落在沙脊的尽头。",
+        "ja": "砂丘の稜線の果てに、日が沈んでいた。"
+      }
+    },
+    {
+      "id": "et-26",
+      "c": "europe",
+      "t": {
+        "ko": "아이슬란드 블루라군",
+        "en": "Blue Lagoon, Iceland",
+        "zh": "冰岛蓝湖",
+        "ja": "アイスランドのブルーラグーン"
+      },
+      "cap": {
+        "ko": "김 서린 온천 위로 하늘이 열렸다.",
+        "en": "Over the steaming water the sky opened.",
+        "zh": "温泉的雾气之上，天空开阔。",
+        "ja": "湯けむりの上に、空が開けていた。"
+      }
+    },
+    {
+      "id": "et-27",
+      "c": "europe",
+      "t": {
+        "ko": "노르웨이 피오르",
+        "en": "Norwegian Fjord",
+        "zh": "挪威峡湾",
+        "ja": "ノルウェーのフィヨルド"
+      },
+      "cap": {
+        "ko": "절벽과 절벽 사이로 바다가 들어왔다.",
+        "en": "The sea came in between cliff and cliff.",
+        "zh": "海从峭壁之间涌入。",
+        "ja": "崖と崖の間に、海が入り込む。"
+      }
+    },
+    {
+      "id": "et-28",
+      "c": "europe",
+      "t": {
+        "ko": "노이슈반슈타인 성",
+        "en": "Neuschwanstein Castle",
+        "zh": "新天鹅堡",
+        "ja": "ノイシュヴァンシュタイン城"
+      },
+      "cap": {
+        "ko": "숲 위로 동화 같은 성이 떠 있었다.",
+        "en": "A storybook castle floated above the forest.",
+        "zh": "童话般的城堡浮在森林之上。",
+        "ja": "森の上に、童話のような城が浮かぶ。"
+      }
+    },
+    {
+      "id": "am-26",
+      "c": "americas",
+      "t": {
+        "ko": "하와이 와이키키",
+        "en": "Waikiki, Hawaii",
+        "zh": "夏威夷威基基",
+        "ja": "ハワイ、ワイキキ"
+      },
+      "cap": {
+        "ko": "다이아몬드헤드 아래 파도가 부서졌다.",
+        "en": "Waves broke beneath Diamond Head.",
+        "zh": "钻石山下，海浪拍岸。",
+        "ja": "ダイヤモンドヘッドの下で、波が砕ける。"
+      }
+    },
+    {
+      "id": "am-27",
+      "c": "americas",
+      "t": {
+        "ko": "치첸이트사",
+        "en": "Chichén Itzá",
+        "zh": "奇琴伊察",
+        "ja": "チチェン・イッツァ"
+      },
+      "cap": {
+        "ko": "피라미드 계단이 하늘로 이어졌다.",
+        "en": "The pyramid steps climbed into the sky.",
+        "zh": "金字塔的台阶直上青天。",
+        "ja": "ピラミッドの階段が、空へ続く。"
+      }
+    },
+    {
+      "id": "am-28",
+      "c": "americas",
+      "t": {
+        "ko": "카르타헤나, 발코니",
+        "en": "Cartagena Balcony",
+        "zh": "卡塔赫纳阳台",
+        "ja": "カルタヘナのバルコニー"
+      },
+      "cap": {
+        "ko": "부겐빌레아가 난간을 넘어 내려왔다.",
+        "en": "Bougainvillea spilled over the railing.",
+        "zh": "三角梅从栏杆上倾泻而下。",
+        "ja": "ブーゲンビリアが、手すりからこぼれ落ちる。"
+      }
+    },
+    {
+      "id": "as-26",
+      "c": "asia",
+      "t": {
+        "ko": "다낭, 골든브리지",
+        "en": "Golden Bridge, Da Nang",
+        "zh": "岘港金桥",
+        "ja": "ダナンのゴールデンブリッジ"
+      },
+      "cap": {
+        "ko": "거대한 손 위로 다리가 놓였다.",
+        "en": "A bridge laid across giant stone hands.",
+        "zh": "巨手托起一座桥。",
+        "ja": "巨大な手の上に、橋が架かっていた。"
+      }
+    },
+    {
+      "id": "as-27",
+      "c": "asia",
+      "t": {
+        "ko": "앙코르와트, 일출",
+        "en": "Angkor Wat at Sunrise",
+        "zh": "吴哥窟日出",
+        "ja": "アンコール・ワットの日の出"
+      },
+      "cap": {
+        "ko": "연못에 탑 다섯이 거꾸로 섰다.",
+        "en": "Five towers stood upside down in the pond.",
+        "zh": "五座塔倒映在池中。",
+        "ja": "池に、五つの塔が逆さまに立つ。"
+      }
+    },
+    {
+      "id": "as-28",
+      "c": "asia",
+      "t": {
+        "ko": "타지마할",
+        "en": "Taj Mahal",
+        "zh": "泰姬陵",
+        "ja": "タージ・マハル"
+      },
+      "cap": {
+        "ko": "하얀 대리석이 아침 빛을 받았다.",
+        "en": "White marble took the morning light.",
+        "zh": "白色大理石迎着晨光。",
+        "ja": "白い大理石が、朝の光を受けた。"
+      }
+    },
+    {
+      "id": "as-29",
+      "c": "asia",
+      "t": {
+        "ko": "시기리야, 바위 요새",
+        "en": "Sigiriya Rock Fortress",
+        "zh": "狮子岩",
+        "ja": "シーギリヤ・ロック"
+      },
+      "cap": {
+        "ko": "바위 위에서 정글이 끝없이 펼쳐졌다.",
+        "en": "From the rock, the jungle ran on forever.",
+        "zh": "岩石之上，丛林无边。",
+        "ja": "岩の上から、ジャングルが果てしなく広がる。"
+      }
+    },
+    {
+      "id": "me-26",
+      "c": "mea",
+      "t": {
+        "ko": "울룰루, 노을",
+        "en": "Uluru at Sunset",
+        "zh": "乌鲁鲁日落",
+        "ja": "ウルル、夕日"
+      },
+      "cap": {
+        "ko": "거대한 바위가 붉게 타올랐다.",
+        "en": "The great rock burned red.",
+        "zh": "巨岩烧成一片红色。",
+        "ja": "巨大な岩が、赤く燃えていた。"
       }
     }
   ]
