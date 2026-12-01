@@ -192,13 +192,21 @@ T = [
 ]
 
 
+def fix_currency(t):
+    # 사이트의 클라이언트 환산 스크립트(intl-core.js)가 '1,320 won/ウォン/韩元'을 달러·위안·엔으로
+    # 바꿔 버립니다(환율 전망값이 $1이 되는 사고). 통화 코드 KRW로 적어 환산 대상에서 뺍니다.
+    for a, b in ((" won", " KRW"), ("won", "KRW"), ("ウォン", "KRW"), ("韩元", "KRW")):
+        t = t.replace(a, b)
+    return t
+
+
 def main():
     with open(OVR, encoding="utf-8") as f:
         ovr = json.load(f)
     strings = ovr["strings"]
     added = 0
     for ko, en, zh, ja in T:
-        val = [en, zh, ja]
+        val = [fix_currency(x) for x in (en, zh, ja)]
         if strings.get(ko) != val:
             strings[ko] = val
             added += 1

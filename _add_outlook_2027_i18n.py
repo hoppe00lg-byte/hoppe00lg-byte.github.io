@@ -202,7 +202,21 @@ ja = {
 }
 
 
+def fix_currency(obj):
+    if isinstance(obj, str):
+        for a, b in ((" won", " KRW"), ("won", "KRW"), ("ウォン", "KRW"), ("韩元", "KRW")):
+            obj = obj.replace(a, b)
+        return obj
+    if isinstance(obj, list):
+        return [fix_currency(x) for x in obj]
+    if isinstance(obj, dict):
+        return {k: fix_currency(v) for k, v in obj.items()}
+    return obj
+
+
 def main():
+    en2, zh2, ja2 = fix_currency(en), fix_currency(zh), fix_currency(ja)
+    globals().update(en=en2, zh=zh2, ja=ja2)
     arts = json.load(open(os.path.join(ROOT, "data", "articles.json"), encoding="utf-8"))
     a = next(x for x in arts if x["id"] == AID)
     h = hashlib.sha1((a["title"] + "\n" + a["body"]).encode("utf-8")).hexdigest()[:12]
