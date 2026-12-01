@@ -6,6 +6,7 @@ COPY = {
  'repMeta': '기준 {period} · 출처 {src} · 이번 달 목표 {goal}',
  's1_lead': '{region} {ind} — {age} 손님이 {agePct}%로 가장 많고, 결제는 {day} {hour}에 가장 몰립니다. 여성 비중은 {female}%입니다.',
 
+  's2_base_ext': '{region}은 자치구 단위 공개 카드매출 통계가 없어 서울 실측을 기준선으로 계산했습니다. {ind} 상권에 점포가 {stores}곳, 분기 개업률 {op}%, 폐업률 {cl}%, 프랜차이즈 비중 {fr}%입니다.',
  's2_base': '{region} {ind} 상권에 점포가 {stores}곳 있습니다. 분기 개업률 {op}%, 폐업률 {cl}%, 프랜차이즈 비중 {fr}%입니다.',
  'seg_share': '이 지역 매출은 서울 같은 업종의 {share}%로 25개 구 중 {rank}위입니다.',
  'seg_city': '서울 전체 같은 업종 매출을 기준선으로 삼았습니다.',
@@ -57,6 +58,7 @@ COPY = {
  'repMeta': 'Period {period} · Source {src} · Goal {goal}',
  's1_lead': '{region} {ind} is led by {age} at {agePct}%, and payments peak on {day} {hour}. Women account for {female}% of spending.',
 
+  's2_base_ext': '{region} has no open district-level card data, so the Seoul measurement is the baseline. The trade has {stores} stores, an opening rate of {op}%, a closing rate of {cl}%, and {fr}% franchises.',
  's2_base': '{region} has {stores} {ind} stores. Last quarter the opening rate was {op}%, the closing rate {cl}%, and franchises made up {fr}%.',
  'seg_share': 'The district accounts for {share}% of the trade across Seoul and ranks {rank} of 25.',
  'seg_city': 'The Seoul-wide figure for the trade is used as the baseline.',
@@ -108,6 +110,7 @@ COPY = {
  'repMeta': '基準 {period} · 出典 {src} · 今月の目標 {goal}',
  's1_lead': '{region} {ind}は{age}が{agePct}%で最も多く、決済は{day} {hour}に集中します。女性比率は{female}%です。',
 
+  's2_base_ext': '{region}は区単位の公開カード売上統計がないため、ソウル実測を基準線に計算しました。{ind}は店舗{stores}軒、開業率{op}%、廃業率{cl}%、フランチャイズ比率{fr}%です。',
  's2_base': '{region}の{ind}は店舗{stores}軒。直近四半期の開業率{op}%、廃業率{cl}%、フランチャイズ比率{fr}%です。',
  'seg_share': '売上はソウル同業種の{share}%で、25区中{rank}位です。',
  'seg_city': 'ソウル全体の同業種売上を基準線としています。',
@@ -159,6 +162,7 @@ COPY = {
  'repMeta': '基准 {period} · 来源 {src} · 本月目标 {goal}',
  's1_lead': '{region}{ind}以{age}为主，占{agePct}%，刷卡高峰在{day}{hour}。女性占比{female}%。',
 
+  's2_base_ext': '{region}没有区级公开刷卡统计，因此以首尔实测为基准计算。{ind}有{stores}家门店，开业率{op}%、停业率{cl}%、加盟占比{fr}%。',
  's2_base': '{region}的{ind}有{stores}家门店。最近一季开业率{op}%、停业率{cl}%、加盟占比{fr}%。',
  'seg_share': '该区销售额占首尔同业的{share}%，在25区中排第{rank}位。',
  'seg_city': '以首尔整体同业销售额为基准。',

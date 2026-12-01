@@ -192,3 +192,7 @@
 .am-radio:has(input:checked) input{accent-color:#fff}
 .am-f-w{grid-column:1/-1}
 @media print{ .am-radio{border:1px solid #999;padding:.6mm 1.6mm;font-size:6.6pt} .am-radio:has(input:checked){background:#eee;color:#000} }
+
+/* 서울 외 지역 기준선 안내 */
+.am-ext{margin:0 0 10px;padding:7px 10px;border:1px solid #e9c4bd;border-left:3px solid var(--accent);background:#fdf7f5;
+  font-size:11px;color:#8c2116;line-height:1.6}

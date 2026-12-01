@@ -273,6 +273,7 @@
       '<p class="am-meta">' + tpl('repMeta', { period: D.meta.q, src: ui.src_short, goal: S.goals[GOAL_KEY[c.goal]] }) +
       (c.ext ? ' · <b>' + ui.ext_note + '</b>' : '') + '</p></div>');
 
+    if (c.ext) out.push('<p class="am-note am-ext">' + ui.ext_banner + '</p>');
     out.push('<dl class="am-kpi">' +
       kpi(ui.k_age, S.ages[c.agesTop[0][0]] + ' · ' + S.ages[c.agesTop[1][0]],
         c.agesTop[0][1].toFixed(0) + '% / ' + c.agesTop[1][1].toFixed(0) + '% · ' + ui.k_age_sub, true) +
@@ -303,7 +304,7 @@
       share: c.share != null ? c.share.toFixed(1) : '', rank: c.rank,
       typeShare: c.typeShare.toFixed(0), ty: c.ty >= 0 ? S.ty[c.ty] : ''
     };
-    var s2lead = tpl((c.cl > c.op + 0.5) ? 's2_risk' : 's2_base', s2map);
+    var s2lead = tpl(c.ext ? 's2_base_ext' : ((c.cl > c.op + 0.5) ? 's2_risk' : 's2_base'), s2map);
     if (c.rank) s2lead += ' ' + tpl('seg_share', s2map);
     else if (c.gu === 'SEOUL') s2lead += ' ' + tpl('seg_city', s2map);
     if (c.ty >= 0) s2lead += ' ' + tpl('seg_type', s2map);
