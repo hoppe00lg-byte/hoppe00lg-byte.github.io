@@ -54,7 +54,7 @@
     var st = document.createElement("style");
     st.id = "ivo-css";
     st.textContent =
-      ".ivo{border:1px solid var(--rule-2);border-left:3px solid var(--accent);background:var(--paper-2);padding:14px 15px 13px;margin-top:14px;display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center}" +
+      ".ivo{border:1px solid var(--rule-2);border-left:3px solid var(--accent);background:var(--paper-2);padding:14px 15px 13px;margin:16px 0 6px;display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center}" +
       ".ivo-txt{flex:1 1 340px;min-width:0}" +
       ".ivo-k{display:block;font-family:var(--mono);font-size:10px;font-weight:700;letter-spacing:.13em;color:var(--accent);text-transform:uppercase}" +
       ".ivo-h{display:block;font-family:var(--serif);font-size:16px;font-weight:800;letter-spacing:-.03em;line-height:1.4;margin:3px 0 0;color:var(--ink)}" +
