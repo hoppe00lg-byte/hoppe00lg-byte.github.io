@@ -273,18 +273,20 @@
     $("th-presets").addEventListener("click", function (e) {
       var b = e.target.closest("button[data-badge]");
       if (!b) return;
+      // 버튼에 보이는 글자를 그대로 씁니다(언어판에서도 그 나라 말로 배지가 찍히도록).
+      var label = (b.textContent || "").trim();
       Array.prototype.forEach.call($("th-presets").querySelectorAll("button"), function (x) {
         x.setAttribute("aria-pressed", x === b && x.getAttribute("aria-pressed") !== "true" ? "true" : "false");
       });
-      var same = $("th-badge").value === b.getAttribute("data-badge");
-      $("th-badge").value = same ? "" : b.getAttribute("data-badge");
+      var same = $("th-badge").value === label;
+      $("th-badge").value = same ? "" : label;
       state.badge = $("th-badge").value;
       draw();
     });
     $("th-badge").addEventListener("input", function () {
       state.badge = $("th-badge").value;
       Array.prototype.forEach.call($("th-presets").querySelectorAll("button"), function (x) {
-        x.setAttribute("aria-pressed", x.getAttribute("data-badge") === state.badge ? "true" : "false");
+        x.setAttribute("aria-pressed", (x.textContent || "").trim() === state.badge ? "true" : "false");
       });
       draw();
     });

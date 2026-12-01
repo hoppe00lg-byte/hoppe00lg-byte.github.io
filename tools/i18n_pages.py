@@ -47,7 +47,9 @@ HEAD_END = "<!-- /IB:I18N-HEAD -->"
 SWITCH_MARK = "<!-- IB:I18N-SWITCH -->"
 SWITCH_END = "<!-- /IB:I18N-SWITCH -->"
 
-TR_ATTRS = {"placeholder", "aria-label", "title", "alt", "content", "value", "data-empty"}
+TR_ATTRS = {"placeholder", "aria-label", "title", "alt", "content", "value", "data-empty",
+            # 셀러 도구: 버튼이 채워 넣는 값(배지 문구·타깃 예시)도 언어판에서 번역합니다.
+            "data-badge", "data-fill"}
 
 # 실시간 브리핑 채널 — app.js 를 쓰지 않는 페이지의 정적 푸터에 넣습니다.
 CH_MARK = "<!-- IB:CHANNELS -->"

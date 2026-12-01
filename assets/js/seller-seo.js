@@ -420,7 +420,8 @@
     chips.addEventListener("click", function (e) {
       var b = e.target.closest("button[data-fill]");
       if (!b) return;
-      $("seo-target").value = b.getAttribute("data-fill");
+      // 버튼에 보이는 글자를 넣습니다(언어판에서도 그 나라 말로 채워지도록).
+      $("seo-target").value = (b.textContent || "").trim();
       if (state.has) render();
     });
   }
