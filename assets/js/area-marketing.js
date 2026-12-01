@@ -363,7 +363,7 @@
     p.innerHTML = '<div class="p-head"><div><span class="p-k">' + ui.print_kicker + '</span><h1>' +
       regionLabel() + ' · ' + S.ind[state.ind] + '</h1></div>' +
       '<div class="p-meta">' + D.meta.q + '<br>' + ui.src_short + '<br>' + sub + '</div></div>' +
-      src.innerHTML + '<p class="p-note">' + ui.print_note + '</p>';
+      '<p class="p-note" style="margin-bottom:2.4mm">' + ui.print_note + '</p>' + src.innerHTML;
     p.setAttribute('aria-hidden', 'false');
     window.print();
     setTimeout(function () { p.setAttribute('aria-hidden', 'true'); }, 600);
