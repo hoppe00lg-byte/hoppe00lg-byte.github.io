@@ -116,10 +116,16 @@
     ctx.closePath();
   }
 
+  var FONT = "Pretendard,'Pretendard Variable','Apple SD Gothic Neo','Noto Sans KR','Noto Sans JP','Noto Sans SC','Helvetica Neue',Arial,sans-serif";
+
+  function fontStr(weight, size) {
+    return weight + " " + size + "px " + FONT;
+  }
+
   function fitFont(ctx, text, maxW, base, weight) {
     var size = base;
     for (var i = 0; i < 24; i++) {
-      ctx.font = weight + " " + size + "px Pretendard, 'Noto Sans KR', 'Noto Sans JP', 'Noto Sans SC', sans-serif";
+      ctx.font = fontStr(weight, size);
       if (ctx.measureText(text).width <= maxW) break;
       size = Math.floor(size * 0.92);
       if (size < base * 0.45) break;
@@ -159,17 +165,19 @@
     var copy = (state.copy || "").trim();
     if (copy) {
       var barH = Math.round(s.h * 0.115);
-      var grad = ctx.createLinearGradient(0, s.h - barH * 1.6, 0, s.h);
+      var bandH = Math.round(barH * 1.35);
+      var grad = ctx.createLinearGradient(0, s.h - bandH, 0, s.h);
       grad.addColorStop(0, "rgba(10,11,13,0)");
-      grad.addColorStop(1, "rgba(10,11,13,0.82)");
+      grad.addColorStop(0.55, "rgba(10,11,13,0.72)");
+      grad.addColorStop(1, "rgba(10,11,13,0.92)");
       ctx.fillStyle = grad;
-      ctx.fillRect(0, s.h - barH * 1.6, s.w, barH * 1.6);
+      ctx.fillRect(0, s.h - bandH, s.w, bandH);
       ctx.fillStyle = "#ffffff";
       var fs = fitFont(ctx, copy, s.w * 0.86, Math.round(s.h * 0.058), "800");
-      ctx.font = "800 " + fs + "px Pretendard, 'Noto Sans KR', sans-serif";
+      ctx.font = fontStr(800, fs);
       ctx.textAlign = "center";
       ctx.textBaseline = "middle";
-      ctx.fillText(copy, s.w / 2, s.h - barH / 2);
+      ctx.fillText(copy, s.w / 2, s.h - barH * 0.62);
       ctx.textAlign = "left";
       ctx.textBaseline = "alphabetic";
     }
@@ -179,7 +187,7 @@
     if (badge) {
       var pad = Math.round(s.w * 0.028);
       var bf = fitFont(ctx, badge, s.w * 0.52, Math.round(s.h * 0.062), "800");
-      ctx.font = "800 " + bf + "px Pretendard, 'Noto Sans KR', sans-serif";
+      ctx.font = fontStr(800, bf);
       var tw = ctx.measureText(badge).width;
       var bw = tw + pad * 2;
       var bh = bf * 1.9;
@@ -340,7 +348,12 @@
     });
 
     /* 웹폰트가 준비되면 한 번 더 그립니다(배지 글자 폭이 달라지므로). */
-    if (document.fonts && document.fonts.ready) {
+    if (document.fonts && document.fonts.load) {
+      Promise.all([
+        document.fonts.load('800 40px Pretendard'),
+        document.fonts.load('600 40px Pretendard')
+      ]).then(draw).catch(draw);
+    } else if (document.fonts && document.fonts.ready) {
       document.fonts.ready.then(draw);
     }
     draw();
