@@ -87,6 +87,112 @@ def article_ld(site, a, lang):
     return ld
 
 
+# --- FAQPage (본문 Q/A 블록 자동 추출) -----------------------------------------
+# 새 기사 본문에 아래처럼 질문·답변 줄을 넣으면 FAQPage 구조화 데이터가 자동으로 붙습니다.
+#
+#   **Q.** 원료 가격은 왜 올랐나요?
+#   **A.** 3분기 공급 계약이 줄어 현물 프리미엄이 붙었습니다.
+#
+# 기존 기사 본문은 건드리지 않습니다(사용자 지시: 신규 발행분만 적용).
+Q_LINE_RE = re.compile(
+    r"^\s*(?:#{1,6}\s*)?(?:\*\*|__)?\s*Q\s*\d{0,2}\s*[.．)）:：]\s*(?:\*\*|__)?\s*(.*)$"
+)
+A_LINE_RE = re.compile(
+    r"^\s*(?:\*\*|__)?\s*A\s*\d{0,2}\s*[.．)）:：]\s*(?:\*\*|__)?\s*(.*)$"
+)
+HEADING_RE = re.compile(r"^\s*#{1,6}\s+")
+MD_LINK_RE = re.compile(r"\[([^\]]+)\]\((?:[^)]+)\)")
+TAG_RE = re.compile(r"<[^>]+>")
+
+
+def plain_text(s):
+    """본문 한 줄의 마크다운 장식을 걷어내고 평문으로 만듭니다."""
+    s = MD_LINK_RE.sub(r"\1", s or "")
+    s = TAG_RE.sub("", s)
+    s = s.replace("**", "").replace("__", "").replace("`", "")
+    s = re.sub(r"^\s*[>\-*+]\s+", "", s)
+    return re.sub(r"\s+", " ", s).strip(" \t")
+
+
+def faq_pairs(body, limit=20):
+    """기사 본문에서 (질문, 답변) 쌍을 뽑습니다.
+
+    질문 줄은 `Q.`·`**Q.**`·`Q1)`·`### Q.` 처럼 Q 뒤에 구분 기호가 있는 줄만 봅니다
+    (분기 표기 'Q4 GDP …' 같은 줄을 질문으로 잘못 잡지 않기 위해서입니다).
+    답변은 다음 줄이 `A.` 로 시작하면 그 줄부터, 아니면 바로 다음 일반 줄을 씁니다.
+    답변은 빈 줄·다음 질문·다음 소제목에서 끊깁니다.
+    """
+    lines = (body or "").replace("\r", "").split("\n")
+    pairs = []
+    i = 0
+    while i < len(lines) and len(pairs) < limit:
+        m = Q_LINE_RE.match(lines[i])
+        if not m:
+            i += 1
+            continue
+        q = plain_text(m.group(1))
+        # '**Q.**' 뒤에서 줄이 끝난 경우(질문이 다음 줄에 이어짐)
+        if not q and i + 1 < len(lines) and lines[i + 1].strip():
+            q = plain_text(lines[i + 1])
+            i += 1
+        if len(q) < 2:
+            i += 1
+            continue
+        # 답변 수집
+        j = i + 1
+        while j < len(lines) and not lines[j].strip():
+            j += 1
+        if j >= len(lines):
+            break
+        nxt = lines[j]
+        if Q_LINE_RE.match(nxt) or HEADING_RE.match(nxt):
+            i = j
+            continue
+        am = A_LINE_RE.match(nxt)
+        parts = []
+        if am:
+            parts.append(plain_text(am.group(1)))
+            j += 1
+        while j < len(lines):
+            line = lines[j]
+            if not line.strip():
+                break
+            if Q_LINE_RE.match(line) or A_LINE_RE.match(line) or HEADING_RE.match(line):
+                break
+            if line.strip().startswith("|") or line.strip().startswith("---"):
+                break
+            parts.append(plain_text(line))
+            j += 1
+        answer = " ".join(p for p in parts if p).strip()
+        if len(answer) >= 2:
+            pairs.append((q, answer))
+        i = j
+    return pairs
+
+
+def faq_ld(a, lang="ko"):
+    """기사 하나의 FAQPage 구조화 데이터. FAQ 쌍이 없으면 None(기존 기사 그대로)."""
+    pairs = faq_pairs(a.get("body") or "")
+    if not pairs:
+        return None
+    meta = lang_meta(lang)
+    return {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "@id": article_url(a, lang) + "#faq",
+        "url": article_url(a, lang),
+        "inLanguage": meta["htmlLang"],
+        "mainEntity": [
+            {
+                "@type": "Question",
+                "name": q,
+                "acceptedAnswer": {"@type": "Answer", "text": ans},
+            }
+            for q, ans in pairs
+        ],
+    }
+
+
 def website_ld(site, lang):
     """첫 페이지의 WebSite 구조화 데이터(사이트 이름·언어·발행처)."""
     brand = site.get("brand") or {}

@@ -12,7 +12,7 @@ articles.json / site.json / market.json 을 고친 뒤 실행하면
   data/site.fallback.js
   data/market.fallback.js
   a/{id}.html                 (기사별 전용 페이지 — SNS 공유 카드용 기사별 og 메타)
-  feed.xml  /  sitemap.xml  /  robots.txt
+  feed.xml  /  sitemap.xml  /  robots.txt  /  llms.txt
   assets/img/og.png
 가 다시 만들어집니다. 웹에 올린 뒤에는 fallback 없이도 JSON을 직접 읽습니다.
 
@@ -543,9 +543,26 @@ ROBOTS_AGENTS = (
     "facebookexternalhit", "Twitterbot", "LinkedInBot", "KakaoTalk-Scrap", "Line",
 )
 
+# AI 검색·인용 크롤러(GEO·AEO) — 생성형 검색이 우리 기사를 읽고 인용할 수 있게 명시 허용합니다.
+# robots.txt 에 자기 이름이 없으면 보수적으로 수집을 피하는 봇이 있어, 이름을 하나씩 적어 둡니다.
+ROBOTS_AI_AGENTS = (
+    # OpenAI — 학습(GPTBot) · 검색 색인(OAI-SearchBot) · 사용자 요청 대신 읽기(ChatGPT-User)
+    "GPTBot", "OAI-SearchBot", "ChatGPT-User",
+    # Perplexity — 색인(PerplexityBot) · 사용자 질문 대신 읽기(Perplexity-User)
+    "PerplexityBot", "Perplexity-User",
+    # Anthropic — 크롤러(ClaudeBot) · 예전 이름(anthropic-ai·Claude-Web)
+    "ClaudeBot", "anthropic-ai", "Claude-Web",
+    # Google — Gemini 학습·그라운딩 범위(Google-Extended) · Vertex AI(Google-CloudVertexBot)
+    "Google-Extended", "Google-CloudVertexBot",
+    # Apple — Apple Intelligence 학습 범위
+    "Applebot-Extended",
+    # 기타 생성형 검색·에이전트
+    "Amazonbot", "meta-externalagent", "CCBot",
+)
+
 
 def robots_txt(base):
-    """robots.txt 본문. 모든 경로 허용 + 사이트맵 명시."""
+    """robots.txt 본문. 모든 경로 허용 + AI 크롤러 명시 + 사이트맵·llms.txt 안내."""
     lines = [
         "# INSIGHT BRIEF — https://insightbriefnews.com",
         "# 한국어(/) · English(/en/) · 中文(/zh/) · 日本語(/ja/) 전 경로를 모든 크롤러에 허용합니다.",
@@ -557,8 +574,113 @@ def robots_txt(base):
     ]
     for agent in ROBOTS_AGENTS:
         lines += [f"User-agent: {agent}", "Allow: /", ""]
-    lines += [f"Sitemap: {base}/sitemap.xml", ""]
+    lines += ["# AI 검색·인용 크롤러 (GEO·AEO) — 기사 인용·요약 허용", ""]
+    for agent in ROBOTS_AI_AGENTS:
+        lines += [f"User-agent: {agent}", "Allow: /", ""]
+    lines += [
+        f"# AI 크롤러용 사이트 안내: {base}/llms.txt",
+        f"Sitemap: {base}/sitemap.xml",
+        "",
+    ]
     return "\n".join(lines)
+
+
+# AI 검색 엔진이 읽는 llms.txt 에 실을 무료 도구 목록 (경로, 한 줄 설명)
+LLMS_TOOLS = (
+    ("market.html", "원자재·해상운임·재생원자재 시황판 — 유가·환율, 중국 3대 선물거래소, SCFI·CCFI, 한국환경공단 재활용가능자원 공시"),
+    ("geo.html", "AI 검색(GEO·AEO) 진단기 — 100점 GEO 점수·감점 사유·FAQPage JSON-LD 생성"),
+    ("salary.html", "2027 급여·4대보험·연차·국민연금·실업급여 계산기"),
+    ("tax.html", "세무·결산 자체처리 툴 — 부가세·원천세·분개·결산(입력값은 브라우저에만)"),
+    ("law.html", "법률·판례 리포트 — 법령 원문 확인 + 4단 대응 리포트"),
+    ("insurance.html", "실손 4·5세대 전환 손익·보험 청구 서류·자차 vs 자비 계산기"),
+    ("biz.html", "1인 사업자 툴 9종 — 견적서·마진·수입원가·계약서·무역서식·자금흐름"),
+    ("realestate.html", "부동산·토지 인사이트 — 전세가율·갭투자·DSR/LTV·취득세·맹지 판독"),
+    ("resell.html", "해외직구·중고 리셀 마진 계산기 — 정산액·순수익·손익분기 매입가"),
+    ("sourcing.html", "B2B·B2C·C2C 글로벌 소싱 집 앞 도착원가 계산기(관부가세 포함)"),
+    ("freight.html", "해상운임·수입물류비(Landing Cost) 선사 비교 계산기"),
+    ("mfg-cost.html", "직접생산 vs 외주가공 원가 산출기 — 사출 성형 원가·BEP"),
+    ("investment.html", "투자 분석 센터 — 수익률·평단가·배당·채권 YTM·자산배분 7종"),
+    ("forms.html", "서식 138종 — 근로계약서·B/L·원산지증명·사업계획서·A4 PDF"),
+    ("global.html", "글로벌 무역·출장 툴 — 4개국어 무역 이메일·출장비·해외 기업 조회"),
+    ("exhibitions.html", "전세계 전시회 캘린더 — 플라스틱·산업·IT·뷰티 일정"),
+    ("review-reply.html", "리뷰 답글 생성기 — 네이버 플레이스·배달앱·구글맵"),
+    ("seller.html", "셀러 무료툴 — 썸네일·상세페이지 860·SEO 분석·QR/UTM"),
+)
+
+
+def write_llms_txt(site, articles):
+    """llms.txt — AI 검색 엔진이 우리 사이트를 한 번에 이해하는 안내문.
+
+    llmstxt.org 권장 형식(Markdown: H1 → 인용 요약 → 섹션별 링크 목록)을 따릅니다.
+    값은 data/site.json·data/articles.json 의 공개 정보만 쓰고,
+    개인정보·실제 회사명·카페 출처는 넣지 않습니다.
+    """
+    base = (site.get("baseUrl") or "https://insightbriefnews.com").rstrip("/")
+    b = site.get("brand") or {}
+    name = b.get("name") or "INSIGHT BRIEF"
+    tagline = b.get("tagline") or ""
+    desc = b.get("description") or ""
+    email = b.get("email") or ""
+
+    quote = f"{tagline} — {desc}" if tagline and not desc.startswith(tagline) else (desc or tagline)
+    lines = [
+        f"# {name} (insightbriefnews.com)",
+        "",
+        f"> {quote}",
+        "> An independent research webzine (economy, trade & commodities, AI, industrial safety). Free to read — no paywall.",
+        "",
+        f"- 발행: {name} (인사이트 브리프) · {base}",
+        "- 성격: 인터넷신문 등록 언론사가 아닌 독립 미디어. 모든 기사 무료 열람(페이월·회원가입 없음).",
+        "- 언어: 한국어(/), English(/en/), 中文(/zh/), 日本語(/ja/) — 같은 기사를 4개 언어로 발행합니다.",
+        "- 인용 표기: 기사 제목 · 발행일 · 원문 주소(https://insightbriefnews.com/a/{id}.html)를 함께 적어 주세요.",
+        "- 숫자는 공개 출처(정부·거래소·기관 발표)와 기준일을 기사 안에 적습니다. 기준일이 다른 값을 섞지 마세요.",
+    ]
+    if email:
+        lines.append(f"- 문의: {email}")
+    lines += [
+        "",
+        "## 언어별 주소",
+        "",
+        f"- [한국어 기본판]({base}/): 기준판. 새 기사가 가장 먼저 올라갑니다.",
+        f"- [English]({base}/en/)",
+        f"- [中文]({base}/zh/)",
+        f"- [日本語]({base}/ja/)",
+        "",
+        "## 주요 카테고리",
+        "",
+    ]
+    for c in site.get("categories") or []:
+        en = c.get("en") or ""
+        d = c.get("desc") or ""
+        label = c.get("label") or ""
+        head = f"{label} ({en})" if en else label
+        lines.append(f"- [{head}]({base}/?cat={c.get('id')}): {d}")
+    lines += [
+        "",
+        "## 무료 도구 (회원가입·결제 없음, 계산은 브라우저 안에서만)",
+        "",
+    ]
+    for path, note in LLMS_TOOLS:
+        lines.append(f"- [{path[:-5]}]({base}/{path}): {note}")
+    lines += [
+        "",
+        "## 기사 목록 · 피드",
+        "",
+        f"- [RSS feed]({base}/feed.xml): 최신 한국어 기사 20건",
+        f"- [sitemap.xml]({base}/sitemap.xml): 4개국어 전체 주소(hreflang 포함)",
+        f"- [전체 지면 목록]({base}/sitemap.html)",
+        "",
+        "## 최근 리포트",
+        "",
+    ]
+    ko = [a for a in articles if "ko" in article_locales(a)]
+    for a in sorted(ko, key=lambda x: x["publishedAt"], reverse=True)[:8]:
+        lines.append(f"- [{a['title']}]({base}/a/{a['id']}.html) — {a['publishedAt'][:10]}")
+    lines.append("")
+
+    with open(os.path.join(ROOT, "llms.txt"), "w", encoding="utf-8") as f:
+        f.write("\n".join(lines))
+    print("  llms.txt (AI 크롤러용 사이트 안내문)")
 
 
 def write_sitemap(site, articles):
@@ -733,12 +855,46 @@ def article_head(site, a):
     )
 
 
+def article_faq_noscript(a, lang="ko"):
+    """본문에 FAQ 블록(Q./A.)이 있으면 JavaScript 없이도 보이는 FAQ 로 그립니다.
+
+    FAQPage 구조화 데이터는 화면에 보이는 질문·답변과 내용이 같아야 하므로
+    (Google 구조화 데이터 기본 요건) 크롤러·AI 봇이 읽는 noscript 에도 같은 문장을 넣습니다.
+    """
+    try:
+        from structured_data import faq_pairs
+    except Exception:
+        return ""
+    pairs = faq_pairs(a.get("body") or "")
+    if not pairs:
+        return ""
+    e = html.escape
+    head = {
+        "ko": "자주 묻는 질문",
+        "en": "Frequently asked questions",
+        "zh": "常见问题",
+        "ja": "よくある質問",
+    }.get(lang, "자주 묻는 질문")
+    items = "".join(
+        f'<dt style="font-weight:600;margin-top:14px">Q. {e(q)}</dt>'
+        f'<dd style="margin:4px 0 0;color:var(--ink-2)">{e(ans)}</dd>'
+        for q, ans in pairs
+    )
+    return (
+        f'\n      <div style="margin-top:30px;padding-top:20px;border-top:1px solid var(--line)">\n'
+        f'        <h2 style="font-family:var(--serif);font-size:20px;line-height:1.4">{e(head)}</h2>\n'
+        f'        <dl style="margin-top:6px;line-height:1.75;font-size:15px">{items}</dl>\n'
+        '      </div>'
+    )
+
+
 def article_noscript(site, a):
     """JavaScript 없이 들어온 크롤러·독자에게도 기사 요약을 보여 줍니다."""
     e = html.escape
     cat = next((c for c in site.get("categories", []) if c["id"] == a.get("category")), {})
     items = "".join(f'<li>{e(s)}</li>' for s in (a.get("summary") or []))
     summary = f'<ol style="margin-top:18px;padding-left:20px;line-height:1.85;color:var(--ink-2)">{items}</ol>' if items else ""
+    faq_block = article_faq_noscript(a, "ko")
     return (
         '<noscript>\n    <div class="container" style="padding:40px 0;max-width:760px">\n'
         f'      <p style="font-family:var(--mono);font-size:11px;letter-spacing:.16em;color:var(--accent)">{e(cat.get("label", ""))}</p>\n'
@@ -746,6 +902,7 @@ def article_noscript(site, a):
         f'      <p style="margin-top:12px;color:var(--ink-3);line-height:1.7">{e(a.get("deck") or "")}</p>'
         f'{summary}\n'
         f'      <p style="margin-top:20px;font-size:13px;color:var(--ink-3)">{e(a.get("author") or "")} · {e(a["publishedAt"][:10])}</p>\n'
+        f'{faq_block}'
         '      <p style="margin-top:16px;font-size:13px;color:var(--ink-3)">본문 전체를 읽으려면 JavaScript를 켜 주세요.</p>\n'
         '      <p style="margin-top:12px"><a href="../">전체 리포트 목록</a></p>\n'
         '    </div>\n  </noscript>'
@@ -807,10 +964,14 @@ def write_article_pages(site, articles):
             page = i18n_pages.retarget_shell(page, "ko", f"a/{a['id']}.html", locales=locales)
         except Exception as e:
             warnings.append(f"a/{a['id']}.html 언어 전환기: {e}")
-        # 검색엔진용 구조화 데이터(NewsArticle)
+        # 검색엔진용 구조화 데이터(NewsArticle + 본문에 FAQ 블록이 있을 때만 FAQPage)
         try:
             import structured_data
-            page = structured_data.inject(page, structured_data.article_ld(site, a, "ko"))
+            page = structured_data.inject(
+                page,
+                structured_data.article_ld(site, a, "ko"),
+                structured_data.faq_ld(a, "ko"),
+            )
         except Exception as e:
             warnings.append(f"a/{a['id']}.html 구조화 데이터: {e}")
         page = ARTICLE_PAGE_MARK + "\n" + page
@@ -1010,6 +1171,7 @@ def main():
         write_glossary_fallback(glossary)
     write_feed(site, articles)
     write_sitemap(site, articles)
+    write_llms_txt(site, articles)
     # 사이트맵 페이지(4개국어) — 지면 목록과 최신 기사 목록을 기사 발행 때마다 다시 씁니다.
     try:
         sys.path.insert(0, os.path.join(ROOT, "tools"))
