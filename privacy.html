@@ -49,6 +49,10 @@
   footer.site{border-top:1px solid var(--rule);margin-top:44px;background:var(--paper-2);padding:22px 0 34px;font-size:12.5px;color:var(--muted)}
   footer.site .wrap{display:flex;gap:12px;justify-content:space-between;flex-wrap:wrap}
   footer.site a{color:var(--ink-3);margin-right:12px}
+  .lang{display:flex;gap:10px;flex-wrap:wrap;font-size:12px;margin:0 0 18px}
+  .lang a{padding:3px 8px;border:1px solid var(--rule);border-radius:4px;color:var(--ink-3);text-decoration:none}
+  .lang a.is-on{background:var(--ink);border-color:var(--ink);color:#fff}
+  footer.site nav.legal{display:flex;gap:10px;flex-wrap:wrap}
 </style>
 <!-- IB:VENDORS -->
 <!-- Google Analytics 4 (insightbriefnews.com web stream) -->
@@ -64,13 +68,14 @@
 <header class="site">
   <div class="wrap">
     <a class="brand" href="/">INSIGHT BRIEF<small>인사이트 브리프</small></a>
-    <nav class="top"><a href="/">홈</a><a href="/about.html">소개 · 편집 원칙</a><a href="/contact.html">제보 · 문의</a><a href="/ad.html">광고 · 제휴</a><a href="/sitemap.html">사이트맵</a></nav>
+    <nav class="top"><a href="/">홈</a><a href="/about.html">소개 · 편집 원칙</a><a href="/contact.html">제보 · 문의</a><a href="/affiliate-disclosure.html">제휴 고지</a><a href="/ad.html">광고 · 제휴</a><a href="/sitemap.html">사이트맵</a></nav>
   </div>
 </header>
+<div class="wrap"><nav class="lang" aria-label="Language"><a href="/privacy.html" hreflang="ko" lang="ko" class="is-on" aria-current="true">KO</a><a href="/en/privacy.html" hreflang="en" lang="en">EN</a><a href="/zh/privacy.html" hreflang="zh-Hans" lang="zh-Hans">CN</a><a href="/ja/privacy.html" hreflang="ja" lang="ja">JP</a></nav></div>
 <main>
   <div class="wrap">
     <h1>개인정보처리방침</h1>
-    <p class="sub">시행일 2026년 11월 27일 · INSIGHT BRIEF(인사이트 브리프, insightbriefnews.com)</p>
+    <p class="sub">시행일 2026년 12월 2일 · INSIGHT BRIEF(인사이트 브리프, insightbriefnews.com)</p>
     <p>INSIGHT BRIEF는 독립 리서치 웹진으로, 이용자의 개인정보를 필요한 범위에서만 처리하고 안전하게 관리합니다. 본 방침은 사이트에서 어떤 정보를 어떤 목적으로 처리하는지, 이용자가 어떤 권리를 행사할 수 있는지 안내합니다.</p>
 
     <h2>1. 처리하는 정보</h2>
@@ -94,6 +99,7 @@
     <ul>
       <li><strong>Google Analytics</strong>(측정 ID G-GXYJ52M3GC) — 방문 수·체류 시간·유입 경로 등 통계 분석</li>
       <li><strong>Google AdSense</strong>(게시자 ID ca-pub-7853253075143438) — 광고 게재. Google과 제3자 광고 사업자는 쿠키를 사용해 이전 방문 기록에 기반한 광고를 표시할 수 있습니다. 맞춤 광고는 <a href="https://adssettings.google.com" rel="nofollow noopener" target="_blank">Google 광고 설정</a>에서, 제3자 사업자의 맞춤 광고는 <a href="https://www.aboutads.info/choices/" rel="nofollow noopener" target="_blank">aboutads.info</a>에서 거부할 수 있습니다.</li>
+      <li><strong>제휴(어필리에이트) 마케팅</strong> — 기사·도구의 일부 링크는 제휴 링크이며, 쿠팡 파트너스와 Impact.com·PartnerStack·TradingView 등 제휴 네트워크가 클릭 시점에 쿠키를 설정해 유입 경로와 구매·가입 여부를 기록합니다. 이 쿠키는 해당 사업자가 관리하며, 보존 기간은 프로그램마다 다릅니다(통상 1일~90일). 거부 방법과 수수료 구조는 <a href="/affiliate-disclosure.html">제휴 마케팅 고지</a>에 적었습니다.</li>
       <li><strong>호스팅</strong> — 사이트는 GitHub Pages로 제공되며, 접속 처리 과정에서 호스팅 사업자의 정책이 적용됩니다.</li>
       <li><strong>문의·구독 양식 전달</strong> — 문의·구독 양식은 FormSubmit(formsubmit.co)을 거쳐 편집실 메일로 전달됩니다. 입력한 이름·연락처·문의 내용·이메일 주소가 메일 발송 목적으로만 해당 서비스에서 처리되며, 사이트 서버에는 저장하지 않습니다. 구독자는 Supabase(서울 리전)에 이메일 주소만 저장됩니다.</li>
       <li><strong>외부 링크</strong> — 기사와 도구에는 정부·공공기관·기업의 외부 사이트와 제휴 링크가 포함될 수 있습니다. 외부 사이트에서의 정보 처리는 해당 사이트의 방침을 따릅니다.</li>
@@ -122,13 +128,13 @@
     <h2>9. 방침의 변경과 문의</h2>
     <p>본 방침이 바뀌면 이 페이지에 시행일과 함께 게시합니다. 개인정보 처리에 관한 문의·요청은 <a href="/contact.html">제보·문의</a> 또는 <a href="mailto:contact@insightbriefnews.com">contact@insightbriefnews.com</a>으로 보내 주세요.</p>
 
-    <div class="note">이 웹진은 한국의 인터넷신문 등록 언론사가 아닌 독립 리서치 미디어이며, 편집 원칙과 광고·협찬 기준은 <a href="/about.html">소개 · 편집 원칙</a>에 있습니다.</div>
+    <div class="note">이 웹진은 한국의 인터넷신문 등록 언론사가 아닌 독립 리서치 미디어이며, 편집 원칙과 광고·협찬 기준은 <a href="/about.html">소개 · 편집 원칙</a>에 있습니다. 제휴 링크를 통한 수수료 발생 가능성과 편집 독립성 원칙은 제휴 마케팅 고지에 밝혔습니다.</div>
 
   </div>
 </main>
 <footer class="site">
   <div class="wrap">
-    <div><a href="/">홈</a><a href="/about.html">소개 · 편집 원칙</a><a href="/contact.html">제보 · 문의</a><a href="/ad.html">광고 · 제휴</a><a href="/sitemap.html">사이트맵</a><a href="/privacy.html">개인정보처리방침</a></div>
+    <div><a href="/">홈</a><a href="/about.html">소개 · 편집 원칙</a><a href="/contact.html">제보 · 문의</a><a href="/ad.html">광고 · 제휴</a><a href="/sitemap.html">사이트맵</a><a href="/privacy.html">개인정보처리방침</a><a href="/affiliate-disclosure.html">제휴 마케팅 고지</a></div>
     <div>© 2026 INSIGHT BRIEF · insightbriefnews.com</div>
   </div>
 </footer>

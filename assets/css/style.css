@@ -542,6 +542,11 @@ details.setup code{font-family:var(--mono);font-size:10.5px;background:var(--pap
 .site-footer .f-note p{font-size:10.5px;line-height:1.8;color:rgba(255,255,255,.42);max-width:100ch}
 .site-footer .f-note .copy{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:10px;font-family:var(--mono);font-size:9.5px;letter-spacing:.1em;color:rgba(255,255,255,.35)}
 .site-footer .demo-flag{display:inline-block;margin-top:10px;font-family:var(--mono);font-size:9px;letter-spacing:.1em;color:rgba(226,86,60,.9);border:1px solid rgba(226,86,60,.35);padding:2px 6px}
+/* 법적 고지 줄 — 회사 소개 · 개인정보처리방침 · 제휴 고지 · 문의 (4개국어 공통) */
+.site-footer .f-legal{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;padding:16px 0 14px;border-bottom:1px solid rgba(255,255,255,.14)}
+.site-footer .f-legal a{font-size:12px;font-weight:600;letter-spacing:.01em;color:rgba(255,255,255,.8);text-decoration:none;padding:2px 0;border-bottom:1px solid transparent;white-space:nowrap}
+.site-footer .f-legal a:hover,.site-footer .f-legal a:focus-visible{color:#fff;border-bottom-color:#fff}
+@media (max-width:480px){.site-footer .f-legal{gap:6px 14px;padding:14px 0 12px}.site-footer .f-legal a{font-size:12px}}
 
 /* back to top */
 .to-top{position:fixed;right:22px;bottom:22px;width:42px;height:42px;border:1px solid var(--rule-2);background:var(--paper);color:var(--ink);display:flex;align-items:center;justify-content:center;cursor:pointer;opacity:0;pointer-events:none;transition:.25s;z-index:50;box-shadow:0 10px 24px -16px rgba(0,0,0,.5)}

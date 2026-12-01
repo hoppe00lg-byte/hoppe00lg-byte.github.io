@@ -2670,8 +2670,16 @@
       if (c.id === 'trade') li += '<li><a href="' + U('market.html') + '">원자재 시황</a></li>';
       return li;
     }).join('');
+    /* 법적 고지 줄 — 4개국어 푸터 공통. 문구는 i18n 사전(T)을 거칩니다. */
+    var legal = '<nav class="f-legal" aria-label="' + attr(T('정책·문의 링크')) + '">' +
+      '<a href="' + U('about.html') + '">' + esc(T('회사 소개')) + '</a>' +
+      '<a href="' + U('privacy.html') + '">' + esc(T('개인정보처리방침')) + '</a>' +
+      '<a href="' + U('affiliate-disclosure.html') + '">' + esc(T('제휴 고지')) + '</a>' +
+      '<a href="' + U('contact.html') + '">' + esc(T('문의')) + '</a>' +
+    '</nav>';
     el.innerHTML = '' +
       '<div class="container">' +
+        legal +
         '<div class="f-top">' +
           '<div class="f-brand">' +
             '<div class="mark-line"><i></i><span>' + esc(b.tagline || '') + '</span></div>' +
