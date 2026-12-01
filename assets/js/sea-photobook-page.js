@@ -70,7 +70,7 @@
         '<span class="pb-card__no">' + pad(i + 1) + '</span>' +
         '<span class="pb-card__tag">' + escapeAttr(pick(c.name)) + '</span>' +
       '</span>' +
-      '<span class="pb-card__tx"><b>' + escapeHtml(title) + '</b><span>' + pad(i + 1) + '</span></span>' +
+      '<span class="pb-card__tx"><b>' + escapeHtml(title) + '</b></span>' +
     '</button>';
   }).join('');
   if (grid) grid.innerHTML = cards;
