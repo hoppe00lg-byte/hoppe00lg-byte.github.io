@@ -48,32 +48,32 @@ HEAD = '''<!DOCTYPE html>
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{ogt}">
 <meta name="twitter:description" content="{ogd}">
-<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
-<link rel="alternate" type="application/rss+xml" title="INSIGHT BRIEF RSS" href="feed.xml">
+<link rel="icon" href="{A}assets/img/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="INSIGHT BRIEF RSS" href="{A}feed.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500;600;700;900&display=swap">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="assets/css/style.css?v=20261128a">
-<link rel="stylesheet" href="assets/css/monetize.css?v=20261123m">
-<link rel="stylesheet" href="assets/css/invest.css?v=20261130a">
-<link rel="stylesheet" href="assets/css/area.css?v=20261201g">
+<link rel="stylesheet" href="{A}assets/css/style.css?v=20261128a">
+<link rel="stylesheet" href="{A}assets/css/monetize.css?v=20261123m">
+<link rel="stylesheet" href="{A}assets/css/invest.css?v=20261130a">
+<link rel="stylesheet" href="{A}assets/css/area.css?v=20261201h">
 <script type="application/ld+json">
 {ld}
 </script>
-<link rel="stylesheet" href="assets/css/nav.css?v=20261130a">
+<link rel="stylesheet" href="{A}assets/css/nav.css?v=20261130a">
 <!-- IB:I18N-HEAD -->
 {hreflang}
-<link rel="stylesheet" href="assets/css/i18n.css?v=20261124a">
-<script src="assets/js/i18n.js?v=20261124a" defer></script>
+<link rel="stylesheet" href="{A}assets/css/i18n.css?v=20261124a">
+<script src="{A}assets/js/i18n.js?v=20261124a" defer></script>
 <!-- /IB:I18N-HEAD -->
 <!-- IB:VENDORS -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-GXYJ52M3GC"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag("js",new Date());gtag("config","G-GXYJ52M3GC");</script>
 <script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
-<script src="assets/js/vendors.js?v=20261126a" defer></script>
-<link rel="stylesheet" href="assets/css/widgets.css?v=20261126a">
-<link rel="stylesheet" href="assets/css/chat.css?v=20261124c">
+<script src="{A}assets/js/vendors.js?v=20261126a" defer></script>
+<link rel="stylesheet" href="{A}assets/css/widgets.css?v=20261126a">
+<link rel="stylesheet" href="{A}assets/css/chat.css?v=20261124c">
 <!-- /IB:VENDORS -->
 </head>
 '''
@@ -164,12 +164,12 @@ MAIN = '''<main id="main" class="iv-main">
 <div class="iv-toast" id="iv-toast" role="status" aria-live="polite"></div>
 '''
 
-TAIL = '''<script src="assets/js/monetize.js?v=20261129c" defer></script>
-<script src="assets/js/invest-core.js?v=20261130a" defer></script>
-<script src="assets/js/area-marketing.js?v=20261201g" defer></script>
-<script src="assets/js/nav.js?v=20261124c"></script>
+TAIL = '''<script src="{A}assets/js/monetize.js?v=20261129c" defer></script>
+<script src="{A}assets/js/invest-core.js?v=20261130a" defer></script>
+<script src="{A}assets/js/area-marketing.js?v=20261201h" defer></script>
+<script src="{A}assets/js/nav.js?v=20261124c"></script>
 <!-- IB:CHAT-FLOAT -->
-<script src="assets/js/chat-float.js?v=20261124c" defer></script>
+<script src="{A}assets/js/chat-float.js?v=20261124c" defer></script>
 <!-- /IB:CHAT-FLOAT -->
 </body>
 </html>
@@ -198,6 +198,7 @@ def header_footer(lang):
 
     seg = seg.replace('data-tool="geo"', 'data-tool="area"')
     seg = seg.replace('data-nav-key="geo" class="is-active" aria-current="page"', 'data-nav-key="geo"')
+    seg = re.sub(r'<a href="area-marketing\.html"[^>]*data-nav-key="area"[^>]*>[^<]*</a>', '', seg)
     # geo 링크 뒤에 새 메뉴 삽입
     i = seg.index('data-nav-key="geo"')
     j = seg.index('</a>', i) + 4
@@ -246,8 +247,9 @@ def build(lang, folder, html_lang):
         ],
     }
 
+    A = '../' if folder else ''
     head = HEAD.format(
-        html_lang=html_lang, title=html.escape(p['title']), desc=html.escape(p['desc']),
+        A=A, html_lang=html_lang, title=html.escape(p['title']), desc=html.escape(p['desc']),
         canon=canon, ogt=html.escape(p['ogt']), ogd=html.escape(p['ogd']),
         og_locale=OG_LOCALE[lang], hreflang=''.join(alt),
         ld=json.dumps(ld, ensure_ascii=False, indent=1) + '\n' + json.dumps(ld2, ensure_ascii=False, indent=1),
@@ -297,7 +299,7 @@ def build(lang, folder, html_lang):
     datascript = '<script type="application/json" id="am-data">%s</script>' % json.dumps(embed, ensure_ascii=False, separators=(',', ':'))
     strscript = '<script type="application/json" id="am-str">%s</script>' % json.dumps(strat, ensure_ascii=False, separators=(',', ':'))
 
-    out = head + seg + main + datascript + '\n' + strscript + '\n' + foot + '\n' + TAIL
+    out = head + seg + main + datascript + '\n' + strscript + '\n' + foot + '\n' + TAIL.replace('{A}', A)
     path = os.path.join(ROOT, folder + 'area-marketing.html')
     with open(path, 'w', encoding='utf-8') as f:
         f.write(out)
