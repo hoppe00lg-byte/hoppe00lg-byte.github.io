@@ -8,6 +8,7 @@
 
 원칙
   · 공개 시장에서 실제로 거래된 종가만 담습니다. 값이 없으면 비우고, 만들어 넣지 않습니다.
+  · 받지 못한 품목은 직전 저장본의 실제 종가를 stale 표시와 함께 그대로 둡니다(추정값 없음).
   · 미국 선물·환율·크립토는 Yahoo Finance 차트 API, 중국 3대 선물거래소는
     시나파이낸스 일별 K선 API의 원본 종가를 씁니다.
   · 국내·월별·분기 단발 지표처럼 무료 일별 시계열이 없는 품목은 이 파일에 넣지 않습니다.
@@ -19,7 +20,7 @@
     "note":..., "series": { "WTI": {code,name,unit,decimals,market,symbol,
       sourceName,sourceUrl,note,points:[[date,value],...]}, ... } }
 """
-import json, os, sys, datetime, urllib.parse, subprocess
+import json, os, sys, time, datetime, urllib.parse, subprocess
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 DATA = os.path.join(ROOT, "data")
@@ -27,8 +28,18 @@ OUT = os.path.join(DATA, "market-series.json")
 WINDOW_DAYS = 400
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7)"
 
+# 요청 한 번에 걸리는 상한. 2026-11-30·12-01 두 차례 DCE-L(L0)·ZCE-MA(MA0)가
+# 40초 연결 타임아웃으로 실패해 워크플로 전체가 죽었습니다. 연결은 15초에서 끊고
+# 다시 붙고, 데이터 전송은 90초까지 허용합니다(응답 본문은 보통 1~3초).
+REQUEST_TIMEOUT = 90
+CONNECT_TIMEOUT = 15
+# 수집 전체 시간 상한(초). 넘으면 남은 품목은 이전 값을 그대로 두고 넘어갑니다.
+FETCH_BUDGET = 600
+
 YAHOO_URL = "https://query2.finance.yahoo.com/v8/finance/chart/{sym}?range=2y&interval=1d"
-SINA_URL = ("https://stock.finance.sina.com.cn/futures/api/jsonp.php/var%20_{sym}="
+# 시나파이낸스는 같은 데이터를 두 호스트에서 내려줍니다(stock2 는 대체 경로).
+SINA_HOSTS = ("stock.finance.sina.com.cn", "stock2.finance.sina.com.cn")
+SINA_URL = ("https://{host}/futures/api/jsonp.php/var%20_{sym}="
             "/InnerFuturesNewService.getDailyKLine?symbol={sym}")
 
 # code, symbol, 이름, 단위, 소수, 배수, 비고
@@ -83,12 +94,29 @@ CROSS_NOTE = {
 }
 
 
-def curl(url, timeout=40):
-    p = subprocess.run(["curl", "-sS", "-A", UA, "-m", str(timeout), url],
-                       capture_output=True, text=True)
-    if p.returncode != 0:
-        raise RuntimeError("curl 실패(%s): %s" % (p.returncode, p.stderr.strip()[:200]))
-    return p.stdout
+def curl(url, timeout=REQUEST_TIMEOUT, attempts=3, connect_timeout=CONNECT_TIMEOUT, tag=""):
+    """본문을 받아옵니다. 연결 실패·타임아웃·빈 응답이면 backoff 후 다시 시도합니다."""
+    last = None
+    for attempt in range(attempts):
+        try:
+            p = subprocess.run(["curl", "-sS", "-L", "-A", UA,
+                                "--connect-timeout", str(connect_timeout),
+                                "-m", str(timeout), url],
+                               capture_output=True, text=True, timeout=timeout + 20)
+        except subprocess.TimeoutExpired:
+            last = "curl 응답 대기 초과(%ds)" % timeout
+        else:
+            if p.returncode == 0 and p.stdout.strip():
+                return p.stdout
+            if p.returncode == 0:
+                last = "빈 응답"
+            else:
+                last = "curl 실패(%s): %s" % (p.returncode, p.stderr.strip()[:200])
+        if attempt + 1 < attempts:
+            wait = 3 * (attempt + 1)
+            print("    · %s 재시도 %d/%d — %s (%d초 후)" % (tag or "요청", attempt + 1, attempts - 1, last, wait))
+            time.sleep(wait)
+    raise RuntimeError(str(last))
 
 
 def kst_today():
@@ -97,12 +125,11 @@ def kst_today():
 
 def fetch_yahoo(sym):
     """[{date, close}] — 거래소 현지 날짜 기준 일별 종가."""
-    import time
     from zoneinfo import ZoneInfo
     url = YAHOO_URL.format(sym=urllib.parse.quote(sym, safe=""))
     last = None
     for attempt in range(4):
-        body = curl(url)
+        body = curl(url, attempts=2, tag=sym)
         try:
             raw = json.loads(body)
             break
@@ -132,14 +159,14 @@ def fetch_yahoo(sym):
     return out
 
 
-def fetch_sina(sym):
-    url = SINA_URL.format(sym=sym)
-    txt = curl(url)
+def parse_sina(txt, sym):
     i = txt.find("([")
     j = txt.rfind("])")
     if i < 0 or j < 0:
         raise RuntimeError("시나 응답 형식이 예상과 다릅니다: %s" % sym)
     rows = json.loads(txt[i + 1:j + 1])
+    if not rows:
+        raise RuntimeError("시나 응답이 비어 있습니다: %s" % sym)
     out = []
     for r in rows:
         try:
@@ -150,7 +177,21 @@ def fetch_sina(sym):
         if c <= 0:
             continue
         out.append([d, c])
+    if len(out) < 30:
+        raise RuntimeError("점이 %d개뿐입니다: %s" % (len(out), sym))
     return out
+
+
+def fetch_sina(sym):
+    """시나 일별 K선. 한 호스트가 붙지 않으면 다른 호스트로, 그래도 안 되면 다시 시도합니다."""
+    last = None
+    for host in SINA_HOSTS:
+        url = SINA_URL.format(host=host, sym=sym)
+        try:
+            return parse_sina(curl(url, attempts=2, tag=sym), sym)
+        except Exception as e:
+            last = "%s (%s)" % (e, host)
+    raise RuntimeError(str(last))
 
 
 def trim(points):
@@ -167,13 +208,52 @@ def yahoo_quote_url(sym):
     return "https://finance.yahoo.com/quote/%s/history" % urllib.parse.quote(sym, safe="")
 
 
+def load_previous():
+    """직전에 저장한 market-series.json 의 series. 실패한 품목은 이 값을 그대로 둡니다."""
+    try:
+        with open(OUT, encoding="utf-8") as f:
+            prev = json.load(f)
+        s = prev.get("series")
+        return s if isinstance(s, dict) else {}
+    except Exception:
+        return {}
+
+
 def main():
     dry = "--dry-run" in sys.argv
+    started = time.time()
     series = {}
     errors = []
+    kept = []
+    fresh = 0
+    previous = load_previous()
+
+    def carry(code, label, reason):
+        """이번에 받지 못한 품목은 직전 저장본의 실제 종가를 그대로 둡니다(새 값을 만들지 않습니다)."""
+        old = previous.get(code)
+        if old and old.get("points"):
+            entry = dict(old)
+            entry["stale"] = True
+            series[code] = entry
+            kept.append("%s(%s)" % (code, label))
+            print("KEEP %-8s %-8s 직전 값 유지 (~%s)" % (code, label, old["points"][-1][0]))
+        else:
+            print("SKIP %-8s %-8s 직전 값도 없어 건너뜜" % (code, label))
+
+    def out_of_time():
+        if time.time() - started > FETCH_BUDGET:
+            msg = "수집 시간 상한(%d초) 초과" % FETCH_BUDGET
+            print("    · " + msg)
+            return msg
+        return None
 
     cache = {}
     for code, sym, name, unit, dec, mult, note in YAHOO:
+        late = out_of_time()
+        if late:
+            errors.append("%s(%s): %s" % (code, sym, late))
+            carry(code, sym, late)
+            continue
         try:
             pts = fetch_yahoo(sym)
             cache[sym] = pts
@@ -188,12 +268,19 @@ def main():
                 "note": note,
                 "points": pts,
             }
+            fresh += 1
             print("OK  %-8s %-8s %4d points  %s ~ %s" % (code, sym, len(pts), pts[0][0], pts[-1][0]))
         except Exception as e:
             errors.append("%s(%s): %s" % (code, sym, e))
             print("ERR %-8s %-8s %s" % (code, sym, e))
+            carry(code, sym, e)
 
     for code, (a, b, mult) in CROSS.items():
+        late = out_of_time()
+        if late:
+            errors.append("%s: %s" % (code, late))
+            carry(code, "cross", late)
+            continue
         try:
             if a not in cache:
                 cache[a] = fetch_yahoo(a)
@@ -216,12 +303,19 @@ def main():
                 "note": CROSS_NOTE[code],
                 "points": pts,
             }
+            fresh += 1
             print("OK  %-8s cross    %4d points  %s ~ %s" % (code, len(pts), pts[0][0], pts[-1][0]))
         except Exception as e:
             errors.append("%s: %s" % (code, e))
             print("ERR %-8s cross    %s" % (code, e))
+            carry(code, "cross", e)
 
     for code, sym, name, unit, dec, mult, note in SINA:
+        late = out_of_time()
+        if late:
+            errors.append("%s(%s): %s" % (code, sym, late))
+            carry(code, sym, late)
+            continue
         try:
             pts = trim([[d, round(v * mult, 4)] for d, v in fetch_sina(sym)])
             if len(pts) < 30:
@@ -234,10 +328,12 @@ def main():
                 "note": note,
                 "points": pts,
             }
+            fresh += 1
             print("OK  %-8s %-8s %4d points  %s ~ %s" % (code, sym, len(pts), pts[0][0], pts[-1][0]))
         except Exception as e:
             errors.append("%s(%s): %s" % (code, sym, e))
             print("ERR %-8s %-8s %s" % (code, sym, e))
+            carry(code, sym, e)
 
     now = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=9)))
     doc = {
@@ -250,20 +346,25 @@ def main():
                  "화면에서 market.json의 실측 기준점과 market-history.json 누적 스냅샷만으로 표시합니다."),
         "series": series,
     }
-    print("\n수집 %d종 / 실패 %d종" % (len(series), len(errors)))
+    print("\n수집 %d종(신규 %d) / 실패 %d종 / 직전 값 유지 %d종"
+          % (len(series), fresh, len(errors), len(kept)))
     if errors:
         for e in errors:
             print("  - ", e)
+    if kept and os.environ.get("GITHUB_ACTIONS") == "true":
+        print("::warning::이번에 받지 못해 직전 값으로 표시한 품목: %s" % ", ".join(kept))
     if dry:
         print("(dry-run: 저장하지 않았습니다)")
-        return 0
-    if not series:
-        print("수집된 시계열이 없어 저장하지 않습니다.")
+        return 0 if fresh else 1
+    # 일부 품목이 실패해도 받은 값은 저장하고 워크플로를 살립니다.
+    # 실패 품목은 직전 종가를 그대로 두므로 그래프가 비지 않습니다.
+    if not fresh:
+        print("새로 받은 시계열이 없어 저장하지 않습니다(직전 파일 유지).")
         return 1
     with open(OUT, "w", encoding="utf-8") as f:
         json.dump(doc, f, ensure_ascii=False, separators=(",", ":"))
     print("saved %s (%d KB)" % (OUT, os.path.getsize(OUT) // 1024))
-    return 0 if not errors else 1
+    return 0
 
 
 if __name__ == "__main__":
