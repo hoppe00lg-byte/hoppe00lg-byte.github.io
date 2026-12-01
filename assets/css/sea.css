@@ -605,6 +605,29 @@
   padding-bottom:10px;border-bottom:1px solid rgba(255,255,255,.16);
 }
 .pod .shorts{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));column-gap:26px}
+
+/* platform listen buttons (Apple Podcasts / Spotify) */
+.pod__listen{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px;min-width:0}
+.pod__btn{
+  display:inline-flex;align-items:center;gap:10px;min-width:0;max-width:100%;
+  padding:11px 20px;border-radius:999px;
+  border:1px solid rgba(255,255,255,.24);background:rgba(255,255,255,.04);
+  font-family:var(--display);font-size:12.5px;font-weight:500;line-height:1.2;
+  letter-spacing:.03em;color:#fff;text-align:left;
+  transition:background .2s ease,border-color .2s ease;
+}
+.pod__btn svg{width:18px;height:18px;flex:0 0 18px}
+.pod__btn:hover{background:rgba(255,255,255,.11);border-color:rgba(255,255,255,.45)}
+.pod__btn--apple{background:rgba(177,80,226,.10);border-color:rgba(177,80,226,.38)}
+.pod__btn--apple svg{color:#c68cf7}
+.pod__btn--spotify{background:rgba(29,185,84,.10);border-color:rgba(29,185,84,.38)}
+.pod__btn--spotify svg{color:#1db954}
+.pod__btn--apple:hover{background:rgba(177,80,226,.20);border-color:rgba(177,80,226,.7)}
+.pod__btn--spotify:hover{background:rgba(29,185,84,.20);border-color:rgba(29,185,84,.7)}
+@media(max-width:560px){
+  .pod__listen{display:grid;grid-template-columns:minmax(0,1fr);gap:8px}
+  .pod__btn{justify-content:flex-start;width:100%;padding:12px 18px}
+}
 .pod .mv__all{margin-top:16px}
 @media(max-width:640px){.pod .shorts{grid-template-columns:minmax(0,1fr)}.pod .shorts a{min-width:0}}
 
