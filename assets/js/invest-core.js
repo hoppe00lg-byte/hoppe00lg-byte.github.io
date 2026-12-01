@@ -386,3 +386,18 @@
     printHead: printHead, printTable: printTable, printReport: printReport
   };
 })(this);
+
+/* ---- 제휴 카드 로더 (2026-12-02) --------------------------------------
+   페이지 HTML이 일괄 재생성돼도 결과 하단 TradingView 제휴 카드가 유지되도록
+   공통 엔진에서 invest-offer.js 를 불러옵니다. 이미 있으면 건너뜁니다. */
+(function () {
+  try {
+    if (document.querySelector('script[src*="invest-offer.js"]')) return;
+    var cur = document.currentScript;
+    var base = cur && cur.src ? cur.src.replace(/invest-core\.js.*$/, "") : "assets/js/";
+    var t = document.createElement("script");
+    t.src = base + "invest-offer.js?v=20261202a";
+    t.defer = true;
+    (document.body || document.documentElement).appendChild(t);
+  } catch (e) {}
+})();
