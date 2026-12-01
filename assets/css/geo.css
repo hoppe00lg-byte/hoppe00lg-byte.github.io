@@ -1,0 +1,125 @@
+/* =========================================================
+   INSIGHT BRIEF — AI 검색(GEO·AEO) 진단기 (geo.html) 2026-12-01
+   · invest.css 의 카드·표·게이지·인쇄 체계를 그대로 쓰고,
+     이 화면에만 필요한 줄(체크 목록·원고지·코드)을 더합니다.
+   ========================================================= */
+
+/* ---------- 01 입력: 여러 줄 칸 ---------- */
+.geo-ta{display:block;width:100%;border:1px solid var(--rule-2);background:#fff;padding:8px 9px;
+  font-family:var(--sans);font-size:12.5px;font-weight:500;line-height:1.65;color:var(--ink);
+  letter-spacing:-.01em;border-radius:0;resize:vertical;min-height:64px;
+  transition:border-color .12s,box-shadow .12s}
+.geo-ta:focus{outline:0;border-color:var(--accent);box-shadow:0 0 0 2px rgba(179,38,30,.12)}
+
+/* ---------- 02 채널 체크 목록 ---------- */
+.geo-rows{display:grid;gap:0;border-top:1px solid var(--rule)}
+.geo-row{display:grid;grid-template-columns:minmax(0,1fr) 30px 118px;gap:9px;align-items:center;
+  padding:8px 0;border-bottom:1px solid var(--rule)}
+.geo-row-l b{display:block;font-size:12px;font-weight:800;letter-spacing:-.01em;line-height:1.4;color:var(--ink)}
+.geo-row-l span{display:block;font-size:10.5px;color:var(--muted);line-height:1.45;margin-top:1px;word-break:keep-all}
+.geo-w{font-family:var(--mono);font-size:10px;font-weight:700;color:var(--ink-3);text-align:right;
+  border:1px solid var(--rule);background:var(--paper-2);padding:2px 0;letter-spacing:0}
+.geo-row .iv-inw select{font-size:12px;padding:6px 24px 6px 8px;font-weight:700}
+
+/* ---------- 결과 보조 머리 ---------- */
+.geo-sub{margin:18px 0 8px;padding-top:12px;border-top:1px dashed var(--rule-2)}
+.geo-sub h3{font-family:var(--serif);font-size:15px;font-weight:900;letter-spacing:-.03em;margin:0 0 3px}
+.geo-sub p{font-size:10.5px;color:var(--muted);line-height:1.5;word-break:keep-all}
+.geo-ok{color:var(--muted)}
+
+/* ---------- 04 원고 생성 ---------- */
+.geo-blk{border:1px solid var(--rule-2);background:#fff;margin-top:12px}
+.geo-blk-h{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:9px 12px;
+  border-bottom:1px solid var(--rule);background:var(--paper-2)}
+.geo-blk-h h3{font-family:var(--serif);font-size:14px;font-weight:900;letter-spacing:-.02em;margin:0}
+.geo-blk-h .geo-copy{margin-left:auto;padding:5px 10px;font-size:11.5px}
+.geo-tag{font-family:var(--mono);font-size:11px;font-weight:700;color:var(--accent);flex:none}
+.geo-doc{padding:13px 14px 15px;font-family:var(--serif);font-size:13px;line-height:1.85;color:var(--ink-2);
+  word-break:keep-all}
+.geo-doc .geo-t{font-size:19px;font-weight:900;letter-spacing:-.03em;line-height:1.35;color:var(--ink);margin:0 0 6px}
+.geo-doc .geo-dek{font-size:12.5px;color:var(--ink-3);line-height:1.7;margin:0 0 12px;padding-bottom:10px;
+  border-bottom:1px solid var(--rule)}
+.geo-doc h4{font-family:var(--serif);font-size:13.5px;font-weight:800;letter-spacing:-.02em;color:var(--ink);
+  margin:14px 0 4px;line-height:1.45}
+.geo-doc h4:first-of-type{margin-top:4px}
+.geo-doc p{margin:0 0 7px}
+.geo-doc ul{margin:2px 0 8px;padding-left:18px;list-style:disc}
+.geo-doc ul li{margin-bottom:3px;list-style:disc;display:list-item}
+.geo-doc blockquote{margin:12px 0 0;padding:9px 12px;border-left:3px solid var(--accent);
+  background:var(--paper-2);font-size:12.5px;line-height:1.75;color:var(--ink-2)}
+.geo-doc blockquote cite{display:block;margin-top:4px;font-family:var(--sans);font-size:10.5px;
+  font-style:normal;color:var(--muted)}
+.geo-faq{margin:0}
+.geo-faq dt{font-family:var(--serif);font-size:13px;font-weight:800;color:var(--ink);line-height:1.5;
+  padding-top:9px}
+.geo-faq dt:first-child{padding-top:0}
+.geo-faq dd{font-size:12px;line-height:1.75;color:var(--ink-2);margin:2px 0 0;padding-bottom:9px;
+  border-bottom:1px solid var(--rule)}
+.geo-faq dd:last-child{border-bottom:0;padding-bottom:0}
+.geo-code{margin:0;padding:12px 14px;background:#17140f;color:#e8e3d8;overflow:auto;
+  font-family:var(--mono);font-size:11px;line-height:1.65;max-height:420px;tab-size:2}
+.geo-code code{font-family:inherit;color:inherit;white-space:pre}
+.geo-blk .iv-hint{padding:0 14px 12px;margin:0}
+.geo-draftnote{margin-top:11px;font-size:10.5px;line-height:1.6;color:var(--muted);word-break:keep-all}
+
+/* ---------- 원칙 3 ---------- */
+.geo-prin{margin-top:clamp(20px,3vw,30px)}
+.geo-prin-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:9px}
+.geo-prin-grid > div{border:1px solid var(--rule-2);border-left:3px solid var(--accent);background:#fff;
+  padding:11px 13px}
+.geo-prin-grid b{display:block;font-family:var(--mono);font-size:9.5px;font-weight:700;color:var(--accent);
+  letter-spacing:.1em;margin-bottom:4px}
+.geo-prin-grid p{font-size:11.5px;line-height:1.65;color:var(--ink-2);word-break:keep-all}
+.geo-honest{margin-top:10px;font-size:10.5px;line-height:1.7;color:var(--muted);word-break:keep-all}
+
+/* ---------- 좁은 화면 ---------- */
+@media (max-width:640px){
+  .geo-row{grid-template-columns:minmax(0,1fr) 26px 100px;gap:6px}
+  .geo-row-l b{font-size:11.5px}
+  .geo-row-l span{font-size:9.5px}
+  .geo-doc{padding:11px 12px 13px;font-size:12.5px}
+  .geo-doc .geo-t{font-size:16.5px}
+  .geo-code{font-size:10px;padding:10px}
+}
+
+/* ---------- 인쇄: 원고 쪽 ---------- */
+@media print{
+  #iv-print .p-break{break-before:page}
+  #iv-print .p-faq{margin:0}
+  #iv-print .p-faq dt{font-size:8.6pt;font-weight:800;margin-top:2.2mm;line-height:1.45}
+  #iv-print .p-faq dt:first-child{margin-top:0}
+  #iv-print .p-faq dd{font-size:8.2pt;line-height:1.55;color:#222;margin:.6mm 0 0;padding-bottom:1.6mm;
+    border-bottom:1px solid #e2e4e8}
+  #iv-print p{font-size:8.6pt;line-height:1.6;margin:0 0 1.4mm}
+}
+
+/* 인쇄 목록의 점(사이트 공통 CSS 의 list-style:none 을 되살립니다) */
+@media print{
+  #iv-print .p-ul-dot{list-style:disc;padding-left:4.5mm}
+  #iv-print .p-ul-dot li{display:list-item;list-style:disc}
+  #iv-print table{break-inside:auto}
+}
+
+/* 인쇄: 이 리포트는 1장에 진단 표·로드맵·입력값을 모두 담습니다 */
+@media print{
+  #iv-print table{font-size:8pt}
+  #iv-print th,#iv-print td{padding:.85mm 1.5mm}
+  #iv-print td.l span{font-size:6.6pt;line-height:1.35}
+  #iv-print h2{margin:3.6mm 0 1.2mm}
+  .p-avoid{break-inside:avoid}
+  #iv-print .p-ul-in{list-style:none;padding-left:0;display:grid;grid-template-columns:1fr 1fr;gap:0 6mm}
+  #iv-print .p-ul-in li{font-size:8pt;line-height:1.5;margin:0}
+  #iv-print .p-ul-in li b{font-weight:700;color:#333}
+}
+@media print{
+  #iv-print .p-kpi div{padding:1.1mm 1.8mm}
+  #iv-print .p-kpi dd{font-size:8.8pt}
+  #iv-print .p-verdict{padding:2mm 2.6mm}
+}
+@media print{
+  #iv-print table{font-size:7.7pt}
+  #iv-print th,#iv-print td{padding:.7mm 1.4mm;line-height:1.35}
+  #iv-print td.l span{font-size:6.5pt;line-height:1.3}
+  #iv-print h2{margin:3mm 0 1mm}
+  #iv-print .p-head{padding-bottom:3.5mm;margin-bottom:3mm}
+}

@@ -141,6 +141,10 @@ GROUPS = [
             {"key": "review", "href": "review-reply.html",
              "label": {"ko": "리뷰 답글 생성기", "en": "Review reply generator",
                        "zh": "评论回复生成器", "ja": "レビュー返信ジェネレーター"}},
+            # AI 검색(GEO·AEO) 진단 + GEO 원고 생성기 (2026-12-01) — 셀러·마케터 도구 옆에 둡니다.
+            {"key": "geo", "href": "geo.html",
+             "label": {"ko": "AI 검색·GEO 진단기", "en": "AI search & GEO checker",
+                       "zh": "AI 搜索·GEO 诊断器", "ja": "AI検索・GEO診断ツール"}},
             {"key": "exhibitions", "href": "exhibitions.html",
              "label": {"ko": "글로벌 전시회 캘린더", "en": "Global exhibition calendar",
                        "zh": "全球展会日历", "ja": "世界の展示会カレンダー"}},
@@ -244,6 +248,7 @@ FILE_ACTIVE = {
     "bond-price.html": ("invest", "bond-price"),
     "portfolio.html": ("invest", "portfolio"),
     "review-reply.html": ("trade", "review"),
+    "geo.html": ("trade", "geo"),
     "exhibitions.html": ("trade", "exhibitions"),
     "experts.html": ("trade", None),
     "tax.html": ("life", "tax"),

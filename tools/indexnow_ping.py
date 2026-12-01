@@ -63,6 +63,7 @@ CORE_PATHS = [
     "/salary.html",
     "/biz.html",
     "/seller.html",
+    "/geo.html",
     "/saju.html",
     "/lotto.html",
     "/experts.html",
