@@ -151,3 +151,13 @@
   .pr-sig-item i{grid-column:2;grid-row:1 / span 2;text-align:right}
   .pr-sig-item b{margin-top:0}
 }
+
+/* localized market table / glossary stamp: keep 390px pages inside the viewport
+   (long localized prices such as 17,990,000円/トン were forcing the page wider) */
+@media (max-width:680px){
+  .mk-table .mk-price{white-space:normal;overflow-wrap:anywhere;min-width:0}
+  .mk-table .mk-price em{display:inline-block}
+  .mk-table .mk-src{overflow-wrap:anywhere}
+  .gl-stamp{white-space:normal;text-align:right;max-width:52%}
+  .gl-head-side{flex-wrap:wrap;gap:4px 10px}
+}

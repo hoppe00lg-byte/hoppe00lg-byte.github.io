@@ -15,35 +15,35 @@
       buy: '원가 상승 압력이 우세합니다. 유가 상승분은 2~4주 뒤 수입 단가에 반영되므로, 필요 물량은 지금 계약 조건을 잡아두는 편이 낫습니다.',
       mid: '방향이 엇갈립니다. 한 번에 몰아 사지 말고 2~3회로 나눠 평균 단가를 관리하세요.',
       wait: '원가 하락 압력이 우세합니다. 급한 물량이 아니면 1~2주 더 지켜보며 견적을 다시 받아보세요.',
-      head: function (o, f, d, s) { return 'WTI ' + o + '% · USD/KRW ' + f + '% · DCE ' + d + '% → 합계 ' + s + '점. '; }
+      head: function (o, f, d, s) { return 'WTI ' + o + ' · USD/KRW ' + f + ' · DCE ' + d + ' → 합계 ' + s + '점. '; }
     },
     en: {
       live: 'live', ref: 'reference',
       buy: 'Upward cost pressure dominates. Crude moves reach import prices 2–4 weeks later, so lock in terms now for the volume you actually need.',
       mid: 'Signals point in different directions. Avoid one large order; split into 2–3 purchases to manage the average price.',
       wait: 'Downward cost pressure dominates. Unless the volume is urgent, wait 1–2 weeks and re-quote.',
-      head: function (o, f, d, s) { return 'WTI ' + o + '% · USD/KRW ' + f + '% · DCE ' + d + '% → total ' + s + '. '; }
+      head: function (o, f, d, s) { return 'WTI ' + o + ' · USD/KRW ' + f + ' · DCE ' + d + ' → total ' + s + '. '; }
     },
     zh: {
       live: '实时', ref: '基准值',
       buy: '成本上行压力占优。原油涨幅通常在 2~4 周后反映到进口单价，必要数量现在锁定合同条件更有利。',
       mid: '方向不一致。不要一次大量采购，分 2~3 次买入以管理平均单价。',
       wait: '成本下行压力占优。若非急需，建议再观察 1~2 周并重新询价。',
-      head: function (o, f, d, s) { return 'WTI ' + o + '% · USD/KRW ' + f + '% · DCE ' + d + '% → 合计 ' + s + ' 分。'; }
+      head: function (o, f, d, s) { return 'WTI ' + o + ' · USD/KRW ' + f + ' · DCE ' + d + ' → 合计 ' + s + ' 分。'; }
     },
     ja: {
       live: 'リアルタイム', ref: '基準値',
       buy: 'コスト上昇圧力が優勢です。原油の上昇は2〜4週後に輸入単価へ反映されるため、必要な数量は今の条件で押さえる方が有利です。',
       mid: '方向が分かれています。一度にまとめ買いせず、2〜3回に分けて平均単価を管理してください。',
       wait: 'コスト下落圧力が優勢です。急ぎの数量でなければ1〜2週間様子を見て再見積もりしてください。',
-      head: function (o, f, d, s) { return 'WTI ' + o + '% · USD/KRW ' + f + '% · DCE ' + d + '% → 合計 ' + s + '点。'; }
+      head: function (o, f, d, s) { return 'WTI ' + o + ' · USD/KRW ' + f + ' · DCE ' + d + ' → 合計 ' + s + '点。'; }
     }
   }[LANG] || null;
   if (!TXT) TXT = {
     live: 'live', ref: 'reference',
     buy: 'Upward cost pressure dominates.', mid: 'Signals point in different directions.',
     wait: 'Downward cost pressure dominates.',
-    head: function (o, f, d, s) { return 'WTI ' + o + '% · USD/KRW ' + f + '% · DCE ' + d + '% → total ' + s + '. '; }
+    head: function (o, f, d, s) { return 'WTI ' + o + ' · USD/KRW ' + f + ' · DCE ' + d + ' → total ' + s + '. '; }
   };
 
   var items = {
@@ -84,7 +84,7 @@
     if (b) b.innerHTML = (dec ? price.toFixed(dec) : Math.round(price).toLocaleString('en-US')) + '<em></em>';
     if (i) {
       i.className = pct > 0 ? 'pr-up' : (pct < 0 ? 'pr-down' : 'is-flat');
-      i.textContent = (pct > 0 ? '▲' : pct < 0 ? '▼' : '–') + Math.abs(pct).toFixed(2) + '%';
+      i.textContent = Math.abs(pct) < 0.005 ? '0.00%' : ((pct > 0 ? '▲' : '▼') + Math.abs(pct).toFixed(2) + '%');
     }
   }
 
