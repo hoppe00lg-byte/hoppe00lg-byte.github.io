@@ -56,7 +56,7 @@ COPY = {
 },
 'en': {
  'repMeta': 'Period {period} · Source {src} · Goal {goal}',
- 's1_lead': '{region} {ind} is led by {age} at {agePct}%, and payments peak on {day} {hour}. Women account for {female}% of spending.',
+ 's1_lead': '{region} · {ind}: {age} leads spending at {agePct}%, and payments peak on {day} {hour}. Women account for {female}%.',
 
   's2_base_ext': '{region} has no open district-level card data, so the Seoul measurement is the baseline. The trade has {stores} stores, an opening rate of {op}%, a closing rate of {cl}%, and {fr}% franchises.',
  's2_base': '{region} has {stores} {ind} stores. Last quarter the opening rate was {op}%, the closing rate {cl}%, and franchises made up {fr}%.',
@@ -108,7 +108,7 @@ COPY = {
 },
 'ja': {
  'repMeta': '基準 {period} · 出典 {src} · 今月の目標 {goal}',
- 's1_lead': '{region} {ind}は{age}が{agePct}%で最も多く、決済は{day} {hour}に集中します。女性比率は{female}%です。',
+ 's1_lead': '{region}の{ind}は{age}が{agePct}%で最も多く、決済は{day} {hour}に集中します。女性比率は{female}%です。',
 
   's2_base_ext': '{region}は区単位の公開カード売上統計がないため、ソウル実測を基準線に計算しました。{ind}は店舗{stores}軒、開業率{op}%、廃業率{cl}%、フランチャイズ比率{fr}%です。',
  's2_base': '{region}の{ind}は店舗{stores}軒。直近四半期の開業率{op}%、廃業率{cl}%、フランチャイズ比率{fr}%です。',
@@ -128,7 +128,7 @@ COPY = {
  'slot_second': '2番目のピークです。この時間だけ使える短いクーポンを出します。',
  'slot_off': '売上がほとんど出ない時間帯です。梱包・予約・レビュー返信をここへ移します。',
  'slot_mid': '補助の時間帯です。予約・テイクアウト案内と次のピークの準備をここに置きます。',
- 'placeTitle': '{gu} {ind} — {item1}・{item2}.',
+ 'placeTitle': '{gu} {ind} — {item1}・{item2}。',
  'placeIntro': '{age}のお客様が最も多く来店します。看板は{item1}、{item2}、{item3}で、決済1件あたり平均{aov}です。',
  'placeCta': '予約と営業時間はプレイスでご確認ください。{day} {hour}は待ち時間が長くなることがあります。',
  'instaHook': '{gu} {ind} · {age}がまた来る店',
