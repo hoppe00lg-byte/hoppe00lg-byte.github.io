@@ -606,7 +606,7 @@
 }
 .pod .shorts{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));column-gap:26px}
 .pod .mv__all{margin-top:16px}
-@media(max-width:640px){.pod .shorts{grid-template-columns:1fr}}
+@media(max-width:640px){.pod .shorts{grid-template-columns:minmax(0,1fr)}.pod .shorts a{min-width:0}}
 
 /* ---------------- FREE STICKER CHIP (hero) ---------------- */
 .sticker-chip{
