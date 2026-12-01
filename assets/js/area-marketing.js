@@ -210,6 +210,13 @@
       female: c.gender[1].toFixed(0), pct1: c.agesTop[0][1].toFixed(0),
       stores: num(c.stores), goal: S.goals[GOAL_KEY[c.goal]]
     };
+    function ht(v) {
+      return String(v || '').replace(/\([^)]*\)/g, '').replace(/[\s·・.,\/#]+/g, '');
+    }
+    m.tag1 = ht(regionLabel());
+    m.tag2 = ht(it[0] || '');
+    m.tag3 = ht(it[1] || '');
+    m.tag4 = ht(ui.tag_local || '');
     var place = '<b>' + tpl('placeTitle', m) + '</b>\n' + tpl('placeIntro', m) + '\n' + tpl('placeCta', m);
     var insta = tpl('instaHook', m) + '\n' + tpl('instaBody', m) + '\n' + tpl('instaTags', m);
     var dangn = tpl('dangnBody', m);
