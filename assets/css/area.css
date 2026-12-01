@@ -196,3 +196,14 @@
 /* 서울 외 지역 기준선 안내 */
 .am-ext{margin:0 0 10px;padding:7px 10px;border:1px solid #e9c4bd;border-left:3px solid var(--accent);background:#fdf7f5;
   font-size:11px;color:#8c2116;line-height:1.6}
+
+/* ---------- 인쇄 다듬기 ---------- */
+@media print{
+  #iv-print .am-rh .am-k, #iv-print .am-rh h3{display:none}
+  #iv-print .am-rh{border-top:0;padding:0;margin:0 0 2.6mm}
+  #iv-print .am-kpi{grid-template-columns:repeat(3,1fr)}
+  #iv-print .am-sec > h4{break-after:avoid}
+  #iv-print .am-ch h5{break-after:avoid}
+  #iv-print .am-cal, #iv-print .am-slots, #iv-print .am-tbl{break-inside:avoid}
+  #iv-print .am-pnote{font-size:6.4pt}
+}

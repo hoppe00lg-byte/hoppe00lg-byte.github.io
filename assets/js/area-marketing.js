@@ -341,7 +341,7 @@
     out.push('</section>');
 
     /* 04 */
-    out.push('<section class="am-sec am-pbreak"><h4><span class="am-n">04</span>' + ui.s4_t + '<small>' + ui.s4_s + '</small></h4>');
+    out.push('<section class="am-sec"><h4><span class="am-n">04</span>' + ui.s4_t + '<small>' + ui.s4_s + '</small></h4>');
     out.push('<p class="am-lead">' + tpl('s4_lead', {
       day: S.daysLong[c.daysTop[0][0]], hour: S.hoursLong[c.hoursTop[0][0]], goal: S.goals[GOAL_KEY[c.goal]]
     }) + '</p>' + calendar(c));
@@ -358,9 +358,12 @@
     var src = $('am-out');
     if (!src || !src.querySelector('.am-rh')) return;
     var p = $('iv-print');
+    var c0 = compute();
+    var sub = (c0.ty >= 0 ? S.ty[c0.ty] + ' · ' : '') + S.goals[GOAL_KEY[state.goal]];
     p.innerHTML = '<div class="p-head"><div><span class="p-k">' + ui.print_kicker + '</span><h1>' +
-      regionLabel() + ' · ' + (S.ind[state.ind]) + '</h1></div>' +
-      '<div class="p-meta">' + D.meta.q + '<br>' + ui.src_short + '</div></div>' + src.innerHTML;
+      regionLabel() + ' · ' + S.ind[state.ind] + '</h1></div>' +
+      '<div class="p-meta">' + D.meta.q + '<br>' + ui.src_short + '<br>' + sub + '</div></div>' +
+      src.innerHTML + '<p class="p-note">' + ui.print_note + '</p>';
     p.setAttribute('aria-hidden', 'false');
     window.print();
     setTimeout(function () { p.setAttribute('aria-hidden', 'true'); }, 600);

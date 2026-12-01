@@ -37,6 +37,7 @@ UI = {
  'ext_note': '서울 외 지역은 자치구 단위 공개 카드매출 통계가 없어 서울 실측을 기준선으로 적용했습니다',
  'ext_banner': '서울 외 지역입니다. 아래 수치는 서울 전체 실측을 기준선으로 쓰고, 선택한 상권유형 보정만 더했습니다.',
  'aq_t': '이 지역 실측', 'aq': '실측',
+ 'print_note': '출처 — 서울특별시 상권분석서비스(추정매출·점포, 상권), 서울 열린데이터광장 OA-15572·OA-15577·OA-15560, 2025년, 이용허락범위 제한 없음. 점포 수·개업률·폐업률은 2025년 4분기 기준. 추정매출은 카드 결제금액을 보정한 값이라 현금·상권 밖 결제가 빠지고, 결제 1건당 금액은 카드 결제 1건 기준입니다. 참고 자료이며 매출·순위를 보장하지 않습니다. INSIGHT BRIEF · insightbriefnews.com',
 },
 'en': {
  'mode': 'intl',
@@ -72,6 +73,7 @@ UI = {
  'ext_note': 'No open district-level card data exists outside Seoul, so the Seoul measurement is used as the baseline',
  'ext_banner': 'Outside Seoul. The figures below use the Seoul-wide measurement as a baseline, adjusted only by the area type you chose.',
  'aq_t': 'measured here', 'aq': 'measured',
+ 'print_note': 'Source — Seoul Commercial Area Analysis Service (estimated sales, stores, area boundaries), Seoul Open Data Plaza OA-15572 / OA-15577 / OA-15560, 2025, no licence restriction. Store counts and opening and closing rates are for Q4 2025. Estimated sales adjust card payments, so cash and payments outside the area are missing, and the average payment is per card transaction. A reference, not a guarantee of revenue or ranking. INSIGHT BRIEF · insightbriefnews.com',
 },
 'ja': {
  'mode': 'intl',
@@ -107,6 +109,7 @@ UI = {
  'ext_note': 'ソウル以外は区単位の公開カード売上統計がないため、ソウル実測を基準にしています',
  'ext_banner': 'ソウル以外の地域です。以下の数値はソウル全体の実測を基準線とし、選択した商圏タイプの補正のみ加えています。',
  'aq_t': 'この地域の実測', 'aq': '実測',
+ 'print_note': '出典 — ソウル特別市商圏分析サービス（推計売上・店舗・領域）、ソウル開かれたデータ広場 OA-15572・OA-15577・OA-15560、2025年、利用許諾範囲の制限なし。店舗数・開業率・廃業率は2025年第4四半期基準。推計売上はカード決済額を補正した値のため現金・商圏外決済が抜け、決済単価はカード決済1件あたりです。参考資料であり売上・順位を保証しません。INSIGHT BRIEF · insightbriefnews.com',
 },
 'zh': {
  'mode': 'intl',
@@ -142,6 +145,7 @@ UI = {
  'ext_note': '首尔以外没有区级公开刷卡销售统计，因此以首尔实测为基准',
  'ext_banner': '首尔以外地区。以下数值以首尔整体实测为基准，仅加入所选商圈类型的修正。',
  'aq_t': '本地区实测', 'aq': '实测',
+ 'print_note': '来源 — 首尔特别市商圈分析服务（估算销售额·门店·区域）、首尔开放数据广场 OA-15572·OA-15577·OA-15560、2025年、无使用许可限制。门店数与开停业率为2025年第4季度基准。估算销售额由刷卡金额修正而来，不含现金与商圈外支付，单笔金额按刷卡交易计。仅供参照，不保证销售额与排名。INSIGHT BRIEF · insightbriefnews.com',
 },
 }
 
