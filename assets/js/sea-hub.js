@@ -48,6 +48,7 @@
      from the discography · mv: YouTube id · sh: Shorts id (if published)
      m: BGM moods · qm/qs/h: quiz tags and hook lyric (quiz songs only)  */
   var SONGS = [
+    { n: 30, ti: ['박스 테이프', 'Packing Tape', '段ボールテープ', '胶带'], g: 'soulrnb', gk: '소울 RnB', mv: 'kZExSbAVYIo', sh: 'crOlNcMf4JQ', m: ['move', 'commute', 'comfort'], qm: ['tired', 'lonely', 'miss'], qs: ['move', 'night'], h: ['이번엔 내가 먼저 돌아설게', 'This time I will turn away first', '今度は私から先に背を向けるね', '这次我先转身离开'] },
     { n: 29, ti: ['복도에서', 'In the Hallway', '廊下で', '走廊里'], g: 'soulrnb', gk: '소울 RnB', mv: 'AQfwHAQ_r8s', sh: 'hiuiaftObsk', m: ['commute', 'night', 'comfort'], qm: ['miss', 'blank', 'lonely'], qs: ['commute', 'night'], h: ['칠 년이 세 걸음이 돼', 'Seven years became three steps', '七年が三歩になる', '七年变成三步'] },
     { n: 28, ti: ['남의 노래', "Someone Else's Song", '他人の歌', '别人的歌'], g: 'dreampop', gk: '드림팝', mv: 'EiP4rBF3Zs8', sh: '6c55zLoqNNo', m: ['night', 'comfort'] },
     { n: 27, ti: ['사인', 'Sign', 'サイン', '签名'], g: 'ballad', gk: '피아노 발라드', mv: '55aVkz5hNyA', sh: 'wWhyHE7QNac', m: ['night', 'comfort'], qm: ['lonely', 'miss'], qs: ['night'], h: ['내가 제일 예쁘게 쓴 이름이었어', 'The prettiest name I ever wrote', '一番きれいに書いた私の名前', '是我写得最漂亮的名字'] },
@@ -108,7 +109,7 @@
       bgmMv: 'MV', bgmShorts: '쇼츠', bgmCopy: '출처 복사', bgmCopied: '복사됨',
       bgmEmpty: '이 분위기의 곡을 준비 중입니다.',
       bgmNoteTitle: '쇼츠·릴스 배경음악으로 쓰기',
-      bgmNoteBody: '세아의 29곡은 유튜브에 공개된 그대로 쇼츠·릴스 배경음악으로 쓸 수 있습니다. 아래 조건만 지켜 주세요.',
+      bgmNoteBody: '세아의 30곡은 유튜브에 공개된 그대로 쇼츠·릴스 배경음악으로 쓸 수 있습니다. 아래 조건만 지켜 주세요.',
       bgmRules: [
         '<b>유튜브 쇼츠</b> — 각 곡의 쇼츠에서 ‘리믹스(동영상·오디오)’로 바로 붙여 쓸 수 있습니다. 리믹스 버튼이 보이지 않으면 사연함으로 알려 주세요. 열어 드립니다.',
         '<b>수익화 채널</b> — 광고가 붙는 채널에서도 사용할 수 있습니다.',
