@@ -309,6 +309,11 @@ def llm(prompt: str, max_output_tokens: int = 12000, json_mode: bool = True,
     """auto_publish_webzine.call_gemini 자리에 꽂는 엔진 — Groq 무료 모델만 쓴다."""
     if _FAKE:
         return apw._fake_response(prompt), "fake"
+    # 분량 확장 요청은 직전 초안(수천 자)을 프롬프트에 다시 넣어 입력이 커진다. 무료 8,000 TPM
+    # 에서는 출력이 잘려 JSON 이 깨지고(HTTP 400), 세 모델을 모두 헛되이 부른다. 입력이 큰
+    # 확장 요청은 부르지 않고 넘긴다(호출부가 '확장 생략'으로 처리하고 초안 그대로 쓴다).
+    if ("[확장]" in prompt or "[직전 초안" in prompt) and est_tokens(prompt) > TPM - 2600:
+        raise apw.GeminiError("확장 요청이 무료 TPM에 비해 너무 크다 — 초안 그대로 쓴다")
     if sum(_SPENT.values()) > RUN_CAP:
         raise apw.QuotaExhausted(f"이번 회차 토큰 상한({RUN_CAP:,}) 도달 — 다음 회차로 넘깁니다")
     pref = getattr(_TLS, "model", None)
@@ -354,6 +359,22 @@ def attach_variants(article: dict, cat_id: str, pool: list[dict], langs: list[st
 
 
 # ---------------------------------------------------------------- 게이트·검증
+def trim_pool(pool: list[dict], excerpt_chars: int = 700, keep: int = 6) -> list[dict]:
+    """근거 자료 발췌를 줄여 프롬프트를 가볍게 한다 — 무료 8,000 TPM 에서 출력 여유를 만든다.
+
+    발췌 1,200자 × 7건이면 입력만 3,600토큰이라 원고 쓸 출력 한도가 3,000토큰 밑으로 줄고,
+    초안이 2,000자에 못 미치거나 확장 요청이 잘린다(HTTP 400). 700자 × 6건이면 입력이
+    절반쯤으로 줄어 2,000~2,600자 원고가 한 번에 나온다.
+    """
+    out: list[dict] = []
+    for s in pool[:keep]:
+        s = dict(s)
+        if s.get("excerpt"):
+            s["excerpt"] = s["excerpt"][:excerpt_chars]
+        out.append(s)
+    return out
+
+
 def denylist_hits(obj) -> list[str]:
     text = json.dumps(obj, ensure_ascii=False) if not isinstance(obj, str) else obj
     return [w for w in apw.DENYLIST if w in text]
@@ -523,6 +544,7 @@ def publish_one(section: str, state: dict, langs: list[str], dry: bool,
         log(f"! {section}: 근거 자료가 2건 미만 — 발행하지 않습니다(자료 없는 기사는 쓰지 않는다)")
         return 3
     log(f"  자료 {len(pool)}건 — {pool[0]['title'][:70]}")
+    pool = trim_pool(pool)
     articles = apw.load_json(ARTICLES, [])
     try:
         article = apw.make_article(cat, pool, articles)
