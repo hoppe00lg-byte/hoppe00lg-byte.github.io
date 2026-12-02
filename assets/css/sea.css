@@ -650,3 +650,56 @@
   .sticker-chip{font-size:12px;gap:8px;padding:4px 14px 4px 4px;margin-top:16px}
   .sticker-chip img{width:52px;height:52px}
 }
+
+/* ---------------- GREETING (members-only voice intro) ---------------- */
+.greet__fig{
+  margin:0;display:grid;grid-template-columns:minmax(0,1.62fr) minmax(0,.78fr);
+  gap:clamp(18px,3vw,40px);align-items:center;
+}
+.greet__media{
+  position:relative;border-radius:16px;overflow:hidden;background:var(--paper-2);
+  box-shadow:0 18px 44px rgba(12,14,18,.14);
+}
+.greet__video{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;background:#0b0d11}
+.greet__live{
+  position:absolute;left:14px;top:14px;display:inline-flex;align-items:center;gap:7px;
+  padding:6px 11px;border-radius:999px;background:rgba(8,10,14,.62);
+  color:#fff;font-size:11px;letter-spacing:.06em;opacity:0;transition:opacity .25s;
+}
+.greet__live i{width:7px;height:7px;border-radius:50%;background:var(--teal-soft);
+  box-shadow:0 0 0 0 rgba(77,227,201,.7);animation:greetPulse 1.6s infinite}
+@keyframes greetPulse{0%{box-shadow:0 0 0 0 rgba(77,227,201,.6)}70%{box-shadow:0 0 0 9px rgba(77,227,201,0)}100%{box-shadow:0 0 0 0 rgba(77,227,201,0)}}
+.greet.is-live .greet__live{opacity:1}
+.greet__cap{min-width:0}
+.greet__quote{
+  font-family:"Noto Serif KR",Georgia,serif;font-size:clamp(16px,1.55vw,20px);
+  line-height:1.75;color:var(--ink-2);margin:0 0 18px;
+  padding-left:16px;border-left:2px solid var(--teal);
+  text-wrap:pretty;
+}
+.greet__btn{
+  display:inline-flex;align-items:center;gap:9px;
+  appearance:none;border:1px solid var(--teal);background:var(--teal);color:#fff;
+  font:inherit;font-size:14px;font-weight:600;letter-spacing:.01em;
+  padding:12px 20px;border-radius:999px;cursor:pointer;
+  transition:transform .15s,background .2s,box-shadow .2s;
+  box-shadow:0 10px 24px rgba(14,143,124,.24);
+}
+.greet__btn:hover{transform:translateY(-1px);background:#0c7c6c;border-color:#0c7c6c}
+.greet__btn:active{transform:translateY(0)}
+.greet__btn:focus-visible{outline:2px solid var(--night);outline-offset:3px}
+.greet.is-live .greet__btn{background:#111318;border-color:#111318;box-shadow:none}
+.greet__btn::before{content:"▶";font-size:10px;line-height:1}
+.greet.is-live .greet__btn::before{content:"❙❙"}
+.greet__note{margin:12px 0 0;font-size:12px;color:var(--muted);line-height:1.6}
+.greet__langs{margin:16px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+.greet__langs a,.greet__langs span{
+  font-family:var(--mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;
+  padding:5px 10px;border:1px solid var(--rule);border-radius:999px;color:var(--muted);
+}
+.greet__langs a[aria-current="true"]{border-color:var(--teal);color:var(--teal)}
+@media(max-width:820px){
+  .greet__fig{grid-template-columns:minmax(0,1fr);gap:18px}
+  .greet__media{border-radius:12px}
+  .greet__quote{font-size:15px;line-height:1.7}
+}
