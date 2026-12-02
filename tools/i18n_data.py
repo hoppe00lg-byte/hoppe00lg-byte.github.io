@@ -326,6 +326,9 @@ def apply_native(b: dict, block: dict, lang: str) -> None:
         b["tags"] = [t for t in block["tags"] if isinstance(t, str)][:10]
     if isinstance(block.get("cover"), dict) and block["cover"].get("label"):
         b["cover"] = block["cover"]
+    # 직접 쓴 원고가 자기 언어 표지 이미지를 지정할 수 있습니다(카드뉴스처럼 그림이 언어별로 다른 경우).
+    if isinstance(block.get("coverImage"), str) and block["coverImage"].strip():
+        b["coverImage"] = block["coverImage"].strip()
     if block.get("author"):
         b["author"] = block["author"].strip()
     if block.get("authorRole"):
@@ -351,11 +354,14 @@ def apply_native(b: dict, block: dict, lang: str) -> None:
         b["summary"] = [apply_fixes(s, lang) for s in b["summary"]]
     if isinstance(b.get("tags"), list):
         b["tags"] = [apply_fixes(t, lang) for t in b["tags"]]
-    # 자료 이름("연합뉴스 산업" 등)은 화면 '팩트체크 & 출처' 표에 그대로 보이므로 그 언어로 옮긴다.
-    # 주소(url)·날짜는 사실 정보라 그대로 둔다.
-    if isinstance(b.get("sources"), list) and b["sources"]:
-        names = [s.get("name") or "" if isinstance(s, dict) else "" for s in b["sources"]]
-        if any(names):
+    # 직접 쓴 원고가 자기 언어의 출처 목록을 주면 그대로 씁니다(한국어 출처를 남기지 않음).
+    if isinstance(block.get("sources"), list) and block["sources"]:
+        b["sources"] = [x for x in block["sources"] if isinstance(x, dict)]
+    else:
+        # 자료 이름("연합뉴스 산업" 등)은 화면 '팩트체크 & 출처' 표에 그대로 보이므로 그 언어로 옮긴다.
+        # 주소(url)·날짜는 사실 정보라 그대로 둔다.
+        if isinstance(b.get("sources"), list) and b["sources"]:
+            names = [s.get("name") or "" if isinstance(s, dict) else "" for s in b["sources"]]
             tr = tr_units(names, lang)
             for s, n in zip(b["sources"], tr):
                 if isinstance(s, dict) and n:

@@ -85,6 +85,10 @@ window.__SITE__ = {
  ],
  "ticker": [
   {
+   "text": "산업 데일리 12선 — 오늘의 수출·증시·정책·무역",
+   "articleId": "industry-daily-12-20261202"
+  },
+  {
    "text": "계절의 독점 — Billboard 차트 10위권 내 8개 자리의 수익 구조",
    "articleId": "billboard-holiday-chart-structure-2026-20261201"
   },
@@ -95,10 +99,6 @@ window.__SITE__ = {
   {
    "text": "빈자리 — CogACT2가 드러낸 로봇 VLA의 세 가지 변수",
    "articleId": "cogact2-vla-pretraining-cost-2026-20261130"
-  },
-  {
-   "text": "청구서 — 바이오 나일론 원사, 에어백 시장 50조 원의 문턱",
-   "articleId": "taekwang-bio-nylon-airbag-cost-20261130"
   }
  ],
  "editorNote": {

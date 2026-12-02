@@ -2121,10 +2121,26 @@
       '<tbody>' + tbody + '</tbody></table></div>';
   }
 
+  /* 데일리 카드뉴스 블록 — 본문 한 줄에 `:::cardnews 2026-12-02` 라고 적으면
+     그 자리에 카드뉴스 판(지표 띠 + 12장 + 오늘의 흐름)이 들어갑니다.
+     내용은 /data/cardnews/{날짜}.json 에서 그 언어판을 읽어 assets/js/cardnews.js 가 그립니다. */
+  var CARDNEWS_LINE_RE = /^:::\s*cardnews\s+(\d{4}-\d{2}-\d{2})\s*$/;
+  var cardnewsWanted = false;
+
+  function ensureCardnewsScript() {
+    if (window.IB_CARDNEWS) return;
+    if (document.querySelector('script[data-ib-cardnews]')) return;
+    var s = document.createElement('script');
+    s.src = '/assets/js/cardnews.js?v=20261202a';   /* /en/a/ 처럼 한 단계 안쪽 페이지에서도 루트 기준 */
+    s.defer = true;
+    s.setAttribute('data-ib-cardnews', '1');
+    document.body.appendChild(s);
+  }
+
   function renderBody(md) {
     var lines = String(md || '').replace(/\r/g, '').split('\n');
     var out = [], i = 0, h2n = 0;
-    var blockRe = /^(##\s|###\s|>\s?|[-*]\s+|\d+\.\s+|\|)/;
+    var blockRe = /^(##\s|###\s|>\s?|[-*]\s+|\d+\.\s+|\||:::)/;
     while (i < lines.length) {
       var line = lines[i];
       if (!line.trim()) { i++; continue; }
@@ -2152,6 +2168,14 @@
         var oitems = [];
         while (i < lines.length && /^\d+\.\s+/.test(lines[i])) { oitems.push(lines[i].replace(/^\d+\.\s+/, '')); i++; }
         out.push('<ol>' + oitems.map(function (t) { return '<li>' + inline(t) + '</li>'; }).join('') + '</ol>');
+        continue;
+      }
+      if (CARDNEWS_LINE_RE.test(line)) {
+        var cnDate = line.match(CARDNEWS_LINE_RE)[1];
+        cardnewsWanted = true;
+        out.push('<div class="cn-mount" data-cn-date="' + attr(cnDate) + '"><div class="cn-loading">' +
+          esc('카드뉴스를 불러오는 중입니다…') + '</div></div>');
+        i++;
         continue;
       }
       if (isTableStart(lines, i)) {
@@ -3013,6 +3037,8 @@
         '<div class="article-main">' +
           '<div class="summary"><h2>핵심 요약</h2><ol>' + (a.summary || []).map(function (s) { return '<li>' + esc(s) + '</li>'; }).join('') + '</ol></div>' +
           '<div class="article-body" id="article-body">' + renderBody(a.body) + '</div>' +
+          /* 본문에 카드뉴스 블록이 있었으면 렌더러 스크립트를 이어서 붙입니다. */
+          (cardnewsWanted ? (ensureCardnewsScript(), '') : '') +
           (a.factCheck ? '' +
             '<section class="factcheck"><div class="fc-head"><span class="badge">FACT</span><h2>' + esc(a.factCheck.title || '팩트체크 & 출처') + '</h2></div>' +
               (a.factCheck.note ? '<p class="fc-note">' + esc(a.factCheck.note) + '</p>' : '') +
