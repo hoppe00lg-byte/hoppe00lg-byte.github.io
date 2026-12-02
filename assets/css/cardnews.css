@@ -165,6 +165,7 @@
   .cn-strip{grid-template-columns:repeat(3,minmax(0,1fr))}
   .cn-strip .cn-ind:nth-child(3){border-right:0}
   .cn-strip .cn-ind:nth-child(n+4){border-top:1px solid var(--cn-rule)}
+  .cn-strip .cn-ind:last-child{grid-column:1 / -1;border-right:0}
   .cn-foot{grid-template-columns:1fr}
   .cn-side{border-left:0;border-top:1px solid var(--cn-rule)}
 }
@@ -193,6 +194,38 @@
   .cn-ind .v b{font-size:13.5px}
   .cn-flow,.cn-side{padding:13px 15px}
 }
+/* 컨테이너 규칙은 화면 폭 규칙보다 뒤에 두어, 좁은 본문 칸에서 우선 적용되게 합니다. */
+/* 기사 본문 칸은 화면 폭보다 좁습니다(약 740px). 컨테이너 폭 기준으로 열 수를 줄입니다. */
+.cn-mount{container-type:inline-size}
+@container (max-width:1000px){
+  .cn-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .cn-strip{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .cn-strip .cn-ind:nth-child(3){border-right:0}
+  .cn-strip .cn-ind:nth-child(n+4){border-top:1px solid var(--cn-rule)}
+  .cn-strip .cn-ind:last-child{grid-column:1 / -1;border-right:0}
+  .cn-foot{grid-template-columns:1fr}
+  .cn-side{border-left:0;border-top:1px solid var(--cn-rule)}
+}
+@container (max-width:679px){
+  .cn-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cn-strip .cn-ind:last-child{grid-column:1 / -1}
+  .cn-card h3{font-size:14px}
+  .cn-card p{font-size:11.5px}
+  .cn-strip{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cn-strip .cn-ind:nth-child(2n){border-right:0}
+  .cn-strip .cn-ind:nth-child(n+3){border-top:1px solid var(--cn-rule)}
+}
+@container (max-width:479px){
+  .cn-grid{grid-template-columns:1fr}
+  .cn-card{padding:12px 15px;gap:6px}
+  .cn-card h3{font-size:15px}
+  .cn-card p{font-size:12.5px;line-height:1.58}
+  .cn-card .cn-figure{height:34px}
+  .cn-card .cn-figure svg{width:42px;height:34px}
+  .cn-head{flex-direction:column;align-items:flex-start;gap:10px}
+  .cn-headright{justify-content:flex-start}
+}
+
 @media print{
   .cn-wrap{box-shadow:none;border-color:#bbb;break-inside:avoid}
   .cn-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
