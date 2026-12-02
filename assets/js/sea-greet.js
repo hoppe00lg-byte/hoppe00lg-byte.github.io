@@ -7,6 +7,7 @@
   var btn = box.querySelector('[data-greet-btn]');
   if (!video || !btn) return;
 
+  var sec = box.closest('.greet') || box;
   var labelPlay = btn.getAttribute('data-label-play') || btn.textContent;
   var labelStop = btn.getAttribute('data-label-stop') || btn.textContent;
   var live = false;
@@ -17,7 +18,7 @@
     video.muted = true;
     btn.textContent = labelPlay;
     btn.setAttribute('aria-pressed', 'false');
-    box.classList.remove('is-live');
+    sec.classList.remove('is-live');
     try { video.currentTime = 0; } catch (e) {}
     var p = video.play();
     if (p && p.catch) p.catch(function () {});
@@ -30,7 +31,7 @@
     try { video.currentTime = 0; } catch (e) {}
     btn.textContent = labelStop;
     btn.setAttribute('aria-pressed', 'true');
-    box.classList.add('is-live');
+    sec.classList.add('is-live');
     var p = video.play();
     if (p && p.catch) {
       p.catch(function () { ambient(); });
