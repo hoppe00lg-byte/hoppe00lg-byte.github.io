@@ -8,6 +8,9 @@
      · 기사 id 오타·구주소      /a/{id-typo}.html      → 가장 비슷한 기사
      · 언어 표기 주소         /jp/… · /cn/…         → /ja/… · /zh/…
    정말 없는 주소는 그대로 404 안내 화면을 보여 줍니다(리다이렉트하지 않음).
+
+   2026-12-02 GA4 유입 404 정리 — 삭제된 기사 6편(4개국어)·오탈자 주소는
+   아래 REDIRECTS 표에서 실제 정상 페이지로 바로 보냅니다(표에 있으면 즉시 이동).
    ========================================================= */
 (function () {
   'use strict';
@@ -17,6 +20,75 @@
 
   function go(url) {
     location.replace(url + search + hash);
+  }
+
+  /* 정확히 일치하는 404 주소 → 정상 페이지 (2026-12-02)
+     · 11-30 삭제한 오류 기사 6편: 같은 주제의 정상 기사나 해당 카테고리로
+     · 경로가 바뀐 페이지(주간 리셀 리포트 → resell.html PDF 전용)
+     · 오탈자 주소(.htm · 주소 뒤에 붙은 한글)
+     주소에 붙은 ?쿼리·#해시는 옮기지 않습니다(대상 주소의 쿼리를 그대로 씁니다). */
+  var REDIRECTS = {
+    /* 삭제된 기사 — 스위스 무기 수출 (2026-11-30) */
+    '/a/switzerland-army-export-reform-2026-20261130.html': '/index.html?cat=world',
+    '/en/a/switzerland-army-export-reform-2026-20261130.html': '/en/index.html?cat=world',
+    '/zh/a/switzerland-army-export-reform-2026-20261130.html': '/zh/index.html?cat=world',
+    '/ja/a/switzerland-army-export-reform-2026-20261130.html': '/ja/index.html?cat=world',
+    /* 삭제된 기사 — 연준 준비금 설문 (2026-11-30) → 같은 주제 정상 기사 */
+    '/a/reserve-balance-survey-2026-nov-30-20261130.html': '/a/fed-reserve-officer-survey-analysis-2026-20261129.html',
+    '/en/a/reserve-balance-survey-2026-nov-30-20261130.html': '/en/a/fed-reserve-officer-survey-analysis-2026-20261129.html',
+    '/zh/a/reserve-balance-survey-2026-nov-30-20261130.html': '/zh/a/fed-reserve-officer-survey-analysis-2026-20261129.html',
+    '/ja/a/reserve-balance-survey-2026-nov-30-20261130.html': '/ja/a/fed-reserve-officer-survey-analysis-2026-20261129.html',
+    /* 삭제된 기사 — 중국 관세·수입 원가 (2026-11-30) → 같은 주제 정상 기사 */
+    '/a/tariff-cost-calculation-nov-2026-20261130.html': '/a/trump-tariff-overcapacity-analysis-20261128.html',
+    '/en/a/tariff-cost-calculation-nov-2026-20261130.html': '/en/a/trump-tariff-overcapacity-analysis-20261128.html',
+    '/zh/a/tariff-cost-calculation-nov-2026-20261130.html': '/zh/a/trump-tariff-overcapacity-analysis-20261128.html',
+    '/ja/a/tariff-cost-calculation-nov-2026-20261130.html': '/ja/a/trump-tariff-overcapacity-analysis-20261128.html',
+    /* 삭제된 기사 — AI 암호 해독 (2026-11-30) */
+    '/a/ai-bombshell-revelations-2026-11-30-20261130.html': '/index.html?cat=ai',
+    '/en/a/ai-bombshell-revelations-2026-11-30-20261130.html': '/en/index.html?cat=ai',
+    '/zh/a/ai-bombshell-revelations-2026-11-30-20261130.html': '/zh/index.html?cat=ai',
+    '/ja/a/ai-bombshell-revelations-2026-11-30-20261130.html': '/ja/index.html?cat=ai',
+    /* 삭제된 기사 — NHS 기록 공유 (2026-11-30) */
+    '/a/nhs-record-share-patient-cost-nov-2026-20261130.html': '/index.html?cat=health',
+    '/en/a/nhs-record-share-patient-cost-nov-2026-20261130.html': '/en/index.html?cat=health',
+    '/zh/a/nhs-record-share-patient-cost-nov-2026-20261130.html': '/zh/index.html?cat=health',
+    '/ja/a/nhs-record-share-patient-cost-nov-2026-20261130.html': '/ja/index.html?cat=health',
+    /* 삭제된 기사 — 미국 전력 손실 (2026-11-30) */
+    '/a/energy-loss-60pct-us-2025-analysis-20261130.html': '/index.html?cat=energy',
+    '/en/a/energy-loss-60pct-us-2025-analysis-20261130.html': '/en/index.html?cat=energy',
+    '/zh/a/energy-loss-60pct-us-2025-analysis-20261130.html': '/zh/index.html?cat=energy',
+    '/ja/a/energy-loss-60pct-us-2025-analysis-20261130.html': '/ja/index.html?cat=energy',
+    /* 주간 리셀 리포트 → 지금은 resell.html PDF 전용 페이지 */
+    '/a/weekly-resell-report-2026-11-30.html': '/resell.html',
+    '/a/weekly-resell-report-2026-11-30': '/resell.html',
+    '/en/a/weekly-resell-report-2026-11-30.html': '/en/resell.html',
+    '/zh/a/weekly-resell-report-2026-11-30.html': '/zh/resell.html',
+    '/ja/a/weekly-resell-report-2026-11-30.html': '/ja/resell.html',
+    /* 확장자 오탈자 */
+    '/resell.htm': '/resell.html',
+    '/en/resell.htm': '/en/resell.html',
+    '/zh/resell.htm': '/zh/resell.html',
+    '/ja/resell.htm': '/ja/resell.html',
+    /* 주소 뒤에 한글이 붙은 경우(메일·메신저 자동 링크) */
+    '/market.html시장': '/market.html',
+    '/style.html시장': '/style.html',
+    /* 중국어판에 없는 금 시세 주소 → 원자재 시황판 */
+    '/zh/gold.html': '/zh/market.html'
+  };
+
+  function goExact(url) {
+    try {
+      if (window.gtag) gtag('event', '404_recover', { from_path: path, to_path: url, mode: 'map' });
+    } catch (e) { /* 측정 실패는 무시 */ }
+    location.replace(url);
+  }
+
+  var decodedPath = path;
+  try { decodedPath = decodeURIComponent(path); } catch (e) { decodedPath = path; }
+  var mapped = REDIRECTS[decodedPath] || REDIRECTS[path];
+  if (mapped) {
+    goExact(mapped);
+    return;
   }
 
   /* 2026-11-29 언어 전환기 표기를 JA→JP, ZH→CN 으로 바꿨습니다.
