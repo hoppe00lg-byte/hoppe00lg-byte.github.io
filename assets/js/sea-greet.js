@@ -46,6 +46,9 @@
     if (live) { ambient(); }
   });
 
+  // start the silent loop right away, even when the browser ignores the autoplay attribute
+  if (!live && video.paused) ambient();
+
   // some browsers pause a muted autoplay when the tab is hidden; resume quietly
   document.addEventListener('visibilitychange', function () {
     if (!document.hidden && !live && video.paused) {
