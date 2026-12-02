@@ -393,48 +393,52 @@
         }
       ],
       "chips": {
-        "label": "석유화학 일간 (SunSirs 중국 현물 · 11/30)",
-        "note": "SunSirs 11/30 현물 가격 등락률입니다(12/1 조회). 벤젠·PC·PMMA·HDPE·PVC는 보합입니다.",
+        "label": "석유화학 일간 (SunSirs 중국 현물 · 12/1)",
+        "note": "SunSirs 12/1 현물 가격 등락률입니다. PP·LDPE·PVC·ABS가 반등했고 PMMA는 보합, PC·톨루엔·스티렌은 내렸습니다.",
         "items": [
           {
+            "name": "PP",
+            "changePct": 3.16
+          },
+          {
             "name": "LDPE",
-            "changePct": 2.52
+            "changePct": 2.15
+          },
+          {
+            "name": "PVC",
+            "changePct": 1.38
           },
           {
             "name": "ABS",
-            "changePct": 1.02
+            "changePct": 0.58
+          },
+          {
+            "name": "프로필렌",
+            "changePct": 0.83
           },
           {
             "name": "벤젠",
-            "changePct": 0.0
+            "changePct": 0.45
           },
           {
-            "name": "PC",
-            "changePct": 0.0
+            "name": "HDPE",
+            "changePct": 0.75
           },
           {
             "name": "PMMA",
             "changePct": 0.0
           },
           {
-            "name": "HDPE",
-            "changePct": 0.0
+            "name": "PC",
+            "changePct": -0.48
           },
           {
-            "name": "PVC",
-            "changePct": 0.0
-          },
-          {
-            "name": "PP",
-            "changePct": -0.87
+            "name": "스티렌",
+            "changePct": -0.51
           },
           {
             "name": "톨루엔",
-            "changePct": -2.51
-          },
-          {
-            "name": "프로필렌",
-            "changePct": -4.11
+            "changePct": -2.0
           }
         ],
         "sourceName": "SunSirs 중국 현물가",
