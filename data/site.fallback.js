@@ -85,6 +85,10 @@ window.__SITE__ = {
  ],
  "ticker": [
   {
+   "text": "산업 데일리 12선 — 오늘의 반도체·예산·물가·유가",
+   "articleId": "industry-daily-12-20261203"
+  },
+  {
    "text": "산업 데일리 12선 — 오늘의 수출·증시·정책·무역",
    "articleId": "industry-daily-12-20261202"
   },
@@ -95,10 +99,6 @@ window.__SITE__ = {
   {
    "text": "청구서 — 아이오와 4535kg 납 폭발이 드러낸 의료 공백",
    "articleId": "iowa-lead-detonation-health-cost-20261201"
-  },
-  {
-   "text": "빈자리 — CogACT2가 드러낸 로봇 VLA의 세 가지 변수",
-   "articleId": "cogact2-vla-pretraining-cost-2026-20261130"
   }
  ],
  "editorNote": {

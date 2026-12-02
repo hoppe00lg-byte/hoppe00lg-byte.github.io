@@ -136,27 +136,27 @@
     <div class="sec__in">
       <div class="sec__head">
         <h2 id="sea-greet-title">Greeting <i>Hello</i></h2>
-        <p>A short hello from Sea. The video loops silently; press the button and her voice plays from the start.</p>
+        <p>세아가 문 앞에서 인사드립니다. 영상 속 인사는 영어이고, 소리 없이 자동 재생되다가 버튼을 누르면 목소리가 처음부터 함께 흐릅니다.</p>
       </div>
       <figure class="greet__fig" data-sea-greet>
         <div class="greet__media">
           <video class="greet__video" muted autoplay loop playsinline preload="metadata"
-                 poster="../assets/img/sea/greet/sea-greeting-poster.jpg"
-                 aria-label="Sea greeting video" disablepictureinpicture>
+                 poster="assets/img/sea/greet/sea-greeting-poster.jpg"
+                 aria-label="세아 인사 영상" disablepictureinpicture>
             <source src="../assets/img/sea/greet/sea-greeting-main.mp4" type="video/mp4">
           </video>
-          <span class="greet__live"><i></i>Voice playing</span>
+          <span class="greet__live"><i></i>목소리 재생 중</span>
         </div>
         <figcaption class="greet__cap">
-          <p class="greet__quote">“Hi, everyone! Thank you so much for being here. I'm so happy to greet you all.”</p>
+          <p class="greet__quote">“Hi, everyone! Thank you so much for being here. I'm so happy to greet you all.”<span class="greet__trans">안녕하세요 여러분! 와 주셔서 정말 고마워요. 이렇게 인사드릴 수 있어서 너무 기뻐요.</span></p>
           <button class="greet__btn" type="button" data-greet-btn
-                  data-label-play="Hear Sea's voice" data-label-stop="Stop" aria-pressed="false">Hear Sea's voice</button>
-          <p class="greet__note">Sound stays off until you press the button — browsers block autoplay with audio.</p>
+                  data-label-play="세아 목소리 듣기" data-label-stop="인사 멈추기" aria-pressed="false">세아 목소리 듣기</button>
+          <p class="greet__note">버튼을 눌러야 목소리가 재생됩니다. 브라우저 정책상 소리는 자동으로 켜지지 않습니다.</p>
           <p class="greet__langs" aria-label="Language">
-            <a href="../sea.html" aria-current="false">KO</a>
-            <a href="sea.html" aria-current="true">EN</a>
-            <a href="../ja/sea.html" aria-current="false">JP</a>
-            <a href="../zh/sea.html" aria-current="false">CN</a>
+            <a href="sea.html" aria-current="true">KO</a>
+            <a href="en/sea.html" aria-current="false">EN</a>
+            <a href="ja/sea.html" aria-current="false">JP</a>
+            <a href="zh/sea.html" aria-current="false">CN</a>
           </p>
         </figcaption>
       </figure>
@@ -717,8 +717,8 @@
 <div class="toast" data-sea-toast role="status" aria-live="polite"><img src="../assets/sea-cards/01-sunset.jpg" alt=""><div><b>New photo card</b><span></span></div></div>
 <script src="../assets/js/sea-talk.js?v=20261130i" defer></script>
 <script src="../assets/js/sea-hub.js?v=20261202a" defer></script>
+<script src="../assets/js/sea-greet.js?v=20261203c" defer></script>
 <script src="data/i18n.fallback.js?v=20261124a"></script>
 <script src="../assets/js/i18n.js?v=20261124a"></script>
-<script src="../assets/js/sea-greet.js?v=20261203c" defer></script>
 </body>
 </html>
