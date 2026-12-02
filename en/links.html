@@ -147,6 +147,36 @@ section{margin-bottom:30px}
 .card.cta:hover .arrow{color:#fff}
 .card.cta:hover{box-shadow:0 14px 28px -18px rgba(22,32,47,.8)}
 
+/* ── featured amazon picks ─────────────── */
+.sec-lead{margin:-2px 2px 12px;font-size:13px;line-height:1.6;color:var(--ink-3)}
+.sec-lead b{color:var(--ink-2);font-weight:700}
+.amz-disc{
+  display:flex;gap:9px;align-items:flex-start;margin:0 0 12px;padding:11px 13px;
+  background:#fbf7f0;border:1px solid #eee3d2;border-radius:12px;
+  font-size:11.5px;line-height:1.55;color:#5d5347;
+}
+.amz-disc-mark{
+  flex:none;width:17px;height:17px;border-radius:50%;background:#b8802a;color:#fff;
+  font-size:10.5px;font-weight:700;line-height:17px;text-align:center;margin-top:1px;
+}
+.amz-disc b{color:#3f382f;font-weight:700}
+.amz-disc code{font-size:11px;background:#fff;border:1px solid #eee3d2;border-radius:4px;padding:0 4px}
+.card.pick{align-items:flex-start}
+.pick-num{
+  flex:none;width:36px;height:36px;border-radius:11px;margin-top:1px;
+  background:var(--navy);color:#fff;font-size:12.5px;font-weight:800;letter-spacing:-.02em;
+  display:flex;align-items:center;justify-content:center;
+}
+.pick-chips{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin-bottom:4px}
+.pick-cat{
+  font-size:9.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;
+  color:var(--accent);background:var(--accent-soft);border-radius:5px;padding:2px 6px;
+}
+.pick-item{font-size:10.5px;font-weight:700;letter-spacing:.03em;color:var(--muted)}
+.pick-cta{display:inline-block;margin-top:7px;font-size:12px;font-weight:800;color:var(--accent);letter-spacing:-.01em}
+.card.pick:hover .pick-cta{text-decoration:underline;text-underline-offset:2px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
 /* ── footer ────────────────────────────── */
 .foot{
   margin-top:34px;padding-top:18px;border-top:1px solid var(--rule);
@@ -205,6 +235,90 @@ As part of<br>Collect useful items and useful tools for your dog.</p>
   </p>
 
   <main id="main">
+    <!-- AMZ:PICKS:START — Amazon Associates picks (tag insightbrief2-20).
+         The "Item #N" caption on the @us.smartpicks Shorts points to card #N here.
+         To add an item, copy a card, continue the numbering, and keep the date-code free of
+         dollar prices and Korean text. Chips must stay one of Kitchen / Desk & charging / Travel. -->
+    <section id="amazon-picks" aria-labelledby="s-amazon">
+      <div class="sec-head">
+        <h2 class="sec-title" id="s-amazon">Featured Amazon Picks</h2>
+        <span class="sec-note">Daily Smart Picks · Item #1–#6</span>
+      </div>
+      <p class="sec-lead">Our YouTube channel <b>Daily Smart Picks (@us.smartpicks)</b> points here. When a Short says <b>“Item #3”</b>, open card <b>#3</b> on this page: every card opens the exact Amazon listing, where the current price, coupon and stock are shown.</p>
+      <div class="amz-disc" role="note">
+        <span class="amz-disc-mark" aria-hidden="true">i</span>
+        <p><b>As an Amazon Associate I earn from qualifying purchases.</b> The links below carry our Amazon Associates tag (<code>insightbrief2-20</code>) and cost you nothing extra. Prices and availability change on Amazon and are only accurate on the product page.</p>
+      </div>
+      <ul class="stack" id="amz-list">
+        <li>
+          <a class="card product pick" href="https://www.amazon.com/dp/B00S93EQUK?tag=insightbrief2-20" target="_blank" rel="sponsored noopener noreferrer">
+            <span class="pick-num" aria-hidden="true">#1</span>
+            <span class="body">
+              <span class="pick-chips"><span class="pick-cat">Kitchen</span><span class="pick-item">Item #1</span></span>
+              <span class="t">Alpha Grillers digital meat thermometer</span>
+              <span class="d">A folding instant-read probe for roasts, chicken and burgers: the maker lists a one-to-two-second reading, a backlit display and an IP67 body you can rinse under the tap. It is pre-calibrated out of the pack, so it goes straight into the drawer.</span>
+              <span class="pick-cta">View on Amazon <span aria-hidden="true">→</span></span>
+            </span>
+          </a>
+        </li>
+        <li>
+          <a class="card product pick" href="https://www.amazon.com/dp/B0764HS4SL?tag=insightbrief2-20" target="_blank" rel="sponsored noopener noreferrer">
+            <span class="pick-num" aria-hidden="true">#2</span>
+            <span class="body">
+              <span class="pick-chips"><span class="pick-cat">Kitchen</span><span class="pick-item">Item #2</span></span>
+              <span class="t">Fullstar Pro vegetable chopper &amp; spiralizer</span>
+              <span class="d">One tool for onions, cucumbers and potatoes: a multi-blade dicer and slicer with a spiralizer plate, catching everything in a 5-cup container that doubles as the storage box. The brand lists the parts as dishwasher safe.</span>
+              <span class="pick-cta">View on Amazon <span aria-hidden="true">→</span></span>
+            </span>
+          </a>
+        </li>
+        <li>
+          <a class="card product pick" href="https://www.amazon.com/dp/B0H7BYWCNG?tag=insightbrief2-20" target="_blank" rel="sponsored noopener noreferrer">
+            <span class="pick-num" aria-hidden="true">#3</span>
+            <span class="body">
+              <span class="pick-chips"><span class="pick-cat">Desk &amp; charging</span><span class="pick-item">Item #3</span></span>
+              <span class="t">Anker Nano Charger Neo, 45W–65W USB-C block</span>
+              <span class="d">A small USB-C wall charger with a 180° folding plug that sits flat in a bag, up to 65W for a laptop or fast charging for a phone. Anker pairs it with ActiveShield 4.0 temperature monitoring and a cooler-running design.</span>
+              <span class="pick-cta">View on Amazon <span aria-hidden="true">→</span></span>
+            </span>
+          </a>
+        </li>
+        <li>
+          <a class="card product pick" href="https://www.amazon.com/dp/B07ZVKTP53?tag=insightbrief2-20" target="_blank" rel="sponsored noopener noreferrer">
+            <span class="pick-num" aria-hidden="true">#4</span>
+            <span class="body">
+              <span class="pick-chips"><span class="pick-cat">Desk &amp; charging</span><span class="pick-item">Item #4</span></span>
+              <span class="t">Anker 7-in-1 USB-C hub</span>
+              <span class="d">One cable from a laptop gives you HDMI at 4K/60Hz, two USB-A 3.0 ports, a USB-C data port, SD and microSD readers, and up to 85W pass-through charging. Two limits Anker spells out: video works only through the HDMI port, and a 100W charger is needed to reach the full 85W.</span>
+              <span class="pick-cta">View on Amazon <span aria-hidden="true">→</span></span>
+            </span>
+          </a>
+        </li>
+        <li>
+          <a class="card product pick" href="https://www.amazon.com/dp/B0B2PD7VW4?tag=insightbrief2-20" target="_blank" rel="sponsored noopener noreferrer">
+            <span class="pick-num" aria-hidden="true">#5</span>
+            <span class="body">
+              <span class="pick-chips"><span class="pick-cat">Travel</span><span class="pick-item">Item #5</span></span>
+              <span class="t">TESSAN universal travel adapter, 28W</span>
+              <span class="d">One body covers the Type C, G, A and I sockets used across Europe, the UK, the US, Italy, Ireland and New Zealand, with three USB-C and two USB-A ports sharing 28W. Check the input voltage printed on every charger you plan to bring.</span>
+              <span class="pick-cta">View on Amazon <span aria-hidden="true">→</span></span>
+            </span>
+          </a>
+        </li>
+        <li>
+          <a class="card product pick" href="https://www.amazon.com/dp/B08S35399Y?tag=insightbrief2-20" target="_blank" rel="sponsored noopener noreferrer">
+            <span class="pick-num" aria-hidden="true">#6</span>
+            <span class="body">
+              <span class="pick-chips"><span class="pick-cat">Travel</span><span class="pick-item">Item #6</span></span>
+              <span class="t">BAGAIL 8-set packing cubes</span>
+              <span class="d">Eight pieces in mixed sizes, with mesh tops so you can see what is in each one: clothes stay sorted by day or by person instead of being repacked at every stop. The set folds flat when the trip is over.</span>
+              <span class="pick-cta">View on Amazon <span aria-hidden="true">→</span></span>
+            </span>
+          </a>
+        </li>
+      </ul>
+    </section>
+    <!-- AMZ:PICKS:END -->
     <section class="sec-channels" aria-labelledby="s-channels">
       <div class="sec-head">
         <h2 class="sec-title" id="s-channels">Live briefing channels</h2>
@@ -398,6 +512,7 @@ As part of<br>Collect useful items and useful tools for your dog.</p>
 
   <footer class="foot">
     <p>Product price, inventory, and delivery conditions are as of confirmation on November 22, 2026, and may change depending on the circumstances of the seller. Please check again on the product page before deciding to purchase.</p>
+    <p><b>As an Amazon Associate I earn from qualifying purchases.</b> The Amazon links on this page (tag <code>insightbrief2-20</code>) are affiliate links: they cost you nothing extra, and Amazon shows the current price and availability on the product page.</p>
     <p>The Coupang link on this page is part of Coupang Partners’ activities, and we receive a certain amount of commission accordingly. Fees do not affect product prices.</p>
     <p class="brandline">© 2026 Jjongi World · <a href="https://insightbriefnews.com/about.html">About us</a> · <a href="https://insightbriefnews.com/privacy.html">Privacy policy</a> · <a href="https://insightbriefnews.com/affiliate-disclosure.html">Affiliate Disclosure</a> · <a href="https://insightbriefnews.com/contact.html">Advertising/Affiliation Inquiries</a></p>
 <!-- IB:CHANNELS --><section class="ib-ch ib-ch--footer" aria-label="Weekly report subscription"><div class="ib-ch-main"><span class="ib-ch-kicker">WEEKLY REPORT</span><h3>Weekly report subscription</h3><p>Get new reports and market numbers by email, or on the messenger you already use.</p></div><div class="ib-ch-act"><a class="btn btn-accent" href="pro.html">Subscribe free by email</a><a class="btn btn-ghost" href="https://wa.me/821082888658" target="_blank" rel="noopener noreferrer">WhatsApp</a></div></section><!-- /IB:CHANNELS -->
