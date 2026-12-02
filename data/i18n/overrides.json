@@ -14,10 +14,10 @@
    "zh": "阅读 $1 分钟"
   },
   {
-   "en": "All $1 · newest first",
-   "ja": "全 $1 本・新着順",
+   "en": "— all $1 items on 100ppi →",
+   "ja": "全$1品目を100ppiで見る →",
    "ko": "^전체 (\\d+)편 · 최신순$",
-   "zh": "共 $1 篇 · 最新优先"
+   "zh": "全部 $1 种 →"
   },
   {
    "en": "As of $1-$2-$3",
@@ -270,6 +270,18 @@
    "ja": "$1 時点で整理",
    "ko": "^정리 (.+)$",
    "zh": "整理于 $1"
+  },
+  {
+   "ko": "^(\\d+)종 · 상승 (\\d+) · 하락 (\\d+) · 평균$",
+   "en": "$1 items · up $2 · down $3 · avg",
+   "zh": "$1 种 · 上涨 $2 · 下跌 $3 · 均值",
+   "ja": "$1品目 · 上昇 $2 · 下落 $3 · 平均"
+  },
+  {
+   "ko": "^전체 (\\d+)종 100ppi에서 보기 →$",
+   "en": "— all $1 items on 100ppi →",
+   "zh": "全部 $1 种 →",
+   "ja": "全$1品目を100ppiで見る →"
   }
  ],
  "strings": {
@@ -6640,7 +6652,7 @@
   ],
   "비철금속": [
    "Non-ferrous metals",
-   "有色金属",
+   "有色",
    "非鉄金属"
   ],
   "비트코인": [
@@ -9905,7 +9917,7 @@
   ],
   "은": [
    "Silver",
-   "银",
+   "白银",
    "銀"
   ],
   "은색 별 머리핀": [
@@ -14040,7 +14052,7 @@
   ],
   "폴리카보네이트 (PC)": [
    "Polycarbonate (PC)",
-   "聚碳酸酯 (PC)",
+   "PC",
    "ポリカーボネート（PC）"
   ],
   "수출 · 2026.10": [
@@ -14170,7 +14182,7 @@
   ],
   "폴리아미드6 (PA6)": [
    "Polyamide 6 (PA6)",
-   "聚酰胺 6 (PA6)",
+   "PA6",
    "ポリアミド6（PA6）"
   ],
   "일 ▲1.27%": [
@@ -14190,7 +14202,7 @@
   ],
   "폴리아미드66 (PA66)": [
    "Polyamide 66 (PA66)",
-   "聚酰胺 66 (PA66)",
+   "PA66",
    "ポリアミド66（PA66）"
   ],
   "일 0.00%": [
@@ -15777,6 +15789,486 @@
    "2027 outlook",
    "2027展望",
    "2027年見通し"
+  ],
+  "화공": [
+   "Chemicals",
+   "化工",
+   "化工"
+  ],
+  "고무·플라스틱": [
+   "Rubber & plastics",
+   "橡塑",
+   "ゴム・プラスチック"
+  ],
+  "섬유": [
+   "Textiles",
+   "纺织",
+   "繊維"
+  ],
+  "건자재": [
+   "Building materials",
+   "建材",
+   "建材"
+  ],
+  "농축산": [
+   "Agriculture",
+   "农副",
+   "農産物"
+  ],
+  "액화석유가스(LPG)": [
+   "LPG",
+   "液化气",
+   "LPG"
+  ],
+  "발전용 유연탄": [
+   "Thermal coal",
+   "动力煤",
+   "一般炭"
+  ],
+  "연료유 380CST": [
+   "Fuel oil 380CST",
+   "燃料油380CST",
+   "燃料油380CST"
+  ],
+  "연료유": [
+   "Fuel oil",
+   "燃料油",
+   "燃料油"
+  ],
+  "경유": [
+   "Diesel",
+   "柴油",
+   "軽油"
+  ],
+  "휘발유": [
+   "Gasoline",
+   "汽油",
+   "ガソリン"
+  ],
+  "테트라클로로에틸렌": [
+   "Perchloroethylene",
+   "四氯乙烯",
+   "パークロロエチレン"
+  ],
+  "도데실벤젠술폰산나트륨": [
+   "Sodium dodecylbenzenesulfonate",
+   "十二烷基苯磺酸钠",
+   "ドデシルベンゼンスルホン酸ナトリウム"
+  ],
+  "탄산수소나트륨": [
+   "Baking soda",
+   "小苏打",
+   "重曹"
+  ],
+  "포름산칼륨": [
+   "Potassium formate",
+   "甲酸钾",
+   "ギ酸カリウム"
+  ],
+  "아닐린": [
+   "Aniline",
+   "苯胺",
+   "アニリン"
+  ],
+  "아세톤": [
+   "Acetone",
+   "丙酮",
+   "アセトン"
+  ],
+  "카본블랙": [
+   "Carbon black",
+   "炭黑",
+   "カーボンブラック"
+  ],
+  "황산": [
+   "Sulfuric acid",
+   "硫酸",
+   "硫酸"
+  ],
+  "PET 수지": [
+   "PET resin",
+   "PET",
+   "PET樹脂"
+  ],
+  "천연고무": [
+   "Natural rubber",
+   "天然橡胶",
+   "天然ゴム"
+  ],
+  "EPS": [
+   "EPS",
+   "EPS",
+   "EPS"
+  ],
+  "스티렌부타디엔고무(SBR)": [
+   "Styrene-butadiene rubber (SBR)",
+   "丁苯橡胶",
+   "スチレンブタジエンゴム(SBR)"
+  ],
+  "PS 수지": [
+   "PS resin",
+   "PS",
+   "PS樹脂"
+  ],
+  "정면(皮棉)": [
+   "Ginned cotton",
+   "皮棉",
+   "繰綿"
+  ],
+  "폴리에스터 단섬유": [
+   "Polyester staple fiber",
+   "涤纶短纤",
+   "ポリエステル短繊維"
+  ],
+  "아크릴로니트릴": [
+   "Acrylonitrile",
+   "丙烯腈",
+   "アクリロニトリル"
+  ],
+  "생사": [
+   "Raw silk",
+   "生丝",
+   "生糸"
+  ],
+  "폴리에스터 DTY": [
+   "Polyester DTY",
+   "涤纶DTY",
+   "ポリエステルDTY"
+  ],
+  "게르마늄": [
+   "Germanium",
+   "锗",
+   "ゲルマニウム"
+  ],
+  "안티모니": [
+   "Antimony",
+   "锑",
+   "アンチモン"
+  ],
+  "마그네슘": [
+   "Magnesium",
+   "镁",
+   "マグネシウム"
+  ],
+  "염화제이철": [
+   "Ferric chloride",
+   "三氯化铁",
+   "塩化第二鉄"
+  ],
+  "코발트": [
+   "Cobalt",
+   "钴",
+   "コバルト"
+  ],
+  "전해망간": [
+   "Electrolytic manganese",
+   "电解锰",
+   "電解マンガン"
+  ],
+  "후판": [
+   "Steel plate",
+   "中厚板",
+   "厚板"
+  ],
+  "선재": [
+   "Wire rod",
+   "线材",
+   "線材"
+  ],
+  "열연코일": [
+   "Hot-rolled coil",
+   "热轧板卷",
+   "熱延コイル"
+  ],
+  "철근": [
+   "Rebar",
+   "螺纹钢",
+   "鉄筋"
+  ],
+  "페로실리콘": [
+   "Ferrosilicon",
+   "硅铁",
+   "フェロシリコン"
+  ],
+  "철광석(호주)": [
+   "Iron ore (Australia)",
+   "铁矿石(澳)",
+   "鉄鉱石(豪州)"
+  ],
+  "실리콘망간": [
+   "Silicomanganese",
+   "锰硅",
+   "シリコマンガン"
+  ],
+  "활엽수 펄프": [
+   "Hardwood pulp",
+   "阔叶木浆",
+   "広葉樹パルプ"
+  ],
+  "폐지": [
+   "Waste paper",
+   "废纸",
+   "古紙"
+  ],
+  "아스팔트": [
+   "Asphalt",
+   "沥青",
+   "アスファルト"
+  ],
+  "침엽수 펄프": [
+   "Softwood pulp",
+   "针叶木浆",
+   "針葉樹パルプ"
+  ],
+  "채종박": [
+   "Rapeseed meal",
+   "菜籽粕",
+   "菜種粕"
+  ],
+  "대두박": [
+   "Soybean meal",
+   "豆粕",
+   "大豆粕"
+  ],
+  "백설탕": [
+   "White sugar",
+   "白糖",
+   "白糖"
+  ],
+  "채종유": [
+   "Rapeseed oil",
+   "菜籽油",
+   "菜種油"
+  ],
+  "팜유": [
+   "Palm oil",
+   "棕榈油",
+   "パーム油"
+  ],
+  "대두유": [
+   "Soybean oil",
+   "大豆油",
+   "大豆油"
+  ],
+  "계란": [
+   "Eggs",
+   "鸡蛋",
+   "鶏卵"
+  ],
+  "옥수수 전분": [
+   "Corn starch",
+   "玉米淀粉",
+   "コーンスターチ"
+  ],
+  "ABS 수지": [
+   "ABS resin",
+   "ABS",
+   "ABS樹脂"
+  ],
+  "아크릴 (PMMA)": [
+   "PMMA",
+   "PMMA",
+   "PMMA"
+  ],
+  "PP (라피아)": [
+   "PP (raffia)",
+   "PP(拉丝)",
+   "PP（ラフィア）"
+  ],
+  "PP (섬유)": [
+   "PP (fiber)",
+   "PP(纤维)",
+   "PP（繊維）"
+  ],
+  "LLDPE": [
+   "LLDPE",
+   "LLDPE",
+   "LLDPE"
+  ],
+  "LDPE": [
+   "LDPE",
+   "LDPE",
+   "LDPE"
+  ],
+  "HDPE": [
+   "HDPE",
+   "HDPE",
+   "HDPE"
+  ],
+  "폴리염화비닐 (PVC)": [
+   "PVC",
+   "PVC",
+   "ポリ塩化ビニル（PVC）"
+  ],
+  "나프타": [
+   "Naphtha",
+   "石脑油",
+   "ナフサ"
+  ],
+  "에틸렌": [
+   "Ethylene",
+   "乙烯",
+   "エチレン"
+  ],
+  "프로필렌": [
+   "Propylene",
+   "丙烯",
+   "プロピレン"
+  ],
+  "스티렌모노머": [
+   "Styrene monomer",
+   "苯乙烯",
+   "スチレンモノマー"
+  ],
+  "벤젠": [
+   "Benzene",
+   "纯苯",
+   "ベンゼン"
+  ],
+  "톨루엔": [
+   "Toluene",
+   "甲苯",
+   "トルエン"
+  ],
+  "메탄올": [
+   "Methanol",
+   "甲醇",
+   "メタノール"
+  ],
+  "모노에틸렌글리콜 (EG)": [
+   "MEG (EG)",
+   "乙二醇",
+   "エチレングリコール（EG）"
+  ],
+  "PTA": [
+   "PTA",
+   "PTA",
+   "PTA"
+  ],
+  "알루미늄": [
+   "Aluminum",
+   "铝",
+   "アルミニウム"
+  ],
+  "아연": [
+   "Zinc",
+   "锌",
+   "亜鉛"
+  ],
+  "납": [
+   "Lead",
+   "铅",
+   "鉛"
+  ],
+  "니켈": [
+   "Nickel",
+   "镍",
+   "ニッケル"
+  ],
+  "주석": [
+   "Tin",
+   "锡",
+   "すず"
+  ],
+  "WTI 원유": [
+   "WTI crude",
+   "WTI原油",
+   "WTI原油"
+  ],
+  "브렌트유": [
+   "Brent crude",
+   "Brent原油",
+   "ブレント原油"
+  ],
+  "액화천연가스 (LNG)": [
+   "LNG",
+   "液化天然气",
+   "液化天然ガス（LNG）"
+  ],
+  "옥수수": [
+   "Corn",
+   "玉米",
+   "とうもろこし"
+  ],
+  "소맥(밀)": [
+   "Wheat",
+   "小麦",
+   "小麦"
+  ],
+  "대두": [
+   "Soybeans",
+   "大豆",
+   "大豆"
+  ],
+  "중국 8대 산업 원자재 일일 등락률 — 이 시황판에 없던 품목만": [
+   "China's eight sectors — daily commodity moves not already on this board",
+   "中国八大行业大宗商品日涨跌 — 本行情表未收录的品种",
+   "中国8大業種 商品の日次騰落 — 本ページ未掲載の品目"
+  ],
+  "100ppi(生意社)가 매일 발표하는 8대 산업(에너지·화공·고무·플라스틱·섬유·비철·철강·건자재·농축산) 등락률 표에서, 이 시황판이 이미 다루는 품목(PC·ABS·PP·LLDPE·PVC·나프타·원유 등)은 뺐습니다. 품목 이름을 누르면 100ppi 상세(일간 추이·호가·관련 뉴스)가 새 탭으로 열립니다.": [
+   "From the daily ranking 100ppi (SunSirs) publishes for eight sectors (energy, chemicals, rubber and plastics, textiles, non-ferrous metals, steel, building materials, agriculture), we left out products this board already covers (PC, ABS, PP, LLDPE, PVC, naphtha, crude and others). Tap a product name to open its 100ppi detail page (daily trend, quotes, news) in a new tab.",
+   "取自 100ppi（生意社）每日发布的八大行业（能源、化工、橡塑、纺织、有色、钢铁、建材、农副）涨跌榜，已剔除本行情表已有的品种（PC、ABS、PP、LLDPE、PVC、石脑油、原油等）。点击品种名称可在新标签页打开 100ppi 详情（日走势、报价、相关资讯）。",
+   "100ppi（生意社）が毎日公表する8業種（エネルギー・化工・ゴム・プラスチック・繊維・非鉄・鉄鋼・建材・農産物）の騰落表から、本ページが既に扱う品目（PC・ABS・PP・LLDPE・PVC・ナフサ・原油など）を除きました。品目名を押すと100ppiの詳細（日次推移・相場・関連ニュース）が新しいタブで開きます。"
+  ],
+  "상승": [
+   "Up",
+   "上涨",
+   "上昇"
+  ],
+  "하락": [
+   "Down",
+   "下跌",
+   "下落"
+  ],
+  "오늘 상승 품목 없음": [
+   "No gainers today",
+   "今日无上涨品种",
+   "本日の上昇品目なし"
+  ],
+  "오늘 하락 품목 없음": [
+   "No losers today",
+   "今日无下跌品种",
+   "本日の下落品目なし"
+  ],
+  "이미 시황판에 있는 품목 — 100ppi 원본으로 보강": [
+   "Already on this board — upgraded with the 100ppi original",
+   "本行情表已有品种 — 以 100ppi 原始数据补充",
+   "本ページ既載の品目 — 100ppi原本で補強"
+  ],
+  "겹치는 품목은 표에서 지우지 않고, 100ppi 당일 등락률과 상세 링크만 여기 모았습니다. 품목을 누르면 100ppi 상세로 바로 갑니다.": [
+   "Instead of dropping overlapping products, their 100ppi daily change and detail links are gathered here. Tap one to open the 100ppi page.",
+   "重叠品种不作删除，在此汇集 100ppi 当日涨跌幅与详情链接，点击即进入 100ppi 详情页。",
+   "重複する品目は削除せず、100ppiの当日騰落率と詳細リンクをここにまとめました。押すと100ppi詳細へ移動します。"
+  ],
+  "PC 브랜드·그레이드별 실물 호가 (롯데·코베스트로·사빅 등) → pc.100ppi.com": [
+   "PC spot quotes by brand and grade (Lotte, Covestro, SABIC and others) → pc.100ppi.com",
+   "PC 各品牌·牌号现货报价（乐天、科思创、沙比克等）→ pc.100ppi.com",
+   "PC ブランド・グレード別の現物相場（ロッテ・コベストロ・SABICなど）→ pc.100ppi.com"
+  ],
+  "100ppi 상세": [
+   "100ppi detail",
+   "100ppi 详情",
+   "100ppi 詳細"
+  ],
+  "중국 8대 산업": [
+   "China 8 sectors",
+   "中国八大行业",
+   "中国8業種"
+  ],
+  "출처: 100ppi 生意社 「상품 등락표」 산업별 일일 상세 (기준일": [
+   "Source: 100ppi (SunSirs) daily sector tables of the commodity change list (as of",
+   "来源：100ppi 生意社 大宗商品涨跌榜 各行业日榜（基准日",
+   "出所：100ppi 生意社「大宗商品漲跌榜」業種別日榜（基準日"
+  ],
+  ", 상하이 장 마감 후 발표). 100ppi 기준가는 중국 현물·평가 기준이라 위 시황표의 선물·LME·수출입 단가와 기준이 다릅니다. 수집에 실패한 산업은 이전 확정값을 그대로 두고 추정하지 않습니다.": [
+   ", published after the Shanghai close). 100ppi benchmarks are Chinese spot assessments, so their basis differs from the futures, LME and customs unit prices above. A sector that fails to load keeps its last confirmed values; nothing is estimated.",
+   "，上海收盘后发布）。100ppi 基准价为国内现货评估价，与上表期货、LME、进出口单价口径不同。采集失败的行业保留上次确认值，不做估算。",
+   "、上海市場の引け後に公表）。100ppiの基準価格は中国国内の現物評価価格で、上表の先物・LME・輸出入単価とは基準が異なります。取得に失敗した業種は前回の確定値を維持し、推計はしません。"
+  ],
+  ", 상하이 장 마감 무렵 발표). 100ppi 기준가는 중국 현물·평가 기준이라 위 시황표의 선물·LME·수출입 단가와 기준이 다르고, 원유·금속은 국제 종가보다 하루 늦게 반영될 수 있습니다. 산업별 상승·하락 수는 업종 전체 기준이며, 표에는 중복 품목을 뺀 상승·하락 상위만 실었습니다. 수집에 실패한 산업은 이전 확정값을 그대로 두고 추정하지 않습니다.": [
+   ", published around the Shanghai close). 100ppi benchmarks are Chinese spot assessments, so their basis differs from the futures, LME and customs unit prices above, and crude and metals may lag the international close by a day. The up and down counts cover the whole sector; the lists show only the top movers after overlapping products are removed. A sector that fails to load keeps its last confirmed values; nothing is estimated.",
+   "，上海收盘前后发布）。100ppi 基准价为国内现货评估价，与上表期货、LME、进出口单价口径不同，原油、金属可能比国际收盘晚一天反映。行业涨跌数为全行业口径，表中仅列剔除重复品种后的涨跌前列。采集失败的行业保留上次确认值，不做估算。",
+   "、上海市場の引け前後に公表）。100ppiの基準価格は中国国内の現物評価価格で、上表の先物・LME・輸出入単価とは基準が異なり、原油・金属は国際市場の終値より1日遅れることがあります。業種の騰落数は業種全体の数で、表には重複品目を除いた騰落上位のみを載せています。取得に失敗した業種は前回の確定値を維持し、推計はしません。"
   ]
  }
 }
