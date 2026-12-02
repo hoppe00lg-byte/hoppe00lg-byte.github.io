@@ -15,7 +15,6 @@ from playwright.sync_api import sync_playwright
 ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 OUT = "/workspace/screenshots/brief-daily-12"
 PORT = 8791
-AID = "industry-daily-12-20261202"
 LANGS = [("ko", "/a/"), ("en", "/en/a/"), ("zh", "/zh/a/"), ("ja", "/ja/a/")]
 
 
@@ -63,6 +62,7 @@ def cover_from_element(page, el, out_path):
 
 def main():
     date = sys.argv[1] if len(sys.argv) > 1 else "2026-12-02"
+    AID = "industry-daily-12-" + date.replace("-", "")
     os.makedirs(OUT, exist_ok=True)
     httpd = serve()
     results = []

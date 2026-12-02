@@ -27,8 +27,12 @@
 </head>
 <body>
 <div id="poster"><div class="cn-mount" data-cn-date="2026-12-02"></div></div>
-<script>window.IB_CN_LANG = new URLSearchParams(location.search).get('lang') || 'ko';
-document.documentElement.lang = window.IB_CN_LANG;</script>
+<script>
+  var Q = new URLSearchParams(location.search);
+  window.IB_CN_LANG = Q.get('lang') || 'ko';
+  document.documentElement.lang = window.IB_CN_LANG;
+  if (Q.get('date')) document.querySelector('.cn-mount').setAttribute('data-cn-date', Q.get('date'));
+</script>
 <script src="/assets/js/cardnews.js?v=20261202a"></script>
 <!-- IB:CHAT-FLOAT -->
 <script src="../assets/js/chat-float.js?v=20261124c" defer></script>

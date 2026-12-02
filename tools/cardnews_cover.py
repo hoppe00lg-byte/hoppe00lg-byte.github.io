@@ -8,7 +8,6 @@ from playwright.sync_api import sync_playwright
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 PORT = 8796
-AID = "industry-daily-12-20261202"
 
 
 class H(http.server.SimpleHTTPRequestHandler):
@@ -18,6 +17,7 @@ class H(http.server.SimpleHTTPRequestHandler):
 
 def main():
     date = sys.argv[1] if len(sys.argv) > 1 else "2026-12-02"
+    AID = "industry-daily-12-" + date.replace("-", "")
     socketserver.TCPServer.allow_reuse_address = True
     httpd = socketserver.TCPServer(("127.0.0.1", PORT), functools.partial(H, directory=ROOT))
     threading.Thread(target=httpd.serve_forever, daemon=True).start()
@@ -27,7 +27,7 @@ def main():
         for lang in ("ko", "en", "zh", "ja"):
             ctx = b.new_context(viewport={"width": 1200, "height": 1400}, device_scale_factor=2)
             pg = ctx.new_page()
-            pg.goto(f"http://127.0.0.1:{PORT}/tools/cn-poster.html?lang={lang}", wait_until="networkidle")
+            pg.goto(f"http://127.0.0.1:{PORT}/tools/cn-poster.html?lang={lang}&date={date}", wait_until="networkidle")
             pg.wait_for_selector(".cn-wrap .cn-card", timeout=15000)
             el = pg.query_selector(".cn-wrap")
             tmp = f"/tmp/cncover-{lang}.png"
