@@ -65,6 +65,7 @@
       .replace('{n}', shown.length)
       .replace('{cat}', labelOf(useSel, useSel.value))
       .replace('{bud}', labelOf(budSel, budSel.value));
+    if (shown.length < 3 && T.hint) sum += ' ' + T.hint;
     sumEl.textContent = sum;
 
     shown.forEach(function (card) {
@@ -127,10 +128,11 @@
   function buildTable(shown) {
     if (!table || shown.length < 2) { cmp.hidden = true; return; }
     var keys = [];
-    var first = shown[0].querySelectorAll('.pk-specs li');
-    [].slice.call(first).forEach(function (li) {
-      var k = li.getAttribute('data-k');
-      if (k && keys.indexOf(k) < 0) keys.push(k);
+    shown.forEach(function (card) {
+      [].slice.call(card.querySelectorAll('.pk-specs li')).forEach(function (li) {
+        var k = li.getAttribute('data-k');
+        if (k && keys.indexOf(k) < 0) keys.push(k);
+      });
     });
     if (!keys.length) { cmp.hidden = true; return; }
 
@@ -150,6 +152,22 @@
     table.appendChild(thead);
 
     var tbody = document.createElement('tbody');
+
+    // 첫 행: 가격대 (숫자 대신 티어만)
+    if (T.tierRow) {
+      var trT = document.createElement('tr');
+      var thT = document.createElement('th');
+      thT.setAttribute('scope', 'row');
+      thT.textContent = T.tierRow;
+      trT.appendChild(thT);
+      shown.forEach(function (card) {
+        var td = document.createElement('td');
+        td.textContent = txt(card.querySelector('.pk-tier')) || '—';
+        trT.appendChild(td);
+      });
+      tbody.appendChild(trT);
+    }
+
     keys.forEach(function (k) {
       var tr = document.createElement('tr');
       var th = document.createElement('th');

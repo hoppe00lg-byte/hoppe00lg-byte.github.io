@@ -8,6 +8,8 @@ DONOR = {"ko": "sourcing.html", "en": "en/sourcing.html", "ja": "ja/sourcing.htm
 PREFIX = {"ko": "", "en": "../", "ja": "../", "zh": "../"}
 NAV_LABEL = {"ko": "BRIEF PICKS (아마존)", "en": "BRIEF PICKS (Amazon)", "ja": "BRIEF PICKS（Amazon）", "zh": "BRIEF PICKS（亚马逊）"}
 HREF = {"ko": "picks.html", "en": "picks.html", "ja": "picks.html", "zh": "picks.html"}
+TODAY = {"ko": "2026년 12월 2일 수요일", "en": "December 2, 2026 (Wednesday)",
+         "ja": "2026年12月2日(水曜日)", "zh": "2026年12月2日 星期三"}
 CANON = {"ko": "https://insightbriefnews.com/picks.html",
          "en": "https://insightbriefnews.com/en/picks.html",
          "ja": "https://insightbriefnews.com/ja/picks.html",
@@ -38,6 +40,8 @@ def blocks(lang):
     # add BRIEF PICKS into the nav (after the Coupang gear-picks link)
     nav = re.sub(r'(<a href="links\.html"[^>]*>[^<]*</a>)',
                  r'\1\n          <a href="picks.html" data-nav-key="picks">' + NAV_LABEL[lang] + '</a>', nav, count=1)
+    # today's date in the top bar (the donor page keeps a stale string)
+    header = re.sub(r'(id="today-date">)[^<]*(<)', lambda m: m.group(1) + TODAY[lang] + m.group(2), header, count=1)
     # footer: add to the Publication column when present
     footer = footer.replace('<li><a href="sitemap.html">', '<li><a href="picks.html">' + NAV_LABEL[lang] + '</a></li>\n          <li><a href="sitemap.html">', 1)
     # strip Opensignal/analytics noise not needed
@@ -62,8 +66,8 @@ def card(lang, p):
     cons = "".join(f"<li>{esc(x)}</li>" for x in d["con"])
     return f'''      <article class="pk-card" id="pk-{p["k"]}" data-cat="{p["cat"]}" data-tier="{p["tier"]}" data-rank="{p["rank"]}" data-name="{esc(d["name"])}">
         <div class="pk-card-top">
-          <span class="pk-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">{ICO[p["ico"]]}</svg><i>{p["code"]}</i></span>
-          <div class="pk-id"><h3>{esc(d["name"])}</h3><p>{esc(d["sub"])}</p></div>
+          <span class="pk-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">{ICO[p["ico"]]}</svg></span>
+          <div class="pk-id"><h3>{esc(d["name"])}</h3><p><b class="pk-code">{p["code"]}</b> {esc(d["sub"])}</p></div>
           <span class="pk-tier" aria-label="{esc(ui["tier_label"])}">{esc(tier)}</span>
         </div>
         <p class="pk-best"><b>{esc(ui["best"])}</b> {esc(d["best"])}</p>
@@ -95,7 +99,7 @@ def build(lang):
         <h2 id="{aid}-h">{esc(ui[kh])}</h2>
         <p>{esc(ui[kp])}</p>
       </div>
-      <div class="pk-grid">
+      <div class="pk-grid pk-grid--{len(cards_by_cat[cat])}">
 {items}
       </div>
     </section>''')
@@ -115,7 +119,7 @@ def build(lang):
                             for i, p in enumerate(P)],
     }
 
-    jsi18n = {"tpl": ui["rec_n"], "empty": ui["rec_empty"], "cta": ui["cta"], "specCol": ui["tier_label"]}
+    jsi18n = {"tpl": ui["rec_n"], "empty": ui["rec_empty"], "cta": ui["cta"], "specCol": ui["spec_col"], "tierRow": ui["tier_label"], "hint": ui["rec_hint"]}
     badges = "".join(f"<span>{esc(b)}</span>" for b in ui["badges"])
     use_opts = [("any", ui["use_any"]), ("ai", ui["use_ai"]), ("office", ui["use_office"]), ("ind", ui["use_ind"]), ("bounty", ui["use_bounty"])]
     bud_opts = [("any", ui["bud_any"]), ("low", ui["bud_low"]), ("mid", ui["bud_mid"]), ("high", ui["bud_high"])]

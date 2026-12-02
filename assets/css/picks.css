@@ -103,6 +103,11 @@
 .pk-sec-head h2{font-family:var(--serif);font-size:clamp(21px,2.7vw,27px);letter-spacing:-.02em;margin:6px 0 6px;line-height:1.3}
 .pk-sec-head p{font-size:13.5px;color:var(--ink-3);margin:0 0 18px;max-width:66ch;line-height:1.65}
 .pk-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:16px}
+@media (min-width:1000px){
+  .pk-grid--4{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+  .pk-grid--3{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .pk-grid--2{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
 
 .pk-card{
   display:flex;flex-direction:column;min-width:0;
@@ -118,7 +123,7 @@
   border:1px solid #e6e2da;display:grid;place-items:center;color:#3c3a35;
 }
 .pk-ico svg{width:22px;height:22px}
-.pk-ico i{position:absolute;bottom:-5px;right:-5px;font-style:normal;font-size:8px;font-weight:800;letter-spacing:.06em;background:var(--ink);color:#fff;border-radius:4px;padding:1px 3px}
+.pk-code{font-family:var(--mono);font-size:9.5px;font-weight:700;letter-spacing:.08em;color:#8a8378;background:#f4f1ec;border:1px solid #e8e3da;border-radius:3px;padding:1px 4px;margin-right:3px;vertical-align:1px}
 .pk-id h3{font-size:15px;line-height:1.4;margin:0 0 3px;letter-spacing:-.015em;overflow-wrap:anywhere}
 .pk-id p{font-size:11.5px;color:var(--muted);margin:0;line-height:1.5}
 .pk-tier{font-size:10.5px;font-weight:800;letter-spacing:.03em;color:#3f4a55;background:#eef1f4;border:1px solid #e2e6eb;border-radius:999px;padding:3px 8px;white-space:nowrap}
@@ -127,7 +132,9 @@
 .pk-card[data-tier="none"] .pk-tier{color:#4a3c66;background:#f1ecfa;border-color:#e2d9f3}
 
 .pk-best{font-size:12.5px;line-height:1.55;color:var(--ink-2);margin:0 0 11px}
-.pk-best b{display:inline-block;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin-right:6px}
+.pk-best b{display:block;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin:0 0 2px}
+html[lang="ko"] .pk-id h3,html[lang="ko"] .pk-best,html[lang="ko"] .pk-r-body h3,
+html[lang="ko"] .pk-sec-head h2,html[lang="ko"] .pk-dek,html[lang="ko"] .pk-head h1{word-break:keep-all}
 
 .pk-specs{display:grid;gap:1px;margin:0 0 12px;border-top:1px solid var(--rule)}
 .pk-specs li{display:grid;grid-template-columns:78px minmax(0,1fr);gap:8px;padding:6px 0;border-bottom:1px solid #f1f2f4;font-size:12.5px}
