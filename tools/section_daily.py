@@ -641,7 +641,7 @@ def status(state: dict) -> None:
     log(f"  지금 발행 대상: {', '.join(due) if due else '없음'}")
 
 
-def main() -> int:
+def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--section", default="auto",
                     help="economy|trade|ai|safety|auto (auto = 지금 시간에 밀린 것부터 1편)")
@@ -651,7 +651,7 @@ def main() -> int:
     ap.add_argument("--dry-run", action="store_true", help="생성·빌드·검증만(커밋·푸시 없음)")
     ap.add_argument("--skip-build", action="store_true", help="--dry-run 에서 빌드·페이지 검증을 건너뛴다(로컬 점검용)")
     ap.add_argument("--status", action="store_true", help="오늘 진행 상황만 출력")
-    args = ap.parse_args()
+    args = ap.parse_args(argv)
 
     langs = [l.strip() for l in args.langs.split(",") if l.strip() in apw.LANGS] or ["ko"]
     state = load_state()
@@ -700,9 +700,16 @@ def main() -> int:
     return rc
 
 
-if __name__ == "__main__":
+def run_cli(argv: list[str] | None = None) -> int:
+    """다른 스크립트(auto_publish_webzine.py)에서도 부를 수 있는 진입점."""
     try:
-        sys.exit(main())
+        return main(argv)
     except apw.QuotaExhausted as exc:  # 엔진 소진은 실패가 아니다 — 다음 회차가 이어받는다
         log(f"· 엔진 한도 소진으로 이번 회차를 마칩니다: {exc}")
-        sys.exit(0)
+        return 0
+    except KeyboardInterrupt:
+        return 130
+
+
+if __name__ == "__main__":
+    sys.exit(run_cli())

@@ -2193,6 +2193,40 @@ def due_slots(state: dict, now: datetime) -> list[tuple[str, str]]:
     return out
 
 
+def _hand_off_to_sections(args) -> int | None:
+    """2026-12-03 — 섹션별 매일 발행(tools/section_daily.py)으로 넘깁니다.
+
+    매시 크론이 이 스크립트를 그대로 깨우므로, 워크플로 파일을 새로 만들지 않고(깃허브 앱
+    workflows 권한 없이) 섹션별 발행을 0원으로 돌리는 길입니다. 여기서 넘기는 경우:
+      · 인자 없이 도는 크론(파이썬 auto_publish_webzine.py) → 섹션 auto(밀린 것 1편)
+      · 워크플로 수동 실행에서 category 가 섹션 이름(경제·무역·AI·소방) → 그 섹션 1편
+    그 밖의 카테고리(culture 등)는 예전 슬롯 발행 그대로 돕니다.
+    IB_SECTION_DAILY=0 을 주면 이 위임을 끄고 예전 하루 15편 슬롯 발행으로 돌아갑니다.
+    """
+    if (os.environ.get("IB_SECTION_DAILY") or "1").strip() in ("0", "off", "false", "no"):
+        return None
+    cat = (args.category or "").strip()
+    aliases = {"economy": "economy", "trade": "trade", "ai": "ai",
+               "safety": "safety", "fire": "safety"}
+    argv = ["--max", "1"]
+    if args.dry_run or args.no_commit:
+        argv.append("--dry-run")
+    if cat:
+        if cat not in aliases:
+            return None
+        argv += ["--section", aliases[cat]]
+        log(f"· 섹션별 발행으로 넘깁니다 — {cat} → section_daily --section {aliases[cat]}")
+    else:
+        argv += ["--section", "auto"]
+        log("· 섹션별 발행으로 넘깁니다 — section_daily --section auto")
+    try:
+        import section_daily  # 같은 폴더 — apw 가 이미 올라온 뒤라 순환 임포트가 아니다
+    except Exception as exc:  # noqa: BLE001
+        log(f"! section_daily 를 불러오지 못했습니다({exc}) — 예전 발행으로 계속합니다")
+        return None
+    return section_daily.run_cli(argv)
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--category", help="특정 카테고리 1편만 발행(슬롯 무시)")
@@ -2201,6 +2235,9 @@ def main() -> int:
     ap.add_argument("--no-commit", action="store_true", help="빌드·검증 후 커밋 생략")
     ap.add_argument("--langs", default=None, help="국가별 원고를 쓸 언어(기본 ko,en,zh,ja · ko 만이면 한국어만)")
     args = ap.parse_args()
+    handed = _hand_off_to_sections(args)
+    if handed is not None:
+        return handed
     dry = args.dry_run or args.no_commit or os.environ.get("IB_SKIP_PUSH") == "1"
     if os.environ.get("IB_FAKE_GEMINI") == "1" and not dry:
         log("! IB_FAKE_GEMINI 시험 모드는 --dry-run 에서만 돕니다.")
