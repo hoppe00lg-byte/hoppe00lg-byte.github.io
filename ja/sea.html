@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;500;600;700;900&family=Noto+Sans+JP:wght@400;500;700&display=swap">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="../assets/css/style.css?v=20261202a">
-<link rel="stylesheet" href="../assets/css/sea.css?v=20261203a">
+<link rel="stylesheet" href="../assets/css/sea.css?v=20261203c">
 <link rel="stylesheet" href="../assets/css/sea-talk.css?v=20261130h">
 <link rel="stylesheet" href="../assets/css/sea-hub.css?v=20261202b">
 <script type="application/ld+json">{
@@ -136,19 +136,19 @@
     <div class="sec__in">
       <div class="sec__head">
         <h2 id="sea-greet-title">Greeting <i>Hello</i></h2>
-        <p>セアからの短いごあいさつ。映像は無音で自動再生され、ボタンを押すと声が最初から流れます。</p>
+        <p>セアからの短いごあいさつ。映像の音声は英語で、無音のまま自動再生され、ボタンを押すと声が最初から流れます。</p>
       </div>
       <figure class="greet__fig" data-sea-greet>
         <div class="greet__media">
           <video class="greet__video" muted autoplay loop playsinline preload="metadata"
                  poster="../assets/img/sea/greet/sea-greeting-poster.jpg"
                  aria-label="セアのあいさつ映像" disablepictureinpicture>
-            <source src="../assets/img/sea/greet/sea-greeting-ja-web.mp4" type="video/mp4">
+            <source src="../assets/img/sea/greet/sea-greeting-main.mp4" type="video/mp4">
           </video>
           <span class="greet__live"><i></i>音声を再生中</span>
         </div>
         <figcaption class="greet__cap">
-          <p class="greet__quote">「こんにちは、セアです！私の音楽を聴きに来てくださって本当にありがとうございます。今日も素敵な一日をお過ごしください！」</p>
+          <p class="greet__quote">“Hi, everyone! Thank you so much for being here. I'm so happy to greet you all.”<span class="greet__trans">みなさん、こんにちは！来てくださって本当にありがとうございます。こうしてごあいさつできて、とても嬉しいです。</span></p>
           <button class="greet__btn" type="button" data-greet-btn
                   data-label-play="セアの声を聴く" data-label-stop="停止" aria-pressed="false">セアの声を聴く</button>
           <p class="greet__note">音声はボタンで再生されます（ブラウザの自動再生制限のため）。</p>
