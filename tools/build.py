@@ -746,11 +746,18 @@ def write_sitemap(site, articles):
     # (영어 전용 기사의 한국어 주소를 넣으면 없는 페이지를 가리키게 됩니다.)
     for a in articles:
         groups.append((f"a/{a['id']}.html", a["publishedAt"][:10], "0.8", article_locales(a)))
+    # SEA 곡별 페이지(31곡 × 4개국어) + 곡 디스코그래피 허브 — tools/build_sea_songs.py 가 만듭니다.
+    groups.append(("sea/index.html", today, "0.7", list(LANG_FOLDER)))
+    for _n in range(1, 32):
+        groups.append((f"sea/song-{_n:02d}.html", today, "0.6", list(LANG_FOLDER)))
 
     def url_for(folder, path):
         """index.html 은 폴더 주소(/ , /en/ 등)로 씁니다 — /index.html 로 끝나는 중복 주소를 만들지 않습니다."""
         if path == "index.html":
             return f"{base}/{folder}/" if folder else f"{base}/"
+        if path.endswith("/index.html"):
+            sub = path[:-len("index.html")]
+            return f"{base}/{folder}/{sub}" if folder else f"{base}/{sub}"
         return f"{base}/{folder}/{path}" if folder else f"{base}/{path}"
 
     rows = []
