@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><title>B2B 390x844 렌더 확인</title>
+<meta name="robots" content="noindex,nofollow">
+<style>
+body{margin:0;background:#c9ccd1;font:12px/1.5 -apple-system,system-ui,sans-serif}
+#log{padding:8px 10px;background:#15171a;color:#9fe3a0;white-space:pre;font:11px/1.5 ui-monospace,monospace}
+.row{display:flex;gap:8px;padding:8px}
+.cell{background:#fff;flex:none}
+.cell b{display:block;padding:4px 6px;background:#15171a;color:#fff;font-size:11px}
+iframe{width:390px;height:844px;border:0;display:block}
+</style></head>
+<body>
+<div id="log">loading…</div>
+<div class="row" id="row1">
+  <div class="cell"><b>KO / · B2B DESK</b><iframe src="/" data-sel=".b2b-desk"></iframe></div>
+  <div class="cell"><b>EN /en/ · B2B DESK</b><iframe src="/en/" data-sel=".b2b-desk"></iframe></div>
+  <div class="cell"><b>ZH /zh/ · B2B DESK</b><iframe src="/zh/" data-sel=".b2b-desk"></iframe></div>
+  <div class="cell"><b>JA /ja/ · B2B DESK</b><iframe src="/ja/" data-sel=".b2b-desk"></iframe></div>
+</div>
+<div class="row" id="row2">
+  <div class="cell"><b>KO sourcing · QUOTE CTA</b><iframe src="/sourcing.html" data-sel=".b2b-quote"></iframe></div>
+  <div class="cell"><b>EN sourcing · QUOTE CTA</b><iframe src="/en/sourcing.html" data-sel=".b2b-quote"></iframe></div>
+  <div class="cell"><b>ZH mfg-cost · QUOTE CTA</b><iframe src="/zh/mfg-cost.html" data-sel=".b2b-quote"></iframe></div>
+  <div class="cell"><b>JA margin-kr · QUOTE CTA</b><iframe src="/ja/margin-kr.html" data-sel=".b2b-quote"></iframe></div>
+</div>
+<script>
+window.addEventListener('load', function () {
+  var out = [];
+  var frames = document.querySelectorAll('iframe');
+  function run() {
+    frames.forEach(function (f) {
+      try {
+        var w = f.contentWindow, d = f.contentDocument;
+        var el = d.querySelector(f.getAttribute('data-sel'));
+        if (el) w.scrollTo(0, el.getBoundingClientRect().top + w.pageYOffset - 8);
+        var de = d.documentElement;
+        var over = Math.max(de.scrollWidth, d.body.scrollWidth) - w.innerWidth;
+        out.push('[' + f.getAttribute('data-sel') + '] ' + f.getAttribute('src') +
+          ' · innerW=' + w.innerWidth + ' · docW=' + de.scrollWidth + ' · overflow=' + over +
+          ' · selW=' + (el ? Math.round(el.getBoundingClientRect().width) : 'none'));
+      } catch (e) { out.push('ERR ' + f.getAttribute('src') + ' ' + e.message); }
+    });
+    document.getElementById('log').textContent = out.join('\n');
+  }
+  setTimeout(run, 2500);
+  setTimeout(run, 5000);
+});
+</script>
+</body></html>
