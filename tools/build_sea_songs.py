@@ -322,8 +322,9 @@ def song_page(lang, s, songs):
         ko_url = song_url("ko", n)
         lyric_sec = (
             f'<section class="ss-sec" id="lyrics"><h2>{t["h_lyrics"]}</h2>'
-            f'<blockquote class="ss-hook ss-hook--sm">“{esc(s["hook"][lang])}”</blockquote>'
-            f'<p class="ss-dim">{t["ko_note"]} <a href="{ko_url}" hreflang="ko">{t["ko_link"]} ↗</a></p></section>')
+            f'<p class="ss-secsub">{t["ko_note"]}</p>'
+            f'<p class="ss-lyrlink"><a class="ss-btn ss-btn--light" href="{ko_url}" hreflang="ko">{t["ko_link"]} ↗</a>'
+            f'<a class="ss-btn ss-btn--line" href="https://www.youtube.com/watch?v={s["mv"]}" target="_blank" rel="noopener">{t["v_mv"]} ↗</a></p></section>')
 
     pn = []
     if newer:

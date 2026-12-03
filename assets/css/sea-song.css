@@ -134,3 +134,10 @@
 @media print{
   .ss-head,.ss-foot,.ss-cta,.ss-pn{display:none!important}
 }
+
+/* 외국어판 가사 안내 — 버튼 두 개 */
+.ss-lyrlink{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0}
+.ss-btn--light{background:var(--ss-ink);color:#fff}
+.ss-btn--light:hover{background:#000;color:#fff}
+.ss-btn--line{background:transparent;color:var(--ss-ink);border:1px solid var(--ss-rule)}
+.ss-btn--line:hover{border-color:var(--ss-ink-3)}

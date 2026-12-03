@@ -57,6 +57,7 @@ def block(path, lang):
     song = f"{p}sea/song-{LATEST[0]}.html"
     hub = f"{p}sea/"
     return f"""\n{MARK}
+<div class="container">
 <aside class="sea-reco" aria-label="SEA">
   <a class="sea-reco__cv" href="{song}">
     <img src="https://i.ytimg.com/vi/{LATEST[1]}/mqdefault.jpg" width="320" height="180" alt="" loading="lazy" decoding="async">
@@ -69,6 +70,7 @@ def block(path, lang):
     <p class="sea-reco__go"><a href="{song}">{t['go1']}</a><a href="{hub}">{t['go2']}</a></p>
   </div>
 </aside>
+</div>
 {END}
 """
 
