@@ -217,6 +217,8 @@ body.is-filtered .section-head{padding-bottom:18px;margin-bottom:28px}
    object-fit:contain 으로 잘리지 않게 합니다. */
 .hero-cover .cover-img[src*="industry-daily-12-"]{object-fit:contain;background:#fff}
 .hero-cover .cover--photo:has(> .cover-img[src*="industry-daily-12-"]){aspect-ratio:16/9}
+/* 목록 카드에서도 같은 표지의 숫자가 잘리지 않게 합니다(카드 높이는 유지). */
+.card .cover-img[src*="industry-daily-12-"]{object-fit:contain;background:#fff}
 .hero-body{display:flex;flex-direction:column;gap:18px;min-width:0}
 .hero-body .kicker{margin-bottom:2px}
 .hero-title{
