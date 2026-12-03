@@ -67,8 +67,8 @@ def block(path, lang):
     <p class="sea-reco__k">{t['kick']}</p>
     <p class="sea-reco__t">{t['title']}</p>
     <p class="sea-reco__b">{t['body']}</p>
-    <p class="sea-reco__go"><a href="{song}">{t['go1']}</a><a href="{hub}">{t['go2']}</a></p>
   </div>
+  <p class="sea-reco__go"><a href="{song}">{t['go1']}</a><a href="{hub}">{t['go2']}</a></p>
 </aside>
 </div>
 {END}

@@ -117,9 +117,9 @@
    ========================================================= */
 .sea-reco{
   display:grid;
-  grid-template-columns:minmax(0,190px) minmax(0,1fr);
+  grid-template-columns:minmax(0,190px) minmax(0,1fr) auto;
   gap:clamp(14px,3vw,22px);
-  align-items:stretch;
+  align-items:center;
   max-width:1040px;
   margin:34px auto 8px;
   padding:clamp(14px,2.6vw,18px);
@@ -138,11 +138,13 @@
 .sea-reco__k{font-family:"Oswald",system-ui,sans-serif;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#4de3c9;margin:0 0 7px}
 .sea-reco__t{font-family:var(--serif,"Noto Serif KR",serif);font-size:clamp(15px,3.6vw,18px);line-height:1.5;margin:0;color:#fff;word-break:keep-all}
 .sea-reco__b{font-size:12.5px;line-height:1.7;color:#b9bcc2;margin:7px 0 0;word-break:keep-all}
-.sea-reco__go{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}
+.sea-reco__go{display:flex;flex-direction:column;gap:8px;margin:0;align-items:stretch;flex:0 0 auto}
+.sea-reco__go a{white-space:nowrap}
 .sea-reco__go a{display:inline-flex;align-items:center;padding:8px 14px;border-radius:4px;font-size:12px;font-weight:600;text-decoration:none;background:#4de3c9;color:#08211c}
 .sea-reco__go a+a{background:transparent;color:#e8e6e1;border:1px solid rgba(255,255,255,.28)}
 .sea-reco__go a:hover{filter:brightness(1.06)}
-@media (max-width:620px){
-  .sea-reco{grid-template-columns:1fr;gap:12px}
+@media (max-width:760px){
+  .sea-reco{grid-template-columns:1fr;gap:12px;align-items:start}
   .sea-reco__cv{max-width:none}
+  .sea-reco__go{flex-direction:row;flex-wrap:wrap;margin:4px 0 0}
 }
