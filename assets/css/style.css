@@ -211,6 +211,12 @@ body.is-filtered .section-head{padding-bottom:18px;margin-bottom:28px}
 .sh-right .all-link{color:var(--accent);font-weight:600;border-bottom:1px solid rgba(179,38,30,.35);padding-bottom:1px}
 .sh-right .all-link:hover{color:var(--accent-deep)}
 .hero-cover .cover{aspect-ratio:16/10.6;box-shadow:var(--shadow)}
+/* 카드뉴스 표지(1600×900 캡처)는 지표 숫자가 가장자리까지 차 있어, 16:10.6 상자에서
+   cover 로 좌우가 잘리면 코스피·원/달러 값과 배지가 끊겨 보입니다(2026-12-03 지적).
+   데일리 12선 표지는 원본 16:9 그대로 보여 주고, :has() 가 없는 브라우저에서도
+   object-fit:contain 으로 잘리지 않게 합니다. */
+.hero-cover .cover-img[src*="industry-daily-12-"]{object-fit:contain;background:#fff}
+.hero-cover .cover--photo:has(> .cover-img[src*="industry-daily-12-"]){aspect-ratio:16/9}
 .hero-body{display:flex;flex-direction:column;gap:18px;min-width:0}
 .hero-body .kicker{margin-bottom:2px}
 .hero-title{
