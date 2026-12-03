@@ -9,7 +9,7 @@
   left:16px;
   bottom:calc(16px + env(safe-area-inset-bottom));
   z-index:78;
-  width:322px;
+  width:352px;
   max-width:calc(100vw - 32px);
   background:#0b0d11;
   color:#f3f1ec;
@@ -22,6 +22,7 @@
 }
 .sp *{box-sizing:border-box}
 .sp button{font-family:inherit}
+.sp button:focus-visible{outline:2px solid #4de3c9;outline-offset:2px}
 
 .sp__row{display:flex;align-items:center;gap:4px;padding:7px 8px 8px;min-width:0}
 
@@ -73,12 +74,21 @@
 .sp__min:hover{color:#fff;background:rgba(255,255,255,.08)}
 .sp__min svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;transition:transform .2s}
 
+/* 닫기 — 재생을 멈추고 바를 화면에서 내립니다 */
+.sp__x{
+  flex:0 0 auto;width:22px;height:28px;border:0;background:transparent;color:#8d929b;
+  cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0;border-radius:4px;
+}
+.sp__x:hover{color:#fff;background:rgba(255,255,255,.1)}
+.sp__x svg{width:13px;height:13px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+.sp.is-off{display:none!important}
+
 /* 진행 막대 */
 .sp__bar{height:2px;background:rgba(255,255,255,.1);border-radius:0 0 8px 8px;overflow:hidden}
 .sp__bar i{display:block;height:100%;width:0;background:#4de3c9;transition:width .5s linear}
 
 /* 접힌 상태 */
-.sp.is-min{width:170px}
+.sp.is-min{width:200px}
 .sp.is-min .sp__nav,
 .sp.is-min .sp__all,
 .sp.is-min .sp__g{display:none}
@@ -101,7 +111,8 @@
   .sp__row{padding:6px 7px 7px;gap:2px}
   .sp__pp{width:34px;height:34px}
   .sp__t{font-size:12px}
-  .sp.is-min{width:min(166px,calc(100vw - 96px))}
+  .sp__all{display:none}
+  .sp.is-min{width:min(190px,calc(100vw - 96px))}
 }
 @media (max-width:380px){
   .sp{width:calc(100vw - 88px)}

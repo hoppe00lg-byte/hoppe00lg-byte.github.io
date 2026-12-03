@@ -8,6 +8,9 @@
   'use strict';
 
   var path = location.pathname;
+  var seaPage = /(^|\/)(sea|sea-photobook|sea-stickers|sea-worldtour)\.html$/.test(path) || /\/sea(\/|$)/.test(path);
+  /* SEA 페이지로 다시 들으러 오면 닫아 둔 미니 플레이어를 살립니다 */
+  if (seaPage) { try { sessionStorage.removeItem('seaPlayerClosed'); } catch (e) {} }
   if (/(^|\/)(sea|sea-photobook|sea-stickers|sea-worldtour)\.html$/.test(path)) return;
 
   /* ---------- 언어 ---------- */
@@ -16,13 +19,13 @@
 
   var D = {
     ko: { play: '재생', pause: '일시정지', prev: '이전 곡', next: '다음 곡',
-          all: '31곡 전체', min: '접기', max: '펼치기', now: '지금 듣는 곡', open: 'SEA 아티스트 페이지' },
+          all: '31곡 전체', min: '접기', max: '펼치기', now: '지금 듣는 곡', open: 'SEA 아티스트 페이지', close: '플레이어 닫기' },
     en: { play: 'Play', pause: 'Pause', prev: 'Previous track', next: 'Next track',
-          all: 'All 31', min: 'Minimize', max: 'Expand', now: 'Now playing', open: 'SEA artist page' },
+          all: 'All 31', min: 'Minimize', max: 'Expand', now: 'Now playing', open: 'SEA artist page', close: 'Close player' },
     ja: { play: '再生', pause: '一時停止', prev: '前の曲', next: '次の曲',
-          all: '31曲', min: '折りたたむ', max: '開く', now: '再生中', open: 'SEA アーティストページ' },
+          all: '31曲', min: '折りたたむ', max: '開く', now: '再生中', open: 'SEA アーティストページ', close: 'プレーヤーを閉じる' },
     zh: { play: '播放', pause: '暂停', prev: '上一首', next: '下一首',
-          all: '全部31首', min: '收起', max: '展开', now: '正在播放', open: 'SEA 艺人页' }
+          all: '全部31首', min: '收起', max: '展开', now: '正在播放', open: 'SEA 艺人页', close: '关闭播放器' }
   }[L];
 
   var SONGS = [
@@ -79,6 +82,14 @@
   var min = store.get('seaPlayerMin');
   var minimised = min === '1' ? true : min === '0' ? false : window.innerWidth <= 720;
 
+  /* 닫힘 상태는 이 탭(세션) 동안만 유지 — 페이지를 옮겨도 다시 덮지 않습니다 */
+  var sstore = {
+    get: function (k) { try { return sessionStorage.getItem(k); } catch (e) { return null; } },
+    set: function (k, v) { try { sessionStorage.setItem(k, v); } catch (e) {} },
+    del: function (k) { try { sessionStorage.removeItem(k); } catch (e) {} }
+  };
+  var closed = sstore.get('seaPlayerClosed') === '1';
+
   /* ---------- DOM ---------- */
   var el = document.createElement('section');
   el.className = 'sp';
@@ -101,6 +112,8 @@
       '<a class="sp__all" href="' + urlHub + '">' + D.all + '</a>' +
       '<button class="sp__min" type="button" aria-label="' + D.min + '">' +
         '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></button>' +
+      '<button class="sp__x" type="button" aria-label="' + D.close + '" title="' + D.close + '">' +
+        '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11"></path></svg></button>' +
     '</div>' +
     '<div class="sp__bar" aria-hidden="true"><i></i></div>' +
     '<div class="sp__vid" id="spVid"></div>';
@@ -110,6 +123,7 @@
   var $g = el.querySelector('.sp__g');
   var $pp = el.querySelector('.sp__pp');
   var $min = el.querySelector('.sp__min');
+  var $x = el.querySelector('.sp__x');
   var $bar = el.querySelector('.sp__bar i');
   var holder = el.querySelector('.sp__vid');
   var playing = false;
@@ -174,6 +188,7 @@
   }
 
   function start() {
+    if (closed) openBar();
     var s = cur();
     loadAPI(function (ok) {
       if (!ok) { fallback(s.v); return; }
@@ -222,6 +237,35 @@
     markPlaying(false);
   }
 
+  /* 소리를 완전히 끊습니다 — 유튜브 재생기까지 없애므로 뒤에서 계속 흐르지 않습니다 */
+  function hardStop() {
+    stopPlayer();
+    if (player) { try { player.destroy(); } catch (e) {} player = null; }
+    if (fallbackFrame) {
+      try { fallbackFrame.parentNode.removeChild(fallbackFrame); } catch (e) {}
+      fallbackFrame = null;
+    }
+    holder.innerHTML = '';
+    if (tickTimer) { clearInterval(tickTimer); tickTimer = null; }
+    playing = false;
+  }
+
+  function openBar() {
+    closed = false;
+    sstore.del('seaPlayerClosed');
+    el.classList.remove('is-off');
+    el.removeAttribute('aria-hidden');
+  }
+
+  function closeBar() {
+    hardStop();
+    closed = true;
+    sstore.set('seaPlayerClosed', '1');
+    el.classList.add('is-off');
+    el.setAttribute('aria-hidden', 'true');
+    paint();
+  }
+
   /* ---------- 버튼 ---------- */
   $pp.addEventListener('click', function () {
     if (playing) { stopPlayer(); return; }
@@ -243,6 +287,7 @@
     store.set('seaPlayerMin', minimised ? '1' : '0');
     paint();
   });
+  $x.addEventListener('click', closeBar);
 
   /* 화면을 떠나면 소리를 멈춥니다 */
   document.addEventListener('visibilitychange', function () {
@@ -250,10 +295,13 @@
   });
 
   paint();
+  if (closed) { el.classList.add('is-off'); el.setAttribute('aria-hidden', 'true'); }
 
   window.SeaPlayer = {
     pause: stopPlayer,
     play: start,
+    close: closeBar,
+    open: openBar,
     isPlaying: function () { return playing; }
   };
 })();

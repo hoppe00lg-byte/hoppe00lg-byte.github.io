@@ -19,7 +19,7 @@ import json, os, sys, html, argparse
 ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 BASE = "https://insightbriefnews.com"
 DATA = os.path.join(ROOT, "data", "sea", "songs.json")
-VER = "20261203a"
+VER = "20261204a"
 
 LOC = {
     "ko": dict(dir="", htmllang="ko", og="ko_KR", hl="ko"),
