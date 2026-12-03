@@ -30,6 +30,7 @@
       badEmail: '이메일 주소 형식이 올바르지 않습니다.',
       sending: '보내는 중…',
       done: '<b>견적 요청이 접수되었습니다.</b> 영업일 기준 1~2일 안에 제휴 포워더 3~5곳의 조건을 비교해 남겨 주신 방법으로 회신드립니다.',
+      mailLine: '같은 내용을 메일로도 보내실 수 있습니다 — ',
       again: '다른 조건으로 요청',
       failed: '접수하지 못했습니다.',
       mailLink: '메일로 보내기',
@@ -43,6 +44,7 @@
       badEmail: 'That email address does not look valid.',
       sending: 'Sending…',
       done: '<b>Your quote request is in.</b> Within 1–2 business days we will compare 3–5 partner forwarders and reply the way you asked.',
+      mailLine: 'You can also send the same request by email — ',
       again: 'Send another request',
       failed: 'We could not register the request.',
       mailLink: 'Send it by email',
@@ -56,6 +58,7 @@
       badEmail: '邮箱格式不正确。',
       sending: '发送中…',
       done: '<b>报价申请已受理。</b>我们会在 1–2 个工作日内比较 3–5 家合作货代，并按您选择的方式回复。',
+      mailLine: '也可以将同样的内容发到邮箱 — ',
       again: '再提交一份',
       failed: '未能提交申请。',
       mailLink: '用邮件发送',
@@ -69,6 +72,7 @@
       badEmail: 'メールアドレスの形式が正しくありません。',
       sending: '送信中…',
       done: '<b>お見積りのご依頼を受け付けました。</b>営業日1〜2日以内に提携フォワーダー3〜5社の条件を比較し、ご指定の方法でご連絡します。',
+      mailLine: '同じ内容をメールでも送れます — ',
       again: '別の条件で依頼する',
       failed: '受け付けできませんでした。',
       mailLink: 'メールで送る',
@@ -287,7 +291,7 @@
     var host = doc.querySelector('[data-fq-done]');
     if (!host) return;
     host.innerHTML = UI.done +
-      ' <a href="' + mailtoLink(data.message) + '">' + API.mail + '</a>' +
+      '<br><span class="fq-done-mail">' + UI.mailLine + '<a href="' + mailtoLink(data.message) + '">' + API.mail + '</a></span>' +
       '<br><button type="button" class="mo-again">' + UI.again + '</button>';
     host.hidden = false;
     form.hidden = true;
