@@ -1,8 +1,28 @@
 {
  "note": "섹션별 매일 발행 기록 — 워크플로(tools/section_daily.py)가 커밋한다. 러너가 사라져도 남는다. sections=오늘 섹션별 기사 ID · budget=UTC 날짜별 모델 토큰 사용량(Groq 무료 한도 200,000/모델) · dead=그날 소진된 모델 · used=같은 사건을 다시 쓰지 않도록 기록한 근거 URL.",
- "sections": {},
- "budget": {},
+ "sections": {
+  "2026-12-03": {
+   "economy": "fed-reserve-reserve-balance-survey-dec-2026-20261203"
+  }
+ },
+ "budget": {
+  "2026-12-03": {
+   "openai/gpt-oss-120b": 23776,
+   "openai/gpt-oss-20b": 19961,
+   "qwen/qwen3.8-27b": 23927
+  }
+ },
  "dead": {},
- "used": {},
- "runs": []
+ "used": {
+  "2026-12-03": {
+   "economy": [
+    "https://www.federalreserve.gov/newsevents/pressreleases/other20261120a.htm",
+    "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+    "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
+    "https://www.federalreserve.gov/newsevents/pressreleases/other20261120b.htm"
+   ]
+  }
+ },
+ "runs": [],
+ "last_run": "2026-12-03T12:49:19+09:00"
 }

@@ -85,6 +85,10 @@ window.__SITE__ = {
  ],
  "ticker": [
   {
+   "text": "청구서 — 연준 은행 준비금 설문과 3개 핵심 수치",
+   "articleId": "fed-reserve-reserve-balance-survey-dec-2026-20261203"
+  },
+  {
    "text": "산업 데일리 12선 — 오늘의 반도체·예산·물가·유가",
    "articleId": "industry-daily-12-20261203"
   },
@@ -95,10 +99,6 @@ window.__SITE__ = {
   {
    "text": "계절의 독점 — Billboard 차트 10위권 내 8개 자리의 수익 구조",
    "articleId": "billboard-holiday-chart-structure-2026-20261201"
-  },
-  {
-   "text": "청구서 — 아이오와 4535kg 납 폭발이 드러낸 의료 공백",
-   "articleId": "iowa-lead-detonation-health-cost-20261201"
   }
  ],
  "editorNote": {

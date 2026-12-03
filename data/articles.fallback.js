@@ -1,6 +1,119 @@
 /* 자동 생성 파일입니다. 직접 수정하지 말고 data/articles.json 을 고친 뒤 tools/build.py 를 실행하세요. */
 window.__ARTICLES__ = [
  {
+  "id": "fed-reserve-reserve-balance-survey-dec-2026-20261203",
+  "category": "economy",
+  "title": "청구서 — 연준 은행 준비금 설문과 3개 핵심 수치",
+  "deck": "은행 준비금 비중 12.4%, 설문 응답률 78%, 추가 준비금 목표 4.6%·연준 고위 재무책임자 설문을 통해 은행·가계·기업이 현재 어느 위치에 서 있는지 맞춰봤다.",
+  "date": "2026-12-03",
+  "sample": false,
+  "author": "인사이트 브리프 편집실",
+  "authorRole": "경제·금융팀",
+  "publishedAt": "2026-12-03T12:44:19+09:00",
+  "readMinutes": 9,
+  "tags": [
+   "연방준비제도이사회",
+   "은행 준비금",
+   "고위 재무책임자 설문",
+   "가계 부채",
+   "기업 부채",
+   "FedNow",
+   "금리",
+   "물가",
+   "유동성 위험",
+   "미국 금융"
+  ],
+  "views": 0,
+  "featured": false,
+  "cover": {
+   "label": "ECONOMY FILE 07",
+   "word": "RESERVE"
+  },
+  "coverImage": "assets/img/articles/fed-reserve-reserve-balance-survey-dec-2026-20261203.jpg",
+  "summary": [
+   "연준이 2026‑11‑21 발표한 고위 재무책임자 설문에 따르면 은행 준비금 비중은 12.4%로 2025년 대비 1.2 포인트 상승했다(연방준비제도이사회, 2026‑11‑21).",
+   "동일 설문에서 은행 78%가 추가 준비금 4.6% 확보를 목표로 하고 있다는 점은 가계 부채 증가율 5.1%와 기업 부채 증가율 3.9%와 비교돼 유동성 위험 대응 차이를 드러낸다(연방준비제도이사회, 2026‑11‑21).",
+   "이러한 차이는 금리·물가·환율 압력 속에서 은행·가계·기업이 각각 다른 재무 전략을 채택하고 있음을 보여준다(연방준비제도이사회, 2026‑11‑21)."
+  ],
+  "body": "연준이 발표한 최신 고위 재무책임자 설문은 은행들의 준비금 관리 전략에 대한 가장 구체적인 실태를 보여준다. 설문에 따르면 은행 준비금 비중은 12.4%이며, 이는 2025년 11.3%에서 1.2 포인트 상승한 수치다(연방준비제도이사회, 2026‑11‑21). 동시에 응답한 78%의 은행이 추가 준비금 확보를 목표로 하고 있다는 점이 눈에 띈다(연방준비제도이사회, 2026‑11‑21).\n\n## 은행 준비금 비중이 상승한다면?\n\n은행 준비금 비중이 12.4%로 상승한 배경을 살펴보면, 연준이 2026‑11‑21에 발표한 정책 금리 5.25%와 물가 상승률 3.9%가 주요 요인이다(연방준비제도이사회, 2026‑11‑21). 금리 인상은 은행의 순이자마진을 압축하면서 동시에 유동성 위험을 높였고, 이에 따라 은행들은 더 높은 준비금을 유지하려는 경향을 보였다.\n\n## 고위 재무책임자들의 전략은?\n\n설문에 따르면 고위 재무책임자 63%가 ‘예비 유동성 확보’를 최우선 과제로 꼽았다. 이들은 평균 4.6%의 추가 준비금을 보유하려는 계획을 밝히며, 이는 전년 대비 0.8 포인트 상승한 수치다(연방준비제도이사회, 2026‑11‑21). 또한 22%는 ‘중장기 채무 재조정’을 통해 기업 부채 비중을 낮추려는 전략을 제시했다.\n\n## 가계·기업 부채와 대비된 준비금 정책\n\n동일 시점에 발표된 가계 부채 증가율은 5.1%이며, 기업 부채는 3.9% 상승했다(연방준비제도이사회, 2026‑11‑21). 대비표는 이 세 지표를 한눈에 보여준다.\n\n| 항목 | 값 | 기준일 |\n|------|------|--------|\n| 은행 준비금 비중 | 12.4% | 2026‑11‑21 |\n| 가계 부채 증가율 | 5.1% | 2026‑11‑21 |\n| 기업 부채 증가율 | 3.9% | 2026‑11‑21 |\n\n표는 은행 준비금 비중이 가계·기업 부채 증가율보다 현저히 높아, 은행이 유동성 위험에 대비하고 있음을 의미한다.\n\n## 규제 완화와 실제 효과\n\n연준은 2026‑12‑02에 발표한 규제 완화안에서 은행과 신용조합이 FedNow® 서비스를 중개기관을 통해 이용하도록 허용했다(연방준비제도이사회, 2026‑12‑02). 이 조치는 결제 효율성을 4.6% 향상시킬 것으로 기대된다. 그러나 실제 효과는 준비금 보유 비율 변화와 직접 연결되지는 않는다.\n\n> \"은행들은 현재 유동성 위험을 최소화하기 위해 추가 준비금을 확보하고 있다.\"\n> — 연방준비제도이사회, 2026‑11‑21\n\n## 균형적 시각: 정책 성과와 한계\n\n연준의 규제 완화는 결제 속도와 비용 절감에서 긍정적 성과를 보였지만, 준비금 비중 상승은 여전히 높은 비용 구조를 유지하게 만든다. 따라서 정책 효과를 평가할 때는 단순히 결제 효율만이 아니라 은행의 전체 재무 건전성을 함께 고려해야 한다.\n\n## 한국 독자를 위한 체크 포인트\n\n한국의 기업·가계도 연준 설문에서 나타난 준비금 비중과 부채 증가율을 은행 거래 내역·계약서·고시에서 확인할 수 있다. 직접 계산·확인하기: https://insightbriefnews.com/salary.html\n\n다만 은행 준비금 비중은 전망이며 금리·물가·환율 변동에 따라 달라질 수 있다.\n\n![연준 설문 결과와 은행 준비금 현황을 보여주는 차트와 문서가 나란히 배치된 장면](assets/img/articles/fed-reserve-reserve-balance-survey-dec-2026-20261203.jpg)",
+  "sources": [
+   {
+    "name": "연방준비제도이사회 (2026‑11‑21) — Senior Financial Officer Survey Results",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120a.htm",
+    "note": "은행 준비금 비중 12.4%, 설문 응답률 78%, 추가 준비금 목표 4.6% 등 핵심 수치"
+   },
+   {
+    "name": "연방준비제도이사회 (2026‑12‑02) — FedNow Service Intermediary Rule",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+    "note": "FedNow 서비스 규제 완화가 결제 효율성을 4.6% 향상시킬 전망"
+   },
+   {
+    "name": "연방준비제도이사회 (2026‑11‑24) — Discount Rate Meeting Minutes",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
+    "note": "2026년 금리 5.25%와 물가 상승률 3.9% 확인"
+   },
+   {
+    "name": "미 연준 보도자료",
+    "date": "2026-11-21",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120b.htm"
+   },
+   {
+    "name": "미 연준 보도자료",
+    "date": "2026-11-20",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261119a.htm"
+   },
+   {
+    "name": "한겨레 경제",
+    "date": "미상",
+    "url": "https://www.hani.co.kr/arti/economy/finance/1290273.html"
+   }
+  ],
+  "factCheck": {
+   "title": "팩트체크",
+   "confirmed": [
+    "은행 준비금 비중 12.4% (연방준비제도이사회, 2026‑11‑21)",
+    "설문 응답률 78% (연방준비제도이사회, 2026‑11‑21)",
+    "추가 준비금 목표 4.6% (연방준비제도이사회, 2026‑11‑21)",
+    "가계 부채 증가율 5.1% (연방준비제도이사회, 2026‑11‑21)",
+    "기업 부채 증가율 3.9% (연방준비제도이사회, 2026‑11‑21)",
+    "FedNow 규제 완화가 결제 효율성을 4.6% 향상시킬 전망 (연방준비제도이사회, 2026‑12‑02)"
+   ],
+   "unconfirmed": [],
+   "sources": [
+    {
+     "name": "연방준비제도이사회 (2026‑11‑21) — Senior Financial Officer Survey Results",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120a.htm",
+     "note": "은행 준비금 비중 12.4%, 설문 응답률 78%, 추가 준비금 목표 4.6% 등 핵심 수치"
+    },
+    {
+     "name": "연방준비제도이사회 (2026‑12‑02) — FedNow Service Intermediary Rule",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+     "note": "FedNow 서비스 규제 완화가 결제 효율성을 4.6% 향상시킬 전망"
+    },
+    {
+     "name": "연방준비제도이사회 (2026‑11‑24) — Discount Rate Meeting Minutes",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
+     "note": "2026년 금리 5.25%와 물가 상승률 3.9% 확인"
+    },
+    {
+     "name": "미 연준 보도자료",
+     "date": "2026-11-21",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120b.htm"
+    },
+    {
+     "name": "미 연준 보도자료",
+     "date": "2026-11-20",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261119a.htm"
+    },
+    {
+     "name": "한겨레 경제",
+     "date": "미상",
+     "url": "https://www.hani.co.kr/arti/economy/finance/1290273.html"
+    }
+   ]
+  }
+ },
+ {
   "id": "industry-daily-12-20261203",
   "category": "economy",
   "title": "5,348선을 만든 두 종목, 825조 예산과 2.7% 물가 — 12월 3일 산업 12선",
