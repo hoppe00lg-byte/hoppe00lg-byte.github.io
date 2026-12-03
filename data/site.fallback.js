@@ -85,6 +85,10 @@ window.__SITE__ = {
  ],
  "ticker": [
   {
+   "text": "TV 명가의 마지막 조립라인 — LG전자 LCD TV 재편 보도와 세 개의 숫자",
+   "articleId": "lg-electronics-lcd-tv-reorg-boe-20261203"
+  },
+  {
    "text": "청구서 — 연준 은행 준비금 설문과 3개 핵심 수치",
    "articleId": "fed-reserve-reserve-balance-survey-dec-2026-20261203"
   },
@@ -95,10 +99,6 @@ window.__SITE__ = {
   {
    "text": "산업 데일리 12선 — 오늘의 수출·증시·정책·무역",
    "articleId": "industry-daily-12-20261202"
-  },
-  {
-   "text": "계절의 독점 — Billboard 차트 10위권 내 8개 자리의 수익 구조",
-   "articleId": "billboard-holiday-chart-structure-2026-20261201"
   }
  ],
  "editorNote": {
