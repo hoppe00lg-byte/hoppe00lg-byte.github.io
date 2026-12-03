@@ -38,7 +38,7 @@ T = {
   "top": [("HS별 수출입 단가", "관세청 2026.10"), ("중국 EP 현물", "SunSirs 12.01"),
           ("중국 8대 산업", "100ppi 12.01"),
           ("매입·관망 시그널", "유가 시차 2~4주"), ("나프타·BDI", "11.30 / 12.01"),
-          ("무료 시황 허브", "9곳 바로가기")],
+          ("무료 시황 허브", "12곳 바로가기")],
   "back": "시황표로 ↑",
   "hs_kicker": "CUSTOMS UNIT PRICE",
   "hs_title": "관세청 HS코드별 수출입 단가 — 재생 PC 포함 플라스틱 수지 5종",
@@ -98,7 +98,7 @@ T = {
   "fr_bdi": "BDI (발틱운임지수)", "fr_m1": "1개월", "fr_y1": "1년",
   "fr_cape": "케이프사이즈", "fr_pana": "파나막스", "fr_supra": "수프라막스",
   "fr_note": "나프타는 2026-11-30 평가치, BDI는 2026-12-01 종가입니다. 나프타는 일일 평가, BDI는 영업일 1회 공표라 이 페이지의 실시간 카드와 갱신 주기가 다릅니다.",
-  "hub_title": "무료 시황 바로가기 — 실무자가 매일 여는 9곳",
+  "hub_title": "무료 시황 바로가기 — 실무자가 매일 여는 12곳",
   "hub_sub": "로그인 없이 열리는 공개 페이지만 골랐습니다. 매일 쓰는 곳에서 주간·월간 순서로 배치했습니다.",
  },
  "en": {
@@ -106,7 +106,7 @@ T = {
   "top": [("HS unit prices", "Customs, Oct 2026"), ("China EP spot", "SunSirs, Dec 1"),
           ("China 8 sectors", "100ppi, Dec 1"),
           ("Buy-or-wait signal", "2–4 week lag"), ("Naphtha & BDI", "Nov 30 / Dec 1"),
-          ("Free market hub", "9 sites")],
+          ("Free market hub", "12 sites")],
   "back": "To the table ↑",
   "hs_kicker": "CUSTOMS UNIT PRICE",
   "hs_title": "Korea Customs unit prices by HS code — five plastic resins including recycled PC",
@@ -166,7 +166,7 @@ T = {
   "fr_bdi": "BDI (Baltic Dry Index)", "fr_m1": "1 month", "fr_y1": "1 year",
   "fr_cape": "Capesize", "fr_pana": "Panamax", "fr_supra": "Supramax",
   "fr_note": "Naphtha is the 30 Nov 2026 assessment; the BDI is the 1 Dec 2026 close. Naphtha is assessed daily and the BDI is published once per business day, so they do not update with the live cards above.",
-  "hub_title": "Free market shortcuts — nine sites practitioners open daily",
+  "hub_title": "Free market shortcuts — twelve sites practitioners open daily",
   "hub_sub": "Only public pages that open without a login, ordered from daily to weekly use.",
  },
  "zh": {
@@ -174,7 +174,7 @@ T = {
   "top": [("HS 编码单价", "关税厅 2026.10"), ("中国工程塑料现货", "SunSirs 12.01"),
           ("中国八大行业", "100ppi 12.01"),
           ("采购/观望信号", "油价时差 2~4 周"), ("石脑油·BDI", "11.30 / 12.01"),
-          ("免费行情入口", "9 个站点")],
+          ("免费行情入口", "12 个站点")],
   "back": "返回行情表 ↑",
   "hs_kicker": "CUSTOMS UNIT PRICE",
   "hs_title": "韩国关税厅 HS 编码进出口单价 — 含再生 PC 的五种塑料树脂",
@@ -234,7 +234,7 @@ T = {
   "fr_bdi": "BDI（波罗的海干散货指数）", "fr_m1": "1 个月", "fr_y1": "1 年",
   "fr_cape": "海岬型", "fr_pana": "巴拿马型", "fr_supra": "超灵便型",
   "fr_note": "石脑油为 2026-11-30 评估值，BDI 为 2026-12-01 收盘值。石脑油每日评估，BDI 每营业日公布一次，更新周期与上方实时卡片不同。",
-  "hub_title": "免费行情入口 — 实务者每天打开的 9 个站点",
+  "hub_title": "免费行情入口 — 实务者每天打开的 12 个站点",
   "hub_sub": "只选无需登录即可打开的公开页面，按每日到每周的使用频率排列。",
  },
  "ja": {
@@ -242,7 +242,7 @@ T = {
   "top": [("HS別 単価", "関税庁 2026.10"), ("中国EP現物", "SunSirs 12.01"),
           ("中国8業種", "100ppi 12.01"),
           ("仕入れ・様子見", "原油の遅れ2〜4週"), ("ナフサ・BDI", "11.30 / 12.01"),
-          ("無料市況ハブ", "9サイト")],
+          ("無料市況ハブ", "12サイト")],
   "back": "市況表へ ↑",
   "hs_kicker": "CUSTOMS UNIT PRICE",
   "hs_title": "韓国関税庁 HSコード別 輸出入単価 — 再生PCを含むプラスチック樹脂5種",
@@ -302,7 +302,7 @@ T = {
   "fr_bdi": "BDI（バルチック海運指数）", "fr_m1": "1か月", "fr_y1": "1年",
   "fr_cape": "ケープサイズ", "fr_pana": "パナマックス", "fr_supra": "スープラマックス",
   "fr_note": "ナフサは2026-11-30の評価値、BDIは2026-12-01の終値です。ナフサは毎日評価、BDIは営業日1回の公表のため、上のリアルタイムカードとは更新周期が異なります。",
-  "hub_title": "無料市況ハブ — 実務者が毎日開く9サイト",
+  "hub_title": "無料市況ハブ — 実務者が毎日開く12サイト",
   "hub_sub": "ログイン不要で開ける公開ページのみ。毎日使う順から週次へ並べています。",
  },
 }
@@ -317,6 +317,9 @@ HUB_NAMES = {
     "kita": {"ko": "KITA 무역통계", "en": "KITA trade statistics", "zh": "KITA 贸易统计", "ja": "KITA 貿易統計"},
     "customs": {"ko": "관세청 수출입무역통계", "en": "Korea Customs trade statistics", "zh": "韩国关税厅贸易统计", "ja": "韓国関税庁 貿易統計"},
     "sse": {"ko": "SSE 상하이해운거래소", "en": "SSE (Shanghai Shipping Exchange)", "zh": "SSE 上海航运交易所", "ja": "SSE 上海海運取引所"},
+    "motie": {"ko": "산업통상부 원자재가격정보", "en": "MOTIR commodity prices", "zh": "韩国产业通商部 原材料价格", "ja": "韓国産業通商部 原材料価格"},
+    "komis": {"ko": "KOMIS 한국자원정보서비스", "en": "KOMIS resource prices", "zh": "KOMIS 资源价格", "ja": "KOMIS 資源価格"},
+    "petronet": {"ko": "한국석유공사 페트로넷", "en": "Petronet (KNOC)", "zh": "Petronet（韩国石油公社）", "ja": "ペトロネット（韓国石油公社）"},
 }
 
 HUBS = [
@@ -332,6 +335,12 @@ HUBS = [
      "구리·알루미늄 등 비철 선물", "Copper, aluminium and other metals", "铜·铝等有色金属期货", "銅・アルミなどの非鉄先物"),
     ("zce", "http://www.czce.com.cn/", "daily",
      "PTA·메탄올·PP 계열", "PTA, methanol and PP chain", "PTA·甲醇·PP 相关", "PTA・メタノール・PP系"),
+    ("motie", "https://www.motir.go.kr/kor/contents/103", "daily",
+     "에너지·철강·석유화학·비철 16종", "16 energy, steel, petrochemical and metal prices", "能源·钢铁·石化·有色 16 种", "エネルギー・鉄鋼・石化・非鉄16品目"),
+    ("komis", "https://www.komis.or.kr/Komis/RsrcPrice/BaseMetals", "daily",
+     "LME 비철 6종·희소금속·광물지수", "Six LME metals, rare metals and mineral index", "LME 六种有色·稀有金属·矿物指数", "LME非鉄6品目・レアメタル・鉱物指数"),
+    ("petronet", "https://www.petronet.co.kr/v3/index.jsp", "daily",
+     "국제원유·제품·국내 주유소 가격", "Crude, refined products and Korean pump prices", "国际原油·油品·韩国加油站价格", "国際原油・製品・韓国給油所価格"),
     ("kita", "https://stat.kita.net/", "daily",
      "HS별 수출입 실적·단가", "Trade by HS code and unit value", "按 HS 编码的进出口实绩与单价", "HS別の輸出入実績・単価"),
     ("customs", "https://tradedata.go.kr/cts/index.do", "monthly",
@@ -840,7 +849,7 @@ for fname, prefix, lang in PAGES:
     inner = (inner[:pos] + hub + "\n" + inner[pos:]) if pos >= 0 else (hub + "\n" + inner)
     s = s[:msec.start()] + msec.group(1) + inner + msec.group(3) + s[msec.end():]
 
-    css = f'<link rel="stylesheet" href="{prefix}assets/css/practical.css?v=20261202b">'
+    css = f'<link rel="stylesheet" href="{prefix}assets/css/practical.css?v=20261203a">'
     if "<!-- IB:PRACTICAL-CSS -->" not in s:
         s = s.replace("</head>", "<!-- IB:PRACTICAL-CSS -->\n" + css + "\n</head>", 1)
     js = f'<script src="{prefix}assets/js/market-signal.js?v=20261202a" defer></script>'

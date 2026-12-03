@@ -2869,5 +2869,335 @@ window.__FALLBACK_MARKET__ = {
   "협회 사이트의 LME 재고량, 귀금속(금·은) 시세, 주간·월간 시황 코멘트는 공개 메뉴에서 확인하지 못했습니다. 통계정보의 비철통계·가격정보 게시판 하위 통계 화면은 서버 오류(VBScript 800a0009)로 열리지 않아, 게시글로 올라온 가격·통계 자료만 사용했습니다.",
   "재생원자재는 한국환경공단 「재활용가능자원 가격조사」(국가승인통계 제392001호)의 월간 공시값입니다. 매월 10일 조사·26일 공표이고, 단위는 원/kg(부가가치세 포함, 물류비 제외)이며 전국 평균입니다. 폐지·철스크랩은 중간가공업체의 미가공 원료 매입가, 폐플라스틱·폐유리병·폐금속캔은 중간가공 후 판매가라서 같은 품목이라도 실제 거래가와 다를 수 있습니다. 2026년 11월분은 11월 25일 순환자원정보센터에 게시됐고 ABS 플레이크는 미공표(―)라 표에서 뺐습니다.",
   "중국 현물은 SunSirs 일일 리스트(12/1) 값입니다. PP 9,783.33위안(+3.2%), LDPE 11,100.00위안(+2.2%), HDPE 10,125.00위안(+0.8%), PVC 5,155.00위안(+1.4%), ABS 11,600.00위안(+0.6%), 벤젠 7,443.33위안(+0.5%), 톨루엔 5,716.67위안(−2.0%), 스티렌모노머 9,014.00위안(−0.5%), 프로필렌 9,164.00위안(+0.8%), PC 13,683.33위안(−0.5%)입니다. PMMA는 보합입니다. 에틸렌은 SunSirs 리스트에 없어 隆众资讯 데일리(화동 8,900위안, CFR 동북아 1,195달러)로 바꿨습니다."
- ]
+ ],
+ "officialSources": {
+  "updatedAt": "2026-12-03T11:20:00+09:00",
+  "asOf": "2026-12-02",
+  "checkedAt": "2026-12-03 11:05 KST",
+  "groups": [
+   {
+    "label": "원유·에너지",
+    "rows": [
+     {
+      "item": "두바이유 (싱가포르 FOB 현물)",
+      "unit": "USD/bbl",
+      "price": "89.60",
+      "change": "+4.19",
+      "pct": 4.91,
+      "period": "일간",
+      "src": "산업통상부·페트로넷",
+      "date": "2026-12-02",
+      "url": "https://www.motir.go.kr/kor/contents/103"
+     },
+     {
+      "item": "WTI (NYMEX)",
+      "unit": "USD/bbl",
+      "price": "86.99",
+      "change": "+0.58",
+      "pct": null,
+      "period": "일간",
+      "src": "페트로넷",
+      "date": "2026-12-02",
+      "url": "https://www.petronet.co.kr/v3/index.jsp"
+     },
+     {
+      "item": "브렌트 (ICE)",
+      "unit": "USD/bbl",
+      "price": "95.33",
+      "change": "+0.54",
+      "pct": null,
+      "period": "일간",
+      "src": "페트로넷",
+      "date": "2026-12-02",
+      "url": "https://www.petronet.co.kr/v3/index.jsp"
+     },
+     {
+      "item": "액화천연가스 (한국 수입가 CIF)",
+      "unit": "USD/ton",
+      "price": "906.93",
+      "change": "+53.24",
+      "pct": 6.24,
+      "period": "월간",
+      "src": "산업통상부",
+      "date": "2026-12-02",
+      "url": "https://www.motir.go.kr/kor/contents/103"
+     },
+     {
+      "item": "전력용 연료탄 Global Coal Index (호주 뉴캐슬)",
+      "unit": "USD/ton",
+      "price": "154.51",
+      "change": "+7.96",
+      "pct": 5.43,
+      "period": "주간",
+      "src": "산업통상부",
+      "date": "2026-12-02",
+      "url": "https://www.motir.go.kr/kor/contents/103"
+     }
+    ]
+   },
+   {
+    "label": "철강",
+    "rows": [
+     {
+      "item": "열연코일 3.0x4x8mm (한국 도매가)",
+      "unit": "KRW/ton",
+      "price": "988,200",
+      "change": null,
+      "pct": null,
+      "period": "월간",
+      "src": "산업통상부",
+      "date": "2026-12-02",
+      "url": "https://www.motir.go.kr/kor/contents/103"
+     },
+     {
+      "item": "고철 생철 (한국 서울 도매가)",
+      "unit": "KRW/ton",
+      "price": "345,000",
+      "change": "-20,000",
+      "pct": -5.48,
+      "period": "월간",
+      "src": "산업통상부",
+      "date": "2026-12-02",
+      "url": "https://www.motir.go.kr/kor/contents/103"
+     },
+     {
+      "item": "철광석 61% (북중국 CFR)",
+      "unit": "USD/ton",
+      "price": "92.70",
+      "change": "+1.20",
+      "pct": 1.31,
+      "period": "일간",
+      "src": "산업통상부",
+      "date": "2026-12-02",
+      "url": "https://www.motir.go.kr/kor/contents/103"
+     },
+     {
+      "item": "제철용 원료탄 (호주 FOB)",
+      "unit": "USD/ton",
+      "price": "249.00",
+      "change": null,
+      "pct": null,
+      "period": "일간",
+      "src": "산업통상부",
+      "date": "2026-12-02",
+      "url": "https://www.motir.go.kr/kor/contents/103"
+     },
+     {
+      "item": "고철 스크랩 중량A 매입가 (한국, 전월 대비)",
+      "unit": "KRW/kg",
+      "price": "295",
+      "change": null,
+      "pct": -6.35,
+      "period": "월간",
+      "src": "한국물가협회",
+      "date": "2026-12-01",
+      "dateLabel": "2026.12",
+      "url": "https://www.kprc.or.kr/main.do"
+     }
+    ]
+   },
+   {
+    "label": "석유화학",
+    "rows": [
+     {
+      "item": "나프타 (일본 CFR)",
+      "unit": "USD/ton",
+      "price": "819.00",
+      "change": "-11",
+      "pct": -1.33,
+      "period": "일간",
+      "src": "산업통상부",
+      "date": "2026-12-02",
+      "url": "https://www.motir.go.kr/kor/contents/103"
+     },
+     {
+      "item": "나프타 (싱가포르 FOB)",
+      "unit": "USD/bbl",
+      "price": "90.66",
+      "change": "+2.27",
+      "pct": null,
+      "period": "일간",
+      "src": "페트로넷",
+      "date": "2026-12-02",
+      "url": "https://www.petronet.co.kr/v3/index.jsp"
+     },
+     {
+      "item": "에틸렌 (한국 FOB)",
+      "unit": "USD/ton",
+      "price": "1,200.00",
+      "change": "-50",
+      "pct": -4.0,
+      "period": "주간",
+      "src": "산업통상부",
+      "date": "2026-12-02",
+      "url": "https://www.motir.go.kr/kor/contents/103"
+     },
+     {
+      "item": "폴리프로필렌 PP 수지용 일반 (한국, 전월 대비)",
+      "unit": "KRW/ton",
+      "price": "2,300,000",
+      "change": null,
+      "pct": 4.55,
+      "period": "월간",
+      "src": "한국물가협회",
+      "date": "2026-12-01",
+      "dateLabel": "2026.12",
+      "url": "https://www.kprc.or.kr/main.do"
+     }
+    ]
+   },
+   {
+    "label": "비철금속",
+    "rows": [
+     {
+      "item": "전기동 (LME 현물)",
+      "unit": "USD/ton",
+      "price": "12,296.50",
+      "change": "+4.50",
+      "pct": 0.04,
+      "period": "일간",
+      "src": "산업통상부·KOMIS",
+      "date": "2026-12-02",
+      "url": "https://www.motir.go.kr/kor/contents/103"
+     },
+     {
+      "item": "알루미늄 (LME 현물)",
+      "unit": "USD/ton",
+      "price": "2,961.00",
+      "change": "+56",
+      "pct": 1.93,
+      "period": "일간",
+      "src": "산업통상부·KOMIS",
+      "date": "2026-12-02",
+      "url": "https://www.motir.go.kr/kor/contents/103"
+     },
+     {
+      "item": "니켈 (LME 현물)",
+      "unit": "USD/ton",
+      "price": "15,650.00",
+      "change": "-380",
+      "pct": -2.37,
+      "period": "일간",
+      "src": "산업통상부·KOMIS",
+      "date": "2026-12-02",
+      "url": "https://www.motir.go.kr/kor/contents/103"
+     },
+     {
+      "item": "아연 (LME 현물)",
+      "unit": "USD/ton",
+      "price": "3,711.00",
+      "change": "+4",
+      "pct": 0.11,
+      "period": "일간",
+      "src": "산업통상부·KOMIS",
+      "date": "2026-12-02",
+      "url": "https://www.motir.go.kr/kor/contents/103"
+     },
+     {
+      "item": "납 (LME 현물)",
+      "unit": "USD/ton",
+      "price": "1,856.00",
+      "change": "+13",
+      "pct": 0.71,
+      "period": "일간",
+      "src": "산업통상부·KOMIS",
+      "date": "2026-12-02",
+      "url": "https://www.motir.go.kr/kor/contents/103"
+     },
+     {
+      "item": "주석 (LME 현물)",
+      "unit": "USD/ton",
+      "price": "41,900.00",
+      "change": "+850",
+      "pct": 2.07,
+      "period": "일간",
+      "src": "KOMIS",
+      "date": "2026-12-02",
+      "url": "https://www.komis.or.kr/Komis/RsrcPrice/BaseMetals"
+     },
+     {
+      "item": "전기동 Cu 99.99% (한국 도매, 전월 대비)",
+      "unit": "KRW/ton",
+      "price": "21,338,700",
+      "change": null,
+      "pct": -1.24,
+      "period": "월간",
+      "src": "한국물가협회",
+      "date": "2026-12-01",
+      "dateLabel": "2026.12",
+      "url": "https://www.kprc.or.kr/main.do"
+     }
+    ]
+   },
+   {
+    "label": "펄프·종이",
+    "rows": [
+     {
+      "item": "펄프 SBHK (한국 고시가)",
+      "unit": "USD/ton",
+      "price": "785.00",
+      "change": "+25",
+      "pct": 3.29,
+      "period": "월간",
+      "src": "산업통상부",
+      "date": "2026-12-02",
+      "url": "https://www.motir.go.kr/kor/contents/103"
+     },
+     {
+      "item": "OCC 폐골판지 (한국 국내가)",
+      "unit": "KRW/kg",
+      "price": "93.90",
+      "change": "+0.40",
+      "pct": 0.43,
+      "period": "월간",
+      "src": "산업통상부",
+      "date": "2026-12-02",
+      "url": "https://www.motir.go.kr/kor/contents/103"
+     }
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "motie",
+    "name": "산업통상부 원자재가격정보",
+    "access": "무료",
+    "url": "https://www.motir.go.kr/kor/contents/103",
+    "what": "에너지·철강·석유화학·비철금속·펄프·종이 16종을 일간·주간·월간으로 공개합니다. 현지시각 2026년 12월 2일 기준 값 16종을 위 표에 넣었습니다. 경로는 정책·정보 → 통계정보 → 원자재가격정보이고, 기존 주소 motie.go.kr 은 산업통상부 개편 뒤 motir.go.kr 로 넘어갑니다."
+   },
+   {
+    "id": "komis",
+    "name": "한국자원정보서비스 KOMIS",
+    "access": "무료",
+    "url": "https://www.komis.or.kr/Komis/RsrcPrice/BaseMetals",
+    "what": "광물가격(비철 6종·희소금속)·광물종합지수·시장전망지표를 로그인 없이 공개합니다. LME 현물 기준 12월 2일 주석 41,900달러를 확인해 표에 넣었습니다. 경로는 광물자원가격 → 비철금속입니다."
+   },
+   {
+    "id": "petronet",
+    "name": "한국석유공사 페트로넷",
+    "access": "일부 무료",
+    "url": "https://www.petronet.co.kr/v3/index.jsp",
+    "what": "국제원유(WTI·브렌트·두바이)·국제제품(휘발유·경유·등유·나프타)·국내 주유소·LPG 주간가격을 공개합니다. 12월 2일 국제유가 3종과 나프타(싱가포르 FOB)를 표에 넣었습니다. 심층 분석 자료 일부는 유료입니다."
+   },
+   {
+    "id": "koris",
+    "name": "유통물가 (한국응용통계연구원)",
+    "access": "유료",
+    "url": "https://www.koris.or.kr/",
+    "what": "구리·알루미늄·아연 가격과 변동 추이를 회원에게 제공합니다. 메인 화면에도 구리·알루미늄·아연과 금 소매가가 보이지만 기준일이 적혀 있지 않고 최근 LME 값과 크게 달라(구리 11,703달러) 기준일을 확인할 수 없어 표에는 넣지 않았습니다."
+   },
+   {
+    "id": "kprc",
+    "name": "한국물가협회",
+    "access": "유료",
+    "url": "https://www.kprc.or.kr/main.do",
+    "what": "물가자료 인터넷 회원제(연 27만 원)로 20만 품목을 제공합니다. 다만 메인 화면에 2026년 12월 주요품목 가격변동 현황을 무료로 보여 주므로 PP·전기동·고철 3종을 표에 넣었습니다."
+   }
+  ],
+  "notes": [
+   "표의 값은 각 사이트가 공개한 화면 그대로이고, 계산하거나 추정한 값은 없습니다. 등락률을 표시하지 않은 품목은 —로 두었습니다.",
+   "같은 품목이라도 기준이 다릅니다. 산업통상부 나프타는 일본 CFR(USD/ton), 페트로넷 나프타는 싱가포르 FOB(USD/bbl)이고, LME 값은 산업통상부·KOMIS 모두 12월 2일 현물입니다. 이 페이지의 중국 현물(SunSirs)·관세청 단가와도 기준이 다르니 계약·견적에는 어느 기준인지 확인하세요.",
+   "정부·공공 5곳은 공정거래조정원 하도급대금 연동 확산 지원본부의 「원재료 가격정보 제공 사이트」 안내를 기준으로 골랐습니다. 값은 영업일마다 갱신되고, 한국물가협회 주요품목은 매월 초에 바뀝니다."
+  ]
+ }
 };

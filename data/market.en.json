@@ -2868,5 +2868,335 @@
   "The LME inventory, precious metals (gold and silver) prices, and weekly and monthly market status comments on the association site could not be confirmed in the public menu. The statistical information sub-statistics screen of the non-ferrous metal statistics and price information bulletin board could not be opened due to a server error (VBScript 800a0009), so only the price and statistics data posted in the bulletin board was used.",
   "Recycled raw materials are monthly published values ​​from the Korea Environment Corporation’s “Recyclable Resources Price Survey” (National Approved Statistics No. 392001). It is surveyed on the 10th of each month and announced on the 26th, and the unit is KRW/kg (including value-added tax, excluding logistics costs) and is the national average. Waste paper and steel scrap are the purchase price of unprocessed raw materials from intermediate processing companies, and waste plastic, waste glass bottles, and waste metal cans are the sales price after intermediate processing, so the actual transaction price may be different even for the same item. The November 2026 version was posted on the Circulating Resources Information Center on November 25, and ABS flakes were omitted from the table as they were not announced (-).",
   "Chinese spot is the SunSirs daily list (12/1) value. PP 9,783.33 yuan (+3.2%), LDPE 11,100.00 yuan (+2.2%), HDPE 10,125.00 yuan (+0.8%), PVC 5,155.00 yuan (+1.4%), ABS 11,600.00 yuan (+0.6%), benzene 7,443.33 yuan (+0.5%), toluene 5,716.67 yuan (−2.0%), styrene monomer 9,014.00 yuan (−0.5%), propylene 9,164.00 yuan (+0.8%), and PC 13,683.33 yuan (−0.5%). PMMA is flat. Ethylene was not on the SunSirs list, so I switched to 隆众资讯 Daily (8,900 yuan in East China, 1,195 dollars in CFR Northeast Asia)."
- ]
+ ],
+ "officialSources": {
+  "updatedAt": "2026-12-03T11:20:00+09:00",
+  "asOf": "2026-12-02",
+  "checkedAt": "2026-12-03 11:05 KST",
+  "groups": [
+   {
+    "label": "Crude and energy",
+    "rows": [
+     {
+      "item": "Dubai crude (Singapore FOB spot)",
+      "unit": "USD/bbl",
+      "price": "89.60",
+      "change": "+4.19",
+      "pct": 4.91,
+      "period": "Daily",
+      "src": "MOTIR · Petronet",
+      "date": "2026-12-02",
+      "url": "https://www.motir.go.kr/kor/contents/103"
+     },
+     {
+      "item": "WTI (NYMEX)",
+      "unit": "USD/bbl",
+      "price": "86.99",
+      "change": "+0.58",
+      "pct": null,
+      "period": "Daily",
+      "src": "Petronet",
+      "date": "2026-12-02",
+      "url": "https://www.petronet.co.kr/v3/index.jsp"
+     },
+     {
+      "item": "Brent (ICE)",
+      "unit": "USD/bbl",
+      "price": "95.33",
+      "change": "+0.54",
+      "pct": null,
+      "period": "Daily",
+      "src": "Petronet",
+      "date": "2026-12-02",
+      "url": "https://www.petronet.co.kr/v3/index.jsp"
+     },
+     {
+      "item": "LNG (Korea import price, CIF)",
+      "unit": "USD/ton",
+      "price": "906.93",
+      "change": "+53.24",
+      "pct": 6.24,
+      "period": "Monthly",
+      "src": "MOTIR",
+      "date": "2026-12-02",
+      "url": "https://www.motir.go.kr/kor/contents/103"
+     },
+     {
+      "item": "Thermal coal, Global Coal Index (Newcastle, Australia)",
+      "unit": "USD/ton",
+      "price": "154.51",
+      "change": "+7.96",
+      "pct": 5.43,
+      "period": "Weekly",
+      "src": "MOTIR",
+      "date": "2026-12-02",
+      "url": "https://www.motir.go.kr/kor/contents/103"
+     }
+    ]
+   },
+   {
+    "label": "Steel",
+    "rows": [
+     {
+      "item": "Hot-rolled coil 3.0x4x8mm (Korea wholesale)",
+      "unit": "KRW/ton",
+      "price": "988,200",
+      "change": null,
+      "pct": null,
+      "period": "Monthly",
+      "src": "MOTIR",
+      "date": "2026-12-02",
+      "url": "https://www.motir.go.kr/kor/contents/103"
+     },
+     {
+      "item": "Steel scrap, pig-iron grade (Seoul wholesale)",
+      "unit": "KRW/ton",
+      "price": "345,000",
+      "change": "-20,000",
+      "pct": -5.48,
+      "period": "Monthly",
+      "src": "MOTIR",
+      "date": "2026-12-02",
+      "url": "https://www.motir.go.kr/kor/contents/103"
+     },
+     {
+      "item": "Iron ore 61% (north China CFR)",
+      "unit": "USD/ton",
+      "price": "92.70",
+      "change": "+1.20",
+      "pct": 1.31,
+      "period": "Daily",
+      "src": "MOTIR",
+      "date": "2026-12-02",
+      "url": "https://www.motir.go.kr/kor/contents/103"
+     },
+     {
+      "item": "Coking coal (Australia FOB)",
+      "unit": "USD/ton",
+      "price": "249.00",
+      "change": null,
+      "pct": null,
+      "period": "Daily",
+      "src": "MOTIR",
+      "date": "2026-12-02",
+      "url": "https://www.motir.go.kr/kor/contents/103"
+     },
+     {
+      "item": "Heavy scrap A, purchase price (Korea, month on month)",
+      "unit": "KRW/kg",
+      "price": "295",
+      "change": null,
+      "pct": -6.35,
+      "period": "Monthly",
+      "src": "Korea Price Research Center",
+      "date": "2026-12-01",
+      "dateLabel": "2026.12",
+      "url": "https://www.kprc.or.kr/main.do"
+     }
+    ]
+   },
+   {
+    "label": "Petrochemicals",
+    "rows": [
+     {
+      "item": "Naphtha (Japan CFR)",
+      "unit": "USD/ton",
+      "price": "819.00",
+      "change": "-11",
+      "pct": -1.33,
+      "period": "Daily",
+      "src": "MOTIR",
+      "date": "2026-12-02",
+      "url": "https://www.motir.go.kr/kor/contents/103"
+     },
+     {
+      "item": "Naphtha (Singapore FOB)",
+      "unit": "USD/bbl",
+      "price": "90.66",
+      "change": "+2.27",
+      "pct": null,
+      "period": "Daily",
+      "src": "Petronet",
+      "date": "2026-12-02",
+      "url": "https://www.petronet.co.kr/v3/index.jsp"
+     },
+     {
+      "item": "Ethylene (Korea FOB)",
+      "unit": "USD/ton",
+      "price": "1,200.00",
+      "change": "-50",
+      "pct": -4.0,
+      "period": "Weekly",
+      "src": "MOTIR",
+      "date": "2026-12-02",
+      "url": "https://www.motir.go.kr/kor/contents/103"
+     },
+     {
+      "item": "Polypropylene, general resin grade (Korea, month on month)",
+      "unit": "KRW/ton",
+      "price": "2,300,000",
+      "change": null,
+      "pct": 4.55,
+      "period": "Monthly",
+      "src": "Korea Price Research Center",
+      "date": "2026-12-01",
+      "dateLabel": "2026.12",
+      "url": "https://www.kprc.or.kr/main.do"
+     }
+    ]
+   },
+   {
+    "label": "Non-ferrous metals",
+    "rows": [
+     {
+      "item": "Copper cathode (LME cash)",
+      "unit": "USD/ton",
+      "price": "12,296.50",
+      "change": "+4.50",
+      "pct": 0.04,
+      "period": "Daily",
+      "src": "MOTIR · KOMIS",
+      "date": "2026-12-02",
+      "url": "https://www.motir.go.kr/kor/contents/103"
+     },
+     {
+      "item": "Aluminium (LME cash)",
+      "unit": "USD/ton",
+      "price": "2,961.00",
+      "change": "+56",
+      "pct": 1.93,
+      "period": "Daily",
+      "src": "MOTIR · KOMIS",
+      "date": "2026-12-02",
+      "url": "https://www.motir.go.kr/kor/contents/103"
+     },
+     {
+      "item": "Nickel (LME cash)",
+      "unit": "USD/ton",
+      "price": "15,650.00",
+      "change": "-380",
+      "pct": -2.37,
+      "period": "Daily",
+      "src": "MOTIR · KOMIS",
+      "date": "2026-12-02",
+      "url": "https://www.motir.go.kr/kor/contents/103"
+     },
+     {
+      "item": "Zinc (LME cash)",
+      "unit": "USD/ton",
+      "price": "3,711.00",
+      "change": "+4",
+      "pct": 0.11,
+      "period": "Daily",
+      "src": "MOTIR · KOMIS",
+      "date": "2026-12-02",
+      "url": "https://www.motir.go.kr/kor/contents/103"
+     },
+     {
+      "item": "Lead (LME cash)",
+      "unit": "USD/ton",
+      "price": "1,856.00",
+      "change": "+13",
+      "pct": 0.71,
+      "period": "Daily",
+      "src": "MOTIR · KOMIS",
+      "date": "2026-12-02",
+      "url": "https://www.motir.go.kr/kor/contents/103"
+     },
+     {
+      "item": "Tin (LME cash)",
+      "unit": "USD/ton",
+      "price": "41,900.00",
+      "change": "+850",
+      "pct": 2.07,
+      "period": "Daily",
+      "src": "KOMIS",
+      "date": "2026-12-02",
+      "url": "https://www.komis.or.kr/Komis/RsrcPrice/BaseMetals"
+     },
+     {
+      "item": "Copper cathode Cu 99.99% (Korea wholesale, month on month)",
+      "unit": "KRW/ton",
+      "price": "21,338,700",
+      "change": null,
+      "pct": -1.24,
+      "period": "Monthly",
+      "src": "Korea Price Research Center",
+      "date": "2026-12-01",
+      "dateLabel": "2026.12",
+      "url": "https://www.kprc.or.kr/main.do"
+     }
+    ]
+   },
+   {
+    "label": "Pulp and paper",
+    "rows": [
+     {
+      "item": "Pulp SBHK (Korea list price)",
+      "unit": "USD/ton",
+      "price": "785.00",
+      "change": "+25",
+      "pct": 3.29,
+      "period": "Monthly",
+      "src": "MOTIR",
+      "date": "2026-12-02",
+      "url": "https://www.motir.go.kr/kor/contents/103"
+     },
+     {
+      "item": "OCC old corrugated containers (Korea domestic price)",
+      "unit": "KRW/kg",
+      "price": "93.90",
+      "change": "+0.40",
+      "pct": 0.43,
+      "period": "Monthly",
+      "src": "MOTIR",
+      "date": "2026-12-02",
+      "url": "https://www.motir.go.kr/kor/contents/103"
+     }
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "id": "motie",
+    "name": "MOTIR commodity price information",
+    "access": "Free",
+    "url": "https://www.motir.go.kr/kor/contents/103",
+    "what": "Publishes 16 items across energy, steel, petrochemicals, non-ferrous metals, and pulp and paper on daily, weekly and monthly cycles. All 16 values as of 2 December 2026 (local time) are in the table above. Path: Policy and information → Statistics → Commodity prices; the old motie.go.kr address now redirects to motir.go.kr after the ministry's reorganisation."
+   },
+   {
+    "id": "komis",
+    "name": "KOMIS (Korea resource information service)",
+    "access": "Free",
+    "url": "https://www.komis.or.kr/Komis/RsrcPrice/BaseMetals",
+    "what": "Mineral prices (six non-ferrous metals and rare metals), the composite mineral index and market outlook indicators are open without a login. We checked tin at 41,900 dollars on the LME cash basis for 2 December and added it to the table. Path: Mineral prices → Non-ferrous metals."
+   },
+   {
+    "id": "petronet",
+    "name": "Petronet (Korea National Oil Corporation)",
+    "access": "Partly free",
+    "url": "https://www.petronet.co.kr/v3/index.jsp",
+    "what": "Publishes international crude (WTI, Brent, Dubai), refined products (gasoline, diesel, kerosene, naphtha) and Korean pump and LPG weekly prices. We added the three crude benchmarks and naphtha (Singapore FOB) for 2 December. Some in-depth analysis is paid."
+   },
+   {
+    "id": "koris",
+    "name": "Yutong Mulga (Korea Applied Statistics Institute)",
+    "access": "Paid",
+    "url": "https://www.koris.or.kr/",
+    "what": "Provides copper, aluminium and zinc prices with trend charts to members. Its front page does show copper, aluminium, zinc and retail gold prices, but with no date stated and far from recent LME levels (copper 11,703 dollars), so the date could not be established and we left them out of the table."
+   },
+   {
+    "id": "kprc",
+    "name": "Korea Price Research Center",
+    "access": "Paid",
+    "url": "https://www.kprc.or.kr/main.do",
+    "what": "Its price database covers 200,000 items on a paid internet membership (270,000 won a year). Because the front page shows the December 2026 price changes for key items free of charge, we added PP, copper cathode and scrap to the table."
+   }
+  ],
+  "notes": [
+   "Every figure is exactly what each site publishes on screen; nothing was calculated or estimated. Items without a published change rate show —.",
+   "The same item can be quoted on different bases. MOTIR's naphtha is Japan CFR (USD/ton) while Petronet's is Singapore FOB (USD/bbl), and the LME figures are cash prices for 2 December on both MOTIR and KOMIS. They also differ from the Chinese spot (SunSirs) and Korea Customs unit prices on this page, so check the basis before using them in a contract or quotation.",
+   "The five public sources follow the guide to raw-material price sites published by the sub-contract price linkage support team of the Korea Fair Trade Mediation Agency. Values refresh each business day, and the Korea Price Research Center's key items change early each month."
+  ]
+ }
 }
