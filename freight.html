@@ -28,7 +28,7 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="assets/css/style.css?v=20261202a">
 <link rel="stylesheet" href="assets/css/monetize.css?v=20261123m">
-<link rel="stylesheet" href="assets/css/freight.css?v=20261127b">
+<link rel="stylesheet" href="assets/css/freight.css?v=20261203a">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -272,6 +272,250 @@
         </table>
       </div>
       <p class="fr-rank-note" id="fr-rank-note"></p>
+      <p class="fr-quote-jump"><a href="#freight-quote">이 결과로 실제 운임까지 확인하려면 — 제휴 포워더 3~5곳 비교 견적 (무료)</a></p>
+    </section>
+
+    <!-- 맞춤 물류 비교 견적 (조건부 폼) -->
+    <section class="fr-quote" id="freight-quote" aria-labelledby="fr-quote-title">
+      <div class="fr-sec-head">
+        <h2 id="fr-quote-title">맞춤 물류 비교 견적 요청</h2>
+        <span>무료 · 제휴 포워더 3~5곳 비교</span>
+      </div>
+      <p class="fr-quote-lead">계산기로 대략의 비용을 잡았다면, 실제 운임은 조건에 따라 크게 달라집니다. 필요한 서비스만 골라 아는 항목만 적어 주세요. 접수 내용은 INSIGHT BRIEF 물류 견적 데스크가 확인하고, 제휴 포워더 3~5곳의 조건을 모아 비교해 회신합니다. 견적 요청과 비교는 무료이고, 계약과 비용은 요청자와 포워더가 직접 정합니다.</p>
+      <ol class="fr-quote-steps">
+        <li><b>01</b> 필요 서비스 체크</li>
+        <li><b>02</b> 아는 항목만 입력 (모르면 ‘잘 모름’)</li>
+        <li><b>03</b> 영업일 1~2일 내 비교 회신</li>
+      </ol>
+
+      <form class="fq-form" id="fq-form" data-ib-freight-quote novalidate>
+        <fieldset class="fq-set">
+          <legend><span class="fq-n">01</span> 기본 정보 <small>필수 항목</small></legend>
+          <div class="fq-grid">
+            <div class="fq-field">
+              <label for="fq-dir">수출 / 수입 <span class="req">*</span></label>
+              <select id="fq-dir" name="direction">
+                <option value="import">수입 (한국으로 들어오는 화물)</option>
+                <option value="export">수출 (한국에서 나가는 화물)</option>
+                <option value="unknown">잘 모름 — 상담 요청</option>
+              </select>
+            </div>
+            <div class="fq-field">
+              <label for="fq-commodity">품목명 <span class="req">*</span></label>
+              <input type="text" id="fq-commodity" name="commodity" maxlength="60" autocomplete="off" placeholder="예: PC 재생원료, 플라스틱 스크랩, 펠릿">
+            </div>
+            <div class="fq-field">
+              <label for="fq-special">특수 화물 여부</label>
+              <select id="fq-special" name="special">
+                <option value="general">일반 화물</option>
+                <option value="dangerous">위험물 · 화학</option>
+                <option value="reefer">냉동 · 냉장</option>
+                <option value="waste">폐기물</option>
+                <option value="unknown">잘 모름 — 상담 요청</option>
+              </select>
+            </div>
+            <div class="fq-field">
+              <label for="fq-weight">총 중량 / 부피</label>
+              <input type="text" id="fq-weight" name="weight" maxlength="60" autocomplete="off" placeholder="예: 월 200톤 / 20CBM / 12 PLT">
+              <label class="fq-check fq-check--sub" for="fq-weight-unknown"><input type="checkbox" id="fq-weight-unknown" name="weight_unknown" value="1"> 모름 — 상담으로 확인</label>
+            </div>
+          </div>
+          <div class="fq-field fq-field--wide">
+            <span class="fq-label">필요한 서비스 <span class="req">*</span> <small>고른 항목만 아래에 펼쳐집니다</small></span>
+            <div class="fq-services">
+              <label class="fq-check"><input type="checkbox" name="services" value="sea" data-fq-open="sea"> 해상운임 (FCL·LCL)</label>
+              <label class="fq-check"><input type="checkbox" name="services" value="inland" data-fq-open="inland"> 내륙운송</label>
+              <label class="fq-check"><input type="checkbox" name="services" value="handling" data-fq-open="handling"> 상하차 (배닝·디배닝)</label>
+              <label class="fq-check"><input type="checkbox" name="services" value="warehouse" data-fq-open="warehouse"> 창고 보관</label>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset class="fq-set fq-cond" data-fq-panel="sea" hidden>
+          <legend><span class="fq-n">02</span> 해상운임 <small>아는 항목만</small></legend>
+          <div class="fq-grid">
+            <div class="fq-field">
+              <label for="fq-pol">출발항 (POL)</label>
+              <input type="text" id="fq-pol" name="pol" maxlength="40" autocomplete="off" placeholder="예: 상하이, 호치민">
+            </div>
+            <div class="fq-field">
+              <label for="fq-pod">도착항 (POD)</label>
+              <input type="text" id="fq-pod" name="pod" maxlength="40" autocomplete="off" placeholder="예: 부산, 인천">
+            </div>
+            <div class="fq-field">
+              <label for="fq-sea-type">선적 방식</label>
+              <select id="fq-sea-type" name="sea_type">
+                <option value="fcl20">FCL 20ft</option>
+                <option value="fcl40">FCL 40ft</option>
+                <option value="fcl40hq" selected>FCL 40ft HQ</option>
+                <option value="lcl">LCL (소량·혼재)</option>
+                <option value="unknown">잘 모름 — 상담 요청</option>
+              </select>
+            </div>
+            <div class="fq-field">
+              <label for="fq-sea-qty">수량</label>
+              <input type="text" id="fq-sea-qty" name="sea_qty" maxlength="40" autocomplete="off" placeholder="예: 2대 / 8CBM">
+            </div>
+            <div class="fq-field">
+              <label for="fq-etd">희망 출항일 (ETD)</label>
+              <input type="text" id="fq-etd" name="etd" maxlength="40" autocomplete="off" placeholder="예: 2026-12-15 / 12월 중순">
+            </div>
+            <div class="fq-field">
+              <label for="fq-incoterms">인코텀즈 (Incoterms)</label>
+              <select id="fq-incoterms" name="incoterms">
+                <option value="FOB" selected>FOB</option>
+                <option value="CIF">CIF</option>
+                <option value="EXW">EXW</option>
+                <option value="unknown">잘 모름 — 상담 요청</option>
+              </select>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset class="fq-set fq-cond" data-fq-panel="inland" hidden>
+          <legend><span class="fq-n">03</span> 내륙운송 <small>아는 항목만</small></legend>
+          <div class="fq-grid">
+            <div class="fq-field">
+              <label for="fq-from">상차지</label>
+              <input type="text" id="fq-from" name="inland_from" maxlength="60" autocomplete="off" placeholder="시·구·동 예: 부산 사하구 신평동">
+            </div>
+            <div class="fq-field">
+              <label for="fq-to">하차지</label>
+              <input type="text" id="fq-to" name="inland_to" maxlength="60" autocomplete="off" placeholder="시·구·동 예: 김해시 주촌면">
+            </div>
+            <div class="fq-field">
+              <label for="fq-inland-when">희망 일시</label>
+              <input type="text" id="fq-inland-when" name="inland_when" maxlength="40" autocomplete="off" placeholder="예: 12월 18일 오전">
+            </div>
+            <div class="fq-field">
+              <label for="fq-inland-wait">대기 작업 여부</label>
+              <select id="fq-inland-wait" name="inland_wait">
+                <option value="no">대기 없이 상·하차만</option>
+                <option value="yes">대기 있음 (현장 작업 후 출발)</option>
+                <option value="unknown">잘 모름 — 상담 요청</option>
+              </select>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset class="fq-set fq-cond" data-fq-panel="handling" hidden>
+          <legend><span class="fq-n">04</span> 상하차 (배닝·디배닝) <small>아는 항목만</small></legend>
+          <div class="fq-grid">
+            <div class="fq-field">
+              <label for="fq-handle-type">작업 구분</label>
+              <select id="fq-handle-type" name="handling_type">
+                <option value="load">상차 (배닝)</option>
+                <option value="unload">하차 (디배닝)</option>
+                <option value="both">둘 다</option>
+                <option value="unknown">잘 모름 — 상담 요청</option>
+              </select>
+            </div>
+            <div class="fq-field">
+              <label for="fq-pack">포장 상태</label>
+              <select id="fq-pack" name="pack">
+                <option value="pallet">팔레트</option>
+                <option value="tonbag">톤백</option>
+                <option value="box">낱개 박스</option>
+                <option value="unknown">잘 모름 — 상담 요청</option>
+              </select>
+            </div>
+            <div class="fq-field">
+              <label for="fq-equip">현장 장비</label>
+              <select id="fq-equip" name="equip">
+                <option value="dock">도크 있음</option>
+                <option value="forklift">지게차 있음</option>
+                <option value="none">없음 (사람 손작업)</option>
+                <option value="unknown">잘 모름 — 상담 요청</option>
+              </select>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset class="fq-set fq-cond" data-fq-panel="warehouse" hidden>
+          <legend><span class="fq-n">05</span> 창고 보관 <small>아는 항목만</small></legend>
+          <div class="fq-grid">
+            <div class="fq-field">
+              <label for="fq-wh-type">창고 유형</label>
+              <select id="fq-wh-type" name="wh_type">
+                <option value="normal">일반 창고</option>
+                <option value="bonded">보세 창고</option>
+                <option value="hazmat">위험물 창고</option>
+                <option value="cold">냉동 · 냉장</option>
+                <option value="unknown">잘 모름 — 상담 요청</option>
+              </select>
+            </div>
+            <div class="fq-field">
+              <label for="fq-wh-area">희망 지역</label>
+              <select id="fq-wh-area" name="wh_area">
+                <option value="busan">부산항 인근</option>
+                <option value="incheon">인천 · 평택항 인근</option>
+                <option value="inland">내륙 (공장·시내 인근)</option>
+                <option value="unknown">잘 모름 — 상담 요청</option>
+              </select>
+            </div>
+            <div class="fq-field">
+              <label for="fq-wh-period">예상 보관 기간</label>
+              <input type="text" id="fq-wh-period" name="wh_period" maxlength="30" autocomplete="off" placeholder="예: 30일 / 3개월">
+            </div>
+            <div class="fq-field">
+              <label for="fq-wh-plt">예상 팔레트(PLT) 수</label>
+              <input type="text" id="fq-wh-plt" name="wh_plt" maxlength="30" autocomplete="off" placeholder="예: 12 PLT">
+            </div>
+            <div class="fq-field">
+              <label for="fq-wh-work">부가 작업</label>
+              <select id="fq-wh-work" name="wh_work">
+                <option value="none">없음 (보관만)</option>
+                <option value="split">소분 · 재포장</option>
+                <option value="label">라벨링</option>
+                <option value="inspect">검수 · 사진 촬영</option>
+                <option value="unknown">잘 모름 — 상담 요청</option>
+              </select>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset class="fq-set">
+          <legend><span class="fq-n">06</span> 회신 받을 곳 <small>전화·이메일 중 하나는 필수</small></legend>
+          <div class="fq-grid">
+            <div class="fq-field">
+              <label for="fq-name">회사 · 성함 <span class="opt">(선택)</span></label>
+              <input type="text" id="fq-name" name="name" maxlength="60" autocomplete="organization" placeholder="예: ○○상사 김 대리">
+            </div>
+            <div class="fq-field">
+              <label for="fq-phone">휴대전화 <span class="opt">(선택)</span></label>
+              <input type="tel" id="fq-phone" name="phone" maxlength="30" autocomplete="tel" inputmode="tel" placeholder="010-0000-0000">
+            </div>
+            <div class="fq-field">
+              <label for="fq-email">이메일 <span class="opt">(선택)</span></label>
+              <input type="email" id="fq-email" name="email" maxlength="80" autocomplete="email" placeholder="name@company.com">
+            </div>
+            <div class="fq-field">
+              <label for="fq-kakao">카카오톡 ID <span class="opt">(선택)</span></label>
+              <input type="text" id="fq-kakao" name="kakao" maxlength="40" autocomplete="off" placeholder="카카오톡으로 받을 때만">
+            </div>
+            <div class="fq-field">
+              <label for="fq-reply">희망 회신 방식</label>
+              <select id="fq-reply" name="reply">
+                <option value="kakao">카카오톡</option>
+                <option value="email">이메일</option>
+                <option value="phone">전화</option>
+              </select>
+            </div>
+          </div>
+          <div class="fq-field fq-field--wide">
+            <label for="fq-note">요청 사항 <span class="opt">(선택)</span></label>
+            <textarea id="fq-note" name="note" rows="3" maxlength="600" placeholder="예: 12월 넷째 주 선적 희망, 수입신고 대행 포함 견적, 예전에 받은 운임은 40HQ 기준 US$1,850이었습니다"></textarea>
+          </div>
+        </fieldset>
+
+        <p class="fq-note">남긴 이름·연락처는 견적 회신에만 쓰고, 목적을 이루면 파기합니다. 접수 내용은 인사이트 브리프 물류 견적 데스크가 확인한 뒤 제휴 포워더에 전달하며, 광고성 연락을 하지 않습니다.</p>
+        <p class="mo-msg" data-fq-msg role="status" aria-live="polite" hidden></p>
+        <div class="fq-actions">
+          <button class="btn btn-accent" type="submit">무료로 비교 견적 요청</button>
+          <span class="fq-actions-meta">포워더 3~5곳 비교 · 영업일 1~2일 내 회신</span>
+        </div>
+      </form>
+      <p class="fq-done" data-fq-done hidden></p>
     </section>
 
     <!-- 선사 허브 -->
@@ -423,6 +667,7 @@
 <div class="fr-toast" id="fr-toast" role="status" aria-live="polite"></div>
 <script src="assets/js/monetize.js?v=20261129c" defer></script>
 <script src="assets/js/freight.js?v=20261127b" defer></script>
+<script src="assets/js/freight-quote.js?v=20261203a" defer></script>
 <script src="assets/js/nav.js?v=20261124c"></script>
 <!-- IB:CHAT-FLOAT -->
 <script src="assets/js/chat-float.js?v=20261124c" defer></script>

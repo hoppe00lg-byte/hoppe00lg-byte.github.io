@@ -28,7 +28,7 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="../assets/css/style.css?v=20261202a">
 <link rel="stylesheet" href="../assets/css/monetize.css?v=20261123m">
-<link rel="stylesheet" href="../assets/css/freight.css?v=20261127b">
+<link rel="stylesheet" href="../assets/css/freight.css?v=20261203a">
 <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@type": "WebApplication",
@@ -277,6 +277,250 @@
         </table>
       </div>
       <p class="fr-rank-note" id="fr-rank-note"></p>
+      <p class="fr-quote-jump"><a href="#freight-quote">Want the real rate as well? Free comparison quotes from 3–5 partner forwarders</a></p>
+    </section>
+
+    <!-- 맞춤 물류 비교 견적 (조건부 폼) -->
+    <section class="fr-quote" id="freight-quote" aria-labelledby="fr-quote-title">
+      <div class="fr-sec-head">
+        <h2 id="fr-quote-title">Request a tailored freight quote</h2>
+        <span>Free · 3–5 partner forwarders compared</span>
+      </div>
+      <p class="fr-quote-lead">If the calculator gave you a rough number, the real rate still depends heavily on the terms. Tick only the services you need and fill in only what you know. The INSIGHT BRIEF freight desk reviews each request, collects terms from 3–5 partner forwarders and replies with a comparison. Requesting and comparing is free; the contract and the cost are agreed directly between you and the forwarder.</p>
+      <ol class="fr-quote-steps">
+        <li><b>01</b> Pick your services</li>
+        <li><b>02</b> Fill in only what you know (or “not sure”)</li>
+        <li><b>03</b> Comparison back in 1–2 business days</li>
+      </ol>
+
+      <form class="fq-form" id="fq-form" data-ib-freight-quote novalidate>
+        <fieldset class="fq-set">
+          <legend><span class="fq-n">01</span> Basics <small>required</small></legend>
+          <div class="fq-grid">
+            <div class="fq-field">
+              <label for="fq-dir">Export / import <span class="req">*</span></label>
+              <select id="fq-dir" name="direction">
+                <option value="import">Import (cargo coming into Korea)</option>
+                <option value="export">Export (cargo leaving Korea)</option>
+                <option value="unknown">Not sure — please advise</option>
+              </select>
+            </div>
+            <div class="fq-field">
+              <label for="fq-commodity">Item name <span class="req">*</span></label>
+              <input type="text" id="fq-commodity" name="commodity" maxlength="60" autocomplete="off" placeholder="e.g. recycled PC resin, plastic scrap, pellets">
+            </div>
+            <div class="fq-field">
+              <label for="fq-special">Special cargo</label>
+              <select id="fq-special" name="special">
+                <option value="general">General cargo</option>
+                <option value="dangerous">Dangerous goods / chemicals</option>
+                <option value="reefer">Frozen / chilled</option>
+                <option value="waste">Waste</option>
+                <option value="unknown">Not sure — please advise</option>
+              </select>
+            </div>
+            <div class="fq-field">
+              <label for="fq-weight">Total weight / volume</label>
+              <input type="text" id="fq-weight" name="weight" maxlength="60" autocomplete="off" placeholder="e.g. 200 t per month / 20 CBM / 12 PLT">
+              <label class="fq-check fq-check--sub" for="fq-weight-unknown"><input type="checkbox" id="fq-weight-unknown" name="weight_unknown" value="1"> Not sure — check with you</label>
+            </div>
+          </div>
+          <div class="fq-field fq-field--wide">
+            <span class="fq-label">Services needed <span class="req">*</span> <small>only the ones you tick open below</small></span>
+            <div class="fq-services">
+              <label class="fq-check"><input type="checkbox" name="services" value="sea" data-fq-open="sea"> Ocean freight (FCL / LCL)</label>
+              <label class="fq-check"><input type="checkbox" name="services" value="inland" data-fq-open="inland"> Inland haulage</label>
+              <label class="fq-check"><input type="checkbox" name="services" value="handling" data-fq-open="handling"> Loading / unloading (stuffing, devanning)</label>
+              <label class="fq-check"><input type="checkbox" name="services" value="warehouse" data-fq-open="warehouse"> Warehousing</label>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset class="fq-set fq-cond" data-fq-panel="sea" hidden>
+          <legend><span class="fq-n">02</span> Ocean freight <small>only what you know</small></legend>
+          <div class="fq-grid">
+            <div class="fq-field">
+              <label for="fq-pol">Port of loading (POL)</label>
+              <input type="text" id="fq-pol" name="pol" maxlength="40" autocomplete="off" placeholder="e.g. Shanghai, Ho Chi Minh">
+            </div>
+            <div class="fq-field">
+              <label for="fq-pod">Port of discharge (POD)</label>
+              <input type="text" id="fq-pod" name="pod" maxlength="40" autocomplete="off" placeholder="e.g. Busan, Incheon">
+            </div>
+            <div class="fq-field">
+              <label for="fq-sea-type">Load type</label>
+              <select id="fq-sea-type" name="sea_type">
+                <option value="fcl20">FCL 20ft</option>
+                <option value="fcl40">FCL 40ft</option>
+                <option value="fcl40hq" selected>FCL 40ft HQ</option>
+                <option value="lcl">LCL (part load / groupage)</option>
+                <option value="unknown">Not sure — please advise</option>
+              </select>
+            </div>
+            <div class="fq-field">
+              <label for="fq-sea-qty">Quantity</label>
+              <input type="text" id="fq-sea-qty" name="sea_qty" maxlength="40" autocomplete="off" placeholder="e.g. 2 containers / 8 CBM">
+            </div>
+            <div class="fq-field">
+              <label for="fq-etd">Target departure (ETD)</label>
+              <input type="text" id="fq-etd" name="etd" maxlength="40" autocomplete="off" placeholder="e.g. 2026-12-15 / mid-December">
+            </div>
+            <div class="fq-field">
+              <label for="fq-incoterms">Incoterms</label>
+              <select id="fq-incoterms" name="incoterms">
+                <option value="FOB" selected>FOB</option>
+                <option value="CIF">CIF</option>
+                <option value="EXW">EXW</option>
+                <option value="unknown">Not sure — please advise</option>
+              </select>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset class="fq-set fq-cond" data-fq-panel="inland" hidden>
+          <legend><span class="fq-n">03</span> Inland haulage <small>only what you know</small></legend>
+          <div class="fq-grid">
+            <div class="fq-field">
+              <label for="fq-from">Pickup point</label>
+              <input type="text" id="fq-from" name="inland_from" maxlength="60" autocomplete="off" placeholder="city / district, e.g. Sinpyeong-dong, Saha-gu, Busan">
+            </div>
+            <div class="fq-field">
+              <label for="fq-to">Delivery point</label>
+              <input type="text" id="fq-to" name="inland_to" maxlength="60" autocomplete="off" placeholder="city / district, e.g. Juchon-myeon, Gimhae">
+            </div>
+            <div class="fq-field">
+              <label for="fq-inland-when">Preferred date</label>
+              <input type="text" id="fq-inland-when" name="inland_when" maxlength="40" autocomplete="off" placeholder="e.g. 18 December, morning">
+            </div>
+            <div class="fq-field">
+              <label for="fq-inland-wait">Waiting time on site</label>
+              <select id="fq-inland-wait" name="inland_wait">
+                <option value="no">No waiting — load / unload only</option>
+                <option value="yes">Waiting needed (leave after on-site work)</option>
+                <option value="unknown">Not sure — please advise</option>
+              </select>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset class="fq-set fq-cond" data-fq-panel="handling" hidden>
+          <legend><span class="fq-n">04</span> Loading / unloading (stuffing, devanning) <small>only what you know</small></legend>
+          <div class="fq-grid">
+            <div class="fq-field">
+              <label for="fq-handle-type">Work type</label>
+              <select id="fq-handle-type" name="handling_type">
+                <option value="load">Loading (stuffing)</option>
+                <option value="unload">Unloading (devanning)</option>
+                <option value="both">Both</option>
+                <option value="unknown">Not sure — please advise</option>
+              </select>
+            </div>
+            <div class="fq-field">
+              <label for="fq-pack">Packing</label>
+              <select id="fq-pack" name="pack">
+                <option value="pallet">Pallets</option>
+                <option value="tonbag">Ton bag</option>
+                <option value="box">Loose cartons</option>
+                <option value="unknown">Not sure — please advise</option>
+              </select>
+            </div>
+            <div class="fq-field">
+              <label for="fq-equip">Equipment on site</label>
+              <select id="fq-equip" name="equip">
+                <option value="dock">Loading dock</option>
+                <option value="forklift">Forklift</option>
+                <option value="none">None (manual handling)</option>
+                <option value="unknown">Not sure — please advise</option>
+              </select>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset class="fq-set fq-cond" data-fq-panel="warehouse" hidden>
+          <legend><span class="fq-n">05</span> Warehousing <small>only what you know</small></legend>
+          <div class="fq-grid">
+            <div class="fq-field">
+              <label for="fq-wh-type">Warehouse type</label>
+              <select id="fq-wh-type" name="wh_type">
+                <option value="normal">General warehouse</option>
+                <option value="bonded">Bonded warehouse</option>
+                <option value="hazmat">Hazmat warehouse</option>
+                <option value="cold">Frozen / chilled</option>
+                <option value="unknown">Not sure — please advise</option>
+              </select>
+            </div>
+            <div class="fq-field">
+              <label for="fq-wh-area">Preferred area</label>
+              <select id="fq-wh-area" name="wh_area">
+                <option value="busan">Near Busan port</option>
+                <option value="incheon">Near Incheon / Pyeongtaek port</option>
+                <option value="inland">Inland (near factory / city)</option>
+                <option value="unknown">Not sure — please advise</option>
+              </select>
+            </div>
+            <div class="fq-field">
+              <label for="fq-wh-period">Storage period</label>
+              <input type="text" id="fq-wh-period" name="wh_period" maxlength="30" autocomplete="off" placeholder="e.g. 30 days / 3 months">
+            </div>
+            <div class="fq-field">
+              <label for="fq-wh-plt">Pallets (PLT)</label>
+              <input type="text" id="fq-wh-plt" name="wh_plt" maxlength="30" autocomplete="off" placeholder="e.g. 12 PLT">
+            </div>
+            <div class="fq-field">
+              <label for="fq-wh-work">Value-added work</label>
+              <select id="fq-wh-work" name="wh_work">
+                <option value="none">None (storage only)</option>
+                <option value="split">Repacking / splitting</option>
+                <option value="label">Labelling</option>
+                <option value="inspect">Inspection / photos</option>
+                <option value="unknown">Not sure — please advise</option>
+              </select>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset class="fq-set">
+          <legend><span class="fq-n">06</span> Where to reply <small>phone or email required</small></legend>
+          <div class="fq-grid">
+            <div class="fq-field">
+              <label for="fq-name">Company / name <span class="opt">(optional)</span></label>
+              <input type="text" id="fq-name" name="name" maxlength="60" autocomplete="organization" placeholder="e.g. Kim, ○○ Trading">
+            </div>
+            <div class="fq-field">
+              <label for="fq-phone">Mobile <span class="opt">(optional)</span></label>
+              <input type="tel" id="fq-phone" name="phone" maxlength="30" autocomplete="tel" inputmode="tel" placeholder="010-0000-0000">
+            </div>
+            <div class="fq-field">
+              <label for="fq-email">Email <span class="opt">(optional)</span></label>
+              <input type="email" id="fq-email" name="email" maxlength="80" autocomplete="email" placeholder="name@company.com">
+            </div>
+            <div class="fq-field">
+              <label for="fq-kakao">WhatsApp ID <span class="opt">(optional)</span></label>
+              <input type="text" id="fq-kakao" name="kakao" maxlength="40" autocomplete="off" placeholder="only if you want a WhatsApp reply">
+            </div>
+            <div class="fq-field">
+              <label for="fq-reply">Reply by</label>
+              <select id="fq-reply" name="reply">
+                <option value="kakao">WhatsApp</option>
+                <option value="email">Email</option>
+                <option value="phone">Phone</option>
+              </select>
+            </div>
+          </div>
+          <div class="fq-field fq-field--wide">
+            <label for="fq-note">Anything else <span class="opt">(optional)</span></label>
+            <textarea id="fq-note" name="note" rows="3" maxlength="600" placeholder="e.g. prefer the fourth week of December, want the customs declaration included, last quote was US$1,850 per 40HQ"></textarea>
+          </div>
+        </fieldset>
+
+        <p class="fq-note">The name and contact details you leave are used only to reply to this request and are deleted once it is handled. The INSIGHT BRIEF freight desk reviews each request and passes it to partner forwarders; we never send marketing calls.</p>
+        <p class="mo-msg" data-fq-msg role="status" aria-live="polite" hidden></p>
+        <div class="fq-actions">
+          <button class="btn btn-accent" type="submit">Request free comparison quotes</button>
+          <span class="fq-actions-meta">3–5 forwarders compared · reply in 1–2 business days</span>
+        </div>
+      </form>
+      <p class="fq-done" data-fq-done hidden></p>
     </section>
 
     <!-- 선사 허브 -->
@@ -428,6 +672,7 @@
 <div class="fr-toast" id="fr-toast" role="status" aria-live="polite"></div>
 <script src="../assets/js/monetize.js?v=20261129c" defer></script>
 <script src="../assets/js/freight.js?v=20261127b" defer></script>
+<script src="../assets/js/freight-quote.js?v=20261203a" defer></script>
 <script src="../assets/js/nav.js?v=20261124c"></script>
 <script src="data/i18n.fallback.js?v=20261124a"></script>
 <script src="../assets/js/i18n.js?v=20261124a"></script>

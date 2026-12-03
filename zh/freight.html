@@ -28,7 +28,7 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="../assets/css/style.css?v=20261202a">
 <link rel="stylesheet" href="../assets/css/monetize.css?v=20261123m">
-<link rel="stylesheet" href="../assets/css/freight.css?v=20261127b">
+<link rel="stylesheet" href="../assets/css/freight.css?v=20261203a">
 <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@type": "WebApplication",
@@ -277,6 +277,250 @@
         </table>
       </div>
       <p class="fr-rank-note" id="fr-rank-note"></p>
+      <p class="fr-quote-jump"><a href="#freight-quote">想在这个估算之上确认实际运价？免费比较 3–5 家合作货代报价</a></p>
+    </section>
+
+    <!-- 맞춤 물류 비교 견적 (조건부 폼) -->
+    <section class="fr-quote" id="freight-quote" aria-labelledby="fr-quote-title">
+      <div class="fr-sec-head">
+        <h2 id="fr-quote-title">定制物流报价申请</h2>
+        <span>免费 · 比较 3–5 家合作货代</span>
+      </div>
+      <p class="fr-quote-lead">用计算器估出大概费用后，实际运费仍会因条件而差别很大。只需勾选需要的服务，填写您了解的项目即可。INSIGHT BRIEF 物流报价台会核对申请，汇总 3–5 家合作货代的报价条件后回复。申请与比价均免费，合同与费用由申请方与货代直接商定。</p>
+      <ol class="fr-quote-steps">
+        <li><b>01</b> 勾选所需服务</li>
+        <li><b>02</b> 只填了解的项目（不清楚可选“不了解”）</li>
+        <li><b>03</b> 1–2 个工作日内回复比价</li>
+      </ol>
+
+      <form class="fq-form" id="fq-form" data-ib-freight-quote novalidate>
+        <fieldset class="fq-set">
+          <legend><span class="fq-n">01</span> 基本信息 <small>必填项</small></legend>
+          <div class="fq-grid">
+            <div class="fq-field">
+              <label for="fq-dir">出口 / 进口 <span class="req">*</span></label>
+              <select id="fq-dir" name="direction">
+                <option value="import">进口（运入韩国的货物）</option>
+                <option value="export">出口（从韩国运出的货物）</option>
+                <option value="unknown">不了解 — 请协助判断</option>
+              </select>
+            </div>
+            <div class="fq-field">
+              <label for="fq-commodity">项目名称 <span class="req">*</span></label>
+              <input type="text" id="fq-commodity" name="commodity" maxlength="60" autocomplete="off" placeholder="例：再生 PC 原料、塑料废料、颗粒">
+            </div>
+            <div class="fq-field">
+              <label for="fq-special">特殊货物</label>
+              <select id="fq-special" name="special">
+                <option value="general">普通货物</option>
+                <option value="dangerous">危险品 · 化学品</option>
+                <option value="reefer">冷冻 · 冷藏</option>
+                <option value="waste">废弃物</option>
+                <option value="unknown">不了解 — 请协助判断</option>
+              </select>
+            </div>
+            <div class="fq-field">
+              <label for="fq-weight">总重量 / 体积</label>
+              <input type="text" id="fq-weight" name="weight" maxlength="60" autocomplete="off" placeholder="例：每月 200 吨 / 20CBM / 12 托盘">
+              <label class="fq-check fq-check--sub" for="fq-weight-unknown"><input type="checkbox" id="fq-weight-unknown" name="weight_unknown" value="1"> 不清楚 — 请代为确认</label>
+            </div>
+          </div>
+          <div class="fq-field fq-field--wide">
+            <span class="fq-label">所需服务 <span class="req">*</span> <small>仅展开已勾选的项目</small></span>
+            <div class="fq-services">
+              <label class="fq-check"><input type="checkbox" name="services" value="sea" data-fq-open="sea"> 海运运费（FCL·LCL）</label>
+              <label class="fq-check"><input type="checkbox" name="services" value="inland" data-fq-open="inland"> 内陆运输</label>
+              <label class="fq-check"><input type="checkbox" name="services" value="handling" data-fq-open="handling"> 装卸（装箱·拆箱）</label>
+              <label class="fq-check"><input type="checkbox" name="services" value="warehouse" data-fq-open="warehouse"> 仓储保管</label>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset class="fq-set fq-cond" data-fq-panel="sea" hidden>
+          <legend><span class="fq-n">02</span> 海运运费 <small>只填了解的项目</small></legend>
+          <div class="fq-grid">
+            <div class="fq-field">
+              <label for="fq-pol">起运港（POL）</label>
+              <input type="text" id="fq-pol" name="pol" maxlength="40" autocomplete="off" placeholder="例：上海、胡志明">
+            </div>
+            <div class="fq-field">
+              <label for="fq-pod">目的港（POD）</label>
+              <input type="text" id="fq-pod" name="pod" maxlength="40" autocomplete="off" placeholder="例：釜山、仁川">
+            </div>
+            <div class="fq-field">
+              <label for="fq-sea-type">装运方式</label>
+              <select id="fq-sea-type" name="sea_type">
+                <option value="fcl20">FCL 20ft</option>
+                <option value="fcl40">FCL 40ft</option>
+                <option value="fcl40hq" selected>FCL 40ft HQ</option>
+                <option value="lcl">LCL（拼箱）</option>
+                <option value="unknown">不了解 — 请协助判断</option>
+              </select>
+            </div>
+            <div class="fq-field">
+              <label for="fq-sea-qty">数量</label>
+              <input type="text" id="fq-sea-qty" name="sea_qty" maxlength="40" autocomplete="off" placeholder="例：2 个柜 / 8CBM">
+            </div>
+            <div class="fq-field">
+              <label for="fq-etd">期望开船日（ETD）</label>
+              <input type="text" id="fq-etd" name="etd" maxlength="40" autocomplete="off" placeholder="例：2026-12-15 / 12 月中旬">
+            </div>
+            <div class="fq-field">
+              <label for="fq-incoterms">贸易术语（Incoterms）</label>
+              <select id="fq-incoterms" name="incoterms">
+                <option value="FOB" selected>FOB</option>
+                <option value="CIF">CIF</option>
+                <option value="EXW">EXW</option>
+                <option value="unknown">不了解 — 请协助判断</option>
+              </select>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset class="fq-set fq-cond" data-fq-panel="inland" hidden>
+          <legend><span class="fq-n">03</span> 内陆运输 <small>只填了解的项目</small></legend>
+          <div class="fq-grid">
+            <div class="fq-field">
+              <label for="fq-from">装货地</label>
+              <input type="text" id="fq-from" name="inland_from" maxlength="60" autocomplete="off" placeholder="市·区·洞，例：釜山沙下区新平洞">
+            </div>
+            <div class="fq-field">
+              <label for="fq-to">卸货地</label>
+              <input type="text" id="fq-to" name="inland_to" maxlength="60" autocomplete="off" placeholder="市·区·洞，例：金海市酒村面">
+            </div>
+            <div class="fq-field">
+              <label for="fq-inland-when">期望时间</label>
+              <input type="text" id="fq-inland-when" name="inland_when" maxlength="40" autocomplete="off" placeholder="例：12 月 18 日上午">
+            </div>
+            <div class="fq-field">
+              <label for="fq-inland-wait">是否需等待作业</label>
+              <select id="fq-inland-wait" name="inland_wait">
+                <option value="no">不需等待，仅装卸</option>
+                <option value="yes">需要等待（现场作业后发车）</option>
+                <option value="unknown">不了解 — 请协助判断</option>
+              </select>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset class="fq-set fq-cond" data-fq-panel="handling" hidden>
+          <legend><span class="fq-n">04</span> 装卸（装箱·拆箱） <small>只填了解的项目</small></legend>
+          <div class="fq-grid">
+            <div class="fq-field">
+              <label for="fq-handle-type">作业种类</label>
+              <select id="fq-handle-type" name="handling_type">
+                <option value="load">装货（装箱）</option>
+                <option value="unload">卸货（拆箱）</option>
+                <option value="both">两者都要</option>
+                <option value="unknown">不了解 — 请协助判断</option>
+              </select>
+            </div>
+            <div class="fq-field">
+              <label for="fq-pack">包装状态</label>
+              <select id="fq-pack" name="pack">
+                <option value="pallet">托盘</option>
+                <option value="tonbag">吨袋</option>
+                <option value="box">散箱</option>
+                <option value="unknown">不了解 — 请协助判断</option>
+              </select>
+            </div>
+            <div class="fq-field">
+              <label for="fq-equip">现场设备</label>
+              <select id="fq-equip" name="equip">
+                <option value="dock">有月台</option>
+                <option value="forklift">有叉车</option>
+                <option value="none">没有（人工搬运）</option>
+                <option value="unknown">不了解 — 请协助判断</option>
+              </select>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset class="fq-set fq-cond" data-fq-panel="warehouse" hidden>
+          <legend><span class="fq-n">05</span> 仓储保管 <small>只填了解的项目</small></legend>
+          <div class="fq-grid">
+            <div class="fq-field">
+              <label for="fq-wh-type">仓库类型</label>
+              <select id="fq-wh-type" name="wh_type">
+                <option value="normal">普通仓库</option>
+                <option value="bonded">保税仓库</option>
+                <option value="hazmat">危险品仓库</option>
+                <option value="cold">冷冻 · 冷藏</option>
+                <option value="unknown">不了解 — 请协助判断</option>
+              </select>
+            </div>
+            <div class="fq-field">
+              <label for="fq-wh-area">希望地区</label>
+              <select id="fq-wh-area" name="wh_area">
+                <option value="busan">釜山港附近</option>
+                <option value="incheon">仁川 · 平泽港附近</option>
+                <option value="inland">内陆（工厂·市区附近）</option>
+                <option value="unknown">不了解 — 请协助判断</option>
+              </select>
+            </div>
+            <div class="fq-field">
+              <label for="fq-wh-period">预计保管期</label>
+              <input type="text" id="fq-wh-period" name="wh_period" maxlength="30" autocomplete="off" placeholder="例：30 天 / 3 个月">
+            </div>
+            <div class="fq-field">
+              <label for="fq-wh-plt">预计托盘（PLT）数</label>
+              <input type="text" id="fq-wh-plt" name="wh_plt" maxlength="30" autocomplete="off" placeholder="例：12 PLT">
+            </div>
+            <div class="fq-field">
+              <label for="fq-wh-work">附加作业</label>
+              <select id="fq-wh-work" name="wh_work">
+                <option value="none">没有（仅保管）</option>
+                <option value="split">分装 · 重新包装</option>
+                <option value="label">贴标</option>
+                <option value="inspect">验货 · 拍照</option>
+                <option value="unknown">不了解 — 请协助判断</option>
+              </select>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset class="fq-set">
+          <legend><span class="fq-n">06</span> 回复联系方式 <small>电话或邮箱必填其一</small></legend>
+          <div class="fq-grid">
+            <div class="fq-field">
+              <label for="fq-name">公司 · 姓名 <span class="opt">（可选）</span></label>
+              <input type="text" id="fq-name" name="name" maxlength="60" autocomplete="organization" placeholder="例：○○商社 金代理">
+            </div>
+            <div class="fq-field">
+              <label for="fq-phone">手机 <span class="opt">（可选）</span></label>
+              <input type="tel" id="fq-phone" name="phone" maxlength="30" autocomplete="tel" inputmode="tel" placeholder="010-0000-0000">
+            </div>
+            <div class="fq-field">
+              <label for="fq-email">电子邮件 <span class="opt">（可选）</span></label>
+              <input type="email" id="fq-email" name="email" maxlength="80" autocomplete="email" placeholder="name@company.com">
+            </div>
+            <div class="fq-field">
+              <label for="fq-kakao">微信 ID <span class="opt">（可选）</span></label>
+              <input type="text" id="fq-kakao" name="kakao" maxlength="40" autocomplete="off" placeholder="仅在希望用微信 接收时填写">
+            </div>
+            <div class="fq-field">
+              <label for="fq-reply">希望回复方式</label>
+              <select id="fq-reply" name="reply">
+                <option value="kakao">微信</option>
+                <option value="email">电子邮件</option>
+                <option value="phone">电话</option>
+              </select>
+            </div>
+          </div>
+          <div class="fq-field fq-field--wide">
+            <label for="fq-note">其他要求 <span class="opt">（可选）</span></label>
+            <textarea id="fq-note" name="note" rows="3" maxlength="600" placeholder="例：希望 12 月第四周装船，报价含进口报关代理，上次 40HQ 运价为 US$1,850"></textarea>
+          </div>
+        </fieldset>
+
+        <p class="fq-note">您留下的姓名与联系方式仅用于回复报价，办结后即删除。INSIGHT BRIEF 物流报价台核对内容后转交合作货代，不会进行营销性联系。</p>
+        <p class="mo-msg" data-fq-msg role="status" aria-live="polite" hidden></p>
+        <div class="fq-actions">
+          <button class="btn btn-accent" type="submit">免费申请比价报价</button>
+          <span class="fq-actions-meta">比较 3–5 家货代 · 1–2 个工作日内回复</span>
+        </div>
+      </form>
+      <p class="fq-done" data-fq-done hidden></p>
     </section>
 
     <!-- 선사 허브 -->
@@ -428,6 +672,7 @@
 <div class="fr-toast" id="fr-toast" role="status" aria-live="polite"></div>
 <script src="../assets/js/monetize.js?v=20261129c" defer></script>
 <script src="../assets/js/freight.js?v=20261127b" defer></script>
+<script src="../assets/js/freight-quote.js?v=20261203a" defer></script>
 <script src="../assets/js/nav.js?v=20261124c"></script>
 <script src="data/i18n.fallback.js?v=20261124a"></script>
 <script src="../assets/js/i18n.js?v=20261124a"></script>

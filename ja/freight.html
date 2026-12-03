@@ -28,7 +28,7 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="../assets/css/style.css?v=20261202a">
 <link rel="stylesheet" href="../assets/css/monetize.css?v=20261123m">
-<link rel="stylesheet" href="../assets/css/freight.css?v=20261127b">
+<link rel="stylesheet" href="../assets/css/freight.css?v=20261203a">
 <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@type": "WebApplication",
@@ -277,6 +277,250 @@
         </table>
       </div>
       <p class="fr-rank-note" id="fr-rank-note"></p>
+      <p class="fr-quote-jump"><a href="#freight-quote">この概算から実際の運賃まで確認したい方へ — 提携フォワーダー3〜5社の比較見積り（無料）</a></p>
+    </section>
+
+    <!-- 맞춤 물류 비교 견적 (조건부 폼) -->
+    <section class="fr-quote" id="freight-quote" aria-labelledby="fr-quote-title">
+      <div class="fr-sec-head">
+        <h2 id="fr-quote-title">オーダーメイド物流見積りのご依頼</h2>
+        <span>無料・提携フォワーダー3〜5社を比較</span>
+      </div>
+      <p class="fr-quote-lead">計算機で概算をつかんだとしても、実際の運賃は条件によって大きく変わります。必要なサービスだけを選び、分かる項目だけをご記入ください。INSIGHT BRIEF 物流見積りデスクが内容を確認し、提携フォワーダー3〜5社の条件を集めて比較のうえご返信します。ご依頼と比較は無料で、契約と費用はご依頼者とフォワーダーの間で直接お決めいただきます。</p>
+      <ol class="fr-quote-steps">
+        <li><b>01</b> 必要なサービスを選択</li>
+        <li><b>02</b> 分かる項目だけ入力（不明なら「不明」）</li>
+        <li><b>03</b> 営業日1〜2日以内に比較結果をご返信</li>
+      </ol>
+
+      <form class="fq-form" id="fq-form" data-ib-freight-quote novalidate>
+        <fieldset class="fq-set">
+          <legend><span class="fq-n">01</span> 基本情報 <small>必須項目</small></legend>
+          <div class="fq-grid">
+            <div class="fq-field">
+              <label for="fq-dir">輸出 / 輸入 <span class="req">*</span></label>
+              <select id="fq-dir" name="direction">
+                <option value="import">輸入（韓国に入る貨物）</option>
+                <option value="export">輸出（韓国から出る貨物）</option>
+                <option value="unknown">不明 — 相談したい</option>
+              </select>
+            </div>
+            <div class="fq-field">
+              <label for="fq-commodity">アイテム名 <span class="req">*</span></label>
+              <input type="text" id="fq-commodity" name="commodity" maxlength="60" autocomplete="off" placeholder="例：再生PC原料、プラスチックスクラップ、ペレット">
+            </div>
+            <div class="fq-field">
+              <label for="fq-special">特殊貨物の有無</label>
+              <select id="fq-special" name="special">
+                <option value="general">一般貨物</option>
+                <option value="dangerous">危険物・化学品</option>
+                <option value="reefer">冷凍・冷蔵</option>
+                <option value="waste">廃棄物</option>
+                <option value="unknown">不明 — 相談したい</option>
+              </select>
+            </div>
+            <div class="fq-field">
+              <label for="fq-weight">総重量 / 容積</label>
+              <input type="text" id="fq-weight" name="weight" maxlength="60" autocomplete="off" placeholder="例：月200トン / 20CBM / 12パレット">
+              <label class="fq-check fq-check--sub" for="fq-weight-unknown"><input type="checkbox" id="fq-weight-unknown" name="weight_unknown" value="1"> 不明 — 相談して確認</label>
+            </div>
+          </div>
+          <div class="fq-field fq-field--wide">
+            <span class="fq-label">必要なサービス <span class="req">*</span> <small>選んだ項目だけ下に開きます</small></span>
+            <div class="fq-services">
+              <label class="fq-check"><input type="checkbox" name="services" value="sea" data-fq-open="sea"> 海上運賃（FCL・LCL）</label>
+              <label class="fq-check"><input type="checkbox" name="services" value="inland" data-fq-open="inland"> 内陸輸送</label>
+              <label class="fq-check"><input type="checkbox" name="services" value="handling" data-fq-open="handling"> 荷役（バンニング・デバンニング）</label>
+              <label class="fq-check"><input type="checkbox" name="services" value="warehouse" data-fq-open="warehouse"> 倉庫保管</label>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset class="fq-set fq-cond" data-fq-panel="sea" hidden>
+          <legend><span class="fq-n">02</span> 海上運賃 <small>分かる項目だけ</small></legend>
+          <div class="fq-grid">
+            <div class="fq-field">
+              <label for="fq-pol">積出港（POL）</label>
+              <input type="text" id="fq-pol" name="pol" maxlength="40" autocomplete="off" placeholder="例：上海、ホーチミン">
+            </div>
+            <div class="fq-field">
+              <label for="fq-pod">仕向港（POD）</label>
+              <input type="text" id="fq-pod" name="pod" maxlength="40" autocomplete="off" placeholder="例：釜山、仁川">
+            </div>
+            <div class="fq-field">
+              <label for="fq-sea-type">積載方法</label>
+              <select id="fq-sea-type" name="sea_type">
+                <option value="fcl20">FCL 20ft</option>
+                <option value="fcl40">FCL 40ft</option>
+                <option value="fcl40hq" selected>FCL 40ft HQ</option>
+                <option value="lcl">LCL（混載）</option>
+                <option value="unknown">不明 — 相談したい</option>
+              </select>
+            </div>
+            <div class="fq-field">
+              <label for="fq-sea-qty">数量</label>
+              <input type="text" id="fq-sea-qty" name="sea_qty" maxlength="40" autocomplete="off" placeholder="例：2本 / 8CBM">
+            </div>
+            <div class="fq-field">
+              <label for="fq-etd">希望出港日（ETD）</label>
+              <input type="text" id="fq-etd" name="etd" maxlength="40" autocomplete="off" placeholder="例：2026-12-15 / 12月中旬">
+            </div>
+            <div class="fq-field">
+              <label for="fq-incoterms">インコタームズ（Incoterms）</label>
+              <select id="fq-incoterms" name="incoterms">
+                <option value="FOB" selected>FOB</option>
+                <option value="CIF">CIF</option>
+                <option value="EXW">EXW</option>
+                <option value="unknown">不明 — 相談したい</option>
+              </select>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset class="fq-set fq-cond" data-fq-panel="inland" hidden>
+          <legend><span class="fq-n">03</span> 内陸輸送 <small>分かる項目だけ</small></legend>
+          <div class="fq-grid">
+            <div class="fq-field">
+              <label for="fq-from">積込地</label>
+              <input type="text" id="fq-from" name="inland_from" maxlength="60" autocomplete="off" placeholder="市・区・町名 例：釜山沙下区新平洞">
+            </div>
+            <div class="fq-field">
+              <label for="fq-to">荷降ろし地</label>
+              <input type="text" id="fq-to" name="inland_to" maxlength="60" autocomplete="off" placeholder="市・区・町名 例：金海市酒村面">
+            </div>
+            <div class="fq-field">
+              <label for="fq-inland-when">希望日時</label>
+              <input type="text" id="fq-inland-when" name="inland_when" maxlength="40" autocomplete="off" placeholder="例：12月18日 午前">
+            </div>
+            <div class="fq-field">
+              <label for="fq-inland-wait">待機作業の有無</label>
+              <select id="fq-inland-wait" name="inland_wait">
+                <option value="no">待機なし（積み降ろしのみ）</option>
+                <option value="yes">待機あり（現場作業後に出発）</option>
+                <option value="unknown">不明 — 相談したい</option>
+              </select>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset class="fq-set fq-cond" data-fq-panel="handling" hidden>
+          <legend><span class="fq-n">04</span> 荷役（バンニング・デバンニング） <small>分かる項目だけ</small></legend>
+          <div class="fq-grid">
+            <div class="fq-field">
+              <label for="fq-handle-type">作業区分</label>
+              <select id="fq-handle-type" name="handling_type">
+                <option value="load">積込（バンニング）</option>
+                <option value="unload">荷降ろし（デバンニング）</option>
+                <option value="both">両方</option>
+                <option value="unknown">不明 — 相談したい</option>
+              </select>
+            </div>
+            <div class="fq-field">
+              <label for="fq-pack">梱包状態</label>
+              <select id="fq-pack" name="pack">
+                <option value="pallet">パレット</option>
+                <option value="tonbag">トンバッグ</option>
+                <option value="box">バラ箱</option>
+                <option value="unknown">不明 — 相談したい</option>
+              </select>
+            </div>
+            <div class="fq-field">
+              <label for="fq-equip">現場設備</label>
+              <select id="fq-equip" name="equip">
+                <option value="dock">ドックあり</option>
+                <option value="forklift">フォークリフトあり</option>
+                <option value="none">なし（手作業）</option>
+                <option value="unknown">不明 — 相談したい</option>
+              </select>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset class="fq-set fq-cond" data-fq-panel="warehouse" hidden>
+          <legend><span class="fq-n">05</span> 倉庫保管 <small>分かる項目だけ</small></legend>
+          <div class="fq-grid">
+            <div class="fq-field">
+              <label for="fq-wh-type">倉庫タイプ</label>
+              <select id="fq-wh-type" name="wh_type">
+                <option value="normal">一般倉庫</option>
+                <option value="bonded">保税倉庫</option>
+                <option value="hazmat">危険物倉庫</option>
+                <option value="cold">冷凍・冷蔵</option>
+                <option value="unknown">不明 — 相談したい</option>
+              </select>
+            </div>
+            <div class="fq-field">
+              <label for="fq-wh-area">希望エリア</label>
+              <select id="fq-wh-area" name="wh_area">
+                <option value="busan">釜山港近郊</option>
+                <option value="incheon">仁川・平沢港近郊</option>
+                <option value="inland">内陸（工場・市街近郊）</option>
+                <option value="unknown">不明 — 相談したい</option>
+              </select>
+            </div>
+            <div class="fq-field">
+              <label for="fq-wh-period">保管予定期間</label>
+              <input type="text" id="fq-wh-period" name="wh_period" maxlength="30" autocomplete="off" placeholder="例：30日 / 3か月">
+            </div>
+            <div class="fq-field">
+              <label for="fq-wh-plt">パレット（PLT）数</label>
+              <input type="text" id="fq-wh-plt" name="wh_plt" maxlength="30" autocomplete="off" placeholder="例：12 PLT">
+            </div>
+            <div class="fq-field">
+              <label for="fq-wh-work">付帯作業</label>
+              <select id="fq-wh-work" name="wh_work">
+                <option value="none">なし（保管のみ）</option>
+                <option value="split">小分け・再梱包</option>
+                <option value="label">ラベリング</option>
+                <option value="inspect">検品・撮影</option>
+                <option value="unknown">不明 — 相談したい</option>
+              </select>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset class="fq-set">
+          <legend><span class="fq-n">06</span> ご返信先 <small>電話かメールのいずれか必須</small></legend>
+          <div class="fq-grid">
+            <div class="fq-field">
+              <label for="fq-name">会社名・お名前 <span class="opt">(選択)</span></label>
+              <input type="text" id="fq-name" name="name" maxlength="60" autocomplete="organization" placeholder="例：○○商事 キム">
+            </div>
+            <div class="fq-field">
+              <label for="fq-phone">携帯電話 <span class="opt">(選択)</span></label>
+              <input type="tel" id="fq-phone" name="phone" maxlength="30" autocomplete="tel" inputmode="tel" placeholder="010-0000-0000">
+            </div>
+            <div class="fq-field">
+              <label for="fq-email">メール <span class="opt">(選択)</span></label>
+              <input type="email" id="fq-email" name="email" maxlength="80" autocomplete="email" placeholder="name@company.com">
+            </div>
+            <div class="fq-field">
+              <label for="fq-kakao">LINE ID <span class="opt">(選択)</span></label>
+              <input type="text" id="fq-kakao" name="kakao" maxlength="40" autocomplete="off" placeholder="LINE で受け取る場合のみ">
+            </div>
+            <div class="fq-field">
+              <label for="fq-reply">ご希望の返信方法</label>
+              <select id="fq-reply" name="reply">
+                <option value="kakao">LINE</option>
+                <option value="email">メール</option>
+                <option value="phone">電話</option>
+              </select>
+            </div>
+          </div>
+          <div class="fq-field fq-field--wide">
+            <label for="fq-note">ご要望 <span class="opt">(選択)</span></label>
+            <textarea id="fq-note" name="note" rows="3" maxlength="600" placeholder="例：12月第4週の船積み希望、輸入通関代行込みの見積り、前回は40HQでUS$1,850でした"></textarea>
+          </div>
+        </fieldset>
+
+        <p class="fq-note">ご記入いただいたお名前・ご連絡先は見積りのご返信にのみ使用し、目的を果たした後に破棄します。INSIGHT BRIEF 物流見積りデスクが内容を確認して提携フォワーダーへ伝え、営業目的のご連絡は行いません。</p>
+        <p class="mo-msg" data-fq-msg role="status" aria-live="polite" hidden></p>
+        <div class="fq-actions">
+          <button class="btn btn-accent" type="submit">無料で比較見積りを依頼</button>
+          <span class="fq-actions-meta">フォワーダー3〜5社を比較・営業日1〜2日でご返信</span>
+        </div>
+      </form>
+      <p class="fq-done" data-fq-done hidden></p>
     </section>
 
     <!-- 선사 허브 -->
@@ -428,6 +672,7 @@
 <div class="fr-toast" id="fr-toast" role="status" aria-live="polite"></div>
 <script src="../assets/js/monetize.js?v=20261129c" defer></script>
 <script src="../assets/js/freight.js?v=20261127b" defer></script>
+<script src="../assets/js/freight-quote.js?v=20261203a" defer></script>
 <script src="../assets/js/nav.js?v=20261124c"></script>
 <script src="data/i18n.fallback.js?v=20261124a"></script>
 <script src="../assets/js/i18n.js?v=20261124a"></script>
