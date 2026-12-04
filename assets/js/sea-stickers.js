@@ -1,7 +1,10 @@
 /* =========================================================
    SEA — free emoticon pack (sea-stickers.html)
-   Renders the card grid from #st-data, filters by set,
-   and opens a lightbox with per-sticker download.
+   Renders the card grid from #st-data, filters by set, and
+   opens a lightbox with per-sticker download.
+   Since 2026-12-05 each card also plays the animated WebP
+   version (3D-feel motion) with a Motion ON/OFF toggle, and
+   falls back to the still PNG when motion is off or missing.
    UI strings come from window.ST_L10N set in each language page.
    ========================================================= */
 (function () {
@@ -25,8 +28,12 @@
   var current = 0;
   var filter = 'all';
   var visible = [];
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var motion = !reduce;
 
   function src(it) { return base + 'img/sea/stickers/' + lang + '/' + it.id + '.png'; }
+  function asrc(it) { return base + 'img/sea/stickers-anim/' + lang + '/' + it.id + '.webp'; }
+  function imgsrc(it) { return motion ? asrc(it) : src(it); }
 
   function card(it, i) {
     var b = document.createElement('button');
@@ -34,11 +41,17 @@
     b.className = 'st-card';
     b.setAttribute('data-id', it.id);
     b.innerHTML =
-      '<img class="st-card__img" src="' + src(it) + '" alt="' + it.alt + '" width="512" height="512" loading="lazy" decoding="async">' +
+      '<img class="st-card__img" src="' + imgsrc(it) + '" alt="' + it.alt + '" width="512" height="512" loading="lazy" decoding="async">' +
       '<span class="st-card__foot"><span class="st-card__label">' + it.label + '</span>' +
       '<span class="st-card__no">' + String(it.no).padStart(2, '0') + '</span></span>' +
       '<a class="st-card__dl" href="' + src(it) + '" download="sea-' + it.id + '.png" ' +
       'aria-label="' + (L.download || 'Download') + ' ' + it.label + '">↓</a>';
+    var im = b.querySelector('img');
+    im.addEventListener('error', function () {
+      if (im.getAttribute('data-fallback')) return;
+      im.setAttribute('data-fallback', '1');
+      im.src = src(it);
+    });
     b.addEventListener('click', function (e) {
       if (e.target.closest('.st-card__dl')) return;
       open(items.indexOf(it));
@@ -59,7 +72,7 @@
     var it = items[i];
     if (!it) return;
     current = i;
-    lbImg.src = src(it);
+    lbImg.src = imgsrc(it);
     lbImg.alt = it.alt;
     lbTitle.textContent = it.label;
     lbCat.textContent = it.setName;
@@ -77,6 +90,24 @@
   function step(n) {
     var next = (current + n + items.length) % items.length;
     open(next);
+  }
+
+  // Motion ON/OFF toggle (added to the filter bar)
+  var bar = document.querySelector('.st-bar__in');
+  if (bar && L.motionOn) {
+    var tg = document.createElement('button');
+    tg.type = 'button';
+    tg.className = 'st-motion-toggle';
+    tg.setAttribute('aria-pressed', String(motion));
+    tg.textContent = motion ? L.motionOn : L.motionOff;
+    tg.addEventListener('click', function () {
+      motion = !motion;
+      tg.setAttribute('aria-pressed', String(motion));
+      tg.textContent = motion ? L.motionOn : L.motionOff;
+      render();
+      if (lb.classList.contains('is-on')) open(current);
+    });
+    bar.insertBefore(tg, bar.lastElementChild);
   }
 
   if (tabs) {
