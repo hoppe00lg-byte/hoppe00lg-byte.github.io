@@ -370,6 +370,7 @@ def apply_native(b: dict, block: dict, lang: str) -> None:
     if isinstance(fc, dict):
         b["factCheck"] = {
             "title": fc.get("title") or "",
+            "note": fc.get("note") or "",
             "confirmed": [x for x in (fc.get("confirmed") or []) if isinstance(x, str)][:6],
             "unconfirmed": [x for x in (fc.get("unconfirmed") or []) if isinstance(x, str)][:4],
             "sources": b.get("sources") or [],
