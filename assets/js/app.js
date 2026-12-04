@@ -2178,6 +2178,21 @@
         i++;
         continue;
       }
+      /* Q&A — `**Q. 질문**` 줄과 이어지는 `A.` 답변 줄을 접이식 <details> 로 그립니다.
+         (2026-12-05 전기차 세액공제 기사부터 적용. 기존 Q/A 문단도 함께 접힙니다.) */
+      var qm = line.match(/^\*\*\s*Q\s*\d{0,2}\s*[.．)）:：]\s*([\s\S]+?)\s*\*\*\s*$/);
+      if (qm) {
+        var qa = [];
+        i++;
+        while (i < lines.length && lines[i].trim() &&
+               !/^\*\*\s*Q\s*\d{0,2}\s*[.．)）:：]/.test(lines[i])) {
+          qa.push(lines[i].replace(/^\s*A\s*\d{0,2}\s*[.．)）:：]\s*/, ''));
+          i++;
+        }
+        out.push('<details class="qa"><summary>' + inline(qm[1]) + '</summary>' +
+          '<div class="qa-body">' + paragraphHTML(qa.join(' ')) + '</div></details>');
+        continue;
+      }
       if (isTableStart(lines, i)) {
         var trows = [];
         while (i < lines.length && /^\s*\|/.test(lines[i])) {

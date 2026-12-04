@@ -1295,3 +1295,14 @@ button.pc-q:focus-visible{outline:2px solid var(--accent-deep);outline-offset:2p
 .msrc-note{margin-top:20px;font-size:11.5px;line-height:1.75;color:var(--ink-3)}
 .msrc-note b{color:var(--ink)}
 @media(max-width:640px){.msrc-grid{grid-template-columns:1fr}}
+
+/* === 기사 Q&A 접이식 블록 (2026-12-05) === */
+.article-body details.qa{border-top:1px solid var(--rule);padding:0}
+.article-body details.qa:last-of-type{border-bottom:1px solid var(--rule)}
+.article-body details.qa>summary{list-style:none;cursor:pointer;display:flex;gap:9px;align-items:flex-start;padding:15px 0;font-family:var(--serif);font-size:clamp(15px,1.6vw,17px);font-weight:700;line-height:1.5;letter-spacing:-.01em;color:var(--ink)}
+.article-body details.qa>summary::-webkit-details-marker{display:none}
+.article-body details.qa>summary::before{content:"Q";flex:0 0 auto;width:20px;height:20px;margin-top:2px;border-radius:50%;background:var(--accent);color:#fff;font-family:var(--sans);font-size:11px;font-weight:700;line-height:20px;text-align:center}
+.article-body details.qa[open]>summary{color:var(--accent)}
+.article-body details.qa .qa-body{padding:0 0 16px 29px}
+.article-body details.qa .qa-body p{margin:0;font-size:15px;line-height:1.8;color:var(--ink-2)}
+@media(max-width:640px){.article-body details.qa .qa-body{padding-left:0}}
