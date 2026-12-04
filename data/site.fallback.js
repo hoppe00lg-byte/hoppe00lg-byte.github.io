@@ -85,6 +85,10 @@ window.__SITE__ = {
  ],
  "ticker": [
   {
+   "text": "산업 데일리 12선 — 오픈AI 쇼크와 5,241 코스피, 1,216억 달러 수출",
+   "articleId": "industry-daily-12-20261205"
+  },
+  {
    "text": "산업 데일리 12선 — 오늘의 코스피·BAAJA·HBM·유가",
    "articleId": "industry-daily-12-20261204"
   },
@@ -95,10 +99,6 @@ window.__SITE__ = {
   {
    "text": "청구서 — 연준 은행 준비금 설문과 3개 핵심 수치",
    "articleId": "fed-reserve-reserve-balance-survey-dec-2026-20261203"
-  },
-  {
-   "text": "산업 데일리 12선 — 오늘의 반도체·예산·물가·유가",
-   "articleId": "industry-daily-12-20261203"
   }
  ],
  "editorNote": {
