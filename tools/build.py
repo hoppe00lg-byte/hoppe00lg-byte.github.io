@@ -1233,6 +1233,16 @@ def main():
         except Exception as e:
             warnings.append(f"다국어 빌드를 건너뛰었습니다: {e}")
 
+    # 세아 추천 카드 — 외국어판 기사 페이지는 article.html 틀에서 만들어져
+    # 한국어 문안이 그대로 따라갑니다. 빌드 끝에 언어별 문안으로 다시 넣어
+    # 외국어판에 한글이 남지 않게 합니다(멱등).
+    try:
+        sys.path.insert(0, os.path.join(ROOT, "tools"))
+        import add_sea_banner
+        add_sea_banner.main()
+    except Exception as e:
+        warnings.append(f"세아 추천 카드를 언어별로 다시 넣지 못했습니다: {e}")
+
     # 검색·공유용 <head> 메타 보정(멱등). 손으로 만든 페이지까지 canonical·og:image 를
     # 절대 주소로 맞춰 두어야 LINE·위챗·카카오톡 공유 카드가 깨지지 않습니다.
     try:
