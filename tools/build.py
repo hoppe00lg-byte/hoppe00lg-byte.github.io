@@ -1109,6 +1109,60 @@ def _write_og_image(name, site, lang):
     print(f"  {name} 1200x630")
 
 
+AMZ_START = "<!-- AMZ:PICKS:START"
+AMZ_BLOCK = os.path.join(ROOT, "data", "amz_picks_block.html")
+AMZ_HEAD_EN = {
+    "<title>오늘의 추천템 모음 — 생활 꿀템 · 반려용품 큐레이션 | INSIGHT BRIEF</title>":
+        "<title>Daily Smart Picks — Amazon Finds and Free Tools | INSIGHT BRIEF</title>",
+    '<meta name="description" content="생활 꿀템부터 반려동물 추천템까지, 직접 비교하고 검증한 아이템과 무료 도구를 한곳에 모았습니다.">':
+        '<meta name="description" content="Amazon picks for winter, the kitchen and travel, dog gear and free tools — one page that collects the items worth a second look.">',
+    '<meta property="og:site_name" content="오늘의 추천템 모음">':
+        '<meta property="og:site_name" content="Daily Smart Picks">',
+    '<meta property="og:title" content="오늘의 추천템 모음 — 생활 꿀템 · 반려용품 큐레이션">':
+        '<meta property="og:title" content="Daily Smart Picks — Amazon Finds and Free Tools">',
+    '<meta property="og:description" content="생활 꿀템부터 반려동물 추천템, 무료 도구까지 한곳에.">':
+        '<meta property="og:description" content="Amazon picks, dog gear and free tools in one place.">',
+    '<meta name="twitter:title" content="Link to Zongi World — Shih Tzu videos and pet dog items">':
+        '<meta name="twitter:title" content="Daily Smart Picks — Amazon Finds and Free Tools">',
+    '<h1 class="name">오늘의 추천템 모음</h1>':
+        '<h1 class="name">Daily Smart Picks</h1>',
+    '<p class="handle">오늘의 생활픽 · 쫑이월드 공식 큐레이션</p>':
+        '<p class="handle">Amazon finds · Jjongi World official curation</p>',
+    '<p class="tagline">겨울철 생활 필수품부터 반려견 꿀템까지,<br>직접 꼼꼼히 살펴보고 고른 아이템만 모아둡니다.</p>':
+        '<p class="tagline">Winter essentials, kitchen tools and dog gear —<br>only the items worth a second look.</p>',
+}
+
+
+def _restore_amz_picks():
+    """en/links.html 의 영어 전용 아마존 섹션·영문 헤더를 빌드 뒤에 되돌린다(멱등).
+
+    i18n_build 가 한국어 links.html 을 원본으로 en/links.html 을 매번 새로 만들기
+    때문에, 영어 전용 섹션(Item #1~)이 발행마다 사라진다. data/amz_picks_block.html
+    (CSS + 섹션)을 읽어 없을 때만 다시 넣고, 한국어로 돌아간 head/헤더를 영어로 맞춘다.
+    """
+    page_path = os.path.join(ROOT, "en", "links.html")
+    if not (os.path.isfile(page_path) and os.path.isfile(AMZ_BLOCK)):
+        return []
+    block = open(AMZ_BLOCK, encoding="utf-8").read()
+    cut = block.index(AMZ_START)
+    css, section = block[:cut], block[cut:]
+    page = open(page_path, encoding="utf-8").read()
+    changed = []
+    if AMZ_START not in page:
+        if ".pick-num{" not in page:
+            page = page.replace("</style>", css.rstrip() + "\n</style>", 1)
+        page = page.replace('<main id="main">\n', '<main id="main">\n' + section, 1)
+        changed.append("section")
+    for ko, en in AMZ_HEAD_EN.items():
+        if ko in page:
+            page = page.replace(ko, en, 1)
+            changed.append("head")
+    if changed:
+        open(page_path, "w", encoding="utf-8").write(page)
+        print("  en/links.html 아마존 픽 복원: " + ", ".join(sorted(set(changed))))
+    return sorted(set(changed))
+
+
 def main():
     site = load("site.json")
     articles = load("articles.json")
@@ -1242,6 +1296,14 @@ def main():
         add_sea_banner.main()
     except Exception as e:
         warnings.append(f"세아 추천 카드를 언어별로 다시 넣지 못했습니다: {e}")
+
+    # en/links.html 아마존 추천(Item #1~) — 다국어 빌드가 한국어 원본으로 페이지를
+    # 다시 만들면서 영어 전용 섹션이 사라지므로, 빌드 끝에 data/amz_picks_block.html
+    # 에서 되돌려 넣습니다(멱등, 영어판에만 적용).
+    try:
+        _restore_amz_picks()
+    except Exception as e:
+        warnings.append(f"en/links.html 아마존 픽을 복원하지 못했습니다: {e}")
 
     # 검색·공유용 <head> 메타 보정(멱등). 손으로 만든 페이지까지 canonical·og:image 를
     # 절대 주소로 맞춰 두어야 LINE·위챗·카카오톡 공유 카드가 깨지지 않습니다.
