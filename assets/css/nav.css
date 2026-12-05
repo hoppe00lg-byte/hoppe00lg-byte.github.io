@@ -139,6 +139,10 @@ html[lang="ja"] .nav-panel a{font-size:12.5px;letter-spacing:0}
   .nav{
     display:grid;grid-template-columns:repeat(3,minmax(0,1fr));
     width:100%;gap:0;padding-right:0;overflow:visible;
+    /* 드롭다운 패널의 기준 상자를 '내비 바 전체(.nav-wrap)'로 고정합니다.
+       Safari(iOS)가 그리드 항목 안의 absolute 패널 폭을 shrink-to-fit(내용 폭)로
+       계산해 버려, 패널이 한 글자 폭으로 줄고 글자가 세로로 쌓이던 문제의 원인 제거. */
+    position:static;
   }
   .nav-group{position:static;display:block}
   .nav .nav-top{
@@ -155,16 +159,24 @@ html[lang="ja"] .nav-panel a{font-size:12.5px;letter-spacing:0}
   .nav .nav-top::after{left:4px;right:4px;height:2px}
   .nav-caret{width:8px;height:5px}
   .nav-panel{
-    left:0;right:0;top:100%;min-width:0;max-width:none;
+    left:0;right:auto;top:100%;
+    /* 폭은 반드시 '확정값(100%)'으로 — auto 로 두면 iOS Safari 가 내용 폭으로
+       줄여 버려 글자가 한 글자씩 세로로 깨집니다. */
+    width:100%;max-width:100%;min-width:0;box-sizing:border-box;
     padding:4px 0 8px;border-top:1px solid var(--rule-2,#ddd9cf);
     box-shadow:0 22px 34px rgba(23,20,15,.16);
-    max-height:min(72vh,520px);overflow:auto;
+    max-height:min(72vh,520px);overflow-y:auto;overflow-x:hidden;
     transform:translateY(-6px);
     -webkit-overflow-scrolling:touch;
+    /* iOS 문자 자동 확대(text autosizing)로 줄 간격·폭이 틀어지는 것 방지 */
+    -webkit-text-size-adjust:100%;text-size-adjust:100%;
   }
   .nav-panel a{
-    padding:12px 20px;font-size:13.5px;white-space:normal;
+    display:block;width:100%;box-sizing:border-box;
+    padding:12px 20px;font-size:13.5px;
+    white-space:normal;word-break:normal;overflow-wrap:break-word;
     border-left:0;border-top:1px solid rgba(23,20,15,.06);
+    -webkit-text-size-adjust:100%;text-size-adjust:100%;
   }
   .nav-panel .nav-head{padding:13px 20px 5px;font-size:9.5px}
   .nav-panel a:first-child{border-top:0}
