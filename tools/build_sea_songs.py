@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""세아(SEA) 32곡 개별 페이지 + 디스코그래피 허브 (4개국어 132쪽) 생성.
+"""세아(SEA) 33곡 개별 페이지 + 디스코그래피 허브 (4개국어 136쪽) 생성.
 
   python3 tools/build_sea_songs.py            # 전부 생성
   python3 tools/build_sea_songs.py --lang ja  # 한 언어만
 
 데이터: data/sea/songs.json  (제목·장르·영상 ID·스토리·훅·가사, 4개국어)
-출력:   /sea/song-01.html … song-32.html  ·  /sea/index.html
+출력:   /sea/song-01.html … song-33.html  ·  /sea/index.html
         /en/sea/…  /zh/sea/…  /ja/sea/…   (같은 이름)
 
 원칙
@@ -19,7 +19,7 @@ import json, os, sys, html, argparse
 ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 BASE = "https://insightbriefnews.com"
 DATA = os.path.join(ROOT, "data", "sea", "songs.json")
-VER = "20261204a"
+VER = "20261205a"
 
 LOC = {
     "ko": dict(dir="", htmllang="ko", og="ko_KR", hl="ko"),
@@ -34,20 +34,20 @@ T = {
   brand_tag="ARTIST", nav_disco="디스코그래피", nav_artist="아티스트",
   crumb_disco="디스코그래피", crumb_here="{title}",
   title="{title} — SEA (세아) | {genre} · 가사와 스토리 | 트랙 {n}",
-  desc="{story} 세아(SEA) 32곡 중 {n}번째, {genre} 트랙 「{title}」의 가사와 스토리, 공식 뮤직비디오.",
+  desc="{story} 세아(SEA) 33곡 중 {n}번째, {genre} 트랙 「{title}」의 가사와 스토리, 공식 뮤직비디오.",
   kick="TRACK {n} / {total} · {genre}",
   h_lyrics="가사", h_lyrics_sub="실제 음원 자막에서 옮긴 가사입니다.",
   h_info="곡 정보", h_artist="아티스트", h_story="이 곡의 장면",
   l_genre="장르", l_artist="아티스트", l_album="앨범", l_video="영상",
   v_mv="뮤직비디오", v_shorts="쇼츠", v_play="영상 재생",
-  album="SEA — 32곡 디스코그래피",
-  prev="이전 곡", next="다음 곡", all="32곡 전체 보기",
-  cta_k="잠시 눈을 쉬어가세요", cta_t="세아의 32곡, 한 곡씩 들어보세요",
-  cta_b="세아의 32곡 전부와 기분별 추천곡, 쇼츠용 BGM을 공식 아티스트 페이지에서 한 번에 볼 수 있습니다.",
+  album="SEA — 33곡 디스코그래피",
+  prev="이전 곡", next="다음 곡", all="33곡 전체 보기",
+  cta_k="잠시 눈을 쉬어가세요", cta_t="세아의 33곡, 한 곡씩 들어보세요",
+  cta_b="세아의 33곡 전부와 기분별 추천곡, 쇼츠용 BGM을 공식 아티스트 페이지에서 한 번에 볼 수 있습니다.",
   cta_btn="세아 아티스트 페이지 →",
-  hub_title="SEA (세아) 32곡 디스코그래피 — 곡별 가사와 스토리",
-  hub_desc="세아(SEA)의 32곡을 한 곡씩 정리한 디스코그래피. 곡마다 장르, 스토리, 가사, 공식 뮤직비디오를 볼 수 있습니다.",
-  hub_k="DISCOGRAPHY · 32 TRACKS", hub_h="32곡 한 곡씩",
+  hub_title="SEA (세아) 33곡 디스코그래피 — 곡별 가사와 스토리",
+  hub_desc="세아(SEA)의 33곡을 한 곡씩 정리한 디스코그래피. 곡마다 장르, 스토리, 가사, 공식 뮤직비디오를 볼 수 있습니다.",
+  hub_k="DISCOGRAPHY · 33 TRACKS", hub_h="33곡 한 곡씩",
   hub_lead="최신곡부터. 곡을 누르면 그 곡의 스토리와 가사, 공식 뮤직비디오가 있는 페이지로 갑니다.",
   hub_all="아티스트 페이지로",
   foot_note="© 2026 INSIGHT BRIEF · SEA(세아) 공식 아티스트 페이지",
@@ -59,20 +59,20 @@ T = {
   brand_tag="ARTIST", nav_disco="Discography", nav_artist="Artist",
   crumb_disco="Discography", crumb_here="{title}",
   title="{title} — SEA | {genre} · lyrics and story | Track {n}",
-  desc="{story} Track {n} of 32 from SEA, {genre} “{title}”: the story, the lyrics and the official video.",
+  desc="{story} Track {n} of 33 from SEA, {genre} “{title}”: the story, the lyrics and the official video.",
   kick="TRACK {n} / {total} · {genre}",
   h_lyrics="Lyrics", h_lyrics_sub="Transcribed from the released vocal track.",
   h_info="Track info", h_artist="Artist", h_story="The scene behind the song",
   l_genre="Genre", l_artist="Artist", l_album="Album", l_video="Video",
   v_mv="Music video", v_shorts="Shorts", v_play="Play video",
-  album="SEA — 32-track discography",
-  prev="Previous track", next="Next track", all="All 32 songs",
+  album="SEA — 33-track discography",
+  prev="Previous track", next="Next track", all="All 33 songs",
   cta_k="Rest your eyes for a minute", cta_t="Hear all 32 songs, one at a time",
-  cta_b="All 32 songs, mood-based picks and free BGM for Shorts are on the official artist page.",
+  cta_b="All 33 songs, mood-based picks and free BGM for Shorts are on the official artist page.",
   cta_btn="Go to the artist page →",
-  hub_title="SEA — 32-track discography, song by song",
+  hub_title="SEA — 33-track discography, song by song",
   hub_desc="Every SEA song in one place: genre, the story behind it, the lyrics and the official music video, one page per track.",
-  hub_k="DISCOGRAPHY · 32 TRACKS", hub_h="All 32 songs",
+  hub_k="DISCOGRAPHY · 33 TRACKS", hub_h="All 33 songs",
   hub_lead="Newest first. Open a track for its story, lyrics and official video.",
   hub_all="Artist page",
   foot_note="© 2026 INSIGHT BRIEF · official SEA artist page",
@@ -86,20 +86,20 @@ T = {
   brand_tag="ARTIST", nav_disco="全部歌曲", nav_artist="艺人",
   crumb_disco="全部歌曲", crumb_here="{title}",
   title="{title} — SEA | {genre} · 歌词与故事 | 第 {n} 首",
-  desc="{story} 这是 SEA 32 首中的第 {n} 首，{genre}《{title}》的故事、歌词与官方视频。",
+  desc="{story} 这是 SEA 33 首中的第 {n} 首，{genre}《{title}》的故事、歌词与官方视频。",
   kick="第 {n} 首 / 共 {total} 首 · {genre}",
   h_lyrics="歌词", h_lyrics_sub="根据已发布的人声音轨整理。",
   h_info="歌曲信息", h_artist="艺人", h_story="这首歌的场景",
   l_genre="曲风", l_artist="艺人", l_album="专辑", l_video="视频",
   v_mv="MV", v_shorts="短视频", v_play="播放视频",
-  album="SEA — 32 首作品",
-  prev="上一首", next="下一首", all="全部 32 首",
-  cta_k="让眼睛休息一下", cta_t="32 首，一首一首地听",
-  cta_b="32 首全部、按心情推荐和短视频配乐，都在官方艺人页。",
+  album="SEA — 33 首作品",
+  prev="上一首", next="下一首", all="全部 33 首",
+  cta_k="让眼睛休息一下", cta_t="33 首，一首一首地听",
+  cta_b="33 首全部、按心情推荐和短视频配乐，都在官方艺人页。",
   cta_btn="前往艺人页 →",
-  hub_title="SEA 32 首作品一览 — 每首的故事与歌词",
-  hub_desc="SEA 的 32 首歌逐首整理：曲风、背后的故事、歌词和官方 MV，一首一页。",
-  hub_k="DISCOGRAPHY · 32 TRACKS", hub_h="全部 32 首",
+  hub_title="SEA 33 首作品一览 — 每首的故事与歌词",
+  hub_desc="SEA 的 33 首歌逐首整理：曲风、背后的故事、歌词和官方 MV，一首一页。",
+  hub_k="DISCOGRAPHY · 33 TRACKS", hub_h="全部 33 首",
   hub_lead="从最新一首开始。点开就是那首歌的故事、歌词和官方视频。",
   hub_all="艺人页",
   foot_note="© 2026 INSIGHT BRIEF · SEA 官方艺人页",
@@ -113,20 +113,20 @@ T = {
   brand_tag="ARTIST", nav_disco="ディスコグラフィー", nav_artist="アーティスト",
   crumb_disco="ディスコグラフィー", crumb_here="{title}",
   title="{title} — SEA | {genre}・歌詞とストーリー | トラック {n}",
-  desc="{story} SEA の32曲中{n}曲目、{genre}「{title}」のストーリーと歌詞、公式ミュージックビデオ。",
+  desc="{story} SEA の33曲中{n}曲目、{genre}「{title}」のストーリーと歌詞、公式ミュージックビデオ。",
   kick="TRACK {n} / {total} · {genre}",
   h_lyrics="歌詞", h_lyrics_sub="リリースされたボーカルから書き起こした歌詞です。",
   h_info="曲の情報", h_artist="アーティスト", h_story="この曲の場面",
   l_genre="ジャンル", l_artist="アーティスト", l_album="アルバム", l_video="映像",
   v_mv="ミュージックビデオ", v_shorts="ショート", v_play="映像を再生",
-  album="SEA — 32曲ディスコグラフィー",
-  prev="前の曲", next="次の曲", all="32曲すべて",
-  cta_k="少し目を休めてください", cta_t="32曲を、一曲ずつ",
-  cta_b="32曲すべてと気分別のおすすめ、ショート用BGMは公式アーティストページで。",
+  album="SEA — 33曲ディスコグラフィー",
+  prev="前の曲", next="次の曲", all="33曲すべて",
+  cta_k="少し目を休めてください", cta_t="33曲を、一曲ずつ",
+  cta_b="33曲すべてと気分別のおすすめ、ショート用BGMは公式アーティストページで。",
   cta_btn="アーティストページへ →",
-  hub_title="SEA 32曲ディスコグラフィー — 曲ごとの歌詞とストーリー",
-  hub_desc="SEA の32曲を一曲ずつまとめたディスコグラフィー。ジャンル、ストーリー、歌詞、公式ミュージックビデオを曲ごとに。",
-  hub_k="DISCOGRAPHY · 32 TRACKS", hub_h="32曲を一曲ずつ",
+  hub_title="SEA 33曲ディスコグラフィー — 曲ごとの歌詞とストーリー",
+  hub_desc="SEA の33曲を一曲ずつまとめたディスコグラフィー。ジャンル、ストーリー、歌詞、公式ミュージックビデオを曲ごとに。",
+  hub_k="DISCOGRAPHY · 33 TRACKS", hub_h="33曲を一曲ずつ",
   hub_lead="最新曲から。曲を開くと、その曲のストーリーと歌詞、公式映像のページへ。",
   hub_all="アーティストページ",
   foot_note="© 2026 INSIGHT BRIEF · SEA 公式アーティストページ",
@@ -270,7 +270,7 @@ def jsonld_song(lang, s):
                 "genre": s["genre"][lang],
                 "byArtist": {"@type": "MusicGroup", "@id": artist_url(lang) + "#artist", "name": name_artist},
                 "sameAs": [f"https://www.youtube.com/watch?v={s['mv']}"],
-                "isPartOf": {"@type": "MusicAlbum", "name": T[lang]["album"], "numTracks": 32},
+                "isPartOf": {"@type": "MusicAlbum", "name": T[lang]["album"], "numTracks": 33},
             },
             {
                 "@type": "MusicGroup",
@@ -441,7 +441,7 @@ def main():
     langs = args.lang or LANGS
     data = json.load(open(DATA, encoding="utf-8"))
     songs = data["songs"]
-    assert len(songs) == 32, len(songs)
+    assert len(songs) == 33, len(songs)
     written = []
     for lang in langs:
         d = os.path.join(ROOT, LOC[lang]["dir"], "sea") if LOC[lang]["dir"] else os.path.join(ROOT, "sea")
