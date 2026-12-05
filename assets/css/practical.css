@@ -163,9 +163,15 @@
 }
 
 @media (max-width:680px){
-  /* long localized product names must be allowed to shrink, not push the row */
-  .mk-table tr{grid-template-columns:minmax(0,1fr) auto}
-  .mk-table tbody th,.mk-table .mk-name,.mk-table .mk-grade,.mk-table .mk-note{min-width:0;overflow-wrap:anywhere}
+  /* 품목명이 한 글자 폭으로 찌그러져 세로로 쪼개지던 문제(iPhone 390px):
+     가격 칸이 max-content(숫자+단위+LIVE 배지)만큼 폭을 다 먹어 품목명 칸이 0px가 됐다.
+     가격 칸에 폭 상한을 두어 품목명이 최소 58%를 갖게 하고, 품목명은 단어 단위로만 끊는다. */
+  .mk-table tr{grid-template-columns:minmax(0,1fr) minmax(0,42%)}
+  .mk-table--period tr{grid-template-columns:minmax(0,1fr) minmax(0,42%)}
+  .mk-table tbody th{min-width:0}
+  .mk-table .mk-name{min-width:0;word-break:keep-all;overflow-wrap:break-word}
+  .mk-table .mk-grade,.mk-table .mk-note{min-width:0;overflow-wrap:break-word}
+  .mk-table caption{display:block;width:auto}
   .gl-fact{grid-template-columns:78px minmax(0,1fr)}
   .gl-fact dt,.gl-fact dd,.gl-text p,.gl-src,.gl-caution{overflow-wrap:anywhere}
 }
