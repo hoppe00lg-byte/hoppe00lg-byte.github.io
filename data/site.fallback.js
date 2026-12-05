@@ -85,6 +85,10 @@ window.__SITE__ = {
  ],
  "ticker": [
   {
+   "text": "산업 데일리 12선 — 5,241로 닫힌 주간, 산업은행 해킹, 12/10 FOMC",
+   "articleId": "industry-daily-12-20261206"
+  },
+  {
    "text": "산업 데일리 12선 — 오픈AI 쇼크와 5,241 코스피, 1,216억 달러 수출",
    "articleId": "industry-daily-12-20261205"
   },
@@ -95,10 +99,6 @@ window.__SITE__ = {
   {
    "text": "TV 명가의 마지막 조립라인 — LG전자 LCD TV 재편 보도와 세 개의 숫자",
    "articleId": "lg-electronics-lcd-tv-reorg-boe-20261203"
-  },
-  {
-   "text": "청구서 — 연준 은행 준비금 설문과 3개 핵심 수치",
-   "articleId": "fed-reserve-reserve-balance-survey-dec-2026-20261203"
   }
  ],
  "editorNote": {
