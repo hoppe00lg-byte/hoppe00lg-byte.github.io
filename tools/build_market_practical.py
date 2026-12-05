@@ -97,7 +97,7 @@ T = {
   "fr_prev": "전일 대비", "fr_prevmonth": "전월 대비",
   "fr_bdi": "BDI (발틱운임지수)", "fr_m1": "1개월", "fr_y1": "1년",
   "fr_cape": "케이프사이즈", "fr_pana": "파나막스", "fr_supra": "수프라막스",
-  "fr_note": "나프타는 2026-11-30 평가치, BDI는 2026-12-01 종가입니다. 나프타는 일일 평가, BDI는 영업일 1회 공표라 이 페이지의 실시간 카드와 갱신 주기가 다릅니다.",
+  "fr_note": "나프타는 SunSirs가 공표한 2026-12-02 일본 CFR 평가치(837.50달러·에틸렌-나프타 스프레드 92.50달러)이고, BDI는 2026-12-04(금) 종가입니다. 나프타는 일일 평가, BDI는 영업일 1회 공표라 이 페이지의 실시간 카드와 갱신 주기가 다르며, 위 시황표의 나프타(로이터 12/4 M1 821.75달러)와는 평가기관·기준일이 다릅니다.",
   "hub_title": "무료 시황 바로가기 — 실무자가 매일 여는 12곳",
   "hub_sub": "로그인 없이 열리는 공개 페이지만 골랐습니다. 매일 쓰는 곳에서 주간·월간 순서로 배치했습니다.",
  },
@@ -165,7 +165,7 @@ T = {
   "fr_prev": "vs previous day", "fr_prevmonth": "vs previous month",
   "fr_bdi": "BDI (Baltic Dry Index)", "fr_m1": "1 month", "fr_y1": "1 year",
   "fr_cape": "Capesize", "fr_pana": "Panamax", "fr_supra": "Supramax",
-  "fr_note": "Naphtha is the 30 Nov 2026 assessment; the BDI is the 1 Dec 2026 close. Naphtha is assessed daily and the BDI is published once per business day, so they do not update with the live cards above.",
+  "fr_note": "Naphtha is SunSirs\u2019 2 Dec 2026 CFR Japan assessment (USD 837.50/t, ethylene-naphtha spread USD 92.50/t); the BDI is the 4 Dec 2026 (Fri) close. Naphtha is assessed daily and the BDI is published once per business day, so they do not update with the live cards above, and the naphtha in the board above (Reuters 4 Dec M1, USD 821.75/t) comes from a different assessor and date.",
   "hub_title": "Free market shortcuts — twelve sites practitioners open daily",
   "hub_sub": "Only public pages that open without a login, ordered from daily to weekly use.",
  },
@@ -233,7 +233,7 @@ T = {
   "fr_prev": "较前一日", "fr_prevmonth": "较上月",
   "fr_bdi": "BDI（波罗的海干散货指数）", "fr_m1": "1 个月", "fr_y1": "1 年",
   "fr_cape": "海岬型", "fr_pana": "巴拿马型", "fr_supra": "超灵便型",
-  "fr_note": "石脑油为 2026-11-30 评估值，BDI 为 2026-12-01 收盘值。石脑油每日评估，BDI 每营业日公布一次，更新周期与上方实时卡片不同。",
+  "fr_note": "石脑油为 SunSirs 公布的 2026-12-02 日本 CFR 评估值（837.50 美元/吨，乙烯-石脑油价差 92.50 美元/吨），BDI 为 2026-12-04（周五）收盘值。石脑油每日评估、BDI 每营业日公布一次，更新周期与上方实时卡片不同；与上方报价表中的石脑油（路透 12/4 M1，821.75 美元/吨）评估机构和日期不同。",
   "hub_title": "免费行情入口 — 实务者每天打开的 12 个站点",
   "hub_sub": "只选无需登录即可打开的公开页面，按每日到每周的使用频率排列。",
  },
@@ -301,7 +301,7 @@ T = {
   "fr_prev": "前日比", "fr_prevmonth": "前月比",
   "fr_bdi": "BDI（バルチック海運指数）", "fr_m1": "1か月", "fr_y1": "1年",
   "fr_cape": "ケープサイズ", "fr_pana": "パナマックス", "fr_supra": "スープラマックス",
-  "fr_note": "ナフサは2026-11-30の評価値、BDIは2026-12-01の終値です。ナフサは毎日評価、BDIは営業日1回の公表のため、上のリアルタイムカードとは更新周期が異なります。",
+  "fr_note": "ナフサはSunSirsが公表した2026-12-02の日本CFR評価値（837.50ドル／エチレン-ナフサ・スプレッド92.50ドル）、BDIは2026-12-04（金）の終値です。ナフサは毎日評価、BDIは営業日1回の公表のため、上のリアルタイムカードとは更新周期が異なり、上の市況表のナフサ（ロイター12/4 M1、821.75ドル）とは評価機関・基準日が異なります。",
   "hub_title": "無料市況ハブ — 実務者が毎日開く12サイト",
   "hub_sub": "ログイン不要で開ける公開ページのみ。毎日使う順から週次へ並べています。",
  },
@@ -785,7 +785,7 @@ def build_freight(t):
       <h3>{t["fr_bdi"]}</h3>
       <div class="pr-price">{b["value"]} <em>pt</em></div>
       <div class="pr-chips">{chip(b["changePct"], t["fr_prev"], None)}{chip(b["monthPct"], t["fr_m1"], None)}{chip(b["yearPct"], t["fr_y1"], None)}</div>
-      <div class="pr-row"><span>{t["fr_cape"]}</span><b>{b["capesize"]} <i class="pr-down">▼{abs(b["capesizePct"]):.1f}%</i></b></div>
+      <div class="pr-row"><span>{t["fr_cape"]}</span><b>{b["capesize"]} <i class="{"pr-up" if b["capesizePct"] >= 0 else "pr-down"}">{"▲" if b["capesizePct"] >= 0 else "▼"}{abs(b["capesizePct"]):.1f}%</i></b></div>
       <div class="pr-row"><span>{t["fr_pana"]}</span><b>{b["panamax"]}</b></div>
       <div class="pr-row"><span>{t["fr_supra"]}</span><b>{b["supramax"]}</b></div>
       <p class="pr-note">{t["src_bdi"]} — <a href="{b["url"]}" target="_blank" rel="noopener noreferrer">{t["l_source"]}</a></p>
