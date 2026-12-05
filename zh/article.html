@@ -16,6 +16,24 @@
 <link rel="canonical" href="https://insightbriefnews.com/zh/article.html">
 <meta property="og:image" content="https://insightbriefnews.com/assets/img/og.zh.png">
 <meta property="og:url" content="https://insightbriefnews.com/zh/article.html">
+<script>
+/* 구주소 article.html?id={id} — 화면을 그리기 전에 그 언어의 정식 기사 주소(/a/{id}.html)를 표준으로 적습니다.
+   (2026-12-05 Search Console: article.html?id= 7건이 '사용자가 선택한 표준이 없는 중복 페이지'로 잡힘) */
+(function () {
+  try {
+    if (!/\/article\.html$/.test(location.pathname)) return;
+    var q = new URLSearchParams(location.search);
+    var id = q.get('id') || q.get('slug');
+    if (!id) return;
+    var lang = (/^\/(en|zh|ja)\//.exec(location.pathname) || [])[1];
+    var url = 'https://insightbriefnews.com' + (lang ? '/' + lang : '') + '/a/' + encodeURIComponent(id) + '.html';
+    var c = document.querySelector('link[rel="canonical"]');
+    if (c) c.setAttribute('href', url);
+    var o = document.querySelector('meta[property="og:url"]');
+    if (o) o.setAttribute('content', url);
+  } catch (e) {}
+})();
+</script>
 <meta property="og:locale" content="zh_CN">
 <meta name="twitter:image" content="https://insightbriefnews.com/assets/img/og.zh.png">
 <meta name="twitter:card" content="summary_large_image">
