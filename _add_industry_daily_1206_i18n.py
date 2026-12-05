@@ -205,7 +205,7 @@ doc = {
     "articleId": AID,
     "lang": "en",
     "sourceHash": HASH,
-    "generatedAt": "2026-12-06T07:50:00+09:00",
+    "generatedAt": "2026-12-06T07:30:00+09:00",
     "note": "Written separately for each market. Dec 6 is a Sunday, so all figures are Dec 4 closes.",
     "en": {
         "title": "A flat week, a 96.6% hike and a Dec 11 funding cliff - Dec 6 industry dozen",

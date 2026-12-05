@@ -127,7 +127,7 @@ en = {
          "take": "Low hiring and low firing at the same time — that is a labour market slowing through supply, not through layoffs."},
         {"n": 6, "cat": "Earnings", "kind": "ai",
          "title": "Broadcom and Adobe report into the AI doubt",
-         "body": "Broadcom reports after the close on **Dec 9** and Adobe the same evening, then Costco and Ciena on Dec 10. Broadcom guided fiscal fourth-quarter revenue at about 18 billion dollars and has been the cleanest read on custom AI accelerators. Micron on Dec 17 effectively closes the September quarter, so this is the last look at AI hardware demand before the January guidance season.",
+         "body": "Broadcom reports after the close on **Dec 9** and Adobe the same evening, then Costco and Ciena on Dec 10. Broadcom has been the cleanest read on custom AI accelerators, because its AI revenue is contracted rather than promised. Micron on Dec 17 effectively closes the September quarter, so this is the last look at AI hardware demand before the January guidance season.",
          "take": "Broadcom's order book is the number to watch — it is the one place where AI capex shows up as revenue rather than as a promise."},
         {"n": 7, "cat": "Chips", "kind": "chip",
          "title": "Nvidia -7.81% on a delayed 10-Q; SOX -6.4% but +32% YTD",
@@ -203,7 +203,7 @@ zh = {
          "take": "大企业靠生产撑住、中小企业靠出口撑住——两个PMI的缺口，就是内需的缺口。"},
         {"n": 5, "cat": "宏观", "kind": "bar",
          "title": "财新服务业PMI回升至51.4，综合产出52.3",
-         "body": "11月财新服务业PMI为**51.4**，高于10月的50.8和市场预期的52.1之间的差距，综合PMI为52.3，高于10月的52.0；财新制造业PMI为51.6，低于10月的52.0。服务业新出口订单继续扩张，是四季度为数不多稳定的分项。",
+         "body": "11月财新服务业PMI为**51.4**，高于10月的50.8，但低于市场预期的52.1；综合PMI为52.3，高于10月的52.0；财新制造业PMI为51.6，低于10月的52.0。服务业新出口订单继续扩张，是四季度为数不多稳定的分项。",
          "take": "服务业的韧性来自外需与出行，制造业的疲弱来自价格——政策要动的是后者。"},
         {"n": 6, "cat": "楼市", "kind": "property",
          "title": "11月百城新房均价17,338元，二手房99城下跌",
@@ -329,7 +329,7 @@ ja = {
 
 doc = {
     "date": DATE,
-    "updatedAt": "2026-12-06T07:35:00+09:00",
+    "updatedAt": "2026-12-06T07:30:00+09:00",
     "note": "네 국가판은 서로 다른 12개 기사를 씁니다. 12월 6일은 일요일 휴장이므로 지표는 12월 4일(금) 종가입니다.",
     "langs": {"ko": ko, "en": en, "zh": zh, "ja": ja},
 }
