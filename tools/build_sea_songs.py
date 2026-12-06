@@ -208,7 +208,7 @@ def head_common(lang, title, desc, canonical, og_image, jsonld, n=None, kind="so
 <link rel="preconnect" href="https://i.ytimg.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?{fonts}&display=swap">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="{p}assets/css/style.css?v=20261202a">
+<link rel="stylesheet" href="{p}assets/css/style.css?v=20261206d">
 <link rel="stylesheet" href="{p}assets/css/sea-song.css?v={VER}">
 <script type="application/ld+json">
 {jsonld}

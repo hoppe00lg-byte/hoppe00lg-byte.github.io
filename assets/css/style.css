@@ -211,14 +211,13 @@ body.is-filtered .section-head{padding-bottom:18px;margin-bottom:28px}
 .sh-right .all-link{color:var(--accent);font-weight:600;border-bottom:1px solid rgba(179,38,30,.35);padding-bottom:1px}
 .sh-right .all-link:hover{color:var(--accent-deep)}
 .hero-cover .cover{aspect-ratio:16/10.6;box-shadow:var(--shadow)}
-/* 카드뉴스 표지(1600×900 캡처)는 지표 숫자가 가장자리까지 차 있어, 16:10.6 상자에서
-   cover 로 좌우가 잘리면 코스피·원/달러 값과 배지가 끊겨 보입니다(2026-12-03 지적).
-   데일리 12선 표지는 원본 16:9 그대로 보여 주고, :has() 가 없는 브라우저에서도
-   object-fit:contain 으로 잘리지 않게 합니다. */
-.hero-cover .cover-img[src*="industry-daily-12-"]{object-fit:contain;background:#fff}
+/* 카드뉴스 표지(1600×900 캡처)는 지표 숫자·배지가 가장자리까지 차 있어, 상자를 cover 로
+   채우면 좌우가 잘려 값이 끊겨 보입니다(2026-12-03 홈 히어로, 2026-12-06 기사 본문 지적).
+   화면마다(.hero-cover, .card, .article-cover) 예외를 따로 적으면 새 화면이 생길 때마다
+   빠뜨리므로, 표지 이미지 자체에 한 번만 규칙을 두어 어느 상자에서도 잘리지 않게 합니다.
+   :has() 가 없는 브라우저에서도 object-fit:contain 이 먼저 막아 줍니다. */
+.cover--photo .cover-img[src*="industry-daily-12-"]{object-fit:contain;background:#fff}
 .hero-cover .cover--photo:has(> .cover-img[src*="industry-daily-12-"]){aspect-ratio:16/9}
-/* 목록 카드에서도 같은 표지의 숫자가 잘리지 않게 합니다(카드 높이는 유지). */
-.card .cover-img[src*="industry-daily-12-"]{object-fit:contain;background:#fff}
 .hero-body{display:flex;flex-direction:column;gap:18px;min-width:0}
 .hero-body .kicker{margin-bottom:2px}
 .hero-title{
@@ -1145,6 +1144,8 @@ button.pc-q:focus-visible{outline:2px solid var(--accent-deep);outline-offset:2p
   .article-byline .share{margin-left:0}
   .article-cover .cover{aspect-ratio:4/3}
   .article-cover .cover--photo{aspect-ratio:3/2}
+  /* 데일리 12선 표지는 모바일에서도 원본 16:9 로 보여 좌우 숫자가 잘리지 않게 합니다. */
+  .article-cover .cover--photo:has(> .cover-img[src*="industry-daily-12-"]){aspect-ratio:16/9}
   .article-cover .caption{font-size:10px;flex-direction:column;gap:2px}
   .article-body .article-inline-img{margin:30px 0 32px}
   .article-body .article-inline-img figcaption{font-size:11px}
