@@ -45,7 +45,6 @@ def run(langs=None, no_mt=False, korean=True, quiet=False):
     # 만든 언어 페이지에 화면에 보이는 한국어가 남았는지 검사합니다.
     # (사전에 없는 새 문구가 생기면 여기서 드러납니다. 빌드는 막지 않습니다.)
     try:
-        import i18n_pages
         for lang in langs:
             left = i18n_pages.scan_leftover(lang)
             if left:
