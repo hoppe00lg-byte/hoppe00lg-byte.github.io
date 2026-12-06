@@ -16,7 +16,7 @@ create table if not exists public.store_listings (
   brand         text        not null,          -- 공개 표시명(브랜드·닉네임)
   product_name  text        not null,
   kind          text        not null default 'listing', -- listing(상품 입점) | sponsor(업체 광고·스폰서 문의)
-  category      text        not null,          -- ebook | program | audio | marketing | trade
+  category      text        not null,          -- ebook | program | design | marketing | trade | docs
   price_krw     integer     not null default 0,
   summary       text        not null,
   pay_url       text,                          -- 외부 결제 링크(https). sponsor 문의는 없을 수 있음
@@ -28,7 +28,7 @@ create table if not exists public.store_listings (
   constraint store_listings_kind_chk    check (kind in ('listing','sponsor')),
   constraint store_listings_brand_len   check (char_length(brand) between 2 and 40),
   constraint store_listings_product_len check (char_length(product_name) between 2 and 80),
-  constraint store_listings_cat_chk     check (category in ('ebook','program','audio','marketing','trade')),
+  constraint store_listings_cat_chk     check (category in ('ebook','program','design','marketing','trade','docs')),
   constraint store_listings_price_chk   check (price_krw between 0 and 100000000),
   constraint store_listings_summary_len check (char_length(summary) between 10 and 800),
   constraint store_listings_url_chk     check ((kind = 'sponsor' and pay_url is null)
@@ -86,7 +86,7 @@ begin
   if v_kind not in ('listing','sponsor') then
     raise exception 'invalid_kind';
   end if;
-  if v_cat not in ('ebook','program','audio','marketing','trade') then
+  if v_cat not in ('ebook','program','design','marketing','trade','docs') then
     raise exception 'invalid_category';
   end if;
   if coalesce(p_price, -1) < 0 or coalesce(p_price, 0) > 100000000 then

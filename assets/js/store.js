@@ -34,7 +34,8 @@
     var q = state.q.trim().toLowerCase();
     var shown = 0;
     cards.forEach(function (card) {
-      var okCat = state.cat === 'all' || card.getAttribute('data-cat') === state.cat;
+      var cats = (card.getAttribute('data-cat') || '').split(' ');
+      var okCat = state.cat === 'all' || cats.indexOf(state.cat) > -1;
       var hay = (card.getAttribute('data-search') || '').toLowerCase();
       var okQ = !q || hay.indexOf(q) > -1;
       var on = okCat && okQ;
