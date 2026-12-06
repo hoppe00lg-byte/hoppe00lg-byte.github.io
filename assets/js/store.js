@@ -21,6 +21,16 @@
   function won(n) { return Number(n || 0).toLocaleString(LANG === 'ko' ? 'ko-KR' : 'en-US') + (LANG === 'ko' ? '원' : ' KRW'); }
   function esc(s) { return String(s == null ? '' : s); }
 
+  /* 상단 날짜 — store.js 를 쓰는 페이지는 app.js 를 부르지 않으므로 여기서 채웁니다. */
+  (function fillDate() {
+    var el = document.getElementById('today-date');
+    if (!el) return;
+    try {
+      var loc = { ko: 'ko-KR', en: 'en-US', zh: 'zh-CN', ja: 'ja-JP' }[LANG] || 'en-US';
+      el.textContent = new Intl.DateTimeFormat(loc, { year: 'numeric', month: 'long', day: 'numeric', weekday: 'long' }).format(new Date());
+    } catch (e) { /* 무시 */ }
+  })();
+
   var byId = {};
   PRODUCTS.forEach(function (p) { byId[p.id] = p; });
 
@@ -122,7 +132,6 @@
       tr.appendChild(td3);
       tb.appendChild(tr);
     });
-    $('#sd-detail-row').hidden = LANG !== 'ko';
     $('#sd-delivery').textContent = pick(p.delivery);
     var buy = $('#sd-buy');
     buy.href = 'https://kmong.com/gig/' + p.id;
