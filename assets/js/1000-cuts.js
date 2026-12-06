@@ -161,11 +161,11 @@
   }
 
   function computeLayout(W, H) {
-    var bw = Math.min(W * 0.78, H * 1.30, 540);
-    var bh = bw * 0.44 * OBJ[S.object].thick;
+    var bw = Math.min(W * 0.62, H * 1.12, 470);
+    var bh = bw * 0.42 * OBJ[S.object].thick;
     var depth = bw * 0.22;
     var cx = W * 0.5;
-    var boardW = Math.min(W * 0.92, bw * 1.62);
+    var boardW = Math.min(W * 0.94, bw * 1.95, 900);
     var boardTop = H * 0.60;
     var boardBottom = H * 0.945;
     var baseY = boardBottom - (boardBottom - boardTop) * 0.30;
@@ -337,7 +337,7 @@
     for (var i = S.tapTimes.length - 1; i >= 0; i--) {
       if (now - S.tapTimes[i] <= recent) cnt++; else break;
     }
-    if (span < recent) return cnt / Math.max(span, 250) * 1000;
+    if (span < 2000) return S.cuts / Math.max(span / 1000, 0.3);
     return cnt;
   }
 
@@ -640,7 +640,6 @@
     drawKnife(g);
     drawFloat(g);
     drawConfetti(g);
-    drawHintEdge(g);
   }
 
   function drawAmbient(g) {
@@ -1069,18 +1068,6 @@
     }
   }
 
-  function drawHintEdge(g) {
-    if (S.started) return;
-    g.save();
-    g.globalAlpha = 0.35 + Math.sin(Date.now() / 480) * 0.12;
-    g.strokeStyle = 'rgba(255,212,137,.5)';
-    g.lineWidth = 1.5;
-    g.setLineDash([7, 9]);
-    roundRect(g, L.x0 - 14, L.yTop - 16, L.bw + 28, L.bh + 28, 14);
-    g.stroke();
-    g.restore();
-  }
-
   function shade(hex, amt) {
     var m = /^#?([a-f\d]{2})([a-f\d]{2})([a-f\d]{2})$/i.exec(hex);
     if (!m) return hex;
@@ -1177,6 +1164,14 @@
     window.addEventListener('resize', measure);
   }
   window.addEventListener('orientationchange', function () { setTimeout(measure, 250); });
+
+  if (/[?&]qa=1/.test(location.search)) {
+    window.__gcQA = {
+      tap: function (n) { for (var i = 0; i < (n || 1); i++) tap(rnd(0.18, 0.82)); return S.cuts; },
+      finish: function () { tap(TOTAL); return S.done; },
+      state: function () { return { cuts: S.cuts, done: S.done, object: S.object }; }
+    };
+  }
 
   measure();
   resetGame(null);
