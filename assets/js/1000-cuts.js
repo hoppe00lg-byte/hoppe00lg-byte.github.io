@@ -974,7 +974,9 @@
     g.save();
     g.translate(x, contactY - lift);
     g.rotate(ang);
-    var len = 262 * scale, hgt = 44 * scale;
+    /* 좁은 화면에서 자루가 잘리지 않도록 칼 길이를 무대 폭에 맞춰 줄입니다 */
+    var len = Math.min(262 * scale, L.W * 0.36);
+    var hgt = Math.max(20, len / 4.8);
 
     g.shadowColor = 'rgba(0,0,0,.45)';
     g.shadowBlur = 16;
