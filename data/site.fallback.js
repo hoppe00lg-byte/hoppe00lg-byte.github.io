@@ -85,6 +85,10 @@ window.__SITE__ = {
  ],
  "ticker": [
   {
+   "text": "주간 원자재 — PP 6.8% 상승은 감산·프로판값, 브렌트는 만기 롤오버로 +0.9%와 −4%",
+   "articleId": "weekly-commodities-2026-12-07"
+  },
+  {
    "text": "산업 데일리 12선 — 5,241에서 시작하는 월, 96.6%의 인상과 12/10 FOMC",
    "articleId": "industry-daily-12-20261207"
   },
@@ -95,10 +99,6 @@ window.__SITE__ = {
   {
    "text": "산업 데일리 12선 — 오픈AI 쇼크와 5,241 코스피, 1,216억 달러 수출",
    "articleId": "industry-daily-12-20261205"
-  },
-  {
-   "text": "산업 데일리 12선 — 오늘의 코스피·BAAJA·HBM·유가",
-   "articleId": "industry-daily-12-20261204"
   }
  ],
  "editorNote": {
