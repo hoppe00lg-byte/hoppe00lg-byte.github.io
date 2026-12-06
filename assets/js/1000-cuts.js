@@ -956,7 +956,7 @@
     var k = S.knife;
     var x = L.x0 + k.x * L.bw;
     var contactY = L.yTop + 6;
-    var H0 = Math.max(52, L.bw * 0.2);
+    var H0 = Math.max(58, L.bw * 0.2);
     var p = k.on ? k.t / k.dur : 1;
     var lift;
     if (p < 0.38) {
@@ -968,7 +968,7 @@
     }
     if (!k.on) lift = H0 * 1.15;
 
-    var scale = clamp(L.bw / 420, 0.55, 1.05);
+    var scale = clamp(L.bw / 420, 0.72, 1.05);
     var ang = -0.17 - 0.05 * Math.sin(p * Math.PI);
 
     g.save();
