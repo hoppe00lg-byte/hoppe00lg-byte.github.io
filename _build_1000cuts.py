@@ -16,7 +16,7 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parent
 KO_URL = "https://insightbriefnews.com/1000-cuts.html"
 EN_URL = "https://insightbriefnews.com/en/1000-cuts.html"
-VER = "20261206e"
+VER = "20261206f"
 
 
 def esc(s: str) -> str:
@@ -43,7 +43,7 @@ KO = {
     "lede": "원목 도마 위 물체를 탭 한 번에 한 칼. 10 → 25 → 50 → 100 → 250 → 500 → 1000컷까지 끊기지 않게 이어 가면, 걸린 시간과 초당 컷 수가 기록됩니다. 설치도, 회원가입도, 결제도 없습니다.",
     "chips": ["설치 없음", "모바일·PC", "회원가입 없음", "무료", "기록은 내 브라우저에만"],
     "ad_label": "광고 · ADVERTISEMENT",
-    "ad_gap": "광고 영역",
+    "ad_gap": "",
     "hud": ["시간", "컷", "초당 컷", "콤보", "최고 기록"],
     "round_tag": "ROUND 1 · 10컷",
     "hint": "화면을 탭해서 썰기 · 스페이스바도 됩니다",
@@ -124,7 +124,7 @@ EN = {
     "lede": "One tap, one cut. Work through 10 → 25 → 50 → 100 → 250 → 500 → 1,000 cuts without losing your rhythm, and the clock keeps your time and cuts per second. No install, no account, no payment.",
     "chips": ["No install", "Mobile & desktop", "No sign-up", "Free", "Records stay in your browser"],
     "ad_label": "ADVERTISEMENT",
-    "ad_gap": "AD",
+    "ad_gap": "",
     "hud": ["TIME", "CUTS", "CUTS/SEC", "COMBO", "BEST"],
     "round_tag": "ROUND 1 · 10 cuts",
     "hint": "Tap to cut · space bar works too",
@@ -226,7 +226,7 @@ def main_html(c: dict) -> str:
     <ul class="gc-chips">{items}</ul>
   </header>
 
-  <aside class="gc-ad" aria-label="{esc(c['ad_label'])}"><span class="gc-ad-label">{esc(c['ad_label'])}</span><div class="gc-ad-box">{esc(c['ad_gap'])}</div></aside>
+  <aside class="gc-ad" aria-label="{esc(c['ad_label'])}"><span class="gc-ad-label">{esc(c['ad_label'])}</span><div class="gc-ad-box" aria-hidden="true"></div></aside>
 
   <section class="gc-board" id="gcApp" aria-label="{esc(c['h1'])}"
     data-share-url="{c['url']}"
@@ -254,7 +254,7 @@ def main_html(c: dict) -> str:
     </div>
   </section>
 
-  <aside class="gc-ad" aria-label="{esc(c['ad_label'])}"><span class="gc-ad-label">{esc(c['ad_label'])}</span><div class="gc-ad-box">{esc(c['ad_gap'])}</div></aside>
+  <aside class="gc-ad" aria-label="{esc(c['ad_label'])}"><span class="gc-ad-label">{esc(c['ad_label'])}</span><div class="gc-ad-box" aria-hidden="true"></div></aside>
 
   <section class="gc-read">
     <div>
