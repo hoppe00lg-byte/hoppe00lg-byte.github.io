@@ -16,7 +16,7 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parent
 KO_URL = "https://insightbriefnews.com/1000-cuts.html"
 EN_URL = "https://insightbriefnews.com/en/1000-cuts.html"
-VER = "20261206f"
+VER = "20261206g"
 
 
 def esc(s: str) -> str:

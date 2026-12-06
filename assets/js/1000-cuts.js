@@ -974,7 +974,7 @@
     g.save();
     g.translate(x, contactY - lift);
     g.rotate(ang);
-    var len = 250 * scale, hgt = 36 * scale;
+    var len = 262 * scale, hgt = 44 * scale;
 
     g.shadowColor = 'rgba(0,0,0,.45)';
     g.shadowBlur = 16;
@@ -1008,26 +1008,41 @@
     g.lineWidth = Math.max(1, 1.8 * scale);
     g.stroke();
 
-    /* 자루 */
-    var hx = len * 0.98;
-    var hw = len * 0.26;
+    /* 날받이(볼스터) */
     g.beginPath();
-    g.moveTo(hx, -hgt * 0.26);
-    g.lineTo(hx + hw, -hgt * 0.52);
-    g.lineTo(hx + hw, -hgt * 1.24);
-    g.lineTo(hx, -hgt * 0.98);
+    g.moveTo(len * 0.9, -hgt * 0.1);
+    g.lineTo(len * 0.99, -hgt * 0.34);
+    g.lineTo(len * 0.99, -hgt * 0.92);
+    g.lineTo(len * 0.9, -hgt * 0.78);
     g.closePath();
-    var hg = g.createLinearGradient(hx, -hgt, hx + hw, -hgt * 0.4);
-    hg.addColorStop(0, '#4a3423');
-    hg.addColorStop(0.5, '#2c1d12');
+    g.fillStyle = '#7b8794';
+    g.fill();
+
+    /* 자루 */
+    var hx = len * 0.97;
+    var hw = len * 0.36;
+    g.beginPath();
+    g.moveTo(hx, -hgt * 0.36);
+    g.lineTo(hx + hw * 0.24, -hgt * 0.62);
+    g.lineTo(hx + hw * 0.9, -hgt * 1.02);
+    g.lineTo(hx + hw, -hgt * 0.82);
+    g.lineTo(hx + hw * 0.34, -hgt * 0.18);
+    g.closePath();
+    var hg = g.createLinearGradient(hx, -hgt, hx + hw, -hgt * 0.3);
+    hg.addColorStop(0, '#543a26');
+    hg.addColorStop(0.45, '#332215');
     hg.addColorStop(1, '#1a110a');
     g.fillStyle = hg;
     g.fill();
+    g.strokeStyle = 'rgba(255,220,170,.18)';
+    g.lineWidth = 1;
+    g.stroke();
     /* 금장 볼트 */
-    g.fillStyle = 'rgba(214,178,110,.9)';
-    for (var i = 0; i < 2; i++) {
+    g.fillStyle = 'rgba(224,188,120,.95)';
+    for (var i = 0; i < 3; i++) {
+      var t = 0.34 + i * 0.24;
       g.beginPath();
-      g.arc(hx + hw * 0.55, -hgt * (0.62 + i * 0.26), 2.1 * scale, 0, Math.PI * 2);
+      g.arc(hx + hw * (0.28 + t * 0.6), -hgt * (0.3 + t * 0.62), 2.2 * scale, 0, Math.PI * 2);
       g.fill();
     }
 
