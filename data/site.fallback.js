@@ -85,6 +85,10 @@ window.__SITE__ = {
  ],
  "ticker": [
   {
+   "text": "산업 데일리 12선 — 5,241에서 시작하는 월, 96.6%의 인상과 12/10 FOMC",
+   "articleId": "industry-daily-12-20261207"
+  },
+  {
    "text": "산업 데일리 12선 — 5,241로 닫힌 주간, 산업은행 해킹, 12/10 FOMC",
    "articleId": "industry-daily-12-20261206"
   },
@@ -95,10 +99,6 @@ window.__SITE__ = {
   {
    "text": "산업 데일리 12선 — 오늘의 코스피·BAAJA·HBM·유가",
    "articleId": "industry-daily-12-20261204"
-  },
-  {
-   "text": "TV 명가의 마지막 조립라인 — LG전자 LCD TV 재편 보도와 세 개의 숫자",
-   "articleId": "lg-electronics-lcd-tv-reorg-boe-20261203"
   }
  ],
  "editorNote": {
