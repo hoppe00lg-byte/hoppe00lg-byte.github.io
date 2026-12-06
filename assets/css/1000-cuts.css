@@ -27,7 +27,7 @@
 .gc-ad{display:none;margin:16px 0 2px;border:1px dashed #e9ebef;border-radius:12px;padding:8px 12px;background:#fcfcfd}
 .gc-ad.is-on{display:block}
 .gc-ad-label{display:block;font-size:9.5px;letter-spacing:.15em;font-weight:700;color:#b3b8c1;margin:0 0 4px}
-.gc-ad-box{min-height:90px;display:flex;align-items:center;justify-content:center;color:#cdd1d8;font-size:10px;letter-spacing:.14em}
+.gc-ad-box{min-height:70px;display:flex;align-items:center;justify-content:center;color:#d6dae0;font-size:9.5px;letter-spacing:.14em}
 
 /* ---------- 게임 보드 ---------- */
 .gc-board{position:relative;margin:6px 0 0;border-radius:22px;padding:12px 12px 14px;background:
@@ -128,21 +128,26 @@
   .gc-read{grid-template-columns:1fr;gap:22px}
 }
 @media (max-width:720px){
-  .gc-hud{grid-template-columns:repeat(3,1fr)}
-  .gc-cell:nth-child(4){grid-column:auto}
-  .gc-cell:nth-child(5){grid-column:span 1}
-  .gc-hud{gap:5px}
+  .gc-hud{grid-template-columns:repeat(5,1fr);gap:4px}
+  .gc-cell{padding:6px 6px}
+  .gc-cell b{font-size:8px;letter-spacing:.02em}
+  .gc-cell span{font-size:14px}
   .gc-controls{gap:10px}
+  .gc-field{flex-direction:column;align-items:stretch;gap:6px;width:100%}
+  .gc-field>span{white-space:nowrap}
+  .gc-objs{display:grid;grid-template-columns:repeat(4,1fr);gap:5px;width:100%}
+  .gc-obj{padding:0 6px;justify-content:center;font-size:13px;gap:5px}
   .gc-actions{margin-left:0;width:100%}
-  .gc-actions .gc-btn{flex:1;justify-content:center}
+  .gc-actions .gc-btn{flex:1;justify-content:center;padding:0 8px;font-size:13px;white-space:nowrap}
   .gc-board{padding:9px 9px 11px;border-radius:18px}
   .gc-seg span{font-size:9px}
-  .gc-seg{height:22px}
+  .gc-seg{height:22px;min-width:0}
   .gc-result-grid span{font-size:17px}
 }
 @media (max-width:420px){
-  .gc-cell{padding:7px 8px}
-  .gc-cell b{font-size:8.5px;letter-spacing:.06em}
+  .gc-cell{padding:5px 5px}
+  .gc-cell b{font-size:7.5px;letter-spacing:0}
+  .gc-cell span{font-size:13px}
   .gc-round-tag{font-size:9.5px;padding:4px 8px}
   .gc-hint{font-size:11px;padding:6px 11px}
 }
