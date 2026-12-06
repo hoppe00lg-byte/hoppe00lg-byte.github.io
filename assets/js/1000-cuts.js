@@ -1008,41 +1008,43 @@
     g.lineWidth = Math.max(1, 1.8 * scale);
     g.stroke();
 
-    /* 날받이(볼스터) */
+    /* 볼스터(날받이) */
+    var bx0 = len * 0.92, bx1 = len * 1.0;
     g.beginPath();
-    g.moveTo(len * 0.9, -hgt * 0.1);
-    g.lineTo(len * 0.99, -hgt * 0.34);
-    g.lineTo(len * 0.99, -hgt * 0.92);
-    g.lineTo(len * 0.9, -hgt * 0.78);
+    g.moveTo(bx0, -hgt * 0.10);
+    g.lineTo(bx1, -hgt * 0.26);
+    g.lineTo(bx1, -hgt * 0.84);
+    g.lineTo(bx0, -hgt * 0.70);
     g.closePath();
-    g.fillStyle = '#7b8794';
+    var bg2 = g.createLinearGradient(bx0, -hgt * 0.8, bx1, -hgt * 0.2);
+    bg2.addColorStop(0, '#98a3ad');
+    bg2.addColorStop(1, '#5d6771');
+    g.fillStyle = bg2;
     g.fill();
 
     /* 자루 */
-    var hx = len * 0.97;
-    var hw = len * 0.36;
+    var h1 = len * 0.99, h2 = len * 1.30;
     g.beginPath();
-    g.moveTo(hx, -hgt * 0.36);
-    g.lineTo(hx + hw * 0.24, -hgt * 0.62);
-    g.lineTo(hx + hw * 0.9, -hgt * 1.02);
-    g.lineTo(hx + hw, -hgt * 0.82);
-    g.lineTo(hx + hw * 0.34, -hgt * 0.18);
+    g.moveTo(h1, -hgt * 0.16);
+    g.lineTo(h2, -hgt * 0.40);
+    g.quadraticCurveTo(h2 + 7 * scale, -hgt * 0.68, h2, -hgt * 0.96);
+    g.lineTo(h1, -hgt * 0.72);
     g.closePath();
-    var hg = g.createLinearGradient(hx, -hgt, hx + hw, -hgt * 0.3);
-    hg.addColorStop(0, '#543a26');
-    hg.addColorStop(0.45, '#332215');
-    hg.addColorStop(1, '#1a110a');
+    var hg = g.createLinearGradient(h1, -hgt * 0.9, h2, -hgt * 0.2);
+    hg.addColorStop(0, '#553a26');
+    hg.addColorStop(0.45, '#352315');
+    hg.addColorStop(1, '#1c120b');
     g.fillStyle = hg;
     g.fill();
-    g.strokeStyle = 'rgba(255,220,170,.18)';
+    g.strokeStyle = 'rgba(255,222,176,.16)';
     g.lineWidth = 1;
     g.stroke();
     /* 금장 볼트 */
-    g.fillStyle = 'rgba(224,188,120,.95)';
+    g.fillStyle = 'rgba(226,190,124,.92)';
     for (var i = 0; i < 3; i++) {
-      var t = 0.34 + i * 0.24;
+      var tt = 0.18 + i * 0.30;
       g.beginPath();
-      g.arc(hx + hw * (0.28 + t * 0.6), -hgt * (0.3 + t * 0.62), 2.2 * scale, 0, Math.PI * 2);
+      g.arc(h1 + (h2 - h1) * tt, -hgt * (0.44 + 0.24 * tt), 2.2 * scale, 0, Math.PI * 2);
       g.fill();
     }
 
