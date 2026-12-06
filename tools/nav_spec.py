@@ -198,6 +198,10 @@ GROUPS = [
         "label": {"ko": "크리에이터 · 라이프", "en": "Creator & Life",
                   "zh": "创作者 · 生活", "ja": "クリエイター・生活"},
         "items": [
+            # 2026-12-06: BRIEF 스토어·자료실(자체 상품 + 외부 판매자 입점)을 맨 앞에 둡니다.
+            {"key": "store", "href": "store.html",
+             "label": {"ko": "브리프 스토어·자료실", "en": "BRIEF Store",
+                       "zh": "BRIEF 商店", "ja": "BRIEF ストア"}},
             {"key": "saju", "href": "saju.html",
              "label": {"ko": "만세력·2027 신년운세", "en": "Saju chart & 2027 forecast",
                        "zh": "四柱排盘·2027运势", "ja": "四柱推命・2027年運勢"}},
@@ -274,6 +278,7 @@ FILE_ACTIVE = {
     "insurance.html": ("life", "insurance"),
     "law.html": ("life", "law"),
     "forms.html": ("life", "forms"),
+    "store.html": ("creator", "store"),
     "saju.html": ("creator", "saju"),
     "lotto.html": ("creator", "lotto"),
     "music.html": ("creator", "music"),

@@ -1,0 +1,271 @@
+/* =========================================================
+   INSIGHT BRIEF — BRIEF STORE (자료실·스토어)
+   style.css 의 색·타이포 토큰을 그대로 쓰고, 스토어 전용 블록만 둡니다.
+   ========================================================= */
+
+.store-main { padding-bottom: 24px; }
+
+/* ---------- 히어로 ---------- */
+.store-hero {
+  border-bottom: 1px solid var(--line, #e6e1d6);
+  background:
+    radial-gradient(1200px 380px at 78% -30%, rgba(190, 80, 45, .10), transparent 62%),
+    linear-gradient(180deg, #fbf8f2 0%, #ffffff 100%);
+}
+.store-hero-in {
+  display: grid;
+  grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr);
+  gap: 36px;
+  align-items: end;
+  padding: 44px 0 34px;
+}
+.store-kicker {
+  display: inline-flex; align-items: center; gap: 8px;
+  font: 700 11px/1 "Pretendard Variable", Pretendard, sans-serif;
+  letter-spacing: .16em; color: #b04a2c; text-transform: uppercase;
+}
+.store-kicker::before { content: ""; width: 22px; height: 2px; background: #b04a2c; display: inline-block; }
+.store-hero h1 {
+  margin: 14px 0 12px;
+  font: 900 clamp(26px, 3.6vw, 44px)/1.22 "Noto Serif KR", serif;
+  letter-spacing: -.02em; color: #17140f;
+}
+.store-hero h1 em { font-style: normal; color: #b04a2c; }
+.store-hero p.lead {
+  margin: 0; max-width: 58ch;
+  font: 400 15px/1.72 "Pretendard Variable", Pretendard, sans-serif; color: #4a453d;
+}
+.store-hero-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
+.store-stats {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 1px;
+  margin: 0; padding: 0; list-style: none;
+  background: #e6e1d6; border: 1px solid #e6e1d6; border-radius: 14px; overflow: hidden;
+}
+.store-stats li { background: #fff; padding: 18px 18px 16px; }
+.store-stats b { display: block; font: 800 24px/1.1 "Noto Serif KR", serif; color: #17140f; }
+.store-stats span { display: block; margin-top: 6px; font: 500 12px/1.4 "Pretendard Variable", Pretendard, sans-serif; color: #777066; }
+
+/* ---------- 결제 안내 띠 ---------- */
+.store-notice {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px;
+  margin: 18px 0 0; padding: 12px 16px;
+  border: 1px solid #efe3c8; border-radius: 12px; background: #fdf8ec;
+  font: 500 13px/1.55 "Pretendard Variable", Pretendard, sans-serif; color: #6b5a35;
+}
+.store-notice b { color: #8a5a12; }
+.store-notice a { color: #8a5a12; text-decoration: underline; text-underline-offset: 3px; }
+
+/* ---------- 카탈로그 ---------- */
+.store-catalog { padding: 34px 0 8px; }
+.store-head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 14px; margin-bottom: 18px; }
+.store-head h2 { margin: 0; font: 800 clamp(21px, 2.2vw, 27px)/1.25 "Noto Serif KR", serif; color: #17140f; }
+.store-head p { margin: 6px 0 0; font: 400 13px/1.55 "Pretendard Variable", Pretendard, sans-serif; color: #777066; }
+.store-count { font: 600 12px/1 "Pretendard Variable", Pretendard, sans-serif; color: #8a8378; }
+.store-count b { color: #b04a2c; font-size: 14px; }
+
+.store-toolbar {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 10px;
+  padding: 12px; border: 1px solid #e6e1d6; border-radius: 14px; background: #fbfaf7;
+}
+.store-filters { display: flex; flex-wrap: wrap; gap: 6px; flex: 1 1 auto; }
+.store-filter {
+  appearance: none; cursor: pointer;
+  padding: 8px 13px; border-radius: 999px;
+  border: 1px solid #ddd6c8; background: #fff; color: #4a453d;
+  font: 600 12.5px/1 "Pretendard Variable", Pretendard, sans-serif;
+}
+.store-filter:hover { border-color: #c3b9a5; }
+.store-filter.is-on { background: #17140f; border-color: #17140f; color: #fff; }
+.store-search {
+  display: flex; align-items: center; gap: 8px;
+  flex: 0 1 260px; min-width: 190px;
+  padding: 8px 12px; border: 1px solid #ddd6c8; border-radius: 10px; background: #fff;
+}
+.store-search svg { width: 16px; height: 16px; color: #9a9285; flex: none; }
+.store-search input { border: 0; outline: 0; width: 100%; background: transparent; font: 500 13px/1.3 "Pretendard Variable", Pretendard, sans-serif; color: #17140f; }
+.store-sort {
+  padding: 9px 10px; border: 1px solid #ddd6c8; border-radius: 10px; background: #fff;
+  font: 600 12.5px/1 "Pretendard Variable", Pretendard, sans-serif; color: #4a453d;
+}
+
+.store-grid {
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px;
+  margin-top: 18px;
+}
+.store-empty { grid-column: 1 / -1; padding: 40px 12px; text-align: center; color: #8a8378; font: 500 14px/1.6 "Pretendard Variable", Pretendard, sans-serif; }
+
+.store-card {
+  display: flex; flex-direction: column;
+  border: 1px solid #e6e1d6; border-radius: 16px; background: #fff;
+  padding: 18px 18px 16px;
+  transition: box-shadow .18s ease, transform .18s ease, border-color .18s ease;
+}
+.store-card:hover { border-color: #d8cdb8; box-shadow: 0 12px 28px -18px rgba(23, 20, 15, .45); transform: translateY(-2px); }
+.sc-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.sc-badge {
+  display: inline-block; padding: 5px 9px; border-radius: 6px;
+  background: #f4efe4; color: #7a5a1e;
+  font: 700 10.5px/1 "Pretendard Variable", Pretendard, sans-serif; letter-spacing: .02em;
+}
+.sc-cat { font: 600 10.5px/1 "Pretendard Variable", Pretendard, sans-serif; color: #a39a8b; letter-spacing: .06em; text-transform: uppercase; }
+.sc-title { margin: 12px 0 8px; font: 800 16.5px/1.42 "Noto Serif KR", serif; color: #17140f; letter-spacing: -.01em; }
+.sc-lead { margin: 0 0 10px; font: 400 12.8px/1.68 "Pretendard Variable", Pretendard, sans-serif; color: #57524a; }
+.sc-inc {
+  margin: 0 0 14px; padding: 10px 11px; border-radius: 10px; background: #fbfaf6;
+  border: 1px dashed #e4dccc;
+  font: 400 11.8px/1.6 "Pretendard Variable", Pretendard, sans-serif; color: #6d675d;
+}
+.sc-price { display: flex; align-items: baseline; gap: 7px; margin-top: auto; padding-top: 4px; }
+.sc-price b { font: 800 19px/1.1 "Pretendard Variable", Pretendard, sans-serif; color: #b04a2c; letter-spacing: -.01em; }
+.sc-price span { font: 500 11.5px/1.2 "Pretendard Variable", Pretendard, sans-serif; color: #8a8378; }
+.sc-actions { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 13px; }
+.sc-actions .btn { flex: 1 1 auto; justify-content: center; }
+.sc-actions .btn-sm { padding: 9px 12px; font-size: 12.5px; }
+.sc-buy { text-decoration: none; }
+
+/* ---------- 입점 셀러 ---------- */
+.store-partners { padding: 30px 0 6px; }
+.partner-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-top: 16px; }
+.partner-card { border: 1px solid #e6e1d6; border-radius: 14px; background: #fff; padding: 16px; }
+.partner-card .pc-brand { font: 700 11px/1 "Pretendard Variable", Pretendard, sans-serif; color: #b04a2c; letter-spacing: .06em; text-transform: uppercase; }
+.partner-card h4 { margin: 8px 0 6px; font: 800 15px/1.4 "Noto Serif KR", serif; color: #17140f; }
+.partner-card p { margin: 0 0 10px; font: 400 12.5px/1.62 "Pretendard Variable", Pretendard, sans-serif; color: #57524a; }
+.partner-card .pc-foot { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.partner-card .pc-price { font: 700 14px/1 "Pretendard Variable", Pretendard, sans-serif; color: #17140f; }
+.partner-card a { font: 600 12px/1 "Pretendard Variable", Pretendard, sans-serif; color: #b04a2c; }
+.partner-empty {
+  margin-top: 16px; padding: 26px 18px; text-align: center;
+  border: 1px dashed #ded5c4; border-radius: 14px; background: #fbfaf6;
+  font: 500 13px/1.7 "Pretendard Variable", Pretendard, sans-serif; color: #7c756a;
+}
+
+/* ---------- 입점 신청 ---------- */
+.store-sell {
+  margin: 34px 0 0; padding: 30px 0 34px;
+  background: linear-gradient(180deg, #fbf8f2 0%, #ffffff 100%);
+  border-top: 1px solid #ece5d7; border-bottom: 1px solid #ece5d7;
+}
+.sell-wrap { display: grid; grid-template-columns: minmax(0, .92fr) minmax(0, 1.08fr); gap: 30px; align-items: start; }
+.sell-copy h2 { margin: 10px 0 10px; font: 800 clamp(21px, 2.2vw, 28px)/1.3 "Noto Serif KR", serif; color: #17140f; }
+.sell-copy p { margin: 0 0 14px; font: 400 14px/1.7 "Pretendard Variable", Pretendard, sans-serif; color: #57524a; }
+.sell-steps { margin: 18px 0 0; padding: 0; list-style: none; display: grid; gap: 10px; }
+.sell-steps li { display: grid; grid-template-columns: 26px 1fr; gap: 10px; font: 400 13px/1.6 "Pretendard Variable", Pretendard, sans-serif; color: #4a453d; }
+.sell-steps b {
+  display: grid; place-items: center; width: 26px; height: 26px; border-radius: 50%;
+  background: #17140f; color: #fff; font: 700 11px/1 "Pretendard Variable", Pretendard, sans-serif;
+}
+.sell-terms { margin: 18px 0 0; padding: 14px 16px; border-radius: 12px; background: #fff; border: 1px solid #ece5d7; }
+.sell-terms h3 { margin: 0 0 8px; font: 700 12px/1.3 "Pretendard Variable", Pretendard, sans-serif; color: #17140f; letter-spacing: .02em; }
+.sell-terms ul { margin: 0; padding-left: 16px; }
+.sell-terms li { font: 400 12px/1.7 "Pretendard Variable", Pretendard, sans-serif; color: #6d675d; }
+
+.sell-form { border: 1px solid #e2dacb; border-radius: 16px; background: #fff; padding: 22px; box-shadow: 0 18px 40px -32px rgba(23, 20, 15, .5); }
+.sf-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.sf-field { margin-bottom: 12px; }
+.sf-field label { display: block; margin-bottom: 6px; font: 700 12px/1.3 "Pretendard Variable", Pretendard, sans-serif; color: #3d3830; }
+.sf-field label span { color: #b04a2c; }
+.sf-field input, .sf-field select, .sf-field textarea {
+  width: 100%; padding: 10px 12px; border: 1px solid #ddd6c8; border-radius: 10px; background: #fdfdfb;
+  font: 400 13px/1.5 "Pretendard Variable", Pretendard, sans-serif; color: #17140f;
+}
+.sf-field textarea { min-height: 104px; resize: vertical; }
+.sf-field input:focus, .sf-field select:focus, .sf-field textarea:focus { outline: 2px solid #b04a2c33; border-color: #b04a2c; background: #fff; }
+.sf-hint { margin: 5px 0 0; font: 400 11px/1.5 "Pretendard Variable", Pretendard, sans-serif; color: #8a8378; }
+.sf-consent { display: flex; gap: 9px; align-items: flex-start; margin: 4px 0 14px; font: 400 12px/1.6 "Pretendard Variable", Pretendard, sans-serif; color: #57524a; }
+.sf-consent input { margin-top: 2px; width: 16px; height: 16px; flex: none; accent-color: #b04a2c; }
+.sf-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.sf-status { margin: 12px 0 0; font: 500 12.5px/1.6 "Pretendard Variable", Pretendard, sans-serif; color: #57524a; }
+.sf-status.is-ok { color: #1f6d3d; }
+.sf-status.is-err { color: #a12f22; }
+.sf-status code { padding: 2px 6px; border-radius: 5px; background: #f4efe4; color: #7a5a1e; font-size: 11.5px; }
+
+/* ---------- 결제 안내 ---------- */
+.store-pay { padding: 32px 0 10px; }
+.pay-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-top: 16px; }
+.pay-card { border: 1px solid #e6e1d6; border-radius: 14px; padding: 16px; background: #fff; }
+.pay-card b { display: block; font: 800 14px/1.3 "Pretendard Variable", Pretendard, sans-serif; color: #17140f; }
+.pay-card span { display: block; margin-top: 6px; font: 500 11px/1.4 "Pretendard Variable", Pretendard, sans-serif; color: #b08b4a; }
+.pay-card p { margin: 8px 0 0; font: 400 12px/1.6 "Pretendard Variable", Pretendard, sans-serif; color: #6d675d; }
+.pay-note { margin-top: 14px; font: 400 12px/1.7 "Pretendard Variable", Pretendard, sans-serif; color: #7c756a; }
+
+.store-faq { padding: 26px 0 34px; }
+.store-faq details { border-bottom: 1px solid #ece5d7; padding: 12px 0; }
+.store-faq summary { cursor: pointer; font: 700 13.5px/1.5 "Pretendard Variable", Pretendard, sans-serif; color: #17140f; }
+.store-faq p { margin: 8px 0 0; font: 400 12.8px/1.75 "Pretendard Variable", Pretendard, sans-serif; color: #57524a; }
+
+/* ---------- 모달 ---------- */
+.store-modal { position: fixed; inset: 0; z-index: 90; display: none; }
+.store-modal.is-open { display: block; }
+.sm-backdrop { position: absolute; inset: 0; background: rgba(23, 20, 15, .55); backdrop-filter: blur(2px); }
+.sm-panel {
+  position: relative; z-index: 1;
+  width: min(680px, calc(100% - 24px)); max-height: calc(100dvh - 60px); overflow: auto;
+  margin: 30px auto; padding: 24px;
+  background: #fff; border-radius: 18px; box-shadow: 0 30px 80px -30px rgba(0, 0, 0, .5);
+}
+.sm-close { position: absolute; top: 12px; right: 12px; width: 34px; height: 34px; border: 0; border-radius: 50%; background: #f4efe4; color: #57524a; font-size: 18px; cursor: pointer; }
+.sm-kicker { font: 700 10.5px/1 "Pretendard Variable", Pretendard, sans-serif; letter-spacing: .14em; color: #b04a2c; text-transform: uppercase; }
+.sm-panel h3 { margin: 10px 40px 8px 0; font: 800 20px/1.38 "Noto Serif KR", serif; color: #17140f; }
+.sm-lead { margin: 0 0 12px; font: 400 13.5px/1.7 "Pretendard Variable", Pretendard, sans-serif; color: #57524a; }
+.sm-inc { margin: 0 0 16px; padding: 12px 14px; border-radius: 10px; background: #fbfaf6; border: 1px dashed #e4dccc; font: 400 12.5px/1.65 "Pretendard Variable", Pretendard, sans-serif; color: #6d675d; }
+.sm-table { width: 100%; border-collapse: collapse; margin: 0 0 16px; }
+.sm-table th, .sm-table td { padding: 10px 8px; border-bottom: 1px solid #ece5d7; text-align: left; font: 400 12.5px/1.5 "Pretendard Variable", Pretendard, sans-serif; color: #3d3830; vertical-align: top; }
+.sm-table th { font-weight: 700; color: #8a8378; font-size: 11px; letter-spacing: .04em; }
+.sm-table td.price { white-space: nowrap; font-weight: 700; color: #b04a2c; }
+.sm-meta { display: flex; flex-wrap: wrap; gap: 12px; margin: 0 0 16px; font: 500 12px/1.4 "Pretendard Variable", Pretendard, sans-serif; color: #7c756a; }
+.sm-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.sm-note { margin: 14px 0 0; font: 400 11.5px/1.7 "Pretendard Variable", Pretendard, sans-serif; color: #8a8378; }
+
+.pm-list { display: grid; gap: 8px; margin: 14px 0 16px; }
+.pm-item {
+  display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  padding: 12px 14px; border: 1px solid #e6e1d6; border-radius: 11px; background: #fbfaf6;
+  font: 600 13px/1.3 "Pretendard Variable", Pretendard, sans-serif; color: #57524a;
+}
+.pm-item em { font-style: normal; font-size: 11px; color: #9a9285; }
+.pm-item.is-off { opacity: .72; }
+.pm-item .dot { width: 8px; height: 8px; border-radius: 50%; background: #c9c1b2; display: inline-block; margin-right: 8px; }
+
+@media (max-width: 960px) {
+  .store-hero-in { grid-template-columns: 1fr; gap: 22px; padding: 34px 0 26px; }
+  .store-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .partner-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .pay-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .sell-wrap { grid-template-columns: 1fr; gap: 22px; }
+}
+@media (max-width: 620px) {
+  .store-hero h1 { font-size: 26px; }
+  .store-grid { grid-template-columns: 1fr; gap: 12px; }
+  .partner-grid { grid-template-columns: 1fr; }
+  .store-toolbar { padding: 10px; }
+  .store-search { flex: 1 1 100%; }
+  .store-sort { flex: 1 1 100%; }
+  .sf-row { grid-template-columns: 1fr; }
+  .sell-form { padding: 16px; }
+  .sm-panel { margin: 12px auto; padding: 18px; }
+  .sm-table th:nth-child(2), .sm-table td:nth-child(2) { display: none; }
+  .pay-grid { grid-template-columns: 1fr 1fr; }
+  .store-stats b { font-size: 20px; }
+}
+
+/* ---------- 스폰서 슬롯 (유료 노출 예약 자리) ---------- */
+.store-sponsor {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 12px 18px;
+  margin: 20px 0 0; padding: 14px 18px;
+  border: 1px solid #e2dacb; border-radius: 14px;
+  background:
+    repeating-linear-gradient(135deg, rgba(176, 74, 44, .035) 0 12px, transparent 12px 24px),
+    #fffdf9;
+}
+.spon-tag {
+  display: inline-flex; align-items: center; gap: 8px;
+  font: 700 10.5px/1 "Pretendard Variable", Pretendard, sans-serif;
+  letter-spacing: .12em; text-transform: uppercase; color: #8a8378; white-space: nowrap;
+}
+.spon-tag i { width: 6px; height: 6px; border-radius: 50%; background: #c9a25e; display: inline-block; }
+.store-sponsor p { margin: 0; flex: 1 1 320px; font: 400 12.5px/1.6 "Pretendard Variable", Pretendard, sans-serif; color: #6d675d; }
+.store-sponsor .btn { flex: none; }
+@media (max-width: 620px) {
+  .store-sponsor { padding: 12px 14px; }
+  .store-sponsor .btn { width: 100%; justify-content: center; }
+}
