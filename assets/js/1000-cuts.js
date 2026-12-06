@@ -91,6 +91,7 @@
   var objBtns = [].slice.call(document.querySelectorAll('.gc-obj'));
   var btnRestart = document.getElementById('gcRestart');
   var btnShare = document.getElementById('gcShare');
+  var btnClear = document.getElementById('gcClear');
   var result = document.getElementById('gcResult');
   var resBadge = document.getElementById('gcResBadge');
   var resTime = document.getElementById('gcResTime');
@@ -1130,6 +1131,13 @@
   });
 
   if (btnRestart) btnRestart.addEventListener('click', function () { resetGame(D.msgRestart); });
+  if (btnClear) btnClear.addEventListener('click', function () {
+    store.best = null;
+    store.bestCombo = 0;
+    saveStore();
+    syncHud(true);
+    toast(D.msgRecordCleared);
+  });
   if (btnShare) btnShare.addEventListener('click', copyShare);
   if (btnResShare) btnResShare.addEventListener('click', copyShare);
   if (btnResAgain) btnResAgain.addEventListener('click', function () { resetGame(D.msgRestart); });

@@ -16,7 +16,7 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parent
 KO_URL = "https://insightbriefnews.com/1000-cuts.html"
 EN_URL = "https://insightbriefnews.com/en/1000-cuts.html"
-VER = "20261206b"
+VER = "20261206c"
 
 
 def esc(s: str) -> str:
@@ -52,6 +52,7 @@ KO = {
     "objs": [("soap", "비누"), ("clay", "점토"), ("jelly", "젤리"), ("cheese", "치즈")],
     "btn_restart": "다시 시작",
     "btn_share": "기록 공유",
+    "btn_clear": "기록 지우기",
     "how_h2": "노는 법",
     "steps": [
         "화면을 탭합니다. 칼이 내려오는 자리는 누른 곳입니다 — 왼쪽을 누르면 왼쪽이 썰립니다.",
@@ -88,6 +89,7 @@ KO = {
         "msg-record": "신기록입니다 — 지금까지 가장 빠른 1000컷입니다.",
         "msg-object": "오브젝트를 바꾸고 새로 시작합니다.",
         "msg-restart": "새 판을 시작합니다.",
+        "msg-record-cleared": "최고 기록을 지웠습니다.",
         "msg-no-record": "—",
         "msg-sound-on": "소리 켜기",
         "msg-sound-off": "소리 끄기",
@@ -131,6 +133,7 @@ EN = {
     "objs": [("soap", "Soap"), ("clay", "Clay"), ("jelly", "Jelly"), ("cheese", "Cheese")],
     "btn_restart": "Start over",
     "btn_share": "Share result",
+    "btn_clear": "Clear best",
     "how_h2": "How to play",
     "steps": [
         "Tap the board. The knife lands where you pressed — press left and the left side gets cut.",
@@ -167,6 +170,7 @@ EN = {
         "msg-record": "New record — your fastest 1,000 cuts so far.",
         "msg-object": "Object switched. Starting a fresh board.",
         "msg-restart": "Starting a fresh board.",
+        "msg-record-cleared": "Best record cleared.",
         "msg-no-record": "—",
         "msg-sound-on": "Turn sound on",
         "msg-sound-off": "Turn sound off",
@@ -245,6 +249,7 @@ def main_html(c: dict) -> str:
       <div class="gc-actions">
         <button class="gc-btn" id="gcRestart" type="button">{esc(c['btn_restart'])}</button>
         <button class="gc-btn gc-btn--accent" id="gcShare" type="button">{esc(c['btn_share'])}</button>
+        <button class="gc-btn" id="gcClear" type="button">{esc(c['btn_clear'])}</button>
       </div>
     </div>
   </section>
