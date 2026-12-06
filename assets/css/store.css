@@ -269,3 +269,9 @@
   .store-sponsor { padding: 12px 14px; }
   .store-sponsor .btn { width: 100%; justify-content: center; }
 }
+
+/* 한국어 줄바꿈: 단어 중간에서 끊기지 않게 (히어로 제목이 '바/로'로 갈라지던 문제) */
+.store-main, .store-main h1, .store-main h2, .store-main h3, .store-main p, .store-main li {
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
