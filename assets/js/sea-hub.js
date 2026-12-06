@@ -49,6 +49,7 @@
      from the discography · mv: YouTube id · sh: Shorts id (if published)
      m: BGM moods · qm/qs/h: quiz tags and hook lyric (quiz songs only)  */
   var SONGS = [
+    { n: 35, ti: ['가진 사람', 'People Who Own It', '持っている人', '持有歌曲的人'], g: 'rock', gk: '모던록', mv: '0XFFJx1CaFM', sh: 'nzs_xm76A0M', m: ['commute', 'night', 'comfort'], qm: ['lonely', 'tired', 'blank'], qs: ['commute', 'night'], h: ['노래를 가진 사람? 그건 그냥, 가진 사람이에요', 'People who own it? That is just, someone who owns it', '歌を持っている人？それはただ、持っている人です', '拥有歌曲的人？那只是，拥有的人而已'] },
     { n: 34, ti: ['원곡자세요?', 'Are You the Original Singer?', 'オリジナル歌手ですか？', '你是原唱歌手吗？'], g: 'rnb', gk: '레트로 R&B 발라드', mv: '_02DjDOgV60', sh: 'dVDRJm--nLo', m: ['night', 'commute', 'comfort'], qm: ['lonely', 'comfort', 'blank'], qs: ['night', 'commute'], h: ['마이크 앞에서, 처음으로 제 목소리가 제 것 같았어요', 'In front of the mic, my voice sounded like it was mine', 'マイクの前で、初めて私の声が私のもののようでした', '站在麦克风前，第一次觉得这声音是我自己的'] },
     { n: 33, ti: ['삼천만 원', 'Thirty Million Won', '三千万ウォン', '三千万韩元'], g: 'hiphoprnb', gk: '힙합 R&B', mv: '-onepkN7T34', sh: 'rmGuxh2YyWc', m: ['night', 'commute', 'comfort'], qm: ['lonely', 'tired', 'blank'], qs: ['night', 'commute'], h: ['그 돈으로는 제 이름을 못 사요', 'That money cannot buy my name', 'そのお金じゃ私の名前は買えない', '那笔钱买不走我的名字'] },
     { n: 32, ti: ['테이프 한 면', 'One Side of the Tape', 'テープの片面', '磁带的一面'], g: 'indie', gk: '인디팝', mv: 'k1zQCkvoxws', sh: 'mfeWKVWJbiw', m: ['commute', 'night', 'comfort'], qm: ['lonely', 'comfort', 'tired'], qs: ['commute', 'night', 'cafe'], h: ['기계는 거짓말을 안 해요', 'Machines don\u2019t lie', '機械は嘘をつかない', '机器不会说谎'] },
@@ -114,7 +115,7 @@
       bgmMv: 'MV', bgmShorts: '쇼츠', bgmCopy: '출처 복사', bgmCopied: '복사됨',
       bgmEmpty: '이 분위기의 곡을 준비 중입니다.',
       bgmNoteTitle: '쇼츠·릴스 배경음악으로 쓰기',
-      bgmNoteBody: '세아의 34곡은 유튜브에 공개된 그대로 쇼츠·릴스 배경음악으로 쓸 수 있습니다. 아래 조건만 지켜 주세요.',
+      bgmNoteBody: '세아의 35곡은 유튜브에 공개된 그대로 쇼츠·릴스 배경음악으로 쓸 수 있습니다. 아래 조건만 지켜 주세요.',
       bgmRules: [
         '<b>유튜브 쇼츠</b> — 각 곡의 쇼츠에서 ‘리믹스(동영상·오디오)’로 바로 붙여 쓸 수 있습니다. 리믹스 버튼이 보이지 않으면 사연함으로 알려 주세요. 열어 드립니다.',
         '<b>수익화 채널</b> — 광고가 붙는 채널에서도 사용할 수 있습니다.',
@@ -163,7 +164,7 @@
       bgmMv: 'MV', bgmShorts: 'Shorts', bgmCopy: 'Copy credit', bgmCopied: 'Copied',
       bgmEmpty: 'Tracks for this mood are on the way.',
       bgmNoteTitle: 'Using SEA as your BGM',
-      bgmNoteBody: "All 33 SEA tracks can be used as background music for Shorts and Reels, exactly as published on YouTube. Three things to keep in mind.",
+      bgmNoteBody: "All 35 SEA tracks can be used as background music for Shorts and Reels, exactly as published on YouTube. Three things to keep in mind.",
       bgmRules: [
         '<b>YouTube Shorts</b> — tap Remix (video or audio) on a track’s Short and use it directly. If the Remix button is missing, tell us through the story box and we will open it.',
         '<b>Monetized channels</b> — yes, you can use it on a channel with ads.',
@@ -212,7 +213,7 @@
       bgmMv: 'MV', bgmShorts: 'Shorts', bgmCopy: 'クレジットをコピー', bgmCopied: 'コピーしました',
       bgmEmpty: 'この気分の曲は準備中です。',
       bgmNoteTitle: 'Shorts・リールのBGMとして',
-      bgmNoteBody: 'SEAの34曲は、YouTubeで公開されているそのままの形でShorts・リールのBGMに使えます。次の3点だけお願いします。',
+      bgmNoteBody: 'SEAの35曲は、YouTubeで公開されているそのままの形でShorts・リールのBGMに使えます。次の3点だけお願いします。',
       bgmRules: [
         '<b>YouTube Shorts</b> — 各曲のShortsからリミックス（動画・音声）でそのまま使えます。リミックスのボタンが見当たらないときはストーリーボックスでお知らせください。開放します。',
         '<b>収益化チャンネル</b> — 広告が付くチャンネルでも使えます。',
@@ -261,7 +262,7 @@
       bgmMv: 'MV', bgmShorts: 'Shorts', bgmCopy: '复制出处', bgmCopied: '已复制',
       bgmEmpty: '这个心情的曲子还在准备中。',
       bgmNoteTitle: '把SEA用作短视频BGM',
-      bgmNoteBody: 'SEA的34首作品都可以按YouTube上公开的样子，用作Shorts和Reels的背景音乐。只需遵守下面三点。',
+      bgmNoteBody: 'SEA的35首作品都可以按YouTube上公开的样子，用作Shorts和Reels的背景音乐。只需遵守下面三点。',
       bgmRules: [
         '<b>YouTube Shorts</b> — 在每首歌的Shorts中点“二创（视频·音频）”，即可直接使用。如果没有看到二创按钮，请通过故事箱告诉我们，我们会为你开启。',
         '<b>收益化频道</b> — 有广告的频道也可以使用。',
