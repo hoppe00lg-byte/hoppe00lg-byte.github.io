@@ -2550,9 +2550,18 @@
       '</section>';
   }
 
+  function adsAllowed() {
+    try {
+      var h = (location.hostname || '').toLowerCase();
+      return h === 'insightbriefnews.com' || h === 'www.insightbriefnews.com';
+    } catch (e) { return false; }
+  }
+
   function mountAdsense() {
     var slots = $$('.adsbygoogle');
     if (!slots.length) return;
+    // 운영 도메인에서만 애드센스를 부릅니다. 127.0.0.1·localhost·file: 미리보기에서는 요청하지 않습니다.
+    if (!adsAllowed() || window.__ibAdsAllowed === false) return;
     var client = '';
     Object.keys(state.site.ads || {}).forEach(function (k) {
       var as = state.site.ads[k].adsense || {};
