@@ -1307,3 +1307,12 @@ button.pc-q:focus-visible{outline:2px solid var(--accent-deep);outline-offset:2p
 .article-body details.qa .qa-body{padding:0 0 16px 29px}
 .article-body details.qa .qa-body p{margin:0;font-size:15px;line-height:1.8;color:var(--ink-2)}
 @media(max-width:640px){.article-body details.qa .qa-body{padding-left:0}}
+
+/* ---------- 2026-12-07 SEO: 홈 정적 h1·소개문 ----------
+   JS 없이도 크롤러가 홈의 주제를 한 줄로 읽도록 h1 과 소개 2문장을 미리 둡니다.
+   카테고리 필터·검색 화면에서는 그 화면의 제목(h1)이 따로 서므로 숨깁니다. */
+.seo-intro{max-width:1000px;padding:0 0 22px}
+.seo-intro-t{font-family:var(--serif);font-weight:700;font-size:clamp(19px,2.3vw,25px);line-height:1.38;letter-spacing:-.01em;color:var(--ink);margin:0}
+.seo-intro-p{margin-top:9px;max-width:860px;color:var(--ink-3);font-size:14px;line-height:1.78}
+body.is-filtered .seo-intro{display:none}
+@media (max-width:640px){.seo-intro{padding-bottom:16px}.seo-intro-p{font-size:13.5px}}

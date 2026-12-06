@@ -2184,8 +2184,10 @@
       if (qm) {
         var qa = [];
         i++;
+        if (i < lines.length && !lines[i].trim()) i++;   // Q 와 A 사이 빈 줄 허용
         while (i < lines.length && lines[i].trim() &&
-               !/^\*\*\s*Q\s*\d{0,2}\s*[.．)）:：]/.test(lines[i])) {
+               !/^\*\*\s*Q\s*\d{0,2}\s*[.．）:：]/.test(lines[i]) &&
+               !/^#{2,3}\s/.test(lines[i])) {
           qa.push(lines[i].replace(/^\s*A\s*\d{0,2}\s*[.．)）:：]\s*/, ''));
           i++;
         }
@@ -2325,6 +2327,9 @@
     }
   }
 
+  /* 표지 사진 alt 꼬리말 — 언어판마다 그 언어로(2026-12-07). */
+  var COVER_ALT_SUFFIX = ({ ko: ' 대표 이미지', en: ' cover image', zh: ' 封面图片', ja: ' アイキャッチ' })[IBLANG || 'ko'];
+
   function coverHTML(a, opts) {
     opts = opts || {};
     var c = catOf(a.category);
@@ -2334,7 +2339,7 @@
     if (photo) {
       return '' +
         '<div class="cover cover--photo" data-theme="' + attr(a.category) + '">' +
-          '<img class="cover-img" src="' + attr(photo) + '" alt="' + attr((a.title || '') + ' 대표 이미지') + '" loading="lazy" decoding="async" width="1600" height="900">' +
+          '<img class="cover-img" src="' + attr(photo) + '" alt="' + attr((a.title || '') + COVER_ALT_SUFFIX) + '" loading="' + (opts.eager ? 'eager' : 'lazy') + '"' + (opts.eager ? ' fetchpriority="high"' : '') + ' decoding="async" width="1600" height="900">' +
         '</div>';
     }
     return '' +
@@ -2799,7 +2804,7 @@
           '<div class="hero-cover"><a href="' + articleUrl(featured) + '">' + coverHTML(featured) + '</a></div>' +
           '<div class="hero-body">' +
             '<span class="kicker">TOP STORY · ' + esc(c.label) + '</span>' +
-            '<h1 class="hero-title"><a href="' + articleUrl(featured) + '">' + esc(featured.title) + '</a></h1>' +
+            '<h2 class="hero-title"><a href="' + articleUrl(featured) + '">' + esc(featured.title) + '</a></h2>' +
             '<p class="hero-deck">' + esc(featured.deck) + '</p>' +
             '<div class="hero-meta">' +
               '<div class="meta"><span class="who" style="color:var(--ink-2);font-weight:600">' + esc(featured.author) + '</span><span class="dot"></span>' +
@@ -2832,7 +2837,7 @@
         head.innerHTML = '<h2>“' + esc(state.q) + '” 검색 결과</h2><div class="sh-right"><b>' + list.length + '</b>건 <a class="all-link" href="' + UH() + '">전체 보기</a></div>';
       } else if (state.cat !== 'all') {
         var cc = catOf(state.cat);
-        head.innerHTML = '<h2>' + esc(cc.label) + '</h2><div class="sh-right">' + esc(cc.desc || '') + ' · <b>' + list.length + '</b>건' +
+        head.innerHTML = '<h1>' + esc(cc.label) + '</h1><div class="sh-right">' + esc(cc.desc || '') + ' · <b>' + list.length + '</b>건' +
           (state.cat === 'trade' ? ' <a class="all-link" href="' + U('market.html') + '">원자재 시황표 →</a>' : '') +
           ' <a class="all-link" href="' + UH() + '">전체 보기</a></div>';
         /* 기사 탭 위에 시황표 안내 한 줄 — 큰 시황판은 '원자재 시황' 탭으로 옮겼습니다. */
@@ -2895,6 +2900,9 @@
     if (q) document.title = '검색: ' + state.q + ' — ' + state.site.brand.name;
     else if (state.cat !== 'all') document.title = catOf(state.cat).label + ' — ' + state.site.brand.name;
     else document.title = state.site.brand.name + ' — ' + state.site.brand.tagline;
+    /* 카테고리 필터 화면은 '홈의 사본'이 아니라 자기 주소를 대표로 갖게 합니다.
+       (정적 HTML 은 한 파일이라 주소마다 canonical 을 다르게 쓸 수 없어, 렌더 후 자기 주소로 맞춥니다.) */
+    if (!q && state.cat !== 'all') setCategoryCanonical(state.cat);
     bindNewsletter();
     mountAdsense();
   }
@@ -3054,7 +3062,7 @@
           '<span class="share" data-share-bar>' + shareBarHTML('share', articleShareUrl(a), a && a.title) + '</span>' +
         '</div>' +
       '</div></div></header>' +
-      '<figure class="article-cover">' + coverHTML(a) +
+      '<figure class="article-cover">' + coverHTML(a, { eager: true }) +
         '<figcaption class="caption"><span>' + esc((a.cover && a.cover.label) || c.en) + ' — ' + esc(c.label) + ' 리포트</span></figcaption>' +
       '</figure>' +
       '<div class="article-layout">' +
@@ -3221,6 +3229,22 @@
   function bindArticleSidebar() { /* reserved for sticky behavior */ }
 
   /* 예전 article.html?id= 주소로 들어와도 공유·검색에는 /a/{id}.html 정식 주소를 씁니다. */
+  /* ?cat= 필터 화면의 canonical·og:url — 자기 주소(질의 포함)로 지정합니다. */
+  function setCategoryCanonical(catId) {
+    var base = ((state.site && state.site.baseUrl) || '').replace(/\/+$/, '');
+    if (!base) return;
+    var prefix = IBLANG ? '/' + IBLANG : '';
+    var url = base + prefix + '/?cat=' + encodeURIComponent(catId);
+    var el = document.head.querySelector('link[rel="canonical"]');
+    if (!el) {
+      el = document.createElement('link');
+      el.setAttribute('rel', 'canonical');
+      document.head.appendChild(el);
+    }
+    el.setAttribute('href', url);
+    setMeta('og:url', url, true);
+  }
+
   function setCanonical(a) {
     var url = articleShareUrl(a);
     if (!/^https?:/i.test(url)) return;

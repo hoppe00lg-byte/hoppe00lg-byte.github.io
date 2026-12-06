@@ -159,7 +159,7 @@ def build(lang):
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;500;600;700;900&family=Inter:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="{pre}assets/css/style.css?v=20261206d">
+<link rel="stylesheet" href="{pre}assets/css/style.css?v=20261207a">
 <link rel="stylesheet" href="{pre}assets/css/nav.css?v=20261130a">
 <link rel="stylesheet" href="{pre}assets/css/picks.css?v=20261202a">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-GXYJ52M3GC"></script>

@@ -778,20 +778,10 @@ def write_sitemap(site, articles):
                 f"  <url><loc>{html.escape(url_for(folder, path))}</loc>"
                 f"<lastmod>{mod}</lastmod><priority>{prio}</priority>{alts}</url>"
             )
-    for c in site.get("categories", []):
-        # 카테고리 필터 주소도 네 언어를 서로 묶어 둡니다.
-        cat_urls = []
-        for l in ALL_LANGS:
-            folder = LANG_FOLDER[l]
-            loc = f"{base}/{folder}/?cat={c['id']}" if folder else f"{base}/?cat={c['id']}"
-            cat_urls.append((loc, HREFLANG[l]))
-        cat_alts = "".join(
-            f'\n    <xhtml:link rel="alternate" hreflang="{hl}" href="{html.escape(loc)}"/>'
-            for loc, hl in cat_urls
-        ) + f'\n    <xhtml:link rel="alternate" hreflang="x-default" href="{html.escape(cat_urls[0][0])}"/>'
-        for loc, _hl in cat_urls:
-            rows.append(f"  <url><loc>{html.escape(loc)}</loc>"
-                        f"<lastmod>{today}</lastmod><priority>0.6</priority>{cat_alts}</url>")
+    # 카테고리 필터 주소(?cat=)는 사이트맵에서 뺍니다(2026-12-07).
+    # 홈과 같은 정적 HTML 한 장으로 서비스되므로 원본 HTML 의 canonical 이 홈을 가리킵니다.
+    # 색인해 달라고 제출하면서 동시에 '홈의 사본'이라고 말하던 자기모순을 없애고,
+    # 필터 화면은 화면 안 링크·검색으로 들어오게 둡니다(렌더 후 canonical 은 자기 주소).
     xml = f"""<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 {chr(10).join(rows)}
@@ -908,7 +898,12 @@ def article_faq_noscript(a, lang="ko"):
 
 
 def article_noscript(site, a):
-    """JavaScript 없이 들어온 크롤러·독자에게도 기사 요약을 보여 줍니다."""
+    """(2026-12-07) 본문을 원본 HTML 에 그리게 되면서 noscript 대체 화면은 없앴습니다.
+
+    예전에는 JS 를 끈 크롤러에게 제목·요약만 보여 주는 <noscript> 블록을 두었지만,
+    이제 #article-root 안에 본문 전체가 들어 있어 같은 내용이 두 번 보입니다.
+    """
+    return ""
     e = html.escape
     cat = next((c for c in site.get("categories", []) if c["id"] == a.get("category")), {})
     items = "".join(f'<li>{e(s)}</li>' for s in (a.get("summary") or []))
@@ -993,6 +988,12 @@ def write_article_pages(site, articles):
             )
         except Exception as e:
             warnings.append(f"a/{a['id']}.html 구조화 데이터: {e}")
+        # 본문을 원본 HTML 에 함께 그립니다(JS 없이도 네이버·다음·구글 크롤러가 전문을 읽도록).
+        try:
+            import seo_static
+            page = seo_static.inject_article_root(page, site, a, "ko")
+        except Exception as e:
+            warnings.append(f"a/{a['id']}.html 정적 본문: {e}")
         page = ARTICLE_PAGE_MARK + "\n" + page
         path = os.path.join(out_dir, a["id"] + ".html")
         with open(path, "w", encoding="utf-8") as f:
@@ -1194,6 +1195,13 @@ def main():
         errors.append(f"market-glossary.json: JSON 형식 오류 ({e})")
 
     print("INSIGHT BRIEF build")
+    # 이전 빌드가 홈(4개 언어)에 넣어 둔 정적 h1·톱기사 블록을 먼저 걱어냅니다.
+    # (그 상태로 다국어 번역이 돌면 넣어 둔 문장을 또 번역하게 되므로, 빌드 맨 끝에서 다시 넣습니다.)
+    try:
+        import seo_static
+        seo_static.strip_home_seo()
+    except Exception as e:
+        warnings.append(f"홈 정적 블록 초기화: {e}")
     print(f"  site     : {site['brand']['name']} / {site.get('baseUrl')}")
     print(f"  articles : {len(articles)}편")
     for a in sorted(articles, key=lambda x: x["publishedAt"], reverse=True):
@@ -1322,6 +1330,14 @@ def main():
         thirdparty.sync_all(quiet=False)
     except Exception as e:
         warnings.append(f"공통 스크립트를 넣지 못했습니다: {e}")
+
+    # 홈(4개 언어)에 정적 h1·소개문과 톱기사 블록을 넣습니다(멱등).
+    # 다국어 빌드 뒤에 넣어야 언어별 페이지에 그 언어 문장으로 들어갑니다.
+    try:
+        import seo_static
+        seo_static.apply_home_seo(quiet=False)
+    except Exception as e:
+        warnings.append(f"홈 정적 h1·톱기사 블록: {e}")
 
     # --ping : 빌드 직후 새 URL 을 IndexNow(Bing·야후·DuckDuckGo·네이버)로 바로 알립니다.
     if "--ping" in sys.argv:

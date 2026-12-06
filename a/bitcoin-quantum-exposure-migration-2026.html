@@ -39,7 +39,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500;600;700;900&display=swap">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="../assets/css/style.css?v=20261206d">
+<link rel="stylesheet" href="../assets/css/style.css?v=20261207a">
 <link rel="stylesheet" href="../assets/css/cardnews.css?v=20261203a">
 <link rel="stylesheet" href="../assets/css/monetize.css?v=20261123m">
 <link rel="stylesheet" href="../assets/css/nav.css?v=20261130a">
@@ -217,18 +217,35 @@
 
 <main id="main">
   <div id="article-root">
-    <div class="container" style="padding:80px 0;text-align:center;color:var(--ink-3)">리포트를 불러오는 중입니다…</div>
+<header class="article-head"><div class="container"><div class="inner"><span class="kicker">경제·금융 · ECONOMY</span><h1 class="article-title">712만 비트코인의 열쇠는 이미 공개돼 있다 — 양자컴퓨터보다 먼저 끝나야 하는 이전</h1><p class="article-deck">11월 10일 글래스노드 집계로 712만 BTC(유통량 35.4%)의 공개키가 체인에 드러나 있다. 서명을 깨는 데 필요한 하드웨어 추정치는 9개월 만에 17분의 1로 줄었고, 정작 문제는 코드가 아니라 코인을 옮기는 시간이라는 지적이 나온다.</p><div class="article-byline"><span class="who">인사이트 브리프 편집실</span><span class="sep"></span><span>경제·금융팀</span><span class="sep"></span><span>2026년 11월 23일</span><span class="sep"></span><span>9분 읽기</span></div></div></div></header><figure class="article-cover"><div class="cover cover--photo" data-theme="economy"><img class="cover-img" src="https://insightbriefnews.com/assets/img/articles/bitcoin-quantum-exposure-migration-2026.jpg" alt="712만 비트코인의 열쇠는 이미 공개돼 있다 — 양자컴퓨터보다 먼저 끝나야 하는 이전 대표 이미지" loading="eager" fetchpriority="high" decoding="async" width="1600" height="900"></div><figcaption class="caption"><span>CRYPTO RISK FILE 04 — 경제·금융 리포트</span></figcaption></figure><div class="article-layout"><div class="article-main"><div class="summary"><h2>핵심 요약</h2><ol><li>글래스노드 집계로 2026년 11월 10일 기준 712만 BTC(유통량 35.4%)의 공개키가 이미 블록체인에 드러나 있다. 10월 31.2%에서 한 달 새 4.2%포인트 늘었고, 주소 재사용 25.8%·거래소 보유분 11.6%가 주요 원인이다.</li><li>구글은 3월 서명 해독에 물리적 큐비트 50만 개 미만이면 된다고 봤고, 앨리스앤밥은 10월 29일 2만9,588개·약 62분 모델을 냈다. 62분은 평균 블록 생성 시간 10분보다 길어 확정 전 거래 공격은 어렵지만, 잠든 코인은 시간 제한이 없다.</li><li>BIP 361(미전환 지갑 거래 제한)과 BIP 360은 4월 초안 그대로이고, 다중서명·임계값 서명은 연구 단계다. 노출 추정치는 기관별 600만~690만 BTC로 갈리며, 실용화 시점과 전환 일정은 확인되지 않았다.</li></ol></div><div class="article-body" id="article-body"><p>결론부터 적는다. 비트코인 712만 개, 전체 공급량의 35.4%가 공개키가 이미 블록체인 위에 드러난 주소에 들어 있다. 양자컴퓨터가 지금 이 서명을 깨지 못한다는 사실은 변하지 않았다. 달라진 것은 두 가지다. 서명을 깨는 데 필요한 하드웨어 추정치가 1년도 안 돼 17분의 1로 줄었고, 그 전에 코인을 옮기는 작업이 수년 걸릴 수 있다는 점이 공개 토론의 중심으로 왔다. 이 글은 11월 22~23일 공개된 자료를 기준으로, 어디까지가 확인된 사실이고 어디부터가 아직 아닌지를 나눠 정리한다.</p>
+<h2 id="sec-1">6백만에서 712만으로 — 무엇을 세는 숫자인가</h2>
+<p>비트코인은 타원곡선암호(secp256k1) 서명으로 소유권을 증명한다. 공개키에서 개인키를 역산하는 일은 현재 컴퓨터로 사실상 불가능하고, 실제 지갑 키가 뚫린 사례도 확인되지 않았다. 문제는 &#39;이미 공개키가 체인에 남아 있는 코인&#39;이다. 충분한 성능의 양자컴퓨터가 쇼어 알고리즘을 돌리면 그 코인은 계산 속도 경쟁에 들어간다.</p>
+<p>글래스노드 집계는 같은 계열의 숫자를 계속 올려 왔다.</p>
+<ul><li>2021년 초: 노출 비중 24.8%</li><li>2026년 5월: 30.2% (약 604만 BTC)</li><li>2026년 10월: 31.2% (600만 BTC 이상, 코인데스크 보도)</li><li>2026년 11월 10일: 35.4%, 712만 BTC</li></ul>
+<p>구성도 나뉜다. 주소 재사용으로 드러난 물량이 25.8%, 거래소가 보관 중인 물량이 11.6%다. 초기 형식(P2PK)에 남은 171만 BTC와 탭루트 출력 22만2,000 BTC는 주인이 움직여야 줄어든다. P2PK 물량의 상당 부분은 사토시 나카모토 관련 추정치라 이동을 기대하기 어렵다. 코인데스크는 10월 8일 보도에서 노출 물량이 2023년 저점 대비 5~6%포인트 높아졌고, 5월 이후 22만2,000 BTC(약 182억 달러)가 늘었으며 이 중 12만3,000 BTC가 거래소에서 발생했다고 전했다. 거래소가 보관 중인 노출 물량은 179만 BTC다.</p>
+<p>주의할 점도 분명히 해 둔다. 이 수치는 &#39;주소 사용 방식&#39;을 잰 것이지 즉시 위험도를 잰 것이 아니다. 코인데스크는 이 숫자로 손실·휴면·이동 불가 물량을 확정할 수 없다고 명시했다.</p>
+<h2 id="sec-2">왜 지금인가 — 17분의 1</h2>
+<p>구글은 2026년 3월 비트코인 서명을 깨는 데 물리적 큐비트 50만 개 미만이 필요하다고 추정했다. 10월 29일 앨리스앤밥 연구진은 2만9,588개면 약 62분 만에 가능하다는 모델을 내놨다. 구글 대비 약 17분의 1이다. 두 연구는 하드웨어 설계와 가정이 달라 같은 잣대로 비교할 수 없고, 앨리스앤밥도 이론값이라고 밝혔다. 연구진은 하드웨어 성능 향상과 자원 요구량 감소가 2030년대 초반에 만날 것으로 본다.</p>
+<p>62분은 평균 블록 생성 시간 10분보다 길다. 그래서 &#39;확정 대기 중인 거래를 가로채는&#39; 공격은 아직 어렵다. 반대로 이미 공개키가 드러난 채 잠들어 있는 코인은 시간 제한이 없다. 두 위험을 구분해야 하는 이유다.</p>
+<h2 id="sec-3">코드보다 이전이 오래 걸린다</h2>
+<p>블록체인 인프라 기업 사이식(Cysic)의 레오 판 CEO는 코인데스크 인터뷰에서 &quot;중요한 시계는 마이그레이션&quot;이라고 말했다. 단일 서명자의 양자내성 서명은 표준이 마련됐지만, 다중서명과 임계값 서명은 여전히 연구 단계다. 미국 NIST는 1월 다자간 임계값 암호 방식 공모에 나섰고, 비트고와 사일런스랩스는 5월 MPC 방식으로 양자내성 거래를 모의 구현했다. 상용 배포 계획은 아직 공개되지 않았다.</p>
+<p>체인별 진행 속도도 다르다. NEAR는 7월 양자내성 트랜잭션 서명을 추가했고, 알고랜드는 8월 팔콘-1024 계정을 도입했다. 비트코인은 아직이다. 루트스톡은 2028년 양자내성 서명 도입 계획을 내놨지만, 자사 브리지(PowPeg)와 하드웨어 보안 모듈까지 손봐야 하고 비트코인 프로토콜 자체를 바꿀 수는 없다.</p>
+<h2 id="sec-4">합의는 아직 — BIP 360과 361</h2>
+<p>2026년 4월 제임슨 로프와 공동 저자 6인은 BIP 361 초안을 제안했다. 취약한 서명 방식을 단계적으로 폐지하고, 결국 업그레이드하지 않은 지갑의 거래를 제한하는 내용이다. 로프는 잠든 비트코인을 동결하는 편이 미래의 양자 공격자에게 빼앗기는 것보다 낫다고 주장했다. 블록스트림 CEO 아담 백은 강제 동결에 반대하며 자발적 업그레이드를 선호했다. 두 접근 모두 채택되지 않았고, BIP 361과 특정 양자 공격 노출을 줄이는 새 출력 타입을 제안한 BIP 360은 초안 단계다.</p>
+<p>업계 제안도 이어지고 있다. 코인베이스는 10월 13일 양자내성 체계 전환 논의 초안을 냈고, 비트코인 코어 개발자 코리 필즈는 11월 5일 기존 형식 주소에서 자금을 옮길 때 이체액만큼의 담보를 요구하는 세 가지 방안을 제시했다. 정당한 소유자와 공격자를 구분하기 어렵다는 전제에서 나온 아이디어다.</p>
+<h2 id="sec-5">추정치는 기관마다 갈린다</h2>
+<ul><li>글래스노드(코인데스크 인용, 10월): 600만 BTC 이상, 유통량 31.2%</li><li>글래스노드(11월 10일 자체 게시): 712만 BTC, 35.4%</li><li>ChainQuery(11월 초): 약 35.6%</li><li>휴먼라이츠파운데이션: 651만 BTC(약 7,180억 달러), 이 중 449만 BTC는 이동 가능, 172만 BTC는 휴면·접근 불가 추정</li><li>큐시큐어: 690만 BTC</li><li>체인코드(2025년 5월): 약 626만 BTC(400만~1,000만 범위)</li><li>씨티인스티튜트(2026년 1월): 약 25%</li></ul>
+<p>방법론과 기준일이 달라 하나의 숫자로 합칠 수 없다. 본문에서 인용한 35.4%는 글래스노드가 11월 10일 공개한 단일 집계다.</p>
+<h2 id="sec-6">시장은 다른 숫자를 보고 있다</h2>
+<p>11월 23일 17시 30분 코인마켓캡 기준 비트코인은 6만1,213.67달러로 24시간 전보다 2.62% 올랐고, 주간으로는 5.08% 내렸다. 21일 5만5,130달러(2024년 9월 이후 최저)까지 밀린 뒤 저점 대비 9% 넘게 반등한 흐름이다. 같은 기간 24시간 강제청산은 18억 달러(롱 13억 달러), 최근 7일 실현손실은 113억 달러로 실현이익의 약 8배였다. 지난주 미국 현물 ETF에서는 약 11억 달러가 순유출됐고, 공포·탐욕지수는 9점이다. 가격은 유동성과 심리로 움직이고, 보안 준비는 시간으로 결정된다.</p>
+<h2 id="sec-7">확인된 것과 확인되지 않은 것</h2>
+<p>확인된 것은 이렇다. 노출 물량 집계, 하드웨어 추정치, BIP 360·361 초안 존재, NEAR·알고랜드의 양자내성 도입, 비트고·사일런스랩스의 모의 구현, 루트스톡의 2028년 계획, 코인베이스·코어 개발자의 제안이 공개돼 있다.</p>
+<p>확인되지 않은 것은 더 많다. 양자컴퓨터의 실용화 시점, 다중서명·임계값 서명의 표준화 시점, 미전환 코인을 동결할지 여부, 거래소·수탁사·브리지의 전환 일정과 비용, 이전 과정에서 생길 수 있는 제약, 기관별 추정치 차이의 원인이다.</p>
+<h2 id="sec-8">체크포인트</h2>
+<ul><li>내 지갑이 같은 주소를 반복 사용해 왔다면 그 코인은 25.8% 구간에 들어 있다. 새 주소로 옮기면 재사용으로 인한 노출은 정리된다.</li><li>거래소·수탁사가 양자내성 지갑을 언제 지원하는지가 개인 보유자의 실제 대응 시점을 결정한다.</li><li>BIP 361 논의가 초안을 넘어 합의에 이르는지가 프로토콜 차원의 분기점이다.</li><li>초기 형식에 남은 171만 BTC는 소유자가 움직이지 않으면 어떤 표준이 나와도 그대로 남는다. 개인이 풀 문제가 아니다.</li></ul>
+<p>이 글은 특정 자산의 매수·매도 권유가 아니다. 인용한 수치와 초안 상태는 작성 시점(2026년 11월 23일) 기준이다.</p></div><section class="factcheck"><div class="fc-head"><span class="badge">FACT</span><h2>팩트체크 &amp; 출처</h2></div><p class="fc-note">노출 물량 수치는 글래스노드의 서로 다른 시점 집계(5월 약 604만 · 10월 31.2% · 11월 10일 35.4%)를 그대로 적었고, 기관별 추정치(QuSecure 690만, HRF 651만, Chaincode 626만, 씨티 약 25%)는 방법론이 달라 합산·평균하지 않았습니다. 글래스노드 스스로 이 수치가 &#39;주소 사용 방식&#39;을 잰 것이며 손실·휴면·이동 불가 물량을 확정하지 않는다고 밝혔습니다. 앨리스앤밥의 2만9,588큐비트·62분과 구글의 50만 큐비트 미만은 하드웨어 설계와 가정이 다른 이론값이고, 연구진도 실용화 시점을 확정하지 않았습니다. BIP 360·361, 코인베이스 논의 초안, 코리 필즈의 세 가지 방안, 루트스톡의 2028년 계획은 모두 제안·초안 단계로 채택 여부가 확인되지 않았습니다. 비트고·사일런스랩스의 5월 MPC 모의거래 역시 상용 배포가 확인되지 않았습니다. 가격·청산·ETF 수치는 2026-11-23 17:30~18:52 보도 기준이며 이후 달라질 수 있습니다.</p><ul><li><span>글래스노드 집계 11월 10일 712만 BTC(35.4%) · 추세 24.8%(2021)→30.2%(2026.5)→31.2%(2026.10)</span><span>Crypto Briefing 2026-11-10, 글래스노드 X 게시 인용</span></li><li><span>10월 기준 600만 BTC 이상·31.2%, 5월 이후 22만2,000 BTC 증가, 거래소 179만 BTC</span><span>CoinDesk 2026-10-08 (글래스노드 데이터)</span></li><li><span>P2PK 171만 BTC·탭루트 22만2,000 BTC, 사토시 관련 물량 추정</span><span>Crypto Briefing 2026-11-10</span></li><li><span>앨리스앤밥 2만9,588 물리적 큐비트·약 62분(이론값), 구글 3월 50만 큐비트 미만</span><span>CoinDesk 2026-10-29</span></li><li><span>BIP 361(2026년 4월, 제임슨 로프 등 6인)·BIP 360 초안, 아담 백 자발적 전환 선호</span><span>CoinDesk 2026-11-22</span></li><li><span>NEAR 7월 양자내성 서명, 알고랜드 8월 팔콘-1024, 루트스톡 2028년 계획</span><span>CoinDesk 2026-11-22</span></li><li><span>코인베이스 10월 13일 논의 초안, 코어 개발자 코리 필즈 11월 5일 세 가지 방안</span><span>디지털투데이 2026-11-12</span></li><li><span>비트고·사일런스랩스 5월 MPC 모의거래, NIST 1월 임계값 암호 공모</span><span>CoinDesk 2026-11-22</span></li><li><span>비트코인 6만1,213.67달러(+2.62%, 주간 -5.08%), 공포·탐욕 9점</span><span>코인마켓캡, 블록미디어 2026-11-23 18:00</span></li><li><span>24시간 청산 18억 달러, 7일 실현손실 113억 달러, ETF 주간 약 11억 달러 순유출</span><span>뉴스핌 2026-11-23 18:52 (코인글래스·크립토퀀트·파사이드 인베스터스 인용)</span></li></ul></section><div class="tags"><a href="../?q=비트코인">#비트코인</a><a href="../?q=양자컴퓨터">#양자컴퓨터</a><a href="../?q=양자내성암호">#양자내성암호</a><a href="../?q=글래스노드">#글래스노드</a><a href="../?q=공개키노출">#공개키노출</a><a href="../?q=BIP361">#BIP361</a><a href="../?q=BIP360">#BIP360</a><a href="../?q=지갑이전">#지갑이전</a><a href="../?q=P2PK">#P2PK</a><a href="../?q=탭루트">#탭루트</a></div><div class="article-foot"><div class="author-box"><div class="avatar">인</div><div><div class="ab-name">인사이트 브리프 편집실</div><div class="ab-role">경제·금융팀</div><p></p></div></div><div class="tip-box"><p><b>이어지는 단서가 있나요?</b> 기사에 대한 정정 요청이나 추가 제보를 보내 주세요. 제보자의 신원은 공개하지 않습니다.</p><a class="btn btn-sm btn-ghost" href="../contact.html#tip">제보하기</a></div></div></div><aside class="article-side"><nav class="toc" id="toc" aria-label="기사 목차"></nav></aside></div>
   </div>
-  <noscript>
-    <div class="container" style="padding:40px 0;max-width:760px">
-      <p style="font-family:var(--mono);font-size:11px;letter-spacing:.16em;color:var(--accent)">경제·금융</p>
-      <h1 style="font-family:var(--serif);font-size:30px;line-height:1.32;letter-spacing:-.02em">712만 비트코인의 열쇠는 이미 공개돼 있다 — 양자컴퓨터보다 먼저 끝나야 하는 이전</h1>
-      <p style="margin-top:12px;color:var(--ink-3);line-height:1.7">11월 10일 글래스노드 집계로 712만 BTC(유통량 35.4%)의 공개키가 체인에 드러나 있다. 서명을 깨는 데 필요한 하드웨어 추정치는 9개월 만에 17분의 1로 줄었고, 정작 문제는 코드가 아니라 코인을 옮기는 시간이라는 지적이 나온다.</p><ol style="margin-top:18px;padding-left:20px;line-height:1.85;color:var(--ink-2)"><li>글래스노드 집계로 2026년 11월 10일 기준 712만 BTC(유통량 35.4%)의 공개키가 이미 블록체인에 드러나 있다. 10월 31.2%에서 한 달 새 4.2%포인트 늘었고, 주소 재사용 25.8%·거래소 보유분 11.6%가 주요 원인이다.</li><li>구글은 3월 서명 해독에 물리적 큐비트 50만 개 미만이면 된다고 봤고, 앨리스앤밥은 10월 29일 2만9,588개·약 62분 모델을 냈다. 62분은 평균 블록 생성 시간 10분보다 길어 확정 전 거래 공격은 어렵지만, 잠든 코인은 시간 제한이 없다.</li><li>BIP 361(미전환 지갑 거래 제한)과 BIP 360은 4월 초안 그대로이고, 다중서명·임계값 서명은 연구 단계다. 노출 추정치는 기관별 600만~690만 BTC로 갈리며, 실용화 시점과 전환 일정은 확인되지 않았다.</li></ol>
-      <p style="margin-top:20px;font-size:13px;color:var(--ink-3)">인사이트 브리프 편집실 · 2026-11-23</p>
-      <p style="margin-top:16px;font-size:13px;color:var(--ink-3)">본문 전체를 읽으려면 JavaScript를 켜 주세요.</p>
-      <p style="margin-top:12px"><a href="../">전체 리포트 목록</a></p>
-    </div>
-  </noscript>
+  
 <!-- IB:SEA-RECO -->
 <div class="container">
 <aside class="sea-reco" aria-label="SEA">
@@ -253,7 +270,7 @@
 <script src="../data/articles.fallback.js"></script>
 <script src="../assets/js/monetize.js?v=20261129c"></script>
 <script src="../assets/js/nav.js?v=20261124c"></script>
-<script src="../assets/js/app.js?v=20261206c"></script>
+<script src="../assets/js/app.js?v=20261207a"></script>
 
 <!-- IB:SEA-PLAYER -->
 <link rel="stylesheet" href="../assets/css/sea-player.css?v=20261204a">
