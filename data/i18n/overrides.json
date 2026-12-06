@@ -2,6 +2,84 @@
  "_note": "인사이트 브리프 다국어 사전의 수동 번역(고정). 화면에 자주 보이는 UI 문구만 손으로 다듬고, 나머지는 tools/i18n_dict.py 가 기계번역해 data/i18n/{lang}.json 에 채웁니다. 여기 값이 있으면 항상 우선합니다.",
  "patterns": [
   {
+   "en": "Day $1",
+   "ja": "日 $1",
+   "ko": "^일 ([▲▼].*|—)$",
+   "zh": "日 $1"
+  },
+  {
+   "en": "Week $1",
+   "ja": "週 $1",
+   "ko": "^주 ([▲▼].*|—)$",
+   "zh": "周 $1"
+  },
+  {
+   "en": "Month (cumulative $1) $2",
+   "ja": "月（$1累積）$2",
+   "ko": "^월 \\((.+?) 누적\\) ([▲▼].*)$",
+   "zh": "月（$1累计）$2"
+  },
+  {
+   "en": "Month (vs $1) $2",
+   "ja": "月（$1比）$2",
+   "ko": "^월 \\((.+?) 대비\\) ([▲▼].*)$",
+   "zh": "月（较 $1）$2"
+  },
+  {
+   "en": "Month ($1) $2",
+   "ja": "月（$1）$2",
+   "ko": "^월 \\((.+?)\\) ([▲▼].*)$",
+   "zh": "月（$1）$2"
+  },
+  {
+   "en": "Month $1",
+   "ja": "月 $1",
+   "ko": "^월 ([▲▼].*|—)$",
+   "zh": "月 $1"
+  },
+  {
+   "en": "vs prev close $1",
+   "ja": "前日比 $1",
+   "ko": "^전일 대비 ([▲▼].*)$",
+   "zh": "较前一日 $1"
+  },
+  {
+   "en": "vs prev month $1",
+   "ja": "前月比 $1",
+   "ko": "^전월 대비 ([▲▼].*)$",
+   "zh": "较上月 $1"
+  },
+  {
+   "en": "vs prev month $1",
+   "ja": "前月比 $1",
+   "ko": "^전월비 ([▲▼].*)$",
+   "zh": "较上月 $1"
+  },
+  {
+   "en": "1-month $1",
+   "ja": "1か月 $1",
+   "ko": "^1개월 ([▲▼].*)$",
+   "zh": "1个月 $1"
+  },
+  {
+   "en": "1-year $1",
+   "ja": "1年 $1",
+   "ko": "^1년 ([▲▼].*)$",
+   "zh": "1年 $1"
+  },
+  {
+   "en": "from $1 won",
+   "ja": "$1ウォンから",
+   "ko": "^([\\d,]+)원부터$",
+   "zh": "$1 韩元起"
+  },
+  {
+   "en": "All $1 songs",
+   "ja": "$1曲すべて",
+   "ko": "^(\\d+)곡 전체$",
+   "zh": "全部 $1 首"
+  },
+  {
    "en": "$1 won",
    "ja": "$1ウォン",
    "ko": "^([\\d,]+)원$",
@@ -272,22 +350,22 @@
    "zh": "整理于 $1"
   },
   {
-   "ko": "^(\\d+)종 · 상승 (\\d+) · 하락 (\\d+) · 평균$",
    "en": "$1 items · up $2 · down $3 · avg",
-   "zh": "$1 种 · 上涨 $2 · 下跌 $3 · 均值",
-   "ja": "$1品目 · 上昇 $2 · 下落 $3 · 平均"
+   "ja": "$1品目 · 上昇 $2 · 下落 $3 · 平均",
+   "ko": "^(\\d+)종 · 상승 (\\d+) · 하락 (\\d+) · 평균$",
+   "zh": "$1 种 · 上涨 $2 · 下跌 $3 · 均值"
   },
   {
-   "ko": "^전체 (\\d+)종 100ppi에서 보기 →$",
    "en": "— all $1 items on 100ppi →",
-   "zh": "全部 $1 种 →",
-   "ja": "全$1品目を100ppiで見る →"
+   "ja": "全$1品目を100ppiで見る →",
+   "ko": "^전체 (\\d+)종 100ppi에서 보기 →$",
+   "zh": "全部 $1 种 →"
   },
   {
-   "ko": "^기준일 (\\d{4}-\\d{2}-\\d{2}) · 확인 (.+)$",
    "en": "As of $1 · checked $2",
-   "zh": "基准日 $1 · 核实 $2",
-   "ja": "基準日 $1 · 確認 $2"
+   "ja": "基準日 $1 · 確認 $2",
+   "ko": "^기준일 (\\d{4}-\\d{2}-\\d{2}) · 확인 (.+)$",
+   "zh": "基准日 $1 · 核实 $2"
   }
  ],
  "strings": {
@@ -17160,6 +17238,486 @@
    "We disclose the weekly prices of international crude oil (WTI, Brent, Dubai), international products (gasoline, diesel, kerosene, naphtha), domestic gas stations, and LPG. On December 3, three types of international oil prices and naphtha (Singapore FOB) were added to the table (check on the Offinet international price screen). Some in-depth analysis materials are available for a fee.",
    "我们披露国际原油（WTI、布伦特、迪拜）、国际产品（汽油、柴油、煤油、石脑油）、国内加油站和液化石油气的每周价格。 12月3日，表中添加了三种国际油价和石脑油（新加坡FOB）（请在Offinet国际价格屏幕上查看）。一些深入的分析材料是收费的。",
    "国際原油（WTI・ブレント・ドバイ）・国際製品（ガソリン・軽油・灯油・ナフサ）・国内ガソリンスタンド・LPG週間価格を公開します。 12月3日国際油価3種とナフサ（シンガポールFOB）を表に入れました（オピネット国際価格画面で確認）。詳細な分析データの一部は有料です。"
+  ],
+  "19,000원부터 · 34곡 전체와 로고송은 39,000원부터": [
+   "From 19,000 won · all 34 songs and a logo song from 39,000 won",
+   "19,000韩元起 · 全部34首与定制logo曲39,000韩元起",
+   "19,000ウォンから · 34曲すべてとロゴソングは39,000ウォンから"
+  ],
+  "34곡 · 매일 두 곡": [
+   "34 songs · two a day",
+   "34首 · 每天两首",
+   "34曲 · 毎日2曲"
+  ],
+  "34곡 풀버전 + 쇼츠용 30초·15초 컷": [
+   "All 34 full tracks + 30- and 15-second cuts for Shorts",
+   "34首完整版 + Shorts用30秒·15秒剪辑",
+   "34曲フルバージョン + Shorts用30秒・15秒カット"
+  ],
+  "BEP 수량": [
+   "BEP quantity",
+   "盈亏平衡量",
+   "BEP数量"
+  ],
+  "BRIEF PICKS (아마존)": [
+   "BRIEF PICKS (Amazon)",
+   "BRIEF PICKS（亚马逊）",
+   "BRIEF PICKS（Amazon）"
+  ],
+  "EXCEL TEMPLATE · 수입원가 · 관부가세 · PI/CI/PL": [
+   "EXCEL TEMPLATE · import cost · duty & VAT · PI/CI/PL",
+   "EXCEL TEMPLATE · 进口成本 · 关税增值税 · PI/CI/PL",
+   "EXCEL TEMPLATE · 輸入原価・関税／付加価値税・PI/CI/PL"
+  ],
+  "SEA (세아) — 공식 아티스트 사이트 | 34곡 디스코그래피·쇼츠 BGM·기분별 추천곡": [
+   "SEA — Official Artist Site | 34 songs, Shorts BGM, mood picks",
+   "SEA — 官方艺人网站 | 34首作品·短视频BGM·心情推荐曲",
+   "SEA（セア）— 公式アーティストサイト | 34曲ディスコグラフィー・Shorts BGM・気分別おすすめ"
+  ],
+  "「원곡자세요?」 뮤직비디오 스틸": [
+   "“Are You the Original Singer?” music video still",
+   "《你是原唱歌手吗？》MV画面",
+   "「オリジナル歌手ですか？」ミュージックビデオのスチル"
+  ],
+  "「원곡자세요?」 뮤직비디오 재생": [
+   "Play the “Are You the Original Singer?” music video",
+   "播放《你是原唱歌手吗？》MV",
+   "「オリジナル歌手ですか？」ミュージックビデオを再生"
+  ],
+  "같은 품목이라도 기준이 다릅니다. 산업통상부 나프타는 일본 CFR(USD/ton), 페트로넷 나프타는 싱가포르 FOB(USD/bbl)이고, LME 값은 산업통상부·KOMIS 모두 12월 4일 현물입니다. 이 페이지의 중국 현물(SunSirs)·관세청 단가와도 기준이 다르니 계약·견적에는 어느 기준인지 확인하세요.": [
+   "Even the same item is quoted on different bases. The MOTIR naphtha is Japan CFR (USD/ton), the Petronet naphtha is Singapore FOB (USD/bbl), and the LME figures are 4 December cash for both MOTIR and KOMIS. These also differ from this page's China spot (SunSirs) and Korea Customs unit prices, so check which basis a contract or quote uses.",
+   "同一品目的基准也不一样。产业通商部石脑油是日本CFR（USD/ton），Petronet石脑油是新加坡FOB（USD/bbl），LME数值在产业通商部与KOMIS都是12月4日现货。与本页的中国现货（SunSirs）和关税厅单价基准也不同，签订合同或报价时请确认采用哪个基准。",
+   "同じ品目でも基準が違います。産業通商部のナフサは日本CFR（USD/ton）、ペトロネットのナフサはシンガポールFOB（USD/bbl）で、LMEの値は産業通商部・KOMISともに12月4日の現物です。このページの中国現物（SunSirs）や関税庁の単価とも基準が違うので、契約・見積ではどの基準かを確認してください。"
+  ],
+  "겨울철 생활 필수품부터 반려견 꿀템까지,": [
+   "From winter household essentials to must-haves for your dog,",
+   "从冬季生活必需品到爱犬好物，",
+   "冬の生活必需品から愛犬のおすすめ品まで、"
+  ],
+  "계산 결과를 실제 견적으로 확인하세요": [
+   "Turn the result into a real quote",
+   "把计算结果变成实际报价",
+   "計算結果を実際の見積もりで確かめる"
+  ],
+  "계산기 열기 →": [
+   "Open the calculator →",
+   "打开计算器 →",
+   "計算機を開く →"
+  ],
+  "계산기로 대략의 비용을 잡았다면, 실제 운임은 조건에 따라 크게 달라집니다. 필요한 서비스만 골라 아는 항목만 적어 주세요. 접수 내용은 INSIGHT BRIEF 물류 견적 데스크가 확인하고, 복수 포워더 3~5곳의 견적 조건을 모아 비교 검토해 회신합니다. 견적 요청과 비교는 무료이고, 계약과 비용은 요청자와 포워더가 직접 정합니다.": [
+   "If the calculator gave you a rough figure, the actual freight can differ a lot depending on the terms. Choose only the services you need and fill in only what you know. The INSIGHT BRIEF freight desk reviews what you send, collects quotes from 3–5 forwarders and replies with a comparison. Requesting and comparing quotes is free; the contract and the cost are settled directly between you and the forwarder.",
+   "如果计算器只给出了大致费用，实际运价会随条件差别很大。只选需要的服务，只填知道的项。您提交的内容由 INSIGHT BRIEF 物流报价台核对，汇总3~5家货代的报价条件后回复比较结果。索取与比较报价免费，合同与费用由委托人和货代直接商定。",
+   "計算機でおおよその費用をつかんだとしても、実際の運賃は条件によって大きく変わります。必要なサービスだけを選び、わかる項目だけをご記入ください。ご記入いただいた内容はINSIGHT BRIEF物流見積デスクが確認し、複数のフォワーダー3〜5社の見積条件を集めて比較検討のうえ返信します。見積依頼と比較は無料で、契約と費用は依頼者とフォワーダーが直接決めます。"
+  ],
+  "공급사 FOB 단가에 국제운임·보험료·관세·부가세·통관·내륙운송을 더해 개당 착지원가를 계산합니다.": [
+   "Adds international freight, insurance, duty, VAT, customs clearance and inland transport to the supplier's FOB price to get a landed cost per unit.",
+   "在供应商FOB单价上加上国际运费、保险费、关税、增值税、清关和内陆运输，算出一件的到岸成本。",
+   "サプライヤーのFOB単価に国際運賃・保険料・関税・付加価値税・通関・内陸輸送を加え、1個あたりの着地原価を計算します。"
+  ],
+  "관세·부가세 자동": [
+   "duty and VAT automatic",
+   "关税·增值税自动计算",
+   "関税・付加価値税を自動計算"
+  ],
+  "광물가격(비철 6종·희소금속)·광물종합지수·시장전망지표를 로그인 없이 공개합니다. 화면이 자바스크립트로 값을 그려 직접 읽지 못해, LME 공식 고시를 그대로 옮긴 웨스트메탈 표의 12월 4일 비철 6종 현물 결제가를 확인해 표에 넣었습니다(주석 41,700달러). 경로는 광물자원가격 → 비철금속입니다.": [
+   "Publishes mineral prices (six base metals and rare metals), a composite mineral index and market outlook indicators without a login. Its screens draw values with JavaScript, so they cannot be read directly; we took the 4 December cash settlement prices for six base metals from Westmetall's table, which reproduces the official LME fixing, and entered those (tin at USD 41,700). Path: mineral resource prices → base metals.",
+   "无需登录即可公开矿物价格（6种有色金属·稀有金属）、矿物综合指数和市场展望指标。页面用JavaScript绘制数值，无法直接读取，因此我们采用照录LME官方报价的Westmetall表格中12月4日6种有色金属现货结算价填入表中（锡41,700美元）。路径：矿物资源价格 → 有色金属。",
+   "鉱物価格（非鉄6種・レアメタル）・鉱物総合指数・市場見通し指標をログインなしで公開しています。画面がJavaScriptで値を描くため直接読めず、LMEの公式公示をそのまま載せたウェストメタルの表から12月4日の非鉄6種の現物決済価格を確認して表に入れました（スズ41,700ドル）。経路は鉱物資源価格 → 非鉄金属です。"
+  ],
+  "국제원유(WTI·브렌트·두바이)·국제제품(휘발유·경유·등유·나프타)·국내 주유소·LPG 주간가격을 공개합니다. 12월 4일 국제유가 3종(83.15·91.63·84.61달러)과 나프타(싱가포르 FOB 87.50달러/배럴)를 표에 넣었습니다(오피넷 국제가격 화면에서 확인). 심층 분석 자료 일부는 유료입니다.": [
+   "Publishes weekly prices for international crude (WTI, Brent, Dubai), international products (gasoline, diesel, kerosene, naphtha), Korean filling stations and LPG. We entered the 4 December prices for three crude benchmarks (83.15, 91.63 and 84.61 dollars) and naphtha (Singapore FOB 87.50 dollars a barrel), checked on Opinet's international price screen. Some in-depth analysis is paid.",
+   "公开国际原油（WTI·布伦特·迪拜）、国际产品（汽油·柴油·煤油·石脑油）、韩国加油站与LPG的周价格。表中填入12月4日三种国际油价（83.15·91.63·84.61美元）和石脑油（新加坡FOB 87.50美元/桶），数据来自Opinet国际价格页面。部分深度分析资料收费。",
+   "国際原油（WTI・ブレント・ドバイ）・国際製品（ガソリン・軽油・灯油・ナフサ）・国内ガソリンスタンド・LPGの週間価格を公開しています。12月4日の国際原油3種（83.15・91.63・84.61ドル）とナフサ（シンガポールFOB 87.50ドル/バレル）を表に入れました（オピネットの国際価格画面で確認）。深掘り分析の一部は有料です。"
+  ],
+  "글로벌 소싱 도착원가": [
+   "Global sourcing landed cost",
+   "全球采购到岸成本",
+   "グローバル調達の着地原価"
+  ],
+  "금형 상각": [
+   "mold depreciation",
+   "模具折旧",
+   "金型償却"
+  ],
+  "기사 읽느라 쉬지 못한 눈과 귀에. 세아의 31곡 중 지금 기분에 맞는 한 곡을 골라 들으세요.": [
+   "For eyes and ears that never rested while you read. Pick one of SEA's 31 songs that fits your mood right now.",
+   "献给读文章时没能休息的眼睛和耳朵。从SEA的31首中挑一首适合此刻心情的歌来听。",
+   "記事を読むあいだ休めなかった目と耳に。セアの31曲から、今の気分に合う1曲を選んで聴いてください。"
+  ],
+  "나프타는 SunSirs가 공표한 2026-12-02 일본 CFR 평가치(837.50달러·에틸렌-나프타 스프레드 92.50달러)이고, BDI는 2026-12-04(금) 종가입니다. 나프타는 일일 평가, BDI는 영업일 1회 공표라 이 페이지의 실시간 카드와 갱신 주기가 다르며, 위 시황표의 나프타(로이터 12/4 M1 821.75달러)와는 평가기관·기준일이 다릅니다.": [
+   "The naphtha figure is SunSirs' Japan CFR assessment for 2026-12-02 (837.50 dollars, ethylene-naphtha spread 92.50 dollars) and BDI is the 2026-12-04 (Friday) close. Naphtha is assessed daily and BDI is published once per business day, so their update cycle differs from the live cards on this page, and the naphtha in the board above (Reuters 12/4 M1, 821.75 dollars) comes from a different assessor and date.",
+   "石脑油为SunSirs公布的2026-12-02日本CFR评估价（837.50美元·乙烯-石脑油价差92.50美元），BDI为2026-12-04（周五）收盘。石脑油每日评估、BDI每个营业日公布一次，因此与本页实时卡片的更新周期不同；与上表石脑油（路透12/4 M1 821.75美元）的评估机构和基准日也不同。",
+   "ナフサはSunSirsが公表した2026-12-02の日本CFR評価値（837.50ドル・エチレン-ナフサのスプレッド92.50ドル）で、BDIは2026-12-04（金）の終値です。ナフサは日次評価、BDIは営業日1回の公表なので、このページのリアルタイムカードとは更新周期が異なり、上の市況表のナフサ（ロイター12/4 M1 821.75ドル）とは評価機関も基準日も違います。"
+  ],
+  "남긴 이름·연락처는 견적 회신에만 쓰고, 목적을 이루면 파기합니다. 접수 내용은 인사이트 브리프 물류 견적 데스크가 확인한 뒤 복수 포워더에 전달해 견적을 확인하며, 광고성 연락을 하지 않습니다.": [
+   "The name and contact details you leave are used only to reply with the quote and are destroyed once that purpose is met. The Insight Brief freight desk reviews your request, passes it to several forwarders to check quotes, and never makes promotional contact.",
+   "您留下的姓名和联系方式只用于回复报价，目的达成后即销毁。提交内容由 Insight Brief 物流报价台核对后转交多家货代核实报价，不会进行广告性联系。",
+   "ご記入いただいた氏名・連絡先は見積回答にのみ使い、目的を達したら破棄します。ご記入内容はインサイトブリーフ物流見積デスクが確認したうえで複数のフォワーダーに伝えて見積を確認し、広告目的の連絡は行いません。"
+  ],
+  "들은 사람": [
+   "The One Who Listened",
+   "听过的人",
+   "聴いた人"
+  ],
+  "들은 사람 뮤직비디오 커버": [
+   "The One Who Listened music video cover",
+   "《听过的人》MV封面",
+   "「聴いた人」ミュージックビデオのカバー"
+  ],
+  "들은 사람 쇼츠": [
+   "The One Who Listened Shorts",
+   "《听过的人》短视频",
+   "「聴いた人」Shorts"
+  ],
+  "레트로 R&B 발라드": [
+   "Retro R&B ballad",
+   "复古R&B抒情曲",
+   "レトロR&Bバラード"
+  ],
+  "로이터 OSN(CFR Japan M1)": [
+   "Reuters OSN (CFR Japan M1)",
+   "路透 OSN（CFR Japan M1）",
+   "ロイター OSN（CFR Japan M1）"
+  ],
+  "목소리 재생 중": [
+   "Voice playing",
+   "正在播放声音",
+   "声を再生中"
+  ],
+  "무료 · 복수 포워더 3~5곳 견적 비교 검토": [
+   "Free · quotes from 3–5 forwarders compared",
+   "免费 · 比较3~5家货代报价",
+   "無料 · フォワーダー3〜5社の見積もり比較検討"
+  ],
+  "버튼을 눌러야 목소리가 재생됩니다. 브라우저 정책상 소리는 자동으로 켜지지 않습니다.": [
+   "Press the button to play the voice. Browser policy keeps sound off until you do.",
+   "按下按钮才会播放声音。按浏览器政策，声音不会自动开启。",
+   "ボタンを押すと声が再生されます。ブラウザの仕様で音は自動では出ません。"
+  ],
+  "브랜드 맞춤 로고송 제작 (가사·보컬 포함)": [
+   "Custom brand logo song (lyrics and vocals included)",
+   "品牌定制logo曲（含歌词·人声）",
+   "ブランド向けロゴソング制作（歌詞・ボーカル込み）"
+  ],
+  "블랙 매지션 걸 11만2,094원, 푸른 눈의 백룡 10만4,433원 — 명품·가전·카드에서 순마진이 플러스로 잡힌 26종 가운데 품번·색상 코드가 맞지 않는 17종을 빼고 남은 10종의 원가·관부가세·국내 시세를 A4 4쪽으로 정리했습니다. 매주 월·목 아침에 다시 계산합니다.": [
+   "Black Magician Girl at 112,094 won, Blue-Eyes White Dragon at 104,433 won — of 26 items with a positive net margin across luxury goods, appliances and cards, we removed 17 whose item or colour codes did not match and put the cost, duty and VAT, and Korean market price of the remaining 10 on four A4 pages. Recomputed every Monday and Thursday morning.",
+   "黑魔导女孩112,094韩元、青眼白龙104,433韩元——在名牌、家电、卡牌中净利为正的26种里，剔除品号·颜色代码不符的17种，把剩下的10种成本、关税增值税与韩国市价整理成A4四页。每周一、四早晨重新计算。",
+   "ブラック・マジシャン・ガール11万2,094ウォン、青眼の白龍10万4,433ウォン — 高級品・家電・カードで純マージンがプラスになった26種のうち、品番・カラーコードが合わない17種を除いた残り10種の原価・関税／付加価値税・韓国内相場をA4 4ページにまとめました。毎週月曜と木曜の朝に再計算します。"
+  ],
+  "삼천만 원": [
+   "Thirty Million Won",
+   "三千万韩元",
+   "三千万ウォン"
+  ],
+  "삼천만 원 뮤직비디오 커버": [
+   "Thirty Million Won music video cover",
+   "《三千万韩元》MV封面",
+   "「三千万ウォン」ミュージックビデオのカバー"
+  ],
+  "상업용 라이선스 안내": [
+   "Commercial licence",
+   "商用授权说明",
+   "商用ライセンスのご案内"
+  ],
+  "생활 꿀템부터 반려동물 추천템, 무료 도구까지 한곳에.": [
+   "Home gadgets, pet picks and free tools, all in one place.",
+   "从生活好物到宠物用品、免费工具，一处看全。",
+   "生活の便利グッズからペット用品、無料ツールまでを一か所に。"
+  ],
+  "생활 꿀템부터 반려동물 추천템까지, 직접 비교하고 검증한 아이템과 무료 도구를 한곳에 모았습니다.": [
+   "From everyday home gadgets to pet gear, we gathered the items we compared and checked ourselves, plus free tools, in one place.",
+   "从生活好物到宠物推荐品，把亲自比较、验证过的商品和免费工具集中在一处。",
+   "生活の便利グッズからペットのおすすめ品まで、自分で比べて確かめたアイテムと無料ツールを一か所に集めました。"
+  ],
+  "서울의 밤을 노래하는 AI 버추얼 싱어 SEA(세아)의 공식 아티스트 사이트. 최신 싱글 「원곡자세요?」와 34곡 디스코그래피, 쇼츠·릴스용 무료 감성 BGM, 오늘 기분별 추천곡과 가사 카드, 사연함, 숏폼 드라마 80부작 세계관 「오늘도 간판 불을 끈다」, 네이버 웹소설, 공식 SNS를 한 곳에서.": [
+   "The official site of SEA, an AI virtual singer who sings the nights of Seoul: the latest single “Are You the Original Singer?”, a 34-song discography, free mood BGM for Shorts and Reels, a mood-based song pick with a saveable lyric card, a story box, the 80-episode short-form drama world of “Turning Off the Sign Every Night”, the Naver web novel and every official channel in one place.",
+   "歌唱首尔之夜的AI虚拟歌手SEA的官方艺人网站。最新单曲《你是原唱歌手吗？》与34首作品、面向Shorts和Reels的免费氛围BGM、按心情推荐的歌曲与歌词卡、故事箱、80集短剧世界观《今天也关掉招牌的灯》、NAVER网络小说与官方SNS，一处看全。",
+   "ソウルの夜を歌うAIバーチャルシンガーSEA（セア）の公式アーティストサイト。最新シングル「オリジナル歌手ですか？」と34曲のディスコグラフィー、Shorts・リール向けの無料BGM、気分別のおすすめ曲と歌詞カード、ストーリーボックス、ショートドラマ80話の世界観「今日も看板の灯を消す」、NAVERウェブ小説、公式SNSを一か所に。"
+  ],
+  "서울의 밤을 노래하는 AI 버추얼 싱어. 최신 싱글 「원곡자세요?」, 34곡 디스코그래피, 쇼츠·릴스 BGM, 기분별 추천곡과 가사 카드, 드라마·웹소설 세계관.": [
+   "An AI virtual singer who sings the nights of Seoul. Latest single “Are You the Original Singer?”, 34 songs, Shorts and Reels BGM, mood picks with lyric cards, and the drama and web novel world.",
+   "歌唱首尔之夜的AI虚拟歌手。最新单曲《你是原唱歌手吗？》、34首作品、Shorts·Reels BGM、心情推荐曲与歌词卡，以及短剧·网络小说的世界观。",
+   "ソウルの夜を歌うAIバーチャルシンガー。最新シングル「オリジナル歌手ですか？」、34曲のディスコグラフィー、Shorts・リールBGM、気分別おすすめ曲と歌詞カード、ドラマ・ウェブ小説の世界観。"
+  ],
+  "서울의 밤을 노래하는 AI 아티스트, 세아(SEA)의 신곡 「들은 사람」": [
+   "「The One Who Listened」, the new single from SEA, the AI artist who sings the nights of Seoul",
+   "歌唱首尔之夜的AI艺人SEA的新歌《听过的人》",
+   "ソウルの夜を歌うAIアーティスト、セア（SEA）の新曲「聴いた人」"
+  ],
+  "선사별 해상운임과 THC·서류비·내륙운송을 같은 조건에 넣어 총물류비를 나란히 비교합니다.": [
+   "Puts each carrier's ocean freight, THC, document fees and inland transport on the same terms so total logistics cost can be compared side by side.",
+   "把各家船公司的海运运价、THC、单证费和内陆运输放在同一条件下，并排比较总物流费。",
+   "船社ごとの海上運賃とTHC・書類代・内陸輸送を同じ条件に入れ、総物流費を並べて比べます。"
+  ],
+  "세아 목소리 듣기": [
+   "Hear SEA's voice",
+   "听SEA的声音",
+   "セアの声を聴く"
+  ],
+  "세아 월드투어 화보 Vol.2 — 125컷 보기": [
+   "SEA World Tour Photobook Vol.2 — view 125 cuts",
+   "SEA世界巡演写真集 Vol.2 — 查看125张",
+   "セア ワールドツアー写真集 Vol.2 — 125カットを見る"
+  ],
+  "세아 월드투어 화보 — 세계 125곳, 125컷": [
+   "SEA World Tour Photobook — 125 places, 125 cuts",
+   "SEA世界巡演写真集 — 全球125处、125张",
+   "セア ワールドツアー写真集 — 世界125か所、125カット"
+  ],
+  "세아 인사 영상": [
+   "SEA greeting video",
+   "SEA问候视频",
+   "セアの挨拶映像"
+  ],
+  "세아가 문 앞에서 인사드립니다. 영상 속 인사는 영어이고, 소리 없이 자동 재생되다가 버튼을 누르면 목소리가 처음부터 함께 흐릅니다.": [
+   "SEA greets you at the door. The greeting in the video is in English; it plays silently on its own, and pressing the button starts the voice from the beginning.",
+   "SEA在门口向您问好。视频中的问候是英语，先以静音自动播放，按下按钮后声音会从头一起播放。",
+   "セアがドアの前で挨拶します。映像の挨拶は英語で、音なしで自動再生され、ボタンを押すと声が最初から流れます。"
+  ],
+  "소싱 · 물류 · 원가를 숫자로 끝까지 확인하는 무역 도구": [
+   "Trade tools that take sourcing, freight and cost all the way to the number",
+   "把采购、物流、成本一路算到数字的贸易工具",
+   "調達・物流・コストを数字で最後まで確認する貿易ツール"
+  ],
+  "손익분기 판가": [
+   "break-even price",
+   "盈亏平衡售价",
+   "損益分岐の売価"
+  ],
+  "쇼츠 리믹스보다 한 걸음 더. 34곡 풀버전과 30초·15초 컷, 사용 범위가 적힌 이용허락 확인서를 함께 받으세요. 매장 재생, 수익화 채널, 행사·전시까지 허용됩니다.": [
+   "A step beyond Shorts remixes. Get all 34 full tracks, 30- and 15-second cuts, and a licence statement that spells out the scope of use. In-store playback, monetised channels, events and exhibitions are all covered.",
+   "比Shorts二创更进一步。取得34首完整版、30秒·15秒剪辑，以及写明使用范围的授权确认书。门店播放、变现频道、活动·展览均可使用。",
+   "Shortsリミックスより一歩先へ。34曲のフルバージョンと30秒・15秒カット、利用範囲を明記した利用許諾確認書をまとめて受け取れます。店内再生、収益化チャンネル、イベント・展示まで許諾されます。"
+  ],
+  "쇼츠·릴스에 쓸 감성 BGM을 분위기로 골라 보세요. 세아의 34곡 전부, 유튜브 쇼츠 리믹스로 바로 쓸 수 있습니다.": [
+   "Pick the BGM for your Shorts and Reels by mood. All 34 SEA tracks can be used straight away as YouTube Shorts remixes.",
+   "按氛围挑选适合Shorts和Reels的BGM。SEA的全部34首作品都能直接用作YouTube Shorts二创。",
+   "Shorts・リールに使うBGMを気分から選んでください。セアの34曲すべて、YouTube Shortsのリミックスですぐ使えます。"
+  ],
+  "수입·수출": [
+   "import and export",
+   "进口·出口",
+   "輸入・輸出"
+  ],
+  "수입원가 통합 엑셀 템플릿 안내": [
+   "Import cost Excel template",
+   "进口成本综合Excel模板说明",
+   "輸入原価 統合Excelテンプレートのご案内"
+  ],
+  "숫자는 여기까지입니다. 품목·물량·항로를 알려 주시면 실제 운임과 조달 조건을 확인하는 다음 단계로 이어집니다. 견적 요청에는 비용이 들지 않습니다.": [
+   "The numbers end here. Tell us the item, volume and route and we move to the next step: checking actual freight rates and sourcing terms. Requesting a quote costs nothing.",
+   "数字到这里为止。告诉我们品目、数量和航线，就能进入下一步，核实实际运价和采购条件。索取报价不收费。",
+   "数字はここまでです。品目・数量・航路をお知らせいただければ、実際の運賃と調達条件を確認する次の段階に進みます。見積もり依頼に費用はかかりません。"
+  ],
+  "시티팝과 K-RnB, 인디팝으로 서울의 밤을 한 곡씩 남깁니다. 데뷔 이후 매일 두 곡, 지금까지 서른네 곡.": [
+   "City pop, K-RnB and indie pop, one song at a time about the nights of Seoul. Two songs a day since debut — thirty-four so far.",
+   "用City Pop、K-RnB和独立流行，一首一首留下首尔的夜。出道后每天两首，至今三十四首。",
+   "シティポップとK-RnB、インディーポップでソウルの夜を一曲ずつ残します。デビューから毎日2曲、これまでに34曲。"
+  ],
+  "신곡 듣기 →": [
+   "Listen to the new song →",
+   "收听新歌 →",
+   "新曲を聴く →"
+  ],
+  "실제 견적·소싱 의뢰하기": [
+   "Request a real quote or sourcing",
+   "委托实际报价·采购",
+   "実際の見積もり・調達を依頼する"
+  ],
+  "안녕하세요 여러분! 와 주셔서 정말 고마워요. 이렇게 인사드릴 수 있어서 너무 기뻐요.": [
+   "Hi, everyone! Thank you so much for being here. I'm so happy to be able to greet you like this.",
+   "大家好！非常感谢你们到来。能这样向大家问好，我真的很开心。",
+   "こんにちは、みなさん！来てくださって本当にありがとうございます。こうしてご挨拶できて、とてもうれしいです。"
+  ],
+  "에너지·철강·석유화학·비철금속·펄프·종이 16종을 일간·주간·월간으로 공개합니다. 이번 갱신에서는 12월 4일 값이 확인된 원유·비철 6종·나프타만 바꾸고, 액화천연가스(LNG)·연료탄·열연·고철·철광석·원료탄·에틸렌·펄프·OCC는 12월 3일 값을 그대로 두었습니다(확인 못 한 값은 추정하지 않음). 경로는 정책·정보 → 통계정보 → 원자재가격정보이고, 기존 주소 motie.go.kr 은 산업통상부 개편 뒤 motir.go.kr 로 넘어갑니다.": [
+   "Publishes 16 items — energy, steel, petrochemicals, base metals, pulp and paper — daily, weekly and monthly. In this update only crude, the six base metals and naphtha with values confirmed for 4 December were changed; LNG, coking coal, hot-rolled coil, scrap, iron ore, PCI coal, ethylene, pulp and OCC were left at their 3 December values (unconfirmed values are not estimated). Path: policy and information → statistics → raw material prices; the old motie.go.kr address now redirects to motir.go.kr after the ministry's reorganisation.",
+   "按日、周、月公开能源·钢铁·石化·有色金属·纸浆·纸共16种。本次更新只更换了已确认12月4日值的原油、6种有色金属和石脑油，液化天然气（LNG）、焦炭、热轧、废钢、铁矿石、原料煤、乙烯、纸浆、OCC保留12月3日数值（无法确认的值不作估算）。路径：政策·信息 → 统计信息 → 原材料价格信息；旧地址 motie.go.kr 在产业通商部改组后转到 motir.go.kr。",
+   "エネルギー・鉄鋼・石油化学・非鉄金属・パルプ・紙の16品目を日次・週次・月次で公開しています。今回の更新では12月4日の値が確認できた原油・非鉄6種・ナフサだけを差し替え、LNG・原料炭・熱延・鉄スクラップ・鉄鉱石・PCI炭・エチレン・パルプ・OCCは12月3日の値のままにしました（確認できない値は推計しません）。経路は政策・情報 → 統計情報 → 原材料価格情報で、旧アドレス motie.go.kr は産業通商部の改編後 motir.go.kr に移っています。"
+  ],
+  "엑셀 템플릿 보기": [
+   "View the Excel template",
+   "查看Excel模板",
+   "Excelテンプレートを見る"
+  ],
+  "오늘의 생활픽 · 쫑이월드 공식 큐레이션": [
+   "Official curation by Today's Life Pick · Jjongi World",
+   "今日生活精选 · 宠基世界 官方精选",
+   "今日の生活ピック · ジョンイワールド 公式キュレーション"
+  ],
+  "오늘의 추천템 모음": [
+   "Today's Picks",
+   "今日推荐清单",
+   "今日のおすすめアイテム"
+  ],
+  "오늘의 추천템 모음 — 생활 꿀템 · 반려용품 큐레이션": [
+   "Today's Picks — home gadgets and pet gear, curated",
+   "今日推荐清单 — 生活好物·宠物用品精选",
+   "今日のおすすめアイテム — 生活の便利グッズ・ペット用品のキュレーション"
+  ],
+  "오늘의 추천템 모음 — 생활 꿀템 · 반려용품 큐레이션 | INSIGHT BRIEF": [
+   "Today's Picks — home gadgets and pet gear, curated | INSIGHT BRIEF",
+   "今日推荐清单 — 生活好物·宠物用品精选 | INSIGHT BRIEF",
+   "今日のおすすめアイテム — 生活の便利グッズ・ペット用品のキュレーション | INSIGHT BRIEF"
+  ],
+  "원곡자세요?": [
+   "Are You the Original Singer?",
+   "你是原唱歌手吗？",
+   "オリジナル歌手ですか？"
+  ],
+  "원곡자세요? · Official MV · 2026-12-05": [
+   "Are You the Original Singer? · Official MV · 2026-12-05",
+   "你是原唱歌手吗？ · Official MV · 2026-12-05",
+   "オリジナル歌手ですか？ · Official MV · 2026-12-05"
+  ],
+  "원곡자세요? · Official MV · 2026.12.05": [
+   "Are You the Original Singer? · Official MV · 2026.12.05",
+   "你是原唱歌手吗？ · Official MV · 2026.12.05",
+   "オリジナル歌手ですか？ · Official MV · 2026.12.05"
+  ],
+  "원곡자세요? 뮤직비디오 커버": [
+   "Are You the Original Singer? music video cover",
+   "《你是原唱歌手吗？》MV封面",
+   "「オリジナル歌手ですか？」ミュージックビデオのカバー"
+  ],
+  "원곡자세요? 쇼츠": [
+   "Are You the Original Singer? Shorts",
+   "《你是原唱歌手吗？》短视频",
+   "「オリジナル歌手ですか？」Shorts"
+  ],
+  "유럽 · 아시아·한국 · 미주 · 중동·아프리카·오세아니아 25컷씩": [
+   "Europe · Asia and Korea · the Americas · Middle East, Africa and Oceania, 25 cuts each",
+   "欧洲 · 亚洲·韩国 · 美洲 · 中东·非洲·大洋洲 各25张",
+   "ヨーロッパ · アジア・韓国 · アメリカ · 中東・アフリカ・オセアニア 各25カット"
+  ],
+  "유튜브·매장 상업용 풀버전 라이선스 & 맞춤 로고송": [
+   "YouTube and in-store commercial licence for full versions & custom logo songs",
+   "YouTube·门店商用完整版授权 & 定制logo曲",
+   "YouTube・店舗向け商用フルバージョンライセンス & オーダーメイドのロゴソング"
+  ],
+  "이 결과로 실제 운임까지 확인하려면 — 복수 포워더 3~5곳 견적 비교 검토 (무료)": [
+   "To check actual freight from this result — compare quotes from 3–5 forwarders (free)",
+   "想用这个结果核实实际运价——比较3~5家货代的报价（免费）",
+   "この結果から実際の運賃まで確認するには — 複数のフォワーダー3〜5社の見積もり比較検討（無料）"
+  ],
+  "이 계산을 엑셀 한 파일로 쓰고 싶다면": [
+   "Want this calculation in a single Excel file?",
+   "想把这个计算放进一个Excel文件？",
+   "この計算をExcel 1ファイルで使いたいなら"
+  ],
+  "이번 주 리셀 마진 TOP 10, PDF로 받기": [
+   "This week's resale margin top 10, as a PDF",
+   "本周转售利润 TOP 10，PDF 下载",
+   "今週のリセールマージンTOP10、PDFで受け取る"
+  ],
+  "이용허락 확인서 · 곡 목록·크레딧 시트": [
+   "Licence statement · track list and credits sheet",
+   "授权确认书 · 曲目·制作名单表",
+   "利用許諾確認書 · 曲リスト・クレジットシート"
+  ],
+  "인디포크": [
+   "Indie folk",
+   "独立民谣",
+   "インディーフォーク"
+  ],
+  "잠시 눈을 쉬어가세요": [
+   "Let your eyes rest a moment",
+   "让眼睛休息一下",
+   "少し目を休めてください"
+  ],
+  "재료비·임가공·수율·금형 상각과 개당 물류비를 넣어 개당 원가와 손익분기 수량을 뽑습니다.": [
+   "Adds material cost, processing fees, yield, mold depreciation and logistics cost per unit to derive unit cost and break-even quantity.",
+   "把材料费、加工费、良率、模具折旧和单件物流费算进去，算出一件成本和盈亏平衡数量。",
+   "材料費・加工費・歩留まり・金型償却と1個あたりの物流費を入れ、1個あたり原価と損益分岐数量を出します。"
+  ],
+  "제조·외주 원가": [
+   "Manufacturing and outsourcing cost",
+   "制造·外协成本",
+   "製造・外注コスト"
+  ],
+  "직접 꼼꼼히 살펴보고 고른 아이템만 모아둡니다.": [
+   "only items we have looked at closely and chosen ourselves.",
+   "只收集我们亲自仔细看过、挑选出来的商品。",
+   "じっくり見て選んだアイテムだけを集めています。"
+  ],
+  "직접생산 vs 외주": [
+   "in-house vs outsourced",
+   "自产 vs 外协",
+   "自社生産 vs 外注"
+  ],
+  "총물류비": [
+   "total logistics cost",
+   "总物流费",
+   "総物流費"
+  ],
+  "최신 싱글 「원곡자세요?」 · 34곡 디스코그래피 · 쇼츠 BGM · 기분별 추천곡 가사 카드 · 사연함 · 공식 SNS.": [
+   "Latest single “Are You the Original Singer?” · 34 songs · Shorts BGM · mood-pick lyric cards · story box · official channels.",
+   "最新单曲《你是原唱歌手吗？》·34首作品·Shorts BGM·心情推荐歌词卡·故事箱·官方SNS。",
+   "最新シングル「オリジナル歌手ですか？」・34曲ディスコグラフィー・Shorts BGM・気分別おすすめ歌詞カード・ストーリーボックス・公式SNS。"
+  ],
+  "최신 싱글 「원곡자세요?」 보기": [
+   "Watch the latest single “Are You the Original Singer?”",
+   "观看最新单曲《你是原唱歌手吗？》",
+   "最新シングル「オリジナル歌手ですか？」を見る"
+  ],
+  "최신곡부터. 커버를 누르면 곡별 페이지에서 스토리·가사·공식 영상을 함께 볼 수 있습니다.": [
+   "Newest first. Press a cover to see the story, lyrics and official video together on that song's page.",
+   "从最新曲开始。点击封面即可在歌曲页面一起查看故事、歌词和官方视频。",
+   "最新曲から。カバーを押すと、曲ごとのページでストーリー・歌詞・公式映像をまとめて見られます。"
+  ],
+  "크몽 심사 중 · 곧 오픈": [
+   "In review on Kmong · opening soon",
+   "Kmong审核中 · 即将开放",
+   "Kmong審査中 · まもなくオープン"
+  ],
+  "크몽 심사 중 · 승인되면 바로 연결됩니다 · 15,000원부터": [
+   "In review on Kmong · the link goes live once approved · from 15,000 won",
+   "Kmong审核中 · 通过后立即连接 · 15,000韩元起",
+   "Kmong審査中 · 承認され次第つながります · 15,000ウォンから"
+  ],
+  "테이프 한 면": [
+   "One Side of a Tape",
+   "磁带的一面",
+   "テープの片面"
+  ],
+  "테이프 한 면 뮤직비디오 커버": [
+   "One Side of a Tape music video cover",
+   "《磁带的一面》MV封面",
+   "「テープの片面」ミュージックビデオのカバー"
+  ],
+  "테이프 한 면 쇼츠": [
+   "One Side of a Tape Shorts",
+   "《磁带的一面》短视频",
+   "「テープの片面」Shorts"
+  ],
+  "품목과 조건만 넣으면 창고에 닿는 원가까지 계산합니다. 모두 무료이고, 입력한 값은 브라우저 밖으로 나가지 않습니다.": [
+   "Enter the item and the terms and we calculate the cost all the way to your warehouse. Every tool is free, and what you enter never leaves your browser.",
+   "只需填入品目和条件，就能算到货物进仓的成本。全部免费，输入值不会离开浏览器。",
+   "品目と条件を入れるだけで、倉庫に届くまでのコストを計算します。すべて無料で、入力した値はブラウザの外に出ません。"
+  ],
+  "한국어 · English · 日本語 · 中文": [
+   "Korean · English · 日本語 · 中文",
+   "韩语 · English · 日本語 · 中文",
+   "韓国語 · English · 日本語 · 中文"
+  ],
+  "환율만 넣으면 개당 원가와 마진이 계산되고, 같은 숫자로 Proforma Invoice, Commercial Invoice, Packing List 영문 서류 3종까지 만들어지는 9시트 통합 템플릿입니다. 이 페이지의 계산 방식에 품목 5줄, 인코텀즈 4조건, 컨테이너 3종 비교를 더했습니다.": [
+   "Enter the exchange rate and it works out unit cost and margin; from the same numbers it builds the three English documents — Proforma Invoice, Commercial Invoice and Packing List — in a 9-sheet template. On top of this page's method it adds five item lines, four Incoterms and a three-container comparison.",
+   "只要填入汇率，就能算出一件成本和利润，并用同一组数字生成 Proforma Invoice、Commercial Invoice、Packing List 三种英文单证——共9个工作表的综合模板。在本页算法之上，增加了5行品目、4种贸易术语和3种集装箱的比较。",
+   "為替レートを入れるだけで1個あたり原価とマージンが計算され、同じ数字からProforma Invoice・Commercial Invoice・Packing Listの英文書類3種まで作れる9シートの統合テンプレートです。このページの計算方式に、品目5行・インコタームズ4条件・コンテナ3種の比較を加えました。"
+  ],
+  "회차당 한 곡 — 공개곡 34곡 + 신곡 46곡": [
+   "One song per episode — 34 released plus 46 new",
+   "每集一首 — 公开曲34首 + 新曲46首",
+   "1話につき1曲 — 公開曲34曲 + 新曲46曲"
+  ],
+  "힙합 R&B": [
+   "Hip-hop R&B",
+   "嘻哈R&B",
+   "ヒップホップR&B"
+  ],
+  "인사 멈추기": [
+   "Stop the greeting",
+   "停止问候",
+   "挨拶を止める"
   ]
  }
 }

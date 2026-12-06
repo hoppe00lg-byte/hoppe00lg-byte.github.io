@@ -49,7 +49,9 @@ SWITCH_END = "<!-- /IB:I18N-SWITCH -->"
 
 TR_ATTRS = {"placeholder", "aria-label", "title", "alt", "content", "value", "data-empty", "data-ask", "data-buy", "data-mid", "data-wait", "data-th-badge", "data-label", "label",
             # 셀러 도구: 버튼이 채워 넣는 값(배지 문구·타깃 예시)도 언어판에서 번역합니다.
-            "data-badge", "data-fill"}
+            "data-badge", "data-fill",
+            # 세아 인사 영상: 재생/정지 버튼이 스크립트로 이 값을 글자에 넣습니다.
+            "data-label-play", "data-label-stop"}
 
 # 실시간 브리핑 채널 — app.js 를 쓰지 않는 페이지의 정적 푸터에 넣습니다.
 CH_MARK = "<!-- IB:CHANNELS -->"
@@ -140,6 +142,10 @@ class MarkupRewriter(HTMLParser):
         self.lang = lang
         self.out = []
         self.skip = 0
+        # &amp; 같은 엔티티는 별도 이벤트로 들어와 텍스트가 쪼개집니다.
+        # (예: '힙합 R&amp;B' → '힙합 R' + '&amp;' + 'B') 쪼개진 채로 사전을 찾으면
+        #  번역이 되지 않으므로, 태그를 만날 때까지 모아 두었다가 한 문장으로 바꿉니다.
+        self.pending = []
         self.pats = []
         for p in dic.get("patterns", []):
             try:
@@ -162,54 +168,78 @@ class MarkupRewriter(HTMLParser):
                 return out
         return None
 
-    def handle_data(self, data):
-        if self.skip or not HANGUL.search(data):
-            self.out.append(data)
+    def _flush_text(self):
+        """모아 둔 텍스트 조각(엔티티 포함)을 한 문장으로 번역해 내보냅니다."""
+        if not self.pending:
             return
-        lead = data[:len(data) - len(data.lstrip())]
-        tail = data[len(data.rstrip()):]
-        core = data.strip()
+        pieces = self.pending
+        self.pending = []
+        raw = "".join(p[1] for p in pieces)
+        if self.skip:
+            self.out.append(raw)
+            return
+        plain = "".join(htmlmod.unescape(p[1]) for p in pieces)
+        if not HANGUL.search(plain):
+            self.out.append(raw)
+            return
+        lead = plain[:len(plain) - len(plain.lstrip())]
+        tail = plain[len(plain.rstrip()):]
+        core = plain.strip()
         norm = re.sub(r"\s+", " ", core)
         v = self.tr(norm)
         if v is None and norm != core:
             v = self.tr(core)
         if v is None:
-            self.out.append(data)
+            self.out.append(raw)
         else:
-            self.out.append(lead + v + tail)
+            self.out.append(lead + v.replace("&", "&amp;") + tail)
+
+    def handle_data(self, data):
+        self.pending.append(("data", data))
 
     def handle_entityref(self, name):
-        self.out.append(f"&{name};")
+        self.pending.append(("entity", f"&{name};"))
 
     def handle_charref(self, name):
-        self.out.append(f"&#{name};")
+        self.pending.append(("entity", f"&#{name};"))
 
     def handle_comment(self, data):
+        self._flush_text()
         self.out.append(f"<!--{data}-->")
 
     def handle_decl(self, decl):
+        self._flush_text()
         self.out.append(f"<!{decl}>")
 
     def handle_pi(self, data):
+        self._flush_text()
         self.out.append(f"<?{data}>")
 
     def unknown_decl(self, data):
+        self._flush_text()
         self.out.append(f"<![{data}]>")
 
     def handle_starttag(self, tag, attrs):
+        self._flush_text()
         raw = self.get_starttag_text() or ""
         if tag in ("script", "style"):
             self.skip += 1
         self.out.append(self.rewrite_tag(raw, tag))
 
     def handle_startendtag(self, tag, attrs):
+        self._flush_text()
         raw = self.get_starttag_text() or ""
         self.out.append(self.rewrite_tag(raw, tag))
 
     def handle_endtag(self, tag):
+        self._flush_text()
         if tag in ("script", "style") and self.skip:
             self.skip -= 1
         self.out.append(f"</{tag}>")
+
+    def close(self):
+        self._flush_text()
+        super().close()
 
     def rewrite_tag(self, raw, tag):
         def repl(m):
@@ -1031,6 +1061,11 @@ def build_lang(lang, ko_site=None, ko_articles=None):
     os.makedirs(out_dir, exist_ok=True)
     n = 0
     for name in PAGE_FILES:
+        # en/links.html 은 한국어 원문 번역본이 아니라 영어 독자용으로 따로 만든
+        # 'Daily Smart Picks' 페이지입니다(tools/build.py 의 _restore_amz_picks 참고).
+        # 번역본으로 덮어쓰면 영어 전용 아마존 섹션이 사라지므로 건너뜁니다.
+        if lang == "en" and name == "links.html":
+            continue
         if not os.path.exists(os.path.join(ROOT, name)):
             continue
         url = f"{BASE_URL}/{lang}/" if name == "index.html" else f"{BASE_URL}/{lang}/{name}"
@@ -1041,6 +1076,48 @@ def build_lang(lang, ko_site=None, ko_articles=None):
     write_lang_feed(lang, site, articles)
     print(f"  {lang}/ : 페이지 {n}개 · 기사 {na}편 · 데이터 사본")
     return n + na
+
+
+class _HangulWalker(HTMLParser):
+    """언어 페이지에 화면으로 보이는 한국어가 남았는지 찾습니다(사후 검증)."""
+
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.skip = 0
+        self.found = []
+
+    def handle_starttag(self, tag, attrs):
+        if tag in ("script", "style", "noscript", "code", "textarea"):
+            self.skip += 1
+        for k, v in attrs:
+            if k in TR_ATTRS and v and HANGUL.search(v):
+                self.found.append(re.sub(r"\s+", " ", v).strip())
+
+    def handle_endtag(self, tag):
+        if tag in ("script", "style", "noscript", "code", "textarea") and self.skip:
+            self.skip -= 1
+
+    def handle_data(self, data):
+        if self.skip or not HANGUL.search(data):
+            return
+        t = re.sub(r"\s+", " ", data).strip()
+        if t:
+            self.found.append(t)
+
+
+def scan_leftover(lang):
+    """{페이지 파일: [남은 한국어 문장…]} — 비어 있으면 그 언어는 깨끗합니다."""
+    out = {}
+    for name in PAGE_FILES:
+        path = os.path.join(ROOT, lang, name)
+        if not os.path.exists(path):
+            continue
+        w = _HangulWalker()
+        w.feed(read(path))
+        w.close()
+        if w.found:
+            out[name] = w.found
+    return out
 
 
 def build(langs=None, korean=True):

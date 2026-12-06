@@ -23,7 +23,7 @@ def run(langs=None, no_mt=False, korean=True, quiet=False):
     if no_mt:
         os.environ["IB_MT"] = "off"
     langs = langs or list(C.LANGS)
-    report = {"dict": {}, "articles": {}, "pages": 0, "errors": []}
+    report = {"dict": {}, "articles": {}, "pages": 0, "errors": [], "leftover": {}}
     try:
         report["dict"] = i18n_dict.build(langs, no_mt=no_mt)
     except Exception as e:
@@ -42,9 +42,24 @@ def run(langs=None, no_mt=False, korean=True, quiet=False):
         report["errors"].append(f"다국어 페이지 생성 실패: {e}")
         if not quiet:
             traceback.print_exc()
+    # 만든 언어 페이지에 화면에 보이는 한국어가 남았는지 검사합니다.
+    # (사전에 없는 새 문구가 생기면 여기서 드러납니다. 빌드는 막지 않습니다.)
+    try:
+        import i18n_pages
+        for lang in langs:
+            left = i18n_pages.scan_leftover(lang)
+            if left:
+                report["leftover"][lang] = {k: v[:5] for k, v in left.items()}
+    except Exception as e:
+        report["errors"].append(f"한국어 잔존 검사 실패: {e}")
     if not quiet:
         for lang in langs:
             print(f"  {lang}: 사전 {report['dict'].get(lang, 0)}개 · 기사 {report['articles'].get(lang, 0)}편")
+        for lang, pages in report["leftover"].items():
+            total = sum(len(v) for v in pages.values())
+            print(f"  ! {lang}: 한국어가 남은 페이지 {len(pages)}곳 · 문장 {total}개")
+            for name, items in list(pages.items())[:5]:
+                print(f"      {lang}/{name}: {items[0][:60]}")
         for e in report["errors"]:
             print("  ! " + e)
     return report
