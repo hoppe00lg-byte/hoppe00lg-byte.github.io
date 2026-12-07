@@ -85,6 +85,10 @@ window.__SITE__ = {
  ],
  "ticker": [
   {
+   "text": "산업 데일리 12선 — 5,223 코스피와 20% 오른 D램, 12/10 FOMC",
+   "articleId": "industry-daily-12-20261208"
+  },
+  {
    "text": "주간 원자재 — PP 6.8% 상승은 감산·프로판값, 브렌트는 만기 롤오버로 +0.9%와 −4%",
    "articleId": "weekly-commodities-2026-12-07"
   },
@@ -95,10 +99,6 @@ window.__SITE__ = {
   {
    "text": "산업 데일리 12선 — 5,241로 닫힌 주간, 산업은행 해킹, 12/10 FOMC",
    "articleId": "industry-daily-12-20261206"
-  },
-  {
-   "text": "산업 데일리 12선 — 오픈AI 쇼크와 5,241 코스피, 1,216억 달러 수출",
-   "articleId": "industry-daily-12-20261205"
   }
  ],
  "editorNote": {
