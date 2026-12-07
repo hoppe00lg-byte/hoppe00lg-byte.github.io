@@ -49,6 +49,7 @@
      from the discography · mv: YouTube id · sh: Shorts id (if published)
      m: BGM moods · qm/qs/h: quiz tags and hook lyric (quiz songs only)  */
   var SONGS = [
+    { n: 37, ti: ['증거 부족', 'Insufficient Evidence', '証拠が足りない', '证据不足'], g: 'ballad', gk: '피아노 발라드', mv: 'QdRJ4X7GlY4', sh: 'f0bvRIecs18', m: ['commute', 'night', 'comfort'], qm: ['blank', 'comfort'], qs: ['night', 'commute'], h: ['제가 쓴 노래인데, 증거가 부족하대', 'I wrote the song, yet they said there was not enough evidence', '私が書いた歌なのに、証拠が足りないって', '是我写的歌，却说证据不足'] },
     { n: 36, ti: ['크리스마스에 혼자면', 'Alone on Christmas', 'クリスマスにひとりなら', '一个人的圣诞节'], g: 'citypop', gk: '1980s 시티팝', mv: 'v5fv97llVC4', sh: '3V7ncECGlo4', m: ['year', 'night', 'comfort'], qm: ['lonely', 'comfort', 'blank'], qs: ['year', 'night'], h: ['산타는 안 와도 괜찮아, 오늘은 내가 내 선물이야', 'It is okay that Santa never comes \u2014 tonight I am my own present', 'サンタが来なくても大丈夫、今夜は私が私へのプレゼント', '圣诞老人不来也没关系，今晚我就是自己的礼物'] },
     { n: 35, ti: ['가진 사람', 'People Who Own It', '持っている人', '持有歌曲的人'], g: 'rock', gk: '모던록', mv: '0XFFJx1CaFM', sh: 'nzs_xm76A0M', m: ['commute', 'night', 'comfort'], qm: ['lonely', 'tired', 'blank'], qs: ['commute', 'night'], h: ['노래를 가진 사람? 그건 그냥, 가진 사람이에요', 'People who own it? That is just, someone who owns it', '歌を持っている人？それはただ、持っている人です', '拥有歌曲的人？那只是，拥有的人而已'] },
     { n: 34, ti: ['원곡자세요?', 'Are You the Original Singer?', 'オリジナル歌手ですか？', '你是原唱歌手吗？'], g: 'rnb', gk: '레트로 R&B 발라드', mv: '_02DjDOgV60', sh: 'dVDRJm--nLo', m: ['night', 'commute', 'comfort'], qm: ['lonely', 'comfort', 'blank'], qs: ['night', 'commute'], h: ['마이크 앞에서, 처음으로 제 목소리가 제 것 같았어요', 'In front of the mic, my voice sounded like it was mine', 'マイクの前で、初めて私の声が私のもののようでした', '站在麦克风前，第一次觉得这声音是我自己的'] },
@@ -116,7 +117,7 @@
       bgmMv: 'MV', bgmShorts: '쇼츠', bgmCopy: '출처 복사', bgmCopied: '복사됨',
       bgmEmpty: '이 분위기의 곡을 준비 중입니다.',
       bgmNoteTitle: '쇼츠·릴스 배경음악으로 쓰기',
-      bgmNoteBody: '세아의 36곡은 유튜브에 공개된 그대로 쇼츠·릴스 배경음악으로 쓸 수 있습니다. 아래 조건만 지켜 주세요.',
+      bgmNoteBody: '세아의 37곡은 유튜브에 공개된 그대로 쇼츠·릴스 배경음악으로 쓸 수 있습니다. 아래 조건만 지켜 주세요.',
       bgmRules: [
         '<b>유튜브 쇼츠</b> — 각 곡의 쇼츠에서 ‘리믹스(동영상·오디오)’로 바로 붙여 쓸 수 있습니다. 리믹스 버튼이 보이지 않으면 사연함으로 알려 주세요. 열어 드립니다.',
         '<b>수익화 채널</b> — 광고가 붙는 채널에서도 사용할 수 있습니다.',
@@ -214,7 +215,7 @@
       bgmMv: 'MV', bgmShorts: 'Shorts', bgmCopy: 'クレジットをコピー', bgmCopied: 'コピーしました',
       bgmEmpty: 'この気分の曲は準備中です。',
       bgmNoteTitle: 'Shorts・リールのBGMとして',
-      bgmNoteBody: 'SEAの36曲は、YouTubeで公開されているそのままの形でShorts・リールのBGMに使えます。次の3点だけお願いします。',
+      bgmNoteBody: 'SEAの37曲は、YouTubeで公開されているそのままの形でShorts・リールのBGMに使えます。次の3点だけお願いします。',
       bgmRules: [
         '<b>YouTube Shorts</b> — 各曲のShortsからリミックス（動画・音声）でそのまま使えます。リミックスのボタンが見当たらないときはストーリーボックスでお知らせください。開放します。',
         '<b>収益化チャンネル</b> — 広告が付くチャンネルでも使えます。',
@@ -263,7 +264,7 @@
       bgmMv: 'MV', bgmShorts: 'Shorts', bgmCopy: '复制出处', bgmCopied: '已复制',
       bgmEmpty: '这个心情的曲子还在准备中。',
       bgmNoteTitle: '把SEA用作短视频BGM',
-      bgmNoteBody: 'SEA的36首作品都可以按YouTube上公开的样子，用作Shorts和Reels的背景音乐。只需遵守下面三点。',
+      bgmNoteBody: 'SEA的37首作品都可以按YouTube上公开的样子，用作Shorts和Reels的背景音乐。只需遵守下面三点。',
       bgmRules: [
         '<b>YouTube Shorts</b> — 在每首歌的Shorts中点“二创（视频·音频）”，即可直接使用。如果没有看到二创按钮，请通过故事箱告诉我们，我们会为你开启。',
         '<b>收益化频道</b> — 有广告的频道也可以使用。',
