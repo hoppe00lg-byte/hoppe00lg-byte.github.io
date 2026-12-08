@@ -35,9 +35,9 @@ NAMES = {
 T = {
  "ko": {
   "top_label": "실무 지표 바로가기",
-  "top": [("HS별 수출입 단가", "관세청 2026.10"), ("중국 EP 현물", "SunSirs 12.01"),
-          ("중국 8대 산업", "100ppi 12.01"),
-          ("매입·관망 시그널", "유가 시차 2~4주"), ("나프타·BDI", "11.30 / 12.01"),
+  "top": [("HS별 수출입 단가", "관세청 2026.10"), ("중국 EP 현물", "@SUN@"),
+          ("중국 8대 산업", "@PPI@"),
+          ("매입·관망 시그널", "유가 시차 2~4주"), ("나프타·BDI", "@FR@"),
           ("무료 시황 허브", "12곳 바로가기")],
   "back": "시황표로 ↑",
   "hs_kicker": "CUSTOMS UNIT PRICE",
@@ -103,9 +103,9 @@ T = {
  },
  "en": {
   "top_label": "Practical indicators",
-  "top": [("HS unit prices", "Customs, Oct 2026"), ("China EP spot", "SunSirs, Dec 1"),
-          ("China 8 sectors", "100ppi, Dec 1"),
-          ("Buy-or-wait signal", "2–4 week lag"), ("Naphtha & BDI", "Nov 30 / Dec 1"),
+  "top": [("HS unit prices", "Customs, Oct 2026"), ("China EP spot", "@SUN@"),
+          ("China 8 sectors", "@PPI@"),
+          ("Buy-or-wait signal", "2–4 week lag"), ("Naphtha & BDI", "@FR@"),
           ("Free market hub", "12 sites")],
   "back": "To the table ↑",
   "hs_kicker": "CUSTOMS UNIT PRICE",
@@ -171,9 +171,9 @@ T = {
  },
  "zh": {
   "top_label": "实务指标",
-  "top": [("HS 编码单价", "关税厅 2026.10"), ("中国工程塑料现货", "SunSirs 12.01"),
-          ("中国八大行业", "100ppi 12.01"),
-          ("采购/观望信号", "油价时差 2~4 周"), ("石脑油·BDI", "11.30 / 12.01"),
+  "top": [("HS 编码单价", "关税厅 2026.10"), ("中国工程塑料现货", "@SUN@"),
+          ("中国八大行业", "@PPI@"),
+          ("采购/观望信号", "油价时差 2~4 周"), ("石脑油·BDI", "@FR@"),
           ("免费行情入口", "12 个站点")],
   "back": "返回行情表 ↑",
   "hs_kicker": "CUSTOMS UNIT PRICE",
@@ -239,9 +239,9 @@ T = {
  },
  "ja": {
   "top_label": "実務指標",
-  "top": [("HS別 単価", "関税庁 2026.10"), ("中国EP現物", "SunSirs 12.01"),
-          ("中国8業種", "100ppi 12.01"),
-          ("仕入れ・様子見", "原油の遅れ2〜4週"), ("ナフサ・BDI", "11.30 / 12.01"),
+  "top": [("HS別 単価", "関税庁 2026.10"), ("中国EP現物", "@SUN@"),
+          ("中国8業種", "@PPI@"),
+          ("仕入れ・様子見", "原油の遅れ2〜4週"), ("ナフサ・BDI", "@FR@"),
           ("無料市況ハブ", "12サイト")],
   "back": "市況表へ ↑",
   "hs_kicker": "CUSTOMS UNIT PRICE",
@@ -537,9 +537,26 @@ def ind_name(zh, lang):
     return zh if lang == "zh" else row[{"ko": 0, "en": 1, "ja": 2}[lang]]
 
 
+def _md(iso):
+    """'2026-12-07' -> '12.07' (바로가기 칩의 기준일 표기)."""
+    try:
+        _, m, dd = str(iso).split("-")
+        return f"{int(m):02d}.{int(dd):02d}"
+    except Exception:
+        return str(iso)
+
+
 def build_top(t):
+    # 칩의 기준일은 data/market-practical.json 의 실제 기준일에서 만듭니다(손으로 고치지 않음).
+    nap_d = (DATA.get("freight", {}).get("naphtha") or {}).get("date")
+    bdi_d = (DATA.get("freight", {}).get("bdi") or {}).get("date")
+    subs = {
+        "@SUN@": _md(DATA.get("china", {}).get("asOf", "")),
+        "@PPI@": _md(DATA.get("chinaIndustry", {}).get("asOf", "")),
+        "@FR@": f'{_md(nap_d)} / {_md(bdi_d)}' if nap_d and bdi_d else "",
+    }
     chips = "".join(
-        f'<a href="#{anchor}"><b>{b}</b><span>{s}</span></a>'
+        f'<a href="#{anchor}"><b>{b}</b><span>{subs.get(s, s) if s in subs else s}</span></a>'
         for (b, s), anchor in zip(t["top"], ["practical-hs", "practical-sunsirs", "practical-industry", "practical-signal", "practical-freight", "market-sources"]))
     return ('<!-- PRACTICAL-TOP:START -->\n'
             f'<div class="container"><nav class="pr-top" id="practical-top" aria-label="{t["top_label"]}">'
