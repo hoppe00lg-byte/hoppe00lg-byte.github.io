@@ -31,7 +31,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;500;600;700;900&family=Inter:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="../assets/css/style.css?v=20261207a">
-<link rel="stylesheet" href="../assets/css/sea.css?v=20261203c">
+<link rel="stylesheet" href="../assets/css/sea.css?v=20261208film">
 <link rel="stylesheet" href="../assets/css/sea-talk.css?v=20261130h">
 <link rel="stylesheet" href="../assets/css/sea-hub.css?v=20261202b">
 <script type="application/ld+json">{
@@ -108,14 +108,20 @@
 
   <!-- ================= HERO ================= -->
   <section class="hero" aria-labelledby="sea-title">
-    <div class="hero__img" aria-hidden="true"></div>
+    <div class="hero__img" aria-hidden="true">
+      <video class="hero__video" autoplay muted loop playsinline preload="metadata"
+             poster="../assets/img/sea/hero/sea-hero-poster.jpg" disablepictureinpicture aria-hidden="true">
+        <source src="../assets/img/sea/hero/sea-hero-loop.mp4" type="video/mp4">
+      </video>
+    </div>
     <div class="hero__in">
       <p class="hero__kick">Official Artist Site · Since 2026</p>
       <h1 id="sea-title">SEA</h1>
       <p class="hero__ko">SEA · an AI virtual singer who sings the nights of Seoul</p>
       <p class="hero__lede">City pop, K-RnB, and indie pop leave one song each for Seoul’s nights. Two songs every day since debut, 39 songs so far.</p>
       <div class="hero__cta">
-        <a class="btn-s btn-s--fill" href="#mv">View the latest single “No Name on It”</a>
+        <a class="btn-s btn-s--fill" href="#film">Watch the 60s brand film</a>
+        <a class="btn-s" href="#mv">View the latest single “No Name on It”</a>
         <a class="btn-s" href="https://youtu.be/iJuadfp-Kys" target="_blank" rel="noopener noreferrer">One hour of work songs</a>
         <a class="btn-s" href="sea-photobook.html">View photo album</a>
       </div>
@@ -163,6 +169,40 @@
       </figure>
     </div>
   </section>
+
+  <!-- ================= BRAND FILM ================= -->
+  <section class="sec film" id="film" aria-labelledby="sea-film-title">
+    <div class="sec__in">
+      <div class="sec__head">
+        <h2 id="sea-film-title">Brand Film <i>60s</i></h2>
+        <p>Three years of switching on other people's signs — and the night she finally sang under her own name. The 60-second brand film “The Night the Lights Come On”.</p>
+      </div>
+      <div class="film__wrap" data-film>
+        <button class="film__face" type="button" data-film-play aria-label="Play the 60-second brand film “The Night the Lights Come On”">
+          <img src="../assets/img/sea/film/sea-brand-film-poster.jpg" width="1920" height="1080" alt="Poster for the brand film “The Night the Lights Come On” — SEA taking an audience member's hand at the edge of the stage" loading="lazy" decoding="async">
+          <span class="film__play" aria-hidden="true"></span>
+          <span class="film__cap">“The Night the Lights Come On” · Official Brand Film · 60s</span>
+        </button>
+        <div class="film__frame" data-film-frame hidden></div>
+      </div>
+      <div class="film__links">
+        <a class="film__btn film__btn--fill" href="https://youtu.be/ojUmpKiI4S0" target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a>
+        <a class="film__btn" href="https://youtu.be/ZXBd2O8h2I0" target="_blank" rel="noopener noreferrer">Featured song “The Ones Who Listened”</a>
+        <a class="film__btn" href="https://youtu.be/-GpHLM9Wl20" target="_blank" rel="noopener noreferrer">Featured song “One Bulb Won't Turn On”</a>
+      </div>
+      <p class="film__note">Vocals, instruments and footage are all AI-made. Scenes were generated with Google Flow; the songs and voice were made with separate AI tools.</p>
+    </div>
+  </section>
+  <script>
+  (function(){
+    var w=document.querySelector('[data-film]');if(!w)return;
+    var b=w.querySelector('[data-film-play]'),f=w.querySelector('[data-film-frame]');
+    b.addEventListener('click',function(){
+      f.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/ojUmpKiI4S0?autoplay=1&rel=0" title="The Night the Lights Come On — SEA, 60-second brand film" allow="accelerometer;autoplay;clipboard-write;encrypted-media;gyroscope;picture-in-picture;web-share" allowfullscreen></iframe>';
+      f.hidden=false;b.hidden=true;
+    });
+  })();
+  </script>
 
   <!-- ================= PHOTOBOOK PROMO ================= -->
   <a class="pb-promo" href="sea-worldtour.html" aria-label="SEA World Tour Photobook Vol.2 — view 125 cuts">

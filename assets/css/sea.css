@@ -708,3 +708,58 @@
   .greet__media{border-radius:12px}
   .greet__quote{font-size:15px;line-height:1.7}
 }
+
+/* ---------------- HERO LOOP VIDEO + BRAND FILM (2026-12-08) ---------------- */
+.hero__video{
+  position:absolute;inset:0;width:100%;height:100%;
+  object-fit:cover;object-position:64% 32%;
+}
+@media (prefers-reduced-motion:reduce){.hero__video{display:none}}
+
+.film__wrap{
+  position:relative;margin-top:10px;overflow:hidden;
+  background:#05070b;aspect-ratio:16/9;
+}
+.film__face{
+  display:block;position:relative;width:100%;height:100%;padding:0;border:0;
+  background:none;cursor:pointer;
+}
+.film__face img{display:block;width:100%;height:100%;object-fit:cover}
+.film__play{
+  position:absolute;left:50%;top:50%;width:74px;height:74px;margin:-37px 0 0 -37px;
+  border-radius:50%;background:rgba(255,255,255,.92);
+  box-shadow:0 12px 34px rgba(0,0,0,.5);transition:transform .2s ease;
+}
+.film__play::after{
+  content:"";position:absolute;left:29px;top:23px;
+  border-style:solid;border-width:14px 0 14px 22px;
+  border-color:transparent transparent transparent #0a0c10;
+}
+.film__face:hover .film__play{transform:scale(1.06)}
+.film__cap{
+  position:absolute;left:0;right:0;bottom:0;
+  padding:26px 20px 14px;text-align:left;color:#fff;
+  font-size:12.5px;letter-spacing:.045em;text-transform:uppercase;
+  font-family:var(--display);
+  background:linear-gradient(0deg,rgba(5,7,11,.88),rgba(5,7,11,0));
+}
+.film__frame{position:absolute;inset:0}
+.film__frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.film__links{display:flex;flex-wrap:wrap;gap:9px;margin-top:16px}
+.film__btn{
+  display:inline-flex;align-items:center;
+  font-family:var(--display);font-size:12px;font-weight:500;
+  letter-spacing:.04em;text-transform:uppercase;
+  padding:12px 18px;border:1px solid var(--ink);
+  color:var(--ink);text-decoration:none;
+  transition:background .2s ease,color .2s ease;
+}
+.film__btn:hover{background:var(--ink);color:#fff}
+.film__btn--fill{background:var(--ink);color:#fff}
+.film__btn--fill:hover{background:var(--teal);border-color:var(--teal);color:#fff}
+.film__note{margin:13px 0 0;font-size:12.5px;line-height:1.7;color:var(--muted)}
+@media (max-width:640px){
+  .film__play{width:58px;height:58px;margin:-29px 0 0 -29px}
+  .film__play::after{left:23px;top:18px;border-width:11px 0 11px 17px}
+  .film__cap{font-size:11px;padding:20px 14px 11px}
+}

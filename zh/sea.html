@@ -31,7 +31,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700;900&family=Noto+Sans+SC:wght@400;500;700&display=swap">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="../assets/css/style.css?v=20261207a">
-<link rel="stylesheet" href="../assets/css/sea.css?v=20261203c">
+<link rel="stylesheet" href="../assets/css/sea.css?v=20261208film">
 <link rel="stylesheet" href="../assets/css/sea-talk.css?v=20261130h">
 <link rel="stylesheet" href="../assets/css/sea-hub.css?v=20261202b">
 <script type="application/ld+json">{
@@ -108,14 +108,20 @@
 
   <!-- ================= HERO ================= -->
   <section class="hero" aria-labelledby="sea-title">
-    <div class="hero__img" aria-hidden="true"></div>
+    <div class="hero__img" aria-hidden="true">
+      <video class="hero__video" autoplay muted loop playsinline preload="metadata"
+             poster="../assets/img/sea/hero/sea-hero-poster.jpg" disablepictureinpicture aria-hidden="true">
+        <source src="../assets/img/sea/hero/sea-hero-loop.mp4" type="video/mp4">
+      </video>
+    </div>
     <div class="hero__in">
       <p class="hero__kick">Official Artist Site · Since 2026</p>
       <h1 id="sea-title">SEA</h1>
       <p class="hero__ko">SEA · 歌唱首尔之夜的AI虚拟歌手</p>
       <p class="hero__lede">城市流行音乐、K-RnB 和独立流行音乐为首尔之夜各留下一首歌曲。出道以来每天都会唱两首歌，目前已经有39首歌了。</p>
       <div class="hero__cta">
-        <a class="btn-s btn-s--fill" href="#mv">查看最新单曲《上面没有我的名字》</a>
+        <a class="btn-s btn-s--fill" href="#film">观看60秒品牌短片</a>
+        <a class="btn-s" href="#mv">查看最新单曲《上面没有我的名字》</a>
         <a class="btn-s" href="https://youtu.be/iJuadfp-Kys" target="_blank" rel="noopener noreferrer">收听一小时工作歌单</a>
         <a class="btn-s" href="sea-photobook.html">查看相册</a>
       </div>
@@ -163,6 +169,40 @@
       </figure>
     </div>
   </section>
+
+  <!-- ================= BRAND FILM ================= -->
+  <section class="sec film" id="film" aria-labelledby="sea-film-title">
+    <div class="sec__in">
+      <div class="sec__head">
+        <h2 id="sea-film-title">Brand Film <i>60s</i></h2>
+        <p>三年来替别人点亮招牌的灯，如今第一次以自己的名字歌唱。60秒品牌短片《点灯的夜》。</p>
+      </div>
+      <div class="film__wrap" data-film>
+        <button class="film__face" type="button" data-film-play aria-label="播放60秒品牌短片《点灯的夜》">
+          <img src="../assets/img/sea/film/sea-brand-film-poster.jpg" width="1920" height="1080" alt="品牌短片《点灯的夜》海报 — 在舞台边缘握住观众手的SEA" loading="lazy" decoding="async">
+          <span class="film__play" aria-hidden="true"></span>
+          <span class="film__cap">《点灯的夜》 · Official Brand Film · 60秒</span>
+        </button>
+        <div class="film__frame" data-film-frame hidden></div>
+      </div>
+      <div class="film__links">
+        <a class="film__btn film__btn--fill" href="https://youtu.be/ojUmpKiI4S0" target="_blank" rel="noopener noreferrer">在YouTube观看 ↗</a>
+        <a class="film__btn" href="https://youtu.be/ZXBd2O8h2I0" target="_blank" rel="noopener noreferrer">收录曲《听见的人》</a>
+        <a class="film__btn" href="https://youtu.be/-GpHLM9Wl20" target="_blank" rel="noopener noreferrer">收录曲《有一盏灯不亮》</a>
+      </div>
+      <p class="film__note">人声、演奏与影像全部由AI制作。画面由Google Flow生成，歌曲与声音由另外的AI工具制作。</p>
+    </div>
+  </section>
+  <script>
+  (function(){
+    var w=document.querySelector('[data-film]');if(!w)return;
+    var b=w.querySelector('[data-film-play]'),f=w.querySelector('[data-film-frame]');
+    b.addEventListener('click',function(){
+      f.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/ojUmpKiI4S0?autoplay=1&rel=0" title="点灯的夜 — SEA 60秒品牌短片" allow="accelerometer;autoplay;clipboard-write;encrypted-media;gyroscope;picture-in-picture;web-share" allowfullscreen></iframe>';
+      f.hidden=false;b.hidden=true;
+    });
+  })();
+  </script>
 
   <!-- ================= PHOTOBOOK PROMO ================= -->
   <a class="pb-promo" href="sea-worldtour.html" aria-label="SEA世界巡演写真集 Vol.2 — 查看125张">

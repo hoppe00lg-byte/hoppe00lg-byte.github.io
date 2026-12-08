@@ -31,7 +31,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500;600;700;900&display=swap">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="assets/css/style.css?v=20261207a">
-<link rel="stylesheet" href="assets/css/sea.css?v=20261203c">
+<link rel="stylesheet" href="assets/css/sea.css?v=20261208film">
 <link rel="stylesheet" href="assets/css/sea-talk.css?v=20261130h">
 <link rel="stylesheet" href="assets/css/sea-hub.css?v=20261202b">
 <script type="application/ld+json">
@@ -106,14 +106,20 @@
 
   <!-- ================= HERO ================= -->
   <section class="hero" aria-labelledby="sea-title">
-    <div class="hero__img" aria-hidden="true"></div>
+    <div class="hero__img" aria-hidden="true">
+      <video class="hero__video" autoplay muted loop playsinline preload="metadata"
+             poster="assets/img/sea/hero/sea-hero-poster.jpg" disablepictureinpicture aria-hidden="true">
+        <source src="assets/img/sea/hero/sea-hero-loop.mp4" type="video/mp4">
+      </video>
+    </div>
     <div class="hero__in">
       <p class="hero__kick">Official Artist Site · Since 2026</p>
       <h1 id="sea-title">SEA</h1>
       <p class="hero__ko">세아 · 서울의 밤을 노래하는 AI 버추얼 싱어</p>
       <p class="hero__lede">시티팝과 K-RnB, 인디팝으로 서울의 밤을 한 곡씩 남깁니다. 데뷔 이후 매일 두 곡, 지금까지 서른아홉 곡.</p>
       <div class="hero__cta">
-        <a class="btn-s btn-s--fill" href="#mv">최신 싱글 「이름이 없네」 보기</a>
+        <a class="btn-s btn-s--fill" href="#film">브랜드 필름 60초 보기</a>
+        <a class="btn-s" href="#mv">최신 싱글 「이름이 없네」 보기</a>
         <a class="btn-s" href="https://youtu.be/iJuadfp-Kys" target="_blank" rel="noopener noreferrer">1시간 노동요 듣기</a>
         <a class="btn-s" href="sea-photobook.html">화보집 보기</a>
       </div>
@@ -161,6 +167,40 @@
       </figure>
     </div>
   </section>
+
+  <!-- ================= BRAND FILM ================= -->
+  <section class="sec film" id="film" aria-labelledby="sea-film-title">
+    <div class="sec__in">
+      <div class="sec__head">
+        <h2 id="sea-film-title">Brand Film <i>60s</i></h2>
+        <p>3년 동안 남의 간판 불을 켜다, 처음으로 자기 이름으로 노래한 밤. 60초 브랜드 필름 「불 켜는 밤」.</p>
+      </div>
+      <div class="film__wrap" data-film>
+        <button class="film__face" type="button" data-film-play aria-label="「불 켜는 밤」 60초 브랜드 필름 재생">
+          <img src="assets/img/sea/film/sea-brand-film-poster.jpg" width="1920" height="1080" alt="브랜드 필름 「불 켜는 밤」 포스터 — 무대 아래에서 관객의 손을 잡는 세아" loading="lazy" decoding="async">
+          <span class="film__play" aria-hidden="true"></span>
+          <span class="film__cap">「불 켜는 밤」 · Official Brand Film · 60초</span>
+        </button>
+        <div class="film__frame" data-film-frame hidden></div>
+      </div>
+      <div class="film__links">
+        <a class="film__btn film__btn--fill" href="https://youtu.be/ojUmpKiI4S0" target="_blank" rel="noopener noreferrer">유튜브에서 보기 ↗</a>
+        <a class="film__btn" href="https://youtu.be/ZXBd2O8h2I0" target="_blank" rel="noopener noreferrer">수록곡 「들은 사람」</a>
+        <a class="film__btn" href="https://youtu.be/-GpHLM9Wl20" target="_blank" rel="noopener noreferrer">수록곡 「전구 하나가 안 들어와」</a>
+      </div>
+      <p class="film__note">보컬·연주·영상 모두 AI로 제작했습니다. 장면은 Google Flow로 생성했고, 노래와 목소리는 별도 AI 도구로 만들었습니다.</p>
+    </div>
+  </section>
+  <script>
+  (function(){
+    var w=document.querySelector('[data-film]');if(!w)return;
+    var b=w.querySelector('[data-film-play]'),f=w.querySelector('[data-film-frame]');
+    b.addEventListener('click',function(){
+      f.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/ojUmpKiI4S0?autoplay=1&rel=0" title="불 켜는 밤 — SEA (세아) 60초 브랜드 필름" allow="accelerometer;autoplay;clipboard-write;encrypted-media;gyroscope;picture-in-picture;web-share" allowfullscreen></iframe>';
+      f.hidden=false;b.hidden=true;
+    });
+  })();
+  </script>
 
   <!-- ================= PHOTOBOOK PROMO ================= -->
   <a class="pb-promo" href="sea-worldtour.html" aria-label="세아 월드투어 화보 Vol.2 — 125컷 보기">

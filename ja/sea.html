@@ -31,7 +31,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;500;600;700;900&family=Noto+Sans+JP:wght@400;500;700&display=swap">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="../assets/css/style.css?v=20261207a">
-<link rel="stylesheet" href="../assets/css/sea.css?v=20261203c">
+<link rel="stylesheet" href="../assets/css/sea.css?v=20261208film">
 <link rel="stylesheet" href="../assets/css/sea-talk.css?v=20261130h">
 <link rel="stylesheet" href="../assets/css/sea-hub.css?v=20261202b">
 <script type="application/ld+json">{
@@ -108,14 +108,20 @@
 
   <!-- ================= HERO ================= -->
   <section class="hero" aria-labelledby="sea-title">
-    <div class="hero__img" aria-hidden="true"></div>
+    <div class="hero__img" aria-hidden="true">
+      <video class="hero__video" autoplay muted loop playsinline preload="metadata"
+             poster="../assets/img/sea/hero/sea-hero-poster.jpg" disablepictureinpicture aria-hidden="true">
+        <source src="../assets/img/sea/hero/sea-hero-loop.mp4" type="video/mp4">
+      </video>
+    </div>
     <div class="hero__in">
       <p class="hero__kick">Official Artist Site · Since 2026</p>
       <h1 id="sea-title">SEA</h1>
       <p class="hero__ko">セア · ソウルの夜を歌うAIバーチャルシンガー</p>
       <p class="hero__lede">シティポップとK-RnB、インディポップでソウルの夜を一曲ずつ残します。デビュー以来毎日二曲、これまで三十八曲。</p>
       <div class="hero__cta">
-        <a class="btn-s btn-s--fill" href="#mv">最新シングル「名前がないね」</a>
+        <a class="btn-s btn-s--fill" href="#film">60秒ブランドフィルムを見る</a>
+        <a class="btn-s" href="#mv">最新シングル「名前がないね」</a>
         <a class="btn-s" href="https://youtu.be/iJuadfp-Kys" target="_blank" rel="noopener noreferrer">1時間の作業用ソングを聴く</a>
         <a class="btn-s" href="sea-photobook.html">写真集を見る</a>
       </div>
@@ -163,6 +169,40 @@
       </figure>
     </div>
   </section>
+
+  <!-- ================= BRAND FILM ================= -->
+  <section class="sec film" id="film" aria-labelledby="sea-film-title">
+    <div class="sec__in">
+      <div class="sec__head">
+        <h2 id="sea-film-title">Brand Film <i>60s</i></h2>
+        <p>3年間、他人の看板の灯りをつけてきたセアが、初めて自分の名前で歌う夜。60秒のブランドフィルム「灯りをつける夜」。</p>
+      </div>
+      <div class="film__wrap" data-film>
+        <button class="film__face" type="button" data-film-play aria-label="「灯りをつける夜」60秒ブランドフィルムを再生">
+          <img src="../assets/img/sea/film/sea-brand-film-poster.jpg" width="1920" height="1080" alt="ブランドフィルム「灯りをつける夜」ポスター — ステージの端で観客の手を握るセア" loading="lazy" decoding="async">
+          <span class="film__play" aria-hidden="true"></span>
+          <span class="film__cap">「灯りをつける夜」 · Official Brand Film · 60秒</span>
+        </button>
+        <div class="film__frame" data-film-frame hidden></div>
+      </div>
+      <div class="film__links">
+        <a class="film__btn film__btn--fill" href="https://youtu.be/ojUmpKiI4S0" target="_blank" rel="noopener noreferrer">YouTubeで見る ↗</a>
+        <a class="film__btn" href="https://youtu.be/ZXBd2O8h2I0" target="_blank" rel="noopener noreferrer">収録曲「聞いていた人」</a>
+        <a class="film__btn" href="https://youtu.be/-GpHLM9Wl20" target="_blank" rel="noopener noreferrer">収録曲「電球がひとつ点かない」</a>
+      </div>
+      <p class="film__note">ボーカル・演奏・映像はすべてAIで制作しました。映像はGoogle Flow、楽曲と声は別のAIツールで作りました。</p>
+    </div>
+  </section>
+  <script>
+  (function(){
+    var w=document.querySelector('[data-film]');if(!w)return;
+    var b=w.querySelector('[data-film-play]'),f=w.querySelector('[data-film-frame]');
+    b.addEventListener('click',function(){
+      f.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/ojUmpKiI4S0?autoplay=1&rel=0" title="灯りをつける夜 — SEA 60秒ブランドフィルム" allow="accelerometer;autoplay;clipboard-write;encrypted-media;gyroscope;picture-in-picture;web-share" allowfullscreen></iframe>';
+      f.hidden=false;b.hidden=true;
+    });
+  })();
+  </script>
 
   <!-- ================= PHOTOBOOK PROMO ================= -->
   <a class="pb-promo" href="sea-worldtour.html" aria-label="セア ワールドツアー写真集 Vol.2 — 125カットを見る">
