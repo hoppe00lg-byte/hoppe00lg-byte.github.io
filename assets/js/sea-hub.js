@@ -49,6 +49,7 @@
      from the discography · mv: YouTube id · sh: Shorts id (if published)
      m: BGM moods · qm/qs/h: quiz tags and hook lyric (quiz songs only)  */
   var SONGS = [
+    { n: 39, ti: ['이름이 없네', 'No Name on It', '名前がないね', '上面没有我的名字'], g: 'rockballad', gk: '록발라드', mv: '9yW8hWANdFw', sh: 'f1T1b-r7hMk', m: ['comfort', 'night', 'commute'], qm: ['comfort', 'lonely', 'blank'], qs: ['night', 'comfort'], h: ['이거, 네 이름이 없네', "Look here, your name isn't in it", 'ほら、あなたの名前がないね', '看，这上面没有你的名字'] },
     { n: 38, ti: ['칼퇴했는데 왜 집에 가기 싫지', "Why Don't I Wanna Go Home After Work?", '定時で帰ったのに、なぜ家に帰りたくないんだろう', '准点下班了 为什么不想回家'], g: 'citypop', gk: '1980s 부기 시티팝', mv: 'tqrpg0E2eV8', sh: 'aVAmlKhvaWo', m: ['commute', 'night', 'comfort'], qm: ['tired', 'lonely', 'blank'], qs: ['commute', 'night'], h: ['칼퇴했는데 왜 집에 가기 싫지', "I left work on time, so why don't I want to go home", '定時で帰ったのに、なぜ家に帰りたくないんだろう', '准点下班了 为什么不想回家'] },
     { n: 37, ti: ['증거 부족', 'Insufficient Evidence', '証拠が足りない', '证据不足'], g: 'ballad', gk: '피아노 발라드', mv: 'QdRJ4X7GlY4', sh: 'f0bvRIecs18', m: ['commute', 'night', 'comfort'], qm: ['blank', 'comfort'], qs: ['night', 'commute'], h: ['제가 쓴 노래인데, 증거가 부족하대', 'I wrote the song, yet they said there was not enough evidence', '私が書いた歌なのに、証拠が足りないって', '是我写的歌，却说证据不足'] },
     { n: 36, ti: ['크리스마스에 혼자면', 'Alone on Christmas', 'クリスマスにひとりなら', '一个人的圣诞节'], g: 'citypop', gk: '1980s 시티팝', mv: 'v5fv97llVC4', sh: '3V7ncECGlo4', m: ['year', 'night', 'comfort'], qm: ['lonely', 'comfort', 'blank'], qs: ['year', 'night'], h: ['산타는 안 와도 괜찮아, 오늘은 내가 내 선물이야', 'It is okay that Santa never comes \u2014 tonight I am my own present', 'サンタが来なくても大丈夫、今夜は私が私へのプレゼント', '圣诞老人不来也没关系，今晚我就是自己的礼物'] },
@@ -118,7 +119,7 @@
       bgmMv: 'MV', bgmShorts: '쇼츠', bgmCopy: '출처 복사', bgmCopied: '복사됨',
       bgmEmpty: '이 분위기의 곡을 준비 중입니다.',
       bgmNoteTitle: '쇼츠·릴스 배경음악으로 쓰기',
-      bgmNoteBody: '세아의 38곡은 유튜브에 공개된 그대로 쇼츠·릴스 배경음악으로 쓸 수 있습니다. 아래 조건만 지켜 주세요.',
+      bgmNoteBody: '세아의 39곡은 유튜브에 공개된 그대로 쇼츠·릴스 배경음악으로 쓸 수 있습니다. 아래 조건만 지켜 주세요.',
       bgmRules: [
         '<b>유튜브 쇼츠</b> — 각 곡의 쇼츠에서 ‘리믹스(동영상·오디오)’로 바로 붙여 쓸 수 있습니다. 리믹스 버튼이 보이지 않으면 사연함으로 알려 주세요. 열어 드립니다.',
         '<b>수익화 채널</b> — 광고가 붙는 채널에서도 사용할 수 있습니다.',
@@ -216,7 +217,7 @@
       bgmMv: 'MV', bgmShorts: 'Shorts', bgmCopy: 'クレジットをコピー', bgmCopied: 'コピーしました',
       bgmEmpty: 'この気分の曲は準備中です。',
       bgmNoteTitle: 'Shorts・リールのBGMとして',
-      bgmNoteBody: 'SEAの38曲は、YouTubeで公開されているそのままの形でShorts・リールのBGMに使えます。次の3点だけお願いします。',
+      bgmNoteBody: 'SEAの39曲は、YouTubeで公開されているそのままの形でShorts・リールのBGMに使えます。次の3点だけお願いします。',
       bgmRules: [
         '<b>YouTube Shorts</b> — 各曲のShortsからリミックス（動画・音声）でそのまま使えます。リミックスのボタンが見当たらないときはストーリーボックスでお知らせください。開放します。',
         '<b>収益化チャンネル</b> — 広告が付くチャンネルでも使えます。',
