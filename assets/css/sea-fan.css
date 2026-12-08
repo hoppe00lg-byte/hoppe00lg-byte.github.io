@@ -21,6 +21,8 @@
   background-size:100% 46px;
 }
 .sea .sec--fan .sec__in{position:relative;z-index:1}
+/* the hidden attribute must win over the flex rules below */
+.sea .sec--fan [hidden]{display:none!important}
 .sea .sec--fan .sec__head{border-bottom-color:rgba(255,255,255,.15)}
 .sea .sec--fan .sec__head h2{color:#fff}
 .sea .sec--fan .sec__head h2 i{color:var(--teal-soft)}

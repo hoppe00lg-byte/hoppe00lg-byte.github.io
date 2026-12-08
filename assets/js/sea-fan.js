@@ -82,6 +82,7 @@
       rxCaution: '주의 — 눈물이 날 수 있습니다. 괜찮습니다.',
       rxStore: '보관 — 내일 아침까지 지우지 말 것.',
       rxTime: '처방 시각',
+      rxRowMood: '기분', rxRowTime: '시간대', rxRowScene: '장면',
       rxLines: {
         tired: '오늘은 아무것도 증명하지 않아도 되는 밤이에요.',
         lonely: '혼자인 게 이상한 게 아니라, 이 밤이 길 뿐이에요.',
@@ -155,6 +156,7 @@
       rxCaution: 'Caution — may cause tears. That is fine.',
       rxStore: 'Storage — do not delete before tomorrow morning.',
       rxTime: 'Issued at',
+      rxRowMood: 'Mood', rxRowTime: 'Hour', rxRowScene: 'Scene',
       rxLines: {
         tired: 'Tonight you do not have to prove anything.',
         lonely: 'Being alone is not strange; the night is just long.',
@@ -228,6 +230,7 @@
       rxCaution: '注意 — 涙が出ることがあります。大丈夫です。',
       rxStore: '保管 — 明日の朝までは消さないこと。',
       rxTime: '処方時刻',
+      rxRowMood: '気分', rxRowTime: '時間帯', rxRowScene: '場面',
       rxLines: {
         tired: '今夜は何も証明しなくていい夜です。',
         lonely: 'ひとりでいるのは変じゃない、夜が長いだけ。',
@@ -301,6 +304,7 @@
       rxCaution: '注意 — 可能会流泪。没关系。',
       rxStore: '保存 — 明早之前不要删掉。',
       rxTime: '开方时间',
+      rxRowMood: '心情', rxRowTime: '时间', rxRowScene: '场景',
       rxLines: {
         tired: '今晚不必向谁证明什么。',
         lonely: '一个人并不奇怪，只是夜有点长。',
@@ -788,7 +792,7 @@
       var sq2 = (s.m || []).indexOf(scene) >= 0;
       if (mq) sc += 4;
       if (mq2) sc += 1;
-      if (sq) sc += 4;
+      if (sq) sc += 5;
       if (sq2) sc += 2;
       if ((s.m || []).indexOf(tag) >= 0) sc += 2;
       if (mq && sq) sc += 3;
@@ -923,9 +927,9 @@
 
       // three answers
       var rows = [
-        [t.testQ1, labelOf(t.moods, picked.mood)],
-        [t.testQ2, labelOf(t.times, picked.time)],
-        [t.testQ3, labelOf(t.scenes, picked.scene)]
+        [t.rxRowMood, labelOf(t.moods, picked.mood)],
+        [t.rxRowTime, labelOf(t.times, picked.time)],
+        [t.rxRowScene, labelOf(t.scenes, picked.scene)]
       ];
       var ry = pad + 236;
       rows.forEach(function (r) {
@@ -965,6 +969,7 @@
 
       // hook lyric
       var hook = (song.h && (song.h[LI] || song.h[0])) || '';
+      if (hook && hook.replace(/[\s「」『』“”"']/g, '') === songTitle(song).replace(/[\s「」『』“”"']/g, '')) hook = '';
       if (hook) {
         ctx.fillStyle = 'rgba(255,255,255,.82)';
         ctx.font = 'italic 400 30px ' + SERIF;
@@ -1014,11 +1019,6 @@
       ctx.textAlign = 'left';
       ctx.fillText(PAGE, pad, H - pad + 2);
 
-      ctx.fillStyle = 'rgba(255,255,255,.4)';
-      ctx.font = '400 17px ' + SANS;
-      ctx.textAlign = 'right';
-      ctx.fillText('SEA · ' + t.rxKicker, W - pad, H - pad + 2);
-      ctx.textAlign = 'left';
 
       return c;
     }
@@ -1176,15 +1176,6 @@
       ctx.font = '600 17px ' + SANS;
       ctx.textAlign = 'left';
       ctx.fillText(PAGE, pad + 18, H - pad - 22);
-
-      // vertical club wordmark
-      ctx.save();
-      ctx.translate(W - pad - 24, H - pad - 120);
-      ctx.rotate(Math.PI / 2);
-      ctx.fillStyle = 'rgba(77,227,201,.5)';
-      ctx.font = '500 11px ' + DISP;
-      ctx.fillText('NIGHTERS · SEA', 0, 0);
-      ctx.restore();
 
       return c;
     }
