@@ -3039,6 +3039,8 @@
     }
 
     var c = catOf(a.category);
+    /* 본문을 다시 그리기 전에 정적 블록을 떼어 둡니다(아래에서 발자취 뒤로 옮겨 넣음). */
+    var staticNext = root.querySelector('.ib-next');
     var related = state.articles.filter(function (x) { return x.id !== a.id && x.category === a.category; });
     if (related.length < 3) {
       state.articles.forEach(function (x) {
@@ -3103,6 +3105,14 @@
         '<div class="grid grid-3">' + related.map(cardHTML).join('') + '</div>' +
         toolsBlockHTML(a.category) +
       '</section>';
+
+    /* 정적 빌드(tools/next_path.py)가 기사 본문에 넣어 둔 '이 기사 다음에 쓸 것'
+       (무료 도구 2개 + 스토어 1개) 블록을 본문 발자취 뒤로 옮겨 씁니다.
+       문안·연결은 파이썬 한 곳에서 4개국어로 만들어지므로 여기서는 옮기기만 합니다. */
+    if (staticNext) {
+      var footEl = root.querySelector('.article-foot');
+      if (footEl && footEl.parentNode) footEl.parentNode.insertBefore(staticNext, footEl.nextSibling);
+    }
 
     document.title = a.title + ' — ' + state.site.brand.name;
     setMeta('description', a.deck);

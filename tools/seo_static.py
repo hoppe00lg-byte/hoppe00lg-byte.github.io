@@ -340,6 +340,19 @@ def cover_html(site, a, lang="ko"):
             '<span class="cv-num">01</span></div>')
 
 
+def next_path_block(article, lang="ko"):
+    """기사 하단 '이 기사 다음에 쓸 것' — 카테고리에 맞는 무료 도구 2개 + 스토어 1개.
+
+    문안·연결은 tools/next_path.py 한 곳에서 4개국어로 만듭니다.
+    JS 가 켜지면 assets/js/app.js 가 이 블록을 기사 발자취(article-foot) 뒤로 옮겨 씁니다.
+    """
+    try:
+        import next_path
+        return next_path.block(lang, str(article.get("category") or ""), "../")
+    except Exception:
+        return ""
+
+
 def article_html(site, a, lang="ko"):
     """#article-root 안에 미리 그려 둘 기사 본문(JS 없이도 읽히는 정적 HTML)."""
     base = _base(site)
@@ -386,7 +399,8 @@ def article_html(site, a, lang="ko"):
         f'<p>{esc(a.get("disclaimer") or "")}</p></div></div>'
         f'<div class="tip-box"><p><b>{esc(t["investigate"])}</b> {esc(t["tip"])}</p>'
         f'<a class="btn btn-sm btn-ghost" href="../contact.html#tip">{esc(t["tip_cta"])}</a></div></div>'
-        "</div>"
+        + next_path_block(a, lang)
+        + "</div>"
         '<aside class="article-side"><nav class="toc" id="toc" aria-label="기사 목차"></nav></aside>'
         "</div>")
 
