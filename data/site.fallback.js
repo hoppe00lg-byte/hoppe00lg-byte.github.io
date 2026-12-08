@@ -85,6 +85,10 @@ window.__SITE__ = {
  ],
  "ticker": [
   {
+   "text": "산업 데일리 12선 — 9,142억 자사주가 만든 2%, 사흘 뒤 FOMC",
+   "articleId": "industry-daily-12-20261209"
+  },
+  {
    "text": "산업 데일리 12선 — 5,223 코스피와 20% 오른 D램, 12/10 FOMC",
    "articleId": "industry-daily-12-20261208"
   },
@@ -95,10 +99,6 @@ window.__SITE__ = {
   {
    "text": "산업 데일리 12선 — 5,241에서 시작하는 월, 96.6%의 인상과 12/10 FOMC",
    "articleId": "industry-daily-12-20261207"
-  },
-  {
-   "text": "산업 데일리 12선 — 5,241로 닫힌 주간, 산업은행 해킹, 12/10 FOMC",
-   "articleId": "industry-daily-12-20261206"
   }
  ],
  "editorNote": {
