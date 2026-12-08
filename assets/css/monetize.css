@@ -133,5 +133,7 @@ a.mo-card:hover{border-color:var(--rule-2);transform:translateY(-1px);box-shadow
 @media (max-width:700px){
   .ib-next-grid{grid-template-columns:1fr}
   .ib-next-card--store{flex-direction:column;align-items:flex-start;gap:12px}
-  .ib-next-card--store .ib-next-go{padding:10px 14px;width:100%;text-align:center}
+  .ib-next-card--store .ib-next-go{padding:12px 14px;width:100%;text-align:center;font-size:12.5px}
+  .ib-next-card{padding:15px 14px}
+  .ib-next-hd p{font-size:12.5px}
 }
