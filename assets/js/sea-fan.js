@@ -780,6 +780,17 @@
     return key;
   }
 
+  function stripPunct(str) { return String(str).replace(/[\s「」『』“”"']/g, ''); }
+
+  /* The hook line is skipped when the song has none, or when it is just the
+     title again — the card already shows the title right above it. */
+  function hookOf(song) {
+    var hook = (song.h && (song.h[LI] || song.h[0])) || '';
+    if (!hook) return '';
+    if (stripPunct(hook) === stripPunct(songTitle(song))) return '';
+    return hook;
+  }
+
   function pickSong(mood, time, scene) {
     if (!SONGS.length) return null;
     var tag = TIME_TAG[time] || 'night';
@@ -792,7 +803,7 @@
       var sq2 = (s.m || []).indexOf(scene) >= 0;
       if (mq) sc += 4;
       if (mq2) sc += 1;
-      if (sq) sc += 5;
+      if (sq) sc += 6;
       if (sq2) sc += 2;
       if ((s.m || []).indexOf(tag) >= 0) sc += 2;
       if (mq && sq) sc += 3;
@@ -837,6 +848,7 @@
       last = song;
       var now = new Date();
       var li = t.rxLines[picked.mood] || '';
+      var hook = hookOf(song);
       var shareText = fill(t.shareRx, { song: songTitle(song) }) + ' · SEA';
       var xUrl = 'https://twitter.com/intent/tweet?text=' + encodeURIComponent(shareText) +
         '&url=' + encodeURIComponent(PAGE_URL + '#nighttest');
@@ -847,7 +859,7 @@
           '<p class="ft__rxk">' + t.rxKicker + ' · ' + dateStr(now) + ' ' + clockStr(now) + '</p>' +
           '<p class="ft__rst">「' + songTitle(song) + '」</p>' +
           '<p class="ft__rsg">' + songGenre(song) + ' · TRACK ' + (song.n < 10 ? '0' + song.n : song.n) + '</p>' +
-          '<p class="ft__rly">“' + ((song.h && song.h[LI]) || (song.h && song.h[0]) || '') + '”</p>' +
+          (hook ? '<p class="ft__rly">“' + hook + '”</p>' : '') +
           '<p class="ft__rline">' + li + '<br>' + t.rxDose + '<br>' + t.rxCaution + '</p>' +
         '</div>' +
         '<div class="ft__pw"><img data-ft-img alt="' + t.rxKicker + '" width="1080" height="1350"></div>' +
@@ -967,9 +979,8 @@
       ctx.font = '500 20px ' + DISP;
       tracked(ctx, (songGenre(song) + ' · TRACK ' + (song.n < 10 ? '0' + song.n : song.n)).toUpperCase(), pad, gy, 2.4);
 
-      // hook lyric
-      var hook = (song.h && (song.h[LI] || song.h[0])) || '';
-      if (hook && hook.replace(/[\s「」『』“”"']/g, '') === songTitle(song).replace(/[\s「」『』“”"']/g, '')) hook = '';
+      // hook lyric (skipped when it would only repeat the title)
+      var hook = hookOf(song);
       if (hook) {
         ctx.fillStyle = 'rgba(255,255,255,.82)';
         ctx.font = 'italic 400 30px ' + SERIF;

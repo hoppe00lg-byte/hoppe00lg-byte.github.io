@@ -9,7 +9,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 FILES = ["sea.html", "en/sea.html", "zh/sea.html", "ja/sea.html"]
-VER = "20261209b"
+VER = "20261209c"
 
 SECTION = """  <!-- ================= NIGHTERS FAN ZONE ================= -->
   <section class="sec sec--fan" id="fan" aria-labelledby="sea-fan-title">
