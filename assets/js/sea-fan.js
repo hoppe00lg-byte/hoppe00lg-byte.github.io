@@ -584,6 +584,10 @@
       var sum = 0;
       for (var k in tallies) sum += Number(tallies[k]) || 0;
       total = sum;
+      /* 서버에 표가 하나도 없는데 이 브라우저만 '투표함'으로 남아 있으면
+         (지난 투표를 새로 시작했거나 표가 정리된 경우) 그 기억을 버리고
+         다시 투표할 수 있게 한다. */
+      if (!sum && mine) { mine = ''; lsSet('sea-fan-vote:' + POLL, ''); }
       opts.forEach(function (o) {
         var btn = listEl.querySelector('[data-choice="' + o.k + '"]');
         if (!btn) return;
