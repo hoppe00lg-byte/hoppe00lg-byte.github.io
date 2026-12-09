@@ -172,3 +172,32 @@
 @media print{
   .rs-tabs,.rs-how,.rs-faq,.rs-legal,.rs-result{display:none}
 }
+
+/* =========================================================
+   2026-12-09 — 계산기를 히어로 바로 아래로 올리면서 모바일 고정 바 정리
+   · ≤1080px(모바일·태블릿): 화면에 고정되는 바는 '계산 결과 미니 바' 한 겹뿐입니다.
+     - 사이트 내비(.nav-wrap)는 모바일에서 3줄(약 113px)이라 고정하면 첫 화면을 크게 가립니다.
+     - 섹션 바로가기(.rs-secnav)도 흐름에 두고, 필요한 순간에만 스크롤로 만납니다.
+   · 미니 바는 .rs-calcwrap 안에서만 sticky — 계산기를 지나 목록·FAQ로 내려가면
+     저절로 흐름으로 돌아가 본문을 가리지 않습니다.
+   ========================================================= */
+.rs-calcwrap{min-width:0}
+
+@media (max-width:1080px){
+  .rs-page .nav-wrap{position:static}
+  .rs-page .rs-secnav{position:static}
+  .rs-page .rs-mini{position:sticky;top:0;z-index:36}
+  .rs-page .rs-mini.on{border-bottom:1px solid var(--rule-2)}
+  /* 고정된 미니 바(약 41px)에 제목이 가리지 않도록 앵커 여백을 다시 잡습니다.
+     (resell-picks.css 의 .rs-picks·.rs-anchor 규칙보다 우선하려고 .rs-page 를 붙입니다.) */
+  .rs-page .rs-anchor{scroll-margin-top:54px}
+  .rs-page .rs-picks{scroll-margin-top:54px}
+}
+
+/* 좁은 폰(≤430px)에서는 머리말 여백·본문 크기를 조금 줄여 계산기 탭이 첫 화면에 들어오게 합니다. */
+@media (max-width:430px){
+  .rs-page .rs-wrap{padding-top:18px}
+  .rs-head .dek{font-size:13.5px;line-height:1.72;margin-top:10px}
+  .rs-badges{margin-top:11px;gap:5px}
+  .rs-page .rs-tabs{margin-top:14px}
+}

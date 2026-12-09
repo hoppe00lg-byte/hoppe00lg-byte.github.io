@@ -447,6 +447,47 @@
     if (n) document.documentElement.style.setProperty('--rs-nav-h', n.offsetHeight + 'px');
   }
 
+  /* ---------------- GA4: 계산 실행(calc_result) --------------
+     · 입력한 금액·플랫폼 같은 값은 보내지 않습니다(페이지의 개인정보 안내와 같은 원칙).
+       보내는 것은 '어떤 계산기인지 · 결과가 흑자인지 적자인지 · 마진율 구간'뿐입니다.
+     · 사용자가 값을 바꿔 계산이 실제로 다시 그려진 뒤 1.2초 조용해지면 한 번,
+       브라우저 세션에서 한 번만 보냅니다(타이핑 중 중복 전송 방지).
+  ------------------------------------------------------------ */
+  var track = { touched: false, timer: null, sent: false };
+  try { if (window.sessionStorage && sessionStorage.getItem('rs_calc_ev') === '1') track.sent = true; } catch (e) {}
+
+  function roiBand(roi) {
+    if (!isFinite(roi)) return 'na';
+    if (roi < 0) return 'loss';
+    if (roi < 10) return '0-10';
+    if (roi < 20) return '10-20';
+    if (roi < 50) return '20-50';
+    return '50+';
+  }
+
+  function sendCalcEvent(info) {
+    if (track.sent) return;
+    if (typeof window.gtag !== 'function') return;
+    track.sent = true;
+    try {
+      window.gtag('event', 'calc_result', {
+        calculator: 'resell_margin',
+        mode: info.tab,
+        result: info.net < 0 ? 'loss' : 'profit',
+        roi_band: roiBand(info.roi),
+        customs: info.tab === 'abroad' ? (info.taxable ? 'taxed' : 'duty_free') : 'domestic',
+        page_language: LANG
+      });
+      if (window.sessionStorage) sessionStorage.setItem('rs_calc_ev', '1');
+    } catch (e) { /* 통계가 막혀도 계산기 동작에는 영향이 없습니다 */ }
+  }
+
+  function trackCalc(info) {
+    if (!track.touched || track.sent) return;
+    clearTimeout(track.timer);
+    track.timer = setTimeout(function () { sendCalcEvent(info); }, 1200);
+  }
+
   function paintMini(net, roi) {
     var el = $('rs-mini');
     if (!el) return;
@@ -476,6 +517,7 @@
       var be = breakEven(readAbroad, abroadModel, true);
       var roi = m.cost > 0 ? m.net / m.cost * 100 : 0;
       paintMini(m.net, roi);
+      trackCalc({ tab: 'abroad', net: m.net, roi: roi, taxable: m.taxable });
       var saleMargin = p.sell > 0 ? m.net / p.sell * 100 : 0;
       var tgt = targetPrice({ fee: p.fee, fixed: p.fixed, shipout: p.shipout, target: p.target, model: m });
       var badge, bcls, msg;
@@ -537,6 +579,7 @@
       var beD = breakEven(readDomestic, domesticModel, false);
       var roiD = dm.cost > 0 ? dm.net / dm.cost * 100 : 0;
       paintMini(dm.net, roiD);
+      trackCalc({ tab: 'domestic', net: dm.net, roi: roiD, taxable: false });
       var saleMarginD = d.sell > 0 ? dm.net / d.sell * 100 : 0;
       var tgtD = targetPrice({ fee: d.fee, fixed: d.fixed, shipout: d.shipout, target: d.target, model: dm });
 
@@ -715,6 +758,7 @@
       var el = $(id);
       if (!el) return;
       el.addEventListener('input', function () {
+        track.touched = true;
         if (id === 'rs-a-fx') el.dataset.touched = '1';
         if (id === 'rs-a-price') paintPriceHint();
         if (id === 'rs-a-duty') paintCatHint();
@@ -727,6 +771,7 @@
         render();
       });
       el.addEventListener('change', function () {
+        track.touched = true;
         if (id === 'rs-a-cur') {
           syncFxForCur();
           paintPriceHint();
@@ -745,9 +790,9 @@
     });
 
     var pa = $('rs-a-platform');
-    if (pa) pa.addEventListener('change', function () { applyPlatform('a'); });
+    if (pa) pa.addEventListener('change', function () { track.touched = true; applyPlatform('a'); });
     var pd = $('rs-d-platform');
-    if (pd) pd.addEventListener('change', function () { applyPlatform('d'); });
+    if (pd) pd.addEventListener('change', function () { track.touched = true; applyPlatform('d'); });
 
     syncNavH();
     window.addEventListener('resize', syncNavH);

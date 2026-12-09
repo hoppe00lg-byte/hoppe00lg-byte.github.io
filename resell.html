@@ -29,7 +29,7 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="assets/css/style.css?v=20261207a">
 <link rel="stylesheet" href="assets/css/monetize.css?v=20261209d">
-<link rel="stylesheet" href="assets/css/resell.css?v=20261126a">
+<link rel="stylesheet" href="assets/css/resell.css?v=20261209e">
 <link rel="stylesheet" href="assets/css/resell-picks.css?v=20261128b">
 <link rel="stylesheet" href="assets/css/nav.css?v=20261130a">
 <script type="application/ld+json">
@@ -67,7 +67,7 @@
 <link rel="stylesheet" href="assets/css/chat.css?v=20261124c">
 <!-- /IB:VENDORS -->
 </head>
-<body data-page="tool">
+<body data-page="tool" class="rs-page">
 <a class="skip" href="#main">본문 바로가기</a>
 
 <header class="site-header">
@@ -228,47 +228,8 @@
       </div>
     </div>
 
-    <aside class="ib-promo ib-promo--b2b" aria-label="취급 품목으로 다시 돌리는 방법">
-      <span class="ib-promo-kicker">SCANNER · NOTHING TO INSTALL</span>
-      <h3 class="ib-promo-title">이 화면을 내 취급 품목으로 돌리고 싶다면</h3>
-      <p class="ib-promo-desc">여기 공개한 상품 54종·명품 50종·기념카드는 맛보기입니다. 내가 파는 품목의 매입가와 수수료를 표로 정리해 두고, 시세가 움직일 때 이 계산기에 다시 넣으면 같은 방식으로 순수익을 확인할 수 있습니다.</p>
-      <span class="ib-promo-acts"><a class="ib-promo-cta" href="#rs-picks">오늘 스캔 결과 먼저 보기</a><a class="ib-promo-cta ib-promo-cta--ghost" href="pro.html">이메일 무료 리포트 구독</a></span>
-      <span class="ib-promo-note">무료 · 회원가입 없음 · 입력값 서버 전송 없음</span>
-    </aside>
-
-    <!-- IB:RESELL-PROMO-TOP -->
-    <aside class="ib-promo ib-promo--weekly" aria-label="이번 주 리셀 마진 리포트 PDF">
-      <span class="ib-promo-kicker">WEEKLY PDF · 2026-12-07</span>
-      <h3 class="ib-promo-title">이번 주 리셀 마진 TOP 10, PDF로 받기</h3>
-      <p class="ib-promo-desc">블랙 매지션 걸 11만3,020원, 푸른 눈의 백룡 10만6,801원 — 명품·가전·카드에서 순마진이 플러스로 잡힌 29종 가운데 품번·색상 불일치와 품절·단종을 걸러낸 10종의 원가·관부가세·국내 시세를 A4 4쪽으로 정리했습니다. 매주 월·목 아침에 다시 계산합니다.</p>
-      <span class="ib-promo-acts"><a class="ib-promo-cta" href="assets/reports/weekly-resell-2026-12-07.pdf">이번 주 리포트 PDF 내려받기</a></span>
-      <span class="ib-promo-note">무료 · 회원가입 없음 · 계산 기준은 아래 표와 같습니다</span>
-    </aside>
-
-    <!-- IB:RESELL-SECTIONS — 3개 섹션: 상품(goods-picks.json) · 명품(lux-picks.json) · 기념카드(cards-picks.json).
-         assets/js/resell-picks.js 가 각 JSON 을 읽어 카드로 그립니다. -->
-    <nav class="rs-secnav" id="rs-secnav" aria-label="리셀 3개 섹션 바로가기" data-ib-block="resell.secnav">
-      <a href="#rs-goods" class="is-on"><b>01</b> 상품 <i>GOODS</i></a>
-      <a href="#rs-lux"><b>02</b> 명품 <i>LUXURY</i></a>
-      <a href="#rs-cards"><b>03</b> 기념카드 <i>CARDS</i></a>
-      <a href="#rs-calc" class="is-calc"><b>04</b> 계산기 <i>CALC</i></a>
-    </nav>
-
-    <aside class="rs-basis" aria-label="이 페이지의 계산 기준">
-      <span class="k">MARKET BASIS · KOREA</span>
-      <h3>한국 시장 기준으로 계산합니다</h3>
-      <ul data-ib-block="resell.basis">
-        <li><b>통화</b> 원화(KRW). 매입은 달러·엔·유로·파운드·위안으로 넣습니다.</li>
-        <li><b>관부가세</b> 목록통관 면세 한도 $150(미국에서 보낸 물품 $200) · 부가세 10% · 통관수수료 4,000원</li>
-        <li><b>판매 수수료</b> 크림 6.6% + 2,750원 · 번개장터 6% · 네이버 스마트스토어 4.95% · 무신사 유즈드 15% + 7,000원 · 당근 0%</li>
-      </ul>
-    </aside>
-
-    <section class="rs-picks rs-picks--goods" id="rs-goods" hidden></section>
-    <section class="rs-picks rs-picks--lux" id="rs-lux" hidden></section>
-    <section class="rs-picks rs-picks--cards" id="rs-cards" hidden></section>
-    <!-- /IB:RESELL-SECTIONS -->
-
+    <!-- IB:RESELL-CALC-TOP — 계산기를 히어로 바로 아래로 (상품 목록 147개 위로) -->
+    <div class="rs-calcwrap">
     <span id="rs-calc" class="rs-anchor" aria-hidden="true"></span>
     <div class="rs-tabs" role="tablist" aria-label="매입 경로">
       <button class="rs-tab" type="button" role="tab" id="rs-tab-abroad" data-tab="abroad" aria-selected="true" aria-controls="rs-panel-abroad" tabindex="0">
@@ -486,6 +447,31 @@
         <div class="rs-out" id="rs-out" translate="no" aria-live="polite"></div>
       </aside>
     </div>
+    </div>
+
+    <!-- IB:RESELL-SECTIONS — 3개 섹션: 상품(goods-picks.json) · 명품(lux-picks.json) · 기념카드(cards-picks.json).
+         assets/js/resell-picks.js 가 각 JSON 을 읽어 카드로 그립니다. -->
+    <nav class="rs-secnav" id="rs-secnav" aria-label="리셀 3개 섹션 바로가기" data-ib-block="resell.secnav">
+      <a href="#rs-goods" class="is-on"><b>01</b> 상품 <i>GOODS</i></a>
+      <a href="#rs-lux"><b>02</b> 명품 <i>LUXURY</i></a>
+      <a href="#rs-cards"><b>03</b> 기념카드 <i>CARDS</i></a>
+      <a href="#rs-calc" class="is-calc"><b>↑</b> 계산기 <i>CALC</i></a>
+    </nav>
+
+    <aside class="rs-basis" aria-label="이 페이지의 계산 기준">
+      <span class="k">MARKET BASIS · KOREA</span>
+      <h3>한국 시장 기준으로 계산합니다</h3>
+      <ul data-ib-block="resell.basis">
+        <li><b>통화</b> 원화(KRW). 매입은 달러·엔·유로·파운드·위안으로 넣습니다.</li>
+        <li><b>관부가세</b> 목록통관 면세 한도 $150(미국에서 보낸 물품 $200) · 부가세 10% · 통관수수료 4,000원</li>
+        <li><b>판매 수수료</b> 크림 6.6% + 2,750원 · 번개장터 6% · 네이버 스마트스토어 4.95% · 무신사 유즈드 15% + 7,000원 · 당근 0%</li>
+      </ul>
+    </aside>
+
+    <section class="rs-picks rs-picks--goods" id="rs-goods" hidden></section>
+    <section class="rs-picks rs-picks--lux" id="rs-lux" hidden></section>
+    <section class="rs-picks rs-picks--cards" id="rs-cards" hidden></section>
+    <!-- /IB:RESELL-SECTIONS -->
 
     <!-- IB:SHOP-CTA — 계산기 아래: 같은 계산을 상품 목록 전체로 (유료 자료) -->
     <aside class="ib-shop" aria-label="유료 자료 · 브리프 스토어">
@@ -506,6 +492,23 @@
         </a>
       </div>
       <p class="ib-shop-note">이 계산기는 지금처럼 한 건씩 무료로 쓰고, 프로그램은 상품 목록 전체를 한 번에 처리합니다. 무료 도구는 그대로 무료입니다.</p>
+    </aside>
+
+    <aside class="ib-promo ib-promo--b2b" aria-label="취급 품목으로 다시 돌리는 방법">
+      <span class="ib-promo-kicker">SCANNER · NOTHING TO INSTALL</span>
+      <h3 class="ib-promo-title">이 화면을 내 취급 품목으로 돌리고 싶다면</h3>
+      <p class="ib-promo-desc">여기 공개한 상품 54종·명품 50종·기념카드는 맛보기입니다. 내가 파는 품목의 매입가와 수수료를 표로 정리해 두고, 시세가 움직일 때 이 계산기에 다시 넣으면 같은 방식으로 순수익을 확인할 수 있습니다.</p>
+      <span class="ib-promo-acts"><a class="ib-promo-cta" href="#rs-goods">오늘 스캔 결과 먼저 보기</a><a class="ib-promo-cta ib-promo-cta--ghost" href="pro.html">이메일 무료 리포트 구독</a></span>
+      <span class="ib-promo-note">무료 · 회원가입 없음 · 입력값 서버 전송 없음</span>
+    </aside>
+
+    <!-- IB:RESELL-PROMO-TOP -->
+    <aside class="ib-promo ib-promo--weekly" aria-label="이번 주 리셀 마진 리포트 PDF">
+      <span class="ib-promo-kicker">WEEKLY PDF · 2026-12-07</span>
+      <h3 class="ib-promo-title">이번 주 리셀 마진 TOP 10, PDF로 받기</h3>
+      <p class="ib-promo-desc">블랙 매지션 걸 11만3,020원, 푸른 눈의 백룡 10만6,801원 — 명품·가전·카드에서 순마진이 플러스로 잡힌 29종 가운데 품번·색상 불일치와 품절·단종을 걸러낸 10종의 원가·관부가세·국내 시세를 A4 4쪽으로 정리했습니다. 매주 월·목 아침에 다시 계산합니다.</p>
+      <span class="ib-promo-acts"><a class="ib-promo-cta" href="assets/reports/weekly-resell-2026-12-07.pdf">이번 주 리포트 PDF 내려받기</a></span>
+      <span class="ib-promo-note">무료 · 회원가입 없음 · 계산 기준은 아래 표와 같습니다</span>
     </aside>
 
     <section class="rs-how" aria-labelledby="rs-how-title">
@@ -584,7 +587,7 @@
     <section class="rs-legal" aria-labelledby="rs-legal-title">
       <h3 id="rs-legal-title">계산 기준과 개인정보 안내</h3>
       <p><b>계산 범위</b> — 입력한 매입가·환율·배송비·수수료로 정산액과 순수익을 더하고 빼는 참고용 계산기입니다. 실제 세액은 수입신고일의 과세환율, 확정된 HS 코드, FTA 적용 여부, 세관 판단에 따라 달라집니다. 개별소비세·주세·농어촌특별세, 검사·검역 비용, 반품·교환 비용은 넣지 않았습니다. 수수료율은 2026년 11월 26일 확인한 공개 정책을 기본값으로 두었고, 등급·카테고리·이벤트에 따라 달라집니다.</p>
-      <p><b>개인정보</b> — 입력한 금액과 선택값은 브라우저 안에서만 계산에 쓰이고 서버로 전송되거나 저장되지 않습니다. 새로고침하면 모두 사라집니다. 회원가입도, 쿠키에 값을 남기는 일도 없습니다.</p>
+      <p><b>개인정보</b> — 입력한 금액과 선택값은 브라우저 안에서만 계산에 쓰이고 서버로 전송되거나 저장되지 않습니다. 새로고침하면 모두 사라집니다. 회원가입도, 쿠키에 값을 남기는 일도 없습니다. 다만 계산이 실제로 이뤄졌는지 알기 위해 계산기 종류와 결과의 방향(흑자·적자), 마진율 구간만 익명 통계로 집계하며, 금액은 보내지 않습니다.</p>
       <p><b>외부 링크</b> — 크림·번개장터·네이버·당근·무신사 등 상호와 상표는 각 회사의 자산입니다. 이 페이지는 어느 플랫폼과도 제휴하거나 거래를 중개하지 않으며, 특정 플랫폼을 권하지 않습니다.</p>
     </section>
 
@@ -653,7 +656,7 @@
 
 <div class="rs-toast" id="rs-toast" role="status" aria-live="polite"></div>
 <script src="assets/js/monetize.js?v=20261129c" defer></script>
-<script src="assets/js/resell.js?v=20261128d" defer></script>
+<script src="assets/js/resell.js?v=20261209e" defer></script>
 <script src="assets/js/resell-picks.js?v=20261128c" defer></script>
 <script src="assets/js/nav.js?v=20261124c"></script>
 

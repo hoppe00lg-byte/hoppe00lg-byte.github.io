@@ -28,7 +28,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;500;600;700;900&family=Noto+Sans+JP:wght@400;500;700&display=swap">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="../assets/css/style.css?v=20261207a">
-<link rel="stylesheet" href="../assets/css/resell.css?v=20261126a">
+<link rel="stylesheet" href="../assets/css/resell.css?v=20261209e">
 <link rel="stylesheet" href="../assets/css/resell-picks.css?v=20261128b">
 <link rel="stylesheet" href="../assets/css/nav.css?v=20261130a">
 <script type="application/ld+json">
@@ -65,7 +65,7 @@
 <link rel="stylesheet" href="../assets/css/chat.css?v=20261124c">
 <!-- /IB:VENDORS -->
 </head>
-<body data-page="tool">
+<body data-page="tool" class="rs-page">
 <a class="skip" href="#main">本文へ</a>
 
 <header class="site-header">
@@ -226,43 +226,8 @@
       </div>
     </div>
 
-    <aside class="ib-promo ib-promo--b2b" aria-label="自分の品目で回す方法">
-      <span class="ib-promo-kicker">SCANNER · NOTHING TO INSTALL</span>
-      <h3 class="ib-promo-title">この画面を自分の取扱品目で回したいなら</h3>
-      <p class="ib-promo-desc">ここで公開している商品54種・高級品50種・トレカはサンプルです。自分が売る品目の仕入れ値と手数料を表にまとめておき、相場が動いたときにこの計算機へ入れ直せば同じやり方で純利益を確認できます。</p>
-      <span class="ib-promo-acts"><a class="ib-promo-cta" href="#rs-picks">今日のスキャン結果を先に見る</a><a class="ib-promo-cta ib-promo-cta--ghost" href="pro.html">メールで無料レポートを購読</a></span>
-      <span class="ib-promo-note">無料・登録不要・入力値はサーバーに送信されません</span>
-    </aside>
-
-    <!-- IB:RESELL-PROMO-TOP -->
-    <aside class="ib-promo ib-promo--weekly" aria-label="今週の転売利益レポート PDF">
-      <span class="ib-promo-kicker">WEEKLY PDF · 2026-12-07</span>
-      <h3 class="ib-promo-title">今週のリセールマージンTOP10、PDFで受け取る</h3>
-      <p class="ib-promo-desc">ブラック・マジシャン・ガール11万3,020ウォン、青眼の白龍10万6,801ウォン — 高級品・家電・カードで純マージンがプラスになった29種のうち、品番・カラー不一致や完売・廃盤を除いた10種の原価・関税／付加価値税・韓国内相場をA4 4ページにまとめました。毎週月曜と木曜の朝に再計算します。</p>
-      <span class="ib-promo-acts"><a class="ib-promo-cta" href="../assets/reports/weekly-resell-2026-12-07.pdf">今週のレポート PDF をダウンロード</a></span>
-      <span class="ib-promo-note">無料・登録不要・計算基準は下の表のとおり</span>
-    </aside>
-
-    <!-- IB:RESELL-SECTIONS — 3개 섹션: 상품(goods-picks.json) · 명품(lux-picks.json) · 기념카드(cards-picks.json).
-         assets/js/resell-picks.js 가 각 JSON 을 읽어 카드로 그립니다. -->
-    <nav class="rs-secnav" id="rs-secnav" aria-label="リセール3セクションへ移動" data-ib-block="resell.secnav"><a href="#rs-goods" class="is-on"><b>01</b> 商品 <i>GOODS</i></a>
-      <a href="#rs-lux"><b>02</b> 高級品 <i>LUXURY</i></a>
-      <a href="#rs-cards"><b>03</b> 記念カード <i>CARDS</i></a>
-      <a href="#rs-calc" class="is-calc"><b>04</b> 計算機 <i>CALC</i></a></nav>
-
-    <aside class="rs-basis" aria-label="このページの計算基準">
-      <span class="k">MARKET BASIS · KOREA</span>
-      <h3>韓国市場を基準に計算します</h3>
-      <ul data-ib-block="resell.basis"><li><b>通貨</b> 韓国ウォン（KRW）。仕入れはドル・円・ユーロ・ポンド・元で入力します。</li>
-        <li><b>関税・付加価値税</b> 簡易通関の免税限度 150 ドル（米国から送られた物品は 200 ドル）・付加価値税 10%・通関手数料 4,000ウォン</li>
-        <li><b>販売手数料</b> KREAM 6.6% + 2,750ウォン・Bunjang 6%・Naver Smart Store 4.95%・Musinsa Used 15% + 7,000ウォン・Danggeun 0%</li></ul>
-    </aside>
-
-    <section class="rs-picks rs-picks--goods" id="rs-goods" hidden></section>
-    <section class="rs-picks rs-picks--lux" id="rs-lux" hidden></section>
-    <section class="rs-picks rs-picks--cards" id="rs-cards" hidden></section>
-    <!-- /IB:RESELL-SECTIONS -->
-
+    <!-- IB:RESELL-CALC-TOP — 계산기를 히어로 바로 아래로 (상품 목록 147개 위로) -->
+    <div class="rs-calcwrap">
     <span id="rs-calc" class="rs-anchor" aria-hidden="true"></span>
     <div class="rs-tabs" role="tablist" aria-label="仕入ルート">
       <button class="rs-tab" type="button" role="tab" id="rs-tab-abroad" data-tab="abroad" aria-selected="true" aria-controls="rs-panel-abroad" tabindex="0">
@@ -480,6 +445,46 @@
         <div class="rs-out" id="rs-out" translate="no" aria-live="polite"></div>
       </aside>
     </div>
+    </div>
+
+    <!-- IB:RESELL-SECTIONS — 3개 섹션: 상품(goods-picks.json) · 명품(lux-picks.json) · 기념카드(cards-picks.json).
+         assets/js/resell-picks.js 가 각 JSON 을 읽어 카드로 그립니다. -->
+    <nav class="rs-secnav" id="rs-secnav" aria-label="リセール3セクションへ移動" data-ib-block="resell.secnav"><a href="#rs-goods" class="is-on"><b>01</b> 商品 <i>GOODS</i></a>
+      <a href="#rs-lux"><b>02</b> 高級品 <i>LUXURY</i></a>
+      <a href="#rs-cards"><b>03</b> 記念カード <i>CARDS</i></a>
+      <a href="#rs-calc" class="is-calc"><b>↑</b> 計算機 <i>CALC</i></a></nav>
+
+    <aside class="rs-basis" aria-label="このページの計算基準">
+      <span class="k">MARKET BASIS · KOREA</span>
+      <h3>韓国市場を基準に計算します</h3>
+      <ul data-ib-block="resell.basis"><li><b>通貨</b> 韓国ウォン（KRW）。仕入れはドル・円・ユーロ・ポンド・元で入力します。</li>
+        <li><b>関税・付加価値税</b> 簡易通関の免税限度 150 ドル（米国から送られた物品は 200 ドル）・付加価値税 10%・通関手数料 4,000ウォン</li>
+        <li><b>販売手数料</b> KREAM 6.6% + 2,750ウォン・Bunjang 6%・Naver Smart Store 4.95%・Musinsa Used 15% + 7,000ウォン・Danggeun 0%</li></ul>
+    </aside>
+
+    <section class="rs-picks rs-picks--goods" id="rs-goods" hidden></section>
+    <section class="rs-picks rs-picks--lux" id="rs-lux" hidden></section>
+    <section class="rs-picks rs-picks--cards" id="rs-cards" hidden></section>
+    <!-- /IB:RESELL-SECTIONS -->
+
+    
+
+    <aside class="ib-promo ib-promo--b2b" aria-label="自分の品目で回す方法">
+      <span class="ib-promo-kicker">SCANNER · NOTHING TO INSTALL</span>
+      <h3 class="ib-promo-title">この画面を自分の取扱品目で回したいなら</h3>
+      <p class="ib-promo-desc">ここで公開している商品54種・高級品50種・トレカはサンプルです。自分が売る品目の仕入れ値と手数料を表にまとめておき、相場が動いたときにこの計算機へ入れ直せば同じやり方で純利益を確認できます。</p>
+      <span class="ib-promo-acts"><a class="ib-promo-cta" href="#rs-goods">今日のスキャン結果を先に見る</a><a class="ib-promo-cta ib-promo-cta--ghost" href="pro.html">メールで無料レポートを購読</a></span>
+      <span class="ib-promo-note">無料・登録不要・入力値はサーバーに送信されません</span>
+    </aside>
+
+    <!-- IB:RESELL-PROMO-TOP -->
+    <aside class="ib-promo ib-promo--weekly" aria-label="今週の転売利益レポート PDF">
+      <span class="ib-promo-kicker">WEEKLY PDF · 2026-12-07</span>
+      <h3 class="ib-promo-title">今週のリセールマージンTOP10、PDFで受け取る</h3>
+      <p class="ib-promo-desc">ブラック・マジシャン・ガール11万3,020ウォン、青眼の白龍10万6,801ウォン — 高級品・家電・カードで純マージンがプラスになった29種のうち、品番・カラー不一致や完売・廃盤を除いた10種の原価・関税／付加価値税・韓国内相場をA4 4ページにまとめました。毎週月曜と木曜の朝に再計算します。</p>
+      <span class="ib-promo-acts"><a class="ib-promo-cta" href="../assets/reports/weekly-resell-2026-12-07.pdf">今週のレポート PDF をダウンロード</a></span>
+      <span class="ib-promo-note">無料・登録不要・計算基準は下の表のとおり</span>
+    </aside>
 
     <section class="rs-how" aria-labelledby="rs-how-title">
       <div class="rs-sec-head"><h2 id="rs-how-title">数字の読み方</h2><span>4つのポイント</span></div>
@@ -557,7 +562,7 @@
     <section class="rs-legal" aria-labelledby="rs-legal-title">
       <h3 id="rs-legal-title">計算基準と個人情報のご案内</h3>
       <p><b>計算範囲</b> — 入力した仕入価格・レート・送料・手数料から精算額と純利益を足し引きする参考計算機です。実際の税額は輸入申告日の課税レート、確定したHSコード、FTAの適用可否、税関の判断によって変わります。個別消費税・酒税・農漁村特別税、検査・検疫費用、返品・交換費用は含めていません。手数料率は2026年11月26日に確認した公開方針を初期値にしており、等級・カテゴリ・キャンペーンで変わります。</p>
-      <p><b>個人情報</b> — 入力した金額と選択はブラウザ内の計算にだけ使われ、サーバーへ送信したり保存したりしません。再読み込みするとすべて消えます。会員登録も、Cookie に値を残すこともありません。</p>
+      <p><b>個人情報</b> — 入力した金額と選択はブラウザ内の計算にだけ使われ、サーバーへ送信したり保存したりしません。再読み込みするとすべて消えます。会員登録も、Cookie に値を残すこともありません。計算機が実際に使われたかを見るため、計算機の種類・結果が黒字か赤字か・利益率の区分だけを匿名で集計しており、金額は送信しません。</p>
       <p><b>外部リンク</b> — KREAM、バンジャン、Naver、タンジュン、Musinsa などの名称・商標は各社に帰属します。このページはどのマーケットとも提携せず、取引を仲介せず、特定のプラットフォームを推奨しません。</p>
     </section>
 
@@ -626,7 +631,7 @@
 
 <div class="rs-toast" id="rs-toast" role="status" aria-live="polite"></div>
 <script src="../assets/js/monetize.js?v=20261129c" defer></script>
-<script src="../assets/js/resell.js?v=20261128d" defer></script>
+<script src="../assets/js/resell.js?v=20261209e" defer></script>
 <script src="../assets/js/resell-picks.js?v=20261128c" defer></script>
 <script src="../assets/js/nav.js?v=20261124c"></script>
 

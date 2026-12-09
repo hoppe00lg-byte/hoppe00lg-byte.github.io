@@ -28,7 +28,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700;900&family=Noto+Sans+SC:wght@400;500;700&display=swap">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="../assets/css/style.css?v=20261207a">
-<link rel="stylesheet" href="../assets/css/resell.css?v=20261126a">
+<link rel="stylesheet" href="../assets/css/resell.css?v=20261209e">
 <link rel="stylesheet" href="../assets/css/resell-picks.css?v=20261128b">
 <link rel="stylesheet" href="../assets/css/nav.css?v=20261130a">
 <script type="application/ld+json">
@@ -65,7 +65,7 @@
 <link rel="stylesheet" href="../assets/css/chat.css?v=20261124c">
 <!-- /IB:VENDORS -->
 </head>
-<body data-page="tool">
+<body data-page="tool" class="rs-page">
 <a class="skip" href="#main">跳到正文</a>
 
 <header class="site-header">
@@ -226,43 +226,8 @@
       </div>
     </div>
 
-    <aside class="ib-promo ib-promo--b2b" aria-label="用自己的品项再跑一遍的方法">
-      <span class="ib-promo-kicker">SCANNER · NOTHING TO INSTALL</span>
-      <h3 class="ib-promo-title">想把这一页用在自己的品项上吗？</h3>
-      <p class="ib-promo-desc">这里公开的 54 种商品、50 种奢侈品与集换式卡牌只是样例。把自己在卖品项的进货价与手续费整理成表，行情变动时再输入这个计算器，就能用同样方式确认净利润。</p>
-      <span class="ib-promo-acts"><a class="ib-promo-cta" href="#rs-picks">先看今天的扫描结果</a><a class="ib-promo-cta ib-promo-cta--ghost" href="pro.html">免费订阅邮件报告</a></span>
-      <span class="ib-promo-note">免费 · 无需注册 · 输入值不上传服务器</span>
-    </aside>
-
-    <!-- IB:RESELL-PROMO-TOP -->
-    <aside class="ib-promo ib-promo--weekly" aria-label="本周转售利润报告 PDF">
-      <span class="ib-promo-kicker">WEEKLY PDF · 2026-12-07</span>
-      <h3 class="ib-promo-title">本周转售利润 TOP 10，PDF 下载</h3>
-      <p class="ib-promo-desc">黑魔导女孩113,020韩元、青眼白龙106,801韩元——在名牌、家电、卡牌中净利为正的29种里，剔除品号·颜色不符、断货与停产的条目，把通过验证的10种成本、关税增值税与韩国市价整理成A4四页。每周一、四早晨重新计算。</p>
-      <span class="ib-promo-acts"><a class="ib-promo-cta" href="../assets/reports/weekly-resell-2026-12-07.pdf">下载本周报告 PDF</a></span>
-      <span class="ib-promo-note">免费 · 无需注册 · 计算标准见下表</span>
-    </aside>
-
-    <!-- IB:RESELL-SECTIONS — 3개 섹션: 상품(goods-picks.json) · 명품(lux-picks.json) · 기념카드(cards-picks.json).
-         assets/js/resell-picks.js 가 각 JSON 을 읽어 카드로 그립니다. -->
-    <nav class="rs-secnav" id="rs-secnav" aria-label="跳转到三个转售板块" data-ib-block="resell.secnav"><a href="#rs-goods" class="is-on"><b>01</b> 商品 <i>GOODS</i></a>
-      <a href="#rs-lux"><b>02</b> 奢侈品 <i>LUXURY</i></a>
-      <a href="#rs-cards"><b>03</b> 纪念卡 <i>CARDS</i></a>
-      <a href="#rs-calc" class="is-calc"><b>04</b> 计算器 <i>CALC</i></a></nav>
-
-    <aside class="rs-basis" aria-label="本页的计算基准">
-      <span class="k">MARKET BASIS · KOREA</span>
-      <h3>以韩国市场为基准计算</h3>
-      <ul data-ib-block="resell.basis"><li><b>货币</b> 韩元（KRW）。进价可用美元、日元、欧元、英镑、人民币输入。</li>
-        <li><b>关税与增值税</b> 简易通关免税额度 150 美元（美国寄出物品 200 美元）· 增值税 10% · 通关手续费 4,000 韩元</li>
-        <li><b>平台手续费</b> KREAM 6.6% + 2,750 韩元 · Bunjang 6% · Naver Smart Store 4.95% · Musinsa Used 15% + 7,000 韩元 · Danggeun 0%</li></ul>
-    </aside>
-
-    <section class="rs-picks rs-picks--goods" id="rs-goods" hidden></section>
-    <section class="rs-picks rs-picks--lux" id="rs-lux" hidden></section>
-    <section class="rs-picks rs-picks--cards" id="rs-cards" hidden></section>
-    <!-- /IB:RESELL-SECTIONS -->
-
+    <!-- IB:RESELL-CALC-TOP — 계산기를 히어로 바로 아래로 (상품 목록 147개 위로) -->
+    <div class="rs-calcwrap">
     <span id="rs-calc" class="rs-anchor" aria-hidden="true"></span>
     <div class="rs-tabs" role="tablist" aria-label="采购渠道">
       <button class="rs-tab" type="button" role="tab" id="rs-tab-abroad" data-tab="abroad" aria-selected="true" aria-controls="rs-panel-abroad" tabindex="0">
@@ -480,6 +445,46 @@
         <div class="rs-out" id="rs-out" translate="no" aria-live="polite"></div>
       </aside>
     </div>
+    </div>
+
+    <!-- IB:RESELL-SECTIONS — 3개 섹션: 상품(goods-picks.json) · 명품(lux-picks.json) · 기념카드(cards-picks.json).
+         assets/js/resell-picks.js 가 각 JSON 을 읽어 카드로 그립니다. -->
+    <nav class="rs-secnav" id="rs-secnav" aria-label="跳转到三个转售板块" data-ib-block="resell.secnav"><a href="#rs-goods" class="is-on"><b>01</b> 商品 <i>GOODS</i></a>
+      <a href="#rs-lux"><b>02</b> 奢侈品 <i>LUXURY</i></a>
+      <a href="#rs-cards"><b>03</b> 纪念卡 <i>CARDS</i></a>
+      <a href="#rs-calc" class="is-calc"><b>↑</b> 计算器 <i>CALC</i></a></nav>
+
+    <aside class="rs-basis" aria-label="本页的计算基准">
+      <span class="k">MARKET BASIS · KOREA</span>
+      <h3>以韩国市场为基准计算</h3>
+      <ul data-ib-block="resell.basis"><li><b>货币</b> 韩元（KRW）。进价可用美元、日元、欧元、英镑、人民币输入。</li>
+        <li><b>关税与增值税</b> 简易通关免税额度 150 美元（美国寄出物品 200 美元）· 增值税 10% · 通关手续费 4,000 韩元</li>
+        <li><b>平台手续费</b> KREAM 6.6% + 2,750 韩元 · Bunjang 6% · Naver Smart Store 4.95% · Musinsa Used 15% + 7,000 韩元 · Danggeun 0%</li></ul>
+    </aside>
+
+    <section class="rs-picks rs-picks--goods" id="rs-goods" hidden></section>
+    <section class="rs-picks rs-picks--lux" id="rs-lux" hidden></section>
+    <section class="rs-picks rs-picks--cards" id="rs-cards" hidden></section>
+    <!-- /IB:RESELL-SECTIONS -->
+
+    
+
+    <aside class="ib-promo ib-promo--b2b" aria-label="用自己的品项再跑一遍的方法">
+      <span class="ib-promo-kicker">SCANNER · NOTHING TO INSTALL</span>
+      <h3 class="ib-promo-title">想把这一页用在自己的品项上吗？</h3>
+      <p class="ib-promo-desc">这里公开的 54 种商品、50 种奢侈品与集换式卡牌只是样例。把自己在卖品项的进货价与手续费整理成表，行情变动时再输入这个计算器，就能用同样方式确认净利润。</p>
+      <span class="ib-promo-acts"><a class="ib-promo-cta" href="#rs-goods">先看今天的扫描结果</a><a class="ib-promo-cta ib-promo-cta--ghost" href="pro.html">免费订阅邮件报告</a></span>
+      <span class="ib-promo-note">免费 · 无需注册 · 输入值不上传服务器</span>
+    </aside>
+
+    <!-- IB:RESELL-PROMO-TOP -->
+    <aside class="ib-promo ib-promo--weekly" aria-label="本周转售利润报告 PDF">
+      <span class="ib-promo-kicker">WEEKLY PDF · 2026-12-07</span>
+      <h3 class="ib-promo-title">本周转售利润 TOP 10，PDF 下载</h3>
+      <p class="ib-promo-desc">黑魔导女孩113,020韩元、青眼白龙106,801韩元——在名牌、家电、卡牌中净利为正的29种里，剔除品号·颜色不符、断货与停产的条目，把通过验证的10种成本、关税增值税与韩国市价整理成A4四页。每周一、四早晨重新计算。</p>
+      <span class="ib-promo-acts"><a class="ib-promo-cta" href="../assets/reports/weekly-resell-2026-12-07.pdf">下载本周报告 PDF</a></span>
+      <span class="ib-promo-note">免费 · 无需注册 · 计算标准见下表</span>
+    </aside>
 
     <section class="rs-how" aria-labelledby="rs-how-title">
       <div class="rs-sec-head"><h2 id="rs-how-title">这样读这些数字</h2><span>4个要点</span></div>
@@ -557,7 +562,7 @@
     <section class="rs-legal" aria-labelledby="rs-legal-title">
       <h3 id="rs-legal-title">计算基准与个人信息说明</h3>
       <p><b>计算范围</b> — 这是按您输入的采购价、汇率、运费和手续费加减出结算额与净利润的参考计算器。实际税额取决于进口申报日的课税汇率、确定的 HS 编码、FTA 适用与否以及海关判断。未计入个别消费税、酒税、农渔村特别税、检查检疫费用和退换货费用。手续费率以2026年11月26日确认的公开政策为默认值，并会随等级、品类和活动变化。</p>
-      <p><b>个人信息</b> — 输入的金额与选项只在浏览器内用于计算，不会发送到服务器，也不会保存。刷新后全部消失。无需注册，也不会在 Cookie 中留下任何值。</p>
+      <p><b>个人信息</b> — 输入的金额与选项只在浏览器内用于计算，不会发送到服务器，也不会保存。刷新后全部消失。无需注册，也不会在 Cookie 中留下任何值。为确认计算器是否被实际使用，我们只统计匿名数据：计算器类型、结果是盈利还是亏损、以及利润率区间，不发送任何金额。</p>
       <p><b>外部链接</b> — KREAM、闪电市场、Naver、Danggeun、Musinsa 等名称与商标属于各公司。本页不与任何平台合作、不中介交易，也不推荐特定平台。</p>
     </section>
 
@@ -626,7 +631,7 @@
 
 <div class="rs-toast" id="rs-toast" role="status" aria-live="polite"></div>
 <script src="../assets/js/monetize.js?v=20261129c" defer></script>
-<script src="../assets/js/resell.js?v=20261128d" defer></script>
+<script src="../assets/js/resell.js?v=20261209e" defer></script>
 <script src="../assets/js/resell-picks.js?v=20261128c" defer></script>
 <script src="../assets/js/nav.js?v=20261124c"></script>
 

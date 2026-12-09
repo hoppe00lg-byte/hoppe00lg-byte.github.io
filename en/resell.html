@@ -28,7 +28,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;500;600;700;900&family=Inter:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="../assets/css/style.css?v=20261207a">
-<link rel="stylesheet" href="../assets/css/resell.css?v=20261126a">
+<link rel="stylesheet" href="../assets/css/resell.css?v=20261209e">
 <link rel="stylesheet" href="../assets/css/resell-picks.css?v=20261128b">
 <link rel="stylesheet" href="../assets/css/nav.css?v=20261130a">
 <script type="application/ld+json">
@@ -65,7 +65,7 @@
 <link rel="stylesheet" href="../assets/css/chat.css?v=20261124c">
 <!-- /IB:VENDORS -->
 </head>
-<body data-page="tool">
+<body data-page="tool" class="rs-page">
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="site-header">
@@ -226,43 +226,8 @@
       </div>
     </div>
 
-    <aside class="ib-promo ib-promo--b2b" aria-label="Running this page on your own product list">
-      <span class="ib-promo-kicker">SCANNER · NOTHING TO INSTALL</span>
-      <h3 class="ib-promo-title">Want to run this on your own product list?</h3>
-      <p class="ib-promo-desc">The 54 goods, 50 luxury items and collectible cards published here are a sample. Keep your own list of buy prices and fees in a table, then put the numbers back into this calculator whenever prices move to check net profit the same way.</p>
-      <span class="ib-promo-acts"><a class="ib-promo-cta" href="#rs-picks">See today's scan first</a><a class="ib-promo-cta ib-promo-cta--ghost" href="pro.html">Subscribe free by email</a></span>
-      <span class="ib-promo-note">Free · no sign-up · nothing sent to a server</span>
-    </aside>
-
-    <!-- IB:RESELL-PROMO-TOP -->
-    <aside class="ib-promo ib-promo--weekly" aria-label="This week’s resale margin report (PDF)">
-      <span class="ib-promo-kicker">WEEKLY PDF · 2026-12-07</span>
-      <h3 class="ib-promo-title">This week's resale margin top 10, as a PDF</h3>
-      <p class="ib-promo-desc">Black Magician Girl at 113,020 won, Blue-Eyes White Dragon at 106,801 won — of 29 items with a positive net margin across luxury goods, appliances and cards, we filtered out code mismatches and sold-out or discontinued listings and put the cost, duty and VAT, and Korean market price of the remaining 10 on four A4 pages. Recomputed every Monday and Thursday morning.</p>
-      <span class="ib-promo-acts"><a class="ib-promo-cta" href="../assets/reports/weekly-resell-2026-12-07.pdf">Download this week’s report (PDF)</a></span>
-      <span class="ib-promo-note">Free · no sign-up · calculation basis follows the table below</span>
-    </aside>
-
-    <!-- IB:RESELL-SECTIONS — 3개 섹션: 상품(goods-picks.json) · 명품(lux-picks.json) · 기념카드(cards-picks.json).
-         assets/js/resell-picks.js 가 각 JSON 을 읽어 카드로 그립니다. -->
-    <nav class="rs-secnav" id="rs-secnav" aria-label="Jump to the three resale sections" data-ib-block="resell.secnav"><a href="#rs-goods" class="is-on"><b>01</b> Goods</a>
-      <a href="#rs-lux"><b>02</b> Luxury</a>
-      <a href="#rs-cards"><b>03</b> Trading cards</a>
-      <a href="#rs-calc" class="is-calc"><b>04</b> Calculator</a></nav>
-
-    <aside class="rs-basis" aria-label="How this page calculates">
-      <span class="k">MARKET BASIS · KOREA</span>
-      <h3>Calculated on Korean market terms</h3>
-      <ul data-ib-block="resell.basis"><li><b>Currency</b> Korean won (KRW). Enter purchases in USD, JPY, EUR, GBP or CNY.</li>
-        <li><b>Customs and VAT</b> Duty-free limit $150 ($200 for goods sent from the US) · VAT 10% · clearance fee KRW 4,000</li>
-        <li><b>Platform fees</b> KREAM 6.6% + KRW 2,750 · Bunjang 6% · Naver Smart Store 4.95% · Musinsa Used 15% + KRW 7,000 · Danggeun 0%</li></ul>
-    </aside>
-
-    <section class="rs-picks rs-picks--goods" id="rs-goods" hidden></section>
-    <section class="rs-picks rs-picks--lux" id="rs-lux" hidden></section>
-    <section class="rs-picks rs-picks--cards" id="rs-cards" hidden></section>
-    <!-- /IB:RESELL-SECTIONS -->
-
+    <!-- IB:RESELL-CALC-TOP — 계산기를 히어로 바로 아래로 (상품 목록 147개 위로) -->
+    <div class="rs-calcwrap">
     <span id="rs-calc" class="rs-anchor" aria-hidden="true"></span>
     <div class="rs-tabs" role="tablist" aria-label="Where you buy">
       <button class="rs-tab" type="button" role="tab" id="rs-tab-abroad" data-tab="abroad" aria-selected="true" aria-controls="rs-panel-abroad" tabindex="0">
@@ -480,6 +445,46 @@
         <div class="rs-out" id="rs-out" translate="no" aria-live="polite"></div>
       </aside>
     </div>
+    </div>
+
+    <!-- IB:RESELL-SECTIONS — 3개 섹션: 상품(goods-picks.json) · 명품(lux-picks.json) · 기념카드(cards-picks.json).
+         assets/js/resell-picks.js 가 각 JSON 을 읽어 카드로 그립니다. -->
+    <nav class="rs-secnav" id="rs-secnav" aria-label="Jump to the three resale sections" data-ib-block="resell.secnav"><a href="#rs-goods" class="is-on"><b>01</b> Goods</a>
+      <a href="#rs-lux"><b>02</b> Luxury</a>
+      <a href="#rs-cards"><b>03</b> Trading cards</a>
+      <a href="#rs-calc" class="is-calc"><b>↑</b> Calculator</a></nav>
+
+    <aside class="rs-basis" aria-label="How this page calculates">
+      <span class="k">MARKET BASIS · KOREA</span>
+      <h3>Calculated on Korean market terms</h3>
+      <ul data-ib-block="resell.basis"><li><b>Currency</b> Korean won (KRW). Enter purchases in USD, JPY, EUR, GBP or CNY.</li>
+        <li><b>Customs and VAT</b> Duty-free limit $150 ($200 for goods sent from the US) · VAT 10% · clearance fee KRW 4,000</li>
+        <li><b>Platform fees</b> KREAM 6.6% + KRW 2,750 · Bunjang 6% · Naver Smart Store 4.95% · Musinsa Used 15% + KRW 7,000 · Danggeun 0%</li></ul>
+    </aside>
+
+    <section class="rs-picks rs-picks--goods" id="rs-goods" hidden></section>
+    <section class="rs-picks rs-picks--lux" id="rs-lux" hidden></section>
+    <section class="rs-picks rs-picks--cards" id="rs-cards" hidden></section>
+    <!-- /IB:RESELL-SECTIONS -->
+
+    
+
+    <aside class="ib-promo ib-promo--b2b" aria-label="Running this page on your own product list">
+      <span class="ib-promo-kicker">SCANNER · NOTHING TO INSTALL</span>
+      <h3 class="ib-promo-title">Want to run this on your own product list?</h3>
+      <p class="ib-promo-desc">The 54 goods, 50 luxury items and collectible cards published here are a sample. Keep your own list of buy prices and fees in a table, then put the numbers back into this calculator whenever prices move to check net profit the same way.</p>
+      <span class="ib-promo-acts"><a class="ib-promo-cta" href="#rs-goods">See today's scan first</a><a class="ib-promo-cta ib-promo-cta--ghost" href="pro.html">Subscribe free by email</a></span>
+      <span class="ib-promo-note">Free · no sign-up · nothing sent to a server</span>
+    </aside>
+
+    <!-- IB:RESELL-PROMO-TOP -->
+    <aside class="ib-promo ib-promo--weekly" aria-label="This week’s resale margin report (PDF)">
+      <span class="ib-promo-kicker">WEEKLY PDF · 2026-12-07</span>
+      <h3 class="ib-promo-title">This week's resale margin top 10, as a PDF</h3>
+      <p class="ib-promo-desc">Black Magician Girl at 113,020 won, Blue-Eyes White Dragon at 106,801 won — of 29 items with a positive net margin across luxury goods, appliances and cards, we filtered out code mismatches and sold-out or discontinued listings and put the cost, duty and VAT, and Korean market price of the remaining 10 on four A4 pages. Recomputed every Monday and Thursday morning.</p>
+      <span class="ib-promo-acts"><a class="ib-promo-cta" href="../assets/reports/weekly-resell-2026-12-07.pdf">Download this week’s report (PDF)</a></span>
+      <span class="ib-promo-note">Free · no sign-up · calculation basis follows the table below</span>
+    </aside>
 
     <section class="rs-how" aria-labelledby="rs-how-title">
       <div class="rs-sec-head"><h2 id="rs-how-title">How to read the numbers</h2><span>4 points</span></div>
@@ -557,7 +562,7 @@
     <section class="rs-legal" aria-labelledby="rs-legal-title">
       <h3 id="rs-legal-title">Calculation basis and privacy</h3>
       <p><b>Scope</b> — A reference calculator that adds and subtracts settlement and net profit from the purchase price, exchange rate, shipping and fees you enter. The actual tax depends on the exchange rate on the import declaration date, the confirmed HS code, whether an FTA applies and the customs officer's judgement. Individual consumption tax, liquor tax, the rural special tax, inspection and quarantine costs, and return or exchange costs are not included. Fee rates use public policies checked on 26 November 2026 as defaults and vary by level, category and promotion.</p>
-      <p><b>Privacy</b> — The amounts and choices you enter are used only for the calculation inside your browser; nothing is sent to or stored on a server. Reloading clears everything. There is no sign-up and no value is kept in cookies.</p>
+      <p><b>Privacy</b> — The amounts and choices you enter are used only for the calculation inside your browser; nothing is sent to or stored on a server. Reloading clears everything. There is no sign-up and no value is kept in cookies. To see whether the calculator is actually used, we count anonymous totals only — which calculator, whether the result was a profit or a loss, and the margin band. No amounts are sent.</p>
       <p><b>External links</b> — The names and trademarks KREAM, Bunjang, Naver, Danggeun, Musinsa and others belong to their companies. This page is not affiliated with any marketplace, does not broker trades and does not recommend any platform.</p>
     </section>
 
@@ -626,7 +631,7 @@
 
 <div class="rs-toast" id="rs-toast" role="status" aria-live="polite"></div>
 <script src="../assets/js/monetize.js?v=20261129c" defer></script>
-<script src="../assets/js/resell.js?v=20261128d" defer></script>
+<script src="../assets/js/resell.js?v=20261209e" defer></script>
 <script src="../assets/js/resell-picks.js?v=20261128c" defer></script>
 <script src="../assets/js/nav.js?v=20261124c"></script>
 
