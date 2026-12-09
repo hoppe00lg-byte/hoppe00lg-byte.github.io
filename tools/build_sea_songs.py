@@ -59,7 +59,7 @@ T = {
   brand_tag="ARTIST", nav_disco="Discography", nav_artist="Artist",
   crumb_disco="Discography", crumb_here="{title}",
   title="{title} — SEA | {genre} · lyrics and story | Track {n}",
-  desc="{story} Track {n} of 35 from SEA, {genre} “{title}”: the story, the lyrics and the official video.",
+  desc="{story} Track {n} of 42 from SEA, {genre} “{title}”: the story, the lyrics and the official video.",
   kick="TRACK {n} / {total} · {genre}",
   h_lyrics="Lyrics", h_lyrics_sub="Transcribed from the released vocal track.",
   h_info="Track info", h_artist="Artist", h_story="The scene behind the song",
@@ -67,7 +67,7 @@ T = {
   v_mv="Music video", v_shorts="Shorts", v_play="Play video",
   album="SEA — 42-track discography",
   prev="Previous track", next="Next track", all="All 42 songs",
-  cta_k="Rest your eyes for a minute", cta_t="Hear all 32 songs, one at a time",
+  cta_k="Rest your eyes for a minute", cta_t="Hear all 42 songs, one at a time",
   cta_b="All 42 songs, mood-based picks and free BGM for Shorts are on the official artist page.",
   cta_btn="Go to the artist page →",
   hub_title="SEA — 42-track discography, song by song",
@@ -255,7 +255,7 @@ def footer(lang):
 """
 
 
-def jsonld_song(lang, s):
+def jsonld_song(lang, s, total):
     L = LOC[lang]
     name_artist = "SEA (세아)" if lang == "ko" else "SEA"
     ld = {
@@ -270,7 +270,7 @@ def jsonld_song(lang, s):
                 "genre": s["genre"][lang],
                 "byArtist": {"@type": "MusicGroup", "@id": artist_url(lang) + "#artist", "name": name_artist},
                 "sameAs": [f"https://www.youtube.com/watch?v={s['mv']}"],
-                "isPartOf": {"@type": "MusicAlbum", "name": T[lang]["album"], "numTracks": 41},
+                "isPartOf": {"@type": "MusicAlbum", "name": T[lang]["album"], "numTracks": total},
             },
             {
                 "@type": "MusicGroup",
@@ -333,7 +333,7 @@ def song_page(lang, s, songs):
         pn.append(f'<a class="ss-pn__i ss-pn__i--next" href="song-{older["n"]:02d}.html"><span>{t["next"]}</span><b>{esc(older["title"][lang])}</b></a>')
     pn_html = '<nav class="ss-pn" aria-label="tracks">' + "".join(pn) + "</nav>"
 
-    return head_common(lang, title, desc, song_url(lang, n), og, jsonld_song(lang, s), n=n) + f"""
+    return head_common(lang, title, desc, song_url(lang, n), og, jsonld_song(lang, s, total), n=n) + f"""
 <main id="main">
   <div class="ss-wrap">
     <nav class="ss-crumb" aria-label="{t['breadcrumb']}">
@@ -441,7 +441,8 @@ def main():
     langs = args.lang or LANGS
     data = json.load(open(DATA, encoding="utf-8"))
     songs = data["songs"]
-    assert len(songs) == 41, len(songs)
+    # 곡 수는 data/sea/songs.json 이 사실이다 — 생성기에서 숫자를 따로 들고 있지 않습니다.
+    assert len(songs) == int(data.get("total") or len(songs)), (len(songs), data.get("total"))
     written = []
     for lang in langs:
         d = os.path.join(ROOT, LOC[lang]["dir"], "sea") if LOC[lang]["dir"] else os.path.join(ROOT, "sea")

@@ -746,10 +746,25 @@ def write_sitemap(site, articles):
     # (영어 전용 기사의 한국어 주소를 넣으면 없는 페이지를 가리키게 됩니다.)
     for a in articles:
         groups.append((f"a/{a['id']}.html", a["publishedAt"][:10], "0.8", article_locales(a)))
-    # SEA 곡별 페이지(31곡 × 4개국어) + 곡 디스코그래피 허브 — tools/build_sea_songs.py 가 만듭니다.
-    groups.append(("sea/index.html", today, "0.7", list(LANG_FOLDER)))
-    for _n in range(1, 32):
-        groups.append((f"sea/song-{_n:02d}.html", today, "0.6", list(LANG_FOLDER)))
+    # SEA 곡별 페이지 + 곡 디스코그래피 허브 — tools/build_sea_songs.py 가 만듭니다.
+    # 곡 번호를 여기 적어 두지 않고 폴더에 실제로 있는 파일을 셉니다. 언어별로 곡 수가
+    # 다를 수 있어서(번역판이 아직 없는 곡) 한 곡의 hreflang 은 그 곡이 실제로 있는
+    # 언어끼리만 서로를 가리키게 합니다.
+    sea_hub = [lang for lang, folder in LANG_FOLDER.items()
+               if os.path.isfile(os.path.join(ROOT, folder, "sea", "index.html"))]
+    if sea_hub:
+        groups.append(("sea/index.html", today, "0.7", sea_hub))
+    sea_songs = {}  # 곡 번호 -> 그 곡 페이지가 있는 언어
+    for lang, folder in LANG_FOLDER.items():
+        sea_dir = os.path.join(ROOT, folder, "sea")
+        if not os.path.isdir(sea_dir):
+            continue
+        for name in os.listdir(sea_dir):
+            m = re.match(r"song-(\d+)\.html$", name)
+            if m:
+                sea_songs.setdefault(int(m.group(1)), []).append(lang)
+    for _n in sorted(sea_songs):
+        groups.append((f"sea/song-{_n:02d}.html", today, "0.6", sea_songs[_n]))
 
     def url_for(folder, path):
         """index.html 은 폴더 주소(/ , /en/ 등)로 씁니다 — /index.html 로 끝나는 중복 주소를 만들지 않습니다."""
