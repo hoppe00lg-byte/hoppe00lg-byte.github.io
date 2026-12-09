@@ -21,6 +21,8 @@ tools/i18n_data.py 가 기계번역 대신 그 원고를 그 언어판에 그대
   GEMINI_API_KEY    (필수) Google AI Studio 키
   GEMINI_MODEL      (선택) 첫 모델. 기본 gemini-3.5-flash → 폴백 체인
   GROQ_API_KEY      (선택) Groq 무료 플랜 키 — Gemini 크레딧이 막힐 때 0원으로 이어서 생성(2순위)
+  OPENROUTER_API_KEY (선택) Groq 하루 한도가 찰 때 쓰는 무료 백업 키(3순위)
+  OPENROUTER_MODEL  (선택) 백업 모델. 기본 meta/muse-ember-1.1:free
   GROQ_MODEL        (선택) Groq 첫 모델. 기본 openai/gpt-oss-120b → gpt-oss-20b → qwen/qwen3.8-27b
   GROQ_TPM          (선택) Groq 모델별 분당 토큰 한도(무료 기본 8000). 이 값으로 호출 간격을 벌린다
   AUTO_PUBLISH_MAX  (선택) 한 번에 발행할 최대 편수(기본 3, 상한 6)
@@ -78,6 +80,13 @@ GROQ_ROOT = "https://api.groq.com/openai/v1"
 GROQ_MODEL_CHAIN = ["openai/gpt-oss-120b", "openai/gpt-oss-20b", "qwen/qwen3.8-27b"]
 GROQ_TPM = float(os.environ.get("GROQ_TPM", "8000"))       # 무료 플랜 모델별 분당 토큰 한도
 GROQ_TPM_MARGIN = 400                                      # 헤더·계산 오차 여유
+
+# 무료 백업 엔진 (2026-12-09): Groq 무료 한도(TPD 200,000)가 차면 OpenRouter 무료 모델로 이어 쓴다.
+# `meta/muse-ember-1.1:free` 는 단가 0·입력 100만 토큰. OPENROUTER_API_KEY 가 없으면 쓰지 않는다.
+OPENROUTER_ROOT = os.environ.get("OPENROUTER_BASE_URL", "https://openrouter.ai/api/v1").rstrip("/")
+OPENROUTER_MODEL_CHAIN = [m.strip() for m in
+                          (os.environ.get("OPENROUTER_MODEL", "") or "meta/muse-ember-1.1:free").split(",")
+                          if m.strip()]
 GROQ_WINDOW: list[tuple[float, int]] = []                  # (시각, 그 호출이 쓴 토큰 추정) — 분당 창
 _GROQ_LOCK = threading.Lock()
 _GEMINI_DOWN = [False]  # 이번 실행에서 Gemini 가 크레딧·권한으로 막혔는지(모델 체인 재시도 낭비 방지)
@@ -947,9 +956,90 @@ def _call_groq(prompt: str, max_output_tokens: int = 12000, json_mode: bool = Tr
     raise GeminiError("Groq 모든 모델 실패: " + joined)
 
 
+def _call_openrouter(prompt: str, max_output_tokens: int = 12000, json_mode: bool = True,
+                     temperature: float = 0.85, timeout: int = 240, attempts: int = 2) -> tuple[str, str]:
+    """OpenRouter 무료 모델(기본 meta/muse-ember-1.1:free)로 같은 원고를 생성한다.
+
+    Groq 가 하루 토큰 한도(TPD)에 닿았을 때만 쓰이는 3순위 엔진이다.
+    무료 등급도 호출 한도가 있어 429 는 Groq 와 같이 쉬었다가 한 번 더 시도한다.
+    """
+    api_key = os.environ.get("OPENROUTER_API_KEY", "").strip()
+    if not api_key:
+        raise GeminiError("OPENROUTER_API_KEY 가 없습니다.")
+    headers = {"Content-Type": "application/json", "Authorization": f"Bearer {api_key}",
+               "User-Agent": UA,
+               "HTTP-Referer": "https://insightbriefnews.com", "X-Title": "insight-brief-webzine"}
+    cap_max = min(int(max_output_tokens), 16000)
+    errors = []
+    for model in OPENROUTER_MODEL_CHAIN:
+        cap = cap_max
+        for attempt in range(max(1, attempts)):
+            payload = {
+                "model": model,
+                "messages": [{"role": "user", "content": prompt}],
+                "temperature": temperature,
+                "top_p": 0.95,
+                "max_tokens": cap,
+            }
+            if json_mode:
+                payload["response_format"] = {"type": "json_object"}
+            body = json.dumps(payload, ensure_ascii=False).encode("utf-8")
+            try:
+                req = urllib.request.Request(f"{OPENROUTER_ROOT}/chat/completions", data=body, headers=headers)
+                with urllib.request.urlopen(req, timeout=timeout) as r:
+                    data = json.loads(r.read().decode("utf-8"))
+                choice = (data.get("choices") or [{}])[0]
+                text = (choice.get("message") or {}).get("content") or ""
+                if not text.strip():
+                    raise GeminiError(f"빈 응답(finish_reason={choice.get('finish_reason')})")
+                used = (data.get("usage") or {})
+                log(f"    · OpenRouter {model} OK — 토큰 입력 {used.get('prompt_tokens', '?')} / 출력 "
+                    f"{used.get('completion_tokens', '?')} (max_tokens {cap})")
+                return text, f"openrouter:{model}"
+            except urllib.error.HTTPError as exc:
+                detail = ""
+                retry_after = 0
+                try:
+                    detail = exc.read().decode("utf-8", "replace")[:300]
+                except Exception:  # noqa: BLE001
+                    pass
+                try:
+                    retry_after = int(float(exc.headers.get("retry-after") or 0))
+                except Exception:  # noqa: BLE001
+                    retry_after = 0
+                errors.append(f"{model} HTTP {exc.code}: {detail}")
+                if exc.code in (401, 402, 403):
+                    raise QuotaExhausted("OpenRouter 사용 불가(한도·키): " + " | ".join(errors[-2:]))
+                if exc.code == 429:
+                    if attempt >= max(1, attempts) - 1:
+                        break
+                    cap = max(1200, int(cap * 0.6))
+                    time.sleep(min(max(retry_after, 20), 65))
+                    continue
+                if exc.code in (400, 404):
+                    break
+                if exc.code in (500, 503, 504):
+                    if attempt >= max(1, attempts) - 1:
+                        break
+                    time.sleep([8, 20][min(attempt, 1)])
+                    continue
+                break
+            except urllib.error.URLError as exc:
+                errors.append(f"{model} 연결 실패: {exc}")
+                time.sleep(5)
+                break
+            except Exception as exc:  # noqa: BLE001
+                errors.append(f"{model} {type(exc).__name__}: {exc}")
+                break
+    joined = " | ".join(errors[-3:])
+    if errors and all(("HTTP 429" in e or "HTTP 401" in e or "HTTP 403" in e or "HTTP 402" in e) for e in errors):
+        raise QuotaExhausted("OpenRouter 사용 불가(한도·키): " + joined)
+    raise GeminiError("OpenRouter 모든 모델 실패: " + joined)
+
+
 def call_gemini(prompt: str, max_output_tokens: int = 12000, json_mode: bool = True,
                 temperature: float = 0.85, timeout: int = 240, attempts: int = 2) -> tuple[str, str]:
-    """원고 생성 진입점 — Gemini(있으면·살아 있으면) → Groq 무료 플랜 순서로 시도한다.
+    """원고 생성 진입점 — Gemini(있으면·살아 있으면) → Groq 무료 → OpenRouter 무료 순서로 시도한다.
 
     호출부는 예전과 똑같이 call_gemini()만 부르면 되고, 어느 엔진이 답했는지는 두 번째 값으로 돌려준다.
     두 엔진이 모두 크레딧·키 문제로 막히면 QuotaExhausted(→ 이번 회차만 조용히 종료)로 올린다.
@@ -970,6 +1060,14 @@ def call_gemini(prompt: str, max_output_tokens: int = 12000, json_mode: bool = T
         try:
             return _call_groq(prompt, max_output_tokens=max_output_tokens, json_mode=json_mode,
                               temperature=temperature, timeout=timeout, attempts=attempts)
+        except QuotaExhausted as exc:
+            errs.append(str(exc))
+        except GeminiError as exc:
+            errs.append(str(exc))
+    if os.environ.get("OPENROUTER_API_KEY", "").strip():
+        try:
+            return _call_openrouter(prompt, max_output_tokens=max_output_tokens, json_mode=json_mode,
+                                    temperature=temperature, timeout=timeout, attempts=attempts)
         except QuotaExhausted as exc:
             errs.append(str(exc))
         except GeminiError as exc:
