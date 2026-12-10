@@ -85,6 +85,10 @@ window.__SITE__ = {
  ],
  "ticker": [
   {
+   "text": "산업 데일리 12선 — 5,351 코스피와 1,586포인트 빠진 다우",
+   "articleId": "industry-daily-12-20261211"
+  },
+  {
    "text": "산업 데일리 12선 — 4.00~4.25%로 올린 금리, 4.92%로 내린 10년물",
    "articleId": "industry-daily-12-20261210"
   },
@@ -95,10 +99,6 @@ window.__SITE__ = {
   {
    "text": "산업 데일리 12선 — 5,223 코스피와 20% 오른 D램, 12/10 FOMC",
    "articleId": "industry-daily-12-20261208"
-  },
-  {
-   "text": "주간 원자재 — PP 6.8% 상승은 감산·프로판값, 브렌트는 만기 롤오버로 +0.9%와 −4%",
-   "articleId": "weekly-commodities-2026-12-07"
   }
  ],
  "editorNote": {
