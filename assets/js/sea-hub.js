@@ -30,6 +30,7 @@
     trot: ['세미트롯', 'Semi-trot', 'セミトロット', '半演歌'],
     carol: ['크리스마스 캐롤', 'Christmas Carol', 'クリスマスキャロル', '圣诞颂歌'],
     krnb: ['R&B 팝', 'R&B Pop', 'R&Bポップ', 'R&B流行'],
+    electropop: ['전자 팝', 'Electropop', 'エレクトロポップ', '电子流行'],
     indiefolk: ['인디포크', 'Indie Folk', 'インディーフォーク', '独立民谣']
   };
 
@@ -50,6 +51,7 @@
      from the discography · mv: YouTube id · sh: Shorts id (if published)
      m: BGM moods · qm/qs/h: quiz tags and hook lyric (quiz songs only)  */
   var SONGS = [
+    { n: 43, ti: ['그거 꺼내면 너 잘려', 'If You Pull It Out, You're Fired', 'それを出したら君がクビになる', '你拿出来就会被解雇'], g: 'electropop', gk: '전자 팝', mv: 'uDJFDRVGlwA', sh: 'TEplHQ5pNBg', m: ['night', 'date', 'chill'], qm: ['flutter', 'night'], qs: ['night', 'cafe'], h: ['그거 꺼내면 너 잘려', 'If you pull that out, you're the one who gets fired', 'それを出したら君がクビになる', '你拿出来就会被解雇'] },
     { n: 42, ti: ['너 먼저 흔들렸잖아', 'You Fell First', '先に揺れたのは君でしょう', '你先动摇了'], g: 'krnb', gk: 'R&B 팝', mv: 'z-hgddEDUxw', sh: '-nqM2RuQA34', m: ['night', 'date', 'chill'], qm: ['flutter', 'night'], qs: ['night', 'cafe'], h: ['너 먼저 흔들렸잖아', 'You were the one who wavered first', '先に揺れたのは君でしょう', '先动摇的人是你'] },
     { n: 41, ti: ['조회 300', '300 Views', '再生300', '播放300'], g: 'indiefolk', gk: '인디포크', mv: '3ZfGhwYF8HY', sh: 'l6ZxfIEcDIQ', m: ['night', 'comfort', 'commute'], qm: ['blank', 'comfort', 'lonely'], qs: ['night', 'comfort'], h: ['\uadf8 \ud55c \uc904\uc774 \ub098\ub97c \uae68\uc6cc \ub193\uc5c8\uc5b4', 'That one line woke me up', 'その一行が私を起こした', '那一行把我叫醒了'] },
     { n: 40, ti: ['올해는 좀 달라질 줄 알았어', 'I Thought This Year Would Be Different', '今年はちょっと変わると思ってた', '以为今年会有点不一样'], g: 'indiepop', gk: '인디팝', mv: 'nHoV1fgWh_s', sh: 'oUTrO4Gb1Mc', m: ['commute', 'year', 'comfort'], qm: ['tired', 'comfort', 'blank'], qs: ['commute', 'year'], h: ['하나도 안 달라서 더 웃긴 해였어', 'Nothing changed, and that is what makes it funny', '何も変わらないから、よけいに笑える年だった', '一点都没变，所以才更好笑的一年'] },
@@ -123,7 +125,7 @@
       bgmMv: 'MV', bgmShorts: '쇼츠', bgmCopy: '출처 복사', bgmCopied: '복사됨',
       bgmEmpty: '이 분위기의 곡을 준비 중입니다.',
       bgmNoteTitle: '쇼츠·릴스 배경음악으로 쓰기',
-      bgmNoteBody: '세아의 42곡은 유튜브에 공개된 그대로 쇼츠·릴스 배경음악으로 쓸 수 있습니다. 아래 조건만 지켜 주세요.',
+      bgmNoteBody: '세아의 43곡은 유튜브에 공개된 그대로 쇼츠·릴스 배경음악으로 쓸 수 있습니다. 아래 조건만 지켜 주세요.',
       bgmRules: [
         '<b>유튜브 쇼츠</b> — 각 곡의 쇼츠에서 ‘리믹스(동영상·오디오)’로 바로 붙여 쓸 수 있습니다. 리믹스 버튼이 보이지 않으면 사연함으로 알려 주세요. 열어 드립니다.',
         '<b>수익화 채널</b> — 광고가 붙는 채널에서도 사용할 수 있습니다.',
