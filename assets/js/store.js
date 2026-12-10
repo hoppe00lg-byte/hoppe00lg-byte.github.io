@@ -284,14 +284,6 @@
         { id: 'PREMIUM', label: '프리미엄', price: 490000 }
       ]
     },
-    atomy: {
-      name: '애터미 본사몰 납품 가격·마진 분석기', tag: '주문', delivery: '결제 후 1~3영업일',
-      pkgs: [
-        { id: 'STANDARD', label: '스탠다드', price: 90000 },
-        { id: 'DELUXE', label: '디럭스', price: 150000 },
-        { id: 'PREMIUM', label: '프리미엄', price: 250000 }
-      ]
-    },
     auto: {
       name: '인사이트 오토 스튜디오 v1.0', tag: '주문', delivery: '라피드 즉시 다운로드 / 설치 지원은 1~3영업일',
       pkgs: [
