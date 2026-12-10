@@ -128,7 +128,10 @@ def wants_share(rel_path):
 
 
 # 상담 위젯을 넣지 않는 페이지 — 아티스트 마이크로사이트(자체 브랜드)만 예외입니다.
-NO_CHAT_PAGES = {"sea.html"}
+# 상담 위젯을 넣지 않는 페이지 — 자체 브랜드로 서는 마이크로사이트만 예외입니다.
+#   sea.html        : 아티스트 마이크로사이트
+#   db-partners.html: 상담 DB 공급 대행(제이엔케이 파트너스) 별도 브랜드 페이지 — 웹진 위젯을 섞지 않습니다.
+NO_CHAT_PAGES = {"sea.html", "db-partners.html"}
 
 
 def wants_chat(rel_path):

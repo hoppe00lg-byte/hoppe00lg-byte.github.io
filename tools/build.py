@@ -731,6 +731,7 @@ def write_sitemap(site, articles):
         ("experts.html", "0.8"),
         ("links.html", "0.5"),
         ("sea.html", "0.8"),
+        ("db-partners.html", "0.7"),
         ("sea-photobook.html", "0.8"),
         ("sitemap.html", "0.6"),
         ("pro.html", "0.6"),
@@ -741,7 +742,11 @@ def write_sitemap(site, articles):
         ("privacy.html", "0.3"),
         ("affiliate-disclosure.html", "0.3"),
     ]
-    groups = [(path, today, prio, list(LANG_FOLDER)) for path, prio in pages]
+    # 한국어 단일 페이지 — 4개국어 복제가 없는 페이지는 ko 주소만 넣습니다.
+    # (없는 /en·/zh·/ja 주소를 사이트맵에 넣으면 검색엔진이 404 를 받습니다.)
+    KO_ONLY_PAGES = {"db-partners.html"}
+    groups = [(path, today, prio, (["ko"] if path in KO_ONLY_PAGES else list(LANG_FOLDER)))
+              for path, prio in pages]
     # 기사는 그 기사가 실제로 발행된 언어만 사이트맵·hreflang 에 넣습니다.
     # (영어 전용 기사의 한국어 주소를 넣으면 없는 페이지를 가리키게 됩니다.)
     for a in articles:
