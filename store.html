@@ -739,12 +739,12 @@
     </div>
     <div class="store-toolbar">
       <div class="store-filters" id="picks-tabs" role="group" aria-label="크몽 베스트 추천 카테고리">
-        <button class="store-filter is-on" type="button" data-cat="all" aria-pressed="true">전체 12</button>
-        <button class="store-filter" type="button" data-cat="ai" aria-pressed="false">AI·자동화 3</button>
-        <button class="store-filter" type="button" data-cat="dev" aria-pressed="false">개발·엑셀 2</button>
-        <button class="store-filter" type="button" data-cat="mkt" aria-pressed="false">마케팅·SEO 2</button>
-        <button class="store-filter" type="button" data-cat="design" aria-pressed="false">디자인·상세페이지 2</button>
-        <button class="store-filter" type="button" data-cat="biz" aria-pressed="false">비즈니스·창업 3</button>
+        <button class="pk-filter is-on" type="button" data-cat="all" aria-pressed="true">전체 12</button>
+        <button class="pk-filter" type="button" data-cat="ai" aria-pressed="false">AI·자동화 3</button>
+        <button class="pk-filter" type="button" data-cat="dev" aria-pressed="false">개발·엑셀 2</button>
+        <button class="pk-filter" type="button" data-cat="mkt" aria-pressed="false">마케팅·SEO 2</button>
+        <button class="pk-filter" type="button" data-cat="design" aria-pressed="false">디자인·상세페이지 2</button>
+        <button class="pk-filter" type="button" data-cat="biz" aria-pressed="false">비즈니스·창업 3</button>
       </div>
     </div>
 
@@ -922,7 +922,7 @@
     (function () {
       var grid = document.getElementById('picks-grid');
       if (!grid) return;
-      var tabs = document.querySelectorAll('#picks-tabs .store-filter');
+      var tabs = document.querySelectorAll('#picks-tabs .pk-filter');
       var num = document.getElementById('picks-count-num');
       function apply(cat) {
         var n = 0;
