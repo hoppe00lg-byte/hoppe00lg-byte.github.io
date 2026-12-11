@@ -91,6 +91,10 @@ window.__SITE__ = {
  ],
  "ticker": [
   {
+   "text": "해외에서 먼저 뜬 것들 2호 — 5만 5,300건의 조롱과 18만 개의 티슈",
+   "articleId": "overseas-early-signals-5-20261211"
+  },
+  {
    "text": "산업 데일리 12선 — 5,351 코스피와 1,586포인트 빠진 다우",
    "articleId": "industry-daily-12-20261211"
   },
@@ -101,10 +105,6 @@ window.__SITE__ = {
   {
    "text": "산업 데일리 12선 — 9,142억 자사주가 만든 2%, 사흘 뒤 FOMC",
    "articleId": "industry-daily-12-20261209"
-  },
-  {
-   "text": "산업 데일리 12선 — 5,223 코스피와 20% 오른 D램, 12/10 FOMC",
-   "articleId": "industry-daily-12-20261208"
   }
  ],
  "editorNote": {
