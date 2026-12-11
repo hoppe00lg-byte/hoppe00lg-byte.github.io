@@ -108,6 +108,11 @@ locales = build.article_locales(ko)
 page = P.retarget_shell(page, "ko", f"a/{AID}.html", locales=locales)
 page = structured_data.inject(page, structured_data.article_ld(site, ko, "ko"),
                               structured_data.faq_ld(ko, "ko"))
+try:
+    import seo_static
+    page = seo_static.inject_article_root(page, site, ko, "ko")
+except Exception as e:  # noqa: BLE001
+    print(f"  ! ko 정적 본문: {e}")
 page = build.ARTICLE_PAGE_MARK + "\n" + page
 open(os.path.join(ROOT, "a", AID + ".html"), "w", encoding="utf-8").write(page)
 print("ko page ok")
