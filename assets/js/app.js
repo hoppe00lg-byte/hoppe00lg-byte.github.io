@@ -2990,7 +2990,9 @@
     economy: ['tax', 'salary'],
     trade: ['market', 'forms'],
     ai: ['biz', 'seller'],
-    fire: ['forms', 'law']
+    fire: ['forms', 'law'],
+    /* 화제·트렌드(2026-12-11) — 커뮤니티 화제의 규정·숫자를 직접 확인하는 도구 */
+    trends: ['law', 'market']
   };
   var CAT_TOOLS_DEFAULT = ['market', 'tax'];
 
