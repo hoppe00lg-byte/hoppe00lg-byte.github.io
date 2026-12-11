@@ -90,10 +90,11 @@ MOTIF_HINTS = [
 ]
 CAT_SCENE = {"economy": "square", "trade": "port", "ai": "city", "fire": "city", "world": "square",
              "property": "square", "energy": "grid", "health": "lab", "culture": "stage",
-             "investigative": "square"}
+             "trends": "stage", "investigative": "square"}
 CAT_MOTIF = {"economy": ["coins"], "trade": ["barrel"], "ai": ["chip"], "fire": ["pylon"],
              "world": ["barrel", "coins"], "property": ["house", "coins"], "energy": ["pylon"],
-             "health": ["vial"], "culture": ["stage"], "investigative": ["coins"]}
+             "health": ["vial"], "culture": ["stage"], "trends": ["stage", "coins"],
+             "investigative": ["coins"]}
 
 
 # ---------------------------------------------------------------- 기본

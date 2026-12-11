@@ -51,6 +51,10 @@ GROUPS = [
              "label": {"ko": "바이오·헬스", "en": "Health & Bio", "zh": "生物·健康", "ja": "バイオ・健康"}},
             {"key": "culture", "href": "index.html?cat=culture",
              "label": {"ko": "K-컬쳐·엔터", "en": "K-Culture", "zh": "韩流·文化", "ja": "Kカルチャー"}},
+            # 2026-12-11 사용자 확정: 커뮤니티(펨코·디시·더쿠·네이트판·엠팍·클리앙·보배드림+82쿡)
+            # 인기글에서 출발한 화제·트렌드 섹션.
+            {"key": "trends", "href": "index.html?cat=trends",
+             "label": {"ko": "화제·트렌드", "en": "Trends & Buzz", "zh": "热门话题", "ja": "話題・トレンド"}},
             {"key": "weekly", "href": "index.html?cat=investigative",
              "label": {"ko": "주간 탐사보도", "en": "Weekly investigations", "zh": "每周调查报道", "ja": "週刊調査報道"}},
         ],

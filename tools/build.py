@@ -1284,6 +1284,12 @@ def main():
         print("  사이트맵 페이지: " + " · ".join(build_sitemap_page.build()))
     except Exception as e:
         warnings.append(f"사이트맵 페이지를 만들지 못했습니다: {e}")
+    # 기사 하단 '관련 기사' 블록이 참조할 기사 목록(한국어).
+    try:
+        import seo_static as _seo
+        _seo.set_articles(articles)
+    except Exception as e:
+        warnings.append(f"관련 기사 목록 등록: {e}")
     write_article_pages(site, articles)
     # 기사 아카이브(4개국어 /a/) — 폴더 주소(/a/)가 404 가 되지 않도록 매 빌드마다 다시 씁니다.
     try:

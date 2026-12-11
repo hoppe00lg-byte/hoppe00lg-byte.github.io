@@ -310,6 +310,42 @@ CATEGORIES = {
         # 확장 슬롯 — K-Short Drama(세아 드라마) 채널이 재개되면 아래 주석을 풀고 URL만 넣는다.
         # ("유튜브 · 세아 K-Short Drama", "AI 배우로 만든 한국어 단편 드라마", "https://www.youtube.com/@<드라마 채널 핸들>"),
     },
+    # 2026-12-11 사용자 확정 — 커뮤니티 인기글에서 출발하는 화제·트렌드 섹션.
+    # 뉴스 헤드라인이 아니라 '지금 사람들이 실제로 싸우고 있는 주제'(스포츠 판정·취미 장비·
+    # 소비·자동차·IT·연예)를 잡고, 규정·통계·원문으로 팩트체크해 양쪽 시각을 함께 쓴다.
+    "trends": {
+        "label": "화제·트렌드",
+        "label_en": "TRENDS & BUZZ",
+        "label_zh": "热门话题",
+        "label_ja": "話題・トレンド",
+        "keywords_en": ("community hot post fandom hobby running camping fishing golf bicycle "
+                        "used car game esports idol controversy referee ticket").split(),
+        "keywords": ("커뮤니티 인기글 화제 논란 팬덤 덕질 취미 러닝 캠핑 낚시 골프 자전거 "
+                     "중고차 자동차 게임 이스포츠 아이돌 판정 티켓 예매 소비").split(),
+        "role": "화제·트렌드팀",
+        "feeds": ["YNA_SOCIETY", "YNA_CULTURE", "YNA_INDUSTRY"],
+        "queries": ["커뮤니티 인기글 화제", "프로야구 판정 논란", "러닝 캠핑 장비 논쟁"],
+        "primary": ["site:fmkorea.com", "site:theqoo.net", "site:clien.net"],
+        "queries_en": ["Korea community trending post", "KBO referee controversy"],
+        "cover_words": ["BUZZ", "THREAD", "FANDOM", "HOBBY", "TREND"],
+        "angle": ("오늘 커뮤니티(펨코·디시·더쿠·네이트판·엠팍·클리앙·보배드림, 보조 82쿡) 인기글에서 "
+                  "가장 뜨거운 스포츠·취미·생활 주제 하나를 잡아, 왜 지금 달아올랐는지와 규정·통계·원문으로 "
+                  "확인되는 사실, 양쪽 시각을 함께 쓴다. 게시글 제목과 게시판·시각·조회·댓글 수는 사실로 적되, "
+                  "커뮤니티 주장과 확인된 사실을 구분한다."),
+        # 커뮤니티 인기글 원문(오늘 날짜로 직접 확인). RSS 가 없어 build_source_pool 이 페이지를 읽는다.
+        "community": [
+            ("에펨코리아 포텐 터짐", "https://www.fmkorea.com/best"),
+            ("디시인사이드 실시간 베스트", "https://gall.dcinside.com/board/lists/?id=dcbest"),
+            ("더쿠 HOT", "https://theqoo.net/hot"),
+            ("네이트판 톡커들의 선택", "https://pann.nate.com/talk/ranking"),
+            ("MLBPARK 불펜", "https://mlbpark.donga.com/mp/b.php?b=bullpen&m=best"),
+            ("클리앙 모두의공원", "https://www.clien.net/service/board/park"),
+            ("보배드림 베스트글", "https://www.bobaedream.co.kr/list?code=best"),
+            ("82쿡 자유게시판", "https://www.82cook.com/entiz/enti.php?bn=15"),
+        ],
+        "tool": ("무료 주간 브리핑 구독", "https://insightbriefnews.com/pro.html"),
+        "tool_verb": "더 보기",
+    },
 }
 
 # 예약 슬롯(KST) — 하루 36편: 9개 섹션 × 4편.
@@ -320,7 +356,7 @@ SLOT_TIMES = sorted(
     [f"{h:02d}:40" for h in range(24)]
     + [f"{h:02d}:20" for h in range(0, 24, 2)]
 )
-CAT_ORDER = ["economy", "trade", "ai", "fire", "world", "property", "energy", "health", "culture"]
+CAT_ORDER = ["economy", "trade", "ai", "fire", "world", "property", "energy", "health", "culture", "trends"]
 
 
 def slot_category(index: int, day: datetime) -> str:
@@ -551,12 +587,39 @@ def fetch_feed(url: str, name: str, limit: int = 8) -> list[dict]:
     return out
 
 
+# ---------------------------------------------------------------- 커뮤니티 인기글 (화제·트렌드)
+def fetch_community_sources(cfg: dict, limit: int = 1400) -> list[dict]:
+    """커뮤니티 인기글 페이지를 오늘 날짜로 직접 읽어 근거 풀에 넣습니다.
+
+    RSS 가 없는 곳(펨코·디시·더쿠·네이트판·엠팍·클리앙·보배드림·82쿡)은
+    게시판 첫 화면을 읽어 '지금 올라온 글' 목록을 한 건으로 남깁니다.
+    모델은 이 목록에서 오늘의 주제 하나를 고르고, 원문 주소를 sources 에 적습니다.
+    """
+    out = []
+    for name, url in (cfg.get("community") or []):
+        try:
+            text = extract_readable(url)
+        except Exception as exc:  # noqa: BLE001
+            log(f"  ! 커뮤니티 읽기 실패({name}): {exc}")
+            continue
+        text = re.sub(r"\s+\n", "\n", (text or "").strip())
+        if len(text) < 80:
+            log(f"  ! 커뮤니티 인기글 비어 있음({name})")
+            continue
+        out.append({"title": f"오늘 인기글 목록 — {name}", "url": url, "source": name,
+                    "published": kst_now().strftime("%Y-%m-%d"),
+                    "excerpt": text[:limit], "kind": "커뮤니티 인기글"})
+    return out
+
+
 def build_source_pool(cat_id: str, exclude: set[str] | None = None) -> list[dict]:
     """근거 자료 풀. exclude 에는 오늘 같은 섹션에서 이미 쓴 자료 URL 을 넣어
     하루 4편이 같은 톱기사를 다시 쓰는 일을 막는다(자료가 모자라면 무시한다)."""
     cfg = CATEGORIES[cat_id]
     pool: list[dict] = []
     fresh_cutoff = (kst_now() - timedelta(days=30)).strftime("%Y-%m-%d")
+    for s in fetch_community_sources(cfg):
+        pool.append(s)
     for key in cfg.get("feeds", []):
         url, name = FEEDS[key]
         if url == "ARXIV":
@@ -594,6 +657,9 @@ def build_source_pool(cat_id: str, exclude: set[str] | None = None) -> list[dict
         title = s.get("title", "")
         text = title + " " + (s.get("excerpt") or "")
         sc = sum(3 for k in kws if k.lower() in title.lower()) + sum(1 for k in kws if k.lower() in text.lower())
+        # 커뮤니티 인기글은 이 섹션의 1차 자료라 키워드 점수와 무관하게 후보로 남긴다.
+        if str(s.get("kind", "")).startswith("커뮤니티"):
+            sc += 3
         if s.get("published", "") >= cutoff:
             sc += 2
         return sc
@@ -1097,6 +1163,20 @@ def extract_json(text: str) -> dict:
 
 
 # ---------------------------------------------------------------- 기사 쓰기
+COMMUNITY_RULE = """
+[커뮤니티 화제 기사 규칙 — 화제·트렌드 섹션]
+- 근거 자료의 '오늘 인기글 목록 — (커뮤니티)'에는 여러 커뮤니티의 게시판 첫 화면이 들어 있다.
+  그중 오늘 가장 뜨거운 주제 하나만 고른다. 두 곳 이상에서 같은 주제가 올라왔으면 그 사실을 근거로 쓴다.
+- 게시글 제목·게시판 이름·게시 시각·조회·댓글 수는 목록에 보이는 그대로만 적는다. 보이지 않으면 적지 않는다.
+- 닉네임·아이디·실명은 쓰지 않는다. '한 커뮤니티에서', '더쿠 HOT 게시판에서'처럼 게시판 단위로 적는다.
+- 커뮤니티의 주장과 확인된 사실을 구분한다. 확인된 사실은 규정·공시·통계·공식 발표로만 뒷받침하고 출처를 밝힌다.
+- 양쪽 시각을 한 절에서 함께 다룬다. 한쪽을 조롱하거나 편들지 않는다.
+- 본문 한 절에 '오늘 커뮤니티에서 올라온 것' 목록을 4~6건 넣는다. 각 항목은
+  '커뮤니티 게시판 — 제목 (시각 · 조회/댓글)' 형식의 한 줄로 쓰고, 그 줄 끝에 원문 주소 링크를 단다.
+- sources 에는 인용한 커뮤니티 게시판 주소와, 사실 확인에 쓴 공식·보도 자료를 함께 넣는다.
+"""
+
+
 PROMPT = """[작성 언어] ko — 본문·제목·소제목·요약·태그를 모두 한국어로 쓴다.
 당신은 탐사 웹진 '인사이트 브리프'(insightbriefnews.com)의 {label} 담당 기자다.
 오늘 {date} 자 {label} 기사 1편을 쓴다. 문체와 구성은 이 매체의 탐사보도 표준 기사
@@ -1104,7 +1184,7 @@ PROMPT = """[작성 언어] ko — 본문·제목·소제목·요약·태그를 
 
 [이 기사의 각도]
 {angle}
-
+{community_rule}
 [이 기사가 다룰 주제 — 이 하나만 깊게 쓴다]
 {main_item}
 다른 자료는 이 주제의 배경·대조·계산에만 쓰고, 관계없는 사건을 한 기사에 묶지 않는다.
@@ -1827,6 +1907,22 @@ def fact_check_pass(article: dict, pool: list[dict], today: str) -> list[str]:
     return out or ["검증자 판정: hold"]
 
 
+def pick_related_ids(articles: list[dict], cat_id: str, article_id: str, n: int = 3) -> list[str]:
+    """기사 하단 '관련 기사'에 쓸 기사 id — 같은 섹션 최신 → 나머지 최신 순.
+
+    기사 카드가 최신 순으로 놓이도록 publishedAt 내림차순으로 고른다.
+    """
+    ordered = sorted([x for x in (articles or []) if x.get("id")],
+                     key=lambda x: str(x.get("publishedAt") or ""), reverse=True)
+    out = [x["id"] for x in ordered if x.get("category") == cat_id and x["id"] != article_id][:n]
+    for x in ordered:
+        if len(out) >= n:
+            break
+        if x["id"] != article_id and x["id"] not in out:
+            out.append(x["id"])
+    return out[:n]
+
+
 def make_article(cat_id: str, pool: list[dict], articles: list[dict]) -> dict:
     cfg = CATEGORIES[cat_id]
     today = kst_now().strftime("%Y-%m-%d")
@@ -1840,6 +1936,7 @@ def make_article(cat_id: str, pool: list[dict], articles: list[dict]) -> dict:
     pool = ranked[:7]
     prompt = PROMPT.format(
         label=cfg["label"], label_en=cfg["label_en"], date=today, angle=cfg["angle"],
+        community_rule=COMMUNITY_RULE if cfg.get("community") else "",
         tool_name=tool_name, tool_url=tool_url, channels=channels,
         main_item=f"{pool[0]['title']} ({pool[0].get('source') or '출처'} · {pool[0].get('published') or '날짜 미상'})",
         sources=format_sources(pool), recent=recent_titles(articles, cat_id), article_id=tmp_id,
@@ -1988,6 +2085,8 @@ def make_article(cat_id: str, pool: list[dict], articles: list[dict]) -> dict:
         "summary": [s for s in (data.get("summary") or []) if isinstance(s, str)][:3],
         "body": body,
         "sources": src,
+        # 관련 기사 — 같은 섹션 최신 3편(없으면 다른 섹션 최신). 기사 하단 블록이 이 순서로 그린다.
+        "related": pick_related_ids(articles, cat_id, article_id),
     }
     fc = data.get("fact_check")
     if isinstance(fc, dict):

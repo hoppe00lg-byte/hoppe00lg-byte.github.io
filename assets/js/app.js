@@ -3041,12 +3041,19 @@
     var c = catOf(a.category);
     /* 본문을 다시 그리기 전에 정적 블록을 떼어 둡니다(아래에서 발자취 뒤로 옮겨 넣음). */
     var staticNext = root.querySelector('.ib-next');
-    var related = state.articles.filter(function (x) { return x.id !== a.id && x.category === a.category; });
-    if (related.length < 3) {
-      state.articles.forEach(function (x) {
-        if (x.id !== a.id && related.indexOf(x) === -1 && related.length < 3) related.push(x);
-      });
-    }
+    /* 관련 기사 — 기사에 related:[id…] 를 적어 두었으면 그 순서를 먼저 쓰고,
+       모자라면 같은 섹션 → 나머지 최신 순서로 채웁니다(2026-12-11 화제·트렌드 섹션). */
+    var related = [];
+    (Array.isArray(a.related) ? a.related : []).forEach(function (rid) {
+      var hit = state.articles.filter(function (x) { return x.id === rid; })[0];
+      if (hit && hit.id !== a.id && related.indexOf(hit) === -1 && related.length < 3) related.push(hit);
+    });
+    state.articles.forEach(function (x) {
+      if (related.length < 3 && x.id !== a.id && x.category === a.category && related.indexOf(x) === -1) related.push(x);
+    });
+    state.articles.forEach(function (x) {
+      if (related.length < 3 && x.id !== a.id && related.indexOf(x) === -1) related.push(x);
+    });
     related = related.slice(0, 3);
 
     root.innerHTML = '' +
@@ -3101,7 +3108,7 @@
       '</div>' +
       '<div class="container" style="max-width:1120px;padding-top:36px">' + promoHTML('b2b') + '</div>' +
       '<section class="related container" style="max-width:1120px;padding-top:36px;padding-bottom:10px">' +
-        '<div class="section-head"><h2>' + esc(LBL.related) + '</h2><div class="sh-right">' + esc(c.label) + '</div></div>' +
+        '<div class="section-head"><h2>' + esc(LBL.related) + '</h2><div class="sh-right">' + esc(Array.isArray(a.related) && a.related.length ? LBL.relatedSub : c.label) + '</div></div>' +
         '<div class="grid grid-3">' + related.map(cardHTML).join('') + '</div>' +
         toolsBlockHTML(a.category) +
       '</section>';

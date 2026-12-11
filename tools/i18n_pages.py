@@ -931,6 +931,12 @@ def build_lang_articles(lang, site, articles):
     out_dir = os.path.join(ROOT, lang, "a")
     os.makedirs(out_dir, exist_ok=True)
     made = set()
+    # 기사 하단 '관련 기사' 블록이 이 언어의 기사 목록을 참조하게 합니다.
+    try:
+        import seo_static as _seo
+        _seo.set_articles(articles)
+    except Exception as e:  # noqa: BLE001
+        print(f"  ! {lang} 관련 기사 목록: {e}")
     for a in articles:
         locales = C.article_locales(a)
         if lang not in locales:

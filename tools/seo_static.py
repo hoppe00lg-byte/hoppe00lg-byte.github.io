@@ -353,6 +353,64 @@ def next_path_block(article, lang="ko"):
         return ""
 
 
+# ---------------------------------------------------------------- 관련 기사 (2026-12-11)
+# 기사에 "related": ["기사id", …] 를 적어 두면 그 순서대로, 모자라면 같은 섹션 → 최신 순으로
+# 채워 기사 하단에 '관련 기사' 블록을 정적으로 그립니다(JS 가 켜지면 app.js 가 같은 내용을 다시 그림).
+ARTICLES = []
+RELATED_UI = {
+    "ko": ("관련 기사", "같은 주제의 다른 리포트"),
+    "en": ("Related stories", "More reports on this topic"),
+    "zh": ("相关报道", "同一主题的其他报道"),
+    "ja": ("関連記事", "同じテーマの他のレポート"),
+}
+
+
+def set_articles(articles):
+    """관련 기사 블록이 참조할 기사 목록(그 언어로 번역된 목록)을 등록합니다."""
+    global ARTICLES
+    ARTICLES = list(articles or [])
+
+
+def pick_related(a, n=3):
+    by_id = {x.get("id"): x for x in ARTICLES if isinstance(x, dict)}
+    out = []
+    for rid in (a.get("related") or []):
+        x = by_id.get(rid)
+        if x and x.get("id") != a.get("id") and x not in out:
+            out.append(x)
+    for x in ARTICLES:
+        if len(out) >= n:
+            break
+        if x.get("id") != a.get("id") and x.get("category") == a.get("category") and x not in out:
+            out.append(x)
+    for x in ARTICLES:
+        if len(out) >= n:
+            break
+        if x.get("id") != a.get("id") and x not in out:
+            out.append(x)
+    return out[:n]
+
+
+def related_block(site, a, lang="ko"):
+    items = pick_related(a)
+    if not items:
+        return ""
+    head, sub = RELATED_UI.get(lang, RELATED_UI["ko"])
+    cards = []
+    for x in items:
+        c = _cat(site, x.get("category"))
+        href = esc(str(x.get("id")) + ".html")
+        cards.append(
+            '<article class="card"><div class="kicker">' + esc(c.get("label")) + '</div>'
+            f'<h3><a href="{href}">{esc(x.get("title"))}</a></h3>'
+            f'<p class="deck">{esc(x.get("deck") or "")}</p>'
+            '<div class="meta"><span>' + esc(x.get("author") or "") + '</span><span class="dot"></span>'
+            '<span>' + esc(fmt_date(lang, x.get("publishedAt"))) + '</span></div></article>')
+    return ('<section class="related-inline" aria-label="' + attr(head) + '" style="margin-top:34px">'
+            '<div class="section-head"><h2>' + esc(head) + '</h2><div class="sh-right">' + esc(sub) + '</div></div>'
+            '<div class="grid grid-3">' + "".join(cards) + '</div></section>')
+
+
 def article_html(site, a, lang="ko"):
     """#article-root 안에 미리 그려 둘 기사 본문(JS 없이도 읽히는 정적 HTML)."""
     base = _base(site)
@@ -400,6 +458,7 @@ def article_html(site, a, lang="ko"):
         f'<div class="tip-box"><p><b>{esc(t["investigate"])}</b> {esc(t["tip"])}</p>'
         f'<a class="btn btn-sm btn-ghost" href="../contact.html#tip">{esc(t["tip_cta"])}</a></div></div>'
         + next_path_block(a, lang)
+        + related_block(site, a, lang)
         + "</div>"
         '<aside class="article-side"><nav class="toc" id="toc" aria-label="기사 목차"></nav></aside>'
         "</div>")

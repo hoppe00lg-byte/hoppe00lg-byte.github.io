@@ -81,6 +81,12 @@ window.__SITE__ = {
    "label": "K-컬쳐·엔터",
    "en": "K-CULTURE",
    "desc": "K-팝·드라마·웹툰·버추얼 아티스트 산업"
+  },
+  {
+   "id": "trends",
+   "label": "화제·트렌드",
+   "en": "TRENDS & BUZZ",
+   "desc": "커뮤니티에서 달아오른 스포츠·취미·생활 화제의 배경과 팩트"
   }
  ],
  "ticker": [

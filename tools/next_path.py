@@ -200,6 +200,8 @@ CAT_TOOLS = {
     "energy": ("market", "mfgcost"),
     "health": ("insurance", "salary"),
     "culture": ("creator", "music"),
+    # 화제·트렌드(2026-12-11) — 커뮤니티 화제를 읽은 뒤 바로 써 볼 수 있는 무료 도구.
+    "trends": ("creator", "links"),
 }
 
 # 스토어 상품 (tools/store_data.py 의 id·가격과 같게 유지)
