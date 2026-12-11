@@ -201,3 +201,16 @@
   .rs-badges{margin-top:11px;gap:5px}
   .rs-page .rs-tabs{margin-top:14px}
 }
+
+/* 와디즈 리워드 펀딩 배너 (IB:WADIZ-CTA — 계산기 바로 아래) */
+.ib-promo--wadiz{align-items:stretch;border-left:3px solid #ff5c39;background:linear-gradient(180deg,#fff8f5 0%,var(--paper-2) 100%)}
+.ib-promo--wadiz .ib-promo-kicker{color:#d8411c}
+.ib-promo--wadiz .ib-promo-title{max-width:44ch}
+.ib-promo--wadiz .ib-promo-spec{list-style:none;margin:3px 0 0;padding:0;display:flex;flex-direction:column;gap:4px}
+.ib-promo--wadiz .ib-promo-spec li{position:relative;padding-left:11px;font-size:12px;line-height:1.62;color:var(--ink-3);word-break:keep-all}
+.ib-promo--wadiz .ib-promo-spec li::before{content:"";position:absolute;left:0;top:.66em;width:4px;height:4px;border-radius:50%;background:#ff5c39}
+.ib-promo--wadiz .ib-promo-spec b{color:var(--ink);font-weight:800}
+@media (max-width:640px){
+  .ib-promo--wadiz .ib-promo-spec li{font-size:11.6px}
+  .ib-promo--wadiz .ib-promo-cta{width:100%;text-align:center}
+}
