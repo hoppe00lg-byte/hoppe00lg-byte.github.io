@@ -91,6 +91,10 @@ window.__SITE__ = {
  ],
  "ticker": [
   {
+   "text": "산업 데일리 12선 — 5,064 코스피와 6% 빠진 유가, 40조 원 펀드",
+   "articleId": "industry-daily-12-20261212"
+  },
+  {
    "text": "해외에서 먼저 뜬 것들 2호 — 5만 5,300건의 조롱과 18만 개의 티슈",
    "articleId": "overseas-early-signals-5-20261211"
   },
@@ -101,10 +105,6 @@ window.__SITE__ = {
   {
    "text": "산업 데일리 12선 — 4.00~4.25%로 올린 금리, 4.92%로 내린 10년물",
    "articleId": "industry-daily-12-20261210"
-  },
-  {
-   "text": "산업 데일리 12선 — 9,142억 자사주가 만든 2%, 사흘 뒤 FOMC",
-   "articleId": "industry-daily-12-20261209"
   }
  ],
  "editorNote": {
