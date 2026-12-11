@@ -334,6 +334,7 @@ CATEGORIES = {
                   "커뮤니티 주장과 확인된 사실을 구분한다."),
         # 커뮤니티 인기글 원문(오늘 날짜로 직접 확인). RSS 가 없어 build_source_pool 이 페이지를 읽는다.
         "community": [
+            # 에펨코리아는 데이터센터 IP 에 430 을 돌려줍니다(2026-12-11 확인). 실패하면 건너뜁니다.
             ("에펨코리아 포텐 터짐", "https://www.fmkorea.com/best"),
             ("디시인사이드 실시간 베스트", "https://gall.dcinside.com/board/lists/?id=dcbest"),
             ("더쿠 HOT", "https://theqoo.net/hot"),
@@ -588,6 +589,32 @@ def fetch_feed(url: str, name: str, limit: int = 8) -> list[dict]:
 
 
 # ---------------------------------------------------------------- 커뮤니티 인기글 (화제·트렌드)
+# 일부 커뮤니티(에펨코리아 등)는 봇 표기 UA 를 430 으로 막습니다. 인기글 목록은
+# 로그인 없이 공개된 첫 화면이므로, 목록을 읽을 때만 일반 브라우저 UA 로 한 번 더 시도합니다.
+BROWSER_UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+              "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36")
+
+
+def http_get_html(url: str, timeout: int = 25, retries: int = 1) -> str:
+    """공개 목록 페이지를 문자열로 읽습니다(브라우저 UA 우선, 실패하면 사내 UA)."""
+    for ua in (BROWSER_UA, UA):
+        try:
+            req = urllib.request.Request(url, headers={
+                "User-Agent": ua,
+                "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+                "Accept-Language": "ko-KR,ko;q=0.9,en;q=0.8",
+            })
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                raw = r.read()
+                if r.headers.get("Content-Encoding") == "gzip":
+                    import gzip
+                    raw = gzip.decompress(raw)
+                return raw.decode("utf-8", "ignore") if isinstance(raw, (bytes, bytearray)) else str(raw)
+        except Exception:  # noqa: BLE001
+            continue
+    raise RuntimeError(f"GET 실패 {url}")
+
+
 def fetch_community_sources(cfg: dict, limit: int = 1400) -> list[dict]:
     """커뮤니티 인기글 페이지를 오늘 날짜로 직접 읽어 근거 풀에 넣습니다.
 
@@ -597,13 +624,18 @@ def fetch_community_sources(cfg: dict, limit: int = 1400) -> list[dict]:
     """
     out = []
     for name, url in (cfg.get("community") or []):
+        parts = []
         try:
-            text = extract_readable(url)
+            parts.append(extract_readable(url) or "")
+        except Exception:  # noqa: BLE001
+            pass
+        try:
+            parts.append(strip_tags(http_get_html(url)))
         except Exception as exc:  # noqa: BLE001
             log(f"  ! 커뮤니티 읽기 실패({name}): {exc}")
-            continue
-        text = re.sub(r"\s+\n", "\n", (text or "").strip())
-        if len(text) < 80:
+        text = max(parts, key=len) if parts else ""
+        text = re.sub(r"[ \t]+", " ", text).strip()
+        if len(text) < 200:
             log(f"  ! 커뮤니티 인기글 비어 있음({name})")
             continue
         out.append({"title": f"오늘 인기글 목록 — {name}", "url": url, "source": name,
