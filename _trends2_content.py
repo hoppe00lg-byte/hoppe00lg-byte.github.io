@@ -180,4 +180,5 @@ KO_FACTCHECK = {
         "'My Moon My Meow' 주간 크리에이터 수는 자료에 따라 287명~472명으로 갈린다(집계사·시점 차이).",
         "SHIBUYA109 lab. 조사는 15~24세 여성 408명 표본이라 전체 세대로 일반화할 수 없다.",
     ],
+    "sources": KO_SOURCES,
 }
