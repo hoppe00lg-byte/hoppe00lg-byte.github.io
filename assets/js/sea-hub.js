@@ -51,6 +51,7 @@
      from the discography · mv: YouTube id · sh: Shorts id (if published)
      m: BGM moods · qm/qs/h: quiz tags and hook lyric (quiz songs only)  */
   var SONGS = [
+    { n: 45, ti: ['아직 우리 집인데', 'It's Still Our Home', 'まだ私たちの家なのに', '这还是我们的家'], g: 'krock', gk: 'K-록 발라드', mv: 'tax6Cfloh3U', sh: 'yBsTqY--XZU', m: ['night', 'rain', 'sad'], qm: ['piano', 'rain'], qs: ['rain', 'night'], h: ['아직 우리 집인데, 문패도 이모 이름인데', 'It's still our home — the nameplate still says Auntie', 'まだ私たちの家なのに、表札もおばさんの名前なのに', '这还是我们的家，门牌上也还是姑姑的名字'] },
     { n: 44, ti: ['천천히 해도 돼', 'Take Your Time, It's Fine', 'ゆっくりでいいよ', '慢慢来也可以'], g: 'krnb', gk: 'K-R&B 팝', mv: 'h8Yjz7KtKrM', sh: 'l9LGBicXXIQ', m: ['night', 'date', 'chill'], qm: ['flutter', 'night'], qs: ['night', 'cafe'], h: ['천천히 해도 돼, 나 오늘 안 바빠', 'Take your time, it's fine — I'm not busy tonight', 'ゆっくりでいいよ、私今日は暇だから', '慢慢来也可以，我今晚不忙'] },
     { n: 43, ti: ['그거 꺼내면 너 잘려', 'If You Pull It Out, You're Fired', 'それを出したら君がクビになる', '你拿出来就会被解雇'], g: 'electropop', gk: '전자 팝', mv: 'uDJFDRVGlwA', sh: 'TEplHQ5pNBg', m: ['night', 'date', 'chill'], qm: ['flutter', 'night'], qs: ['night', 'cafe'], h: ['그거 꺼내면 너 잘려', 'If you pull that out, you're the one who gets fired', 'それを出したら君がクビになる', '你拿出来就会被解雇'] },
     { n: 42, ti: ['너 먼저 흔들렸잖아', 'You Fell First', '先に揺れたのは君でしょう', '你先动摇了'], g: 'krnb', gk: 'R&B 팝', mv: 'z-hgddEDUxw', sh: '-nqM2RuQA34', m: ['night', 'date', 'chill'], qm: ['flutter', 'night'], qs: ['night', 'cafe'], h: ['너 먼저 흔들렸잖아', 'You were the one who wavered first', '先に揺れたのは君でしょう', '先动摇的人是你'] },
@@ -126,7 +127,7 @@
       bgmMv: 'MV', bgmShorts: '쇼츠', bgmCopy: '출처 복사', bgmCopied: '복사됨',
       bgmEmpty: '이 분위기의 곡을 준비 중입니다.',
       bgmNoteTitle: '쇼츠·릴스 배경음악으로 쓰기',
-      bgmNoteBody: '세아의 44곡은 유튜브에 공개된 그대로 쇼츠·릴스 배경음악으로 쓸 수 있습니다. 아래 조건만 지켜 주세요.',
+      bgmNoteBody: '세아의 45곡은 유튜브에 공개된 그대로 쇼츠·릴스 배경음악으로 쓸 수 있습니다. 아래 조건만 지켜 주세요.',
       bgmRules: [
         '<b>유튜브 쇼츠</b> — 각 곡의 쇼츠에서 ‘리믹스(동영상·오디오)’로 바로 붙여 쓸 수 있습니다. 리믹스 버튼이 보이지 않으면 사연함으로 알려 주세요. 열어 드립니다.',
         '<b>수익화 채널</b> — 광고가 붙는 채널에서도 사용할 수 있습니다.',
