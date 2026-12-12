@@ -220,8 +220,8 @@ for lang, ov in OVERRIDES.items():
     for a in arts:
         if a.get("id") == AID:
             for k in ("title", "deck", "body"):
-                a[k] = ov[k].replace("(IMG)", IMG)
-            a["summary"] = [x.replace("(IMG)", IMG) for x in ov["summary"]]
+                a[k] = ov[k].replace("(IMG)", "(" + IMG + ")")
+            a["summary"] = [x.replace("(IMG)", "(" + IMG + ")") for x in ov["summary"]]
             a["tags"] = list(ov["tags"])
             hit += 1
     json.dump(arts, open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
