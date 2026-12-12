@@ -91,6 +91,10 @@ window.__SITE__ = {
  ],
  "ticker": [
   {
+   "text": "산업 데일리 12선 — 5,064 코스피와 17% 코어위브 채권, 15일 G20",
+   "articleId": "industry-daily-12-20261213"
+  },
+  {
    "text": "산업 데일리 12선 — 5,064 코스피와 6% 빠진 유가, 40조 원 펀드",
    "articleId": "industry-daily-12-20261212"
   },
@@ -101,10 +105,6 @@ window.__SITE__ = {
   {
    "text": "산업 데일리 12선 — 5,351 코스피와 1,586포인트 빠진 다우",
    "articleId": "industry-daily-12-20261211"
-  },
-  {
-   "text": "산업 데일리 12선 — 4.00~4.25%로 올린 금리, 4.92%로 내린 10년물",
-   "articleId": "industry-daily-12-20261210"
   }
  ],
  "editorNote": {
