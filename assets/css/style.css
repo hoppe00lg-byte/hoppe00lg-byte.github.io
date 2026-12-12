@@ -380,7 +380,7 @@ body.is-filtered .section-head{padding-bottom:18px;margin-bottom:28px}
 .summary{background:var(--paper-2);border-left:3px solid var(--accent);padding:22px 26px 20px;margin-bottom:34px}
 .summary h2{font-size:12px;font-weight:800;letter-spacing:.16em;color:var(--accent);margin-bottom:12px;font-family:var(--sans)}
 .summary ol{counter-reset:s;display:flex;flex-direction:column;gap:10px}
-.summary li{display:grid;grid-template-columns:20px 1fr;gap:8px;font-size:13.5px;line-height:1.65;color:var(--ink-2);word-break:keep-all}
+.summary li{display:grid;grid-template-columns:20px minmax(0,1fr);gap:8px;overflow-wrap:anywhere;font-size:13.5px;line-height:1.65;color:var(--ink-2);word-break:keep-all}
 .summary li::before{counter-increment:s;content:counter(s);font-family:var(--serif);font-weight:700;color:var(--accent);font-size:13px;line-height:1.7}
 
 .article-body{font-size:18px;line-height:1.92;color:var(--ink-2);letter-spacing:-.012em;word-break:keep-all}
