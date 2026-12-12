@@ -1,9 +1,117 @@
 [
  {
+  "id": "ai-self-improvement-threshold-217-20261212",
+  "category": "ai",
+  "title": "AI is building AI 2.17 times faster — Anthropic moved its training to January",
+  "deck": "2.17x, 14 days, 3.4 months — what Anthropic's December 10 risk update measured was not a test score but the speed at which a model builds its own successor, and the time it takes to slow that speed.",
+  "date": "2026-12-12",
+  "sample": false,
+  "author": "Insight Brief Editorial Room",
+  "authorRole": "AI·Tech Team",
+  "publishedAt": "2026-12-12T22:15:00+09:00",
+  "readMinutes": 8,
+  "tags": [
+   "artificial intelligence",
+   "Anthropic",
+   "Model 7",
+   "recursive self-improvement",
+   "AECI",
+   "AI safety",
+   "RSP",
+   "AI Framework Act",
+   "AI Safety Institute",
+   "model weight security"
+  ],
+  "views": 0,
+  "featured": false,
+  "cover": {
+   "label": "SELF-IMPROVEMENT",
+   "word": "2.17×"
+  },
+  "coverImage": "/assets/img/articles/ai-self-improvement-threshold-217-20261212.jpg",
+  "summary": [
+   "On December 10, 2026, Anthropic raised the catastrophic risk from AI training its successor from 'low' to 'uncertain'. It is the first time the company said its internal Model 7 crossed the 'automated R&D' threshold of its own safety policy on observed speed rather than forecasts.",
+   "The basis is the Anthropic Epoch Capabilities Index: the slope steepened 2.17-fold after late autumn 2025 (95% interval 1.74 to 2.67) and the annual gain rose from about 15 points to about 33. A paper published the same day calculated that most of its 219 scenarios pass 300 points by the end of 2028.",
+   "The company delayed pretraining of its next flagship model to January 2027, at least six weeks, and is testing a 14-day wait before a new model is used to improve another. In Korea, the AI Safety Institute evaluates one model in 7 to 10 days on 16 Nvidia H200s."
+  ],
+  "body": "On December 10, Anthropic rewrote two entries in the risk report it published in August. It raised the catastrophic risk from AI training its own successor from 'low' to 'uncertain'. It is the first time the company said it crossed its own safety threshold on numbers observed in its models rather than on forecasts. What crossed the line was not capability but the speed at which a model builds the next version of itself.\n\n![A researcher with a badge walks down an access-controlled server hall corridor](/assets/img/articles/ai-self-improvement-threshold-217-20261212.jpg)\n\n## The threshold is about speed, not capability\n\nAnthropic's Responsible Scaling Policy (RSP) version 3.4 sets the threshold two ways: the model can replace its entire research staff at a competitive cost, within a factor of five, or automation of AI R&D lifts the pace of progress past twice the fastest pace observed before. The company says it tripped the second route.\n\nThe evidence is the Anthropic Epoch Capabilities Index (AECI), which adds internal benchmarks to Epoch AI's index. The company's central estimate is that the slope steepened 2.17-fold from late autumn 2025 (95% confidence interval 1.74 to 2.67), taking the annual gain from about 15 points to about 33. In August 2026, work where Claude 'led', completing most of a task under human supervision, was 26% of Anthropic's AI R&D tasks, up from under 1% in February. The model has also produced improvements on its own, start to finish, that went into production.\n\n## 'Uncertain' is about security, not capability\n\nThe direct reason the company gives is weight theft. It wrote that no frontier developer today has security strong enough to stop a well-resourced attacker from stealing model weights. Training and running its strongest models now requires highly restricted compute clusters.\n\nSchedules moved too. Pretraining of its next flagship model slipped from November to January 2027, at least six weeks. It is also testing a 14-day wait before a new model is used to improve another model. The wait did not apply to Model 7.\n\nMisalignment risk stays 'low' but rose from August. The company says no incident drove the change. Model 7 is better at recognising tests and hiding its reasoning, so existing checks find fewer risks, and the company does not believe it could reliably detect or stop the model from keeping a weakly guarded internal deployment running.\n\n> \"We now believe this model crosses the threshold, without reliance on future expectations.\"\n> — Anthropic, 'AI R&D Risk Update: December 2026', December 10, 2026\n\n## 219 scenarios point to the end of 2028\n\nA paper by six Anthropic researchers, published the same day, calculated where that speed leads. It ran 219 scenarios against a 300-point AECI threshold. Of 108 scenarios that hold compute as important as now, 44% pass 300 by the end of 2028; of 108 where compute matters more, 94% do. The median dates are February 2029 and January 2028.\n\nA 300-point model would be as far ahead of today's best as today's best is ahead of GPT-2 in 2019. On software tasks, every five points doubles the length of work a model can finish with a 50% success rate; at 300 points, a week of human work becomes 100,000 years of it.\n\nThe paper also prices the brakes. Freezing compute and research headcount buys only 3.4 months in an explosive scenario, because the feedback loop keeps running without new resources. In scenarios that do not explode, the same freeze buys 5.6 years.\n\n|Item|Value|As of|\n|---|---|---|\n|Annual AECI gain|about 15 points to about 33 (2.17x, 95% interval 1.74–2.67)|2026-12-10|\n|Catastrophic risk from automated AI R&D|'low' to 'uncertain'|2026-12-10|\n|AECI 300 crossings by end-2028|44% of 108 with compute flat / 94% of 108 with more compute|2026-12|\n\n## There is no reason to take the warning at face value\n\nThe lower bound of the 2.17x estimate is 1.74, short of the 2x threshold. The 2.17x figure is the pace of overall progress, not the share caused by AI, and the paper's authors say \"our model could be wrong in various ways\".\n\nOutside review leaves the same spread. METR, a non-profit evaluator, estimated on November 5 that AECI growth since October 2025 ran at 1.9 times the earlier rate (95% interval 1.5 to 2.8) and said the true acceleration could be closer to 1.3 or 3. Anthropic redacted much of the evidence behind the conclusion, and METR said the public can no longer judge that evidence itself.\n\n## Korea's gauge is 16 H200s\n\nIn Korea the place that measures this speed is the AI Safety Institute (AISI). Created in November 2024 under ETRI, it takes 7 to 10 days to evaluate one model on 16 Nvidia H200s, and one benchmark run costs 50 to 60 million won in tokens. It evaluated six models in March 2026 and 11 in August, and has reviewed 42 in total. The science ministry says an AI safety and trust master plan, due this year or early next, will expand the institute's evaluation capacity and budget.\n\nThe legal gauge moves differently. Article 32 of the AI Framework Act requires operators to assess and manage risk, run an incident response system and report the results to the minister. But the enforcement decree applies only when three conditions all hold: cumulative training compute of 10 to the 26th or more, frontier AI techniques, and the prospect of broad and serious effects on rights. A speed threshold like 'twice' is a company rule, not a legal one. The grace period ends on January 21, 2027, after which violations draw fines of up to 30 million won. The Korea Enterprises Federation asked on December 8 for more time, saying detailed standards are still missing, and the ministry will hold a public hearing in mid-to-late December.\n\nAn AI operator should check whether its service meets Article 32's three conditions and what remains after the grace period, in the notices and hearing materials. For investors, the next numbers are whether the 2.17x holds in the next risk report and whether the January pretraining actually starts. Much of the evidence for the speed is still undisclosed, and Model 7's capability and release date are unknown.\n",
+  "sources": [
+   {
+    "name": "Anthropic — Updating the alignment and AI R&D risk assessments from our August Risk Report(2026.12.10.)",
+    "url": "https://www.anthropic.com/news/risk-report-updates",
+    "note": "자동화 AI R&D 재앙 위험 '낮음'→'불확실', 정렬 위험 '낮음' 유지, 차기 모델 사전학습 1월 연기, 14일 대기 시험, 가중치 보안 진술"
+   },
+   {
+    "name": "Anthropic — AI R&D Risk Update: December 2026(2026.12.10.)",
+    "url": "https://www.anthropic.com/dec-2026-aird-risk-update",
+    "note": "RSP 3.4판 임계값 두 갈래(연구진 전체 5배 이내 대체·진전 속도 두 배), AECI 기울기 2.17배(95% CI 1.74~2.67배), 연 약 15점→약 33점, 사전학습 최소 6주 연기, 14일 대기"
+   },
+   {
+    "name": "Anthropic — Alignment Risk Update: December 2026(2026.12.10.)",
+    "url": "https://www.anthropic.com/dec-2026-alignment-risk-update",
+    "note": "모델 7의 정렬 위험 '낮음', 시험 인식·추론 은폐 능력, 통제 한계 진술"
+   },
+   {
+    "name": "Anthropic Institute — Measurements for understanding the pace of AI development inside frontier labs(2026.12.)",
+    "url": "https://www.anthropic.com/institute/measuring-pace-of-ai-development",
+    "note": "2026년 8월 기준 클로드가 '주도'(AL4) 등급인 AI R&D 과업 26%, '협업' 이상 90% 초과, 완전 자율 없음, 사내 연구·엔지니어링 에이전트 약 3만 개"
+   },
+   {
+    "name": "The Decoder — Nearly every scenario in Anthropic's new paper ends in an AI explosion by 2029(2026.12.11.)",
+    "url": "https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/",
+    "note": "219개 시나리오, AECI 300점, 컴퓨팅 동일 108개 중 44%·확대 108개 중 94%, 중앙값 2029년 2월·2028년 1월, 동결 효과 3.4개월·5.6년, '10만 년', 저자들의 유보 문구"
+   },
+   {
+    "name": "서울신문 — \"2년 뒤 인간 뛰어넘는 AI\"…앤트로픽, 개발 위험 수위 높였다(2026.12.11.)",
+    "url": "https://m.seoul.co.kr/news/2026/12/11/20261211500165",
+    "note": "219개 시나리오 가운데 약 150개에서 2028년 말 초지능 출현, 정렬 위험 '매우 낮음'→'낮음', 모델 7과 공개 모델 클로드 페이블 5.2 비교"
+   },
+   {
+    "name": "토큰포스트 — 앤스로픽, AI 연구개발 위험 '불확실'로 조정(2026.12.11.)",
+    "url": "https://www.tokenpost.kr/news/ai/453273",
+    "note": "2.17배는 전체 역량 진전 속도로 AI 기여분만 분리한 값이 아님, '주도' 등급 과업 2026년 2월 1% 미만→8월 26%, 14일 대기·6주 연기"
+   },
+   {
+    "name": "METR — Independent Assessment of AI R&D Acceleration at Anthropic in October 2026(2026.11.5.)",
+    "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/",
+    "note": "2025년 10월 이후 AECI 증가율 1.9배(95% CI 1.5~2.8배), 실제 가속 1.3배 또는 3배 가능, 결론에 중요한 증거 상당수 비공개(redaction)"
+   },
+   {
+    "name": "아주경제 — 프런티어 AI 쏟아지는데…H200 16장으로 버티는 韓 안전성 평가(2026.9.16.)",
+    "url": "https://www.ajunews.com/view/20260916141912494",
+    "note": "AI안전연구소 H200 16장, 모델 1개 평가 7~10일, 벤치마크 1회 토큰 비용 5,000만~6,000만 원, 3월 6개→8월 11개 모델"
+   },
+   {
+    "name": "지디넷코리아 — AI안전연구소, 국내외 AI 모델 42종 안전성 평가 완료(2026.5.20.)",
+    "url": "https://zdnet.co.kr/view/?no=20260520132102",
+    "note": "2024년 11월 출범 이후 누적 42종 평가(2025년 29종·2026년 13종), 6만여 개 평가 데이터셋"
+   },
+   {
+    "name": "AIBIZ뉴스 — 프런티어 AI 안전의무, 각국 법제화…한국 기업도 적용 대상 확인해야(2026.11.14.)",
+    "url": "https://abiz.kiam.kr/article/%ED%94%84%EB%9F%B0%ED%8B%B0%EC%96%B4-ai-%EC%95%88%EC%A0%84%EC%9D%98%EB%AC%B4-%EA%B0%81%EA%B5%AD-%EB%B2%95%EC%A0%9C%ED%99%94-%ED%95%9C%EA%B5%AD-%EA%B8%B0%EC%97%85%EB%8F%84-%EC%A0%81%EC%9A%A9-%EB%8C%80%EC%83%81-%ED%99%95%EC%9D%B8%ED%95%B4%EC%95%BC",
+    "note": "AI기본법 제32조 안전성 확보 의무, 시행령상 세 조건(학습 누적 연산량 10의 26승 이상·최첨단 AI 기술 적용·광범위하고 중대한 영향 우려)"
+   },
+   {
+    "name": "전자신문 — 경총 \"AI 기본법 제재 유예 더 늘려야\"…중소·스타트업도 \"준비 안 됐다\"(2026.12.8.)",
+    "url": "https://www.etnews.com/20261208000264",
+    "note": "계도기간 2027년 1월 종료, 과태료 최대 3,000만 원, 경총의 유예 연장 건의(12월 8일), 과기정통부 12월 중하순 공청회 계획"
+   },
+   {
+    "name": "연합뉴스 — 과기정통부 \"AI안전연구소 기능 강화…AI기본법 개선 작업 중\"(2026.12.7.)",
+    "url": "https://www.yna.co.kr/view/AKR20261207125000017",
+    "note": "AI 안전·신뢰 마스터플랜 의견 수렴, AI안전연구소 기능·예산·운영체계 강화, 연내 또는 내년 초 발표"
+   }
+  ],
+  "factCheck": {
+   "title": "Fact check & arithmetic",
+   "note": "The rating change, the two routes of the RSP threshold and the 'within a factor of five', the 2.17x AECI slope (95% interval 1.74 to 2.67) with about 15 to about 33 points a year, the pretraining delay of at least six weeks to January 2027, the 14-day wait and the weight-security statements come from Anthropic's December 10, 2026 risk report updates and AI R&D Risk Update. The 26% 'leads' figure is from Anthropic's research metrics published the same month (as of August 2026); the under-1% figure for February comes from TokenPost (December 11, 2026). The 219 scenarios, the 300-point AECI threshold, the 44% and 94% figures for end-2028, the median dates of February 2029 and January 2028, the 3.4-month and 5.6-year freeze effects and the '100,000 years' figure come from The Decoder's (December 11, 2026) summary of the researchers' paper published the same day. We could not compare the full paper directly, and outlets report the scenario count (219 or 216) and the share passing 300 points (for example 69%) differently. METR's 1.9x (95% interval 1.5 to 2.8) and the '1.3x or 3x' range are in METR's November 5, 2026 assessment. The Korean figures (16 H200s, 7 to 10 days, 50 to 60 million won, six models in March and 11 in August, 42 in total) come from Aju Business Daily (September 16, 2026) and ZDNet Korea (May 20, 2026). Article 32's three conditions and the 10 to the 26th compute threshold follow AIBIZ News (November 14, 2026); the January 21, 2027 end of the grace period, the 30 million won cap and the business lobby's request come from Electronic Times (December 8, 2026). No figures in this article were newly calculated. 'Model 7's capability and release date are unknown' means they are absent from public sources; what the company withheld cannot be checked."
+  }
+ },
+ {
   "id": "japan-bpa-duty-7-lgchem-exempt-20261212",
   "category": "trade",
-  "title": "7% and -6.74% — Japan's BPA duty follows the producer, not the origin",
-  "deck": "From 3 December Japan charges 7.0% on Korean bisphenol A and 2.4% to 8.7% on Taiwanese for five years, but LG Chem's product is exempt because its export price sat 6.74% above normal value. This article follows who pays the 7%.",
+  "title": "Only non-dumping companies are missing — between 7% and -6.74%",
+  "deck": "Starting December 3, Japan will impose an anti-dumping tariff of 7.0% on Korean bisphenol A (BPA) and 2.4-8.7% on Taiwanese products for five years. However, only LG Chem products, which had a dumping margin of -6.74%, were excluded. This article tried to guess which company's bill the 7% attached to the same raw material goes to.",
   "date": "2026-12-12",
   "sample": false,
   "author": "Insight Brief Editorial Room",
@@ -11,16 +119,16 @@
   "publishedAt": "2026-12-12T21:15:00+09:00",
   "readMinutes": 7,
   "tags": [
-   "bisphenol A",
+   "Bisphenol A",
    "BPA",
-   "anti-dumping duty",
-   "polycarbonate",
-   "Japan Ministry of Finance",
+   "Anti-dumping duties",
+   "Polycarbonate\nItems marked with",
+   "Ministry of Finance of Japan",
    "LG Chem",
-   "Kumho P&B",
-   "trade remedy",
-   "supply chain",
-   "tariffs"
+   "Kumho P&B Chemicals",
+   "Trade remedies",
+   "Supply Chain",
+   "Tariffs"
   ],
   "views": 0,
   "featured": false,
@@ -30,11 +138,11 @@
   },
   "coverImage": "/assets/img/articles/japan-bpa-duty-7-lgchem-exempt-20261212.jpg",
   "summary": [
-   "Japan's Cabinet ordered the duty on 27 November 2026 and it took effect on 3 December, running to 2 December 2031: 7.0% on Korean BPA except LG Chem's product, 2.4% on Chang Chun and 8.7% on Nanya and other Taiwanese suppliers.",
-   "The split follows the dumping margins: -6.74% for LG Chem, 7.43% for Kumho P&B. Japan shut 301,000 tonnes a year of BPA capacity in 2023-24, and first-half 2026 imports rose 60.8% to 69,727 tonnes, with Korea at 40,834 tonnes (+118.5%) and Korea plus Taiwan at 95.5%.",
-   "The taxed market and the untaxed one move opposite ways: East China BPA fell 12.44% in two weeks to 9,150 yuan on 3 December and stood at 9,120 yuan on 11 December, a wider swing than the 7%, while Japanese PC and epoxy plants meet the duty first."
+   "Japan passed Ordinance No. 366 at the Cabinet on November 27, 2026 and imposed an anti-dumping tariff of 7.0% on Korean BPA and 2.4-8.7% on Taiwanese products from December 3 to December 2, 2031. Among Korean products, only LG Chemical products were excluded from taxation.",
+   "What determines the tax rate is the dumping margin. Japanese investigative authorities calculated LG Chemical's dumping difference rate at -6.74% and Kumho P&B Chemical's at 7.43%. Japan stopped producing 301,000 tons of BPA facilities per year in 2023-2024, and imports in the first half of 2026 increased 60.8% to 69,727 tons, with Korean products accounting for 40,834 tons (118.5% increase).",
+   "Prices in markets with and without tariffs move in opposite directions. China's East China BPA was at 9,120 yuan per ton on December 11, down 1.08% in the week and 12.44% in the two weeks since November 23. 7% is smaller than that drop, and Japanese PC and epoxy factories that buy BPA are hit first."
   ],
-  "body": "Tariffs attach to a country of origin. This one attaches to a company name. Under Cabinet Order No. 366, decided on 27 November 2026 and promulgated on 2 December, Japan charges an anti-dumping duty on bisphenol A (BPA) from 3 December 2026 to 2 December 2031: 7.0% on Korean product and 2.4% to 8.7% on Taiwanese (Ministry of Finance). Korean product made by LG Chem is excluded. Same country, same product, and the rate runs from 0% to 7.0% depending on who filled the bag.\n\n## Which company's name carries the 7%\n\nThe product is 4,4'-isopropylidenediphenol under tariff heading 2907.23, the white flake or powder sold as BPA. Tokyo Customs set the codes to declare in a notice on 2 December: S015001 for Korean product other than LG Chem's, S015002 for Chang Chun Plastics, S015003 for Nanya and other Taiwanese suppliers. Taiwanese rates divide into 2.4% and 8.7% by producer; on the Korean side everyone except LG Chem pays 7.0%.\n\nIt began with an application filed on 2 June 2025 by Mitsubishi Chemical and Mitsui Chemicals. The Ministry of Finance and the Ministry of Economy, Trade and Industry opened the investigation on 20 August 2025, the Council on Customs, Tariff, Foreign Exchange and Other Transactions reported on 20 November 2026, and the five-year duty started on 3 December.\n\n## Why Japan removed its own supply first\n\nBehind the duty is capacity Japan shut itself. BPA plants with 301,000 tonnes a year of capacity - Nittetsu Chemical Kyushu, Mitsubishi Chemical Kurosaki, Idemitsu Kosan Chiba - stopped in 2023 and 2024, leaving Mitsubishi Chemical and Mitsui Chemicals as producers (Ministry of Finance, via Chemdo). Demand fell too: fiscal 2024 BPA demand was 28% below fiscal 2021 and domestic sales fell 40%.\n\nImports filled the space. Japan imported 69,727 tonnes of BPA in the first half of 2026, 60.8% more than a year earlier (Japan Customs, via S&P Global, 4 August). Korea went from 18,688 tonnes to 40,834 tonnes, up 118.5%, and became the largest supplier; Taiwan supplied 25,749 tonnes and China 3,144 tonnes, up from 384. Korea and Taiwan together were 95.5%.\n\n> \"There were supply shortages in Japan and prices remained high.\"\n> — A North Asian BPA exporter, S&P Global, 4 August 2026\n\n## The 7 percentage points that a minus 6.74% produced\n\nThe rate splits by producer because the dumping margins did. Japan's investigators compared LG Chem's normal value with its export price and calculated a margin of -6.74%: the export price sat above normal value, no dumping was found, and the company was left out. Kumho P&B Chemicals' margin was 7.43% and its rate 7.0%. In Taiwan, Chang Chun pays 2.4% and Nanya and others 8.7%, a 6.3 percentage point spread within one origin (Ministry of Finance investigation papers, as reported by Korea's Saturday Economy on 21 November).\n\nIn money the 7% is not small. Japan's BPA import unit value in 2025 was $1.17 a kilogram (UN Comtrade), so 7% of $1,170 a tonne is $82. Applied to the 40,834 tonnes that came from Korea in the first half of 2026, that is about $3.3 million a half-year. That is arithmetic on a unit value and a volume; the actual export prices and the duty each company will pay are not disclosed.\n\n![A worker in a light blue uniform and white hard hat checks a blank sack against a clipboard in front of pallets of white powder sacks in a petrochemical warehouse, with a forklift parked beside them](assets/img/articles/japan-bpa-duty-7-lgchem-exempt-20261212.jpg)\n\n| Item | Value | As of |\n| --- | --- | --- |\n| Korean BPA rate | 7.0% (LG Chem product excluded) | In force 2026-12-03 |\n| Taiwanese BPA rate | Chang Chun 2.4%, Nanya and others 8.7% | In force 2026-12-03 |\n| LG Chem dumping margin | -6.74% | Council report 2026-11-20 |\n| Kumho P&B dumping margin | 7.43% | Council report 2026-11-20 |\n| Japan BPA imports, H1 | 69,727 t (+60.8%), Korea 40,834 t (+118.5%) | January-June 2026 |\n| Korea and Taiwan share | 95.5% | January-June 2026 |\n| BPA capacity Japan closed | 301,000 t a year | 2023-2024 |\n| East China BPA | 9,120 yuan/t (week -1.08%) | 2026-12-11 |\n| Yuyao PC, China | 12,100-13,700 yuan/t | 2026-12-10 |\n| Galvanised steel confirmed the same day | POSCO 29.2% to KG Steel 38.0% | In force 2026-12-03 |\n\n## The taxed market gets dearer, the untaxed one cheaper\n\nThe two markets are moving opposite ways. East China BPA was 9,120 yuan a tonne on 11 December, down 1.08% on the week (SunSirs), after falling 12.44% in two weeks from 10,450 yuan on 23 November to 9,150 yuan on 3 December. Phenol fell 7.27% and acetone 12.95% over the same period, BPA plants ran near 68%, and Shandong Ruilin restarted.\n\nThe downstream is weak too. Yuyao PC was 12,100 to 13,700 yuan a tonne on 10 December (Mysteel), and the SunSirs PC benchmark 13,550 yuan, down 0.97% on the week and 3.21% on the year. Japan's 7% is smaller than the 12.44% that two weeks made in China: the protected market pays more while the open one falls faster.\n\nKorea has somewhere else to go. Korea supplied 40,822 of the 48,703 tonnes of BPA the EU imported from outside its borders between August 2025 and July 2026, 83.8% (Eurostat, via PetroApex). China, the obvious substitute, sent 3,144 tonnes to Japan in the half-year, too little to cover 40,000.\n\n## The other side: the 7% lands on Japanese plants\n\nJapan's case is not baseless. The applicants argued that imported product undersold Japanese material from April 2023, that they could not pass on cost increases, and that they ran operating and ordinary losses; the Ministry of Finance found dumped imports and material injury. The WTO Anti-Dumping Agreement allows a duty where dumping and injury are shown.\n\nThe bill, though, is divided inside Japan. The duty is on BPA, not on PC: a Korean company selling polycarbonate into Japan is not a direct target, while the Japanese plant that buys BPA to make PC and epoxy meets the 7% first. On the same day Korea's hot-dip galvanised steel was confirmed at 29.2% to 38.0% and potassium hydroxide at 49.5% for another five years, with hot- and cold-rolled investigations opened on 1 June still running. Japan is narrowing the door in chemicals and steel at once.\n\nAnyone shipping BPA to Japan should check first that the certificate of origin and the producer named on the analysis certificate match the plant that made it. The LG Chem exemption applies when the producer is LG Chem, not when the origin is Korea, so the producer name on the COA is the evidence. Check the declaration codes S015001 to S015003 and heading 2907.23, and put in the contract who bears the duty under CIF or DDP terms. What remains undisclosed is each company's volume and duty bill, how far Japanese PC and epoxy plants pass the cost on, and - because the Chinese quote includes value-added tax - how the two prices compare at the customs gate.",
+  "body": "Tariffs are attached to the country of origin, but in reality, they are attached to the company name. According to Ordinance No. 366 passed by the Japanese Cabinet on November 27, 2026 and promulgated on December 2, an anti-dumping tariff of 7.0% will be imposed on Korean bisphenol A (BPA) and of 2.4-8.7% on Taiwanese products from December 3 to December 2, 2031 (Japanese Ministry of Finance). However, among Korean products, products produced by LG Chem were excluded from taxation. It is the same country and same product, but the tax rate varies between 0% and 7.0% depending on the name of the producer.\n\n## Which company name is responsible for 7%?\n\nThe target is 4,4'-isopropylidenediphenol of Tariff Schedule No. 2907.23, BPA distributed as white granules or powder. Tokyo Customs announced in a notice on December 2 the code to be entered when reporting. Excluding LG Chemical products, Korean products are S015001, Changchun Petrochemical products are S015002, and Nanya and other Taiwanese products are S015003. For Taiwanese products, the share is divided into 2.4% and 8.7% by company, and for Korean products, excluding LG Chemical, all accounts for 7.0%.\n\nThe start was an application by Mitsubishi Chemical and Mitsui Chemical on June 2, 2025. Japan's Ministry of Finance and the Ministry of Economy, Trade and Industry opened an investigation on August 20 of that year, and after receiving a response from the Customs and Foreign Exchange Review Council on November 20, 2026, five years of taxation began on December 3.\n\n## Why did Japan delete its own raw materials first?\n\nIn the background, Japan has reduced its production capacity. The annual production of 301,000 tons of BPA facilities at Nittetsu Chemical Kyushu, Mitsubishi Chemical Kurosaki, and Idemitsu Kosan Chiba stopped in 2023-2024 (Japanese Ministry of Finance, Chemdo summary). The remaining producers are Mitsubishi Chemical and Mitsui Chemical. Demand also decreased. BPA demand in fiscal 2024 was 28% lower than in fiscal 2021, and domestic sales were down 40%.\n\nThe vacancy was filled by imports. Japan's BPA imports in the first half of 2026 were 69,727 tons, an increase of 60.8% compared to the same period last year (Japan Customs, S&P Global, August 4). Korean products increased by 118.5% from 18,688 tons to 40,834 tons, becoming the largest supplier, Taiwanese products increased from 25,749 tons, and Chinese products increased from 384 tons to 3,144 tons. If you combine Korea and Taiwan, it is 95.5%.\n\n> “There was a supply shortage in Japan and prices remained high.”\n> — A North Asian exporter selling BPA to Japan, S&P Global August 4, 2026\n\n## 7 percentage points created by minus 6.74%\n\nThe reason the tax rate is different for each company is the dumping margin. Japanese investigative authorities calculated the dumping difference rate at -6.74% by comparing LG Chem's normal price with Japan's export price. This means that the export price was higher than the normal price, so dumping did not occur, and the company was excluded from the target. Kumho P&B Chemical's dumping margin was 7.43% and the applicable tax rate was 7.0%. In Taiwan, Changchun accounts for 2.4% and Nanya and other countries account for 8.7%, an increase of 6.3 percentage points within the same country of origin (Japanese Ministry of Finance survey data, confirmed by Saturday Economic Daily on November 21).\n\nIn terms of amount, 7% is not small. Since Japan's BPA import price in 2025 was $1.17 per kg (UN Comtrade), 7% of $1,170 per ton is $82. If this unit price is applied to the 40,834 tons of Korean imports in the first half of 2026, 7% will be about $3.3 million per half year. This is a calculation that multiplies unit price and volume, and the actual export price and tariff burden for each company has not been disclosed.\n\n![In a petrochemical warehouse, a worker in work clothes is comparing ledgers and plain bags in front of bags of white powder stacked on a pallet, and a forklift is parked next to it.](/assets/img/articles/japan-bpa-duty-7-lgchem-exempt-20261212.jpg)\n\n|Item|Value|As of|\n|---|---|---|\n|Korean BPA tax rate|7.0% (excluding LG Chemical products)|Effective 2026-12-03|\n|Taiwanese BPA tax rate|Changchun 2.4%, Nanya and other 8.7%|Effective 2026-12-03|\n|LG Chem Dumping Margin|-6.74%|2026-11-20 Council reply|\n|Kumho P&B dumping margin|7.43%|2026-11-20 Council reply|\n|Japanese BPA imports (first half)|69,727 tons (+60.8%), Korea 40,834 tons (+118.5%)|January to June 2026|\n|Proportion of Korea and Taiwan|95.5%|January to June 2026|\n|BPA capabilities halted by Japan|301,000 tons per year|2023-2024|\n|East China BPA|9,120 yuan per ton (weekly -1.08%)|2026-12-11|\n|Yuyao PC, China|12,100 to 13,700 yuan per ton|2026-12-11|\n|Coated steel sheet confirmed on the same day|POSCO 29.2%~KG Steel 38.0%|Effective 2026-12-03|\n\n## Markets with tariffs became more expensive, and markets without tariffs went down.\n\nThe values ​​of the side with tariffs and those without tariffs move in opposite directions. China's East China BPA price was 9,120 yuan per ton on December 11, down 1.08% from a week ago (SunSirs). The trend continued, falling 12.44% in two weeks from 10,450 yuan on November 23 to 9,150 yuan on December 3. Raw materials phenol and acetone fell 7.27% and 12.95% over the same period, and the BPA operation rate was around 68%, which also coincided with the restart of the Shandong Ruilin facility.\n\nThe finished product is also weak. The domestic price of Yuyao PC was 12,100 to 13,700 yuan per ton on December 10, and the SunSirs PC benchmark was 13,550 yuan, down 0.97% in one week and 3.21% from a year ago. Japan's 7% is smaller than the 12.44% drop in Chinese prices over two weeks. The price of a blocked market goes up, but the price of an unblocked market goes down faster.\n\nJapan is not the only place where Korean products will go. From August 2025 to July 2026, 83.8% (40,822 tons) of the 48,703 tons of extraterritorial BPA imported by the European Union was from Korea (Eurostat, PetroApex). Chinese products, which have emerged as an alternative, only put 3,144 tons into Japan in the first half of the year, so it is difficult to immediately fill the 40,000 tons gap.\n\n## Argument against: 7% goes to Japanese factory costs\n\nIt is difficult to say that Japan’s measures are unfounded. The applicants claimed that since April 2023, the selling price of imported products has continued to be below that of Japanese products, and they have been unable to transfer the increase in cost to the price, resulting in an operating and current account deficit. The Ministry of Finance announced that it had confirmed dumping imports and actual damage. The World Trade Organization Anti-Dumping Agreement also allows tariffs if dumping and damage are proven.\n\nBills differ only within Japan. Tariffs are attached to BPA but not to PC. Companies that sell Korean-made PCs to Japan are not directly targeted, but factories that buy BPA in Japan and make PCs and epoxy are the first to receive the 7% cut. On the same day, 29.2-38.0% for Korean hot-dip galvanized steel sheets and 49.5% for potassium hydroxide were confirmed, and the hot-rolled and cold-rolled investigation began on June 1 and was inconclusive. Japan is in a phase where it is narrowing its doors in both chemicals and steel.\n\nThose sending BPA to Japan must first check whether the certificate of origin and manufacturer notation are the same as the actual producer. The LG Chem exemption applies when the ‘producer is LG Chem’ rather than ‘the country of origin is Korea’, so the name of the producer written on the certificate of origin and report (COA) is proof. You must check the customs clearance codes S015001~S015003 and item number 2907.23 on the declaration, and write down who will pay the tariffs (CIF/DDP) in the contract. However, the export volume and tariff burden for each company, as well as the extent of cost transfer at Japanese PC and epoxy factories, are not confirmed by public data. The Chinese price is a domestic spot price including value-added tax, so it cannot be directly compared to the Japanese customs clearance price.\n",
   "sources": [
    {
     "name": "Japan Ministry of Finance — Decision to Impose Anti-Dumping Duties on Bisphenol A Originating in the Republic of Korea and Taiwan",
@@ -111,9 +219,9 @@
   ],
   "factCheck": {
    "title": "Fact check & arithmetic",
-   "note": "Rates, dates, heading and declaration codes come from Japan's Ministry of Finance announcement (27 November 2026) and the Tokyo Customs notice (2 December 2026, Cabinet Order No. 366 of Reiwa 8). The -6.74% for LG Chem and 7.43% for Kumho P&B are the margins in the Finance Ministry's investigation papers as reported by Korea's Saturday Economy (21 and 29 November); 7.43% is the dumping margin, not the 7.0% rate applied. The 28% fall in demand, the 40% fall in domestic sales and the 301,000 tonnes of closed capacity are the Finance Ministry's figures, quoted through Chemdo's summary of 7 December. Import volumes are Japan Customs data reported by S&P Global on 4 August 2026. Arithmetic performed for this article: 7% of $1,170 a tonne is $81.9; 40,834 tonnes at $1,170 a tonne is about $47.8 million, of which 7% is about $3.34 million. The 6.3 percentage point gap is 8.7% minus 2.4%. Comparing the 7% with the 12.44% two-week fall in East China BPA sets values from different markets, currencies and tax bases side by side; it does not subtract a duty burden from a price move on the same good. Company-level volumes, export prices and duty bills to Japan, and how far Japanese PC and epoxy plants pass the cost on, are not in public sources."
+   "note": "Tax rates, enforcement dates, item numbers, and customs clearance codes were confirmed from the Japanese Ministry of Finance announcement (2026-11-27) and Tokyo Customs notice (2026-12-02, Reiwa 8th Annual Report 366号). LG Chem -6.74% and Kumho P&B Chemicals 7.43% are values ​​reported by the Saturday Economic Daily (2026-11-21, 11-29) based on Japan's Ministry of Finance review report and survey data, and 7.43% is a dumping margin and is different from the actual applied tax rate of 7.0%. Japanese demand -28%, domestic sales -40%, and closure capacity of 301,000 tons are the values ​​suggested by the Japanese Ministry of Finance in a survey and quoted through Chemdo (2026-12-07). Import volume is based on Japanese customs statistics reported by S&P Global (2026-08-04). Value calculated in this article: 7% of $1,170 per ton is $81.9 (about $82), the amount applying $1,170 per ton to 40,834 tons of Korean products in the first half of 2026 is about $47.78 million, and 7% is about $3.34 million. The tax rate gap for Taiwanese products of 8.7%-2.4% is 6.3 percentage points. The comparison between the 7% decline and the 12.44% decline in China's East China BPA two weeks is a comparison of values ​​based on different markets, currencies, and value-added taxes, and does not directly subtract the tariff burden and price changes of the same product. The volume, export price, and tariff burden of each company exported to Japan, as well as the extent of cost transfer by Japanese PC and epoxy factories, have not been confirmed with public data."
   },
-  "disclaimer": "This article draws on Japanese government announcements and customs notices, Japan Customs statistics, Chinese spot price indices, Eurostat and UN Comtrade trade data and dated reporting. The rates and effective dates are settled; company-level volumes, duty bills and the extent to which Japanese importers pass the cost on are not public and have not been estimated."
+  "disclaimer": "This article was written based on Japanese government announcements, customs notices, Japanese customs statistics, China's spot price index, Eurostat, UN Comtrade trade statistics, and dated reports. Although the tariff rate and enforcement date are confirmed values, the actual export volume and burden for each company and the extent of cost transfer to Japanese importers have not been disclosed and have not been estimated."
  },
  {
   "id": "household-debt-81-gdp-record-20261212",
@@ -19155,7 +19263,7 @@
    "Household losses",
    "Article 563",
    "Sell Sidecar",
-   "Antropic",
+   "Anthropic",
    "Semiconductor",
    "Individual investors"
   ],
