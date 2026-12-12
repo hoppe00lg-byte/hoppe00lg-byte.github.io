@@ -295,7 +295,7 @@ NAV_REQUIRED = ("market.html", "salary.html", "tax.html", "biz.html",
                 "sourcing.html", "realestate.html", "mfg-cost.html", "resell.html", "review-reply.html", "exhibitions.html",
                 "seller-seo.html", "seller-margin.html", "seller-thumb.html",
                 "insurance.html", "sitemap.html", "about.html", "ad.html", "contact.html",
-                "saju.html", "lotto.html", "music.html", "creator.html", "adsense.html", "margin-kr.html", "travel-duty.html", "visa-work.html", "style.html", "links.html")
+                "saju.html", "lotto.html", "music.html", "creator.html", "adsense.html", "margin-kr.html", "travel-duty.html", "cbam-calculator.html", "visa-work.html", "style.html", "links.html")
 
 
 def validate_nav():
@@ -606,6 +606,7 @@ LLMS_TOOLS = (
     ("exhibitions.html", "전세계 전시회 캘린더 — 플라스틱·산업·IT·뷰티 일정"),
     ("review-reply.html", "리뷰 답글 생성기 — 네이버 플레이스·배달앱·구글맵"),
     ("travel-duty.html", "여행자 휴대품 관세 계산기 — 800달러 면세한도·간이세율·자진신고 감면"),
+    ("cbam-calculator.html", "EU CBAM 인증서 비용 계산기 — 기본값 vs 실측·2026~2034 무상할당 폐지"),
     ("seller.html", "셀러 무료툴 — 썸네일·상세페이지 860·SEO 분석·QR/UTM"),
     ("seller-seo.html", "상품명 SEO·상세 카피 생성기 — 상품명 5종·헤드라인·FAQ·태그"),
     ("seller-margin.html", "경쟁사 가격·수수료·마진 시뮬레이터 — 원가 상한·손익분기 ROAS"),
@@ -701,6 +702,7 @@ def write_sitemap(site, articles):
         ("margin-kr.html", "0.8"),
     ("travel-duty.html", "0.9"),
         ("travel-duty.html", "0.9"),
+        ("cbam-calculator.html", "0.9"),
         ("visa-work.html", "0.9"),
         ("style.html", "0.8"),
         ("freight.html", "0.8"),

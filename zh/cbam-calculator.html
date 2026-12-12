@@ -1,0 +1,831 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="google-adsense-account" content="ca-pub-7853253075143438">
+<!-- 애드센스: 운영 도메인(insightbriefnews.com)에서만 로드 — 로컬·미리보기에서는 요청하지 않습니다 -->
+<script>(function(){var h=(location.hostname||"").toLowerCase();var ok=(h==="insightbriefnews.com"||h==="www.insightbriefnews.com");window.__ibAdsAllowed=ok;if(!ok)return;var s=document.createElement("script");s.async=true;s.src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7853253075143438";s.crossOrigin="anonymous";s.setAttribute("data-adsense-loader","");document.head.appendChild(s);})();</script>
+<title>EU CBAM 证书费用计算器 — 默认值与实测，2026~2034 | INSIGHT BRIEF</title>
+<meta name="description" content="计算进口商向欧盟运送钢铁、铝、水泥、化肥、电力和氢气时购买的CBAM证书的数量和成本。每吨和年度发票反映了默认加价（2026年10%、2027年20%、2028年起30%）、自由分配系数（2026年97.5%→2034年0%）、2026年季度证书价格（第一季度75.36、第二季度75.28、2028年82.32欧元）第三季度）。计算默认值与实测值的差值、核销费用的盈亏平衡量、是否免收50吨，一屏搞定。输入值仅在浏览器内计算，不会发送到服务器。">
+<meta name="theme-color" content="#17140f">
+<link rel="canonical" href="https://insightbriefnews.com/zh/cbam-calculator.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="INSIGHT BRIEF">
+<meta property="og:title" content="EU CBAM 证书费用计算器 — 默认值与实测，2026~2034">
+<meta property="og:description" content="截至2026年第三季度，韩国热轧钢材成本为每吨81.83欧元，约合12万韩元。一屏计算2026年至2034年默认值与实测值之间的差异、核定费收支平衡以及免费分配取消趋势。">
+<meta property="og:url" content="https://insightbriefnews.com/zh/cbam-calculator.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://insightbriefnews.com/assets/img/og.zh.png">
+<meta name="twitter:image" content="https://insightbriefnews.com/assets/img/og.zh.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="EU CBAM 证书费用计算器 — 默认值与实测，2026~2034">
+<meta name="twitter:description" content="截至2026年第三季度，韩国热轧钢材成本为每吨81.83欧元，约合12万韩元。一屏计算2026年至2034年默认值与实测值之间的差异、核定费收支平衡以及免费分配取消趋势。">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="INSIGHT BRIEF RSS" href="feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700;900&family=Noto+Sans+SC:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../assets/css/style.css?v=20261207a">
+<link rel="stylesheet" href="../assets/css/b2b.css?v=20261204a">
+<link rel="stylesheet" href="../assets/css/adsense.css?v=20261129a">
+<link rel="stylesheet" href="../assets/css/cbam.css?v=20261212a">
+<link rel="stylesheet" href="../assets/css/nav.css?v=20261130a">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "欧盟 CBAM 证书成本计算器（默认与真实，2026-2034）",
+      "url": "https://insightbriefnews.com/cbam-calculator.html",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Any",
+      "inLanguage": "ko",
+      "description": "计算欧盟碳边境调整机制（CBAM）证书的数量和成本。反映默认加价（2026年10%、2027年20%、2028年30%）、CBAM系数（2026年97.5%至2034年0%）、2026年季度证书价格、CBAM基准计算吨产品账单和年度账单。如果输入实际排放量，与默认值和验证费盈亏平衡量相比节省的金额，进口商显示是否豁免 50 吨。",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "KRW"
+      },
+      "isAccessibleForFree": true,
+      "publisher": {
+        "@type": "Organization",
+        "name": "INSIGHT BRIEF",
+        "url": "https://insightbriefnews.com"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "INSIGHT BRIEF",
+          "item": "https://insightbriefnews.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "欧盟 CBAM 证书成本计算器",
+          "item": "https://insightbriefnews.com/cbam-calculator.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "谁支付 CBAM 证书费用？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "由欧盟进口商（经批准的 CBAM 申报人）购买并提交。尽管韩国出口公司不直接采购，但该成本已包含在进口商成本中，并且在DDP等条件下，实际上由出口商承担。如果合同中没有规定负担比例，你可能会在谈判中吃亏。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "为什么到 2026 年排放量仅为 2.5%？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "这是因为欧盟生产商仍然获得 97.5% 的免费分配。 2.5%是指排放量与基准完全一致，超过基准的吨数需进行全面认证。韩国热轧钢的目标是每吨 0.99405 吨二氧化碳当量。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "默认值和真实值哪个更好？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "如果真实值低于默认值，则真实值是有利的。默认路径2026年加价10%，2027年加价20%，2028年加价30%。但是会产生验证成本和时间，2026年数据将于12月31日截止。输入验证报价，首先检查盈亏平衡量。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "每年产量小于50吨不需要做CBAM吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "以进口商为基准，如果CBAM产品年产量总量在50吨或以下，则没有报告或认证义务（不包括氢和电力）。这不是一次发货，而是进口商的年度总量。如果您的欧洲客户是大公司，他们大多留在塔吉特。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "我什么时候购买并提交证书？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "证书销售于2027年2月1日开始，2026年进口的首次报告/提交截止日期为2027年9月30日。2026年进口的价格已经由海关季度EU ETS拍卖的平均值确定，因此购买点不会改变价格。第四季度价格定于 2027 年 1 月 4 日公布。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "韩国产品比中国产品更有优势吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "如果您将其报告为默认，则可以。韩国热轧产品的默认值为2.118，中国产品的默认值为3.187 tCO2e/t，基准值相同为1.370。根据2026年第三季度的价格，分别为每吨81.83欧元和178.63欧元。如果使用实际测量，差异将取决于工作场所的表现。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "塑料和回收原材料是否也受到 CBAM 的约束？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "否。CBAM 目标包括钢铁、铝、水泥、化肥、电力和氢气。根据《包装和包装材料法规》(PPWR)，塑料包装材料须遵守对回收成分的单独要求，因此必须同时查看两个法规表。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "2028年将会发生什么变化？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "正在准备修订，将范围扩大到包括钢铁和铝下游产品（汽车零部件、家用电器等）。同年起，默认加价将固定为30%，CBAM系数将降至90%。提前整理好成品和零部件的CN代码和排放数据比较安全。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "我可以根据此计算提交 CBAM 报告吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "否。这只是一个估计值，仅供参考。固定金额由欧盟进口商的CBAM申报、核查机构的核查结果以及CBAM登记册中的计算确定。请咨询您的报关行或验证机构了解物品分类、基准和加价申请。"
+          }
+        }
+      ]
+    }
+  ]
+}</script>
+<!-- IB:I18N-HEAD -->
+<link rel="alternate" hreflang="ko" href="https://insightbriefnews.com/cbam-calculator.html">
+<link rel="alternate" hreflang="en" href="https://insightbriefnews.com/en/cbam-calculator.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://insightbriefnews.com/zh/cbam-calculator.html">
+<link rel="alternate" hreflang="ja" href="https://insightbriefnews.com/ja/cbam-calculator.html">
+<link rel="alternate" hreflang="x-default" href="https://insightbriefnews.com/cbam-calculator.html">
+<link rel="stylesheet" href="../assets/css/i18n.css?v=20261124a">
+<!-- /IB:I18N-HEAD -->
+<!-- IB:VENDORS -->
+<!-- Google Analytics 4 (insightbriefnews.com web stream) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-GXYJ52M3GC"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-GXYJ52M3GC");</script>
+<script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
+<script src="../assets/js/vendors.js?v=20261126a" defer></script>
+<link rel="stylesheet" href="../assets/css/widgets.css?v=20261126a">
+<link rel="stylesheet" href="../assets/css/chat.css?v=20261124c">
+<!-- /IB:VENDORS -->
+</head>
+<body data-page="tool">
+<a class="skip" href="#main">跳到正文</a>
+
+<header class="site-header">
+  <div class="topbar">
+    <div class="container">
+      <div class="tb-left">
+        <span class="live"><i></i>INDEPENDENT</span>
+        <span class="tb-sep"></span>
+        <span id="today-date">2026年12月12日 星期六</span>
+      </div>
+      <div class="tb-right"><!-- IB:I18N-SWITCH --><div class="lang-switch" role="group" aria-label="Language"><a href="../cbam-calculator.html" hreflang="ko" lang="ko">KO</a><a href="../en/cbam-calculator.html" hreflang="en" lang="en">EN</a><a href="cbam-calculator.html" hreflang="zh-Hans" lang="zh-Hans" class="is-on" aria-current="true">CN</a><a href="../ja/cbam-calculator.html" hreflang="ja" lang="ja">JP</a></div><!-- /IB:I18N-SWITCH -->
+        <span class="opt">独立经济·调查报道研究网络杂志</span>
+        <span class="tb-sep opt"></span>
+        <span>VOL. 01</span>
+      </div>
+    </div>
+  </div>
+  <div class="masthead">
+    <div class="container">
+      <div class="brand">
+        <a href="./" aria-label="INSIGHT BRIEF 首页">
+          <span class="mark" aria-hidden="true"></span>
+          <span class="name">INSIGHT <em>BRIEF</em></span>
+        </a>
+        <div class="sub">
+          <b>洞察简报</b>
+          <span class="bar" aria-hidden="true"></span>
+          <span>解读数字背后的脉络</span>
+        </div>
+      </div>
+      <div class="mast-tools">
+        <a class="btn btn-ghost btn-sm" href="contact.html#tip">提供线索</a>
+        <a class="btn btn-accent btn-sm" href="./#subscribe">订阅每周简报</a>
+        <button class="icon-btn search-toggle" type="button" aria-label="打开搜索" aria-expanded="false" aria-controls="search-mobile">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="1.7"></circle><path d="m20 20-3.6-3.6" fill="none" stroke="currentColor" stroke-width="1.7"></path></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="nav-wrap">
+  <div class="container">
+    <ul class="nav" id="site-nav">
+      <li class="nav-group" data-nav="news">
+        <button class="nav-top" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="nav-news">新闻·报告<svg class="nav-caret" viewBox="0 0 10 6" aria-hidden="true" focusable="false"><path d="M1 1.2 5 5l4-3.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+        <div class="nav-panel" id="nav-news" role="group" aria-label="新闻·报告">
+          <a href="./" data-nav-key="all">全部报道</a>
+          <a href="./?cat=ai" data-nav-key="ai">AI·科技</a>
+          <a href="./?cat=economy" data-nav-key="economy">经济·金融</a>
+          <a href="./?cat=trade" data-nav-key="trade">贸易·原材料</a>
+          <a href="./?cat=fire" data-nav-key="fire">灾难·安全</a>
+          <a href="./?cat=world" data-nav-key="world">国际·地缘</a>
+          <a href="./?cat=property" data-nav-key="property">房产·个税</a>
+          <a href="./?cat=energy" data-nav-key="energy">能源·气候</a>
+          <a href="./?cat=health" data-nav-key="health">生物·健康</a>
+          <a href="./?cat=culture" data-nav-key="culture">韩流·文化</a>
+          <a href="./?cat=trends" data-nav-key="trends">热门话题</a>
+          <a href="./?cat=investigative" data-nav-key="weekly">每周调查报道</a>
+        </div>
+      </li>
+      <li class="nav-group" data-nav="invest">
+        <button class="nav-top" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="nav-invest">投资·房产<svg class="nav-caret" viewBox="0 0 10 6" aria-hidden="true" focusable="false"><path d="M1 1.2 5 5l4-3.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+        <div class="nav-panel" id="nav-invest" role="group" aria-label="投资·房产">
+          <a href="investment.html" data-nav-key="investment">股票·债券投资分析中心</a>
+          <a href="realestate.html" data-nav-key="realestate">房地产·土地洞察</a>
+          <span class="nav-head">股票</span>
+          <a href="stock-profit.html" data-nav-key="stock-profit">收益率·保本点</a>
+          <a href="stock-avg.html" data-nav-key="stock-avg">均价·补仓</a>
+          <a href="stock-target.html" data-nav-key="stock-target">目标价·目标收益</a>
+          <a href="stock-dividend.html" data-nav-key="stock-dividend">股息·再投资复利</a>
+          <span class="nav-head">债券</span>
+          <a href="bond-ytm.html" data-nav-key="bond-ytm">债券 YTM·税后利息</a>
+          <a href="bond-price.html" data-nav-key="bond-price">债券价格·久期</a>
+          <span class="nav-head">资产配置</span>
+          <a href="portfolio.html" data-nav-key="portfolio">股票·债券·现金配置</a>
+        </div>
+      </li>
+      <li class="nav-group" data-nav="trade">
+        <button class="nav-top is-active" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="nav-trade">贸易·采购·行情<svg class="nav-caret" viewBox="0 0 10 6" aria-hidden="true" focusable="false"><path d="M1 1.2 5 5l4-3.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+        <div class="nav-panel" id="nav-trade" role="group" aria-label="贸易·采购·行情">
+          <a href="biz.html#trade" data-nav-key="tdoc">贸易单据 (PI·CI·PL)</a>
+          <a href="freight.html" data-nav-key="freight">海运运价·物流成本</a>
+          <a href="sourcing.html" data-nav-key="sourcing">全球采购·到岸成本计算</a>
+          <a href="market.html" data-nav-key="market">原材料·汇率行情板</a>
+          <a href="global.html#portal" data-nav-key="portal">采购厅·企业验证门户</a>
+          <a href="global.html#email" data-nav-key="email">贸易邮件撰写</a>
+          <a href="global.html#trip" data-nav-key="trip">出差中心</a>
+          <a href="cbam-calculator.html" data-nav-key="cbam" class="is-active" aria-current="page">EU CBAM 证书成本</a>
+          <a href="travel-duty.html" data-nav-key="dutytax">旅客携带品关税</a>
+          <a href="biz.html#cost" data-nav-key="cost">利润·成本·资金计算器</a>
+          <a href="mfg-cost.html" data-nav-key="mfgcost">自制·外协成本计算</a>
+          <a href="resell.html" data-nav-key="resell">海淘·二手转售利润计算</a>
+          <a href="seller.html" data-nav-key="seller">卖家·营销工具</a>
+          <a href="seller-seo.html" data-nav-key="seller-seo">商品名 SEO·详情文案</a>
+          <a href="seller-margin.html" data-nav-key="seller-margin">竞品价格·利润</a>
+          <a href="seller-thumb.html" data-nav-key="seller-thumb">缩略图徽章·尺寸</a>
+          <a href="margin-kr.html" data-nav-key="margin">韩国利润·保本 ROAS</a>
+          <a href="review-reply.html" data-nav-key="review">评论回复生成器</a>
+          <a href="geo.html" data-nav-key="geo">AI 搜索·GEO 诊断器</a>
+          <a href="area-marketing.html" data-nav-key="area">商圈·目标报告</a>
+          <a href="exhibitions.html" data-nav-key="exhibitions">全球展会日历</a>
+        </div>
+      </li>
+      <li class="nav-group" data-nav="life">
+        <button class="nav-top" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="nav-life">税务·法律·工具<svg class="nav-caret" viewBox="0 0 10 6" aria-hidden="true" focusable="false"><path d="M1 1.2 5 5l4-3.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+        <div class="nav-panel" id="nav-life" role="group" aria-label="税务·法律·工具">
+          <a href="tax.html" data-nav-key="tax">税金·年薪·健康保险</a>
+          <a href="salary.html" data-nav-key="salary">工资·最低工资·四大保险</a>
+          <a href="visa-work.html" data-nav-key="visa">外国人签证·工资</a>
+          <a href="insurance.html" data-nav-key="insurance">实损·车险计算器</a>
+          <a href="law.html" data-nav-key="law">法律·合同·催告书</a>
+          <a href="forms.html" data-nav-key="forms">表单·电子签名 138种</a>
+        </div>
+      </li>
+      <li class="nav-group" data-nav="creator">
+        <button class="nav-top" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="nav-creator">创作者 · 生活<svg class="nav-caret" viewBox="0 0 10 6" aria-hidden="true" focusable="false"><path d="M1 1.2 5 5l4-3.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+        <div class="nav-panel" id="nav-creator" role="group" aria-label="创作者 · 生活">
+          <a href="store.html" data-nav-key="store">BRIEF 商店</a>
+          <a href="saju.html" data-nav-key="saju">四柱排盘·2027运势</a>
+          <a href="lotto.html" data-nav-key="lotto">彩票 6/45 选号器</a>
+          <a href="music.html" data-nav-key="music">AI 音乐·BGM 生成器</a>
+          <a href="creator.html" data-nav-key="creator">博客·短视频工作室</a>
+          <a href="adsense.html" data-nav-key="adsense">AdSense 收益·审核诊断</a>
+          <a href="style.html" data-nav-key="style">体型·穿搭推荐</a>
+          <a href="links.html" data-nav-key="links">推荐商品·用品 (Coupang)</a>
+        </div>
+      </li>
+      <li class="nav-group" data-nav="guide">
+        <button class="nav-top" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="nav-guide">介绍·网站地图<svg class="nav-caret" viewBox="0 0 10 6" aria-hidden="true" focusable="false"><path d="M1 1.2 5 5l4-3.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+        <div class="nav-panel" id="nav-guide" role="group" aria-label="介绍·网站地图">
+          <a href="sitemap.html" data-nav-key="sitemap">网站地图</a>
+          <a href="about.html" data-nav-key="about">媒体介绍</a>
+          <a href="ad.html" data-nav-key="ad">广告·合作</a>
+          <a href="contact.html" data-nav-key="contact">爆料·咨询</a>
+        </div>
+      </li>
+    </ul>
+    <form class="search search-desktop" role="search" action="./" method="get">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="1.7"></circle><path d="m20 20-3.6-3.6" fill="none" stroke="currentColor" stroke-width="1.7"></path></svg>
+      <input type="search" name="q" placeholder="输入关键词搜索" aria-label="搜索文章" autocomplete="off">
+    </form>
+  </div>
+</div>
+<div class="search-mobile" id="search-mobile" hidden>
+  <form class="search" role="search" action="./" method="get">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="1.7"></circle><path d="m20 20-3.6-3.6" fill="none" stroke="currentColor" stroke-width="1.7"></path></svg>
+    <input type="search" name="q" placeholder="输入关键词搜索" aria-label="搜索文章" autocomplete="off">
+  </form>
+</div>
+
+<main id="main" class="vw-main">
+  <div class="container vw-wrap">
+
+    <div class="vw-banner">
+      <span class="b-k">EU CBAM 2026</span>
+      <p>本页 <b>进口到欧盟的货物
+计算</b>所附的碳边境调整计划（CBAM）证书的费用。购买并提交证书的单位 <b>欧盟进口商（批准的 CBAM 通知者）</b>，而这个计算是看发票在出口价格中占多少的参考工具。标准值确认日期为2026年12月12日。</p>
+    </div>
+
+    <div class="vw-head">
+      <span class="vw-kicker">FREE TOOL · CBAM CERTIFICATE COST</span>
+      <h1>EU CBAM 证书费用计算器 — 默认值与实测，2026~2034</h1>
+      <p class="vw-dek">CBAM 正式期自 2026 年 1 月 1 日开始。钢铁、铝、水泥、化肥、电力、氢出口欧盟时，进口商须就扣减欧盟生产商仍获免费配额后的排放量购买并提交证书。输入产品、数量、排放量与证书价格，即可看到每吨与全年账单、2026~2034 年走势，以及接受默认值与付费核查之间的盈亏平衡。所有计算均在浏览器内完成，不会发送到服务器。</p>
+      <div class="vw-badges">
+        <span>免费，无需注册</span><span>不上传服务器</span><span>法规（欧盟）2023/956</span><span>截至 2026 年 12 月</span><span>韩·英·中·日</span>
+      </div>
+      <nav class="vw-jump" aria-label="本页的计算器">
+        <a href="#cb-cost"><span>01</span>证书费用计算</a>
+        <a href="#cb-compare"><span>02</span>默认值与实测</a>
+        <a href="#cb-years"><span>03</span>2026~2034 走势</a>
+        <a href="#cb-calendar"><span>04</span>日程与50吨门槛</a>
+        <a href="#cb-rules"><span>05</span>系数·价格·公式</a>
+        <a href="#cb-sources"><span>06</span>官方资料</a>
+        <a href="#cb-faq"><span>07</span>常见问题</a>
+      </nav>
+    </div>
+
+    <section class="vw-scope" aria-labelledby="cb-scope-h">
+      <h2 class="vw-scope-h" id="cb-scope-h">本计算器能做与不能做的事</h2>
+      <div class="vw-scope-grid">
+        <div class="vw-scope-cell">
+          <h3>做什么</h3>
+          <ul>
+            <li>使用默认值（包括加价）和欧盟基准计算每吨货物的证书数量和成本。</li>
+            <li>用CBAM系数显示了2026年至2034年的逐年负担（2026年97.5%→2034年0%）。</li>
+            <li>通过输入实际排放量，我们计算出与默认值相比节省的成本以及验证成本的盈亏平衡量。</li>
+            <li>确定年产量是否为50吨或以下（进口商豁免门槛）。</li>
+          </ul>
+        </div>
+        <div class="vw-scope-cell is-no">
+          <h3>不做什么</h3>
+          <ul>
+            <li>CBAM报告准备和提交机构，与验证机构的连接</li>
+            <li>前体链后的隐含排放量的正式计算</li>
+            <li>CN代码分类决定，结合反倾销、反补贴税等其他细节</li>
+            <li>实际索赔金额的确定——该价值由欧盟进口商的CBAM申报和核查结果确定。</li>
+          </ul>
+        </div>
+      </div>
+      <p class="vw-scope-note">钢铁、铝和氢气仅排放直接排放，而水泥和化肥则排放直接和间接排放。电力没有免费分配调整，因此全额包含了隐含排放量。</p>
+    </section>
+
+    <!-- ============================ 01 인증서 비용 ============================ -->
+    <section class="ad-card" id="cb-cost" aria-labelledby="cb-cost-h">
+      <h2 id="cb-cost-h"><span class="ad-n">01</span>证书费用计算 <small>每吨产品证书数量×证书价格</small></h2>
+      <div class="ad-body">
+
+        <div class="vw-grp">
+          <h3 class="vw-grp-h">① 发送什么以及发送多少 <span>原产国、商品、数量</span></h3>
+          <div class="ad-grid">
+            <div class="ad-f">
+              <label for="cb-product">原产地·品目</label>
+              <select id="cb-product">
+                <option value="kr7208" selected>韩国热轧钢板（CN 7208 51 20）</option>
+                <option value="cn7208">中国热轧钢板 (CN 7208 51 20)</option>
+                <option value="tr7207">突厥预算半成品钢坯（CN 7207 11 14）</option>
+                <option value="custom">手动输入</option>
+              </select>
+            </div>
+            <div class="ad-f">
+              <label for="cb-tonnes">全年数量（吨）</label>
+              <input id="cb-tonnes" type="number" inputmode="decimal" min="0" step="10" value="500">
+            </div>
+            <div class="ad-f">
+              <label for="cb-year">进口年份</label>
+              <select id="cb-year">
+                <option value="2026" selected>2026</option>
+                <option value="2027">2027</option>
+                <option value="2028">2028</option>
+                <option value="2029">2029</option>
+                <option value="2030">2030</option>
+                <option value="2031">2031</option>
+                <option value="2032">2032</option>
+                <option value="2033">2033</option>
+                <option value="2034">2034</option>
+              </select>
+            </div>
+          </div>
+          <p class="ad-hint">预设的默认排放量是欧盟委员会的默认值（实施条例 (EU) 2025/2621，已替换为 (EU) 2026/1740）。韩国热轧产品为2.118，中国热轧产品为3.187，突厥预算半成品为2.310 tCO2e/t，基准为基于默认路线的热轧产品1.370·半成品1.364（B栏）。</p>
+        </div>
+
+        <div class="vw-grp">
+          <h3 class="vw-grp-h">② 如何报告我的排放量？ <span>默认账单和实际账单不同</span></h3>
+          <div class="cb-mode">
+            <label for="cb-mode-default"><input type="radio" name="cb-mode" id="cb-mode-default" value="default" checked>
+              <span><b>使用默认值</b>默认 × (1 + 标记)<em>无需验证 2026 年 +10%</em></span></label>
+            <label for="cb-mode-actual"><input type="radio" name="cb-mode" id="cb-mode-actual" value="actual">
+              <span><b>使用实测排放量</b>经验证的工作场所价值<em>所需验证成本和时间</em></span></label>
+          </div>
+          <div class="ad-grid">
+            <div class="ad-f">
+              <label for="cb-default-v">默认排放量（tCO₂e/吨）</label>
+              <input id="cb-default-v" type="number" inputmode="decimal" min="0" step="0.001" value="2.118">
+            </div>
+            <div class="ad-f">
+              <label for="cb-actual-v">实测内含排放量（tCO₂e/吨）</label>
+              <input id="cb-actual-v" type="number" inputmode="decimal" min="0" step="0.001" value="1.9">
+            </div>
+            <div class="ad-f">
+              <label for="cb-bench">CBAM 基准值（tCO₂e/吨）</label>
+              <input id="cb-bench" type="number" inputmode="decimal" min="0" step="0.001" value="1.370">
+            </div>
+          </div>
+          <p class="ad-hint">在报告实际测量结果时，我们使用每个流程的基准（A 列）以及前体材料中包含的免费分配调整。因此，实际测量路径的基准可能与上述值不同，因此直接输入验证结果中写入的值。钢铁、铝、水泥和氢气的加价幅度为2026年10%，2027年20%，2028年起30%，化肥每年1%。</p>
+        </div>
+
+        <div class="vw-grp">
+          <h3 class="vw-grp-h">③ 证书价格及汇率 <span>2026年起季度均价，2027年起周均价</span></h3>
+          <div class="ad-grid">
+            <div class="ad-f">
+              <label for="cb-price-sel">证书价格（€/tCO₂e）</label>
+              <select id="cb-price-sel">
+                <option value="75.36">75.36 2026 年第一季度</option>
+                <option value="75.28">75.28 2026 年第二季度</option>
+                <option value="82.32" selected>82.32 2026 年第三季度</option>
+                <option value="custom">手动输入</option>
+              </select>
+            </div>
+            <div class="ad-f">
+              <label for="cb-price-v">适用价格（€）</label>
+              <input id="cb-price-v" type="number" inputmode="decimal" min="0" step="0.01" value="82.32">
+            </div>
+            <div class="ad-f">
+              <label for="cb-fx">汇率（韩元/€）</label>
+              <input id="cb-fx" type="number" inputmode="decimal" min="500" max="3000" step="0.01" value="1420.29">
+            </div>
+          </div>
+          <p class="ad-hint">委员会确认2026年第一季度为75.36欧元（4月7日公布），第二季度为75.28欧元（7月6日），第三季度为82.32欧元（10月5日公布）。第四季度价格定于2027年1月4日公布。默认汇率1,420.29韩元是2026年12月11日的基础交易汇率。</p>
+        </div>
+
+        <div class="vw-kpis">
+          <div class="vw-kpi is-key"><span class="k">每吨证书</span><b id="cb-k-cert">—</b><i id="cb-k-cert-sub">SEE − SEFA</i></div>
+          <div class="vw-kpi"><span class="k">每吨成本</span><b id="cb-k-pert">—</b><i id="cb-k-pert-sub">韩元折算</i></div>
+          <div class="vw-kpi"><span class="k">全年证书数量</span><b id="cb-k-certs">—</b><i id="cb-k-certs-sub">数量×每吨</i></div>
+          <div class="vw-kpi"><span class="k">全年总成本</span><b id="cb-k-total">—</b><i id="cb-k-total-sub">韩元折算</i></div>
+        </div>
+
+        <div class="vw-verdict" id="cb-verdict">
+          <span class="v-h">该条件下的账单</span>
+          <p id="cb-verdict-msg">如果您输入一个值，计算结果将出现在此处。</p>
+        </div>
+
+        <ul class="vw-list" id="cb-checks">
+          <li><span class="m">—</span><span>此处列出了 50 吨豁免和排放成分。</span></li>
+        </ul>
+
+        <div class="vw-tbl-wrap">
+          <table class="vw-tbl">
+            <caption class="vw-note" style="text-align:left;caption-side:top;padding-bottom:7px">分项拆解 — 均为每吨商品数值</caption>
+            <thead>
+              <tr><th>项目</th><th>数值</th><th>计算</th></tr>
+            </thead>
+            <tbody id="cb-break">
+              <tr><td>—</td><td class="num">—</td><td class="mono">—</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <details class="vw-grp" style="border-top:1px dashed var(--rule-2)">
+          <summary style="cursor:pointer;font-weight:800;font-size:13px">可选输入 · 扣减原产地已支付的碳价</summary>
+          <div class="ad-grid" style="margin-top:12px">
+            <div class="ad-f">
+              <label for="cb-paid">原产地已付碳价（€/tCO₂e）</label>
+              <input id="cb-paid" type="number" inputmode="decimal" min="0" step="0.1" value="0">
+            </div>
+          </div>
+          <p class="ad-hint">《条例》第九条按照原产地实际支付的碳价除以证书价格扣除。但是，如果声明默认值，则只能从 2027 年起从 CBAM 登记册中减去委员会的默认碳价，而减去实际支付金额需要提供独立于实际排放量认证的支付证明。如果您不知道，请将其保留为 0。</p>
+        </details>
+
+      </div>
+    </section>
+
+    <!-- ============================ 02 기본값 vs 실측 ============================ -->
+    <section class="ad-card" id="cb-compare" aria-labelledby="cb-compare-h">
+      <h2 id="cb-compare-h"><span class="ad-n">02</span>默认值与实测 <small>验证费什么时候能收回？</small></h2>
+      <div class="ad-body">
+        <p class="ad-hint" style="margin-top:0">默认值通常设置得高于实际值，导致账单金额较大。相反，没有义务进行验证。以下为同量、同年份、同价格两条航线的差异，以及根据差异收回验证费所需的金额。</p>
+
+        <div class="ad-grid">
+          <div class="ad-f">
+            <label for="cb-verify-cost">核查·MRV 费用（€，每年）</label>
+            <input id="cb-verify-cost" type="number" inputmode="decimal" min="0" step="100" value="5000">
+          </div>
+        </div>
+
+        <div class="vw-kpis">
+          <div class="vw-kpi is-pass"><span class="k">实测每吨可省</span><b id="cb-k-save">—</b><i id="cb-k-save-sub">默认 - 真实情况</i></div>
+          <div class="vw-kpi"><span class="k">全年节省额</span><b id="cb-k-saveyear">—</b><i id="cb-k-saveyear-sub">数量的体现</i></div>
+          <div class="vw-kpi is-key"><span class="k">核查费盈亏平衡量</span><b id="cb-k-be">—</b><i id="cb-k-be-sub">验证成本 ÷ 每吨节省的成本</i></div>
+        </div>
+
+        <div class="vw-verdict" id="cb-cmp-verdict">
+          <span class="v-h">核查判断</span>
+          <p id="cb-cmp-msg">如果您输入一个值，计算结果将出现在此处。</p>
+        </div>
+
+        <div class="vw-tbl-wrap">
+          <table class="vw-tbl">
+            <thead>
+              <tr><th>路径</th><th>每吨证书</th><th>每吨成本（欧元）</th><th>年度总成本（欧元）</th></tr>
+            </thead>
+            <tbody id="cb-cmp-rows">
+              <tr><td>—</td><td class="num">—</td><td class="num">—</td><td class="num">—</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p class="ad-note">节省的资金仅来自排放量差异。由于核查费用根据机构规模、营业场所、易制毒物质数量的不同而有很大差异，因此必须根据实际情况进行估算才能做出正确判断。在韩国，韩国标准协会于2026年11月5日获得了意大利国家认证机构（Accredia）的认可，韩国质量财团和韩国管理认证委员会目前正在审核中。</p>
+      </div>
+    </section>
+
+    <!-- ============================ 03 연도별 ============================ -->
+    <section class="ad-card" id="cb-years" aria-labelledby="cb-years-h">
+      <h2 id="cb-years-h"><span class="ad-n">03</span>2026年至2034年的年度趋势 <small>如果免费分配减少，账单会更大</small></h2>
+      <div class="ad-body">
+        <p class="ad-hint" style="margin-top:0">CBAM 系数是欧盟生产商仍获得的免费分配的百分比。将从2026年的97.5%下降到2034年的0%，即使排放量相同、价格相同，证书数量也会增加。下表显示了仅更改年份而保留上面选择的排放量、基准和数量的值（价格固定为输入的值）。</p>
+        <div class="vw-tbl-wrap">
+          <table class="vw-tbl">
+            <thead>
+              <tr><th>年</th><th>CBAM系数</th><th>标记</th><th>每吨证书</th><th>每吨成本（欧元）</th><th>年度总成本（欧元）</th></tr>
+            </thead>
+            <tbody id="cb-year-rows">
+              <tr><td>—</td><td class="num">—</td><td class="num">—</td><td class="num">—</td><td class="num">—</td><td class="num">—</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="ad-note">2031年及以后，跨部门修正系数（CSCF）尚未确定，因此假设为100%。该基准计划于2027年1月1日后针对进口进行更新，因此各年份的数值仅供参考。从2028年1月起，加价将固定为30%。</p>
+      </div>
+    </section>
+
+    <!-- ============================ 04 일정·문턱 ============================ -->
+    <section class="ad-card" id="cb-calendar" aria-labelledby="cb-calendar-h">
+      <h2 id="cb-calendar-h"><span class="ad-n">04</span>时间表和 50 吨阈值 <small>取值之前的日历</small></h2>
+      <div class="ad-body">
+        <div class="vw-tbl-wrap">
+          <table class="vw-tbl">
+            <thead>
+              <tr><th>观点</th><th>发生了什么？</th><th>出口企业应该做什么</th></tr>
+            </thead>
+            <tbody>
+              <tr><td class="mono">2026-12-31</td><td>2026 年归属排放量统计已结束。</td><td>确定燃料、原材料和电力的使用和生产。</td></tr>
+              <tr><td class="mono">2027-01-04</td><td>证书价格将于 2026 年第四季度公布。</td><td>以上一季度的价格结清您的年度账单。</td></tr>
+              <tr><td class="mono">2027-02-01</td><td>证书销售开始（联合中央平台）。</td><td>购买和提交是欧盟进口商的责任。关于价格负担的谈判开始。</td></tr>
+              <tr><td class="mono">2027-09-30</td><td>第一份 CBAM 报告和证书提交截止日期。</td><td>然后将验证报告移交给进口商。</td></tr>
+              <tr><td class="mono">2028-01-01</td><td>针对下游产品（汽车零部件、家电等）的扩大修订正在准备中。</td><td>提前整理成品和零部件的CN代码和排放数据。</td></tr>
+              <tr><td class="mono">2034</td><td>免费分配变为0。</td><td>对于相同的排放量，负担是最大的。</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="vw-grp">
+          <h3 class="vw-grp-h">50吨豁免 <span>基于进口商，年度总量</span></h3>
+          <p class="ad-hint">CBAM产品年进口总量在50吨以下的进口商可免除报告和认证义务（氢和电力除外）。委员会估计大约90%的进口商可以得到豁免，但他们的排放量仅占1%。大量进口商将继续存在。</p>
+          <div class="vw-verdict" id="cb-exempt">
+            <span class="v-h">你的数量判定</span>
+            <p id="cb-exempt-msg">如果您输入一个值，结论将出现在此处。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================ 05 규정 ============================ -->
+    <section class="ad-card" id="cb-rules" aria-labelledby="cb-rules-h">
+      <h2 id="cb-rules-h"><span class="ad-n">05</span>系数·价格·公式 <small>屏幕上的数字从何而来？</small></h2>
+      <div class="ad-body">
+
+        <div class="vw-prose">
+          <h3>证书数量公式</h3>
+          <p>每吨产品的证书 = max(0, 独特隐含排放量 (SEE) − 独特隐含免费配额 (SEFA) − 原产国碳价扣除) × 进口重量。成本乘以该数量再乘以证书价格。</p>
+          <ul>
+            <li><b>SEE</b> — 如果是默认路径，则为默认值 × (1 + 标记)。如果是实际路径，则为验证值。</li>
+            <li><b>SEFA</b> — CBAM 系数 × 跨部门修正系数（CSCF，2026-2030 年为 100%） × 该产品的 CBAM 基准。</li>
+            <li><b>碳价扣除</b> — 原产地实际支付的碳价 ÷ 证书价格。</li>
+          </ul>
+          <h3>免费配额退出与默认值加成</h3>
+          <div class="vw-tbl-wrap">
+            <table class="vw-tbl">
+              <thead>
+                <tr><th>年</th><th>CBAM系数（保持自由分配）</th><th>废除率</th><th>默认标记</th></tr>
+              </thead>
+              <tbody>
+                <tr class="is-now"><td>2026</td><td class="num">97.5%</td><td class="num">2.5%</td><td class="num">10%</td></tr>
+                <tr><td>2027</td><td class="num">95%</td><td class="num">5%</td><td class="num">20%</td></tr>
+                <tr><td>2028</td><td class="num">90%</td><td class="num">10%</td><td class="num">30%</td></tr>
+                <tr><td>2029</td><td class="num">77.5%</td><td class="num">22.5%</td><td class="num">30%</td></tr>
+                <tr><td>2030</td><td class="num">51.5%</td><td class="num">48.5%</td><td class="num">30%</td></tr>
+                <tr><td>2031</td><td class="num">39%</td><td class="num">61%</td><td class="num">30%</td></tr>
+                <tr><td>2032</td><td class="num">26.5%</td><td class="num">73.5%</td><td class="num">30%</td></tr>
+                <tr><td>2033</td><td class="num">14%</td><td class="num">86%</td><td class="num">30%</td></tr>
+                <tr><td>2034</td><td class="num">0%</td><td class="num">100%</td><td class="num">30%</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="vw-note">无论年份如何，化肥的默认加价均为 1%。到 2026 年，仅覆盖 2.5% 排放量的产品的排放量将仅等于基准，任何高于基准的吨数都将接受全面认证。</p>
+
+          <h3>2026 年证书价格</h3>
+          <div class="vw-tbl-wrap">
+            <table class="vw-tbl">
+              <thead>
+                <tr><th>季度收益</th><th>价格（欧元/tCO2e）</th><th>出版日期</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Q1</td><td class="num">75.36</td><td class="mono">2026-04-07</td></tr>
+                <tr><td>第二季度</td><td class="num">75.28</td><td class="mono">2026-07-06</td></tr>
+                <tr class="is-now"><td>第三季度</td><td class="num">82.32</td><td class="mono">2026-10-05</td></tr>
+                <tr><td>第四季度</td><td class="num">待定</td><td class="mono">预计2027年1月4日</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="vw-note">2026年进口价格是货物清关当季EU ETS拍卖收盘价的平均值。 2027年起改为周均价。如果您稍后购买证书，价格将按您收入的四分之一确定。</p>
+
+          <h3>韩国产热轧一吨约12万韩元的算法</h3>
+          <p>韩国热轧（CN 7208 51 20）默认值为2.118加上2026年10%的加价为2.3298。减去 SEFA (1.370 × 97.5% = 1.33575) 得到 0.99405 tCO2e。乘以第三季度价格82.32欧元，每吨价格为81.83欧元，按照1,467.69韩元的汇率计算，约合12万韩元。按照同样的计算，中国产品（默认3.187）的成本是其两倍多，为每吨178.63欧元。</p>
+
+          <h3>覆盖行业与排放范围</h3>
+          <ul>
+            <li>目标是钢铁、铝、水泥、化肥、电力和氢气，仅考虑钢铁、铝和氢气的直接排放。</li>
+            <li>塑料和回收材料尚未受到 CBAM 的约束。包装压力来自PPWR（路面和包装法规）。</li>
+            <li>英国计划于 2027 年 1 月推出自己的 CBAM 类型计划。</li>
+          </ul>
+        </div>
+
+        <div class="vw-slot">
+          <span class="lab">Advertisement</span>
+          <p>该空间用于钢铁/铝出口、碳核查/MRV 和物流公司的统一费率广告。该网站不接受或发送请求，其结构是直接联系广告商。</p>
+          <a href="ad.html">广告版面说明</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================ 06 공식 자료 ============================ -->
+    <section class="ad-card" id="cb-sources" aria-labelledby="cb-sources-h">
+      <h2 id="cb-sources-h"><span class="ad-n">06</span>官方资料 <small>自行核对数字的地方</small></h2>
+      <div class="ad-body">
+        <div class="vw-official">
+          <a href="https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism_en" target="_blank" rel="noopener noreferrer">
+            <b>委员会 CBAM 门户</b><span class="u">taxation-customs.ec.europa.eu</span>
+            <span class="d">关于确认期限、报告和登记程序的指南、指导文件</span>
+          </a>
+          <a href="https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/price-cbam-certificates_en" target="_blank" rel="noopener noreferrer">
+            <b>CBAM 证书定价</b><span class="u">price-cbam-certificates</span>
+            <span class="d">官方季度价格公告（从 2027 年起每周发布）</span>
+          </a>
+          <a href="https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/cbam-definitive-regime_en" target="_blank" rel="noopener noreferrer">
+            <b>确认期限信息</b><span class="u">cbam-definitive-regime</span>
+            <span class="d">申请时间、对象项目、义务主体</span>
+          </a>
+          <a href="https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/cbam-legislation-and-guidance_en" target="_blank" rel="noopener noreferrer">
+            <b>法律和准则</b><span class="u">cbam-legislation-and-guidance</span>
+            <span class="d">条例 (EU) 2023/956，默认和基准实施条例</span>
+          </a>
+          <a href="https://www.mcee.go.kr/" target="_blank" rel="noopener noreferrer">
+            <b>气候、能源和环境部</b><span class="u">mcee.go.kr</span>
+            <span class="d">被认定为国内核查机构，对出口企业的支持指南</span>
+          </a>
+          <a href="https://www.motir.go.kr/" target="_blank" rel="noopener noreferrer">
+            <b>产业通商部</b><span class="u">motir.go.kr</span>
+            <span class="d">CBAM回应简报，数据为下游产品扩张做好准备</span>
+          </a>
+        </div>
+        <p class="vw-note">购买和提交证书是欧盟进口商（批准的 CBAM 通知人）的义务。出口公司的作用是将排放数据和核查报告移交给进口商，费用由谁承担以及承担多少在合同中确定（国际贸易术语解释通则/价格条件）。</p>
+      </div>
+    </section>
+
+    <!-- ============================ 07 FAQ ============================ -->
+    <section class="ad-card" id="cb-faq" aria-labelledby="cb-faq-h">
+      <h2 id="cb-faq-h"><span class="ad-n">07</span>常见问题</h2>
+      <div class="ad-body">
+        <div class="vw-faq">
+          <details>
+            <summary>谁支付证书费用？</summary>
+            <p>由欧盟进口商（经批准的 CBAM 申报人）购买并提交。不是韩国出口企业直接采购的结构。然而，由于该成本已包含在进口商的成本中，因此在DDP等条件下实际上由出口商承担。如果您没有在合同中指定谁将分享多少份额，您可能会在谈判中失败。</p>
+          </details>
+          <details>
+            <summary>为什么到 2026 年排放量仅为 2.5%？</summary>
+            <p>这是因为欧盟生产商仍然获得 97.5% 的免费分配。但2.5%是指排放量与基准完全一致的情况，实际上超过基准的吨数都被全额覆盖。韩国热轧卷的目标是每吨 0.99405 吨二氧化碳当量。</p>
+          </details>
+          <details>
+            <summary>使用默认值还是实际测量值更好？</summary>
+            <p>如果真实值低于默认值，则真实值是有利的。相反，会产生验证成本和时间，并且2026年的数据将于12月31日截止。如果您将验证估算输入上面的计算器02，您可以立即看到与数量相比的盈亏平衡比。</p>
+          </details>
+          <details>
+            <summary>如果我通过验证，会比默认值减少多少？</summary>
+            <p>因企业而异。默认值是基于业务比平均水平差的假设而加价的，因此对于实际排放量较低的企业来说，差异明显更大。如果差异很小，验证成本可能会更高。</p>
+          </details>
+          <details>
+            <summary>如果每年的产量低于50吨，我可以跳过CBAM吗？</summary>
+            <p>以进口商为基准，如果CBAM年产量总量在50吨或以下，则没有报告或认证义务（不包括氢气和电力）。这不是一次发货，而是进口商的年度总量。如果韩国中小企业的欧洲客户是大企业，则大多数仍留在目标市场。</p>
+          </details>
+          <details>
+            <summary>我什么时候购买并提交证书？</summary>
+            <p>销售于2027年2月1日开始，2026年进口的首次报告/提交截止日期为2027年9月30日。2026年进口的价格已设定为季度平均值，因此购买时不会改变价格。</p>
+          </details>
+          <details>
+            <summary>韩国产品比中国产品更有优势吗？</summary>
+            <p>如果您将其报告为默认，则可以。默认值本身不同——韩国热轧钢为2.118，中国热轧钢为3.187——但基准是相同的。根据2026年第三季度的价格，分别为每吨81.83欧元和178.63欧元。然而，如果使用实际测量，这种差异将取决于工作场所的表现。</p>
+          </details>
+          <details>
+            <summary>塑料和回收材料也是 CBAM 吗？</summary>
+            <p>否。CBAM 目标包括钢铁、铝、水泥、化肥、电力和氢气。塑料包装材料需单独遵守PPWR（包装和包装材料法规）的回收原材料含量要求。由于两个法规的时间表重叠，因此必须单独检查客户需求。</p>
+          </details>
+          <details>
+            <summary>2028年将会发生什么变化？</summary>
+            <p>正在准备修订，将范围扩大到包括钢铁和铝下游产品（汽车零部件、家用电器等）。同年起，默认加价将固定为30%，CBAM系数将降至90%。提前整理好成品和零部件的CN代码和排放数据比较安全。</p>
+          </details>
+          <details>
+            <summary>我可以报告此计算的结果吗？</summary>
+            <p>否。这只是一个估计值，仅供参考。固定金额由欧盟进口商的CBAM申报、核查机构的核查结果以及CBAM登记册中的计算确定。请咨询您的报关行或验证机构了解物品分类、基准和加价申请。</p>
+          </details>
+        </div>
+
+        <div class="vw-disclaim">
+          <h2>依据与局限</h2>
+          <p>条例 (EU) 2023/956（第 6、9、21 和 31 条）、指令 2003/87/EC 第 10a(1a) 条（废除免费分配时间表）、实施条例 (EU) 2025/2621·(EU) 2026/1740（默认值/加价）、实施条例（欧盟）基于 2025/2620（基准，SEFA），委员会证书价格公布，法规（欧盟）2025/2083（50 吨豁免）。结果是出于规划目的的估计，并非海关或核查机构的决定。</p>
+          <span class="asof">标准值确认日期 2026-12-12 · 汇率 1,420.29 韩元/欧元 (2026-12-11 交易标准汇率) · 2026年第三季度价格 82.32欧元</span>
+        </div>
+
+        <p class="vw-xlink">配套工具 · <a href="freight.html">海运运价·进口物流成本</a> · <a href="sourcing.html">全球采购到货成本和关税</a> · <a href="market.html">原材料·汇率行情板</a> · <a href="biz.html#trade">贸易单据（PI·CI·PL）</a> · <a href="a/cbam-verification-first-bill-2027.html">CBAM 验证第一张发票文章</a> · <a href="ad.html">广告·合作说明</a></p>
+      </div>
+    </section>
+
+  </div>
+</main>
+
+
+<footer class="site-footer" id="site-footer">
+  <div class="container">
+    <!-- IB:LEGAL-NAV -->
+<nav class="f-legal" aria-label="政策与联系链接"><a href="about.html">关于我们</a><a href="privacy.html">隐私政策</a><a href="affiliate-disclosure.html">联盟营销披露</a><a href="contact.html">联系</a></nav>
+<!-- /IB:LEGAL-NAV -->
+    <div class="f-top">
+      <div class="f-brand">
+        <div class="mark-line"><i></i><span>独立经济·调查报道研究网络杂志</span></div>
+        <div class="name">INSIGHT BRIEF</div>
+        <p>INSIGHT BRIEF 是以数据与访谈追踪经济金融、贸易原材料、AI 科技现场的独立研究媒体。并非正式注册的互联网新闻机构，也不具备五名以上采编人员等注册条件。</p>
+      </div>
+      <div class="f-col">
+        <h4>栏目</h4>
+        <ul>
+          <li><a href="./?cat=investigative">调查报道</a></li>
+          <li><a href="./?cat=economy">经济·金融</a></li>
+          <li><a href="./?cat=trade">贸易·原材料</a></li>
+          <li><a href="market.html">行情中心</a></li>
+          <li><a href="./?cat=ai">AI·科技</a></li>
+        </ul>
+      </div>
+      <div class="f-col">
+        <h4>媒体</h4>
+        <ul>
+          <li><a href="about.html">关于·编辑原则</a></li>
+          <li><a href="contact.html#tip">读者线索</a></li>
+          <li><a href="ad.html">广告·赞助价目表</a></li>
+          <li><a href="ad.html#b2b">B2B 采购·成本咨询</a></li>
+          <li><a href="margin-kr.html">免费工具 · 韩国电商利润·ROAS 计算</a></li>
+          <li><a href="cbam-calculator.html">免费工具·欧盟CBAM证书费用计算器</a></li>
+          <li><a href="sourcing.html">免费工具·全球采购·目的地成本计算器</a></li>
+          <li><a href="freight.html">免费工具 · 海运运价与物流成本</a></li>
+          <li><a href="biz.html">免费工具 · 个体经营者工具 9 种</a></li>
+          <li><a href="adsense.html">免费工具 · AdSense 收益·审核诊断</a></li>
+          <li><a href="market.html">免费工具、原材料和汇率市场信息</a></li>
+          <li><a href="sea.html">官方后援艺人 · SEA</a></li>
+          <li><a href="feed.xml">RSS 订阅</a></li>
+          <li><a href="sitemap.html">网站地图</a></li>
+        </ul>
+      </div>
+      <div class="f-col mail-col">
+        <h4>联系</h4>
+        <ul>
+          <li><a class="mail" href="mailto:contact@insightbriefnews.com">contact@insightbriefnews.com</a></li>
+          <li><a class="mail" href="mailto:contact@insightbriefnews.com">爆料 contact@insightbriefnews.com</a></li>
+          <li><a class="mail" href="mailto:contact@insightbriefnews.com">广告 contact@insightbriefnews.com</a></li>
+          <li><span style="font-size:11px;opacity:.55">首尔 · VOL. 01</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="f-note">
+      <p>本媒体为未注册的独立媒体。禁止擅自转载、再分发文章与照片。赞助与广告内容标注为“广告”。</p>
+      <div class="copy"><span>© 2026 INSIGHT BRIEF. All rights reserved.</span><span>INSIGHT BRIEF · 独立经济·调查报道研究网络杂志</span></div>
+    </div>
+  </div>
+<!-- IB:CHANNELS --><section class="ib-ch ib-ch--footer" aria-label="订阅每周报告"><div class="ib-ch-main"><span class="ib-ch-kicker">WEEKLY REPORT</span><h3>订阅每周报告</h3><p>最新报道与行情，可以发到邮箱，也可以收到你常用的即时通讯里。</p></div><div class="ib-ch-act"><a class="btn btn-accent" href="pro.html">免费订阅邮件报告</a><a class="btn btn-ghost" href="https://u.wechat.com/kG4FQ5o4KkB2BCJD7k6tZh4?s=2" target="_blank" rel="noopener noreferrer">微信</a></div></section><!-- /IB:CHANNELS -->
+</footer>
+
+<script src="../assets/js/cbam.js?v=20261212a" defer></script>
+<script src="../assets/js/nav.js?v=20261124c"></script>
+<script>(function(){var el=document.getElementById('today-date');if(!el)return;try{var l=document.documentElement.lang||'ko';el.textContent=new Intl.DateTimeFormat(l,{year:'numeric',month:'long',day:'numeric',weekday:'long'}).format(new Date());}catch(e){}})();</script>
+
+<!-- IB:SEA-PLAYER -->
+<link rel="stylesheet" href="../assets/css/sea-player.css?v=20261204a">
+<script src="../assets/js/sea-player.js?v=20261204a" defer></script>
+<!-- /IB:SEA-PLAYER -->
+<script src="data/i18n.fallback.js?v=20261124a"></script>
+<script src="../assets/js/i18n.js?v=20261124a"></script>
+<!-- IB:CHAT-FLOAT -->
+<script src="../assets/js/chat-float.js?v=20261124c" defer></script>
+<!-- /IB:CHAT-FLOAT -->
+</body>
+</html>

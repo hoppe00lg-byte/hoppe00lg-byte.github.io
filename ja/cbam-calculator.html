@@ -1,0 +1,830 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="google-adsense-account" content="ca-pub-7853253075143438">
+<!-- 애드센스: 운영 도메인(insightbriefnews.com)에서만 로드 — 로컬·미리보기에서는 요청하지 않습니다 -->
+<script>(function(){var h=(location.hostname||"").toLowerCase();var ok=(h==="insightbriefnews.com"||h==="www.insightbriefnews.com");window.__ibAdsAllowed=ok;if(!ok)return;var s=document.createElement("script");s.async=true;s.src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7853253075143438";s.crossOrigin="anonymous";s.setAttribute("data-adsense-loader","");document.head.appendChild(s);})();</script>
+<title>EU CBAM 証明書コスト計算機 — デフォルト値と実測、2026〜2034 | INSIGHT BRIEF</title>
+<meta name="description" content="鉄鋼・アルミニウム・セメント・肥料・電力・水素をEUに送る際に輸入者が買うCBAM証明書の数量と費用を計算します。デフォルト値マークアップ（2026年10％・2027年20％・2028年から30％）と無償割当係数（2026年97.5％→2034年0％）、2026年四半期別証明書価格（1四半期・75・36・2四半期75・28）トン当たり・年間請求書、デフォルト値と実測の違い、検証費損益分岐物量、50トン免除の有無を一画面で計算します。入力値はブラウザ内でのみ計算され、サーバーに送信されません。">
+<meta name="theme-color" content="#17140f">
+<link rel="canonical" href="https://insightbriefnews.com/ja/cbam-calculator.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="INSIGHT BRIEF">
+<meta property="og:title" content="EU CBAM 証明書コスト計算機 — デフォルト値と実測、2026〜2034">
+<meta property="og:description" content="韓国産熱演は2026年第3四半期基準トン当たり81.83ユーロ、約12万ウォン。デフォルト値と実測の違い、検証費損益分岐、2026～2034年無償割当廃止推移まで一画面で計算します。">
+<meta property="og:url" content="https://insightbriefnews.com/ja/cbam-calculator.html">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:image" content="https://insightbriefnews.com/assets/img/og.ja.png">
+<meta name="twitter:image" content="https://insightbriefnews.com/assets/img/og.ja.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="EU CBAM 証明書コスト計算機 — デフォルト値と実測、2026〜2034">
+<meta name="twitter:description" content="韓国産熱演は2026年第3四半期基準トン当たり81.83ユーロ、約12万ウォン。デフォルト値と実測の違い、検証費損益分岐、2026～2034年無償割当廃止推移まで一画面で計算します。">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="INSIGHT BRIEF RSS" href="feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;500;600;700;900&family=Noto+Sans+JP:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../assets/css/style.css?v=20261207a">
+<link rel="stylesheet" href="../assets/css/b2b.css?v=20261204a">
+<link rel="stylesheet" href="../assets/css/adsense.css?v=20261129a">
+<link rel="stylesheet" href="../assets/css/cbam.css?v=20261212a">
+<link rel="stylesheet" href="../assets/css/nav.css?v=20261130a">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "EU CBAM 証明書コスト計算機 (既定値 vs 実測、2026～2034)",
+      "url": "https://insightbriefnews.com/cbam-calculator.html",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Any",
+      "inLanguage": "ko",
+      "description": "EU炭素国境調整制度（CBAM）証明書の数量と費用を計算します。デフォルト値マークアップ（2026年10％、2027年20％、2028年から30％）とCBAM係数（2026年97.5％から2034年0％）、2026年四半期別の証明書価格、CBAMベンチマークを反映して実測量対年、商品トン当たり減額と検証費損益分岐量、輸入者が50トン免除されるかどうかを示します。",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "KRW"
+      },
+      "isAccessibleForFree": true,
+      "publisher": {
+        "@type": "Organization",
+        "name": "INSIGHT BRIEF",
+        "url": "https://insightbriefnews.com"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "INSIGHT BRIEF",
+          "item": "https://insightbriefnews.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "EU CBAM 証明書費用計算機",
+          "item": "https://insightbriefnews.com/cbam-calculator.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "CBAM 証明書の値は誰ですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "EU輸入者（承認CBAM申告者）が購入して提出します。韓国輸出企業が直接住む仕組みではありませんが、その費用が輸入者の原価に入り、DDPのような条件では事実上輸出者が負担することになります。契約で負担比率を設定しないと、交渉から押されることがあります。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "2026年にはなぜ排出量の2.5％しか出ないのですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "EU生産者はまだ無償割当の97.5％を受け取っているからです。 2.5％は排出量がベンチマークとまったく等しい時の話であり、ベンチマークを超えるトーンは全額証明書の対象です。韓国産熱演はトン当たり0.99405tCO2eが対象でした。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "デフォルトと実測のどちらが有利ですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "実測値がデフォルト値より低い場合、実測値は有利です。デフォルトのパスは、2026年10％、2027年20％、2028年から30％のマークアップが付いています。ただし、検証費用と時間がかかり、2026年のデータは12月31日に終了します。検証見積もりを入れて、損益分岐量を最初に確認してください。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "年間50トン以下でCBAMをする必要はありませんか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "輸入者基準で年間CBAM物品合計が50トン以下の場合、届出と証明書義務はありません（水素・電力を除く）。出荷したものではなく、輸入者の年間合計です。ヨーロッパの顧客が大企業の場合は、ほとんどがターゲットに残ります。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "証明​​書はいつ事故いつ提出されますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "証明​​書の販売は2027年2月1日に開始され、2026年の輸入分の最初の申告・提出期限は2027年9月30日です。 2026年の輸入分価格は通関四半期のEU ETSオークション平均としてすでに定められているため、購入時点は価格を変更しません。第4四半期の価格は2027年1月4日公表予定です。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "韓国産は中国産より有利ですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "デフォルトとして報告するとそうです。韓国産熱演のデフォルト値は2.118、中国産は3.187tCO2e/t、ベンチマークは1.370と同じです。 2026年第3四半期の価格基準で、トン当たり81.83ユーロと178.63ユーロでした。実測をすると、違いは事業所のパフォーマンスによって異なります。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "プラスチックや再生原料もCBAMの対象ですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "いいえ。 CBAM対象は鉄鋼・アルミニウム・セメント・肥料・電力・水素です。プラスチック包装材は包装・包装材規定（PPWR）の再生原料含量要求が別に適用されるため、両方の規制スケジュールを一緒に見なければなりません。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "2028年に何が変わりますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "鉄鋼・アルミニウム下流製品（自動車部品・家電など）まで広げる改正が準備中です。同じ年から、デフォルトのマークアップは30％に固定され、CBAM係数は90％に下がります。完成品や部品のCNコード、排出量資料をあらかじめ整理しておく方が安全です。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "この計算結果でCBAMを報告できますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "いいえ。参考用の見積もりです。確定金額は、EU輸入者のCBAM申告、検証機関の検証結果、CBAM登録部の計算で決まります。品目分類とベンチマーク、マークアップの適用は関税士や検証機関とご確認ください。"
+          }
+        }
+      ]
+    }
+  ]
+}</script>
+<!-- IB:I18N-HEAD -->
+<link rel="alternate" hreflang="ko" href="https://insightbriefnews.com/cbam-calculator.html">
+<link rel="alternate" hreflang="en" href="https://insightbriefnews.com/en/cbam-calculator.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://insightbriefnews.com/zh/cbam-calculator.html">
+<link rel="alternate" hreflang="ja" href="https://insightbriefnews.com/ja/cbam-calculator.html">
+<link rel="alternate" hreflang="x-default" href="https://insightbriefnews.com/cbam-calculator.html">
+<link rel="stylesheet" href="../assets/css/i18n.css?v=20261124a">
+<!-- /IB:I18N-HEAD -->
+<!-- IB:VENDORS -->
+<!-- Google Analytics 4 (insightbriefnews.com web stream) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-GXYJ52M3GC"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-GXYJ52M3GC");</script>
+<script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
+<script src="../assets/js/vendors.js?v=20261126a" defer></script>
+<link rel="stylesheet" href="../assets/css/widgets.css?v=20261126a">
+<link rel="stylesheet" href="../assets/css/chat.css?v=20261124c">
+<!-- /IB:VENDORS -->
+</head>
+<body data-page="tool">
+<a class="skip" href="#main">本文へ</a>
+
+<header class="site-header">
+  <div class="topbar">
+    <div class="container">
+      <div class="tb-left">
+        <span class="live"><i></i>INDEPENDENT</span>
+        <span class="tb-sep"></span>
+        <span id="today-date">2026年12月12日(土曜日)</span>
+      </div>
+      <div class="tb-right"><!-- IB:I18N-SWITCH --><div class="lang-switch" role="group" aria-label="Language"><a href="../cbam-calculator.html" hreflang="ko" lang="ko">KO</a><a href="../en/cbam-calculator.html" hreflang="en" lang="en">EN</a><a href="../zh/cbam-calculator.html" hreflang="zh-Hans" lang="zh-Hans">CN</a><a href="cbam-calculator.html" hreflang="ja" lang="ja" class="is-on" aria-current="true">JP</a></div><!-- /IB:I18N-SWITCH -->
+        <span class="opt">独立系・経済調査報道リサーチ誌</span>
+        <span class="tb-sep opt"></span>
+        <span>VOL. 01</span>
+      </div>
+    </div>
+  </div>
+  <div class="masthead">
+    <div class="container">
+      <div class="brand">
+        <a href="./" aria-label="INSIGHT BRIEF ホームへ">
+          <span class="mark" aria-hidden="true"></span>
+          <span class="name">INSIGHT <em>BRIEF</em></span>
+        </a>
+        <div class="sub">
+          <b>インサイトブリーフ</b>
+          <span class="bar" aria-hidden="true"></span>
+          <span>数字の向こうの文脈を読む</span>
+        </div>
+      </div>
+      <div class="mast-tools">
+        <a class="btn btn-ghost btn-sm" href="contact.html#tip">情報提供</a>
+        <a class="btn btn-accent btn-sm" href="./#subscribe">週刊ブリーフを購読</a>
+        <button class="icon-btn search-toggle" type="button" aria-label="検索を開く" aria-expanded="false" aria-controls="search-mobile">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="1.7"></circle><path d="m20 20-3.6-3.6" fill="none" stroke="currentColor" stroke-width="1.7"></path></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="nav-wrap">
+  <div class="container">
+    <ul class="nav" id="site-nav">
+      <li class="nav-group" data-nav="news">
+        <button class="nav-top" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="nav-news">ニュース<svg class="nav-caret" viewBox="0 0 10 6" aria-hidden="true" focusable="false"><path d="M1 1.2 5 5l4-3.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+        <div class="nav-panel" id="nav-news" role="group" aria-label="ニュース">
+          <a href="./" data-nav-key="all">すべての記事</a>
+          <a href="./?cat=ai" data-nav-key="ai">AI・テック</a>
+          <a href="./?cat=economy" data-nav-key="economy">経済・金融</a>
+          <a href="./?cat=trade" data-nav-key="trade">貿易・原材料</a>
+          <a href="./?cat=fire" data-nav-key="fire">災害・安全</a>
+          <a href="./?cat=world" data-nav-key="world">国際・地政学</a>
+          <a href="./?cat=property" data-nav-key="property">不動産・税金</a>
+          <a href="./?cat=energy" data-nav-key="energy">エネルギー・気候</a>
+          <a href="./?cat=health" data-nav-key="health">バイオ・健康</a>
+          <a href="./?cat=culture" data-nav-key="culture">Kカルチャー</a>
+          <a href="./?cat=trends" data-nav-key="trends">話題・トレンド</a>
+          <a href="./?cat=investigative" data-nav-key="weekly">週刊調査報道</a>
+        </div>
+      </li>
+      <li class="nav-group" data-nav="invest">
+        <button class="nav-top" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="nav-invest">投資・不動産<svg class="nav-caret" viewBox="0 0 10 6" aria-hidden="true" focusable="false"><path d="M1 1.2 5 5l4-3.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+        <div class="nav-panel" id="nav-invest" role="group" aria-label="投資・不動産">
+          <a href="investment.html" data-nav-key="investment">株式・債券 投資分析センター</a>
+          <a href="realestate.html" data-nav-key="realestate">不動産・土地インサイト</a>
+          <span class="nav-head">株式</span>
+          <a href="stock-profit.html" data-nav-key="stock-profit">リターン・損益分岐</a>
+          <a href="stock-avg.html" data-nav-key="stock-avg">平均単価・買い増し</a>
+          <a href="stock-target.html" data-nav-key="stock-target">目標株価・リターン</a>
+          <a href="stock-dividend.html" data-nav-key="stock-dividend">配当・再投資の複利</a>
+          <span class="nav-head">債券</span>
+          <a href="bond-ytm.html" data-nav-key="bond-ytm">債券YTM・税引後利息</a>
+          <a href="bond-price.html" data-nav-key="bond-price">債券価格・デュレーション</a>
+          <span class="nav-head">資産配分</span>
+          <a href="portfolio.html" data-nav-key="portfolio">株式・債券・現金の配分</a>
+        </div>
+      </li>
+      <li class="nav-group" data-nav="trade">
+        <button class="nav-top is-active" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="nav-trade">貿易・調達・市況<svg class="nav-caret" viewBox="0 0 10 6" aria-hidden="true" focusable="false"><path d="M1 1.2 5 5l4-3.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+        <div class="nav-panel" id="nav-trade" role="group" aria-label="貿易・調達・市況">
+          <a href="biz.html#trade" data-nav-key="tdoc">貿易書式 (PI·CI·PL)</a>
+          <a href="freight.html" data-nav-key="freight">海上運賃・物流コスト</a>
+          <a href="sourcing.html" data-nav-key="sourcing">グローバル調達・着地原価計算</a>
+          <a href="market.html" data-nav-key="market">原材料・為替市況板</a>
+          <a href="global.html#portal" data-nav-key="portal">調達庁・企業審査ポータル</a>
+          <a href="global.html#email" data-nav-key="email">貿易メール作成</a>
+          <a href="global.html#trip" data-nav-key="trip">出張ハブ</a>
+          <a href="cbam-calculator.html" data-nav-key="cbam" class="is-active" aria-current="page">EU CBAM 証明書コスト</a>
+          <a href="travel-duty.html" data-nav-key="dutytax">旅行者の携帯品関税</a>
+          <a href="biz.html#cost" data-nav-key="cost">粗利・原価・資金計算</a>
+          <a href="mfg-cost.html" data-nav-key="mfgcost">内製・外注 原価計算</a>
+          <a href="resell.html" data-nav-key="resell">海外購入・中古リセール粗利計算</a>
+          <a href="seller.html" data-nav-key="seller">セラー・マーケター向けツール</a>
+          <a href="seller-seo.html" data-nav-key="seller-seo">商品名SEO・詳細コピー</a>
+          <a href="seller-margin.html" data-nav-key="seller-margin">競合価格・粗利</a>
+          <a href="seller-thumb.html" data-nav-key="seller-thumb">サムネイルバッジ・サイズ</a>
+          <a href="margin-kr.html" data-nav-key="margin">国内粗利・損益分岐ROAS</a>
+          <a href="review-reply.html" data-nav-key="review">レビュー返信ジェネレーター</a>
+          <a href="geo.html" data-nav-key="geo">AI検索・GEO診断ツール</a>
+          <a href="area-marketing.html" data-nav-key="area">商圏・ターゲットレポート</a>
+          <a href="exhibitions.html" data-nav-key="exhibitions">世界の展示会カレンダー</a>
+        </div>
+      </li>
+      <li class="nav-group" data-nav="life">
+        <button class="nav-top" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="nav-life">税務・法律・ツール<svg class="nav-caret" viewBox="0 0 10 6" aria-hidden="true" focusable="false"><path d="M1 1.2 5 5l4-3.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+        <div class="nav-panel" id="nav-life" role="group" aria-label="税務・法律・ツール">
+          <a href="tax.html" data-nav-key="tax">税金・年収・社会保険</a>
+          <a href="salary.html" data-nav-key="salary">給与・最低賃金・社会保険</a>
+          <a href="visa-work.html" data-nav-key="visa">外国人ビザ・給与</a>
+          <a href="insurance.html" data-nav-key="insurance">実損・自動車保険計算</a>
+          <a href="law.html" data-nav-key="law">法律・契約書・内容証明</a>
+          <a href="forms.html" data-nav-key="forms">書式・電子署名 138種</a>
+        </div>
+      </li>
+      <li class="nav-group" data-nav="creator">
+        <button class="nav-top" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="nav-creator">クリエイター・生活<svg class="nav-caret" viewBox="0 0 10 6" aria-hidden="true" focusable="false"><path d="M1 1.2 5 5l4-3.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+        <div class="nav-panel" id="nav-creator" role="group" aria-label="クリエイター・生活">
+          <a href="store.html" data-nav-key="store">BRIEF ストア</a>
+          <a href="saju.html" data-nav-key="saju">四柱推命・2027年運勢</a>
+          <a href="lotto.html" data-nav-key="lotto">ロト6/45 数字生成</a>
+          <a href="music.html" data-nav-key="music">AI音楽・BGM作成</a>
+          <a href="creator.html" data-nav-key="creator">ブログ・ショート動画制作</a>
+          <a href="adsense.html" data-nav-key="adsense">AdSense 収益・承認診断</a>
+          <a href="style.html" data-nav-key="style">体型・スタイル提案</a>
+          <a href="links.html" data-nav-key="links">おすすめ商品・用品 (Coupang)</a>
+        </div>
+      </li>
+      <li class="nav-group" data-nav="guide">
+        <button class="nav-top" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="nav-guide">案内・サイトマップ<svg class="nav-caret" viewBox="0 0 10 6" aria-hidden="true" focusable="false"><path d="M1 1.2 5 5l4-3.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+        <div class="nav-panel" id="nav-guide" role="group" aria-label="案内・サイトマップ">
+          <a href="sitemap.html" data-nav-key="sitemap">サイトマップ</a>
+          <a href="about.html" data-nav-key="about">媒体紹介</a>
+          <a href="ad.html" data-nav-key="ad">広告・提携</a>
+          <a href="contact.html" data-nav-key="contact">情報提供・お問い合わせ</a>
+        </div>
+      </li>
+    </ul>
+    <form class="search search-desktop" role="search" action="./" method="get">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="1.7"></circle><path d="m20 20-3.6-3.6" fill="none" stroke="currentColor" stroke-width="1.7"></path></svg>
+      <input type="search" name="q" placeholder="キーワードで検索" aria-label="記事を検索" autocomplete="off">
+    </form>
+  </div>
+</div>
+<div class="search-mobile" id="search-mobile" hidden>
+  <form class="search" role="search" action="./" method="get">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="1.7"></circle><path d="m20 20-3.6-3.6" fill="none" stroke="currentColor" stroke-width="1.7"></path></svg>
+    <input type="search" name="q" placeholder="キーワードで検索" aria-label="記事を検索" autocomplete="off">
+  </form>
+</div>
+
+<main id="main" class="vw-main">
+  <div class="container vw-wrap">
+
+    <div class="vw-banner">
+      <span class="b-k">EU CBAM 2026</span>
+      <p>このページは <b>欧州連合に輸入される商品</b>に付く炭素国境調整制度（CBAM）証明書費用を計算します。証明書を購入して提出する主体は、 <b>EU輸入者（承認CBAM申告者）</b>で、この計算は、その請求書が輸出価格でどのくらいを占めるかを見るための参考ツールです。基準値確認日は2026年12月12日です。</p>
+    </div>
+
+    <div class="vw-head">
+      <span class="vw-kicker">FREE TOOL · CBAM CERTIFICATE COST</span>
+      <h1>EU CBAM 証明書コスト計算機 — デフォルト値と実測、2026〜2034</h1>
+      <p class="vw-dek">CBAM の確定期間は2026年1月1日に始まりました。鉄鋼・アルミ・セメント・肥料・電力・水素をEUへ送ると、輸入者がEU生産者の無償割当分を差し引いた残りの排出量について証明書を購入・提出します。製品・数量・排出量・証明書価格を入れると、1トンあたりと年間の請求額、2026〜2034年の推移、デフォルト値を受け入れるか検証を受けるかの損益分岐が1画面で出ます。計算はすべてブラウザ内で行い、サーバーへは送信しません。</p>
+      <div class="vw-badges">
+        <span>無料・登録不要</span><span>サーバー送信なし</span><span>規制（EU）2023/956</span><span>2026年12月現在</span><span>韓・英・中・日</span>
+      </div>
+      <nav class="vw-jump" aria-label="このページの計算機">
+        <a href="#cb-cost"><span>01</span>証明書コスト計算</a>
+        <a href="#cb-compare"><span>02</span>デフォルト値と実測</a>
+        <a href="#cb-years"><span>03</span>2026〜2034 推移</a>
+        <a href="#cb-calendar"><span>04</span>日程と50トンの敷居</a>
+        <a href="#cb-rules"><span>05</span>係数・価格・計算式</a>
+        <a href="#cb-sources"><span>06</span>公式資料</a>
+        <a href="#cb-faq"><span>07</span>よくある質問</a>
+      </nav>
+    </div>
+
+    <section class="vw-scope" aria-labelledby="cb-scope-h">
+      <h2 class="vw-scope-h" id="cb-scope-h">この計算機がすること・しないこと</h2>
+      <div class="vw-scope-grid">
+        <div class="vw-scope-cell">
+          <h3>すること</h3>
+          <ul>
+            <li>既定値 (マークアップを含む) と EU ベンチマークで、商品トン当たりの証明書数量とコストを計算します。</li>
+            <li>CBAM係数（2026年97.5％→2034年0％）で、2026～2034年の年度負担を示しています。</li>
+            <li>実測排出量を入れると、デフォルト値に対する節約額と検証費損益分岐量が計算されます。</li>
+            <li>年間物量が50トン以下か（輸入者免除しきい値）判定します。</li>
+          </ul>
+        </div>
+        <div class="vw-scope-cell is-no">
+          <h3>しないこと</h3>
+          <ul>
+            <li>CBAM申告書作成・提出代行、検証機関の連結</li>
+            <li>前駆物質（precursor）鎖に沿った正式な内在排出量の算定</li>
+            <li>CNコード分類判定、反ダンピング・相関税など他の税目との合算</li>
+            <li>実際の請求額の確定 - その値は、EU輸入者のCBAM申告と検証の結果によって決まります。</li>
+          </ul>
+        </div>
+      </div>
+      <p class="vw-scope-note">鉄鋼・アルミニウム・水素は直接排出のみ、セメント・肥料は直接＋間接排出を見ます。電力は無償割当調整がなく、内在排出量全額が対象です。</p>
+    </section>
+
+    <!-- ============================ 01 인증서 비용 ============================ -->
+    <section class="ad-card" id="cb-cost" aria-labelledby="cb-cost-h">
+      <h2 id="cb-cost-h"><span class="ad-n">01</span>証明書コスト計算 <small>商品トン当たりの証明書数量×証明書価格</small></h2>
+      <div class="ad-body">
+
+        <div class="vw-grp">
+          <h3 class="vw-grp-h">①何をどれだけ送りますか <span>原産地・品目・物量</span></h3>
+          <div class="ad-grid">
+            <div class="ad-f">
+              <label for="cb-product">原産地・品目</label>
+              <select id="cb-product">
+                <option value="kr7208" selected>韓国製熱延鋼板（CN 7208 51 20）</option>
+                <option value="cn7208">中国製熱延鋼板（CN 7208 51 20）</option>
+                <option value="tr7207">チュルキ予算半製品ビレット（CN 7207 11 14）</option>
+                <option value="custom">手動入力</option>
+              </select>
+            </div>
+            <div class="ad-f">
+              <label for="cb-tonnes">年間数量（トン）</label>
+              <input id="cb-tonnes" type="number" inputmode="decimal" min="0" step="10" value="500">
+            </div>
+            <div class="ad-f">
+              <label for="cb-year">輸入年</label>
+              <select id="cb-year">
+                <option value="2026" selected>2026年</option>
+                <option value="2027">2027年</option>
+                <option value="2028">2028年</option>
+                <option value="2029">2029年</option>
+                <option value="2030">2030年</option>
+                <option value="2031">2031年</option>
+                <option value="2032">2032年</option>
+                <option value="2033">2033年</option>
+                <option value="2034">2034年</option>
+              </select>
+            </div>
+          </div>
+          <p class="ad-hint">プリセットのデフォルト排出量は、EU執行委のデフォルト値（履行規則（EU）2025/2621、（EU）2026/1740に置き換えます）です。韓国産熱延2.118、中国産熱延3.187、チュルキ予算半製品2.310tCO₂e/tであり、ベンチマークはデフォルト値パス(B列)基準熱延1.370・半製品1.364です。</p>
+        </div>
+
+        <div class="vw-grp">
+          <h3 class="vw-grp-h">② 排出量をどのように報告するか <span>デフォルトと実測は請求書が異なります</span></h3>
+          <div class="cb-mode">
+            <label for="cb-mode-default"><input type="radio" name="cb-mode" id="cb-mode-default" value="default" checked>
+              <span><b>デフォルト値を使用</b>デフォルト値×(1+マークアップ)<em>検証不要・2026年+10%</em></span></label>
+            <label for="cb-mode-actual"><input type="radio" name="cb-mode" id="cb-mode-actual" value="actual">
+              <span><b>実測排出量を使用</b>検証された事業所の値<em>検証費用・時間が必要</em></span></label>
+          </div>
+          <div class="ad-grid">
+            <div class="ad-f">
+              <label for="cb-default-v">デフォルト排出量（tCO₂e/トン）</label>
+              <input id="cb-default-v" type="number" inputmode="decimal" min="0" step="0.001" value="2.118">
+            </div>
+            <div class="ad-f">
+              <label for="cb-actual-v">実測内包排出量（tCO₂e/トン）</label>
+              <input id="cb-actual-v" type="number" inputmode="decimal" min="0" step="0.001" value="1.9">
+            </div>
+            <div class="ad-f">
+              <label for="cb-bench">CBAM ベンチマーク（tCO₂e/トン）</label>
+              <input id="cb-bench" type="number" inputmode="decimal" min="0" step="0.001" value="1.370">
+            </div>
+          </div>
+          <p class="ad-hint">実測を報告すると、工程別ベンチマーク（A列）と電球物質に含まれる無償割当調整を行います。そのため、実測パスのベンチマークは上記の値と異なる場合がありますので、検証結果に書かれた値を直接入れてください。マークアップは鉄鋼・アルミニウム・セメント・水素 2026年10%、2027年20%、2028年から30%、肥料は毎年1%です。</p>
+        </div>
+
+        <div class="vw-grp">
+          <h3 class="vw-grp-h">③証明書価格と為替レート <span>2026年は四半期平均価格、2027年から週間平均価格</span></h3>
+          <div class="ad-grid">
+            <div class="ad-f">
+              <label for="cb-price-sel">証明書価格（€/tCO₂e）</label>
+              <select id="cb-price-sel">
+                <option value="75.36">2026年第1四半期 75.36</option>
+                <option value="75.28">2026年第2四半期 75.28</option>
+                <option value="82.32" selected>2026年第3四半期 82.32</option>
+                <option value="custom">手動入力</option>
+              </select>
+            </div>
+            <div class="ad-f">
+              <label for="cb-price-v">適用価格（€）</label>
+              <input id="cb-price-v" type="number" inputmode="decimal" min="0" step="0.01" value="82.32">
+            </div>
+            <div class="ad-f">
+              <label for="cb-fx">為替レート（ウォン/€）</label>
+              <input id="cb-fx" type="number" inputmode="decimal" min="500" max="3000" step="0.01" value="1420.29">
+            </div>
+          </div>
+          <p class="ad-hint">執行委は2026年第1四半期75.36ユーロ(4月7日公表)、第2四半期75.28ユーロ(7月6日)、第3四半期82.32ユーロ(10月5日)を確定しました。第4四半期の価格は2027年1月4日公表予定です。為替レートのデフォルト1,420.29ウォンは、2026年12月11日の売買基準率です。</p>
+        </div>
+
+        <div class="vw-kpis">
+          <div class="vw-kpi is-key"><span class="k">1トンあたり証明書</span><b id="cb-k-cert">—</b><i id="cb-k-cert-sub">SEE − SEFA</i></div>
+          <div class="vw-kpi"><span class="k">1トンあたり費用</span><b id="cb-k-pert">—</b><i id="cb-k-pert-sub">ウォン換算</i></div>
+          <div class="vw-kpi"><span class="k">年間証明書数</span><b id="cb-k-certs">—</b><i id="cb-k-certs-sub">物量×トン当たり</i></div>
+          <div class="vw-kpi"><span class="k">年間総費用</span><b id="cb-k-total">—</b><i id="cb-k-total-sub">ウォン換算</i></div>
+        </div>
+
+        <div class="vw-verdict" id="cb-verdict">
+          <span class="v-h">この条件の請求額</span>
+          <p id="cb-verdict-msg">値を入れると、計算結果がここに表示されます。</p>
+        </div>
+
+        <ul class="vw-list" id="cb-checks">
+          <li><span class="m">—</span><span>50トンの免除と排出量構成がここに表示されます。</span></li>
+        </ul>
+
+        <div class="vw-tbl-wrap">
+          <table class="vw-tbl">
+            <caption class="vw-note" style="text-align:left;caption-side:top;padding-bottom:7px">内訳 — すべて商品1トンあたりの値</caption>
+            <thead>
+              <tr><th>項目</th><th>値</th><th>計算</th></tr>
+            </thead>
+            <tbody id="cb-break">
+              <tr><td>—</td><td class="num">—</td><td class="mono">—</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <details class="vw-grp" style="border-top:1px dashed var(--rule-2)">
+          <summary style="cursor:pointer;font-weight:800;font-size:13px">任意入力 · 原産地で支払済みの炭素価格を控除</summary>
+          <div class="ad-grid" style="margin-top:12px">
+            <div class="ad-f">
+              <label for="cb-paid">原産地の支払済み炭素価格（€/tCO₂e）</label>
+              <input id="cb-paid" type="number" inputmode="decimal" min="0" step="0.1" value="0">
+            </div>
+          </div>
+          <p class="ad-hint">規定第9条は、原産地で実際に支払った炭素価格を証明書価格で割った分控除します。ただし、デフォルトとして申告すれば、2027年からCBAM登録部の執行委の基本炭素価格だけを差し引くことができ、実際の支払額を差し引くには、実測排出量とは独立に認証された納付証明が必要です。知らない場合はゼロにしてください。</p>
+        </details>
+
+      </div>
+    </section>
+
+    <!-- ============================ 02 기본값 vs 실측 ============================ -->
+    <section class="ad-card" id="cb-compare" aria-labelledby="cb-compare-h">
+      <h2 id="cb-compare-h"><span class="ad-n">02</span>デフォルト値と実測 <small>検証費をいつ回収するか</small></h2>
+      <div class="ad-body">
+        <p class="ad-hint" style="margin-top:0">既定値は通常、実測より高く把握されており、請求書が大きくなります。代わりに検証義務はありません。以下は同じ物量・同じ年度・同じ価格で二つの経路の違いと、その差で検証費を回収するのに必要な物量です。</p>
+
+        <div class="ad-grid">
+          <div class="ad-f">
+            <label for="cb-verify-cost">検証・MRV 費用（€、年間）</label>
+            <input id="cb-verify-cost" type="number" inputmode="decimal" min="0" step="100" value="5000">
+          </div>
+        </div>
+
+        <div class="vw-kpis">
+          <div class="vw-kpi is-pass"><span class="k">実測で減る1トン費用</span><b id="cb-k-save">—</b><i id="cb-k-save-sub">デフォルト - 実測</i></div>
+          <div class="vw-kpi"><span class="k">年間削減額</span><b id="cb-k-saveyear">—</b><i id="cb-k-saveyear-sub">物量を反映</i></div>
+          <div class="vw-kpi is-key"><span class="k">検証費の損益分岐数量</span><b id="cb-k-be">—</b><i id="cb-k-be-sub">検証費÷トンあたりの節約</i></div>
+        </div>
+
+        <div class="vw-verdict" id="cb-cmp-verdict">
+          <span class="v-h">検証の判断</span>
+          <p id="cb-cmp-msg">値を入れると、計算結果がここに表示されます。</p>
+        </div>
+
+        <div class="vw-tbl-wrap">
+          <table class="vw-tbl">
+            <thead>
+              <tr><th>パス</th><th>1トンあたり証明書</th><th>トン当たりの費用（€）</th><th>年間総費用（€）</th></tr>
+            </thead>
+            <tbody id="cb-cmp-rows">
+              <tr><td>—</td><td class="num">—</td><td class="num">—</td><td class="num">—</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p class="ad-note">節約額は排出量の差からのみ発生します。検証費用は機関・事業場規模・電球物質数によって大きく変わるので、実際の見積もりを受け入れなければ判断が合います。韓国では韓国標準協会が2026年11月5日にイタリア国家認定機関（Accredia）認定を受け、韓国品質財団・韓国経営認証院が審査中です。</p>
+      </div>
+    </section>
+
+    <!-- ============================ 03 연도별 ============================ -->
+    <section class="ad-card" id="cb-years" aria-labelledby="cb-years-h">
+      <h2 id="cb-years-h"><span class="ad-n">03</span>2026～2034 年度別推移 <small>無償割当が減ると請求書が大きくなります</small></h2>
+      <div class="ad-body">
+        <p class="ad-hint" style="margin-top:0">CBAM係数は、EUの生産者が依然として受け取る無償割当率です。 2026年97.5％から2034年0％まで下がり、同じ排出量・同価格でも証明書数量が増えます。下表は上から選んだ排出量・ベンチマーク・物量をそのままにして年度だけ変えた値です（価格は入力した値に固定）。</p>
+        <div class="vw-tbl-wrap">
+          <table class="vw-tbl">
+            <thead>
+              <tr><th>年</th><th>CBAM係数</th><th>マークアップ</th><th>1トンあたり証明書</th><th>トン当たりの費用（€）</th><th>年間総費用（€）</th></tr>
+            </thead>
+            <tbody id="cb-year-rows">
+              <tr><td>—</td><td class="num">—</td><td class="num">—</td><td class="num">—</td><td class="num">—</td><td class="num">—</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="ad-note">2031年以降は、交差部門補正係数（CSCF）がまだ確定しておらず、100％と仮定しました。ベンチマークも2027年1月1日以降の輸入分から更新される予定で、年度別の値は参考値です。 2028年1月からはマークアップが30％に固定されます。</p>
+      </div>
+    </section>
+
+    <!-- ============================ 04 일정·문턱 ============================ -->
+    <section class="ad-card" id="cb-calendar" aria-labelledby="cb-calendar-h">
+      <h2 id="cb-calendar-h"><span class="ad-n">04</span>スケジュールと50トンのしきい値 <small>値より先にカレンダーがかかる</small></h2>
+      <div class="ad-body">
+        <div class="vw-tbl-wrap">
+          <table class="vw-tbl">
+            <thead>
+              <tr><th>視点</th><th>何が起こるのですか</th><th>輸出企業がやるべきこと</th></tr>
+            </thead>
+            <tbody>
+              <tr><td class="mono">2026-12-31</td><td>2026年に帰属排出量の集計が終了します。</td><td>燃料・原料・電力使用量と生産量を確定します。</td></tr>
+              <tr><td class="mono">2027-01-04</td><td>2026年第4四半期の証明書価格が公表されます。</td><td>年間請求書を最後の四半期価格で締め切ります。</td></tr>
+              <tr><td class="mono">2027-02-01</td><td>証明​​書の販売が開始されます（共同中央プラットフォーム）。</td><td>購買・提出はEU輸入者の分けです。価格負担協議を開始します。</td></tr>
+              <tr><td class="mono">2027-09-30</td><td>最初のCBAM申告と証明書の提出期限です。</td><td>検証レポートをその前に輸入者に引き渡します。</td></tr>
+              <tr><td class="mono">2028-01-01</td><td>下流製品（自動車部品・家電等）拡大改定が準備中です。</td><td>完成品・部品のCNコードと排出量資料をあらかじめ整理します。</td></tr>
+              <tr><td class="mono">2034</td><td>無償割当がゼロになります。</td><td>同じ排出量で負担が最大になります。</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="vw-grp">
+          <h3 class="vw-grp-h">50トン免除 <span>輸入者基準、年間合計</span></h3>
+          <p class="ad-hint">年間CBAM商品の輸入総量が50トン以下の輸入者は、申告と証明書の義務から外れます（水素・電力を除く）。執行委の推定では、輸入者数の約90％が免除されますが、彼らが占める排出量は1％水準です。大量の輸入者はそのまま残ります。</p>
+          <div class="vw-verdict" id="cb-exempt">
+            <span class="v-h">数量の判定</span>
+            <p id="cb-exempt-msg">値を入れると判定がここに出ます。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================ 05 규정 ============================ -->
+    <section class="ad-card" id="cb-rules" aria-labelledby="cb-rules-h">
+      <h2 id="cb-rules-h"><span class="ad-n">05</span>係数・価格・計算式 <small>画面の数字がどこから来るか</small></h2>
+      <div class="ad-body">
+
+        <div class="vw-prose">
+          <h3>証明書数量の計算式</h3>
+          <p>商品トン当たり証明書 = max(0, 固有内在排出量(SEE) - 固有内在無償割当量(SEFA) - 原産地炭素価格差引) × 輸入重量。費用はその数量に証明書の価格を掛けます。</p>
+          <ul>
+            <li><b>SEE</b> — デフォルト値 パスならばデフォルト値 × (1 + マークアップ)、実測パスならば検証された値です。</li>
+            <li><b>SEFA</b> — CBAM係数 × 交差部門補正係数（CSCF、2026～2030年100%） × その商品のCBAMベンチマークです。</li>
+            <li><b>カーボン価格を差し引く</b> — 原産地で実際に支払った炭素価格÷証明書価格です。</li>
+          </ul>
+          <h3>無償割当の段階廃止とデフォルト値の加算</h3>
+          <div class="vw-tbl-wrap">
+            <table class="vw-tbl">
+              <thead>
+                <tr><th>年</th><th>CBAM係数（無償割当）</th><th>廃止率</th><th>デフォルトのマークアップ</th></tr>
+              </thead>
+              <tbody>
+                <tr class="is-now"><td>2026</td><td class="num">97.5%</td><td class="num">2.5%</td><td class="num">10%</td></tr>
+                <tr><td>2027</td><td class="num">95%</td><td class="num">5%</td><td class="num">20%</td></tr>
+                <tr><td>2028</td><td class="num">90%</td><td class="num">10%</td><td class="num">30%</td></tr>
+                <tr><td>2029</td><td class="num">77.5%</td><td class="num">22.5%</td><td class="num">30%</td></tr>
+                <tr><td>2030</td><td class="num">51.5%</td><td class="num">48.5%</td><td class="num">30%</td></tr>
+                <tr><td>2031</td><td class="num">39%</td><td class="num">61%</td><td class="num">30%</td></tr>
+                <tr><td>2032</td><td class="num">26.5%</td><td class="num">73.5%</td><td class="num">30%</td></tr>
+                <tr><td>2033</td><td class="num">14%</td><td class="num">86%</td><td class="num">30%</td></tr>
+                <tr><td>2034</td><td class="num">0%</td><td class="num">100%</td><td class="num">30%</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="vw-note">肥料のデフォルトマークアップは年に関係なく1％です。 2026年に排出量の2.5％だけ負担する商品は、排出量がベンチマークとまったく同じ場合のみであり、ベンチマークを超えるトーンは全額証明書対象です。</p>
+
+          <h3>2026年の証明書価格</h3>
+          <div class="vw-tbl-wrap">
+            <table class="vw-tbl">
+              <thead>
+                <tr><th>輸入四半期</th><th>価格(€/tCO₂e)</th><th>公表日</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>第1四半期</td><td class="num">75.36</td><td class="mono">2026-04-07</td></tr>
+                <tr><td>第2四半期</td><td class="num">75.28</td><td class="mono">2026-07-06</td></tr>
+                <tr class="is-now"><td>第3四半期</td><td class="num">82.32</td><td class="mono">2026-10-05</td></tr>
+                <tr><td>第4四半期</td><td class="num">未定</td><td class="mono">2027-01-04 予定</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="vw-note">2026年の輸入価格は、商品が通関した四半期のEU ETSオークションの終値平均です。 2027年からは週間平均価格に変わります。証明書を後で使徒の価格は輸入四半期で決まります。</p>
+
+          <h3>韓国産熱延1トンが約12万ウォンになる計算</h3>
+          <p>韓国産熱演(CN 7208 51 20) デフォルト値2.118に2026年マークアップ10%を加えると2.3298です。ここでSEFA(1.370×97.5% = 1.33575)を除くと0.99405tCO₂eが残ります。第3四半期の価格82.32ユーロを掛けると、トンあたり81.83ユーロ、為替レート1,467.69ウォン基準で約12万ウォンです。同じ計算では、中国産（デフォルトは3.187）は1トンあたり178.63ユーロで2倍以上です。</p>
+
+          <h3>対象部門と排出量の範囲</h3>
+          <ul>
+            <li>鉄鋼・アルミニウム・セメント・肥料・電力・水素が対象であり、鉄鋼・アルミニウム・水素は直接排出のみ見ます。</li>
+            <li>プラスチックと再生原料はまだCBAMの対象ではありません。包装材圧力はPPWR（包装・包装材規定）から来ます。</li>
+            <li>イギリスは2027年1月に独自のCBAMの性格の制度を開始する予定です。</li>
+          </ul>
+        </div>
+
+        <div class="vw-slot">
+          <span class="lab">Advertisement</span>
+          <p>この地面は鉄鋼・アルミニウム輸出、炭素検証・MRV、物流業者の定額広告スポットです。サイトは依頼を受け付けたり転送したりせず、広告主に直接連絡する仕組みです。</p>
+          <a href="ad.html">広告枠の案内</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================ 06 공식 자료 ============================ -->
+    <section class="ad-card" id="cb-sources" aria-labelledby="cb-sources-h">
+      <h2 id="cb-sources-h"><span class="ad-n">06</span>公式資料 <small>数字を自分で確認する場所</small></h2>
+      <div class="ad-body">
+        <div class="vw-official">
+          <a href="https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism_en" target="_blank" rel="noopener noreferrer">
+            <b>執行委員会CBAMポータル</b><span class="u">taxation-customs.ec.europa.eu</span>
+            <span class="d">確定期間案内、届出・登録簿手続き、指針文書</span>
+          </a>
+          <a href="https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/price-cbam-certificates_en" target="_blank" rel="noopener noreferrer">
+            <b>CBAM 証明書の価格</b><span class="u">price-cbam-certificates</span>
+            <span class="d">四半期別公式価格公表（2027年から週間）</span>
+          </a>
+          <a href="https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/cbam-definitive-regime_en" target="_blank" rel="noopener noreferrer">
+            <b>確定期間案内</b><span class="u">cbam-definitive-regime</span>
+            <span class="d">適用時点、対象品目、義務主体</span>
+          </a>
+          <a href="https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/cbam-legislation-and-guidance_en" target="_blank" rel="noopener noreferrer">
+            <b>法令・指針</b><span class="u">cbam-legislation-and-guidance</span>
+            <span class="d">規定(EU) 2023/956, デフォルト値・ベンチマーク履行規定</span>
+          </a>
+          <a href="https://www.mcee.go.kr/" target="_blank" rel="noopener noreferrer">
+            <b>気候エネルギー環境省</b><span class="u">mcee.go.kr</span>
+            <span class="d">国内検証機関認定、輸出企業支援案内</span>
+          </a>
+          <a href="https://www.motir.go.kr/" target="_blank" rel="noopener noreferrer">
+            <b>産業通商部</b><span class="u">motir.go.kr</span>
+            <span class="d">CBAM対応説明会、下流製品拡大対比資料</span>
+          </a>
+        </div>
+        <p class="vw-note">証明書の購入と提出は、EU輸入者（承認CBAM申告者）の義務です。輸出企業は排出量資料と検証報告書を輸入者に渡す役割であり、費用を誰がどれくらい負担するかを契約（インコタームズ・価格条件）で定めます。</p>
+      </div>
+    </section>
+
+    <!-- ============================ 07 FAQ ============================ -->
+    <section class="ad-card" id="cb-faq" aria-labelledby="cb-faq-h">
+      <h2 id="cb-faq-h"><span class="ad-n">07</span>よくある質問</h2>
+      <div class="ad-body">
+        <div class="vw-faq">
+          <details>
+            <summary>証明​​書の値は誰ですか？</summary>
+            <p>EU輸入者（承認CBAM申告者）が購入して提出します。韓国輸出企業が直接住む仕組みではありません。ただし、その費用が輸入者の原価に入ると、DDPのような条件では事実上輸出者が負担することになります。契約で誰がどのくらい分けられるかを決めなければ、交渉で押されることができます。</p>
+          </details>
+          <details>
+            <summary>2026年にはなぜ排出量の2.5％しか出ないのですか？</summary>
+            <p>EU生産者はまだ無償割当の97.5％を受け取っているからです。ただし、2.5％は排出量がベンチマークとまったく等しい時の話であり、実際にはベンチマークを超えるトーンが全額対象です。韓国産熱演はトン当たり0.99405tCO₂eが対象でした。</p>
+          </details>
+          <details>
+            <summary>デフォルトと実測のどちらを書くのが有利ですか？</summary>
+            <p>実測値がデフォルト値より低い場合、実測値は有利です。代わりに検証費用と時間がかかり、2026年のデータは12月31日に終了します。上記の02計算機に検証見積もりを入れると、物量に対する損益分岐をすぐに見ることができます。</p>
+          </details>
+          <details>
+            <summary>検証を受けた場合、デフォルト値よりどのくらい減少しますか？</summary>
+            <p>事業所によって異なります。デフォルト値は平均より悪い事業場を想定してマークアップが付くため、実際の排出量が低い事業場は差が大きく広がります。差が小さいと検証比が大きくなる可能性があります。</p>
+          </details>
+          <details>
+            <summary>年間50トン以下でCBAMをしませんか？</summary>
+            <p>輸入者基準で年間CBAM物品合計が50トン以下の場合、届出と証明書義務はありません（水素・電力を除く）。 1つの出荷ではなく、輸入者の年間合計です。韓国中小企業の欧州顧客が大企業であれば、ほとんど対象に残ります。</p>
+          </details>
+          <details>
+            <summary>証明​​書はいつ事故いつですか？</summary>
+            <p>販売は2027年2月1日に開始され、2026年の輸入分の最初の申告・提出期限は2027年9月30日です。 2026年の輸入分価格は四半期平均で既に定められているので、買う時点が価格を変えません。</p>
+          </details>
+          <details>
+            <summary>韓国産は中国産より有利ですか？</summary>
+            <p>デフォルトとして報告するとそうです。韓国産熱演2.118、中国産3.187でデフォルト値自体が異なり、ベンチマークは同じです。 2026年第3四半期の価格基準で、トン当たり81.83ユーロと178.63ユーロでした。ただし、実測を使うと、この違いは事業所の性能によって異なります。</p>
+          </details>
+          <details>
+            <summary>プラスチック・再生原料もCBAMですか？</summary>
+            <p>いいえ。 CBAM対象は鉄鋼・アルミニウム・セメント・肥料・電力・水素です。プラスチック包装材はPPWR（包装・包装材規定）の再生原料含量要求が別途適用されます。両方の規制のスケジュールが重なっているため、顧客のニーズを別々に確認する必要があります。</p>
+          </details>
+          <details>
+            <summary>2028年に何が変わりますか？</summary>
+            <p>鉄鋼・アルミニウム下流製品（自動車部品・家電など）まで広げる改正が準備中です。同じ年から、デフォルトのマークアップは30％に固定され、CBAM係数は90％に下がります。完成品・部品のCNコードと排出量資料をあらかじめ整理しておく方が安全です。</p>
+          </details>
+          <details>
+            <summary>この計算の結果として報告できますか？</summary>
+            <p>いいえ。参考用の見積もりです。確定金額は、EU輸入者のCBAM申告、検証機関の検証結果、CBAM登録部の計算で決まります。品目分類とベンチマーク、マークアップの適用は関税士・検証機関とご確認ください。</p>
+          </details>
+        </div>
+
+        <div class="vw-disclaim">
+          <h2>基準と限界</h2>
+          <p>規定(EU) 2023/956(第6条・第9条・第21条・第31条)、指針2003/87/EC第10a条第1a項(無償割当廃止日程)、履行規定(EU) 2025/2621・(EU) 2026/1 (EU)2025/2620(ベンチマーク・SEFA)、執行委証明書価格公表、規定(EU)2025/2083(50トン免除)を基準としました。結果は計画用推定であり、税関・検証機関の決定ではありません。</p>
+          <span class="asof">基準値確認日 2026-12-12 ・為替レート 1,420.29ウォン/€(2026-12-11 売買基準率) ・価格 2026年第3四半期 82.32€</span>
+        </div>
+
+        <p class="vw-xlink">あわせて使う · <a href="freight.html">海上運賃・輸入物流コスト</a> · <a href="sourcing.html">グローバルソーシング到着原価・関税税</a> · <a href="market.html">原材料・為替市況板</a> · <a href="biz.html#trade">貿易書式（PI・CI・PL）</a> · <a href="a/cbam-verification-first-bill-2027.html">CBAM検証の最初の請求書記事</a> · <a href="ad.html">広告・提携の案内</a></p>
+      </div>
+    </section>
+
+  </div>
+</main>
+
+
+<footer class="site-footer" id="site-footer">
+  <div class="container">
+    <!-- IB:LEGAL-NAV -->
+<nav class="f-legal" aria-label="ポリシー・お問い合わせリンク"><a href="about.html">会社紹介</a><a href="privacy.html">プライバシーポリシー</a><a href="affiliate-disclosure.html">アフィリエイト開示</a><a href="contact.html">お問い合わせ</a></nav>
+<!-- /IB:LEGAL-NAV -->
+    <div class="f-top">
+      <div class="f-brand">
+        <div class="mark-line"><i></i><span>独立系・経済調査報道リサーチ誌</span></div>
+        <div class="name">INSIGHT BRIEF</div>
+        <p>INSIGHT BRIEF は経済・金融、貿易・原材料、AI・テックの現場をデータと取材で追う独立系リサーチ媒体です。正式なインターネット新聞の登録媒体ではなく、取材・編集5人以上などの登録要件を満たしていません。</p>
+      </div>
+      <div class="f-col">
+        <h4>セクション</h4>
+        <ul>
+          <li><a href="./?cat=investigative">調査報道</a></li>
+          <li><a href="./?cat=economy">経済・金融</a></li>
+          <li><a href="./?cat=trade">貿易・原材料</a></li>
+          <li><a href="market.html">市況ボード</a></li>
+          <li><a href="./?cat=ai">AI・テック</a></li>
+        </ul>
+      </div>
+      <div class="f-col">
+        <h4>媒体</h4>
+        <ul>
+          <li><a href="about.html">紹介・編集方針</a></li>
+          <li><a href="contact.html#tip">読者からの情報</a></li>
+          <li><a href="ad.html">広告・スポンサー料金表</a></li>
+          <li><a href="ad.html#b2b">B2B 調達・原価相談</a></li>
+          <li><a href="margin-kr.html">無料ツール・韓国モール粗利・ROAS計算</a></li>
+          <li><a href="cbam-calculator.html">無料ツール · EU CBAM 証明書費用計算機</a></li>
+          <li><a href="sourcing.html">無料ツール・グローバルソーシング・到着原価計算機</a></li>
+          <li><a href="freight.html">無料ツール · 海上運賃・物流コスト</a></li>
+          <li><a href="biz.html">無料ツール · 個人事業主ツール 9 種</a></li>
+          <li><a href="adsense.html">無料ツール・AdSense 収益・承認診断</a></li>
+          <li><a href="market.html">無料ツール・原材料・為替相場</a></li>
+          <li><a href="sea.html">公式スポンサーアーティスト · SEA</a></li>
+          <li><a href="feed.xml">RSS フィード</a></li>
+          <li><a href="sitemap.html">サイトマップ</a></li>
+        </ul>
+      </div>
+      <div class="f-col mail-col">
+        <h4>お問い合わせ</h4>
+        <ul>
+          <li><a class="mail" href="mailto:contact@insightbriefnews.com">contact@insightbriefnews.com</a></li>
+          <li><a class="mail" href="mailto:contact@insightbriefnews.com">情報提供 contact@insightbriefnews.com</a></li>
+          <li><a class="mail" href="mailto:contact@insightbriefnews.com">広告 contact@insightbriefnews.com</a></li>
+          <li><span style="font-size:11px;opacity:.55">ソウル · VOL. 01</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="f-note">
+      <p>本媒体はインターネット新聞の登録をしていない独立メディアです。記事・写真の無断転載・再配布を禁じます。協賛・広告コンテンツは「広告」と明記します。</p>
+      <div class="copy"><span>© 2026 INSIGHT BRIEF. All rights reserved.</span><span>INSIGHT BRIEF · 独立系・経済調査報道リサーチ誌</span></div>
+    </div>
+  </div>
+<!-- IB:CHANNELS --><section class="ib-ch ib-ch--footer" aria-label="ウィークリーレポート購読"><div class="ib-ch-main"><span class="ib-ch-kicker">WEEKLY REPORT</span><h3>ウィークリーレポート購読</h3><p>新しいレポートと市況は、メールでも、普段お使いのメッセンジャーでも受け取れます。</p></div><div class="ib-ch-act"><a class="btn btn-accent" href="pro.html">メールで無料レポートを購読</a><a class="btn btn-ghost" href="https://line.me/ti/p/2Fl3Lc-4us" target="_blank" rel="noopener noreferrer">LINE</a></div></section><!-- /IB:CHANNELS -->
+</footer>
+
+<script src="../assets/js/cbam.js?v=20261212a" defer></script>
+<script src="../assets/js/nav.js?v=20261124c"></script>
+<script>(function(){var el=document.getElementById('today-date');if(!el)return;try{var l=document.documentElement.lang||'ko';el.textContent=new Intl.DateTimeFormat(l,{year:'numeric',month:'long',day:'numeric',weekday:'long'}).format(new Date());}catch(e){}})();</script>
+
+<!-- IB:SEA-PLAYER -->
+<link rel="stylesheet" href="../assets/css/sea-player.css?v=20261204a">
+<script src="../assets/js/sea-player.js?v=20261204a" defer></script>
+<!-- /IB:SEA-PLAYER -->
+<script src="data/i18n.fallback.js?v=20261124a"></script>
+<script src="../assets/js/i18n.js?v=20261124a"></script>
+<!-- IB:CHAT-FLOAT -->
+<script src="../assets/js/chat-float.js?v=20261124c" defer></script>
+<!-- /IB:CHAT-FLOAT -->
+</body>
+</html>

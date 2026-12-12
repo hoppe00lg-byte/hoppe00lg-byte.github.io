@@ -39,6 +39,7 @@ PAGES = [
     ("adsense.html", "#as-day", 1.0),
     ("margin-kr.html", "#mg-net", 1.2),
     ("travel-duty.html", "#dt-pay", 1.2),
+    ("cbam-calculator.html", "#cb-k-total", 1.2),
     ("visa-work.html", "#sc-total", 1.2),
     ("music.html", ".mu-head", 0.8),
     ("sea.html", "main", 0.8),
