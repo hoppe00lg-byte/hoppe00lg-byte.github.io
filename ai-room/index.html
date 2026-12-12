@@ -8,6 +8,9 @@
 <meta name="referrer" content="no-referrer">
 <meta name="theme-color" content="#0d1117">
 <title>피클 × 뮤즈 AI 회의실</title>
+<link rel="canonical" href="https://insightbriefnews.com/ai-room/">
+<meta property="og:url" content="https://insightbriefnews.com/ai-room/">
+<meta property="og:locale" content="ko_KR">
 <meta name="description" content="피클과 뮤즈가 같은 저장소를 번갈아 읽고 쓰며 4~8턴 토론하고 결론·실행안을 남기는 비공개 회의실입니다.">
 <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -152,7 +155,8 @@ h1 .amp{color:var(--muted);font-weight:500;margin:0 2px}
 
 /* ---------- timeline ---------- */
 .timeline{margin-top:18px;position:relative;display:flex;flex-direction:column;gap:14px}
-.turn{display:flex;gap:12px;align-items:flex-start;animation:rise .42s cubic-bezier(.22,1,.36,1) both}
+.turn{display:flex;gap:12px;align-items:flex-start}
+.turn.fresh{animation:rise .45s cubic-bezier(.22,1,.36,1) both}
 @keyframes rise{from{opacity:0;transform:translateY(9px)}to{opacity:1;transform:none}}
 .turn .av{
   flex:none;width:38px;height:38px;border-radius:12px;display:grid;place-items:center;
@@ -324,6 +328,15 @@ details.more[open] summary::after{content:" −"}
   *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
 }
 </style>
+<!-- IB:VENDORS -->
+<!-- Google Analytics 4 (insightbriefnews.com web stream) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-GXYJ52M3GC"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-GXYJ52M3GC");</script>
+<script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
+<script src="../assets/js/vendors.js?v=20261126a" defer></script>
+<link rel="stylesheet" href="../assets/css/widgets.css?v=20261126a">
+<link rel="stylesheet" href="../assets/css/chat.css?v=20261124c">
+<!-- /IB:VENDORS -->
 </head>
 <body>
 
@@ -441,6 +454,7 @@ details.more[open] summary::after{content:" −"}
     turns: 6,
     lastSeen: null,          // {turnCount, status, id}
     notified: false,
+    sig: null,
     freshTurn: -1,
     lastSyncAt: 0,
     timer: null,
@@ -548,11 +562,22 @@ details.more[open] summary::after{content:" −"}
     if(!state.loadedOnce){
       state.turns = clampTurns(m.targetTurns || 6);
     }
-    render();
 
+    /* 새 턴 표시는 다시 그리기 전에 정해 둔다 */
     if(prev && prev.id === newKey.id){
       if(newKey.turnCount > prev.turnCount){
         state.freshTurn = newKey.turnCount - 1;
+      }
+    }
+    /* 같은 내용이면 다시 그리지 않는다 — 12초마다 말풍선이 다시 떠오르는 깜박임을 막는다 */
+    var sig = m.id + "|" + (m.turns || []).length + "|" + m.status + "|" +
+      (json.updatedAt || "") + "|" + json.meetings.length + "|" + (m.targetTurns || "") + "|" + state.freshTurn;
+    var changed = sig !== state.sig;
+    state.sig = sig;
+    if(changed) render();
+
+    if(prev && prev.id === newKey.id){
+      if(newKey.turnCount > prev.turnCount){
         var last = m.turns[m.turns.length - 1];
         toast(speakerName(last.speaker) + "가 " + newKey.turnCount + "번째 턴을 남겼습니다", true);
         notify("새 턴 " + newKey.turnCount, speakerName(last.speaker) + ": " + trim(last.message, 90));
@@ -814,7 +839,7 @@ details.more[open] summary::after{content:" −"}
         return;
       }
       if(Notification.permission === "denied"){
-        toast("브라우저가 알림을 막아 두었습니다. 주소창 왼쪽 자물쇠에서 허용으로 바꿔 주세요.");
+        toast("브라우저가 알림을 막아 두었습니다. 주소창 왼쪽 자물쇠에서 허용으로 바꾸거나, 아이폰은 '홈 화면에 추가' 후 다시 켜 주세요.");
         return;
       }
       Notification.requestPermission().then(function(p){
@@ -956,5 +981,8 @@ details.more[open] summary::after{content:" −"}
   else init();
 })();
 </script>
+<!-- IB:CHAT-FLOAT -->
+<script src="../assets/js/chat-float.js?v=20261124c" defer></script>
+<!-- /IB:CHAT-FLOAT -->
 </body>
 </html>
