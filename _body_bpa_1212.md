@@ -21,7 +21,7 @@
 
 금액으로 보면 7%는 작지 않다. 2025년 일본의 BPA 수입 단가가 kg당 1.17달러였으니(UN Comtrade) 톤당 1,170달러의 7%는 82달러다. 2026년 상반기 한국산 수입량 4만 834톤에 이 단가를 적용하면 7%는 반기 약 330만 달러가 된다. 이는 단가와 물량을 곱한 계산이며, 회사별 실제 수출가격과 관세 부담액은 공개되지 않았다.
 
-![A worker in a light blue uniform and white hard hat checks a blank sack against a clipboard in front of pallets of white powder sacks in a petrochemical warehouse, with a forklift parked beside them](assets/img/articles/japan-bpa-duty-7-lgchem-exempt-20261212.jpg)
+![석유화학 창고에서 작업복 차림의 작업자가 팔레트에 쌓인 흰 분말 포대 앞에서 장부와 무지 포대를 대조하고 있고, 옆에 지게차가 세워져 있다](assets/img/articles/japan-bpa-duty-7-lgchem-exempt-20261212.jpg)
 
 | 항목 | 값 | 기준일 |
 | --- | --- | --- |

@@ -34,7 +34,7 @@ Imports filled the space. Japan imported 69,727 tonnes of BPA in the first half 
 
 ## The 7 percentage points that a minus 6.74% produced
 
-The rate splits by producer because the dumping margins did. Japan's investigators compared LG Chem's normal value with its export price and calculated a margin of -6.74%: the export price sat above normal value, no dumping was found, and the company was left out. Kumho P&B Chemicals' margin was 7.43% and its rate 7.0%. In Taiwan, Chang Chun pays 2.4% and Nanya and others 8.7%, a 6.3 percentage point spread within one origin (Ministry of Finance investigation papers, as reported by Saturday Economy on 21 November).
+The rate splits by producer because the dumping margins did. Japan's investigators compared LG Chem's normal value with its export price and calculated a margin of -6.74%: the export price sat above normal value, no dumping was found, and the company was left out. Kumho P&B Chemicals' margin was 7.43% and its rate 7.0%. In Taiwan, Chang Chun pays 2.4% and Nanya and others 8.7%, a 6.3 percentage point spread within one origin (Ministry of Finance investigation papers, as reported by Korea's Saturday Economy on 21 November).
 
 In money the 7% is not small. Japan's BPA import unit value in 2025 was $1.17 a kilogram (UN Comtrade), so 7% of $1,170 a tonne is $82. Applied to the 40,834 tonnes that came from Korea in the first half of 2026, that is about $3.3 million a half-year. That is arithmetic on a unit value and a volume; the actual export prices and the duty each company will pay are not disclosed.
 
@@ -88,7 +88,7 @@ ZH_BODY = """关税按原产地征收，这一笔却按企业名称征收。依�
 
 ## 负6.74%造出的7个百分点
 
-税率按企业分化，是因为倾销差额分化。日本调查当局比较LG化学的正常价格与对日出口价格，算出倾销差额为-6.74%。出口价高于正常价格，倾销不成立，企业因此被排除。锦湖P&B化学的倾销差额为7.43%，适用税率为7.0%。台湾长春2.4%、南亚及其他8.7%，同一原产地内部相差6.3个百分点（日本财务省调查资料，经《周六经济》11月21日确认）。
+税率按企业分化，是因为倾销差额分化。日本调查当局比较LG化学的正常价格与对日出口价格，算出倾销差额为-6.74%。出口价高于正常价格，倾销不成立，企业因此被排除。锦湖P&B化学的倾销差额为7.43%，适用税率为7.0%。台湾长春2.4%、南亚及其他8.7%，同一原产地内部相差6.3个百分点（日本财务省调查资料，经韩国《周六经济》11月21日确认）。
 
 按金额算，7%并不小。2025年日本BPA进口单价为每公斤1.17美元（UN Comtrade），每吨1,170美元的7%是82美元。以2026年上半年来自韩国的4万0,834吨乘以该单价，7%约为半年330万美元。这是用单价与数量相乘得出的算术，各企业实际出口价格与关税负担额并未公开。
 
@@ -142,7 +142,7 @@ JA_BODY = """関税は原産地に付く。この関税は企業名に付いた�
 
 ## マイナス6.74%が生んだ7ポイント
 
-税率が企業ごとに分かれたのは、ダンピング差額が分かれたからだ。日本の調査当局はLG化学の正常価格と対日輸出価格を比べ、ダンピング差額を-6.74%と算定した。輸出価格が正常価格を上回ったためダンピングは成立せず、企業単位で対象から外れた。錦湖P&B化学のダンピング差額は7.43%で、適用税率は7.0%だ。台湾は長春2.4%、南亜など8.7%で、同じ原産地の中で6.3ポイント開く（財務省調査資料、土曜経済11月21日確認）。
+税率が企業ごとに分かれたのは、ダンピング差額が分かれたからだ。日本の調査当局はLG化学の正常価格と対日輸出価格を比べ、ダンピング差額を-6.74%と算定した。輸出価格が正常価格を上回ったためダンピングは成立せず、企業単位で対象から外れた。錦湖P&B化学のダンピング差額は7.43%で、適用税率は7.0%だ。台湾は長春2.4%、南亜など8.7%で、同じ原産地の中で6.3ポイント開く（財務省調査資料、韓国・土曜経済11月21日確認）。
 
 金額で見れば7%は小さくない。2025年の日本のBPA輸入単価は1キロ1.17ドルだったので（UN Comtrade）、1トン1,170ドルの7%は82ドルになる。2026年上半期の韓国産4万0,834トンにこの単価を当てると、7%は半年で約330万ドルだ。これは単価と数量を掛けた計算であり、企業ごとの実際の輸出価格と関税負担額は公開されていない。
 
@@ -213,6 +213,17 @@ OVERRIDES = {
     },
 }
 
+FACTCHECK = {
+    "en": "Rates, dates, heading and declaration codes come from Japan's Ministry of Finance announcement (27 November 2026) and the Tokyo Customs notice (2 December 2026, Cabinet Order No. 366 of Reiwa 8). The -6.74% for LG Chem and 7.43% for Kumho P&B are the margins in the Finance Ministry's investigation papers as reported by Korea's Saturday Economy (21 and 29 November); 7.43% is the dumping margin, not the 7.0% rate applied. The 28% fall in demand, the 40% fall in domestic sales and the 301,000 tonnes of closed capacity are the Finance Ministry's figures, quoted through Chemdo's summary of 7 December. Import volumes are Japan Customs data reported by S&P Global on 4 August 2026. Arithmetic performed for this article: 7% of $1,170 a tonne is $81.9; 40,834 tonnes at $1,170 a tonne is about $47.8 million, of which 7% is about $3.34 million. The 6.3 percentage point gap is 8.7% minus 2.4%. Comparing the 7% with the 12.44% two-week fall in East China BPA sets values from different markets, currencies and tax bases side by side; it does not subtract a duty burden from a price move on the same good. Company-level volumes, export prices and duty bills to Japan, and how far Japanese PC and epoxy plants pass the cost on, are not in public sources.",
+    "zh": "税率、施行日、品目号与申报代码来自日本财务省公告（2026-11-27）与东京海关通知（2026-12-02，令和8年政令第366号）。LG化学-6.74%、锦湖P&B化学7.43%是日本财务省审议会答复与调查资料中的数值，经韩国《周六经济》（2026-11-21、11-29）确认报道；7.43%是倾销差额，与实际适用的7.0%不同。需求-28%、国内销售-40%、关停产能301,000吨是日本财务省在调查中给出的数值，经Chemdo（2026-12-07）整理引用。进口物量为日本海关统计，由S&P Global（2026-08-04）报道。本文自行计算：每吨1,170美元的7%为81.9美元；2026年上半年韩国产40,834吨按每吨1,170美元计约4,778万美元，其7%约334万美元。6.3个百分点为8.7%减2.4%。将7%与中国华东BPA两周12.44%的跌幅并列，是把不同市场、货币与税基的数值放在一起，并非用同一商品的关税负担去减价格变动。各企业对日出口量、出口价格与关税负担额，以及日本PC、环氧工厂的成本转嫁幅度，均未见公开资料。",
+    "ja": "税率・施行日・品目番号・通関コードは、日本財務省の発表文（2026-11-27）と東京税関の案内文（2026-12-02、令和8年政令第366号）で確認した。LG化学の-6.74%、錦湖P&B化学の7.43%は、日本財務省の審議会答申書・調査資料の値で、韓国・土曜経済（2026-11-21・11-29）が確認して報じたもの。7.43%はダンピング差額であり、実際に適用される7.0%とは異なる。需要-28%・国内販売-40%・閉鎖能力301,000トンは日本財務省が調査で示した値で、Chemdo（2026-12-07）の整理を通じて引用した。輸入量は日本税関統計をS&P Global（2026-08-04）が報じた値。本記事の計算：1トン1,170ドルの7%は81.9ドル。2026年上半期の韓国産40,834トンに1トン1,170ドルを当てると約4,778万ドル、その7%は約334万ドル。6.3ポイントは8.7%から2.4%を引いた差。7%と中国華東BPAの2週間12.44%安を並べるのは、市場・通貨・税の基準が異なる値を横に置いたもので、同じ商品の関税負担から値動きを引いたものではない。企業別の対日輸出量・輸出価格・関税負担額、日本のPC・エポキシ工場の原価転嫁幅は公開資料で確認できない。",
+}
+DISCLAIMER = {
+    "en": "This article draws on Japanese government announcements and customs notices, Japan Customs statistics, Chinese spot price indices, Eurostat and UN Comtrade trade data and dated reporting. The rates and effective dates are settled; company-level volumes, duty bills and the extent to which Japanese importers pass the cost on are not public and have not been estimated.",
+    "zh": "本文依据日本政府公告与海关通知、日本海关统计、中国现货价格指数、欧盟统计局与UN Comtrade贸易统计以及有日期的报道撰写。税率与施行日为确定值；各企业出口量与关税负担额、日本进口方的成本转嫁幅度未见公开，本文不作推测。",
+    "ja": "本記事は日本政府の発表文・税関案内、日本税関統計、中国現物価指数、ユーロスタットとUN Comtradeの貿易統計、日付のある報道に基づく。税率と施行日は確定値だが、企業別の輸出量と関税負担額、日本の輸入側の原価転嫁幅は公開されておらず、推計していない。",
+}
+
 for lang, ov in OVERRIDES.items():
     path = os.path.join(DATA, f"articles.{lang}.json")
     arts = json.load(open(path, encoding="utf-8"))
@@ -223,6 +234,9 @@ for lang, ov in OVERRIDES.items():
                 a[k] = ov[k].replace("(IMG)", "(" + IMG + ")")
             a["summary"] = [x.replace("(IMG)", "(" + IMG + ")") for x in ov["summary"]]
             a["tags"] = list(ov["tags"])
+            if a.get("factCheck"):
+                a["factCheck"]["note"] = FACTCHECK[lang]
+            a["disclaimer"] = DISCLAIMER[lang]
             hit += 1
     json.dump(arts, open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(lang, "patched", hit)
