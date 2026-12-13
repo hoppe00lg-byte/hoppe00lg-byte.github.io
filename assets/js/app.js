@@ -1587,6 +1587,9 @@
         };
       });
       if (!Object.keys(out).length) throw new Error('fx-live: empty');
+      /* 갱신 스크립트가 오래 돌지 않았으면(eastmoney fallback) 지난 고시를 계속 쓰지 않도록 막습니다. */
+      var ms = Date.parse(String(d.asOf || '').replace(' ', 'T') + '+09:00');
+      if (isFinite(ms) && (Date.now() - ms) > 72 * 3600 * 1000) throw new Error('fx-live: stale');
       return out;
     });
   }
