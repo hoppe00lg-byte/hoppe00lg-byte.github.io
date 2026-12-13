@@ -34,9 +34,10 @@ OUT = os.path.join(ROOT, "data", "fx-live.json")
 # /en/ /zh/ /ja/ 페이지는 자기 폴더의 data/ 를 읽습니다. 같은 값을 사본으로도 씁니다.
 LOCALES = ("en", "zh", "ja")
 API = "https://finance.daum.net/api/exchanges/FRX.KRW{cur}"
+API_DUNAMU = "https://quotation-api-cdn.dunamu.com/v1/forex/recent?codes=FRX.KRW{cur}"
 REFERER = "https://finance.daum.net/"
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0 Safari/537.36"
-TIMEOUT = 20
+TIMEOUT = 8
 
 # 통화, 표시 코드, 단위, 소수, 100단위 여부
 TARGETS = [
@@ -49,11 +50,18 @@ NUM_FIELDS = ("cashBuyingPrice", "cashSellingPrice", "ttBuyingPrice", "ttSelling
 
 
 def fetch(cur):
-    req = urllib.request.Request(API.format(cur=cur), headers={
-        "Referer": REFERER, "User-Agent": UA, "Accept": "application/json",
-    })
-    with urllib.request.urlopen(req, timeout=TIMEOUT) as r:
-        return json.loads(r.read().decode("utf-8"))
+    last_err = None
+    for url, ref in ((API.format(cur=cur), REFERER), (API_DUNAMU.format(cur=cur), "https://dunamu.com/")):
+        try:
+            req = urllib.request.Request(url, headers={
+                "Referer": ref, "User-Agent": UA, "Accept": "application/json",
+            })
+            with urllib.request.urlopen(req, timeout=TIMEOUT) as r:
+                data = json.loads(r.read().decode("utf-8"))
+                return data[0] if isinstance(data, list) else data
+        except Exception as e:
+            last_err = e
+    raise last_err
 
 
 def num(v):
