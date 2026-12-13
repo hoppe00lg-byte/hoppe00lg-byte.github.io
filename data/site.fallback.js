@@ -91,6 +91,10 @@ window.__SITE__ = {
  ],
  "ticker": [
   {
+   "text": "산업 데일리 12선 — 5,064에서 출발하는 월요일, 1조 달러 수출과 15일 G20",
+   "articleId": "industry-daily-12-20261214"
+  },
+  {
    "text": "산업 데일리 12선 — 5,064 코스피와 17% 코어위브 채권, 15일 G20",
    "articleId": "industry-daily-12-20261213"
   },
@@ -101,10 +105,6 @@ window.__SITE__ = {
   {
    "text": "해외에서 먼저 뜬 것들 2호 — 5만 5,300건의 조롱과 18만 개의 티슈",
    "articleId": "overseas-early-signals-5-20261211"
-  },
-  {
-   "text": "산업 데일리 12선 — 5,351 코스피와 1,586포인트 빠진 다우",
-   "articleId": "industry-daily-12-20261211"
   }
  ],
  "editorNote": {
