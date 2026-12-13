@@ -292,7 +292,7 @@ HISTORY = {"data": None}
 # 모았고(2026-11-28), 푸터에서는 같은 링크를 걷어냈습니다. 여기서는 전문 메뉴만 확인합니다.
 NAV_REQUIRED = ("market.html", "salary.html", "tax.html", "biz.html",
                 "forms.html", "law.html", "seller.html", "freight.html",
-                "sourcing.html", "realestate.html", "mfg-cost.html", "resell.html", "review-reply.html", "exhibitions.html",
+                "sourcing.html", "realestate.html", "mfg-cost.html", "resell.html", "review-reply.html", "exhibitions.html", "trade-directory.html",
                 "seller-seo.html", "seller-margin.html", "seller-thumb.html",
                 "insurance.html", "sitemap.html", "about.html", "ad.html", "contact.html",
                 "saju.html", "lotto.html", "music.html", "creator.html", "adsense.html", "margin-kr.html", "travel-duty.html", "cbam-calculator.html", "car-tax.html", "visa-work.html", "style.html", "links.html")
@@ -604,6 +604,7 @@ LLMS_TOOLS = (
     ("forms.html", "서식 138종 — 근로계약서·B/L·원산지증명·사업계획서·A4 PDF"),
     ("global.html", "글로벌 무역·출장 툴 — 4개국어 무역 이메일·출장비·해외 기업 조회"),
     ("exhibitions.html", "전세계 전시회 캘린더 — 플라스틱·산업·IT·뷰티 일정"),
+    ("trade-directory.html", "무역 조회 사이트 30선 — 관세·원산지·바이어·물류·지재권 조회 창구"),
     ("review-reply.html", "리뷰 답글 생성기 — 네이버 플레이스·배달앱·구글맵"),
     ("travel-duty.html", "여행자 휴대품 관세 계산기 — 800달러 면세한도·간이세율·자진신고 감면"),
     ("cbam-calculator.html", "EU CBAM 인증서 비용 계산기 — 기본값 vs 실측·2026~2034 무상할당 폐지"),
@@ -731,6 +732,7 @@ def write_sitemap(site, articles):
         ("biz.html", "0.8"),
         ("global.html", "0.8"),
         ("exhibitions.html", "0.8"),
+        ("trade-directory.html", "0.9"),
         ("forms.html", "0.8"),
         ("law.html", "0.8"),
         ("insurance.html", "0.8"),

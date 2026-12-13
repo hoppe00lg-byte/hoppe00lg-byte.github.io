@@ -1,0 +1,120 @@
+/* trade-directory.html — 무역 조회 사이트 30선
+   2026-12-13. bz-*(biz.css) 위에 카드·검색·분류만 얹습니다.
+   모바일 360px에서도 가로 스크롤 없이 카드·버튼이 눌리도록 1열로 떨어집니다. */
+
+.td-main .bz-wrap{max-width:1000px}
+
+/* 검색 + 분류 */
+.td-tool{margin-top:22px}
+.td-bar{
+  display:flex;align-items:center;gap:10px;flex-wrap:wrap;
+  border:1px solid var(--rule);background:var(--paper-2);padding:10px 12px;
+}
+.td-q{
+  flex:1 1 240px;display:flex;align-items:center;gap:8px;min-width:0;
+  background:#fff;border:1px solid var(--rule-2);padding:0 11px;height:44px;
+}
+.td-q svg{width:16px;height:16px;flex:none;color:var(--muted)}
+.td-q input{
+  flex:1 1 auto;min-width:0;border:0;background:transparent;outline:none;
+  font:inherit;font-size:13.5px;color:var(--ink);height:100%;
+}
+.td-q input::placeholder{color:var(--muted)}
+.td-count{font-family:var(--mono);font-size:10.5px;letter-spacing:.03em;color:var(--muted);white-space:nowrap}
+.td-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.td-chip{
+  -webkit-appearance:none;appearance:none;cursor:pointer;border-radius:0;
+  display:inline-flex;align-items:center;justify-content:center;
+  min-height:40px;padding:0 13px;border:1px solid var(--rule-2);background:#fff;
+  font:inherit;font-size:12px;font-weight:600;line-height:1;color:var(--ink-2);
+  transition:background .15s ease,border-color .15s ease,color .15s ease;
+}
+.td-chip:hover{border-color:var(--ink)}
+.td-chip.is-on{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.td-chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* 분류 묶음 */
+.td-group{margin-top:26px}
+.td-group-head{
+  display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;
+  border-bottom:2px solid var(--ink);padding-bottom:8px;margin-bottom:12px;
+  font-family:var(--serif);font-size:clamp(17px,2.2vw,20px);font-weight:800;letter-spacing:-.02em;line-height:1.35;
+  word-break:keep-all;
+}
+.td-group-head>span{font-family:var(--mono);font-size:11px;font-weight:700;color:var(--accent);letter-spacing:.06em}
+.td-group-head>em{font-family:var(--mono);font-style:normal;font-size:10px;color:var(--muted);margin-left:auto}
+
+/* 카드 */
+.td-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.td-card{
+  display:flex;flex-direction:column;gap:6px;min-height:152px;
+  padding:13px 14px 12px;border:1px solid var(--rule-2);background:#fff;
+  text-decoration:none;color:inherit;
+  transition:border-color .15s ease,box-shadow .15s ease;
+}
+.td-card:hover{border-color:var(--ink);box-shadow:0 10px 20px -16px rgba(17,19,23,.45)}
+.td-card:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.td-top{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.td-num{font-family:var(--mono);font-size:10px;font-weight:700;color:var(--accent);letter-spacing:.08em}
+.td-org{font-size:10px;line-height:1.45;color:var(--muted);word-break:keep-all}
+.td-name{font-size:13.5px;font-weight:700;line-height:1.45;color:var(--ink);word-break:keep-all}
+.td-desc{font-size:11.5px;line-height:1.72;color:var(--ink-3);word-break:keep-all}
+.td-go{
+  margin-top:auto;padding-top:6px;font-family:var(--mono);font-size:9.5px;
+  letter-spacing:.03em;color:var(--muted);word-break:break-all;
+}
+.td-card:hover .td-go{color:var(--accent)}
+
+[hidden]{display:none !important}
+.td-empty{
+  margin:16px 0 0;padding:18px 14px;border:1px dashed var(--rule-2);
+  font-size:12.5px;line-height:1.7;color:var(--muted);text-align:center;word-break:keep-all;
+}
+
+/* 한국 기본 2곳 */
+.td-kr{margin-top:32px}
+.td-grid--kr{grid-template-columns:repeat(2,1fr)}
+
+/* 수입 검토 순서 */
+.td-steps{margin-top:32px}
+.td-step-list{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.td-step-list li{
+  border:1px solid var(--rule);background:#fff;padding:12px 14px;
+  font-size:12px;line-height:1.78;color:var(--ink-3);word-break:keep-all;
+}
+.td-step-list li b{display:block;margin-bottom:2px;font-size:12.5px;color:var(--ink);font-weight:700}
+
+/* 어떻게 확인했나 */
+.td-method{margin:32px 0 44px;border-top:1px solid var(--rule);padding-top:16px}
+.td-method h2{font-family:var(--serif);font-size:16px;font-weight:800;letter-spacing:-.02em;margin-bottom:8px}
+.td-method ul{list-style:none;padding:0;margin:0;display:grid;gap:6px}
+.td-method li{
+  position:relative;padding-left:10px;font-size:11.5px;line-height:1.78;color:var(--ink-3);word-break:keep-all;
+}
+.td-method li:before{content:"·";position:absolute;left:0;color:var(--accent)}
+.td-method li b{color:var(--ink-2);font-weight:600}
+.td-stamp{
+  display:flex;gap:8px;align-items:baseline;margin-top:12px;
+  font-family:var(--mono);font-size:10px;letter-spacing:.03em;color:var(--muted);
+}
+.td-stamp b{color:var(--ink-2)}
+
+/* 반응형 — 3열 → 2열 → 1열 */
+@media (max-width:900px){
+  .td-grid{grid-template-columns:repeat(2,1fr)}
+  .td-card{min-height:0}
+}
+@media (max-width:620px){
+  .td-grid,.td-grid--kr{grid-template-columns:1fr}
+  .td-bar{padding:9px 10px;gap:8px}
+  .td-q{flex:1 1 100%;height:46px}
+  .td-count{margin-left:0}
+  .td-chip{min-height:42px;font-size:12px;padding:0 12px}
+  .td-group-head>em{margin-left:0}
+  .td-card{padding:13px 13px 12px}
+  .td-desc{font-size:12px;line-height:1.75}
+  .td-go{font-size:10px}
+}
+@media (max-width:380px){
+  .td-chip{padding:0 10px;font-size:11.5px}
+}
