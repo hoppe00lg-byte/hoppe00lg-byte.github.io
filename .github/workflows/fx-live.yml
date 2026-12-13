@@ -1,45 +1,43 @@
 name: FX Live (Hana Bank quote)
 
-시황판(market.html) 실시간 환율 — 하나은행 고시를 평일 15분 간격으로 받아 data/fx-live.json 에 쌓습니다.
-값이 바뀔 때만 커밋합니다(고시가 그대로면 커밋 없음).
-
 on:
-schedule:
-평일 09:00~21:59 KST (00:00~12:59 UTC) 15분 간격 — 00:00 00:15 ... 12:45 UTC
-cron: '*/15 0-12 * * 1-5'
-workflow_dispatch:permissions:
-contents: write
+  schedule:
+    - cron: '*/15 0-12 * * 1-5'
+  workflow_dispatch:
+
+permissions:
+  contents: write
 
 concurrency:
-group: fx-live
-cancel-in-progress: false
+  group: fx-live
+  cancel-in-progress: false
 
 jobs:
-update-fx-live:
-runs-on: ubuntu-latest
-timeout-minutes: 10
-steps:
-name: Checkout repository
-uses: actions/checkout@v4
+  update-fx-live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
 
-name: Set up Python
-uses: actions/setup-python@v5
-with:
-python-version: '3.11'
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
 
-name: Fetch Hana Bank FX quote
-run: python3 tools/fetch_fx_live.py
+      - name: Fetch Hana Bank FX quote
+        run: python3 tools/fetch_fx_live.py
 
-name: Commit and push if updated
-run: |
-FILES="data/fx-live.json en/data/fx-live.json zh/data/fx-live.json ja/data/fx-live.json"
-if [ -z "$(git status --porcelain $FILES)" ]; then
-echo "No change in fx-live.json"
-exit 0
-fi
-git config user.name "github-actions[bot]"
-git config user.email "github-actions[bot]@users.noreply.github.com"
-git add $FILES
-git commit -m "chore(fx): Hana Bank quote $(date -u '+%Y-%m-%d %H:%M UTC')"
-git pull --rebase --autostash origin main || true
-git push
+      - name: Commit and push if updated
+        run: |
+          FILES="data/fx-live.json en/data/fx-live.json zh/data/fx-live.json ja/data/fx-live.json"
+          if [ -z "$(git status --porcelain $FILES)" ]; then
+            echo "No change in fx-live.json"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add $FILES
+          git commit -m "chore(fx): Hana Bank quote $(date -u '+%Y-%m-%d %H:%M UTC')"
+          git pull --rebase --autostash origin main || true
+          git push
