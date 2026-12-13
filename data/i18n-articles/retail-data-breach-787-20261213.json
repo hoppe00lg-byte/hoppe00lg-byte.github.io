@@ -1,0 +1,382 @@
+{
+ "articleId": "retail-data-breach-787-20261213",
+ "lang": "ko",
+ "sourceHash": "26fad982c6d0",
+ "generatedAt": "2026-12-13T18:25:00+09:00",
+ "note": "en·zh·ja 수기 번역 (2026-12-13, 유통·보안팀). 기계번역 미사용.",
+ "en": {
+  "title": "5,800 front-door codes went out with the addresses — 7.87 million people across four retailers, in the numbers they published and the ones they did not",
+  "deck": "Lotte On 7.14 million. Shop Pulmuone 570,000. LF Mall 153,376. 11st 7,485. Add the four breaches disclosed between Dec 3 and Dec 9 and the total is 7,870,861. Here is what each figure covers, the 3.78 million whose sensitive data may have gone with it, the 393,000 who were dormant, and the 9.2 billion won and 2.8 billion won spent on defence.",
+  "summary": [
+   "Between Dec 3 and Dec 11, breaches were disclosed at 11st (7,485), LF Mall (153,376), Lotte On (about 7.14 million), Shop Pulmuone (about 570,000) and CU's customer service centre (497 records). A simple sum of the four retailers comes to 7,870,861 people.",
+   "For 3.78 million of Lotte On's 7.14 million, the potentially exposed items include names, mobile numbers, refund bank accounts, delivery addresses, apartment front-door codes and personal customs clearance codes. Pulmuone published about 5,800 front-door codes; roughly 69% of its 570,000 affected accounts, some 393,000, were dormant.",
+   "Breach reports to the PIPC reached 1,019 from January to October, 2.3 times all of last year (447). KISA disclosures show GS Retail spending 9.20 billion won on security with 22 staff, against 2.84 billion won and 5.6 staff at BGF Retail and 3.39 billion won and 10.8 staff at Shinsegae."
+  ],
+  "tags": [
+   "data breach",
+   "Lotte On",
+   "Shop Pulmuone",
+   "LF Mall",
+   "11st",
+   "BGF Retail",
+   "front-door code",
+   "Personal Information Protection Commission",
+   "security disclosure",
+   "dormant accounts",
+   "smishing",
+   "customs clearance code"
+  ],
+  "factCheck": {
+   "title": "Fact check & sources",
+   "note": "Figures were checked against each company's own notice and dated reporting (Yonhap, Hankyung, Aju Business Daily, Maeil Business Newspaper, ETNews, New Daily). The 7,870,861 total is a simple sum of the affected populations each company announced (570,000 + 7,140,000 + 7,485 + 153,376); it is not a de-duplicated count of people. Leaked items are those the companies listed as possibly affected; actual exposure may differ by customer. PIPC report numbers are from its Nov 27, 2026 release (1,019 for Jan-Oct; 748 private, 271 public; 307 in 2024, 447 in 2025), with the monthly breakdown (112 in August, 175 in September, 233 in October) taken from Hankyoreh's report of the same release. Security spending is from KISA disclosures for fiscal 2025 (published 2026); Lotte Shopping also operates hypermarkets and e-commerce, so it is not directly comparable with Shinsegae or Hyundai Department Store. Intrusion, detection and disclosure dates are as stated by the companies; none disclosed the interval between detection and reporting."
+  },
+  "body": "In December, four retailers disclosed personal data breaches: 11st (intrusion on Dec 3), LF Mall (Dec 4), Lotte On (Dec 5) and Shop Pulmuone (Dec 9). Add the affected populations each company announced and the total is 7,870,861 people. Add the 497 cases from CU's customer service centre, disclosed on Dec 11, and it becomes 7,871,358.\n\nThat is not a count of people. It is a sum of the \"affected\" figures each company published. One person can hold accounts at both Lotte On and Shop Pulmuone, so no agency has yet confirmed how many individuals are behind the number. What the number does make plain is this: within ten days, four different retailers were breached, and what sat inside those systems was not only names and phone numbers but delivery addresses, apartment front-door codes, refund bank accounts and personal customs clearance codes.\n\n![Cardboard parcels stacked beside an apartment building's shared entrance at dusk, next to an illuminated door-lock keypad](assets/img/articles/retail-data-breach-787-20261213.jpg)\n\n## Four in ten days, and a fifth\n\n- **11st — breached Dec 3, disclosed Dec 5.** An abnormal external connection to its systems. 7,485 people, most of them marketplace sellers whose names, mobile numbers and email addresses were already visible on product pages. On the customer side it was mostly mobile numbers, with 61 cases where name and number leaked together. The company reported to the Personal Information Protection Commission (PIPC) and KISA on Dec 4.\n- **LF Mall — breached Dec 4, disclosed Dec 7.** A third party accessed its personal data processing system without authorisation. 153,376 people, across seven categories: user IDs, encrypted passwords, names, dates of birth, mobile numbers, gender and email addresses.\n- **Lotte On — breached at 10 a.m. on Dec 5, disclosed Dec 10.** Unlawful login through abnormal external system calls. The company detected the incident on Dec 7, blocked the attacking IP and access path, and reported to the PIPC and KISA. About 7.14 million members affected.\n- **Shop Pulmuone — breached at 8:32 p.m. on Dec 9, disclosed Dec 12.** Unlawful external access led to unauthorised queries of customer data. 570,000 people.\n- **CU customer service centre — estimated Dec 2, disclosed Dec 11.** BGF Retail detected an unknown external IP in its customer consultation system on Dec 4 and reported to KISA; a forensic investigation confirmed the leak at 6 p.m. on Dec 10. 497 cases, from a system kept separate from CU membership data.\n\nThe gap between discovering a breach (or dating it) and telling customers runs from two days (11st) to nine days (CU). Under KISA's guidance, a company that suffers a leak affecting 1,000 or more data subjects — or any leak of sensitive or unique identifying information — must report to the PIPC and KISA within 72 hours (3 days) of becoming aware. All five said they reported. None disclosed the interval between detection and the report.\n\n## Of 7.14 million, 3.78 million — what left is not the same\n\nLotte On's 7.14 million splits in two. For 3.36 million members, only connecting information (CI) — an identifier derived from the resident registration number — was exposed. For the other 3.78 million, other member data went with it. The heavier group is the second. The list of potentially exposed items includes names, mobile numbers, email addresses, user IDs, dates of birth and gender, alongside refund bank accounts (account holder, bank, account number), delivery addresses and contact numbers, apartment front-door codes, personal customs clearance codes and order histories. Employee records (company name, name, email) and corporate data (business registration number, representative's name) are also on the list.\n\nThere is a caveat. Lotte On said technical limits made it impossible to determine which items leaked for each individual, so it notified customers of every item that could have leaked. The 3.78 million is therefore a ceiling — \"sensitive data may have gone\" rather than \"did.\" A long list in a notification text message is not proof that all of it was that person's. Nor did the company rule out that items absent from the list were taken. Lotte On did not say how many front-door codes were involved. Pulmuone put a number on it: about 5,800.\n\nThe front-door code is what separates this incident from the others. A code left for deliveries is stored next to the address. When both leave together, \"this building's door opens with this number\" becomes a single line. The Maeil Business Newspaper noted that a shared entrance is used by every resident of the building, so the damage does not stop with the account holder.\n\nRefund accounts matter for the same reason. A bank account number alone cannot move money, but a name, a bank and an account number together are raw material for calls impersonating refunds, subsidies or loan officers. A personal customs clearance code stands in for the resident registration number in overseas purchases; if it is abused, goods the owner never bought clear customs under their name.\n\n## Why 393,000 people were still members\n\nThe make-up of Pulmuone's 570,000 explains the nature of this incident. About 393,000 — roughly 69% — were dormant accounts. Active members accounted for about 162,000, and about 14,000 were gift recipients who had entered their details to receive a delivery without ever buying anything themselves.\n\nThe reason so many dormant accounts remained has to do with a change in the law. The personal information expiry system, in force since August 2015, required companies to destroy or separately store the data of anyone who had not used a service for a year. An amendment to the Personal Information Protection Act abolished that provision on Sept 15, 2023. Companies now set their own dormancy policies. In its guidance at the time, the PIPC said a company changing its policy must tell data subjects in advance, and users must decide for themselves whether to stay or leave. That is how data from a shopping site someone joined years ago and forgot about can still be sitting there. The Personal Information Portal (privacy.go.kr) also runs a service that helps users cancel memberships on websites.\n\n## 1,019 reports — already 2.3 times last year by October\n\nThe backdrop is a set of figures the PIPC released on Nov 27. Reports of personal data leaks from January to October this year reached 1,019 — 2.3 times the whole of last year (447) and 3.3 times 2024 (307). Monthly reports, under 100 from January to July, climbed to 112 in August, 175 in September and 233 in October. By sector, 748 came from the private sector (73.4%) and 271 from the public sector.\n\nThe causes differed. In the private sector, the PIPC found weak access controls and misconfigured public settings accounted for the largest share, followed by vulnerabilities in internet-facing systems — manipulated APIs and parameters, authentication bypasses. Leaks exploiting stolen accounts and access keys have grown to the level of traditional web vulnerabilities. From December, the commission is running a three-month intensive inspection of public and private organisations.\n\nIt is not confined to retail. In October, Gmarket (about 900,000), the coffee chain Hollys (roughly 2.76 million records from an old membership file) and Lotte's gift certificate service Giftiel (18,359) were hit; in November, Kurly (10,902), CJ Olive Young (790) and SSG.com also reported breaches.\n\n## 9.2 billion won, 3.3 billion, 2.8 billion\n\nWhat companies spend on defence is public. According to KISA's information security disclosures for fiscal 2025, the figures diverge widely even inside retail. GS Retail spent 9.20 billion won with 22 dedicated staff (14.8 in-house, 7.2 outsourced), or 5.2% of its IT investment. BGF Retail spent 2.84 billion won with 5.6 staff, 4.9%. Among department store operators, Shinsegae spent 3.39 billion won with 10.8 staff (5.8%), and Hyundai Department Store 3.03 billion won with 13.9 staff (4.6%). Lotte Shopping's 6.93 billion won is the second largest sum, but it has fallen for two straight years from 10.56 billion won in 2023, and its 30.9 dedicated staff is the highest in the group.\n\nReading that table as \"the companies that spent least were the ones breached\" would be wrong. Business structures and revenue differ, and spending is not the same as defence. Lotte Shopping runs department stores, hypermarkets, supermarkets and e-commerce together, which makes a straight comparison with Shinsegae and Hyundai difficult. What the table does let you read are three things: the share of IT spending that goes to security, how much of the security staff is in-house, and what the disclosures never contain — which data the company holds, how much of the data whose purpose has ended has been deleted, and how many days pass between detection and notification.\n\n## Four things to do today\n\n1. **Change the front-door code.** The one registered in a delivery address at Lotte On or Shop Pulmuone. Ask the building management office or security desk. If the number is shared by the whole building, it has to change for the neighbours too, or it means nothing.\n2. **Change the shopping password — and every other site that reused it.** All four companies asked this first. With reuse, one breach opens all of them.\n3. **Treat the messages and calls with suspicion.** Impersonation texts follow, offering delivery tracking, refunds or payment links. Do not tap the link in the message; open the app or type the official address yourself.\n4. **Check the customs code and the bank account.** Look up recent clearance records on the Korea Customs Service's UNI-PASS. If there are entries you do not recognise, you can report abuse and reissue the code (the old one is suspended; up to five reissues a year). For the account, turning on transaction alerts is the fastest detection there is.\n\nIf you have been affected, you do not have to handle it alone. The KISA Personal Information Infringement Report Centre (dial 118, privacy.kisa.or.kr) takes reports and offers advice, and the Personal Information Dispute Mediation Committee (1833-6972, privacy.go.kr) handles mediation at no cost. A settlement reached there carries the same effect as a court settlement. Where 50 or more people share a common issue, collective mediation is available. Pulmuone's notice pointed customers to claims for damages, including statutory damages, and to mediation under the Personal Information Protection Act.\n\n## What is not confirmed\n\n- **The number of individuals after de-duplication.** 7.87 million is a simple sum. One person can appear in several places.\n- **Whether the incidents are linked.** Whether one attacker targeted several companies is at the stage of a police investigation requested by Lotte On, and nothing is established.\n- **What actually leaked, item by item.** Both Lotte On and Pulmuone said only that it may differ by customer.\n- **How many front-door codes leaked at Lotte On.** Pulmuone published about 5,800; Lotte On published no count.\n- **The PIPC's investigation and any sanctions.** Reports have been filed; no findings yet.\n\nThe sum belongs to the companies. The delivery address and door code still sitting in your account belong to you.",
+  "sources": [
+   {
+    "name": "Yonhap News — Lotte On: data of 7.14 million members leaked (Dec 10, 2026)",
+    "url": "https://www.yna.co.kr/view/AKR20261210140051030",
+    "note": "10 a.m. Dec 5 intrusion via abnormal external system calls; detected Dec 7, blocked and reported; 3.36m CI only vs 3.78m with member data; full item list; per-customer attribution not possible; police referral"
+   },
+   {
+    "name": "Yonhap News — Pulmuone: 570,000 customers' data leaked, including front-door codes (Dec 12, 2026)",
+    "url": "https://www.yna.co.kr/view/AKR20261212033451030",
+    "note": "8:32 p.m. Dec 9 unauthorised query; 570,000 (162,000 members, 14,000 gift recipients, 393,000 dormant); nine item categories; password and door-code change advice; statutory damages and mediation noted"
+   },
+   {
+    "name": "Yonhap News — CU customer centre hack leaks 497 records (Dec 11, 2026)",
+    "url": "https://www.yna.co.kr/view/AKR20261211127100030",
+    "note": "External IP found Dec 4 and reported to KISA; leak confirmed at 6 p.m. Dec 10; estimated Dec 2; 330 names, 44 mobile numbers, 156 emails; 316 name-only"
+   },
+   {
+    "name": "Aju Business Daily — [Retail security emergency] Account numbers and front-door codes: 7.87 million in December alone (Dec 13, 2026)",
+    "url": "https://www.ajunews.com/view/20261213144354253",
+    "note": "Simple sum of four companies at 7.87m; incident-by-incident scale and items; H2 cases incl. Kurly 10,902, Olive Young 790, SSG.com, Gmarket 900,000, Hollys 2.76m, Giftiel 18,359; GS Retail 9.2bn won and 22 staff vs Shinsegae 3.3bn and 10"
+   },
+   {
+    "name": "Hankyung — 11st: data of 7,485 leaked, most victims are sellers (Dec 5, 2026)",
+    "url": "https://www.hankyung.com/article/2026120513947",
+    "note": "Abnormal access found and blocked Dec 3; reported to PIPC and KISA Dec 4; notified Dec 5; seller names, mobile numbers, emails; 61 cases of name plus mobile; no payment data"
+   },
+   {
+    "name": "New Daily — After Kurly, Olive Young and 11st, LF Mall: retail breached in succession (Dec 7, 2026)",
+    "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/07/2026120750253.html",
+    "note": "LF Mall unauthorised access Dec 4; 153,376 people; seven item categories; reported to PIPC, KISA and police; 11st 7,485 confirmed"
+   },
+   {
+    "name": "ETNews — Pulmuone: 570,000 customers, about 5,800 front-door codes (Dec 12, 2026)",
+    "url": "https://www.etnews.com/20261212000039",
+    "note": "About 5,800 front-door codes; 393,000 dormant, 162,000 members, 14,000 gift recipients"
+   },
+   {
+    "name": "Maeil Business Newspaper — The front-door code left for deliveries was taken too (Dec 12, 2026)",
+    "url": "https://www.mk.co.kr/news/it/12232679",
+    "note": "About 70% of affected accounts dormant; shared entrance used by other residents, so damage can spread; Lotte On potentially exposed items"
+   },
+   {
+    "name": "Personal Information Protection Commission — emergency breach response and inspection support (Nov 26-27, 2026)",
+    "url": "https://pipc.go.kr/np/cmm/fms/FileDown.do?atchFileId=FILE_000000000561776&fileExtsn=pdf&fileSn=1",
+    "note": "1,019 reports Jan-Oct; more than double 2025's 447; 271 public and 748 private; private causes incl. weak access control, API and parameter manipulation, stolen credentials; three-month intensive inspection from December"
+   },
+   {
+    "name": "Hankyoreh — Breach reports already 2.3 times last year (Nov 27, 2026)",
+    "url": "https://www.hani.co.kr/arti/economy/it/1289393.html",
+    "note": "307 reports in 2024; monthly 112 in Aug, 175 in Sep, 233 in Oct; private-sector breakdown incl. 391 from SMEs"
+   },
+   {
+    "name": "KISA — reporting breaches: deadlines and thresholds",
+    "url": "https://www.kisa.or.kr/1030402",
+    "note": "Report to PIPC and KISA within 72 hours where 1,000+ data subjects, sensitive or unique identifiers, or external intrusion; users may report to the 118 centre"
+   },
+   {
+    "name": "Shinailbo — Retail security spending grows, Lotte Shopping cuts both budget and staff (Nov 9, 2026)",
+    "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5081185",
+    "note": "KISA disclosures 2023-2025: Lotte Shopping 10.56bn to 7.22bn to 6.93bn won and 30.9 staff; GS Retail 9.2bn, 22 staff, 5.2%; Shinsegae 3.39bn, 10.8; Hyundai 3.03bn, 13.9; BGF 2.84bn, 5.6"
+   },
+   {
+    "name": "TheBell — GS Retail: security investment above 9bn won, CISO elevated (Jun 30, 2026)",
+    "url": "https://www.thebell.co.kr/front/newsview.asp?key=202606300959577960102714",
+    "note": "2025 security investment 9.2bn won; 22 dedicated staff (14.8 in-house, 7.2 outsourced); 5.2% of IT investment"
+   },
+   {
+    "name": "Personal Information Protection Commission — amended Act in force Sept 15, 2023",
+    "url": "https://m.blog.naver.com/pipcpr/223204172313",
+    "note": "Provision forcing destruction or separate storage after one year of non-use (the expiry system) deleted, effective Sept 15, 2023"
+   },
+   {
+    "name": "Personal Information Protection Commission — dormant accounts after the expiry system was abolished (Dec 1, 2023)",
+    "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=9573",
+    "note": "Companies set their own dormancy policies and must notify in advance; users choose to stay or leave; portal offers help cancelling site memberships"
+   },
+   {
+    "name": "Personal Information Dispute Mediation Committee — filing and procedure",
+    "url": "https://kopico.go.kr/reqDis/reqDisIntro.do",
+    "note": "Online filing at privacy.go.kr, phone 1833-6972; settlement has the effect of a court settlement; collective mediation needs 50+ people and a common issue"
+   },
+   {
+    "name": "KISA Personal Information Infringement Report Centre",
+    "url": "https://privacy.kisa.or.kr/main.do",
+    "note": "Dial 118; reports and advice via privacy.kisa.or.kr"
+   },
+   {
+    "name": "Korea Customs Service UNI-PASS — customs code lookup and abuse report",
+    "url": "https://unipass.customs.go.kr/csp/openIssQryRect.do",
+    "note": "Import clearance records lookup, abuse reporting and reissue (old code suspended; up to five a year)"
+   },
+   {
+    "name": "Consumer24 — what to do if a personal customs code is abused",
+    "url": "https://www.consumer.go.kr/user/bbs/consumer/521/1280/bbsDataView/4998.do?bbsDataCategory=&column=&page=4&search=&searchEDate=&searchSDate=",
+    "note": "UNI-PASS abuse report path; reissue via Korea Customs Service; five per year; support line 1544-1285"
+   }
+  ]
+ },
+ "zh": {
+  "title": "门禁密码5,800条随地址一起流出——四家零售企业787万人，公司公布的数字与没有公布的数字",
+  "deck": "乐天ON 714万、圃美多57万、LF Mall 15万3,376、11st 7,485——这是12月3日至9日被攻破的四家公司公布数字的简单相加，合计787万861人。再看敏感情报可能外流的378万人、仍处于休眠状态的39万3千人，以及用于防御的92亿韩元与28亿韩元。",
+  "summary": [
+   "12月3日至11日，11st（7,485人）、LF Mall（15万3,376人）、乐天ON（约714万人）、Shop Pulmuone（约57万人）、CU客服中心（497件）的泄露事件相继公开。四家零售企业的数字简单相加为787万861人。",
+   "乐天ON的714万人中，378万人的可能外流项目包括姓名、手机号、退款账户、收货地址、单元门禁密码、个人通关唯一号码。圃美多公开了约5,800条门禁密码，其57万人中约69%（39万3千人）为休眠会员。",
+   "今年1至10月向个人信息保护委员会申报的信息泄露为1,019件，是去年全年（447件）的2.3倍。KISA信息保护公示显示，GS Retail投入92亿252万韩元、专职22人，BGF Retail为28亿3,938万韩元、5.6人，新世界为33亿8,838万韩元、10.8人。"
+  ],
+  "tags": [
+   "个人信息泄露",
+   "乐天ON",
+   "圃美多",
+   "LF Mall",
+   "11st",
+   "BGF Retail",
+   "单元门禁密码",
+   "个人信息保护委员会",
+   "信息保护公示",
+   "休眠会员",
+   "短信诈骗",
+   "个人通关唯一号码"
+  ],
+  "factCheck": {
+   "title": "事实核查与来源",
+   "note": "数字已与各公司自身公告及有日期的报道（韩联社、韩国经济、亚洲经济、每日经济、电子新闻、New Daily）核对。787万861人是各公司公布受影响规模的简单相加（57万+714万+7,485+15万3,376），并非去掉重复后的人数。外流项目是公司列为“可能外流”的清单，实际外流项目可能因人而异。个人信息保护委员会的申报数字出自2026年11月27日的发布（1至10月1,019件；民间748件、公共271件；2024年307件、2025年447件），月度数据（8月112件、9月175件、10月233件）取自韩民族对同一发布的报道。信息保护投入为KISA公示的2025年度业绩（2026年公示），乐天购物同时经营大型超市与电商，不宜与新世界、现代百货简单比较。入侵、察觉与公告时点均按公司公告与报道所载，察觉与申报之间的间隔各公司均未公开。"
+  },
+  "body": "12月以来，韩国已有四家零售企业公开了个人信息泄露事件：11st（12月3日遭入侵）、LF Mall（4日）、乐天ON（5日）、圃美多旗下网店Shop Pulmuone（9日）。把各家公布的外流规模直接相加，是787万861人。再加上11日公布的CU客服中心497件，就是787万1,358件。\n\n这不是人数。它是各公司公布的\"受影响规模\"的简单相加。同一个人可能同时是乐天ON和Shop Pulmuone的会员，因此去掉重复之后的实际受害人数，目前没有任何机构给出定论。但这个数字说明的事情很清楚：十天内，四家不同的零售企业被攻破，而流出的不只是姓名和电话号码，还有收货地址、单元门禁密码、退款账户和个人通关唯一号码。\n\n![黄昏时分公寓单元门前堆放的快递纸箱，旁边是亮着灯的电子门锁键盘](assets/img/articles/retail-data-breach-787-20261213.jpg)\n\n## 十天内四次，再加第五次\n\n- **11st——12月3日遭入侵，5日公布。** 外部异常的系统访问。外流对象7,485人，大部分是入驻卖家，流出的是商品页面上本就公开的姓名、手机号和邮箱。买家一侧以手机号为主，姓名与手机号同时外流的为61件。公司在4日向个人信息保护委员会和KISA申报。\n- **LF Mall——12月4日遭入侵，7日公布。** 第三方未经授权访问个人信息处理系统。15万3,376人的账号、加密密码、姓名、出生日期、手机号、性别、邮箱等7项信息在列。\n- **乐天ON——12月5日上午10时遭入侵，10日公布。** 外部通过异常的系统调用实施非法登录。公司在7日察觉，切断攻击IP和访问路径，并向个人信息保护委员会和KISA申报。外流对象约714万人。\n- **Shop Pulmuone——12月9日晚8时32分遭入侵，12日公布。** 外部非法访问导致客户信息被擅自查询。57万人。\n- **CU客服中心——推定为12月2日，11日公布。** BGF Retail于4日发现客服系统出现不明外部IP并向KISA申报，外部取证调查在10日下午6时确认了外流迹象。497件，出自与CU会员信息分开管理的客服系统。\n\n从察觉（或推定）入侵到公告，短的是2天（11st），长的是9天（CU）。按KISA的指引，泄露涉及1,000人以上，或涉及敏感信息、唯一识别信息时，企业应在察觉后72小时内向个人信息保护委员会和KISA申报。五家都表示已经申报，但察觉时点与申报时点之间隔了多久，没有一家公开。\n\n## 714万之中，378万不一样\n\n乐天ON的714万人分成两堆。只有连接信息（CI，由居民登录号码生成的识别值）外流的336万人，以及其他会员信息一并外流的378万人。重的是后一堆。可能外流的项目包括姓名、手机号、邮箱、账号、出生日期、性别，以及退款账户（户名、银行、账号）、收货地址与联系电话、单元门禁密码、个人通关唯一号码、订购商品明细。员工信息（公司名、姓名、邮箱）和法人信息（营业执照号、代表人姓名）也在清单里。\n\n这里有一个限定条件。乐天ON表示，受技术限制难以确定每位客户实际外流的项目，因此把\"可能外流\"的项目全部告知。也就是说，378万是\"敏感情报可能流出\"的上限，而不是\"已经流出\"的定论。通知短信里项目列得很长，并不等于那些全都是这个人的；反过来，清单之外的项目是否流出，公司也没有否认。门禁密码究竟外流了多少条，乐天ON没有公布。圃美多给出了数字：约5,800条。\n\n门禁密码是这次事件与其他事件的分界线。为收快递留下的号码，与地址存在一起。两个值同时流出，\"这栋楼的单元门就是这个密码\"就成了一行完整的信息。《每日经济》指出，单元门是全楼住户共用的设施，因此损失不会止于账户本人。\n\n退款账户同样沉重。只有账号取不走钱，但姓名、银行、账号凑成一套，就成了冒充退款、补贴、贷款的电话素材。个人通关唯一号码是在海外直购时代替居民登录号码的识别号。一旦被盗用，本人并未购买的商品会以本人的名义通关。\n\n## 为什么39万3千人还是会员\n\nShop Pulmuone的57万人构成，说明了这次事件的性质。休眠会员约39万3千人，占整体的约69%。正常会员约16万2千人，通过\"送礼\"收下商品、只为收货填写了姓名、地址和门禁密码的客户约1万4千人。\n\n休眠会员留下这么多，与制度变化有关。2015年8月起施行的\"个人信息有效期制度\"要求企业把一年以上未使用服务的会员信息义务性地销毁或单独保管。随着《个人信息保护法》修订，这一条款于2023年9月15日废止。此后由企业按自身服务特点自行制定休眠政策。个人信息保护委员会当时说明：变更休眠政策要事先告知信息主体，用户则要自己决定继续使用还是退出。多年前注册后忘了的购物网站，信息就这样留在原地的原因就在这里。个人信息门户（privacy.go.kr）还提供协助注销网站会员的服务。\n\n## 申报1,019件——到10月已是去年的2.3倍\n\n背景是个人信息保护委员会11月27日公布的数字。今年1至10月的个人信息泄露申报为1,019件，是去年全年（447件）的2.3倍、2024年（307件）的3.3倍。按月看，1至7月每月不足100件，8月112件、9月175件、10月233件，一路陡增。按部门分，民间748件（73.4%），公共271件。\n\n民间的原因与公共不同。个人信息保护委员会指出，民间占比最大的是访问控制与公开设置不到位，其次是API、参数篡改、认证绕过等\"暴露在互联网上的系统漏洞\"。盗取账户与访问密钥、滥用正常权限的案例，已增长到传统Web漏洞的水平。该委员会从12月起对公共与民间进行为期三个月的集中检查。\n\n这不只发生在零售。10月有Gmarket（约90万人）、咖啡连锁Hollys（旧会员临时文件约276万条）、乐天礼品券服务Giftiel（1万8,359人）受害；11月还有Kurly（1万902人）、CJ Olive Young（790人）和SSG.com。\n\n## 92亿韩元、33亿韩元、28亿韩元\n\n企业为防御花的钱会留在公示里。据韩国互联网振兴院（KISA）的信息保护公示（2025年度业绩），即便同在零售业内，规模也相差很大。GS Retail为92亿252万韩元、专职人员22人（内部14.8人、外包7.2人），占IT投资的5.2%。BGF Retail为28亿3,938万韩元、5.6人、4.9%。百货方面，新世界为33亿8,838万韩元、10.8人（5.8%），现代百货为30亿3,379万韩元、13.9人（4.6%）。乐天购物的69亿3,139万韩元金额排第二，但从2023年的105亿5,677万韩元起连续两年下降，专职人员30.9人为其中最多。\n\n把这张表读成\"花钱少的公司被攻破\"是错的。业务结构与营收规模不同，投入也不等于防御力。乐天购物同时经营百货、大型超市、超市和电商，与新世界、现代百货难以简单比较。这张表真正能读出的有三点：IT投资中安全所占的比重、专职人员中内部人员的比例，以及公示里根本没有的项目——企业持有哪些数据、目的结束的信息删掉了多少、从察觉入侵到通知客户用了几天。\n\n## 今天可以做的四件事\n\n1. **改掉单元门禁密码。** 对象是在乐天ON、Shop Pulmuone收货地址里登记的号码。向物业管理处或警卫室申请即可；若是全楼共用的号码，要连同邻居一起改才有意义。\n2. **改掉购物网站密码，以及用了同一密码的其他网站。** 四家公司都把这列为第一项建议。密码重复使用，一处被攻破等于全部被攻破。\n3. **对短信和电话保持怀疑。** 冒充企业的快递查询、退款、支付链接会接踵而至。短信里的链接不要点，直接打开App或手动输入官方地址确认。\n4. **查通关号码和账户。** 在关税厅UNI-PASS查询最近的通关记录，发现陌生记录可以申报盗用并重新申领（旧号码随即停用，每年限5次）。账户方面，打开进出账提醒是最快的发现方式。\n\n受到损失也不必独自处理。韩国互联网振兴院个人信息侵害举报中心（直拨118，privacy.kisa.or.kr）受理咨询与举报；个人信息纠纷调解委员会（1833-6972，privacy.go.kr）可免费申请调解，调解成立具有与诉讼和解相同的效力。受害者在50人以上且争点相同时，还可申请集体调解。圃美多在公告中告知客户，可依《个人信息保护法》请求损害赔偿（含法定损害赔偿）并申请纠纷调解。\n\n## 尚未确认的部分\n\n- **去掉重复后的实际受害人数。** 787万是简单相加，同一人可能出现在多个地方。\n- **四起事件是否关联。** 是否为同一攻击者所为，目前处于乐天ON请求警方调查的阶段，尚无定论。\n- **逐项的实际外流范围。** 乐天ON与圃美多都只说\"可能因人而异\"。\n- **乐天ON的门禁密码外流条数。** 圃美多公开了约5,800条，乐天ON没有给出数字。\n- **个人信息保护委员会的调查与处罚结果。** 申报已受理，调查尚未出结果。\n\n合计是公司算的，要改的密码是自己的。比起787万这个总数，先看自己账户里还留着的收货地址和门禁号码。",
+  "sources": [
+   {
+    "name": "韩联社——乐天ON 714万会员个人信息外流，官网与短信通知（2026-12-10）",
+    "url": "https://www.yna.co.kr/view/AKR20261210140051030",
+    "note": "12月5日上午10时经异常系统调用的非法登录；7日察觉后切断并申报；仅CI外流336万人、会员信息一并外流378万人；外流项目清单；难以按客户确定；已请警方调查"
+   },
+   {
+    "name": "韩联社——圃美多57万客户信息外流，含单元门禁密码（2026-12-12）",
+    "url": "https://www.yna.co.kr/view/AKR20261212033451030",
+    "note": "12月9日晚8时32分被擅自查询；57万人（会员16万2千、送礼收件1万4千、休眠39万3千）；9类项目；建议改密码与门禁密码；告知损害赔偿与纠纷调解"
+   },
+   {
+    "name": "韩联社——CU客服中心被黑，497件姓名与电话外流（2026-12-11）",
+    "url": "https://www.yna.co.kr/view/AKR20261211127100030",
+    "note": "4日发现外部IP并向KISA申报；10日下午6时确认外流迹象；推定2日；姓名330件、手机44件、邮箱156件；仅姓名316件"
+   },
+   {
+    "name": "亚洲经济——[流通业安全告急] 账号与门禁密码接连外流，仅12月就有787万人（2026-12-13）",
+    "url": "https://www.ajunews.com/view/20261213144354253",
+    "note": "四家简单相加787万人；逐案规模与项目；下半年Kurly 1万902人、Olive Young 790人、SSG.com、Gmarket 90万人、Hollys 276万条、Giftiel 1万8,359人；GS Retail 92亿韩元与22人，新世界33亿与10人"
+   },
+   {
+    "name": "韩国经济——11st 7,485人信息外流，受害者多为卖家（2026-12-05）",
+    "url": "https://www.hankyung.com/article/2026120513947",
+    "note": "3日发现异常访问并切断；4日向个人信息保护委员会与KISA申报；5日通知；卖家姓名、手机、邮箱；姓名与手机同时外流61件；无支付信息"
+   },
+   {
+    "name": "New Daily——Kurly、Olive Young、11st之后又是LF Mall，流通业接连被攻破（2026-12-07）",
+    "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/07/2026120750253.html",
+    "note": "LF Mall 4日遭无端访问；15万3,376人；7类项目；已向个人信息保护委员会、KISA和侦查机关申报；11st 7,485人再确认"
+   },
+   {
+    "name": "电子新闻——圃美多57万客户信息外流，含门禁密码约5,800条（2026-12-12）",
+    "url": "https://www.etnews.com/20261212000039",
+    "note": "门禁密码约5,800条；休眠39万3千、会员16万2千、送礼1万4千"
+   },
+   {
+    "name": "每日经济——为收快递留下的门禁密码也被拿走（2026-12-12）",
+    "url": "https://www.mk.co.kr/news/it/12232679",
+    "note": "外流对象约70%为休眠会员；单元门为全楼共用，损失可扩散；乐天ON可能外流项目"
+   },
+   {
+    "name": "个人信息保护委员会——泄露紧急应对与检查支援体系启动（2026-11-26发布、27日简报）",
+    "url": "https://pipc.go.kr/np/cmm/fms/FileDown.do?atchFileId=FILE_000000000561776&fileExtsn=pdf&fileSn=1",
+    "note": "1至10月申报1,019件；为2025年447件的两倍以上；公共271件、民间748件；民间原因含访问控制与公开设置不到位、API与参数篡改、账号与访问密钥被盗；12月起三个月集中检查"
+   },
+   {
+    "name": "韩民族——今年信息泄露申报为去年2.3倍，个人信息保护委员会启动紧急应对（2026-11-27）",
+    "url": "https://www.hani.co.kr/arti/economy/it/1289393.html",
+    "note": "2024年307件；8月112件、9月175件、10月233件；民间中小企业391件等细分"
+   },
+   {
+    "name": "KISA——个人信息侵害事故申报与咨询（72小时时限与标准）",
+    "url": "https://www.kisa.or.kr/1030402",
+    "note": "涉及1,000人以上、敏感信息、唯一识别信息或外部非法访问时，察觉后72小时内向个人信息保护委员会与KISA申报；用户可向118中心申报"
+   },
+   {
+    "name": "新亚日报——流通业扩大安全投资，乐天购物却投资与人力同时缩减（2026-11-09）",
+    "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5081185",
+    "note": "KISA信息保护公示2023~2025年：乐天购物105亿5,677万→72亿2,041万→69亿3,139万韩元、专职30.9人；GS Retail 92亿韩元、22人、5.2%；新世界33亿9,000万、10.8人；现代百货30亿3,000万、13.9人；BGF Retail 28亿4,000万、5.6人"
+   },
+   {
+    "name": "TheBell——GS Retail 信息保护投资逾90亿韩元，CISO升至高管级（2026-06-30）",
+    "url": "https://www.thebell.co.kr/front/newsview.asp?key=202606300959577960102714",
+    "note": "2025年信息保护投资92亿韩元；专职22人（内部14.8、外包7.2）；占IT投资5.2%"
+   },
+   {
+    "name": "个人信息保护委员会——全面修订的个人信息保护法9月15日施行（2023）",
+    "url": "https://m.blog.naver.com/pipcpr/223204172313",
+    "note": "删除一年未使用即强制销毁或分离保管的“有效期制度”条款，2023年9月15日施行"
+   },
+   {
+    "name": "个人信息保护委员会——长期不用的互联网服务，是继续还是注销（2023-12-01）",
+    "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=9573",
+    "note": "有效期制度废止后企业自定休眠政策并事先告知；用户自行决定继续或退出；个人信息门户提供注销会员服务"
+   },
+   {
+    "name": "个人信息纠纷调解委员会——申请方法与制度说明",
+    "url": "https://kopico.go.kr/reqDis/reqDisIntro.do",
+    "note": "privacy.go.kr在线申请，电话1833-6972；调解成立具有诉讼和解效力；集体调解需50人以上且争点共通"
+   },
+   {
+    "name": "KISA 个人信息侵害举报中心",
+    "url": "https://privacy.kisa.or.kr/main.do",
+    "note": "直拨118，privacy.kisa.or.kr受理与咨询"
+   },
+   {
+    "name": "关税厅跨境电商通关门户（UNI-PASS）——个人通关唯一号码查询与盗用申报",
+    "url": "https://unipass.customs.go.kr/csp/openIssQryRect.do",
+    "note": "进口通关记录查询、盗用申报与重新申领（旧号码停用，每年5次）"
+   },
+   {
+    "name": "消费者24——个人通关唯一号码被盗用时的处理",
+    "url": "https://www.consumer.go.kr/user/bbs/consumer/521/1280/bbsDataView/4998.do?bbsDataCategory=&column=&page=4&search=&searchEDate=&searchSDate=",
+    "note": "UNI-PASS盗用申报路径；关税厅重新申领；每年5次；技术支持1544-1285"
+   }
+  ]
+ },
+ "ja": {
+  "title": "玄関の暗証番号5,800件も住所と一緒に出た——流通4社787万人、会社が公表した数字と公表しなかった数字",
+  "deck": "ロッテオン714万、プルムウォン57万、LFモール15万3,376、11番街7,485——12月3日から9日の間に破られた4社の数字をそのまま足すと787万861人になる。機微情報が出た可能性がある378万人、休眠のまま残っていた39万3千人、そして防御に使った92億ウォンと28億ウォンを並べた。",
+  "summary": [
+   "12月3日から11日にかけて、11番街（7,485人）、LFモール（15万3,376人）、ロッテオン（約714万人）、ショッププルムウォン（約57万人）、CU顧客センター（497件）の侵害が相次いで公表された。流通4社の数字を単純合計すると787万861人になる。",
+   "ロッテオンの714万人のうち378万人は、氏名・携帯電話番号・返金用口座・配送先住所・共用玄関の暗証番号・個人通関固有番号まで流出の可能性がある項目に入っている。プルムウォンは共用玄関の暗証番号約5,800件を公表し、57万人の約69%にあたる39万3千人が休眠会員だった。",
+   "個人情報保護委員会への流出申告は1〜10月で1,019件、前年全体（447件）の2.3倍。KISA情報保護公示ではGSリテールが92億252万ウォン・専任22人、BGFリテールが28億3,938万ウォン・5.6人、新世界が33億8,838万ウォン・10.8人だった。"
+  ],
+  "tags": [
+   "個人情報流出",
+   "ロッテオン",
+   "プルムウォン",
+   "LFモール",
+   "11番街",
+   "BGFリテール",
+   "共用玄関の暗証番号",
+   "個人情報保護委員会",
+   "情報保護公示",
+   "休眠会員",
+   "スミッシング",
+   "個人通関固有番号"
+  ],
+  "factCheck": {
+   "title": "ファクトチェックと出典",
+   "note": "数字は各社の公表文と日付のある報道（連合ニュース、韓国経済、アジュ経済、毎日経済、電子新聞、New Daily）と突き合わせた。787万861人は各社が公表した流出対象規模の単純合計（57万＋714万＋7,485＋15万3,376）で、重複を除いた人数ではない。流出項目は各社が「流出の可能性がある」として案内した一覧で、実際の流出項目は顧客ごとに異なり得る。個人情報保護委員会の申告件数は2026年11月27日の発表（1〜10月1,019件、民間748件・公共271件、2024年307件、2025年447件）によるもので、月別（8月112件・9月175件・10月233件）は同じ発表を報じたハンギョレから取った。情報保護投資はKISA公示の2025年実績（2026年公示）で、ロッテショッピングは大型スーパーやeコマースも併営するため新世界・現代百貨店との単純比較はできない。侵害・把握・公表の時点は各社の公表文と報道の記載どおりで、把握から申告までの間隔は各社とも公表していない。"
+  },
+  "body": "12月に入り、韓国の流通企業4社が個人情報の流出を公表した。11番街（3日に侵害）、LFモール（4日）、ロッテオン（5日）、ショッププルムウォン（9日）だ。各社が公表した流出対象の規模をそのまま足すと787万861人になる。ここに11日に公表されたCU顧客センターの497件を加えると、787万1,358件になる。\n\nこれは人数ではない。各社が公表した「対象規模」の単純合計だ。同じ人がロッテオンとショッププルムウォンの両方に登録していることもあるため、重複を除いた実際の被害者数は、まだどの機関も確定していない。それでもこの数字が示すものは明確だ。10日の間に別々の4社が破られ、その中には氏名と電話番号だけでなく、配送先住所、マンション共用玄関の暗証番号、返金用口座、個人通関固有番号が入っていた。\n\n![夕暮れのマンション共用玄関前に積まれた宅配の段ボールと、点灯した電子錠のキーパッド](assets/img/articles/retail-data-breach-787-20261213.jpg)\n\n## 10日で4件、そして5件目\n\n- **11番街 — 12月3日に侵害、5日に公表。** 外部からの異常なシステムアクセス。流出対象は7,485人で大半が出品者。商品ページですでに公開されていた氏名・携帯電話番号・メールアドレスが流出した。購入者側は携帯電話番号が大半で、氏名と携帯番号が同時に流出したのは61件。4日に個人情報保護委員会とKISAに申告した。\n- **LFモール — 12月4日に侵害、7日に公表。** 第三者が個人情報処理システムに無断でアクセスした。15万3,376人のID、暗号化されたパスワード、氏名、生年月日、携帯電話番号、性別、メールアドレスの7項目が対象。\n- **ロッテオン — 12月5日午前10時に侵害、10日に公表。** 外部からの異常なシステム呼び出しによる不正ログイン。会社は7日に事案を把握し、攻撃IPとアクセス経路を遮断して個人情報保護委員会とKISAに申告した。流出対象は約714万人。\n- **ショッププルムウォン — 12月9日午後8時32分に侵害、12日に公表。** 外部の不法なシステムアクセスにより顧客情報が無断で照会された。57万人。\n- **CU顧客センター — 12月2日と推定、11日に公表。** BGFリテールは4日に顧客相談システムへの外部IPの侵入を把握してKISAに申告し、外部フォレンジック調査が10日午後6時に流出の痕跡を確認した。497件。CU会員情報とは別に管理される顧客相談システムで起きた。\n\n侵害を把握した日（または推定した日）から公表までの期間は、短くて2日（11番街）、長くて9日（CU）だ。KISAの案内では、1,000人以上の情報主体の情報が流出した場合、または機微情報・固有識別情報が流出した場合、事業者は把握から72時間以内に個人情報保護委員会とKISAへ申告しなければならない。5社はいずれも申告したとしているが、把握から申告までの間隔は各社とも公表していない。\n\n## 714万のうち378万 — 出たものが違う\n\nロッテオンの714万人は二つに分かれる。住民登録番号をもとに作られる連係情報（CI）だけが流出した人が336万人、他の会員情報も一緒に流出した人が378万人。重いのは後者だ。流出の可能性がある項目には、氏名、携帯電話番号、メールアドレス、ID、生年月日、性別に加え、返金用口座（名義・銀行名・口座番号）、配送先住所と連絡先、共用玄関の暗証番号、個人通関固有番号、注文商品の明細が入っている。役職員情報（会社名・氏名・メール）と法人情報（事業者番号・代表者名）もリストにある。\n\nただし条件が付く。ロッテオンは技術的な限界から顧客ごとの実際の流出項目を特定するのが難しいとして、流出の可能性がある項目をすべて案内したと説明した。つまり378万は「機微情報が出た」ではなく「出た可能性がある」の上限だ。通知メッセージに項目が長く並んでいても、そのすべてがその人のものとは限らない。逆にリストにない項目が流出した可能性も、会社は否定していない。共用玄関の暗証番号が何件だったかもロッテオンは公表していない。プルムウォンは約5,800件という数字を出した。\n\n共用玄関の暗証番号が、今回の事案を他の事案と分ける。宅配のために書き残した番号は住所と並べて保存される。二つの値が一緒に出れば、「この家の玄関はこの番号」という一行が完成する。毎日経済新聞は、共用玄関は他の入居者も使う施設であるだけに、被害は口座の名義人一人では終わらないと指摘した。\n\n返金用口座も同じ理由で重い。口座番号だけで金を引き出せるわけではないが、氏名・銀行・口座番号がひとそろいあれば、返金・支援金・融資をかたる電話の材料になる。個人通関固有番号は海外直販で住民登録番号の代わりに使う識別番号だ。悪用されれば、本人が買っていない品物が本人の名前で通関される。\n\n## 39万3千人はなぜまだ会員だったのか\n\nショッププルムウォンの57万人の内訳が、この事案の性格をよく示す。休眠会員が約39万3千人で全体の約69%。一般会員が約16万2千人、ギフトで商品を受け取るために氏名・住所・玄関の暗証番号を入力した顧客が約1万4千人だ。\n\n休眠会員がこれだけ残ったのは制度の変化がある。2015年8月に施行された個人情報有効期間制は、1年間サービスを利用していない会員の情報を義務的に破棄するか別に保管することを求めた。個人情報保護法の改正により、この条項は2023年9月15日に廃止された。以後は企業がサービスの特性に合わせて休眠方針を自ら定める。個人情報保護委員会は当時の案内で、休眠方針を変えるときは情報主体に事前に知らせ、利用者は続けるか退会するかを自分で決めると説明した。何年も前に登録して忘れていた通販サイトの情報がそのまま残り得る理由だ。個人情報ポータル（privacy.go.kr）はサイトの会員退会を支援するサービスも運営している。\n\n## 申告1,019件 — 10月までにすでに前年の2.3倍\n\n背景にあるのは個人情報保護委員会が11月27日に出した数字だ。今年1〜10月の個人情報流出の申告は1,019件で、前年全体（447件）の2.3倍、2024年（307件）の3.3倍にあたる。月別では1〜7月まで毎月100件未満だった申告が、8月112件、9月175件、10月233件と急増した。部門別では民間748件（73.4%）、公共271件。\n\n民間の原因は公共と違った。個人情報保護委員会は、民間ではアクセス統制・公開設定の不備が最も大きな比重を占め、API・パラメータ改ざん・認証回避といった「インターネットに露出したシステムの脆弱性」が続いたと明らかにした。アカウントやアクセスキーを盗んで正常な権限を悪用する流出は、従来のウェブ脆弱性と同水準まで増えたという。同委員会は12月から3か月間、公共・民間の履行状況を集中的に点検する。\n\n流通だけの話でもない。10月にはGmarket（約90万人）、コーヒーチェーンのHollys（過去の会員一時ファイル約276万件）、ロッテのギフト券サービスGiftiel（1万8,359人）が被害に遭い、11月にはKurly（1万902人）、CJオリーブヤング（790人）、SSG.comでも侵害事案があった。\n\n## 92億ウォンと33億ウォン、そして28億ウォン\n\n企業が防御に使った金は公示に残る。韓国インターネット振興院（KISA）の情報保護公示（2025年実績）を見ると、流通の中でも規模が分かれる。GSリテールは92億252万ウォンと専任22人（内部14.8人・外部7.2人）、IT投資比5.2%。BGFリテールは28億3,938万ウォンに5.6人、4.9%。百貨店では新世界が33億8,838万ウォン・10.8人（5.8%）、現代百貨店が30億3,379万ウォン・13.9人（4.6%）。ロッテショッピングは69億3,139万ウォンで金額は2番目に大きいが、2023年の105億5,677万ウォンから2年連続で減り、専任人員は30.9人で最も多い。\n\nこの表を「金をかけない会社が破られた」と読むのは間違いだ。事業構造も売上規模も違い、投資額がそのまま防御力でもない。ロッテショッピングは百貨店・大型スーパー・スーパー・eコマースを併営し、新世界や現代百貨店との単純比較は難しい。代わりに読み取れるのは三つ。IT投資に占めるセキュリティの比重、専任人員のうち内部人材の割合、そして公示にそもそも載らない項目 — どんなデータを保有しているか、目的が終わった情報をどれだけ消したか、侵害を検知して通知するまでに何日かかったか、だ。\n\n## 今日やる四つ\n\n1. **共用玄関の暗証番号を変える。** ロッテオンやショッププルムウォンの配送先に登録した番号が対象だ。管理事務所や警備室に頼めばよく、住棟共用の番号なら隣人と一緒に変えなければ意味がない。\n2. **通販サイトのパスワードと、同じパスワードを使った他のサイトを変える。** 4社がいずれも最初に求めたことだ。使い回していれば、一か所が破られたときに全部が破られる。\n3. **メッセージと電話を疑う。** 企業をかたる配送照会・返金・決済のリンクが続く。メッセージのリンクは押さず、アプリか公式アドレスを自分で入力して確認する。\n4. **通関固有番号と口座を確認する。** 関税庁UNI-PASSで最近の通関履歴を照会し、身に覚えのない記録があれば盗用申告と再発行（旧番号は使用停止、年5回まで）ができる。口座は入出金通知をオンにしておくのが最も早い検知だ。\n\n被害に遭っても一人で処理する必要はない。韓国インターネット振興院の個人情報侵害申告センター（局番なし118、privacy.kisa.or.kr）が相談と申告を受け付け、個人情報紛争調停委員会（1833-6972、privacy.go.kr）に調停を申し立てれば費用なしで手続きが進む。調停が成立すれば裁判上の和解と同じ効力が生じる。被害者が50人以上で争点が共通なら集団調停も可能だ。プルムウォンは案内文で、個人情報保護法に基づく損害賠償・法定損害賠償の請求と紛争調停の申し立てを案内した。\n\n## 確認されていないこと\n\n- **重複を除いた実際の被害者数。** 787万は単純合計で、同じ人が複数の場所に重なっていることがある。\n- **4件の関連性。** 同じ攻撃者が複数を狙ったかは、ロッテオンが警察に捜査を依頼した段階で、確定していない。\n- **項目ごとの実際の流出範囲。** ロッテオンもプルムウォンも「顧客ごとに異なる場合がある」としか述べていない。\n- **ロッテオンの共用玄関暗証番号の流出件数。** プルムウォンは約5,800件を公表したが、ロッテオンは件数を出していない。\n- **個人情報保護委員会の調査と制裁の結果。** 申告は受理され、調査結果はまだない。\n\n合計は企業が数えたもので、変えるべきパスワードは自分のものだ。787万という合計より先に、いま自分のアカウントに残っている配送先と玄関の番号を見るべきだ。",
+  "sources": [
+   {
+    "name": "連合ニュース——ロッテオン、会員714万人の個人情報流出…ホームページと短信で通知（2026-12-10）",
+    "url": "https://www.yna.co.kr/view/AKR20261210140051030",
+    "note": "12月5日午前10時の異常なシステム呼び出しによる不正ログイン、7日に把握し遮断・申告、CIのみ336万人・会員情報も378万人、流出項目一覧、顧客別の特定不可、警察に捜査依頼"
+   },
+   {
+    "name": "連合ニュース——プルムウォン57万人の個人情報流出、共用玄関の暗証番号まで（2026-12-12）",
+    "url": "https://www.yna.co.kr/view/AKR20261212033451030",
+    "note": "12月9日午後8時32分の無断照会、57万人（一般16万2千・ギフト1万4千・休眠39万3千）、9項目、パスワードと玄関暗証番号の変更依頼、損害賠償・紛争調停の案内"
+   },
+   {
+    "name": "連合ニュース——CU顧客センターへのハッキングで497件流出（2026-12-11）",
+    "url": "https://www.yna.co.kr/view/AKR20261211127100030",
+    "note": "4日に外部IPを把握しKISAに申告、10日午後6時に流出の痕跡を確認、推定2日、氏名330・携帯44・メール156件、氏名のみ316件"
+   },
+   {
+    "name": "アジュ経済——[流通業のセキュリティ非常] 口座番号・共用玄関の暗証番号まで、12月だけで787万人（2026-12-13）",
+    "url": "https://www.ajunews.com/view/20261213144354253",
+    "note": "4社の単純合計787万人、事案別の規模と項目、下期のKurly 1万902人・オリーブヤング790人・SSG.com・Gmarket 90万人・Hollys 276万件・Giftiel 1万8,359人、GSリテール92億ウォン・22人対新世界33億・10人"
+   },
+   {
+    "name": "韓国経済——11番街7,485人分の情報流出、被害者の大半は出品者（2026-12-05）",
+    "url": "https://www.hankyung.com/article/2026120513947",
+    "note": "3日に異常アクセスを確認・遮断、4日に個人情報保護委員会とKISAへ申告、5日に通知、出品者の氏名・携帯・メール、氏名と携帯の同時流出61件、決済情報はなし"
+   },
+   {
+    "name": "New Daily——Kurly、オリーブヤング、11番街に続きLFモールまで、流通業が相次いで破られる（2026-12-07）",
+    "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/07/2026120750253.html",
+    "note": "LFモール4日に無断アクセス、15万3,376人、7項目、個人情報保護委員会・KISA・捜査機関へ申告、11番街7,485人を再確認"
+   },
+   {
+    "name": "電子新聞——プルムウォン57万人の情報流出、共用玄関の暗証番号約5,800件を含む（2026-12-12）",
+    "url": "https://www.etnews.com/20261212000039",
+    "note": "共用玄関の暗証番号約5,800件、休眠39万3千・一般16万2千・ギフト1万4千"
+   },
+   {
+    "name": "毎日経済——宅配のために書いた玄関の暗証番号まで流出（2026-12-12）",
+    "url": "https://www.mk.co.kr/news/it/12232679",
+    "note": "流出対象の約70%が休眠会員、共用玄関は他の入居者も使うため被害が広がり得る、ロッテオンの流出可能項目"
+   },
+   {
+    "name": "個人情報保護委員会——流出への緊急対応・点検支援体制を稼働（2026-11-26配布・27日説明）",
+    "url": "https://pipc.go.kr/np/cmm/fms/FileDown.do?atchFileId=FILE_000000000561776&fileExtsn=pdf&fileSn=1",
+    "note": "1〜10月の申告1,019件、2025年の447件の2倍超、公共271・民間748件、民間の原因はアクセス統制・公開設定の不備、API・パラメータ改ざん、認証回避、アカウント・アクセスキー窃取、12月から3か月の集中点検"
+   },
+   {
+    "name": "ハンギョレ——今年の流出申告は前年の2.3倍、個人情報保護委員会が緊急対応体制（2026-11-27）",
+    "url": "https://www.hani.co.kr/arti/economy/it/1289393.html",
+    "note": "2024年307件、月別8月112・9月175・10月233件、民間の中堅・中小企業391件など内訳"
+   },
+   {
+    "name": "KISA——個人情報侵害事故の申告・相談（72時間の期限と基準）",
+    "url": "https://www.kisa.or.kr/1030402",
+    "note": "1,000人以上・機微情報・固有識別情報の流出、外部からの不法アクセスがあった場合、把握から72時間以内に個人情報保護委員会とKISAへ申告、利用者は118センターへ"
+   },
+   {
+    "name": "新亜日報——流通業のセキュリティ投資拡大の中でロッテショッピングは逆行（2026-11-09）",
+    "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5081185",
+    "note": "KISA情報保護公示2023〜2025年：ロッテショッピング105億5,677万→72億2,041万→69億3,139万ウォン・専任30.9人、GSリテール92億・22人・5.2%、新世界33億9千万・10.8人、現代百貨店30億3千万・13.9人、BGFリテール28億4千万・5.6人"
+   },
+   {
+    "name": "TheBell——GSリテール、情報保護投資が90億ウォン超、CISOを役員級に（2026-06-30）",
+    "url": "https://www.thebell.co.kr/front/newsview.asp?key=202606300959577960102714",
+    "note": "2025年の情報保護投資92億ウォン、専任22人（内部14.8・外部7.2）、IT投資比5.2%"
+   },
+   {
+    "name": "個人情報保護委員会——全面改正された個人情報保護法が9月15日施行（2023）",
+    "url": "https://m.blog.naver.com/pipcpr/223204172313",
+    "note": "1年間未利用なら破棄・分離保管を義務づけた有効期間制（破棄特例）の条項を削除、2023年9月15日施行"
+   },
+   {
+    "name": "個人情報保護委員会——長く使っていないインターネットサービス、続けるか退会するか（2023-12-01）",
+    "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=9573",
+    "note": "有効期間制の廃止後は企業が自ら休眠方針を定め事前に案内、利用者は継続か退会かを選択、個人情報ポータルが会員退会を支援"
+   },
+   {
+    "name": "個人情報紛争調停委員会——申し立て方法と制度の案内",
+    "url": "https://kopico.go.kr/reqDis/reqDisIntro.do",
+    "note": "privacy.go.krでオンライン申請、電話1833-6972、調停成立は裁判上の和解と同じ効力、集団調停は50人以上・争点が共通の場合"
+   },
+   {
+    "name": "KISA個人情報侵害申告センター",
+    "url": "https://privacy.kisa.or.kr/main.do",
+    "note": "局番なし118、privacy.kisa.or.krで受付・相談"
+   },
+   {
+    "name": "関税庁電子商取引通関ポータル（UNI-PASS）——個人通関固有番号の照会・盗用申告",
+    "url": "https://unipass.customs.go.kr/csp/openIssQryRect.do",
+    "note": "輸入通関履歴の照会、盗用申告と再発行（旧番号は使用停止、年5回）"
+   },
+   {
+    "name": "消費者24——個人通関固有番号が盗用された場合の対応",
+    "url": "https://www.consumer.go.kr/user/bbs/consumer/521/1280/bbsDataView/4998.do?bbsDataCategory=&column=&page=4&search=&searchEDate=&searchSDate=",
+    "note": "UNI-PASSでの盗用申告、関税庁での再発行、年5回の制限、技術支援1544-1285"
+   }
+  ]
+ }
+}
