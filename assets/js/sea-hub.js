@@ -51,6 +51,7 @@
      from the discography · mv: YouTube id · sh: Shorts id (if published)
      m: BGM moods · qm/qs/h: quiz tags and hook lyric (quiz songs only)  */
   var SONGS = [
+    { n: 49, ti: ['이틀', 'Two Days', '二日', '两天'], g: 'ballad', gk: '피아노 발라드', mv: '-b3C3Vb4klM', sh: 'wNtQMOEJFQo', m: ['night', 'family', 'calm'], qm: ['night', 'calm'], qs: ['night'], h: ['수술은 스물여덟, 철거는 서른 — 그 사이가 이틀이었어', 'Surgery on the twenty-eighth, demolition on the thirtieth — the gap was two days', '手術は二十八日、取り壊しは三十日 — その間は二日だった', '手术是二十八日，拆除是三十日 —— 中间只有两天'] },
     { n: 48, ti: ['친구라고 저장해 놨어?', 'Saved As a Friend?', '友達って保存してある？', '存成朋友了？'], g: 'krnb', gk: 'K-R&B 팝', mv: 'Zgvll9oXIS0', sh: 'f7Tm_Z5MR2Y', m: ['night', 'love', 'city'], qm: ['night', 'love'], qs: ['night'], h: ['친구라고 저장해 놨으면서 알람은 내 생일로 맞춰 놨어', 'Saved me as a friend, yet the alarm was set to my birthday', '友達って保存してあるのに 目覚ましは私の誕生日だった', '把我存成朋友，闹钟却是我的生日'] },
     { n: 47, ti: ['종이 한 장', 'One Sheet of Paper', '紙一枚', '一张纸'], g: 'ballad', gk: '첼로 발라드', mv: 'qJVfIr7TeP0', sh: 'uJKEsrqDf1k', m: ['rain', 'sad', 'night'], qm: ['rain', 'sad'], qs: ['rain', 'night'], h: ['종이 한 장, 도장 하나 찍힌 자리에서 우리 집이 끝났어', 'One sheet of paper — on the spot where the seal was stamped, our home ended', '紙一枚、印が押されたその場所で私たちの家が終わった', '一张纸，在盖章的那处，我们的家结束了'] },
     { n: 46, ti: ['한 잔도 안 마셨는데', 'I Didn't Even Have a Drink', '一杯も飲んでいないのに', '一口也没喝'], g: 'krnb', gk: 'K-R&B 팝', mv: 'QQWgfAj-66U', sh: 'OABC0qOm_gQ', m: ['night', 'love', 'drive'], qm: ['night', 'love'], qs: ['night', 'love'], h: ['한 잔도 안 마셨는데, 왜 자꾸 목이 마르지', 'I haven't had a single drink — so why does my throat keep drying', '一杯も飲んでいないのに、なぜ喉が渇いてくるの', '一口也没喝，为什么嗓子一直发干'] },
@@ -130,7 +131,7 @@
       bgmMv: 'MV', bgmShorts: '쇼츠', bgmCopy: '출처 복사', bgmCopied: '복사됨',
       bgmEmpty: '이 분위기의 곡을 준비 중입니다.',
       bgmNoteTitle: '쇼츠·릴스 배경음악으로 쓰기',
-      bgmNoteBody: '세아의 48곡은 유튜브에 공개된 그대로 쇼츠·릴스 배경음악으로 쓸 수 있습니다. 아래 조건만 지켜 주세요.',
+      bgmNoteBody: '세아의 49곡은 유튜브에 공개된 그대로 쇼츠·릴스 배경음악으로 쓸 수 있습니다. 아래 조건만 지켜 주세요.',
       bgmRules: [
         '<b>유튜브 쇼츠</b> — 각 곡의 쇼츠에서 ‘리믹스(동영상·오디오)’로 바로 붙여 쓸 수 있습니다. 리믹스 버튼이 보이지 않으면 사연함으로 알려 주세요. 열어 드립니다.',
         '<b>수익화 채널</b> — 광고가 붙는 채널에서도 사용할 수 있습니다.',
