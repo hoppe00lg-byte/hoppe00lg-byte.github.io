@@ -1443,8 +1443,9 @@
 
   /* ---------------- 실시간 시세 연동 (공개 CORS API를 브라우저가 직접 조회) -------------
      · 응답으로 온 실제 값만 화면에 씁니다. 실패한 품목은 data/market.json 스냅샷 값을 그대로 둡니다.
-     · 환율 3종(원·달러·100엔·위안)은 동방재부(eastmoney) 외환 실시간 호가를 받아 크로스로 환산하고,
-       그 호가가 막히면 manana(야후 기반) 분 단위 시세로 대체합니다(둘 다 무료·CORS 허용).
+     · 환율 3종(원·달러·100엔·위안)은 하나은행 고시(data/fx-live.json, 평일 15분 간격 자동 갱신)를
+       그대로 읽고, 그 파일을 받지 못할 때만 동방재부(eastmoney) 외환 호가로 크로스 환산해 대체합니다.
+       하나은행 고시가 이 사이트의 기준 환율이고, 지난 값에 멈춘 경우에만 fallback이 쓰입니다.
      · 60초마다 자동 갱신하고, '새로고침' 버튼으로 즉시 다시 조회합니다. */
   var LIVE_MS = 60000;
   var LIVE_EM = [
@@ -1534,12 +1535,61 @@
     });
   }
 
-  /* 환율 3종 — 동방재부(eastmoney) 외환 실시간 호가(틱 단위, 60초 재조회)
-     USDKRW·USDJPY·USDCNH를 받아 100엔·위안 크로스로 환산합니다.
-     동방재부가 502로 막히면 manana(야후 기반) 분 단위 시세로 대체합니다(둘 다 무료·CORS 허용). */
+  /* 환율 3종 — 하나은행 고시(data/fx-live.json)가 기준입니다.
+     GitHub Actions가 평일 15분 간격으로 하나은행 고시(매매기준율)를 받아 이 파일에 쌓고,
+     화면은 파일을 그대로 읽어 고시회차·고시시각과 함께 표시합니다.
+     파일을 받지 못할 때만 동방재부(eastmoney) 외환 실시간 호가로 크로스 환산해 대체합니다. */
   var LIVE_FX_EM = '119.USDKRW,119.USDJPY,133.USDCNH';
-  var LIVE_FX_MN = 'https://api.manana.kr/exchange/rate/KRW/USD,JPY,CNY.json';
   var LIVE_FX_EM_URL = 'https://quote.eastmoney.com/forex/USDKRW.html';
+  var LIVE_FX_OFFICIAL = 'data/fx-live.json';
+  /* 출처 표기 — 고시회차와 고시시각을 언어별로 씁니다(외국어판에 한글이 남지 않게). */
+  var FX_SRC = ({
+    ko: { bank: '하나은행', quote: function (n, w) { return '하나은행 ' + n + '회차 (' + w + ')'; }, stamp: function (w) { return w + ' 고시'; } },
+    en: { bank: 'Hana Bank', quote: function (n, w) { return 'Hana Bank quote #' + n + ' (' + w + ')'; }, stamp: function (w) { return 'quoted ' + w; } },
+    ja: { bank: 'ハナ銀行', quote: function (n, w) { return 'ハナ銀行 ' + n + '回次 (' + w + ')'; }, stamp: function (w) { return w + ' 現在'; } },
+    zh: { bank: '韩亚银行', quote: function (n, w) { return '韩亚银行第' + n + '次 (' + w + ')'; }, stamp: function (w) { return w + ' 报价'; } }
+  })[IBLANG || 'ko'];
+  /* "2026-12-11 21:10:00" → "12/11 21:10" */
+  function liveFxWhen(s) {
+    var m = /^(\d{4})-(\d{2})-(\d{2})[T ](\d{2}):(\d{2})/.exec(String(s || ''));
+    return m ? (m[2] + '/' + m[3] + ' ' + m[4] + ':' + m[5]) : '';
+  }
+  /* 시황판 하단 설명 — 외국어판에 한글이 남지 않게 언어별로 두었습니다. */
+  var FX_LIVE_NOTE = ({
+    ko: '비트코인·이더리움은 업비트 KRW 실시간, 금·은은 국제 현물, WTI와 중국 3대 선물거래소 9종은 동방재부(eastmoney) 공개 호가로 60초마다 다시 조회합니다. 환율 3종은 하나은행이 고시한 매매기준율을 평일 15분 간격으로 받아 표시하고(고시회차·고시시각 병기), 그 고시를 받지 못할 때만 동방재부 외환 호가로 대체합니다. 나머지 품목은 일간 고시값이며, 조회에 실패한 품목은 기준일 스냅샷 값을 그대로 둡니다.',
+    en: 'Bitcoin and Ethereum refresh every 60 seconds from Upbit KRW, gold and silver from international spot, and WTI plus the nine major Chinese futures from Eastmoney open quotes. The three exchange rates show the Hana Bank quoted base rate, collected every 15 minutes on weekdays with the quote number and time; Eastmoney FX quotes are used only when that file cannot be read. Other items keep their daily values, and any item that fails to load keeps the snapshot value for its reference date.',
+    ja: 'ビットコイン・イーサリアムはUpbit KRW、金・銀は国際現物、WTIと中国3大先物取引所の9銘柄は東方財富(eastmoney)の公開気配を60秒ごとに再取得します。為替3種はハナ銀行が公示した売買基準率を平日15分間隔で取得し(公示回次・公示時刻を併記)、その公示を取得できないときだけ東方財富の為替気配で代替します。その他の品目は日次公示値で、取得に失敗した品目は基準日のスナップショット値をそのまま残します。',
+    zh: '比特币、以太坊每60秒从Upbit KRW刷新，金银取国际现货，WTI与中国三大期货交易所9个品种取东方财富公开报价。三种汇率显示韩亚银行公布的买卖基准率，工作日每15分钟刷新一次并标注公布次数与时间；只有在读取不到该文件时才改用东方财富外汇报价。其余品种为每日公布值，查询失败的品种保留基准日快照值。'
+  })[IBLANG || 'ko'];
+  /* 하나은행 고시(data/fx-live.json) — 이 사이트 환율의 기준값 */
+  function liveFxFromHana() {
+    return liveJSONTry(U(LIVE_FX_OFFICIAL), 9000, 2).then(function (d) {
+      var items = (d && d.items) || {};
+      var out = {};
+      Object.keys(items).forEach(function (k) {
+        var it = items[k] || {};
+        var price = Number(it.price);
+        if (!it.code || !isFinite(price) || price <= 0) return;
+        var snap = liveSnap(it.code);
+        var when = liveFxWhen(it.quotedAt || d.asOf);
+        var n = it.recurrenceCount || d.recurrenceCount;
+        var label = n ? FX_SRC.quote(n, when) : (FX_SRC.bank + (when ? ' (' + when + ')' : ''));
+        out[it.code] = {
+          code: it.code, price: price,
+          unit: it.unit || (snap ? snap.unit : '원'),
+          decimals: (it.decimals == null ? 2 : Number(it.decimals)),
+          change: (it.change == null || it.change === '' ? null : Number(it.change)),
+          changePct: (it.changePct == null || it.changePct === '' ? null : Number(it.changePct)),
+          kind: 'live', basis: '하나은행 최종 고시 대비',
+          sourceName: label,
+          sourceUrl: it.sourceUrl || 'https://finance.daum.net/exchanges/FRX.KRWUSD',
+          stamp: FX_SRC.stamp(when)
+        };
+      });
+      if (!Object.keys(out).length) throw new Error('fx-live: empty');
+      return out;
+    });
+  }
 
   function liveFxRec(code, price, unit, dec, change, changePct, basis, srcName, srcUrl) {
     return {
@@ -1605,42 +1655,9 @@
     });
   }
 
-  function liveFxFromManana() {
-    return liveJSONTry(LIVE_FX_MN, 11000, 2).then(function (arr) {
-      var r = {};
-      (arr || []).forEach(function (it) {
-        if (!it || !it.name) return;
-        var v = Number(it.rate);
-        if (isFinite(v) && v > 0) r[it.name] = v;
-      });
-      var src = 'manana 환율(야후 기반) 분 단위 시세', url = 'https://api.manana.kr/', out = {};
-      /* manana는 호가 등락을 주지 않아 스냅샷 전일 고시값을 기준으로 계산합니다. */
-      function put(code, price, unit, dec) {
-        if (price == null || !isFinite(price) || price <= 0) return;
-        var prev = livePrev(liveSnap(code));
-        out[code] = liveFxRec(code, price, unit, dec,
-          prev ? price - prev : null, liveFxPct(price, prev), '전일 고시 대비', src, url);
-      }
-      put('USD/KRW', r['USDKRW=X'], '원', 2);
-      put('JPY/KRW', r['JPYKRW=X'] ? r['JPYKRW=X'] * 100 : null, '원/100엔', 2);
-      put('CNY/KRW', r['CNYKRW=X'], '원/위안', 2);
-      if (!Object.keys(out).length) throw new Error('manana fx: none');
-      return out;
-    });
-  }
-
   function liveLoadFx() {
-    /* 두 소스를 함께 조회하고 품목별로 동방재부 실시간 호가를 우선 씁니다. */
-    return Promise.all([
-      liveFxFromEastmoney().catch(function () { return null; }),
-      liveFxFromManana().catch(function () { return null; })
-    ]).then(function (r) {
-      var out = {};
-      if (r[1]) Object.keys(r[1]).forEach(function (k) { out[k] = r[1][k]; });
-      if (r[0]) Object.keys(r[0]).forEach(function (k) { out[k] = r[0][k]; });
-      if (!Object.keys(out).length) throw new Error('fx: none');
-      return out;
-    });
+    /* 하나은행 고시가 기준값입니다. 그 파일을 받지 못했을 때만 동방재부 호가로 대체합니다. */
+    return liveFxFromHana().catch(function () { return liveFxFromEastmoney(); });
   }
 
   /* 국제 금·은 현물 (gold-api) */
@@ -1707,6 +1724,7 @@
     return '<span class="mk-live-badge" title="브라우저가 60초마다 다시 조회한 값입니다.">LIVE</span>';
   }
   function liveStampText(rec) {
+    if (rec.stamp) return rec.stamp;
     return rec.kind === 'ref' ? '일 1회 갱신' : liveHM() + ' 갱신';
   }
   function livePriceHTML(rec, emHTML) {
@@ -1760,7 +1778,7 @@
     var d = a.querySelector('.mk-delta');
     if (d) d.outerHTML = liveDeltaHTML(rec);
     var meta = a.querySelector('.mk-scard-meta');
-    if (meta) meta.textContent = (rec.kind === 'ref' ? '참고 환율' : '실시간') + ' · ' + liveHM();
+    if (meta) meta.textContent = (rec.kind === 'ref' ? '참고 환율' : '실시간') + ' · ' + (rec.stamp || liveHM());
   }
 
   function liveApply(recs, fails) {
@@ -1854,7 +1872,7 @@
         '<button type="button" class="mk-live-btn" id="mk-live-refresh">새로고침</button>' +
       '</div>' +
     '</div>' +
-    '<p class="mk-live-note">비트코인·이더리움은 업비트 KRW 실시간, 금·은은 국제 현물, WTI와 중국 3대 선물거래소 9종은 동방재부(eastmoney) 공개 호가로 60초마다 다시 조회합니다. 환율 3종도 동방재부(eastmoney) 외환 실시간 호가를 받아 100엔·위안 크로스로 환산하고(막히면 manana 분 단위 시세로 대체), 은행 고시 매매기준율과는 차이가 있을 수 있습니다. 나머지 품목은 일간 고시값이며, 조회에 실패한 품목은 기준일 스냅샷 값을 그대로 둡니다.</p>';
+    '<p class="mk-live-note">' + esc(FX_LIVE_NOTE) + '</p>';
   }
 
   /* ---------------- 용어·제품 상식 (data/market-glossary.json) ---------------- */
