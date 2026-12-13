@@ -11,7 +11,7 @@ There are 12 questions. They cover US demand and domestic capacity, the role of 
 
 ## It began on Nov 3 and surfaces on Dec 16 — the clock is already running
 
-Commerce started the investigation on Nov 3 and released its scope and comment procedure only 38 days later, on Dec 11. The polysilicon Section 232 case the same agency opened on July 1, 2025 had its comment notice in the Federal Register within 16 days and ended in minimum import prices and duties on Dec 4, 2026. The battery notice started slower.
+Commerce started the investigation on Nov 3 and released its scope and comment procedure only 38 days later, on Dec 11. The polysilicon Section 232 case the same agency opened on July 1, 2025 had its comment notice in the Federal Register within 15 days and ended in minimum import prices and duties on Dec 4, 2026. The battery notice started slower.
 
 The deadlines are set in law. Under 19 U.S.C. 1862 the Commerce Secretary must report to the President within 270 days of initiation, which for this case is July 31, 2027. The President then has 90 days to decide and 15 days to implement. Polysilicon took about 13 months from initiation to proclamation, so a battery decision could slip to late 2027. Before that, comments on the US Trade Representative's Section 301 overcapacity proposal close on Jan 5, 2027.
 
