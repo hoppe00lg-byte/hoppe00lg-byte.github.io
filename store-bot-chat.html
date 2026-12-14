@@ -160,13 +160,14 @@
           var ev;
           try { ev = JSON.parse(line); } catch (e) { return; }
           if (ev.time && ev.time > last) last = ev.time;
-          if (ev.event !== "message" || !ev.id || seen[ev.id]) return;
+          if (ev.event !== "message" || !ev.id) return;
+          if (seen[ev.id]) return;
           seen[ev.id] = 1;
           var m;
           try { m = JSON.parse(ev.message); } catch (e) { return; }
           handle(m);
         });
-        if (last) since = last;
+        if (last) since = last;  // 같은 초 메시지도 포함되도록 시간 기준
       })
       .catch(function () { setState(false, "연결 안 됨"); });
   }
