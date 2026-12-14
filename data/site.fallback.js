@@ -91,6 +91,10 @@ window.__SITE__ = {
  ],
  "ticker": [
   {
+   "text": "산업 데일리 12선 — 8,000억 자사주가 멈춘 날, 밤엔 미 PPI와 미중 만찬",
+   "articleId": "industry-daily-12-20261215"
+  },
+  {
    "text": "주간 원자재 — 브렌트 −7.5%인데 나프타 +1.0%, 중국 알루미늄은 18개월 최저",
    "articleId": "weekly-commodities-2026-12-14"
   },
@@ -101,10 +105,6 @@ window.__SITE__ = {
   {
    "text": "산업 데일리 12선 — 5,064 코스피와 17% 코어위브 채권, 15일 G20",
    "articleId": "industry-daily-12-20261213"
-  },
-  {
-   "text": "산업 데일리 12선 — 5,064 코스피와 6% 빠진 유가, 40조 원 펀드",
-   "articleId": "industry-daily-12-20261212"
   }
  ],
  "editorNote": {
