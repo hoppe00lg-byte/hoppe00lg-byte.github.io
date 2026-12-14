@@ -1,5 +1,5 @@
 /* =========================================================
-   JNK PARTNERS — db-partners.html
+   INSIGHT BRIEF PARTNERS — db-partners.html
    1) 예상 비용 계산   2) 문의·지원 폼 전송   3) 등장 애니메이션
    폼은 Supabase inquiries 테이블로 직접 POST 합니다(서버 없음).
    ========================================================= */
@@ -129,7 +129,7 @@
       if (limited('jnkdb_adv')) { return say(msg, '방금 접수하셨습니다. 1분 뒤 다시 시도해 주세요.', false); }
 
       var lines = [
-        '[JNK 파트너스 · 원청 DB 공급 문의]',
+        '[인사이트 브리프 파트너스 · 원청 DB 공급 문의]',
         '업종: ' + industry,
         '희망 지역: ' + region,
         '희망 일 물량: ' + daily + '건',
@@ -193,7 +193,7 @@
       if (limited('jnkdb_mk')) { return say(msg, '방금 접수하셨습니다. 1분 뒤 다시 시도해 주세요.', false); }
 
       var lines = [
-        '[JNK 파트너스 · 마케터 파트너 지원]',
+        '[인사이트 브리프 파트너스 · 마케터 파트너 지원]',
         '활동명/상호: ' + company,
         '담당자: ' + name,
         '연락처: ' + phone,
