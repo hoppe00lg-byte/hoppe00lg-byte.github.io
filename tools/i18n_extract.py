@@ -41,6 +41,7 @@ PAGES = [
     ("travel-duty.html", "#dt-pay", 1.2),
     ("cbam-calculator.html", "#cb-k-total", 1.2),
     ("car-tax.html", "#ct-k-dec", 1.2),
+    ("health-dependent.html", "#hd-req-total", 1.4),
     ("visa-work.html", "#sc-total", 1.2),
     ("music.html", ".mu-head", 0.8),
     ("sea.html", "main", 0.8),
