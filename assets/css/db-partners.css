@@ -146,6 +146,7 @@ body.dbp button{font:inherit;color:inherit}
   border:1px solid rgba(13,47,38,.16);border-radius:100px;padding:6px 13px;
 }
 .dbp .kick b{font-weight:700;color:var(--brass)}
+.dbp .kick__sub{white-space:nowrap}
 .dbp .hero h1{
   margin:20px 0 0;
   font-size:clamp(30px,4.6vw,54px);
@@ -556,7 +557,8 @@ body.dbp button{font:inherit;color:inherit}
 @media (max-width:640px){
   body.dbp{font-size:16px}
   /* 브랜드명이 길어 좁은 화면에서 두 줄로 접히도록 합니다. */
-  .dbp .kick{flex-wrap:wrap;row-gap:2px;max-width:100%;font-size:10px;letter-spacing:.1em}
+  .dbp .kick{flex-wrap:wrap;row-gap:3px;max-width:100%;font-size:10px;letter-spacing:.1em;line-height:1.5}
+  .dbp .kick b{white-space:nowrap}
   .dbp .hero h1{letter-spacing:-.04em}
   .dbp .hero__meta div{flex:1 1 50%;padding-right:10px}
   .dbp .hero__cta .btn{width:100%}
