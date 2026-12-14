@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#175638">
+<meta name="robots" content="noindex, nofollow">
+<title>우리매장 AI 비서 — 폰 채팅방</title>
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+  :root{
+    --ink:#221F1B; --sub:#6E675D; --line:#E7DFD2; --bg:#FBF8F2; --card:#fff;
+    --accent:#1F6F4A; --accent-dark:#175638; --soft:#E8F2EC; --orange:#E4603C;
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;height:100%}
+  body{
+    background:var(--bg);color:var(--ink);
+    font-family:'Pretendard Variable',Pretendard,'Apple SD Gothic Neo','Malgun Gothic',system-ui,sans-serif;
+    display:flex;flex-direction:column;height:100dvh;font-size:16px;line-height:1.6;letter-spacing:-.2px;
+  }
+  header{
+    background:linear-gradient(150deg,#1E6B49,#123A29);color:#fff;padding:13px 16px;
+    padding-top:calc(13px + env(safe-area-inset-top));
+    display:flex;align-items:center;justify-content:space-between;gap:10px;flex:0 0 auto;
+  }
+  header .t{font-size:15.5px;font-weight:800;letter-spacing:-.3px}
+  header .s{font-size:11.5px;color:#BFE3CF;margin-top:1px}
+  .state{font-size:11px;font-weight:800;padding:5px 9px;border-radius:999px;background:rgba(255,255,255,.16);white-space:nowrap}
+  .state.on{background:#9BE0B9;color:#0F3D28}
+  .state.off{background:#F3C9B8;color:#7A2C13}
+  main{flex:1;overflow-y:auto;padding:14px 14px 8px;display:flex;flex-direction:column;gap:10px;-webkit-overflow-scrolling:touch}
+  .msg{display:flex}
+  .msg.me{justify-content:flex-end}
+  .bubble{
+    max-width:86%;padding:11px 14px;border-radius:15px;font-size:15px;line-height:1.62;
+    white-space:pre-wrap;word-break:keep-all;background:#fff;border:1px solid var(--line);border-bottom-left-radius:5px;
+  }
+  .msg.me .bubble{background:var(--accent);color:#fff;border:0;border-bottom-right-radius:5px}
+  .msg.sys .bubble{background:#F4EFE6;border:0;color:#7A7266;font-size:13px}
+  .job{background:#fff;border:1px solid var(--line);border-radius:16px;padding:13px 14px}
+  .job h3{margin:0 0 3px;font-size:15.5px}
+  .job .plat{font-size:11px;font-weight:800;color:#fff;background:var(--ink);padding:3px 9px;border-radius:999px;margin-right:6px}
+  .job .src{font-size:12px;color:#8A8175;margin:0 0 10px;word-break:keep-all}
+  .draft{border:1.5px solid var(--line);border-radius:11px;padding:9px 11px;margin-bottom:7px;font-size:14px;line-height:1.55;background:#FFFDFA}
+  .draft.on{border-color:#9FCAB2;background:#F3FAF6}
+  .draft b{display:inline-block;font-size:10.5px;color:var(--accent-dark);background:var(--soft);padding:2px 7px;border-radius:6px;margin-right:6px}
+  .job textarea{
+    width:100%;min-height:96px;margin-top:6px;font-family:inherit;font-size:15px;line-height:1.6;
+    border:1.5px solid var(--line);border-radius:11px;padding:10px 11px;background:#FCFAF6;color:var(--ink);resize:vertical;
+  }
+  .row{display:flex;gap:7px;margin-top:9px;flex-wrap:wrap}
+  button{font-family:inherit;cursor:pointer}
+  .b-main{flex:1 1 100%;border:0;border-radius:12px;background:linear-gradient(140deg,#267D55,#1B5F40);color:#fff;font-size:15.5px;font-weight:800;padding:14px}
+  .b-orange{flex:1 1 100%;border:0;border-radius:12px;background:linear-gradient(140deg,#F0713F,#D9542B);color:#fff;font-size:15px;font-weight:800;padding:13px}
+  .b-ghost{border:1px solid var(--line);background:#fff;color:#5E574D;border-radius:11px;font-size:13.5px;font-weight:700;padding:10px 13px}
+  .steps{margin:9px 0 0;padding-left:17px;font-size:12.5px;color:#6C6459;line-height:1.7}
+  .steps span{color:#A79C8C;margin-right:4px}
+  .hint{font-size:12px;color:#9A9184;margin:2px 2px 0}
+  footer{
+    flex:0 0 auto;background:var(--card);border-top:1px solid var(--line);
+    padding:9px 12px calc(9px + env(safe-area-inset-bottom));
+  }
+  .chips{display:flex;gap:6px;overflow-x:auto;padding-bottom:8px;scrollbar-width:none}
+  .chips::-webkit-scrollbar{display:none}
+  .chips button{border:1.5px solid var(--line);background:#FCFAF6;color:#5E574D;font-size:12.5px;font-weight:700;padding:7px 11px;border-radius:999px;white-space:nowrap}
+  .in{display:flex;gap:7px;align-items:flex-end}
+  .in textarea{
+    flex:1;min-height:46px;max-height:120px;resize:none;border:1.5px solid var(--line);border-radius:13px;
+    padding:12px 13px;font-family:inherit;font-size:16px;line-height:1.4;background:#FCFAF6;color:var(--ink);
+  }
+  .in button{border:0;border-radius:13px;background:var(--accent);color:#fff;font-size:15px;font-weight:800;padding:13px 17px}
+  .empty{background:#fff;border:1px dashed var(--line);border-radius:16px;padding:18px;font-size:14px;color:#6C6459;line-height:1.7}
+  .empty b{color:var(--ink)}
+  code{background:#F4EFE6;padding:1px 5px;border-radius:5px;font-size:12.5px}
+  .toast{position:fixed;left:50%;bottom:86px;transform:translateX(-50%);background:#221F1B;color:#fff;font-size:13px;font-weight:700;padding:10px 16px;border-radius:11px;opacity:0;transition:.2s;pointer-events:none;z-index:9}
+  .toast.on{opacity:1}
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <div class="t">🏪 우리매장 AI 비서</div>
+    <div class="s">사장님 PC에 말로 시키는 채팅방</div>
+  </div>
+  <span class="state" id="state">연결 확인 중</span>
+</header>
+
+<main id="log"></main>
+
+<footer>
+  <div class="chips" id="chips">
+    <button type="button" data-chip="네이버 리뷰 답글 달아줘 — ">네이버 리뷰 답글</button>
+    <button type="button" data-chip="당근에 단골 소식 올려줘 — ">당근 소식</button>
+    <button type="button" data-chip="인스타에 신메뉴 올려줘 — ">인스타 게시물</button>
+    <button type="button" data-chip="카톡으로 임시휴무 문자 만들어줘">카톡·문자</button>
+  </div>
+  <div class="in">
+    <textarea id="text" rows="1" placeholder="예) 네이버 리뷰 답글 달아줘 — 국물이 진하고 반찬도 정갈했어요"></textarea>
+    <button id="send" type="button">보내기</button>
+  </div>
+</footer>
+
+<div class="toast" id="toast"></div>
+
+<script>
+(function () {
+  "use strict";
+  var HOST = "https://ntfy.sh";
+  var params = new URLSearchParams(location.search);
+  var ROOM = (params.get("room") || "").toLowerCase().replace(/[^a-z0-9]/g, "");
+  var logEl = document.getElementById("log");
+  var stateEl = document.getElementById("state");
+  var seen = {};
+  var since = "10m";
+  var lastTouch = 0;
+  var job = null;
+  var pick = 0;
+
+  function toast(m) {
+    var t = document.getElementById("toast");
+    t.textContent = m; t.classList.add("on");
+    clearTimeout(t._h); t._h = setTimeout(function () { t.classList.remove("on"); }, 2000);
+  }
+  function esc(s) {
+    return String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  }
+  function add(cls, text) {
+    var d = document.createElement("div");
+    d.className = "msg " + cls;
+    d.innerHTML = '<div class="bubble">' + esc(text).replace(/\n/g, "<br>") + "</div>";
+    logEl.appendChild(d);
+    logEl.scrollTop = logEl.scrollHeight;
+    return d;
+  }
+  function setState(on, label) {
+    stateEl.className = "state " + (on ? "on" : "off");
+    stateEl.textContent = label || (on ? "PC 연결됨" : "PC 꺼짐");
+  }
+
+  function publish(obj) {
+    return fetch(HOST + "/" + ROOM + "-c", {
+      method: "POST",
+      headers: { "Content-Type": "text/plain; charset=utf-8" },
+      body: JSON.stringify(obj)
+    }).then(function () { return true; }).catch(function () { return false; });
+  }
+
+  function poll() {
+    fetch(HOST + "/" + ROOM + "-o/json?poll=1&since=" + encodeURIComponent(since))
+      .then(function (r) { return r.text(); })
+      .then(function (txt) {
+        var lines = txt ? txt.split("\n") : [];
+        var last = 0;
+        lines.forEach(function (line) {
+          line = line.trim();
+          if (!line) return;
+          var ev;
+          try { ev = JSON.parse(line); } catch (e) { return; }
+          if (ev.time && ev.time > last) last = ev.time;
+          if (ev.event !== "message" || !ev.id || seen[ev.id]) return;
+          seen[ev.id] = 1;
+          var m;
+          try { m = JSON.parse(ev.message); } catch (e) { return; }
+          handle(m);
+        });
+        if (last) since = last;
+      })
+      .catch(function () { setState(false, "연결 안 됨"); });
+  }
+
+  function handle(m) {
+    lastTouch = Date.now();
+    setState(true, "PC 연결됨");
+    if (m.t === "pong") return;
+    if (m.t === "reply") { add("bot", m.text || ""); return; }
+    if (m.t === "job") { renderJob(m.job); return; }
+    if (m.t === "status") { renderStatus(m); return; }
+  }
+
+  function renderJob(j) {
+    if (!j) return;
+    job = j; pick = 0;
+    var el = document.createElement("div");
+    el.className = "job";
+    el.id = "jobCard";
+    var html = '<h3><span class="plat">' + esc(j.platform_label || "") + "</span>" + esc(j.title || "작업") + "</h3>";
+    if (j.drafts && j.drafts.length) {
+      html += '<p class="src">문장 3개 중 하나를 고르세요. 고친 뒤 보내도 됩니다.</p>';
+      html += j.drafts.map(function (d, i) {
+        return '<div class="draft' + (i === 0 ? " on" : "") + '" data-i="' + i + '"><b>' +
+          esc(d.label || ("후보 " + (i + 1))) + "</b>" + esc(d.text) + "</div>";
+      }).join("");
+      html += '<textarea id="draftBox"></textarea>';
+      html += '<div class="row">';
+      html += '<button class="b-main" id="runCheck" type="button">PC 브라우저에서 열고 넣기</button>';
+      html += '<button class="b-orange" id="runSend" type="button">자동 전송까지 (설정 켠 경우)</button>';
+      html += '<button class="b-ghost" id="copyDraft" type="button">복사</button>';
+      html += "</div>";
+    } else {
+      html += '<p class="src">문장을 만들지 못했습니다. 다시 시켜 주세요.</p>';
+    }
+    html += '<ol class="steps" id="jobSteps"></ol>';
+    el.innerHTML = html;
+    logEl.appendChild(el);
+    logEl.scrollTop = logEl.scrollHeight;
+
+    var box = el.querySelector("#draftBox");
+    if (box) box.value = j.drafts[0].text;
+    Array.prototype.forEach.call(el.querySelectorAll(".draft"), function (d) {
+      d.addEventListener("click", function () {
+        pick = Number(d.dataset.i);
+        Array.prototype.forEach.call(el.querySelectorAll(".draft"), function (x) {
+          x.classList.toggle("on", x === d);
+        });
+        if (box) box.value = j.drafts[pick].text;
+      });
+    });
+    var rc = el.querySelector("#runCheck");
+    if (rc) rc.addEventListener("click", function () { runJob("check", box ? box.value : ""); });
+    var rs = el.querySelector("#runSend");
+    if (rs) rs.addEventListener("click", function () { runJob("send", box ? box.value : ""); });
+    var cp = el.querySelector("#copyDraft");
+    if (cp) cp.addEventListener("click", function () {
+      var v = box ? box.value : "";
+      if (navigator.clipboard) navigator.clipboard.writeText(v).then(function () { toast("복사됐습니다"); });
+      else toast("복사할 수 없습니다. 길게 눌러 선택하세요.");
+    });
+  }
+
+  function runJob(mode, text) {
+    if (!job) return;
+    add("sys", mode === "send" ? "PC에 ‘자동 전송’을 시켰습니다…" : "PC에 ‘브라우저에서 열고 넣기’를 시켰습니다…");
+    publish({ t: "run", job: job.id, mode: mode, text: text || "" });
+  }
+
+  function renderStatus(m) {
+    var ol = document.getElementById("jobSteps");
+    if (!ol) return;
+    ol.innerHTML = (m.steps || []).map(function (s) {
+      return "<li><span>" + esc(s.t) + "</span>" + esc(s.msg) + "</li>";
+    }).join("");
+    if (m.message) add("sys", m.message);
+    logEl.scrollTop = logEl.scrollHeight;
+  }
+
+  function send() {
+    var el = document.getElementById("text");
+    var v = (el.value || "").trim();
+    if (!v) return;
+    if (!ROOM) { toast("링크에 방 코드가 없습니다."); return; }
+    add("me", v);
+    el.value = ""; el.style.height = "auto";
+    publish({ t: "msg", text: v }).then(function (ok) {
+      if (!ok) add("sys", "PC로 보내지 못했습니다. 인터넷 연결을 확인해 주세요.");
+    });
+  }
+
+  function boot() {
+    if (!ROOM) {
+      logEl.innerHTML =
+        '<div class="empty"><b>방 코드가 없습니다.</b><br>' +
+        "PC 프로그램 화면의 <b>[📱 폰으로 시키기]</b>에 있는 링크나 QR로 다시 들어와 주세요.<br><br>" +
+        "주소는 <code>store-bot-chat.html?room=방코드</code> 형태입니다.</div>";
+      setState(false, "방 코드 없음");
+      return;
+    }
+    add("bot", "사장님, 폰 채팅방입니다. PC의 프로그램이 켜져 있으면 바로 일을 시킬 수 있습니다.\n" +
+      "예) “네이버 리뷰 답글 달아줘 — (리뷰 내용)”");
+    publish({ t: "ping", text: "hello" });
+    poll();
+    setInterval(poll, 3000);
+    setInterval(function () {
+      if (Date.now() - lastTouch > 20000) setState(false, "PC 응답 없음");
+    }, 8000);
+  }
+
+  document.getElementById("send").addEventListener("click", send);
+  document.getElementById("text").addEventListener("input", function (e) {
+    e.target.style.height = "auto";
+    e.target.style.height = Math.min(e.target.scrollHeight, 120) + "px";
+  });
+  document.getElementById("text").addEventListener("keydown", function (e) {
+    if (e.key === "Enter" && !e.shiftKey && !e.isComposing) { e.preventDefault(); send(); }
+  });
+  Array.prototype.forEach.call(document.querySelectorAll("#chips button"), function (b) {
+    b.addEventListener("click", function () {
+      var t = document.getElementById("text");
+      t.value = b.dataset.chip;
+      t.focus();
+    });
+  });
+  boot();
+})();
+</script>
+</body>
+</html>

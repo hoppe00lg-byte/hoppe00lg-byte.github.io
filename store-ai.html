@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#175638">
+<title>우리매장 AI 비서봇 v2.0 — 말로 시키면 네이버·당근·인스타에 대신 올려줍니다 | 첫 달 무료</title>
+<meta name="description" content="사장님이 “네이버 리뷰 답글 달아줘”라고 말하면, PC가 네이버 스마트플레이스·당근 비즈프로필·인스타그램 화면을 열어 직접 입력합니다. 첫 달 무료, 이후 월 3,900원. 설치 3분, 폰에서도 시키기.">
+<link rel="canonical" href="https://insightbriefnews.com/store-ai.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="INSIGHT BRIEF">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="우리매장 AI 비서봇 v2.0 — 말로 시키면 대신 올려줍니다">
+<meta property="og:description" content="리뷰 답글·당근 소식·인스타 게시물을 PC가 직접 입력. 첫 달 무료 · 이후 월 3,900원. 설치 3분, 폰에서도 시키기.">
+<meta property="og:url" content="https://insightbriefnews.com/store-ai.html">
+<meta property="og:image" content="https://insightbriefnews.com/assets/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="우리매장 AI 비서봇 v2.0 — 첫 달 무료 · 월 3,900원">
+<meta name="twitter:description" content="말로 시키면 PC가 네이버·당근·인스타에 대신 입력합니다. 설치 3분.">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-GXYJ52M3GC"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-GXYJ52M3GC");</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"우리매장 AI 비서봇 v2.0","applicationCategory":"BusinessApplication","operatingSystem":"Windows 10/11, macOS","url":"https://insightbriefnews.com/store-ai.html","description":"채팅으로 시키면 사장님 PC의 브라우저를 열어 네이버 스마트플레이스 리뷰 답글, 당근 비즈프로필 소식, 인스타그램 게시물을 대신 입력하는 설치형 프로그램.","offers":[{"@type":"Offer","name":"첫 달 무료 체험","price":"0","priceCurrency":"KRW","availability":"https://schema.org/InStock","url":"https://insightbriefnews.com/downloads/store-ai-trial-v2.0.zip"},{"@type":"Offer","name":"월 이용 (이후)","price":"3900","priceCurrency":"KRW","availability":"https://schema.org/InStock","url":"https://insightbriefnews.com/store-ai.html#renew"}],"publisher":{"@type":"Organization","name":"INSIGHT BRIEF","url":"https://insightbriefnews.com"}}
+</script>
+<style>
+  :root{
+    --ink:#1D1A16; --sub:#6E675D; --line:#E7DFD2; --bg:#FBF8F2; --card:#fff;
+    --accent:#1F6F4A; --accent-dark:#175638; --soft:#E8F2EC; --orange:#E4603C; --cream:#FFF9F0;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--bg);color:var(--ink);
+    font-family:'Pretendard Variable',Pretendard,'Apple SD Gothic Neo','Malgun Gothic',system-ui,sans-serif;
+    font-size:16.5px;line-height:1.7;letter-spacing:-.25px;-webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--accent-dark)}
+  .top{position:sticky;top:0;z-index:20;background:rgba(251,248,242,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .top .in{max-width:960px;margin:0 auto;padding:11px 18px;display:flex;align-items:center;justify-content:space-between;gap:10px}
+  .brand{font-size:13px;font-weight:800;letter-spacing:.6px;color:#8A8175}
+  .brand b{color:var(--ink)}
+  .top a.cta{background:var(--accent);color:#fff;text-decoration:none;font-size:13.5px;font-weight:800;padding:9px 14px;border-radius:10px;white-space:nowrap}
+  main{max-width:960px;margin:0 auto;padding:0 18px 60px}
+  .hero{padding:34px 0 10px}
+  .kicker{display:inline-block;background:var(--soft);color:var(--accent-dark);font-size:13px;font-weight:800;padding:6px 12px;border-radius:999px}
+  h1{margin:14px 0 12px;font-size:39px;line-height:1.24;letter-spacing:-1.6px;font-weight:900;word-break:keep-all}
+  h1 em{font-style:normal;color:var(--accent);box-shadow:inset 0 -.42em 0 #CDEBD9}
+  .lead{margin:0;font-size:17.5px;color:#4A453D;word-break:keep-all}
+  .lead b{color:var(--ink)}
+  .price-line{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:18px 0 20px}
+  .pill-price{background:#fff;border:1.5px solid var(--line);border-radius:999px;padding:8px 14px;font-size:14px;font-weight:800}
+  .pill-price.free{background:#14392A;color:#9BE0B9;border-color:#14392A}
+  .pill-price.now{background:var(--orange);color:#fff;border-color:var(--orange)}
+  .cta-box{background:linear-gradient(160deg,#1E6B49,#123A29);border-radius:22px;padding:22px;color:#fff;box-shadow:0 18px 40px rgba(18,58,41,.18)}
+  .cta-box h2{margin:0 0 6px;font-size:20px;letter-spacing:-.6px}
+  .cta-box p{margin:0 0 16px;font-size:14.5px;color:#D7E8DC}
+  .btn{
+    display:flex;align-items:center;justify-content:center;gap:8px;width:100%;
+    background:linear-gradient(140deg,#FF7A45,#E25A32);color:#fff;text-decoration:none;
+    font-size:19px;font-weight:900;letter-spacing:-.4px;padding:19px 16px;border-radius:15px;
+    box-shadow:0 12px 26px rgba(226,90,50,.32);border:0;
+  }
+  .btn:active{transform:translateY(1px)}
+  .btn.sub{background:rgba(255,255,255,.1);border:1.5px solid rgba(255,255,255,.28);box-shadow:none;font-size:15.5px;font-weight:800;padding:14px;margin-top:10px}
+  .btn-note{margin:10px 0 0;font-size:12.5px;color:#B9D3C3;text-align:center}
+  .fileinfo{display:flex;gap:6px;justify-content:center;flex-wrap:wrap;margin-top:8px;font-size:12px;color:#A9C6B6}
+  .fileinfo span{background:rgba(255,255,255,.09);padding:3px 9px;border-radius:999px}
+  section{padding:34px 0 4px}
+  h2.sec{font-size:25px;letter-spacing:-1px;margin:0 0 6px;line-height:1.3}
+  h2.sec + p.sub{margin:0 0 18px;color:var(--sub);font-size:15.5px}
+  .compare{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}
+  .cmp{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px}
+  .cmp.old{opacity:.85}
+  .cmp h3{margin:0 0 8px;font-size:15.5px;display:flex;align-items:center;gap:6px}
+  .cmp ul{margin:0;padding-left:17px;font-size:14px;color:#574F45;line-height:1.8}
+  .cmp.new{border:2px solid var(--accent);box-shadow:0 10px 26px rgba(31,111,74,.1)}
+  .tag{font-size:11px;font-weight:800;padding:3px 8px;border-radius:6px;background:#F1EDE6;color:#7A7266}
+  .tag.on{background:var(--accent);color:#fff}
+  .mock{background:#fff;border:1px solid var(--line);border-radius:18px;padding:14px;margin-top:16px;box-shadow:0 10px 24px rgba(34,31,27,.05)}
+  .m-chat{display:flex;flex-direction:column;gap:8px}
+  .m-me{align-self:flex-end;background:var(--accent);color:#fff;padding:11px 14px;border-radius:14px;border-bottom-right-radius:5px;font-size:14.5px;max-width:90%}
+  .m-bot{align-self:flex-start;background:#F7F3EC;padding:11px 14px;border-radius:14px;border-bottom-left-radius:5px;font-size:14.5px;max-width:92%}
+  .m-card{border:1.5px solid #9FCAB2;background:#F3FAF6;border-radius:12px;padding:11px 13px;font-size:13.5px;color:#2C463A;margin-top:2px}
+  .m-card b{font-size:11.5px;background:var(--soft);color:var(--accent-dark);padding:2px 7px;border-radius:6px;margin-right:6px}
+  .m-run{margin-top:8px;background:linear-gradient(140deg,#267D55,#1B5F40);color:#fff;text-align:center;font-size:14px;font-weight:800;padding:11px;border-radius:11px}
+  .steps3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:16px}
+  .s3{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px}
+  .s3 .n{width:26px;height:26px;border-radius:9px;background:var(--accent);color:#fff;display:grid;place-items:center;font-weight:900;font-size:13px;margin-bottom:8px}
+  .s3 b{display:block;font-size:15.5px;margin-bottom:4px}
+  .s3 span{font-size:13.5px;color:var(--sub);line-height:1.65;display:block}
+  .safe{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}
+  .safe div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 15px;font-size:14px;line-height:1.65}
+  .safe b{display:block;font-size:14.5px;margin-bottom:3px;color:var(--accent-dark)}
+  .warnbox{background:#FFF6E4;border:1px solid #F0DDB9;border-radius:14px;padding:14px 16px;font-size:14px;color:#7C5322;margin-top:14px;line-height:1.7}
+  .install{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px;margin-top:16px}
+  .install ol{margin:0;padding-left:20px;font-size:15px;line-height:1.9}
+  .install ol b{font-weight:800}
+  code{background:#F4EFE6;padding:1px 6px;border-radius:5px;font-size:14px}
+  .phone{background:linear-gradient(150deg,#152B22,#0F3D28);color:#fff;border-radius:20px;padding:22px;margin-top:18px}
+  .phone h2{margin:0 0 6px;font-size:21px;letter-spacing:-.7px}
+  .phone p{margin:0 0 10px;color:#CFE3D6;font-size:14.5px}
+  .phone ul{margin:0;padding-left:18px;color:#DDEBE2;font-size:14px;line-height:1.85}
+  .faq{margin-top:14px}
+  .qa{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-bottom:9px}
+  .qa b{display:block;font-size:15px;margin-bottom:3px}
+  .qa p{margin:0;font-size:14.3px;color:#4E4840}
+  .renew{background:#fff;border:2px solid var(--line);border-radius:20px;padding:20px;margin-top:16px}
+  .renew h2{margin:0 0 4px;font-size:21px;letter-spacing:-.7px}
+  .row2{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+  .field{display:flex;flex-direction:column;gap:5px;margin-top:10px}
+  .field label{font-size:13px;font-weight:800;color:#4C453B}
+  .field input,.field select,.field textarea{
+    width:100%;font-family:inherit;font-size:16px;color:var(--ink);background:#FCFAF6;
+    border:1.5px solid var(--line);border-radius:11px;padding:12px 13px;outline:none;-webkit-appearance:none;
+  }
+  .field textarea{min-height:82px;resize:vertical}
+  .field input:focus,.field select:focus,.field textarea:focus{border-color:var(--accent);background:#fff;box-shadow:0 0 0 4px rgba(31,111,74,.09)}
+  .consent{display:flex;gap:8px;align-items:flex-start;font-size:12.5px;color:#6E675D;margin-top:12px;line-height:1.6}
+  .consent input{margin-top:3px;width:17px;height:17px;accent-color:var(--accent)}
+  .sendbtn{width:100%;margin-top:12px;border:0;border-radius:13px;background:linear-gradient(140deg,#267D55,#1B5F40);color:#fff;font-family:inherit;font-size:17px;font-weight:900;padding:16px;cursor:pointer}
+  .sendbtn[disabled]{opacity:.6}
+  .status{font-size:13px;margin-top:9px;min-height:18px}
+  .status.err{color:#B0442A}
+  .status.ok{color:var(--accent-dark)}
+  .mini{font-size:12.5px;color:#9A9184;line-height:1.7}
+  .foot{margin-top:34px;border-top:1px solid var(--line);padding-top:18px;font-size:12.5px;color:#9A9184;line-height:1.8}
+  .sticky-dl{position:fixed;left:0;right:0;bottom:0;background:rgba(255,255,255,.96);border-top:1px solid var(--line);padding:10px 14px calc(10px + env(safe-area-inset-bottom));z-index:30;display:none;backdrop-filter:blur(8px)}
+  .sticky-dl a{display:flex;align-items:center;justify-content:center;gap:6px;background:linear-gradient(140deg,#FF7A45,#E25A32);color:#fff;text-decoration:none;font-size:16.5px;font-weight:900;padding:14px;border-radius:13px}
+  @media (max-width:720px){
+    h1{font-size:30px;letter-spacing:-1.1px}
+    .lead{font-size:16px}
+    .compare,.steps3,.safe,.row2{grid-template-columns:1fr}
+    .sticky-dl{display:block}
+    main{padding-bottom:88px}
+    .hero{padding-top:22px}
+    .top a.cta{display:none}
+  }
+</style>
+</head>
+<body>
+
+<div class="top">
+  <div class="in">
+    <span class="brand"><b>INSIGHT BRIEF</b> · 우리매장 AI 비서봇</span>
+    <a class="cta" href="#download" data-dl>첫 달 무료 받기</a>
+  </div>
+</div>
+
+<main>
+
+  <section class="hero" id="top">
+    <span class="kicker">채팅으로 시키는 매장 비서봇 · v2.0</span>
+    <h1>말로만 하세요.<br><em>네이버·당근·인스타</em>에<br>제가 대신 씁니다.</h1>
+    <p class="lead">
+      사장님: “네이버 리뷰 답글 달아줘 — 국물이 진하고 반찬도 정갈했어요”<br>
+      비서봇: 문장 3개를 만들고, <b>사장님 PC의 브라우저를 열어 그 자리에 직접 입력</b>합니다.<br>
+      복사해서 붙여넣는 일까지 없앴습니다.
+    </p>
+    <div class="price-line">
+      <span class="pill-price free">첫 달 0원</span>
+      <span class="pill-price now">이후 월 3,900원</span>
+      <span class="pill-price">설치 3분 · 카드등록 없음</span>
+    </div>
+
+    <div class="cta-box" id="download">
+      <h2>첫 달 무료 체험판 — 지금 받기</h2>
+      <p>설치 파일을 받아 압축을 풀고 <code style="background:rgba(255,255,255,.14);color:#fff">start.bat</code>만 더블클릭하면 끝입니다. 30일 동안 모든 기능을 그대로 씁니다.</p>
+      <a class="btn" href="downloads/store-ai-trial-v2.0.zip" download="우리매장_AI_비서_무료체험_v2.0.zip" data-dl>
+        ⬇ 첫 달 무료 체험판 바로 받기 (ZIP)
+      </a>
+      <a class="btn sub" href="#install">설치 방법 3분만 읽어보기</a>
+      <p class="btn-note">파일 이름: 우리매장_AI_비서_무료체험_v2.0.zip · 30일 무료 · 이후 월 3,900원</p>
+      <div class="fileinfo"><span>Windows 10/11</span><span>macOS 가능</span><span>58KB</span><span>회원가입 없음</span></div>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="sec">문구 생성기와 무엇이 다른가요?</h2>
+    <p class="sub">이번 버전의 핵심은 ‘글을 만들어 주는 것’이 아니라 <b>‘그 사이트에 들어가서 대신 쓰는 것’</b>입니다.</p>
+    <div class="compare">
+      <div class="cmp old">
+        <h3><span class="tag">기존 방식</span> 문구 생성기</h3>
+        <ul>
+          <li>문장을 만들어 준다</li>
+          <li>사장님이 복사한다</li>
+          <li>사이트에 들어간다</li>
+          <li>답글창을 찾아 붙여넣는다</li>
+          <li>등록을 누른다</li>
+        </ul>
+      </div>
+      <div class="cmp new">
+        <h3><span class="tag on">v2.0</span> 대신 일하는 비서봇</h3>
+        <ul>
+          <li>말로 시킨다</li>
+          <li>문장 3개가 작업 카드로 뜬다</li>
+          <li>하나 고르고 <b>[브라우저에서 열고 넣기]</b></li>
+          <li>PC가 사이트를 열어 입력창에 넣는다</li>
+          <li>마지막 [등록]만 사장님이 확인</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="mock">
+      <div class="m-chat">
+        <div class="m-me">당근에 단골 소식 올려줘 — 이번 주말까지 음료 1잔 서비스</div>
+        <div class="m-bot">당근 단골 소식 3개를 만들었어요. 하나 고르시면 제가 당근 비즈프로필 소식 화면을 열어 붙여둘게요.</div>
+        <div class="m-card"><b>A</b>우리 동네 이웃님들 :) 이번 주말까지 오시면 음료 1잔 서비스해 드려요. 얼굴 뵙고 인사드리고 싶네요.</div>
+        <div class="m-run">브라우저에서 열고 넣기</div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="sec">이렇게 시키면 됩니다</h2>
+    <p class="sub">메신저에 말 걸듯이 적으면 됩니다. ‘—’나 ‘:’ 뒤에 내용을 붙이면 그대로 반영됩니다.</p>
+    <div class="steps3">
+      <div class="s3"><div class="n">1</div><b>네이버 리뷰 답글</b><span>“네이버 리뷰 답글 달아줘 — (리뷰 붙여넣기)”<br>칭찬·단골·불만을 구분해 답글 3개.</span></div>
+      <div class="s3"><div class="n">2</div><b>당근 단골 소식</b><span>“당근에 단골 소식 올려줘 — 이번 주말 음료 1잔”<br>이웃에게 말 걸듯 쓴 소식 3개.</span></div>
+      <div class="s3"><div class="n">3</div><b>인스타 게시물</b><span>“인스타에 신메뉴 올려줘 — 오늘 소금빵”<br>홍보글 3개 + 해시태그 30개.</span></div>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="sec">작동 방식은 세 단계</h2>
+    <div class="steps3">
+      <div class="s3"><div class="n">1</div><b>말한다</b><span>PC 채팅창에 시키거나, 폰 채팅방에서 시킵니다.</span></div>
+      <div class="s3"><div class="n">2</div><b>고른다</b><span>작업 카드에서 문장을 하나 고르고, 필요하면 고칩니다.</span></div>
+      <div class="s3"><div class="n">3</div><b>넣는다</b><span>PC가 사이트를 열어 그 자리에 입력합니다. 등록은 확인 후 누르세요.</span></div>
+    </div>
+
+    <div class="safe">
+      <div><b>기본은 ‘확인 모드’</b>글을 넣고 멈춥니다. 마지막 [등록]은 사장님이 누릅니다. 잘못 올라갈 일을 막습니다.</div>
+      <div><b>로그인은 사장님 PC에만</b>네이버·당근·인스타 로그인은 이 컴퓨터 안에만 저장됩니다. 비밀번호를 저에게 주실 필요 없습니다.</div>
+      <div><b>화면을 못 찾으면 복사 모드</b>사이트가 화면을 바꾸면 자동으로 ‘글 복사 + 화면 열기’로 넘어갑니다. Ctrl+V만 하면 됩니다.</div>
+      <div><b>자동 전송은 선택</b>설정에서 켜면 [등록]까지 누릅니다. 익숙해진 뒤에 켜세요.</div>
+    </div>
+
+    <div class="warnbox">
+      <b>솔직하게 알려드립니다.</b> 네이버·당근·인스타는 화면을 자주 바꾸고, 자동 입력을 반기는 곳은 아닙니다. 그래서 ① 마지막 등록은 사장님이 확인하는 것을 기본으로 두었고, ② 화면 구조를 못 찾으면 자동으로 ‘복사 + 열기’로 물러섭니다. 두 경우 모두 사장님이 하실 일은 붙여넣기 한 번 또는 등록 버튼 한 번입니다.
+    </div>
+  </section>
+
+  <section>
+    <div class="phone">
+      <h2>📱 폰에서도 시킬 수 있습니다</h2>
+      <p>매장 PC에서 프로그램을 켜면 <b>전용 웹 채팅방 링크</b>가 나옵니다. 폰에서는 앱 설치 없이 그 링크만 열면 됩니다.</p>
+      <ul>
+        <li>폰에서 “네이버 리뷰 답글 달아줘 …” 라고 보내면 PC가 5초 안에 받아 처리</li>
+        <li>결과는 다시 폰 채팅방으로 — 매장 밖에서도 시킬 수 있습니다</li>
+        <li>포트포워딩·공유기 설정 없이 동작 (PC가 켜져 있는 동안만)</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="install">
+    <h2 class="sec">설치 3분</h2>
+    <div class="install">
+      <ol>
+        <li><b>내려받은 ZIP 압축을 풉니다.</b> 바탕화면에서 마우스 오른쪽 → 압축 풀기</li>
+        <li><b><code>start.bat</code> 더블클릭.</b> 처음 한 번만 1~3분 준비합니다(브라우저 자동 조종 부품). 창을 닫지 마세요.</li>
+        <li><b>브라우저가 열리면 [⚙ 설정] → 채널 로그인</b>에서 네이버·당근·인스타에 한 번만 로그인하고 창을 닫습니다.</li>
+      </ol>
+      <p class="mini" style="margin-top:10px">※ “Windows의 PC를 보호했습니다” 창이 뜨면 [추가 정보] → [실행]을 누르세요. 파이썬이 없다고 하면 python.org에서 <b>Add python.exe to PATH</b>를 체크해 설치한 뒤 다시 실행하세요.</p>
+    </div>
+    <a class="btn" style="margin-top:14px" href="downloads/store-ai-trial-v2.0.zip" download="우리매장_AI_비서_무료체험_v2.0.zip" data-dl>⬇ 첫 달 무료 체험판 받기 (ZIP 58KB)</a>
+  </section>
+
+  <section>
+    <h2 class="sec">자주 묻는 질문</h2>
+    <div class="faq">
+      <div class="qa"><b>Q. 첫 달은 정말 무료인가요?</b><p>네. 처음 실행한 날부터 30일 동안 모든 기능을 그대로 씁니다. 카드 등록이 없고, 30일이 지나면 화면에 연장 안내가 뜹니다. 그때 월 3,900원으로 연장하시면 됩니다.</p></div>
+      <div class="qa"><b>Q. 결제는 어떻게 하나요?</b><p>월 3,900원이고, 연장 문의 후 입금 확인되면 <b>라이선스 키</b>(예: <code>SM-20270114-AB12CD</code>)를 보내드립니다. 프로그램 화면에 그 키를 넣으면 바로 다시 켜집니다.</p></div>
+      <div class="qa"><b>Q. 컴퓨터를 잘 못하는데 가능할까요?</b><p>설치라 할 것도 없습니다. 압축 풀고 <code>start.bat</code> 더블클릭, 로그인 한 번. 이후에는 채팅창에 말만 하시면 됩니다.</p></div>
+      <div class="qa"><b>Q. 리뷰 답글을 자동으로 다 달아주나요?</b><p>기본은 ‘확인 모드’라서, 문장을 넣고 멈춥니다. 사장님이 보고 [등록]을 누르는 방식입니다. 익숙해지면 설정에서 자동 전송을 켤 수 있습니다.</p></div>
+      <div class="qa"><b>Q. 제 계정 정보가 어디로 가나요?</b><p>로그인은 사장님 PC 안에만 저장되고 저희에게 전달되지 않습니다. 문장 만들기는 PC에서 끝나며, 폰 채팅방을 쓸 때만 주고받은 문장이 중계 서버를 거칩니다.</p></div>
+      <div class="qa"><b>Q. 환불은 되나요?</b><p>프로그램이라 파일을 받으신 뒤에는 원칙적으로 환불이 어렵습니다. 다만 ① 작동하지 않는데 해결을 못 해드린 경우 ② 안내한 기능이 실제로 없는 경우에는 전액 환불해 드립니다.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="renew" id="renew">
+      <h2>정식 연장 · 문의하기</h2>
+      <p class="mini" style="margin-bottom:4px">월 3,900원 · 연장 문의 후 입금 확인되면 라이선스 키를 보내드립니다. 아래에 남겨주시면 영업일 1일 안에 회신합니다.</p>
+      <form id="renewForm" novalidate>
+        <div class="row2">
+          <div class="field">
+            <label for="rname">이름 / 매장명</label>
+            <input id="rname" name="name" type="text" maxlength="60" placeholder="예) 백석손칼국수 김사장" autocomplete="name">
+          </div>
+          <div class="field">
+            <label for="rphone">연락처 또는 카톡 ID</label>
+            <input id="rphone" name="phone" type="text" maxlength="40" placeholder="010-0000-0000" autocomplete="tel">
+          </div>
+        </div>
+        <div class="field">
+          <label for="remail">이메일</label>
+          <input id="remail" name="email" type="email" maxlength="120" placeholder="name@example.com" autocomplete="email">
+        </div>
+        <div class="field">
+          <label for="rkind">문의 종류</label>
+          <select id="rkind" name="kind">
+            <option value="연장(월 3,900원)">연장 (월 3,900원)</option>
+            <option value="라이선스 키 재발급">라이선스 키 재발급</option>
+            <option value="설치 도움">설치 도움</option>
+            <option value="기타 문의">기타 문의</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="rmemo">남기실 말</label>
+          <textarea id="rmemo" name="memo" maxlength="1200" placeholder="예) 어제부터 ‘브라우저 자동 조종 부품을 열지 못했습니다’가 떠요. 화면 사진은 메일로 보냈습니다."></textarea>
+        </div>
+        <label class="consent"><input type="checkbox" id="ragree" name="agree"><span>문의 접수·회신을 위한 이름·연락처·이메일 수집에 동의합니다.
+          <a href="privacy.html">개인정보처리방침</a></span></label>
+        <button class="sendbtn" id="rsend" type="submit">문의 보내기</button>
+        <p class="status" id="rstatus" role="status" aria-live="polite"></p>
+        <p class="mini">폼이 안 되면 <a href="mailto:contact@insightbriefnews.com">contact@insightbriefnews.com</a> 으로 보내주세요.
+          다른 프로그램은 <a href="store.html">BRIEF STORE</a>에서 볼 수 있습니다.</p>
+      </form>
+    </div>
+  </section>
+
+  <div class="foot">
+    우리매장 AI 비서봇 v2.0 · 설치형 프로그램 (로컬 실행 · 회원가입 없음) · 첫 달 무료 · 이후 월 3,900원<br>
+    네이버·당근·인스타의 화면과 정책은 각 서비스의 것입니다. 이 프로그램은 사장님 PC에서 사장님 계정으로 입력을 돕는 도구이며,
+    각 서비스 약관과 운영정책을 지켜 사용해 주세요.<br>
+    <a href="index.html">INSIGHT BRIEF 홈</a> · <a href="store.html">BRIEF STORE</a> · <a href="contact.html">제보·문의</a>
+  </div>
+</main>
+
+<div class="sticky-dl">
+  <a href="downloads/store-ai-trial-v2.0.zip" download="우리매장_AI_비서_무료체험_v2.0.zip" data-dl>⬇ 첫 달 무료 체험판 받기</a>
+</div>
+
+<script>
+(function () {
+  "use strict";
+  var SB = { url: "https://gsyqduysdzoifvyovfsc.supabase.co", key: "sb_publishable_3AGJcDCF27lkTlaKYrIgKg_9kRPJZZ3" };
+
+  // 다운로드 클릭 기록
+  document.querySelectorAll("[data-dl]").forEach(function (a) {
+    a.addEventListener("click", function () {
+      try { if (window.gtag) gtag("event", "trial_download", { item: "store-ai-v2" }); } catch (e) {}
+    });
+  });
+
+  // 연장 문의 폼
+  var f = document.getElementById("renewForm");
+  var st = document.getElementById("rstatus");
+  var sent = 0;
+  function msg(t, cls) { st.textContent = t || ""; st.className = "status " + (cls || ""); }
+  if (!f) return;
+  f.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var name = (f.name.value || "").trim();
+    var phone = (f.phone.value || "").trim();
+    var email = (f.email.value || "").trim();
+    var kind = f.kind.value;
+    var memo = (f.memo.value || "").trim();
+    if (name.length < 2) return msg("이름(매장명)을 2자 이상 적어 주세요.", "err");
+    if (phone.length < 5) return msg("연락처나 카톡 ID를 적어 주세요.", "err");
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) return msg("이메일 형식을 확인해 주세요.", "err");
+    if (!document.getElementById("ragree").checked) return msg("개인정보 수집에 동의해 주세요.", "err");
+    if (sent && Date.now() - sent < 60000) return msg("방금 접수하셨습니다. 1분 뒤 다시 시도해 주세요.", "err");
+
+    var btn = document.getElementById("rsend");
+    btn.disabled = true;
+    msg("보내는 중…");
+    var message = [
+      "[우리매장 AI 비서봇 v2.0 · " + kind + "]",
+      "이름/매장: " + name,
+      "연락처/카톡: " + phone,
+      "이메일: " + email,
+      "문의: " + (memo || "-")
+    ].join("\n");
+
+    fetch(SB.url + "/rest/v1/inquiries", {
+      method: "POST",
+      headers: { "apikey": SB.key, "Authorization": "Bearer " + SB.key, "Content-Type": "application/json", "Prefer": "return=minimal" },
+      body: JSON.stringify({ kind: "b2b", name: name, email: email, phone: phone, message: message.slice(0, 3900), source_page: "store-ai/renew" })
+    }).then(function (res) {
+      if (!res.ok) throw new Error("HTTP " + res.status);
+      sent = Date.now();
+      f.reset();
+      msg("접수됐습니다. 영업일 1일 안에 회신드립니다. (라이선스 키는 입금 확인 후 보내드립니다)", "ok");
+    }).catch(function (err) {
+      msg("접수가 되지 않았습니다. contact@insightbriefnews.com 으로 보내주세요. (" + err.message + ")", "err");
+    }).then(function () { btn.disabled = false; });
+  });
+})();
+</script>
+</body>
+</html>
