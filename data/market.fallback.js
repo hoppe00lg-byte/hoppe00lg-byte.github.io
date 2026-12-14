@@ -441,7 +441,7 @@ window.__FALLBACK_MARKET__ = {
     "sourceUrl": "https://www.sunsirs.com/uk/sdetail.html"
    },
    "prevHeader": "직전 금요일(12/4)",
-   "nowHeader": "12/10(목) 11:10"
+   "nowHeader": "12/11(금) 종가"
   },
   "monthly": {
    "label": "월간",

@@ -1,5 +1,142 @@
 [
  {
+  "id": "state-ui-ai-attack-337-90days-20261214",
+  "category": "ai",
+  "sample": false,
+  "author": "Insight Brief Editorial Room",
+  "authorRole": "AI·Tech Team",
+  "date": "2026-12-14",
+  "publishedAt": "2026-12-14T10:45:00+09:00",
+  "title": "Unemployment benefits stopped in 17 states — 337 exploited flaws, a 90-day checklist",
+  "deck": "17 states, 9 states, 337 — U.S. unemployment systems were attacked after December 4, 2026 and nine states took their portals down; in the same week CISA added 337 entries to its list of exploited vulnerabilities, 45% more than a year earlier. We lined that up against the December 11 memorandum's 30-, 90- and 12-month deadlines and Maryland's state of emergency.",
+  "summary": [
+   "Unemployment insurance systems in 17 U.S. states were attacked after December 4, 2026, and nine states took their application sites offline; Kansas, Maryland, Missouri and Texas were still closed on the afternoon of December 12.",
+   "That same week CISA added 337 entries to its list of vulnerabilities exploited in real attacks, 45% more than the 233 added by the same point in 2025, and on December 11 President Trump signed a memorandum ordering federal agencies to inventory exposed systems in 30 days, assess them in 90 and replace aging ones within 12 months.",
+   "Korea has already folded nine employment networks into one portal, Employment24, so an outage there could hit all at once, and breach reports in Korea rose 19.5% year on year to 1,236 in the first half of 2026."
+  ],
+  "tags": [
+   "AI hacking",
+   "unemployment insurance",
+   "NSPM-19",
+   "CISA",
+   "BEACON",
+   "Maryland emergency",
+   "Employment24",
+   "zero-day",
+   "cybersecurity",
+   "public systems"
+  ],
+  "coverImage": "/assets/img/articles/state-ui-ai-attack-337-90days-20261214.jpg",
+  "cover": {
+   "label": "17 STATES / 337 CVEs",
+   "word": "90일"
+  },
+  "readMinutes": 7,
+  "views": 0,
+  "featured": false,
+  "body": "The defence list grew while the counter was closed. Unemployment insurance systems in 17 U.S. states came under attack after December 4, 2026, and nine states took their application sites down (AP, December 9); in the same week the U.S. Cybersecurity and Infrastructure Security Agency (CISA) added 337 entries to its list of vulnerabilities exploited in real attacks, 45% more than the 233 at the same point last year (Reuters, December 10). This article lines up two things: that both numbers landed in the same week, and when the December 11 White House memorandum's 30-, 90- and 12-month deadlines could reopen a closed counter.\n\n## Seventeen states, and the four still closed\n\nThe attacks began after December 4. AP reported that at least 17 states were affected and that nine had taken their sites down by the evening of December 9, and The Washington Post reported that seven states had pulled systems the same day. By the afternoon of December 12 the counters still closed were Kansas, Maryland, Missouri and Texas; New Jersey and Wisconsin had restored service (AP, December 12).\n\nMaryland took its unemployment insurance portal, BEACON, offline on December 10, and on December 11 Governor Wes Moore declared a state of emergency in response to cyber incidents that exploited AI. National Guard cybersecurity troops were deployed, and the state Department of Labor wrote in a December 12 notice that \"technology service providers are backed up\" worldwide, making outside help hard to secure at the scale needed. About 90% of claimants who filed before the shutdown received their first week of payment, but new claims could not be filed and no restoration date was given (same notice).\n\n![A shuttered service window with the blinds down and empty waiting chairs in a U.S. state office corridor](/assets/img/articles/state-ui-ai-attack-337-90days-20261214.jpg)\n\nWhat the attackers went after was the account itself. An AP source said states reported a surge of fraudulent claims filed in the names of deceased people, along with an unusual number of simultaneous changes to claimants' email and bank details (StateScoop, December 10). The Social Security Administration cut connections to state unemployment systems on December 12, and Michele Evermore, a former Labor Department official, told AP that with about 192,000 new claims a week and nearly 1.7 million continuing claims, new filings would clog first.\n\n## How far the evidence for \"AI attacked\" goes\n\nGovernor Moore said \"cyber threats to our systems are becoming a new normal because of technology and AI\", and AP reported that experts believe AI tools let attackers move faster and into more places. The New York Times reported on December 4 that China-linked hackers were the likely force behind intrusions at the CIA and the FBI, and NBC reported on December 10 that a foreign adversary had breached two internal networks at U.S. Cyber Command.\n\nWhat no published technical analysis establishes is who the attackers were, how much AI they used, the damage in each state, or the scope of personal data taken. \"AI attacked\" rests on statements from state and federal authorities and on expert inference, not on a published malware analysis. These numbers can measure the size of the event but cannot define its nature. Beyond a federal criminal investigation being opened, no charges or attribution have been announced (AP, December 12).\n\n## 337 — why the list got longer, and what it does not mean\n\nCISA lists only vulnerabilities confirmed to have been exploited in real attacks on its Known Exploited Vulnerabilities (KEV) list. Through December 9 it had added 337 this year, 45% more than the 233 at the same point in 2025, and on December 10 Microsoft issued an out-of-schedule emergency update for a critical flaw in IIS, its Windows web server (CVE-2026-105519). Microsoft said it moved early because details of the flaw were already public and attackers were using it (Reuters, December 10).\n\nThe reason analysts in Korea and abroad give for the faster growth is AI. In its first-half 2026 report, Korea's Ministry of Science and ICT and the Korea Internet and Security Agency (KISA) wrote that when attackers use AI, vulnerability hunting, drafting exploit code and repeated experimentation all speed up. Attacks need not be fully automated: if preparation costs less time and money, more targets can be scanned in a shorter window (July 30, 2026).\n\n|Item|Value|As of|\n|---|---|---|\n|U.S. unemployment systems attacked|17 states|2026-12-09(AP)|\n|New CISA KEV entries|337 (233 a year earlier, +45%)|2026-12-09|\n|Maryland BEACON|offline Dec 10; about 90% paid for week one|2026-12-12|\n|Federal agency deadlines|30-day inventory, 90-day assessment, 12-month replacement|2026-12-11|\n|Breach reports in Korea|1,236 (+19.5% year on year)|first half of 2026|\n\nThe list also has to be read for what it is. KEV holds only cases CISA has confirmed, leans toward products U.S. agencies use, and reflects CISA's own review timing. So 45% does not mean attacks rose 45%; it means the exploited vulnerabilities Washington put on its patch-first list rose 45% (BlueRadius tally, December 7).\n\n## Two documents on December 11 — 30 days, 90 days, 12 months\n\nPresident Donald Trump signed National Security Presidential Memorandum 19 (NSPM-19), \"Strengthening U.S. Cybersecurity in the Superintelligence Era\", on December 11. Building on the vulnerability clearinghouse CISA created under Executive Order 14409 of June 2, it directs federal civilian agencies to use AI models and tools to inspect their own systems first (White House, December 11).\n\nThe deadlines are numbers in the text. Each agency must build an inventory of internet-facing IT and OT systems within 30 days, pick out and assess high-impact systems within 60 days, and finish a full risk assessment and remove internet exposure that is not operationally necessary within 90 days. Analysis of the remaining systems must be complete within 180 days, and outdated or end-of-life systems must be replaced or removed within 12 months at the latest, as appropriations allow. States were given 60 days to propose conditioning federal grants on minimum security practices and to set policies granting conditional relief from civil penalties to those that self-report and fix problems.\n\n> \"I don't think we have ever seen in history the level of threat that we're seeing right now.\"\n> — Kirsten Davis, nominee to head the White House Office of the National Cyber Director, Senate Homeland Security and Governmental Affairs Committee hearing (December 10, 2026)\n\nThe memorandum carries no new money. Even the 12-month replacement clause is subject to appropriations, so the pace is set by Congress. Davis told the hearing that \"the next 12 to 18 months are going to continue to be rough\". AP also noted that Washington has cut federal funding for state and local cybersecurity in recent years.\n\n## Korea's counter — one portal, 1,236 reports, and what to check in a contract\n\nKorea's unemployment counter is already gathered in one place. In September 2024 the Ministry of Employment and Labor merged nine systems, including Worknet, employment insurance and vocational training, into Employment24, which by the end of July 2025 had 11.703 million cumulative individual members and 1.055 million average daily visitors (Ministry of Employment and Labor, August 20, 2025). Unlike the United States, where each state runs its own portal, Korea keeps them in one, so a single outage can reach further.\n\nDomestic breach statistics point the same way. Reports to KISA in the first half of 2026 rose 19.5% year on year to 1,236; DDoS reports rose 56.7% to 373 and ransomware reports rose 76.8% to 145. All of 2025 brought 2,383 reports, 26.3% more than 1,887 in 2024 (MSIT and KISA, July 30, 2026).\n\nThere are three things to check. First, the contact details, bank-account change history and login history on your Employment24 and unemployment insurance account — email and bank details were what changed first in the United States. Second, the clauses on vulnerability-remediation deadlines, breach-notification deadlines and liability caps in the SI and cloud contracts your company has signed. Third, what numbers the memorandum-style 30/90/180-day deadlines appear as in Korean contracts and notices. What the U.S. government has not published is who attacked, how much AI was involved, or the damage in each state, and no Korean data yet shows the same damage here. What is confirmed is that the counters closed, and that the list grew by 337.\n",
+  "sources": [
+   {
+    "name": "AP통신(워싱턴포스트 게재)",
+    "date": "2026-12-09",
+    "url": "https://www.washingtonpost.com/business/2026/12/09/unemployment-sites-multiple-states-blocked-by-major-cyberattacks/"
+   },
+   {
+    "name": "AP통신(NBC뉴스 게재) — SSA 연결 차단",
+    "date": "2026-12-12",
+    "url": "https://www.nbcnews.com/tech/tech-news/social-security-administration-cuts-computer-connections-states-protec-rcna614271"
+   },
+   {
+    "name": "StateScoop",
+    "date": "2026-12-10",
+    "url": "https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/"
+   },
+   {
+    "name": "메릴랜드주지사 비상사태 선포문",
+    "date": "2026-12-11",
+    "url": "https://governor.maryland.gov/news/press-releases/governor-moore-declares-state-emergency-protect-marylanders-against-recent-ai-driven-cyber-inc"
+   },
+   {
+    "name": "메릴랜드 노동부 BEACON 안내(FAQ)",
+    "date": "2026-12-12",
+    "url": "https://labor.maryland.gov/unemployment-insurance/beacon-cybersecurity-faqs.shtml"
+   },
+   {
+    "name": "백악관 NSPM-19",
+    "date": "2026-12-11",
+    "url": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/"
+   },
+   {
+    "name": "로이터통신",
+    "date": "2026-12-10",
+    "url": "https://www.investing.com/news/stock-market-news/microsoft-issues-emergency-fix-for-critical-flaw-under-active-attack-5080278"
+   },
+   {
+    "name": "한겨레",
+    "date": "2026-12-13",
+    "url": "https://www.hani.co.kr/arti/international/america/1291754.html"
+   },
+   {
+    "name": "연합뉴스",
+    "date": "2026-12-12",
+    "url": "https://www.yna.co.kr/view/AKR20261212010100071"
+   },
+   {
+    "name": "과기정통부·KISA 2026년 상반기 사이버위협 동향",
+    "date": "2026-07-30",
+    "url": "https://eiec.kdi.re.kr/policy/callDownload.do?dtime=20260730213241&filenum=1&num=284894"
+   },
+   {
+    "name": "고용노동부 고용24 개편 보도자료",
+    "date": "2025-08-20",
+    "url": "https://www.keli.kr/info/pltfm/proj/112/untydata/archives/download.do?atchFileSn=1366&dataSn=396"
+   },
+   {
+    "name": "BlueRadius KEV 집계(한계 기술)",
+    "date": "2026-12-07",
+    "url": "https://blueradius.io/research/cisa-kev-tracker"
+   }
+  ],
+  "factCheck": {
+   "title": "Fact check & arithmetic",
+   "note": "The 17 states, the nine portals taken down on December 9 and the four still closed on December 12, the start of attacks after December 4, and the roughly 192,000 weekly new claims and 1.7 million continuing claims come from AP (December 9 and 12) and StateScoop (December 10). BEACON going offline, the December 11 emergency declaration and the roughly 90% first-week payment come from Maryland's announcement (December 11) and the state labor department's notice (December 12). The KEV total of 337, the 233 a year earlier and the IIS zero-day come from Reuters (December 10); 45% is 337/233-1 rounded, and the limits of KEV follow BlueRadius (December 7). The 30-, 60-, 90- and 180-day and 12-month deadlines follow the NSPM-19 text (December 11), and the Davis quote is a Korean rendering of the hearing as reported by the Hankyoreh (December 13). Employment24 figures come from the labour ministry (August 20, 2025) and Korean breach figures from MSIT and KISA (July 30, 2026). The identity of the attackers, how much AI they used and per-state damage are not published, so they are not given as numbers here.",
+   "sources": [
+    {
+     "name": "17 states, 9 portals down",
+     "note": "Associated Press (2026-12-09, published in the Washington Post), State Scoop (2026-12-10)"
+    },
+    {
+     "name": "four states still closed, SSA cutoff",
+     "note": "Associated Press (2026-12-12, published on NBC News)"
+    },
+    {
+     "name": "Maryland emergency and BEACON",
+     "note": "Governor’s Proclamation (2026-12-11) · Ministry of Labor Notice (2026-12-12)"
+    },
+    {
+     "name": "KEV 337 and the IIS zero-day",
+     "note": "Reuters (2026-12-10), 45% self-calculated"
+    },
+    {
+     "name": "federal memorandum 30/90/12",
+     "note": "Original text from White House NSPM-19 (2026-12-11)"
+    },
+    {
+     "name": "Employment24 scale",
+     "note": "Ministry of Employment and Labor (2025-08-20), as of the end of July 2025"
+    },
+    {
+     "name": "Korean breach statistics",
+     "note": "Ministry of Science and ICT·KISA (2026-07-30)"
+    },
+    {
+     "name": "not disclosed",
+     "note": "Attacker, level of AI use, damage scale by week — no public data"
+    }
+   ]
+  }
+ },
+ {
   "id": "china-pc-capacity-zero-net-import-20261214",
   "category": "trade",
   "title": "China built no new PC plant in 2026 — and its net imports fell to 80,200 tonnes",
@@ -530,8 +667,28 @@
   "authorRole": "AI·Tech Team",
   "views": 0,
   "featured": false,
-  "cover": "assets/img/articles/rivian-rap1-49-dollar-autonomy-20261213.jpg",
-  "factCheck": "Cross-check Fortune (2026-12-12) · TechCrunch (2026-12-11) · CNBC/Reuters (2026-12-12)"
+  "cover": {
+   "label": "RAP1 / $49",
+   "word": "49"
+  },
+  "factCheck": {
+   "title": "Fact check & sources",
+   "note": "Cross-check Fortune (2026-12-12) · TechCrunch (2026-12-11) · CNBC/Reuters (2026-12-12)",
+   "sources": [
+    {
+     "name": "Fortune",
+     "note": "2026-12-12"
+    },
+    {
+     "name": "TechCrunch",
+     "note": "2026-12-11"
+    },
+    {
+     "name": "CNBC / Reuters",
+     "note": "2026-12-12"
+    }
+   ]
+  }
  },
  {
   "id": "eu-cbam-417-aluminum-scrap-20261213",
@@ -1572,7 +1729,7 @@
      "note": "Nvidia 3rd quarter fiscal year 2026 CFO commentary (2026-11-17), 44.1% is self-calculated"
     },
     {
-     "name": "Unpublished items",
+     "name": "not disclosed",
      "note": "Price, contract period, and ‘region’ definition not disclosed — eWeek (2026-12-11), not announced by each company"
     },
     {
@@ -8950,7 +9107,7 @@
   "readMinutes": 9,
   "tags": [
    "Employment Insurance",
-   "Unemployment benefits",
+   "unemployment insurance",
    "Employment Insurance Fund",
    "Job-seeking benefits",
    "Maternity protection benefits",
