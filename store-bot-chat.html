@@ -77,6 +77,8 @@
   code{background:#F4EFE6;padding:1px 5px;border-radius:5px;font-size:12.5px}
   .toast{position:fixed;left:50%;bottom:86px;transform:translateX(-50%);background:#221F1B;color:#fff;font-size:13px;font-weight:700;padding:10px 16px;border-radius:11px;opacity:0;transition:.2s;pointer-events:none;z-index:9}
   .toast.on{opacity:1}
+  /* 이 화면은 채팅 전용이라 상담 문의 플로팅 버튼을 쓰지 않습니다 (전송 버튼을 가렸음) */
+  .ib-cf,.ib-cf-launch,.ib-cf-toast,.to-top{display:none !important}
 </style>
 <!-- IB:VENDORS -->
 <script src="assets/js/today-date.js?v=20261215a" defer></script>
@@ -102,9 +104,14 @@
 
 <footer>
   <div class="chips" id="chips">
-    <button type="button" data-chip="네이버 리뷰 답글 달아줘 — ">네이버 리뷰 답글</button>
+    <button type="button" data-chip="네이버 리뷰 답글 달아줘 — ">네이버 리뷰</button>
+    <button type="button" data-chip="배민 리뷰 답글 달아줘 — ">배민 리뷰</button>
+    <button type="button" data-chip="쿠팡이츠 리뷰 답글 달아줘 — ">쿠팡이츠 리뷰</button>
+    <button type="button" data-chip="요기요 리뷰 답글 달아줘 — ">요기요 리뷰</button>
     <button type="button" data-chip="당근에 단골 소식 올려줘 — ">당근 소식</button>
-    <button type="button" data-chip="인스타에 신메뉴 올려줘 — ">인스타 게시물</button>
+    <button type="button" data-chip="인스타에 신메뉴 올려줘 — ">인스타</button>
+    <button type="button" data-chip="스마트스토어 홍보글 써줘 — ">스마트스토어</button>
+    <button type="button" data-chip="쿠팡 윙 공지 써줘 — ">쿠팡 윙</button>
     <button type="button" data-chip="카톡으로 임시휴무 문자 만들어줘">카톡·문자</button>
   </div>
   <div class="in">
@@ -280,12 +287,27 @@
     }
     add("bot", "사장님, 폰 채팅방입니다. PC의 프로그램이 켜져 있으면 바로 일을 시킬 수 있습니다.\n" +
       "예) “네이버 리뷰 답글 달아줘 — (리뷰 내용)”");
+    lastTouch = Date.now();
     publish({ t: "ping", text: "hello" });
     poll();
-    setInterval(poll, 3000);
+    /* 폰은 5초마다 답을 확인하고, 15초마다 '살아있나' 신호를 보냅니다(PC가 pong 으로 답).
+       화면이 꺼져 있거나 다른 앱을 보는 동안에는 쉬어서 중계소 요청 한도를 아낍니다. */
     setInterval(function () {
-      if (Date.now() - lastTouch > 20000) setState(false, "PC 응답 없음");
-    }, 8000);
+      if (document.hidden) return;
+      poll();
+    }, 5000);
+    setInterval(function () {
+      if (document.hidden) return;
+      publish({ t: "ping", text: "beat" });
+    }, 15000);
+    document.addEventListener("visibilitychange", function () {
+      if (document.hidden) return;
+      publish({ t: "ping", text: "beat" });
+      poll();
+    });
+    setInterval(function () {
+      if (lastTouch && Date.now() - lastTouch > 26000) setState(false, "PC 응답 없음");
+    }, 7000);
   }
 
   document.getElementById("send").addEventListener("click", send);
@@ -306,8 +328,7 @@
   boot();
 })();
 </script>
-<!-- IB:CHAT-FLOAT -->
-<script src="assets/js/chat-float.js?v=20261124c" defer></script>
-<!-- /IB:CHAT-FLOAT -->
+<!-- IB:CHAT-FLOAT: 이 페이지(폰 채팅방)에서는 쓰지 않습니다.
+     웹진 공통 '상담 문의' 플로팅 버튼이 오른쪽 아래 전송 버튼을 가려서 넣지 않습니다. -->
 </body>
 </html>
