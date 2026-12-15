@@ -125,6 +125,10 @@ GROUPS = [
             {"key": "trade-dir", "href": "trade-directory.html",
              "label": {"ko": "무역 조회 사이트 30선", "en": "Trade lookup sites (30)",
                        "zh": "贸易查询网站 30 选", "ja": "貿易照会サイト30選"}},
+            # 바이어 발굴 사이트 36선 (2026-12-15) — 8묶음 36곳과 6단계 발굴 순서.
+            {"key": "buyer36", "href": "trade-sites-36.html",
+             "label": {"ko": "바이어 발굴 사이트 36선", "en": "Buyer-finding sites (36)",
+                       "zh": "客户开发网站 36 选", "ja": "バイヤー開拓サイト36選"}},
             {"key": "email", "href": "global.html#email",
              "label": {"ko": "무역 이메일", "en": "Trade email writer",
                        "zh": "贸易邮件撰写", "ja": "貿易メール作成"}},
@@ -301,6 +305,7 @@ FILE_ACTIVE = {
     "geo.html": ("trade", "geo"),
     "exhibitions.html": ("trade", "exhibitions"),
     "trade-directory.html": ("trade", "trade-dir"),
+    "trade-sites-36.html": ("trade", "buyer36"),
     "experts.html": ("trade", None),
     "tax.html": ("life", "tax"),
     "salary.html": ("life", "salary"),

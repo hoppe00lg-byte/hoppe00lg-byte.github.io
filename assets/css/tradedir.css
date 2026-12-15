@@ -1,5 +1,5 @@
-/* trade-directory.html — 무역 조회 사이트 30선
-   2026-12-13. bz-*(biz.css) 위에 카드·검색·분류만 얹습니다.
+/* trade-directory.html · trade-sites-36.html — 무역 조회 30선 · 바이어 발굴 36선
+   2026-12-15. bz-*(biz.css) 위에 카드·검색·분류만 얹습니다.
    모바일 360px에서도 가로 스크롤 없이 카드·버튼이 눌리도록 1열로 떨어집니다. */
 
 .td-main .bz-wrap{max-width:1000px}
@@ -84,6 +84,7 @@
   font-size:12px;line-height:1.78;color:var(--ink-3);word-break:keep-all;
 }
 .td-step-list li b{display:block;margin-bottom:2px;font-size:12.5px;color:var(--ink);font-weight:700}
+.td-step-sites{display:block;margin-top:5px;font-family:var(--mono);font-size:9.5px;letter-spacing:.03em;color:var(--accent)}
 
 /* 어떻게 확인했나 */
 .td-method{margin:32px 0 44px;border-top:1px solid var(--rule);padding-top:16px}

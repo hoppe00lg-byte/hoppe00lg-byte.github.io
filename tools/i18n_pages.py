@@ -32,7 +32,7 @@ BASE_URL = "https://insightbriefnews.com"
 PAGE_FILES = [
     "index.html", "article.html", "market.html", "biz.html", "seller.html", "links.html",
     "lotto.html", "saju.html", "music.html", "review-reply.html", "style.html", "freight.html", "sourcing.html", "mfg-cost.html", "resell.html", "creator.html", "adsense.html", "margin-kr.html", "travel-duty.html", "cbam-calculator.html", "car-tax.html", "health-dependent.html", "card-deduction.html", "seller-seo.html", "seller-margin.html", "seller-thumb.html", "visa-work.html", "salary.html", "insurance.html", "forms.html", "experts.html", "about.html",
-    "contact.html", "ad.html", "404.html", "global.html", "exhibitions.html", "trade-directory.html", "pro.html",
+    "contact.html", "ad.html", "404.html", "global.html", "exhibitions.html", "trade-directory.html", "trade-sites-36.html", "pro.html",
     "sea.html",
 ]
 # 기사별 페이지 생성에 쓰는 원본
