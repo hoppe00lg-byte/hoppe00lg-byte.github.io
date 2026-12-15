@@ -286,8 +286,8 @@ def jsonld_song(lang, s, total):
                 "foundingDate": "2026-11-21",
                 "sameAs": [
                     "https://www.youtube.com/@SEA-citypop",
-                    "https://www.instagram.com/sea.citypop.official/",
-                    "https://www.threads.com/@sea.citypop.official",
+                    "https://www.instagram.com/sea.singer.official",
+                    "https://www.threads.com/@sea.singer.official",
                     "https://x.com/sea_offthesign",
                 ],
             },
