@@ -8,6 +8,7 @@
    ========================================================= */
 (function () {
   'use strict';
+  if (/store-bot-chat/.test(location.pathname)) return;
 
   var html = document.documentElement;
   var raw = (html.getAttribute('lang') || 'ko').toLowerCase();
