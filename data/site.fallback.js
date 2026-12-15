@@ -91,6 +91,10 @@ window.__SITE__ = {
  ],
  "ticker": [
   {
+   "text": "산업 데일리 12선 — 5,010 지킨 코스피, 3주 만의 1,344원",
+   "articleId": "industry-daily-12-20261216"
+  },
+  {
    "text": "산업 데일리 12선 — 8,000억 자사주가 멈춘 날, 밤엔 미 PPI와 미중 만찬",
    "articleId": "industry-daily-12-20261215"
   },
@@ -101,10 +105,6 @@ window.__SITE__ = {
   {
    "text": "산업 데일리 12선 — 5,064에서 출발하는 월요일, 1조 달러 수출과 15일 G20",
    "articleId": "industry-daily-12-20261214"
-  },
-  {
-   "text": "산업 데일리 12선 — 5,064 코스피와 17% 코어위브 채권, 15일 G20",
-   "articleId": "industry-daily-12-20261213"
   }
  ],
  "editorNote": {
