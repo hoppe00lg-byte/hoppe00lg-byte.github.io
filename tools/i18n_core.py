@@ -143,9 +143,34 @@ def _http_translate(chunk, lang_code, tries=4):
 
 SEP_RE = re.compile(r"\[\[\s*(\d+)\s*\]\]\s*")
 
+# 번역에 보내기 전에 한국어 원문의 동음이의어를 풀어 씁니다.
+#   유가(油價, oil price)를 기계번역이 儒家(Confucian)·儒家思想·有価로 읽어 사이트에 그대로 색인된 일이
+#   있었습니다(2026-12-14 애드센스 반려 계기). 유가증권(證券)은 그대로 두어야 하므로 뒤에 '증권'이
+#   오지 않을 때만 바꿉니다.
+SOURCE_NORMALIZE = [
+    # 조사가 붙은 형태를 먼저 (유가는 → 원유 가격은, 유가가 → 원유 가격이 …)
+    (re.compile(r"유가(?=[은는이가를을도와과의])"), "원유 가격"),
+    # 유가증권·유가증권시장은 증권거래소를 뜻하므로 건드리지 않습니다.
+    (re.compile(r"유가(?!\s*증권)"), "원유 가격"),
+]
+PARTICLE_FIX = [("원유 가격는", "원유 가격은"), ("원유 가격가", "원유 가격이"),
+                ("원유 가격를", "원유 가격을"), ("원유 가격와", "원유 가격과")]
+
+
+def normalize_source(text: str) -> str:
+    """한국어 원문에서 기계번역이 자주 틀리는 낱말을 풀어 씁니다(캐시 키는 원문 그대로)."""
+    if not text:
+        return text
+    for rx, rep in SOURCE_NORMALIZE:
+        text = rx.sub(rep, text)
+    for bad, good in PARTICLE_FIX:
+        text = text.replace(bad, good)
+    return text
+
 
 def _translate_batch(texts, lang_code):
     """문장 목록을 [[1]] … 구분자로 묶어 한 번에 번역하고 순서대로 돌려줍니다."""
+    texts = [normalize_source(t) for t in texts]
     q = "\n".join(f"[[{i + 1}]] {t}" for i, t in enumerate(texts))
     out = _http_translate(q, lang_code)
     parts = SEP_RE.split(out)

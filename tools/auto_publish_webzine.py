@@ -1851,6 +1851,40 @@ def gate_broken_text(body: str) -> list[str]:
     return list(dict.fromkeys(problems))
 
 
+def gate_translation(article: dict, lang: str) -> list[str]:
+    """외국어판(en·zh·ja) 원고의 번역 품질 — 한글 잔존·대표 오역을 발행 전에 잡는다.
+
+    2026-12-14 애드센스 '가치가 별로 없는 콘텐츠' 반려의 1번 신호가 검수 없는 기계번역이었습니다.
+    직접 쓴 외국어 원고에도 같은 사고가 났습니다(바이라인이 한국어, 본문 한 단락이 한국어).
+    여기 걸린 원고는 발행하지 않고, 호출부(make_variant)가 기계번역으로 되돌립니다.
+    """
+    if lang == "ko":
+        return []
+    try:
+        import i18n_quality as Q  # 같은 폴더
+    except Exception:  # noqa: BLE001
+        return []
+    texts = []
+    for key in ("title", "deck", "author", "authorRole", "disclaimer", "subtitle"):
+        v = article.get(key)
+        if isinstance(v, str) and v.strip():
+            texts.append((key, v))
+    for i, s in enumerate(article.get("summary") or []):
+        if isinstance(s, str) and s.strip():
+            texts.append((f"summary[{i}]", s))
+    if isinstance(article.get("body"), str) and article["body"].strip():
+        texts.append(("body", article["body"]))
+    problems: list[str] = []
+    for key, text in texts:
+        ko = Q.hangul_left(text)
+        if ko:
+            problems.append(f"{lang} 원고 {key}에 한국어가 남았다({', '.join(sorted(set(ko)))[:30]}): {text[:40]}")
+        bad = Q.banned_hits(text, lang)
+        if bad:
+            problems.append(f"{lang} 원고 {key}에 대표 오역({bad[0]}) — 유가를 儒家·有価로 옮긴 사고와 같은 유형")
+    return problems
+
+
 def content_gate(article: dict, cfg: dict, today: str, lang: str = "ko") -> list[str]:
     """발행 전 결정적 점검(모델 호출 없음). 통과하면 빈 목록."""
     body = article.get("body") or ""
@@ -1865,6 +1899,7 @@ def content_gate(article: dict, cfg: dict, today: str, lang: str = "ko") -> list
     problems += gate_future_dates(body, today, lang)
     problems += gate_numeric_conflicts(body)
     problems += gate_broken_text(body)
+    problems += gate_translation(article, lang)
     return list(dict.fromkeys(problems))
 
 
@@ -2295,6 +2330,47 @@ def write_variant_files(articles_today: list[dict]) -> int:
     return n
 
 
+def translation_report(article_ids: list[str]) -> dict:
+    """방금 빌드한 기사의 외국어판(en·zh·ja) 번역 품질을 점검하고 기록을 남깁니다.
+
+    잡는 것: 외국어판에 남은 한국어, 대표 오역(유가→儒家思想·有価).
+    발행 자체는 막지 않습니다 — 한 언어의 번역 사고로 네 언어 발행이 밀리면 손실이 더 큽니다.
+    대신 data/i18n/quality-log.json 에 남겨 다음 실행·사람이 바로 고칠 수 있게 합니다.
+    """
+    try:
+        import i18n_quality as Q
+    except Exception as exc:  # noqa: BLE001
+        log(f"· 번역 품질 점검을 건너뛰었습니다({exc})")
+        return {}
+    report: dict[str, list[str]] = {}
+    for aid in article_ids or []:
+        try:
+            report.update(Q.check(article=aid))
+        except Exception as exc:  # noqa: BLE001
+            log(f"· 번역 품질 점검 실패({aid}): {exc}")
+    if report:
+        log(f"! 외국어판 번역 점검: 페이지 {len(report)}곳에서 문제")
+        for path, probs in list(report.items())[:6]:
+            log(f"    {path}: {probs[0][:90]}")
+    try:
+        path = DATA / "i18n" / "quality-log.json"
+        hist = []
+        if path.exists():
+            hist = (json.loads(path.read_text(encoding="utf-8")) or {}).get("recent") or []
+        hist.append({
+            "at": kst_now().strftime("%Y-%m-%dT%H:%M:%S+09:00"),
+            "articles": list(article_ids or []),
+            "problems": report,
+        })
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(json.dumps({"note": "외국어판 번역 품질 점검 기록(최근 50회). tools/i18n_quality.py 로 다시 검사할 수 있습니다.",
+                                    "recent": hist[-50:]}, ensure_ascii=False, indent=1),
+                        encoding="utf-8")
+    except Exception as exc:  # noqa: BLE001
+        log(f"· 번역 품질 기록을 쓰지 못했습니다: {exc}")
+    return report
+
+
 def publish(articles_today: list[dict], commit: bool = True, state: dict | None = None,
             slots: dict | None = None) -> bool:
     """기사 저장 → 빌드·점검 → (커밋) → 푸시.
@@ -2333,6 +2409,11 @@ def publish(articles_today: list[dict], commit: bool = True, state: dict | None 
     if run([sys.executable, "tools/seo_audit.py", "--quiet"]) != 0:
         log("! seo_audit.py 경고/오류 — 커밋하지 않고 멈춥니다")
         return False
+
+    # 번역 품질 점검(2026-12-15) — 방금 발행한 기사의 en·zh·ja 페이지에 한국어가 남거나
+    # 대표 오역(유가→儒家·有価)이 있으면 로그와 기록 파일에 남깁니다. 발행을 막지는 않습니다
+    # (막으면 한 언어의 번역 사고로 네 언어 발행이 통째로 밀립니다). 기록은 커밋에 포함됩니다.
+    translation_report(ids)
 
     if not commit:
         log("· --dry-run: 커밋·푸시 생략(로컬 산출물만 확인)")

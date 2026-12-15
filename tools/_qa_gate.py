@@ -30,9 +30,20 @@ def expect(cond: bool, label: str, detail: str = "") -> None:
 
 def held(body: str, cat: str = "economy", today: str = TODAY, lang: str = "ko") -> list[str]:
     cfg = A.CATEGORIES[cat]
-    return A.content_gate({"title": "큰 그림 — 시험용 기사와 12.3%", "deck": "1.1%, 2.2%, 3.3%",
-                           "summary": ["숫자 1.0% · 2026년 1월", "숫자 2.0%", "숫자 3.0%"],
-                           "body": body}, cfg, today, lang)
+    # 언어별 원고 시험 — 외국어판에는 한국어 제목·요약을 쓸 수 없으므로(번역 게이트) 언어에 맞게 만든다.
+    if lang == "en":
+        head = {"title": "The big picture — a test article and 12.3%", "deck": "1.1%, 2.2%, 3.3%",
+                "summary": ["Figure 1.0% · January 2026", "Figure 2.0%", "Figure 3.0%"]}
+    elif lang == "ja":
+        head = {"title": "大局 — 試験用記事と12.3%", "deck": "1.1%, 2.2%, 3.3%",
+                "summary": ["数値 1.0% · 2026年1月", "数値 2.0%", "数値 3.0%"]}
+    elif lang == "zh":
+        head = {"title": "大局 — 测试文章与12.3%", "deck": "1.1%, 2.2%, 3.3%",
+                "summary": ["数值 1.0% · 2026年1月", "数值 2.0%", "数值 3.0%"]}
+    else:
+        head = {"title": "큰 그림 — 시험용 기사와 12.3%", "deck": "1.1%, 2.2%, 3.3%",
+                "summary": ["숫자 1.0% · 2026년 1월", "숫자 2.0%", "숫자 3.0%"]}
+    return A.content_gate(dict(head, body=body), cfg, today, lang)
 
 
 GOOD_KO = (
@@ -78,6 +89,67 @@ def unit() -> None:
     expect(any("무관한" in x for x in links), "분야와 무관한 툴 링크(music.html→ai) 차단", str(links))
     own = held("더 보기: [무료 리포트 구독](https://insightbriefnews.com/pro.html)", cat="ai")
     expect(not own, "자기 분야 툴 링크는 통과", str(own))
+
+
+def translation_gate() -> None:
+    """외국어판 번역 게이트(2026-12-15) — 한글 잔존·대표 오역을 잡는지, 정상 원고는 통과하는지."""
+    print("\n[외국어판 번역 게이트]")
+    cfg = A.CATEGORIES["trade"]
+    base = {"title": "Oil falls 22% while ABS loses only $25", "deck": "1.1%, 2.2%, 3.3%",
+            "summary": ["ABS offers fell $25 a tonne.", "Run rates are 55.7%.", "Feedstock fell 3.8%."],
+            "body": ("The starting point is the oil price. Brent fell nearly 20% in a week.\n\n"
+                     "## Why the floor holds\n\nChina cut runs to 55.7% (Longzhong, 2026-11-19).\n"),
+            "author": "INSIGHT BRIEF Editorial Desk", "authorRole": "Trade & Materials Desk"}
+    expect(not A.content_gate(dict(base), cfg, TODAY, "en"),
+           "정상 영문 원고는 통과", str(A.content_gate(dict(base), cfg, TODAY, "en")))
+    ko = dict(base, author="인사이트 브리프 편집실")
+    expect(any("한국어" in x for x in A.content_gate(ko, cfg, TODAY, "en")),
+           "영문 원고에 한국어 바이라인 → 발행 보류", str(A.content_gate(ko, cfg, TODAY, "en")))
+    ko_body = dict(base, body=base["body"] + "\n출발점은 유가다. 브렌트는 20% 빠졌다.\n")
+    expect(any("한국어" in x for x in A.content_gate(ko_body, cfg, TODAY, "zh")),
+           "중문 원고에 한국어 본문 → 발행 보류", str(A.content_gate(ko_body, cfg, TODAY, "zh")))
+    conf = dict(base, body="The starting point is Confucianism. Brent fell 20%.\n")
+    expect(any("오역" in x for x in A.content_gate(conf, cfg, TODAY, "en")),
+           "유가→Confucian 오역 → 발행 보류", str(A.content_gate(conf, cfg, TODAY, "en")))
+    rujia = dict(base, body="出发点是儒家思想。布伦特下跌20%。\n")
+    expect(bool(A.content_gate(rujia, cfg, TODAY, "zh")),
+           "유가→儒家思想 오역 → 발행 보류", str(A.content_gate(rujia, cfg, TODAY, "zh")))
+    yuka = dict(base, body="出発点は有価です。ブレントは20%下落した。\n")
+    expect(bool(A.content_gate(yuka, cfg, TODAY, "ja")),
+           "유가→有価 오역 → 발행 보류", str(A.content_gate(yuka, cfg, TODAY, "ja")))
+    # 한국어 원고는 이 게이트와 무관하다(한글이 정상).
+    expect(not any("한국어" in x for x in A.content_gate(
+        {"title": "유가 급락 — 12.3%", "deck": "1.1%, 2.2%, 3.3%",
+         "summary": ["숫자 1.0%", "숫자 2.0%", "숫자 3.0%"],
+         "body": "출발점은 유가다. 브렌트는 20% 빠졌다(로이터, 2026-11-19).\n"}, cfg, TODAY, "ko")),
+        "한국어 원고는 번역 게이트에 걸 리지 않는다")
+
+
+def translation_pages() -> None:
+    """지금 저장소의 외국어판 페이지에 한국어·대표 오역이 남았는지 전수 점검(회귀 시험)."""
+    print("\n[외국어판 페이지 전수 점검]")
+    try:
+        import i18n_quality as Q
+    except Exception as exc:  # noqa: BLE001
+        expect(False, "i18n_quality 를 불러오지 못했다", str(exc))
+        return
+    report = Q.check()
+    for path, probs in list(report.items())[:10]:
+        print(f"    - {path}: {probs[0][:100]}")
+    expect(not report, f"외국어판 {len(report)}개 페이지에 한글·대표 오역이 없다", "")
+
+
+def sea_pages() -> None:
+    """SEA 곡 페이지 — noindex + 사이트맵 제외(2026-12-15)."""
+    print("\n[SEA 곡 페이지 색인 정리]")
+    root = Path(A.ROOT)
+    songs = sorted(list(root.glob("sea/song-*.html")) + list(root.glob("*/sea/song-*.html")))
+    noindex = [p for p in songs if 'content="noindex, follow"' in p.read_text(encoding="utf-8")]
+    expect(len(songs) > 100 and len(noindex) == len(songs),
+           f"곡 페이지 {len(songs)}개 모두 noindex", f"noindex {len(noindex)}개")
+    site = (root / "sitemap.xml").read_text(encoding="utf-8")
+    expect("sea/song-" not in site, "사이트맵에 곡 페이지 URL 이 없다")
+    expect("https://insightbriefnews.com/sea/" in site, "아티스트·디스코그래피 페이지는 사이트맵에 남아 있다")
 
 
 def removed_six() -> None:
@@ -220,6 +292,12 @@ if __name__ == "__main__":
         factcheck_layer()
     if only in (None, "pipeline"):
         pipeline()
+    if only in (None, "translation"):
+        translation_gate()
+    if only in (None, "i18n"):
+        translation_pages()
+    if only in (None, "sea"):
+        sea_pages()
     if only in (None, "removed"):
         removed_six()
     if only in (None, "current"):

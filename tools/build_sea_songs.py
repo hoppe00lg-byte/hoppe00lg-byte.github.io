@@ -21,6 +21,11 @@ BASE = "https://insightbriefnews.com"
 DATA = os.path.join(ROOT, "data", "sea", "songs.json")
 VER = "20261215a"
 
+# 곡별 페이지는 본문이 짧다(250~300자). 2026-12-14 애드센스가 '가치가 별로 없는 콘텐츠'로
+# 사이트를 반려했을 때 사이트맵 1,135개 중 177개가 이 곡 페이지였다. 색인에서 빼고
+# (noindex, follow) 사이트맵에서도 제외한다 — 링크는 남겨 독자가 이어 읽을 수 있게 한다.
+ROBOTS_SONG = '<meta name="robots" content="noindex, follow">\n'
+
 LOC = {
     "ko": dict(dir="", htmllang="ko", og="ko_KR", hl="ko"),
     "en": dict(dir="en", htmllang="en", og="en_US", hl="en"),
@@ -186,7 +191,7 @@ def head_common(lang, title, desc, canonical, og_image, jsonld, n=None, kind="so
 <meta name="google-adsense-account" content="ca-pub-7853253075143438">
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(desc)}">
-<meta name="theme-color" content="#080a0e">
+{ROBOTS_SONG if kind == "song" else ""}<meta name="theme-color" content="#080a0e">
 <link rel="canonical" href="{canonical}">
 {alts}<link rel="alternate" hreflang="x-default" href="{xdef}">
 <meta property="og:type" content="music.song">

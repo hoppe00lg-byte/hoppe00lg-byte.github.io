@@ -764,9 +764,12 @@ def write_sitemap(site, articles):
     for a in articles:
         groups.append((f"a/{a['id']}.html", a["publishedAt"][:10], "0.8", article_locales(a)))
     # SEA 곡별 페이지 + 곡 디스코그래피 허브 — tools/build_sea_songs.py 가 만듭니다.
-    # 곡 번호를 여기 적어 두지 않고 폴더에 실제로 있는 파일을 셉니다. 언어별로 곡 수가
-    # 다를 수 있어서(번역판이 아직 없는 곡) 한 곡의 hreflang 은 그 곡이 실제로 있는
-    # 언어끼리만 서로를 가리키게 합니다.
+    # 곡별 페이지는 본문 250~300자짜리 얇은 쪽이라 **사이트맵에서 빼고 noindex** 입니다(2026-12-15).
+    # 사이트맵 1,135개 중 177개가 곡 페이지였고, 애드센스가 '가치가 별로 없는 콘텐츠'로
+    # 사이트를 반려한 신호 중 하나였습니다. 링크는 남기고(독자 동선) 색인만 뺍니다.
+    # 다시 색인하려면 SEA_SONG_PAGES_INDEXED = True 로 바꾸고 build_sea_songs.py 의
+    # ROBOTS_SONG 도 같이 지우세요.
+    SEA_SONG_PAGES_INDEXED = False
     sea_hub = [lang for lang, folder in LANG_FOLDER.items()
                if os.path.isfile(os.path.join(ROOT, folder, "sea", "index.html"))]
     if sea_hub:
@@ -780,7 +783,7 @@ def write_sitemap(site, articles):
             m = re.match(r"song-(\d+)\.html$", name)
             if m:
                 sea_songs.setdefault(int(m.group(1)), []).append(lang)
-    for _n in sorted(sea_songs):
+    for _n in (sorted(sea_songs) if SEA_SONG_PAGES_INDEXED else []):
         groups.append((f"sea/song-{_n:02d}.html", today, "0.6", sea_songs[_n]))
 
     def url_for(folder, path):

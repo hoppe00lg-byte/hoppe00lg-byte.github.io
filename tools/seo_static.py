@@ -371,6 +371,38 @@ def set_articles(articles):
     ARTICLES = list(articles or [])
 
 
+_LOCAL_AUTHOR = {}
+
+
+def localized_author(aid, lang, fallback=""):
+    """외국어판 '관련 기사' 카드에 한국어 바이라인이 새지 않도록 그 언어 이름을 찾습니다.
+
+    카드 목록은 한국어 기사 목록(ARTICLES)이라 제목·요약은 호출부에서 이미 번역본을 쓰지만
+    필자 이름은 비어 있었습니다. data/articles.{lang}.json 의 같은 기사 필자를 우선 쓰고,
+    없으면 그 언어 편집부 이름으로 대신합니다(2026-12-15, 외국어판 카드에 '인사이트 브리프 편집실'이
+    남아 한 언어 안에 두 언어가 섮인 문제).
+    """
+    if lang == "ko":
+        return fallback
+    if lang not in _LOCAL_AUTHOR:
+        table = {}
+        try:
+            path = os.path.join(ROOT, "data", f"articles.{lang}.json")
+            with open(path, encoding="utf-8") as f:
+                for it in json.load(f) or []:
+                    if isinstance(it, dict) and it.get("id"):
+                        table[it["id"]] = it.get("author") or ""
+        except Exception:  # noqa: BLE001
+            table = {}
+        _LOCAL_AUTHOR[lang] = table
+    name = _LOCAL_AUTHOR[lang].get(aid) or ""
+    return name or HOUSE_DESK.get(lang, fallback)
+
+
+HOUSE_DESK = {"en": "INSIGHT BRIEF Editorial Desk", "zh": "INSIGHT BRIEF 编辑部",
+              "ja": "INSIGHT BRIEF 編集部"}
+
+
 def pick_related(a, n=3):
     by_id = {x.get("id"): x for x in ARTICLES if isinstance(x, dict)}
     out = []
@@ -404,7 +436,7 @@ def related_block(site, a, lang="ko"):
             '<article class="card"><div class="kicker">' + esc(c.get("label")) + '</div>'
             f'<h3><a href="{href}">{esc(x.get("title"))}</a></h3>'
             f'<p class="deck">{esc(x.get("deck") or "")}</p>'
-            '<div class="meta"><span>' + esc(x.get("author") or "") + '</span><span class="dot"></span>'
+            '<div class="meta"><span>' + esc(localized_author(x.get("id"), lang, x.get("author") or "")) + '</span><span class="dot"></span>'
             '<span>' + esc(fmt_date(lang, x.get("publishedAt"))) + '</span></div></article>')
     return ('<section class="related-inline" aria-label="' + attr(head) + '" style="margin-top:34px">'
             '<div class="section-head"><h2>' + esc(head) + '</h2><div class="sh-right">' + esc(sub) + '</div></div>'

@@ -315,6 +315,51 @@ def native_variant(a: dict, lang: str) -> dict | None:
     return block
 
 
+AUTHOR_MAP = {
+    "en": {"인사이트 브리프 편집실": "INSIGHT BRIEF Editorial Desk",
+           "무역·원자재팀": "Trade & Materials Desk", "재난·안전팀": "Disaster & Safety Desk",
+           "경제·금융팀": "Economy & Finance Desk", "AI·테크팀": "AI & Tech Desk",
+           "에너지팀": "Energy Desk", "부동산팀": "Property Desk", "국제팀": "World Desk",
+           "문화팀": "Culture Desk", "정책팀": "Policy Desk", "산업팀": "Industry Desk"},
+    "zh": {"인사이트 브리프 편집실": "INSIGHT BRIEF 编辑部",
+           "무역·원자재팀": "贸易·原材料组", "재난·안전팀": "灾害·安全组",
+           "경제·금융팀": "经济·金融组", "AI·테크팀": "AI·科技组",
+           "에너지팀": "能源组", "부동산팀": "房地产组", "국제팀": "国际组",
+           "문화팀": "文化组", "정책팀": "政策组", "산업팀": "产业组"},
+    "ja": {"인사이트 브리프 편집실": "INSIGHT BRIEF 編集部",
+           "무역·원자재팀": "貿易・原材料チーム", "재난·안전팀": "災害・安全チーム",
+           "경제·금융팀": "経済・金融チーム", "AI·테크팀": "AI・テックチーム",
+           "에너지팀": "エネルギー班", "부동산팀": "不動産班", "국제팀": "国際班",
+           "문화팀": "文化班", "정책팀": "政策班", "산업팀": "産業班"},
+}
+HOUSE_NAME = {"en": "INSIGHT BRIEF Editorial Desk", "zh": "INSIGHT BRIEF 编辑部",
+              "ja": "INSIGHT BRIEF 編集部"}
+
+
+def localize_byline(b: dict, lang: str) -> None:
+    """바이라인·팀명·면책문에 남은 한국어를 그 언어 표기로 바꿉니다.
+
+    직접 쓴 외국어 원고(native variant)는 모델이 한국어 바이라인을 그대로 붙여 오는
+    일이 있습니다. 고정 표기(AUTHOR_MAP)로 먼저 바꾸고, 그래도 한글이면 번역합니다.
+    """
+    for key in ("author", "authorRole"):
+        v = b.get(key)
+        if not isinstance(v, str) or not HANGUL.search(v):
+            continue
+        fixed = AUTHOR_MAP.get(lang, {}).get(v.strip())
+        if not fixed:
+            tr = tr_units([v], lang)[0].strip()
+            fixed = tr if tr and not HANGUL.search(tr) else ""
+        b[key] = fixed or (HOUSE_NAME[lang] if key == "author" else "")
+    d = b.get("disclaimer")
+    if isinstance(d, str) and HANGUL.search(d):
+        tr = tr_units([d], lang)[0].strip()
+        if tr and not HANGUL.search(tr):
+            b["disclaimer"] = tr
+        else:
+            b["disclaimer"] = ""
+
+
 def apply_native(b: dict, block: dict, lang: str) -> None:
     """기사 사본(b)을 직접 쓴 원고로 바꿔 넣습니다(번역을 거치지 않음)."""
     b["title"] = (block.get("title") or "").strip()
@@ -345,6 +390,9 @@ def apply_native(b: dict, block: dict, lang: str) -> None:
     for key in ("author", "authorRole"):
         if block.get(key):
             b[key] = block[key]
+    # 바이라인·팀명·면책문 — 직접 쓴 원고가 한국어를 그대로 달고 오는 일이 있습니다.
+    # (2026-12-13~14 발행분 외국어판 기사 여러 쪽에 '인사이트 브리프 편집실'이 남았습니다.)
+    localize_byline(b, lang)
     b["body"] = fix_body(block.get("body") or "")
     # 직접 쓴 원고라도 확정 용어(고정 표기)는 한 번 더 맞춘다.
     for key in ("title", "deck", "body"):
