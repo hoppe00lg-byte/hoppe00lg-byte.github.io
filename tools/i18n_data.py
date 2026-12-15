@@ -360,6 +360,52 @@ def localize_byline(b: dict, lang: str) -> None:
             b["disclaimer"] = ""
 
 
+def apply_fixes_deep(obj, lang):
+    """구조 안 모든 문자열에 확정 표기(fixes.json)를 적용합니다."""
+    if isinstance(obj, dict):
+        for k, v in obj.items():
+            if isinstance(v, str):
+                obj[k] = apply_fixes(v, lang)
+            else:
+                apply_fixes_deep(v, lang)
+    elif isinstance(obj, list):
+        for i, v in enumerate(obj):
+            if isinstance(v, str):
+                obj[i] = apply_fixes(v, lang)
+            else:
+                apply_fixes_deep(v, lang)
+    return obj
+
+
+def translate_hangul_strings(obj, lang, skip=("url", "id", "code", "date", "published", "publishedAt")):
+    """구조 안에서 한국어가 남은 문자열만 그 언어로 옮깁니다(주소·식별자는 그대로).
+
+    직접 쓴 외국어 원고(native variant)가 factCheck 를 주지 않으면 한국어판 factCheck 가
+    그대로 남습니다 — 2026-12-15 외국어판 '팩트체크 & 출처' 표가 통째로 한국어였던 원인입니다.
+    """
+    if isinstance(obj, dict):
+        for k, v in list(obj.items()):
+            if k in skip:
+                continue
+            if isinstance(v, str):
+                if HANGUL.search(v):
+                    out = tr_units([v], lang)[0]
+                    if out and not HANGUL.search(out):
+                        obj[k] = out
+            else:
+                translate_hangul_strings(v, lang, skip)
+    elif isinstance(obj, list):
+        for i, v in enumerate(obj):
+            if isinstance(v, str):
+                if HANGUL.search(v):
+                    out = tr_units([v], lang)[0]
+                    if out and not HANGUL.search(out):
+                        obj[i] = out
+            else:
+                translate_hangul_strings(v, lang, skip)
+    return obj
+
+
 def apply_native(b: dict, block: dict, lang: str) -> None:
     """기사 사본(b)을 직접 쓴 원고로 바꿔 넣습니다(번역을 거치지 않음)."""
     b["title"] = (block.get("title") or "").strip()
@@ -405,15 +451,21 @@ def apply_native(b: dict, block: dict, lang: str) -> None:
     # 직접 쓴 원고가 자기 언어의 출처 목록을 주면 그대로 씁니다(한국어 출처를 남기지 않음).
     if isinstance(block.get("sources"), list) and block["sources"]:
         b["sources"] = [x for x in block["sources"] if isinstance(x, dict)]
-    else:
-        # 자료 이름("연합뉴스 산업" 등)은 화면 '팩트체크 & 출처' 표에 그대로 보이므로 그 언어로 옮긴다.
-        # 주소(url)·날짜는 사실 정보라 그대로 둔다.
-        if isinstance(b.get("sources"), list) and b["sources"]:
-            names = [s.get("name") or "" if isinstance(s, dict) else "" for s in b["sources"]]
-            tr = tr_units(names, lang)
-            for s, n in zip(b["sources"], tr):
-                if isinstance(s, dict) and n:
-                    s["name"] = n
+    # 원고가 준 출처라도 이름·설명에 한국어가 남아 있으면 그 언어로 옮깁니다.
+    # (2026-12-15: shipbuilding 기사 '팩트체크 & 출처' 표가 통째로 한국어였습니다.
+    #  원고의 sources 를 그대로 쓰는 경로가 이름·설명 번역을 건너뛰었습니다.)
+    if isinstance(b.get("sources"), list) and b["sources"]:
+        names = [s.get("name") or "" if isinstance(s, dict) else "" for s in b["sources"]]
+        notes = [s.get("note") or "" if isinstance(s, dict) else "" for s in b["sources"]]
+        tr = tr_units([x for x in names + notes if HANGUL.search(x or "")], lang)
+        table = {src: out for src, out in zip([x for x in names + notes if HANGUL.search(x or "")], tr)}
+        for i, s in enumerate(b["sources"]):
+            if not isinstance(s, dict):
+                continue
+            if table.get(names[i]):
+                s["name"] = table[names[i]]
+            if i < len(notes) and table.get(notes[i]):
+                s["note"] = table[notes[i]]
     fc = block.get("factCheck")
     if isinstance(fc, dict):
         b["factCheck"] = {
@@ -423,6 +475,11 @@ def apply_native(b: dict, block: dict, lang: str) -> None:
             "unconfirmed": [x for x in (fc.get("unconfirmed") or []) if isinstance(x, str)][:4],
             "sources": b.get("sources") or [],
         }
+    else:
+        # 원고가 factCheck 를 주지 않으면 한국어판 factCheck 가 그대로 남는다 — 옮겨 둔다.
+        b["factCheck"] = translate_hangul_strings(b.get("factCheck") or {}, lang)
+    # 원고가 준 factCheck 에도 확정 표기를 적용한다(기계번역이 남긴 한국어 어구 등).
+    b["factCheck"] = apply_fixes_deep(b.get("factCheck") or {}, lang)
 
 
 def category_labels(lang: str) -> dict:
