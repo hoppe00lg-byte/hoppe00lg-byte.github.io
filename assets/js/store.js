@@ -23,6 +23,7 @@
 
   /* 상단 날짜 — store.js 를 쓰는 페이지는 app.js 를 부르지 않으므로 여기서 채웁니다. */
   (function fillDate() {
+    if (window.IBToday) { window.IBToday.refresh(); return; }
     var el = document.getElementById('today-date');
     if (!el) return;
     try {

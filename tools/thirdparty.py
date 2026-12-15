@@ -34,6 +34,7 @@ CHAT_END = "<!-- /IB:CHAT-FLOAT -->"
 WIDGETS_VER = "20261126a"
 VENDORS_VER = "20261126a"
 CHAT_VER = "20261124c"
+TODAY_VER = "20261215a"
 
 # Google Analytics 4 — insightbriefnews.com 웹 스트림(2026-11-26 발급)
 GA4_ID = "G-GXYJ52M3GC"
@@ -65,6 +66,8 @@ def prefix_for(rel_path):
 def head_block(prefix):
     return (
         f'{VENDOR_MARK}\n'
+        # 상단 '오늘 날짜' — 정적 날짜를 방문 시점 날짜로 덮어씁니다(전 페이지 공통).
+        f'<script src="{prefix}assets/js/today-date.js?v={TODAY_VER}" defer></script>\n'
         f'<!-- Google Analytics 4 (insightbriefnews.com web stream) -->\n'
         f'<script async src="https://www.googletagmanager.com/gtag/js?id={GA4_ID}"></script>\n'
         f'<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}'

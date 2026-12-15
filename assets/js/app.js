@@ -2674,9 +2674,13 @@
 
     var dateEl = $('#today-date');
     if (dateEl) {
-      try {
-        dateEl.textContent = new Intl.DateTimeFormat('ko-KR', { year: 'numeric', month: 'long', day: 'numeric', weekday: 'long' }).format(new Date());
-      } catch (e) { dateEl.textContent = ''; }
+      if (window.IBToday) {
+        window.IBToday.refresh();
+      } else {
+        try {
+          dateEl.textContent = new Intl.DateTimeFormat('ko-KR', { year: 'numeric', month: 'long', day: 'numeric', weekday: 'long' }).format(new Date());
+        } catch (e) { dateEl.textContent = ''; }
+      }
     }
 
     /* 상단 내비는 5개 대표 메뉴로 각 페이지 HTML 에 정적으로 들어 있습니다

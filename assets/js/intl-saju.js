@@ -426,14 +426,8 @@
       render(chart);
     });
 
-    /* 오늘 날짜 표기는 공통 스크립트가 처리합니다. */
-    if (L === 'ja' || L === 'zh') {
-      var td = document.querySelector('#today-date');
-      if (td) {
-        var now = new Date();
-        td.textContent = now.getFullYear() + '年' + (now.getMonth() + 1) + '月' + now.getDate() + '日';
-      }
-    }
+    /* 오늘 날짜 표기는 공통 스크립트(today-date.js)가 처리합니다. */
+    if (window.IBToday) window.IBToday.refresh();
   }
 
   boot();

@@ -486,9 +486,13 @@
     bind();
     var d = $('#today-date');
     if (d) {
-      try {
-        d.textContent = new Intl.DateTimeFormat('ko-KR', { year: 'numeric', month: 'long', day: 'numeric', weekday: 'long' }).format(new Date());
-      } catch (e) { /* noop */ }
+      if (window.IBToday) {
+        window.IBToday.refresh();
+      } else {
+        try {
+          d.textContent = new Intl.DateTimeFormat('ko-KR', { year: 'numeric', month: 'long', day: 'numeric', weekday: 'long' }).format(new Date());
+        } catch (e) { /* noop */ }
+      }
     }
     loadSnapshot().then(liveCheck);
   }

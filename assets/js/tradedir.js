@@ -19,6 +19,7 @@
 
   /* 상단 날짜 — 이 페이지는 app.js 를 부르지 않으므로 여기서 채웁니다. */
   (function () {
+    if (window.IBToday) { window.IBToday.refresh(); return; }
     var el = document.getElementById('today-date');
     if (!el) return;
     try {

@@ -1377,6 +1377,16 @@ def main():
     except Exception as e:
         warnings.append(f"홈 정적 h1·톱기사 블록: {e}")
 
+    # 상단 '오늘 날짜' — 정적 HTML 의 날짜를 빌드한 날로 다시 씁니다(멱등).
+    # 방문 시점 갱신은 전 페이지 공통 assets/js/today-date.js 가 합니다.
+    # 다국어 빌드·홈 정적 블록이 페이지를 다시 쓰므로 그 뒤에 돌립니다.
+    try:
+        sys.path.insert(0, os.path.join(ROOT, "tools"))
+        import today_date
+        today_date.sync(quiet=False)
+    except Exception as e:
+        warnings.append(f"상단 오늘 날짜를 맞추지 못했습니다: {e}")
+
     # --ping : 빌드 직후 새 URL 을 IndexNow(Bing·야후·DuckDuckGo·네이버)로 바로 알립니다.
     if "--ping" in sys.argv:
         try:

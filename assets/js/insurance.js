@@ -1192,6 +1192,7 @@
 
   /* 상단 날짜 — 정적 HTML 의 빌드 시점 날짜 대신 오늘 날짜로 */
   (function todayDate() {
+    if (window.IBToday) { window.IBToday.refresh(); return; }
     var el = document.getElementById('today-date');
     if (!el || !window.Intl || !Intl.DateTimeFormat) return;
     try {
