@@ -1,5 +1,258 @@
 [
  {
+  "id": "sideproject-hn-cost-700-20261216",
+  "category": "investigative",
+  "title": "$700 and EUR 20,100 — one person in 84 replies published a cost",
+  "deck": "$700, 15, 1. The median monthly revenue across 30 Hacker News side projects that disclosed a figure, the number of those reports that gave a revenue number, and the number of 84 replies that put a cost in writing. We recounted the threads and followed the one founder who published a full cost ledger to a EUR 5,800 loss.",
+  "date": "2026-12-16",
+  "sample": false,
+  "author": "Insight Brief Editorial",
+  "authorRole": "Investigations Desk",
+  "publishedAt": "2026-12-16T07:00:00+09:00",
+  "readMinutes": 7,
+  "tags": [
+   "side project",
+   "Hacker News",
+   "costs",
+   "monthly revenue",
+   "MRR",
+   "solo founder",
+   "subscription conversion",
+   "app store fees",
+   "AI tool costs",
+   "self-reported data"
+  ],
+  "views": 0,
+  "featured": true,
+  "cover": {
+   "label": "SIDE PROJECT FILE 02",
+   "word": "COST"
+  },
+  "coverImage": "/assets/img/articles/sideproject-hn-cost-700-20261216.jpg",
+  "summary": [
+   "Four Ask HN threads produced 84 top-level replies and, by the analyst's filter, 30 first-hand project reports; 15 stated a monthly revenue figure, with a median of $700 and a range of $0 to about $12,000. We reopened the four threads through the HN Algolia API on 16 December 2026 and counted 15, 32, 25 and 12 replies, 84 in total.",
+   "One reply in those 84 carried a cost figure with numbers in it (the analyst counted two). The solo founder of the meal-logging app Mahlzait published EUR 20,100 in spending against EUR 22,000 in gross revenue: EUR 14,300 after store fees and VAT, a EUR 5,800 loss even with his own time valued at zero.",
+   "$700 is 931,770 won at Hana Bank's 15 December 2026 quote of 1,331.10 won per dollar, and 605,650 won after a 35 percent fee deduction. The sample is English-language posts by people who published revenue, so it is not a success rate, and hidden costs do not prove large costs."
+  ],
+  "body": "$700, 15, 1. The median monthly revenue across 30 Hacker News side projects that disclosed a figure, the number of those reports that stated a monthly revenue number, and the number of the 84 replies behind the same sample that put a cost figure in writing. This article returns to the original threads to count how the cost column of a side-project revenue post stays empty.\n\nRevenue gets reported; costs almost never do. In an analysis published on DEV Community on 6 December 2026, developer Yvoo collected every top-level reply the Hacker News Algolia API returned for four Ask HN threads. The 84 replies produced 30 first-hand project reports, of which 15 stated a monthly revenue figure, and two replies carried a cost figure, the author wrote. We reopened the four threads through the same API on 16 December 2026 and counted 15, 32, 25 and 12 top-level replies, 84 in total, matching the original.\n\n## Half of the sample reports revenue; one person reports cost\n\nThe four threads ask about side projects above $500 a month (29 October 2026, 15 replies), micro-SaaS introductions (6 September 2026, 32), people making a living from a paid API (31 May 2025, 25) and non-subscription businesses (31 October 2025, 12). The titles are filters themselves, so the 84 replies describe who answered these four questions, not the distribution of side projects.\n\nReading all 84 replies for a cost figure with a number in it, we found one. The operator of a niche analytics service at $4,000 MRR listed \"about 4 months of $200 claude\", \"about $700 of proxies since launch\" and a tuned bare-metal Hetzner server (reply 50293624). A developer running a free job-scanning service with 300,000 postings wrote only that it \"does cost me money to run\". Yvoo counted two; we could confirm one that carries a number.\n\n| Item | Value | As of |\n| --- | --- | --- |\n| Top-level replies | 84 (15, 32, 25, 12) | rechecked 16 Dec 2026 |\n| First-hand project reports | 30 | 6 Dec 2026 |\n| Reports stating monthly revenue | 15 | same |\n| Median monthly revenue | $700 | same |\n| Revenue range | $0 to about $12,000 | same |\n| Replies stating a cost in figures | 1 to 2 | same |\n| Median swing of the 15 reports | $600 to $1,350 | one report more or less |\n| Won per dollar | 1,331.10 | Hana Bank, 15 Dec 2026 11:14 |\n\n## What does the $700 median actually measure?\n\nThe 15 values run from $0 (memoryhole) to about $12,000 (PDFShift), with $38, around $200, $300, EUR 500, EUR 2,000-plus, $2,700, $4,000, $5,000 and $10,000 in between. Sorting the same 15 figures puts $700 at the eighth position, the same median Yvoo reported.\n\nTwo caveats are built in. Dollars and euros sit side by side with no conversion, and with 15 points the median moves between $600 and $1,350 if one report is added or removed, a fragility the author states himself. The window runs from February 2025 to November 2026, and apart from a single $0 report, shut-down projects are barely present.\n\nChange the channel and the number changes. The 290 Reddit posts we examined on 9 December 2026 had a median of $2,500, 3.6 times the Hacker News figure. Both samples contain only people who published revenue, so neither is a success rate for side projects.\n\n## Why did the one founder who published costs lose EUR 5,800?\n\nThe clearest cost ledger sits outside Hacker News. Ruslan Adilgereev, who builds the photo-based meal-logging app Mahlzait alone, posted his accounts on Reddit's r/SaaS: EUR 7,514 on Google Ads and EUR 5,356 on Apple Search Ads, EUR 12,870 together; EUR 3,900 on Google Cloud; EUR 3,000 on Cursor and Claude Code; EUR 360 on RevenueCat and developer accounts. Total spending came to EUR 20,100. Gross revenue over the period was about EUR 22,000, but after Apple and Google's cuts and value-added tax he received about EUR 14,300. Valuing his own time at zero, that is a EUR 5,800 loss.\n\n![](/assets/img/articles/sideproject-hn-cost-700-20261216.jpg)\n\nA solo developer at a home desk late at night, reconciling card statements and receipts against a laptop ledger. Side-project write-ups record revenue; server, ad and tool costs rarely survive as numbers.\n\nHe also disclosed 13,300 installs, 678 active subscriptions and about $2,200 in MRR. Each app open cost about EUR 1 in ads and each paying customer about EUR 22. Apple Search Ads never broke even in any month, and in June he spent nearly EUR 2,000 to recoup about 40 percent. The monthly cloud bill ran EUR 800 to 1,200, more than 80 percent of it model calls. MakerGain checked TrustMRR's public RevenueCat snapshot on 1 December 2026 and found MRR of $2,991 across 901 subscriptions.\n\nThe opposite extreme exists. Steve Hanov, who runs websequencediagrams.com among other products, wrote in a 2026 blog post that he runs several $10K MRR companies on a $5 to $10 a month VPS and a Copilot bill that \"barely touches $60 a month\". OPC Report described on 3 December 2026 how Shaun Donnelly spent under $1,000 in cash over six years and reached $5,000 a month with 500,000 downloads. Cost structures can differ by two orders of magnitude, and costs being hidden does not mean costs are large.\n\n## Why do 30,000 users become 500 paying customers?\n\nThe team behind a Trello power-up disclosed on Hacker News on 12 September 2025: 30,000-plus installs, thousands of daily users and more than 500 paying customers at $10 per workspace. Users who worked in it every day while it was free vanished overnight once billing started, and companies with 30-plus users chose a clunkier, unsupported tool over paying the price of two or three cappuccinos.\n\n> \"Even $10/month was a huge barrier.\"\n> — Hacker News, \"What 30k Free Users Taught Me About Charging $10/Month\", 12 September 2025\n\nThe same pattern shows up in one developer's sixth project. The author of AEO Checker, at EUR 500 MRR, listed his previous five: an app with 30 users made $0, one with 32,000 users made $0, and one with 22,000 users made EUR 9 (HN 44935238, 17 August 2025). Platform payments can also be cut off. On 15 November 2026 a small business wrote that after a $1 test payment saved a card, a $1,500 invoice led to its Stripe account being closed two days later and its appeal rejected the next day (HN 50510042).\n\n## What is left in a Korean bank account?\n\n$700 converts to 931,770 won at Hana Bank's quote of 1,331.10 won per dollar on 15 December 2026 at 11:14. Deducting app store fees and VAT at the 35 percent rate Mahlzait reported (EUR 22,000 to EUR 14,300) leaves 605,650 won, before advertising and server costs.\n\nThree things decide whether a figure is comparable: whether revenue is before or after platform fees, whether costs are monthly or cumulative, and which currency is meant. Mahlzait's EUR 20,100 is cumulative while its cloud bill is monthly. Side-project posts often leave the currency unstated, and one of the 15 Hacker News reports named none at all.\n\nThe sample is silent about something else as well. Only one of the 15 reports states $0, but people earning nothing do not post. The 84 replies are English-language community posts from May 2025 to October 2026, so there is no evidence here about how solo developers in Korea, China or Japan work. What remains is this: if the habit of reporting revenue and not costs crosses languages, the revenue proof we read is always half a ledger.\n\n### Frequently asked questions\n\n**Q. Can I trust the $700 median for Hacker News side projects?**\n\nA. It is the midpoint of 15 self-reported figures, so the range is wide. The author says one report more or less moves it between $600 and $1,350. It covers only people who published revenue, so it is not the median for side projects as a whole.\n\n**Q. Why is cost disclosure so rare?**\n\nA. One of the 84 replies carried a cost figure with a number. One reading is that revenue is a boast while costs expose a loss, but the data only establishes the difference in disclosure rates. Some projects, such as the $5 to $10 a month VPS stack, simply have costs too small to write down.\n\n**Q. What should I check to apply this in Korea?**\n\nA. Whether revenue is before or after app store fees and VAT, whether costs are monthly or cumulative, and the currency. $700 is 931,770 won at the 15 December 2026 rate, and 605,650 won after a 35 percent deduction.\n",
+  "sources": [
+   {
+    "name": "Yvoo — What 30 Hacker News Side-Project Reports Say About Revenue, Costs and Pitfalls (2025-2026), DEV Community",
+    "date": "2026-12-06",
+    "url": "https://dev.to/yvoolab/what-30-hacker-news-side-project-reports-say-about-revenue-costs-and-pitfalls-2025-2026-54og",
+    "note": "Method (HN Algolia API, 6 Dec 2026), 84 top-level replies, 30 project reports, 15 revenue figures, median $700, range $0 to about $12,000, $600 to $1,350 with one report more or less, 2 cost figures, five recurring pitfalls"
+   },
+   {
+    "name": "Hacker News — Ask HN: Do you have side-projects that generate >$500 revenue/month? (id 50293459)",
+    "date": "2026-10-29",
+    "url": "https://news.ycombinator.com/item?id=50293459",
+    "note": "15 top-level replies, recounted through the Algolia API on 16 Dec 2026"
+   },
+   {
+    "name": "Hacker News — Ask HN: Show your micro-SaaS (id 49590656)",
+    "date": "2026-09-06",
+    "url": "https://news.ycombinator.com/item?id=49590656",
+    "note": "32 top-level replies recounted"
+   },
+   {
+    "name": "Hacker News — Ask HN: Anyone making a living from a paid API? (id 44144473)",
+    "date": "2025-05-31",
+    "url": "https://news.ycombinator.com/item?id=44144473",
+    "note": "25 top-level replies recounted"
+   },
+   {
+    "name": "Hacker News — Ask HN: Is anybody running a successful non-subscription business? (id 45769481)",
+    "date": "2025-10-31",
+    "url": "https://news.ycombinator.com/item?id=45769481",
+    "note": "12 top-level replies recounted; the four threads total 84"
+   },
+   {
+    "name": "Hacker News reply 50293624 — cost breakdown of a $4,000 MRR niche analytics service",
+    "date": "2026-10-29",
+    "url": "https://news.ycombinator.com/item?id=50293624",
+    "note": "\"about 4 months of $200 claude\", \"about $700 of proxies since launch\", a tuned Hetzner bare-metal server: the only cost item with numbers we could confirm in the 84 replies"
+   },
+   {
+    "name": "Hacker News — What 30k Free Users Taught Me About Charging $10/Month (id 45220070)",
+    "date": "2025-09-12",
+    "url": "https://news.ycombinator.com/item?id=45220070",
+    "note": "Trello power-up: 30,000-plus installs, 500-plus paying customers, $10 per workspace, \"even $10/month was a huge barrier\""
+   },
+   {
+    "name": "Hacker News — My First $500 MRR – My thoughts and learnings (id 44935238)",
+    "date": "2025-08-17",
+    "url": "https://news.ycombinator.com/item?id=44935238",
+    "note": "Sixth project AEO Checker: 3,000 users, EUR 500 MRR; earlier projects: 30 users $0, 32,000 users $0, 22,000 users EUR 9"
+   },
+   {
+    "name": "Hacker News — My 2 year journey to building a successful product ($2,700 MRR) (id 43049081)",
+    "date": "2025-02-14",
+    "url": "https://news.ycombinator.com/item?id=43049081",
+    "note": "Original post behind the $2,700 (Buildpad) figure among the 15 revenue reports"
+   },
+   {
+    "name": "Hacker News — Ask HN: Stripe closed us after one $1,500 invoice and never asked for evidence (id 50510042)",
+    "date": "2026-11-15",
+    "url": "https://news.ycombinator.com/item?id=50510042",
+    "note": "$1 test payment saved a card, a $1,500 invoice was blocked, the account closed two days later and the appeal was rejected the next day (\"unacceptable level of risk\")"
+   },
+   {
+    "name": "Steve Hanov — How I run multiple $10K MRR companies on a $20/month tech stack (2026)",
+    "date": "2026",
+    "url": "https://stevehanov.ca/blog/how-i-run-multiple-10k-mrr-companies-on-a-20month-tech-stack",
+    "note": "VPS at $5 to $10 a month (Linode, DigitalOcean), Copilot bill under about $60 a month, a $900 used GPU for batch AI: the low-cost extreme"
+   },
+   {
+    "name": "MakerGain — Google Ads cost about 1 euro per app open (Mahlzait accounts, 1 Dec 2026)",
+    "date": "2026-12-01",
+    "url": "https://makergain.com/en/makers/ruslan-adilgereev-mahlzait/",
+    "note": "Ads 12,870 + cloud 3,900 + tools 3,000 + accounts 360 = EUR 20,100; gross EUR 22,000; EUR 14,300 after fees and VAT; loss EUR 5,800; 13,300 installs, 678 subscriptions, $2,200 MRR; EUR 1 per open, EUR 22 per paying customer; cloud EUR 800 to 1,200 a month"
+   },
+   {
+    "name": "Reddit r/SaaS — Too good to be true? 13k installs, 47 stars, $2.2k MRR (u/SuspiciousSoftware74, 2026)",
+    "date": "2026",
+    "url": "https://www.reddit.com/r/SaaS/comments/1wy4wbu/",
+    "note": "The Mahlzait founder's own retrospective"
+   },
+   {
+    "name": "TrustMRR — Mahlzait (public RevenueCat snapshot, checked 1 Dec 2026)",
+    "date": "2026-12-01",
+    "url": "https://trustmrr.com/startup/mahlzait.md",
+    "note": "MRR $2,991, 901 subscriptions, $4,695 over 30 days, $33,681 cumulative, $4,715 in November"
+   },
+   {
+    "name": "OPC Report — 5 Days to Build, $5,000 a Month: The Slow-Burn Solo App Play (3 Dec 2026)",
+    "date": "2026-12-03",
+    "url": "https://opcreport.cn/opc-report-2026-12-03-1150/",
+    "note": "Shaun Donnelly (UK): first version in five days in May 2020, under $1,000 in cash over six years including the $99 a year developer account, 500,000-plus downloads, 50,000 monthly active users, $5,000 a month"
+   },
+   {
+    "name": "Insight Brief — The $10,000 wall (9 Dec 2026)",
+    "date": "2026-12-09",
+    "url": "https://insightbriefnews.com/en/a/sideproject-mrr-290-median-20261209.html",
+    "note": "Median of $2,500 across 290 Reddit revenue posts, used here to compare how the sample changes by channel"
+   },
+   {
+    "name": "Hana Bank FX quote No. 178 (15 Dec 2026, 11:14, base rate)",
+    "date": "2026-12-15",
+    "url": "https://www.kebhana.com",
+    "note": "1,331.10 won per dollar; the $700 conversion (931,770 won) and the 35 percent deduction (605,650 won) are our calculations"
+   }
+  ],
+  "factCheck": {
+   "title": "Fact check and sources",
+   "note": "The 84 replies, 30 reports, 15 revenue figures, the $700 median, the $0 to about $12,000 range, the $600 to $1,350 swing and the two cost figures come from Yvoo's analysis published on DEV Community on 6 December 2026. We recounted the top-level replies of all four threads through the Hacker News Algolia API on 16 December 2026 (15, 32, 25, 12) and re-sorted the 15 revenue values to reach the same $700 median. In the 84 replies, one carried a cost figure with numbers (reply 50293624); a second said the service costs money without giving a figure. Mahlzait's revenue and costs are the founder's own figures posted on r/SaaS, cross-checked against TrustMRR's public RevenueCat snapshot of 1 December 2026. The Trello power-up, AEO Checker, Stripe closure, Steve Hanov's stack and Shaun Donnelly's $1,000 were each checked at the original. The 84 replies are self-reported posts in English-language communities that only include people who published revenue, so they cannot be read as a success rate or a cost benchmark for side projects as a whole.",
+   "confirmed": [],
+   "unconfirmed": [],
+   "sources": [
+    {
+     "name": "Yvoo — What 30 Hacker News Side-Project Reports Say About Revenue, Costs and Pitfalls (2025-2026), DEV Community",
+     "date": "2026-12-06",
+     "url": "https://dev.to/yvoolab/what-30-hacker-news-side-project-reports-say-about-revenue-costs-and-pitfalls-2025-2026-54og",
+     "note": "Method (HN Algolia API, 6 Dec 2026), 84 top-level replies, 30 project reports, 15 revenue figures, median $700, range $0 to about $12,000, $600 to $1,350 with one report more or less, 2 cost figures, five recurring pitfalls"
+    },
+    {
+     "name": "Hacker News — Ask HN: Do you have side-projects that generate >$500 revenue/month? (id 50293459)",
+     "date": "2026-10-29",
+     "url": "https://news.ycombinator.com/item?id=50293459",
+     "note": "15 top-level replies, recounted through the Algolia API on 16 Dec 2026"
+    },
+    {
+     "name": "Hacker News — Ask HN: Show your micro-SaaS (id 49590656)",
+     "date": "2026-09-06",
+     "url": "https://news.ycombinator.com/item?id=49590656",
+     "note": "32 top-level replies recounted"
+    },
+    {
+     "name": "Hacker News — Ask HN: Anyone making a living from a paid API? (id 44144473)",
+     "date": "2025-05-31",
+     "url": "https://news.ycombinator.com/item?id=44144473",
+     "note": "25 top-level replies recounted"
+    },
+    {
+     "name": "Hacker News — Ask HN: Is anybody running a successful non-subscription business? (id 45769481)",
+     "date": "2025-10-31",
+     "url": "https://news.ycombinator.com/item?id=45769481",
+     "note": "12 top-level replies recounted; the four threads total 84"
+    },
+    {
+     "name": "Hacker News reply 50293624 — cost breakdown of a $4,000 MRR niche analytics service",
+     "date": "2026-10-29",
+     "url": "https://news.ycombinator.com/item?id=50293624",
+     "note": "\"about 4 months of $200 claude\", \"about $700 of proxies since launch\", a tuned Hetzner bare-metal server: the only cost item with numbers we could confirm in the 84 replies"
+    },
+    {
+     "name": "Hacker News — What 30k Free Users Taught Me About Charging $10/Month (id 45220070)",
+     "date": "2025-09-12",
+     "url": "https://news.ycombinator.com/item?id=45220070",
+     "note": "Trello power-up: 30,000-plus installs, 500-plus paying customers, $10 per workspace, \"even $10/month was a huge barrier\""
+    },
+    {
+     "name": "Hacker News — My First $500 MRR – My thoughts and learnings (id 44935238)",
+     "date": "2025-08-17",
+     "url": "https://news.ycombinator.com/item?id=44935238",
+     "note": "Sixth project AEO Checker: 3,000 users, EUR 500 MRR; earlier projects: 30 users $0, 32,000 users $0, 22,000 users EUR 9"
+    },
+    {
+     "name": "Hacker News — My 2 year journey to building a successful product ($2,700 MRR) (id 43049081)",
+     "date": "2025-02-14",
+     "url": "https://news.ycombinator.com/item?id=43049081",
+     "note": "Original post behind the $2,700 (Buildpad) figure among the 15 revenue reports"
+    },
+    {
+     "name": "Hacker News — Ask HN: Stripe closed us after one $1,500 invoice and never asked for evidence (id 50510042)",
+     "date": "2026-11-15",
+     "url": "https://news.ycombinator.com/item?id=50510042",
+     "note": "$1 test payment saved a card, a $1,500 invoice was blocked, the account closed two days later and the appeal was rejected the next day (\"unacceptable level of risk\")"
+    },
+    {
+     "name": "Steve Hanov — How I run multiple $10K MRR companies on a $20/month tech stack (2026)",
+     "date": "2026",
+     "url": "https://stevehanov.ca/blog/how-i-run-multiple-10k-mrr-companies-on-a-20month-tech-stack",
+     "note": "VPS at $5 to $10 a month (Linode, DigitalOcean), Copilot bill under about $60 a month, a $900 used GPU for batch AI: the low-cost extreme"
+    },
+    {
+     "name": "MakerGain — Google Ads cost about 1 euro per app open (Mahlzait accounts, 1 Dec 2026)",
+     "date": "2026-12-01",
+     "url": "https://makergain.com/en/makers/ruslan-adilgereev-mahlzait/",
+     "note": "Ads 12,870 + cloud 3,900 + tools 3,000 + accounts 360 = EUR 20,100; gross EUR 22,000; EUR 14,300 after fees and VAT; loss EUR 5,800; 13,300 installs, 678 subscriptions, $2,200 MRR; EUR 1 per open, EUR 22 per paying customer; cloud EUR 800 to 1,200 a month"
+    },
+    {
+     "name": "Reddit r/SaaS — Too good to be true? 13k installs, 47 stars, $2.2k MRR (u/SuspiciousSoftware74, 2026)",
+     "date": "2026",
+     "url": "https://www.reddit.com/r/SaaS/comments/1wy4wbu/",
+     "note": "The Mahlzait founder's own retrospective"
+    },
+    {
+     "name": "TrustMRR — Mahlzait (public RevenueCat snapshot, checked 1 Dec 2026)",
+     "date": "2026-12-01",
+     "url": "https://trustmrr.com/startup/mahlzait.md",
+     "note": "MRR $2,991, 901 subscriptions, $4,695 over 30 days, $33,681 cumulative, $4,715 in November"
+    },
+    {
+     "name": "OPC Report — 5 Days to Build, $5,000 a Month: The Slow-Burn Solo App Play (3 Dec 2026)",
+     "date": "2026-12-03",
+     "url": "https://opcreport.cn/opc-report-2026-12-03-1150/",
+     "note": "Shaun Donnelly (UK): first version in five days in May 2020, under $1,000 in cash over six years including the $99 a year developer account, 500,000-plus downloads, 50,000 monthly active users, $5,000 a month"
+    },
+    {
+     "name": "Insight Brief — The $10,000 wall (9 Dec 2026)",
+     "date": "2026-12-09",
+     "url": "https://insightbriefnews.com/en/a/sideproject-mrr-290-median-20261209.html",
+     "note": "Median of $2,500 across 290 Reddit revenue posts, used here to compare how the sample changes by channel"
+    },
+    {
+     "name": "Hana Bank FX quote No. 178 (15 Dec 2026, 11:14, base rate)",
+     "date": "2026-12-15",
+     "url": "https://www.kebhana.com",
+     "note": "1,331.10 won per dollar; the $700 conversion (931,770 won) and the 35 percent deduction (605,650 won) are our calculations"
+    }
+   ]
+  },
+  "disclaimer": "This article is based on Hacker News threads, individual posts and blogs, and founders' own published accounts up to 16 December 2026. Every amount is self-reported and has not been audited by us. The exchange rate is Hana Bank's quote of 15 December 2026, and the conversions and deductions are our calculations. Decisions about side projects or starting a business should rest on your own cost structure and contract terms.",
+  "lang": "ko"
+ },
+ {
   "id": "gemini-cache-write-125-20261215",
   "category": "ai",
   "title": "1.25x, double, five minutes — the two dates Google's AI bill goes up",

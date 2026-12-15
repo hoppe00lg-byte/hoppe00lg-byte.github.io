@@ -1,5 +1,258 @@
 [
  {
+  "id": "sideproject-hn-cost-700-20261216",
+  "category": "investigative",
+  "title": "700美元与20,100欧元——84条评论里只有一人写了成本",
+  "deck": "700美元、15件、1件。这是Hacker News上公布收入的30个副业项目的月收入中位数、写明收入的报告数，以及84条评论中以金额写出成本的评论数。我们重新点数了四个原帖，并追到唯一公开完整账本、最终亏损5,800欧元的创始人。",
+  "date": "2026-12-16",
+  "sample": false,
+  "author": "Insight Brief 编辑部",
+  "authorRole": "调查报道组",
+  "publishedAt": "2026-12-16T07:00:00+09:00",
+  "readMinutes": 7,
+  "tags": [
+   "副业",
+   "Hacker News",
+   "成本",
+   "月收入",
+   "MRR",
+   "独立开发者",
+   "订阅转化",
+   "应用商店抽成",
+   "AI工具成本",
+   "自报数据"
+  ],
+  "views": 0,
+  "featured": true,
+  "cover": {
+   "label": "SIDE PROJECT FILE 02",
+   "word": "COST"
+  },
+  "coverImage": "/assets/img/articles/sideproject-hn-cost-700-20261216.jpg",
+  "summary": [
+   "四个Ask HN帖共得到84条顶层评论，按分析者的筛选得到30份第一手项目报告，其中15份写明月收入，中位数700美元，区间从0美元到约1.2万美元。我们于2026年12月16日经HN的Algolia API重开四个帖，顶层评论为15、32、25、12条，合计84条。",
+   "84条评论中只有一条写出带数字的成本（原作者计为两条）。拍照记餐应用Mahlzait的独自开发者公布了20,100欧元支出与22,000欧元总收入：扣除商店抽成与增值税后到手14,300欧元，即使把本人时间算作零，仍亏损5,800欧元。",
+   "700美元按2026年12月15日韩亚银行1美元兑1,331.10韩元合93万1,770韩元，扣35%费用后为60万5,650韩元。样本是英语圈公开收入者的帖子，不是成功率，成本被隐藏也不等于成本巨大。"
+  ],
+  "body": "700美元、15件、1件。这是Hacker News上公布收入的30个副业项目的月收入中位数、其中写明月收入的报告数，以及同一批84条评论中以具体金额写出成本的评论数。本文回到原始帖，重新点数副业收入帖里空着的成本一栏。\n\n收入有人公布，成本几乎没人公布。开发者Yvoo于2026年12月6日在DEV Community发布分析，用Hacker News的Algolia API抓取四个Ask HN帖的全部顶层评论：84条评论中筛出30份第一手项目报告，其中15份写明月收入；作者称有两条评论提到成本。我们于2026年12月16日用同一API重新打开这四个帖，顶层评论分别为15、32、25、12条，合计84条，与原文一致。\n\n## 一半样本写收入，只有一人写成本\n\n四个帖分别问：月收入超过500美元的副业（2026年10月29日，15条评论）、介绍自己的micro-SaaS（2026年9月6日，32条）、靠付费API生活的人（2025年5月31日，25条）、非订阅制生意（2025年10月31日，12条）。标题本身就是筛子，所以84条评论描述的是回答这四个问题的人，而不是副业的分布。\n\n我们逐条读完84条评论，寻找带数字的成本，只找到一条。一位月收入4,000美元的细分分析服务运营者列出了\"四个月每月200美元的Claude\"\"上线以来约700美元的代理\"和一台调优过的Hetzner独立服务器（评论50293624）。另一位运行免费招聘信息扫描服务（30万条职位）的开发者只写了\"确实要花钱\"。Yvoo计为两条，我们能确认为带数字的只有一条。\n\n| 项目 | 数值 | 基准日 |\n| --- | --- | --- |\n| 顶层评论 | 84条（15、32、25、12） | 2026-12-16复核 |\n| 第一手项目报告 | 30份 | 2026-12-06 |\n| 写明月收入的报告 | 15份 | 同上 |\n| 月收入中位数 | 700美元 | 同上 |\n| 收入区间 | 0美元至约1.2万美元 | 同上 |\n| 以金额写出成本的评论 | 1至2条 | 同上 |\n| 15份样本中位数的浮动 | 600至1,350美元 | 增减一份时 |\n| 美元兑韩元 | 1,331.10韩元 | 2026-12-15 11:14 韩亚银行 |\n\n## 700美元的中位数在衡量什么？\n\n15个数值从0美元（memoryhole）到约1.2万美元（PDFShift），中间有38美元、200美元左右、300美元、500欧元、2,000欧元以上、2,700美元、4,000美元、5,000美元和1万美元。把同样15个数排序，第八位正是700美元，与Yvoo的结果相同。\n\n两个前提写在数字里。美元与欧元未经换算并列，且样本只有15个，增减一份报告，中位数就在600至1,350美元之间移动，作者本人写明了这一脆弱性。时间跨度是2025年2月至2026年11月，除了一份0美元的报告，关门停掉的项目几乎不在样本里。\n\n换个渠道，数字就变。我们2026年12月9日分析的Reddit 290篇帖子，中位数是2,500美元，是Hacker News的3.6倍。两个样本都只包含公开收入的人，都不是副业的成功率。\n\n## 唯一公布成本的创始人为什么亏了5,800欧元？\n\n最清楚的账本在Hacker News之外。独自开发拍照记餐应用Mahlzait的Ruslan Adilgereev在Reddit的r/SaaS公布账目：Google广告7,514欧元、Apple搜索广告5,356欧元，广告合计12,870欧元；Google Cloud 3,900欧元；Cursor与Claude Code 3,000欧元；RevenueCat与开发者账号360欧元，总支出20,100欧元。同期总收入约22,000欧元，扣除苹果与谷歌抽成和增值税后实际到手约14,300欧元。即使把自己的人工算作零，仍亏损5,800欧元。\n\n![](/assets/img/articles/sideproject-hn-cost-700-20261216.jpg)\n\n深夜在家中的书桌前，独自开发者对着笔记本账本核对信用卡账单与收据。副业结案帖会写下收入，服务器、广告和工具成本却很少以数字留下。\n\n他还公布了安装量13,300次、付费订阅678份、月收入2,200美元。每次打开应用的广告成本约1欧元，获得一名付费用户约22欧元；Apple搜索广告没有一个月回本，6月花了近2,000欧元只收回约40%。每月云费用800至1,200欧元，其中八成以上是模型调用。MakerGain于2026年12月1日在TrustMRR的公开RevenueCat快照上确认，该应用月经常性收入为2,991美元、订阅901份。\n\n另一端同样存在。运营websequencediagrams.com等产品的Steve Hanov在2026年博客中写道，他用每月5至10美元的虚拟服务器和每月不到60美元的Copilot账单，运行多家月收入1万美元的公司。OPC Report在2026年12月3日介绍了Shaun Donnelly：六年现金支出不到1,000美元，靠应用商店推荐获得50万次下载和每月5,000美元收入。成本结构能相差两个数量级，成本被隐藏并不等于成本巨大。\n\n## 3万用户为什么只有500名付费？\n\n开发Trello扩展功能的团队于2025年9月12日在Hacker News公布：安装3万次以上、每日用户数千、付费客户500家以上，价格为每个工作区每月10美元。免费时每天在用的用户，一开收费当夜就消失了；即使用户超过30人的公司，也宁愿用笨拙而不被支持的工具，也不愿付两三杯卡布奇诺的钱。\n\n> \"连每月10美元都是巨大的门槛。\"\n> — Hacker News，《What 30k Free Users Taught Me About Charging $10/Month》，2025年9月12日\n\n同样的模式出现在一个人第六个项目里。做出500欧元月收入的AEO Checker作者这样总结前五个：30人使用的应用0美元，聚集3.2万用户的应用0美元，2.2万用户的应用9欧元（Hacker News 44935238，2025年8月17日）。平台支付也可能随时被切断。2026年11月15日一位小生意业主写道，用1美元测试付款保存卡片后，开出1,500美元账单，两天后Stripe账户被关闭，次日的申诉被拒（Hacker News 50510042）。\n\n## 换成韩国账户还剩多少？\n\n700美元按2026年12月15日11时14分韩亚银行1美元兑1,331.10韩元的报价，合93万1,770韩元。按Mahlzait公布的比例（2.2万欧元降至1.43万欧元，减少35%）扣除应用商店抽成与增值税，剩60万5,650韩元，这是广告费和服务器费之前的数字。\n\n判断数字能否比较，要看三点：收入是税前还是扣费后，成本是每月还是累计，货币是什么。Mahlzait的20,100欧元是累计，而云费用是每月。副业帖常常不写货币，Hacker News 15份报告中有一份连币种都没有。\n\n样本还有它不说的地方。15份报告里只有一份写0美元，但真正零收入的人不会发帖。84条评论是2025年5月至2026年10月的英语社区帖子，因此这里没有韩国、中国、日本独立开发者如何运作的证据。剩下的一点是：如果只报收入不报成本的习惯不分语言，我们看到的副业收入证明永远是半本账。\n\n### 常见问题\n\n**Q. Hacker News副业的月收入中位数700美元可信吗？**\n\nA. 这是15个自报数字的中点，区间很宽。原作者称增减一份报告就会让中位数在600至1,350美元之间移动。它只覆盖公开收入的人，不是所有副业的中位数。\n\n**Q. 为什么公布成本的案例这么少？**\n\nA. 84条评论中只有一条写出具体成本金额。一种解释是收入可以炫耀、成本会暴露亏损，但数据能确定的只是公布频率的差异。也有像每月5至10美元服务器那样，成本小到不值得写的项目。\n\n**Q. 想在韩国照此计算，应先确认什么？**\n\nA. 收入是税前还是扣除应用商店抽成和增值税后，成本是每月还是累计，以及币种。700美元按2026年12月15日汇率是93万1,770韩元，扣35%后是60万5,650韩元。\n",
+  "sources": [
+   {
+    "name": "Yvoo——《What 30 Hacker News Side-Project Reports Say About Revenue, Costs and Pitfalls (2025-2026)》，DEV Community",
+    "date": "2026-12-06",
+    "url": "https://dev.to/yvoolab/what-30-hacker-news-side-project-reports-say-about-revenue-costs-and-pitfalls-2025-2026-54og",
+    "note": "采集方法（HN Algolia API，2026年12月6日）、顶层评论84条、项目报告30份、收入数字15个、中位数700美元、区间0至约1.2万美元、增减一份为600至1,350美元、成本2条、五类反复出现的问题"
+   },
+   {
+    "name": "Hacker News——Ask HN: Do you have side-projects that generate >$500 revenue/month?（id 50293459）",
+    "date": "2026-10-29",
+    "url": "https://news.ycombinator.com/item?id=50293459",
+    "note": "顶层评论15条，2026年12月16日经Algolia API复核"
+   },
+   {
+    "name": "Hacker News——Ask HN: Show your micro-SaaS（id 49590656）",
+    "date": "2026-09-06",
+    "url": "https://news.ycombinator.com/item?id=49590656",
+    "note": "顶层评论32条复核"
+   },
+   {
+    "name": "Hacker News——Ask HN: Anyone making a living from a paid API?（id 44144473）",
+    "date": "2025-05-31",
+    "url": "https://news.ycombinator.com/item?id=44144473",
+    "note": "顶层评论25条复核"
+   },
+   {
+    "name": "Hacker News——Ask HN: Is anybody running a successful non-subscription business?（id 45769481）",
+    "date": "2025-10-31",
+    "url": "https://news.ycombinator.com/item?id=45769481",
+    "note": "顶层评论12条复核，四个帖合计84条"
+   },
+   {
+    "name": "Hacker News评论50293624——月收入4,000美元细分分析服务的成本明细",
+    "date": "2026-10-29",
+    "url": "https://news.ycombinator.com/item?id=50293624",
+    "note": "“四个月每月200美元的Claude”“上线以来约700美元的代理”、调优的Hetzner独立服务器——84条评论中唯一可确认的数字成本"
+   },
+   {
+    "name": "Hacker News——What 30k Free Users Taught Me About Charging $10/Month（id 45220070）",
+    "date": "2025-09-12",
+    "url": "https://news.ycombinator.com/item?id=45220070",
+    "note": "Trello扩展：安装3万次以上、付费客户500家以上、每工作区每月10美元、“连每月10美元都是巨大的门槛”"
+   },
+   {
+    "name": "Hacker News——My First $500 MRR – My thoughts and learnings（id 44935238）",
+    "date": "2025-08-17",
+    "url": "https://news.ycombinator.com/item?id=44935238",
+    "note": "第六个项目AEO Checker：3,000用户、500欧元月收入；此前：30用户0美元、3.2万用户0美元、2.2万用户9欧元"
+   },
+   {
+    "name": "Hacker News——My 2 year journey to building a successful product ($2,700 MRR)（id 43049081）",
+    "date": "2025-02-14",
+    "url": "https://news.ycombinator.com/item?id=43049081",
+    "note": "15份收入报告中2,700美元（Buildpad）一项的原帖"
+   },
+   {
+    "name": "Hacker News——Ask HN: Stripe closed us after one $1,500 invoice and never asked for evidence（id 50510042）",
+    "date": "2026-11-15",
+    "url": "https://news.ycombinator.com/item?id=50510042",
+    "note": "1美元测试付款保存卡片，1,500美元账单被拦截，两天后账户关闭，次日申诉被拒（“不可接受的风险水平”）"
+   },
+   {
+    "name": "Steve Hanov——《How I run multiple $10K MRR companies on a $20/month tech stack》（2026）",
+    "date": "2026",
+    "url": "https://stevehanov.ca/blog/how-i-run-multiple-10k-mrr-companies-on-a-20month-tech-stack",
+    "note": "每月5至10美元的虚拟服务器（Linode、DigitalOcean）、每月不到约60美元的Copilot账单、900美元二手GPU做批处理：低成本的一端"
+   },
+   {
+    "name": "MakerGain——Google Ads cost about 1 euro per app open（Mahlzait账目整理，2026年12月1日）",
+    "date": "2026-12-01",
+    "url": "https://makergain.com/en/makers/ruslan-adilgereev-mahlzait/",
+    "note": "广告12,870+云3,900+工具3,000+账号360＝20,100欧元；总销售22,000欧元；扣费与增值税后14,300欧元；亏损5,800欧元；安装13,300次、订阅678份、月收入2,200美元；每次打开1欧元、每位付费用户22欧元；每月云费800至1,200欧元"
+   },
+   {
+    "name": "Reddit r/SaaS——Too good to be true? 13k installs, 47 stars, $2.2k MRR（u/SuspiciousSoftware74，2026）",
+    "date": "2026",
+    "url": "https://www.reddit.com/r/SaaS/comments/1wy4wbu/",
+    "note": "Mahlzait创始人本人的结算原帖"
+   },
+   {
+    "name": "TrustMRR——Mahlzait（公开RevenueCat快照，2026年12月1日核对）",
+    "date": "2026-12-01",
+    "url": "https://trustmrr.com/startup/mahlzait.md",
+    "note": "月经常性收入2,991美元、订阅901份、近30天4,695美元、累计33,681美元、11月4,715美元"
+   },
+   {
+    "name": "OPC Report——5 Days to Build, $5,000 a Month: The Slow-Burn Solo App Play（2026年12月3日）",
+    "date": "2026-12-03",
+    "url": "https://opcreport.cn/opc-report-2026-12-03-1150/",
+    "note": "Shaun Donnelly（英国）：2020年5月五天做出首版，六年间现金支出不到1,000美元（含每年99美元开发者账号），下载50万次以上、月活5万、月收入5,000美元"
+   },
+   {
+    "name": "Insight Brief——《The $10,000 wall》（2026年12月9日）",
+    "date": "2026-12-09",
+    "url": "https://insightbriefnews.com/en/a/sideproject-mrr-290-median-20261209.html",
+    "note": "Reddit 290篇收入帖的中位数2,500美元，用于比较渠道不同带来的样本差异"
+   },
+   {
+    "name": "韩亚银行外汇牌价第178次（2026年12月15日11:14，基准汇率）",
+    "date": "2026-12-15",
+    "url": "https://www.kebhana.com",
+    "note": "1美元兑1,331.10韩元；700美元换算（93万1,770韩元）与扣35%（60万5,650韩元）为本刊计算"
+   }
+  ],
+  "factCheck": {
+   "title": "事实核查与来源",
+   "note": "84条评论、30份报告、15个收入数字、700美元中位数、0至约1.2万美元区间、600至1,350美元的浮动以及两条成本评论，均来自Yvoo于2026年12月6日在DEV Community发布的原文。我们于2026年12月16日经Hacker News的Algolia API重新点数四个帖的顶层评论（15、32、25、12），并重新排序15个收入值，得到同样的700美元中位数。84条评论中带数字的成本为1条（评论50293624），另有1条只说花钱而不给数字。Mahlzait的收入与成本为创始人在r/SaaS公布的自报数字，并与2026年12月1日TrustMRR的公开RevenueCat快照交叉核对。Trello扩展、AEO Checker、Stripe关户、Steve Hanov的技术栈与Shaun Donnelly的1,000美元均核实原文。84条评论为英语社区的自报帖，只包含公开收入的人，不能读作副业整体的成功率或成本基准。",
+   "confirmed": [],
+   "unconfirmed": [],
+   "sources": [
+    {
+     "name": "Yvoo——《What 30 Hacker News Side-Project Reports Say About Revenue, Costs and Pitfalls (2025-2026)》，DEV Community",
+     "date": "2026-12-06",
+     "url": "https://dev.to/yvoolab/what-30-hacker-news-side-project-reports-say-about-revenue-costs-and-pitfalls-2025-2026-54og",
+     "note": "采集方法（HN Algolia API，2026年12月6日）、顶层评论84条、项目报告30份、收入数字15个、中位数700美元、区间0至约1.2万美元、增减一份为600至1,350美元、成本2条、五类反复出现的问题"
+    },
+    {
+     "name": "Hacker News——Ask HN: Do you have side-projects that generate >$500 revenue/month?（id 50293459）",
+     "date": "2026-10-29",
+     "url": "https://news.ycombinator.com/item?id=50293459",
+     "note": "顶层评论15条，2026年12月16日经Algolia API复核"
+    },
+    {
+     "name": "Hacker News——Ask HN: Show your micro-SaaS（id 49590656）",
+     "date": "2026-09-06",
+     "url": "https://news.ycombinator.com/item?id=49590656",
+     "note": "顶层评论32条复核"
+    },
+    {
+     "name": "Hacker News——Ask HN: Anyone making a living from a paid API?（id 44144473）",
+     "date": "2025-05-31",
+     "url": "https://news.ycombinator.com/item?id=44144473",
+     "note": "顶层评论25条复核"
+    },
+    {
+     "name": "Hacker News——Ask HN: Is anybody running a successful non-subscription business?（id 45769481）",
+     "date": "2025-10-31",
+     "url": "https://news.ycombinator.com/item?id=45769481",
+     "note": "顶层评论12条复核，四个帖合计84条"
+    },
+    {
+     "name": "Hacker News评论50293624——月收入4,000美元细分分析服务的成本明细",
+     "date": "2026-10-29",
+     "url": "https://news.ycombinator.com/item?id=50293624",
+     "note": "“四个月每月200美元的Claude”“上线以来约700美元的代理”、调优的Hetzner独立服务器——84条评论中唯一可确认的数字成本"
+    },
+    {
+     "name": "Hacker News——What 30k Free Users Taught Me About Charging $10/Month（id 45220070）",
+     "date": "2025-09-12",
+     "url": "https://news.ycombinator.com/item?id=45220070",
+     "note": "Trello扩展：安装3万次以上、付费客户500家以上、每工作区每月10美元、“连每月10美元都是巨大的门槛”"
+    },
+    {
+     "name": "Hacker News——My First $500 MRR – My thoughts and learnings（id 44935238）",
+     "date": "2025-08-17",
+     "url": "https://news.ycombinator.com/item?id=44935238",
+     "note": "第六个项目AEO Checker：3,000用户、500欧元月收入；此前：30用户0美元、3.2万用户0美元、2.2万用户9欧元"
+    },
+    {
+     "name": "Hacker News——My 2 year journey to building a successful product ($2,700 MRR)（id 43049081）",
+     "date": "2025-02-14",
+     "url": "https://news.ycombinator.com/item?id=43049081",
+     "note": "15份收入报告中2,700美元（Buildpad）一项的原帖"
+    },
+    {
+     "name": "Hacker News——Ask HN: Stripe closed us after one $1,500 invoice and never asked for evidence（id 50510042）",
+     "date": "2026-11-15",
+     "url": "https://news.ycombinator.com/item?id=50510042",
+     "note": "1美元测试付款保存卡片，1,500美元账单被拦截，两天后账户关闭，次日申诉被拒（“不可接受的风险水平”）"
+    },
+    {
+     "name": "Steve Hanov——《How I run multiple $10K MRR companies on a $20/month tech stack》（2026）",
+     "date": "2026",
+     "url": "https://stevehanov.ca/blog/how-i-run-multiple-10k-mrr-companies-on-a-20month-tech-stack",
+     "note": "每月5至10美元的虚拟服务器（Linode、DigitalOcean）、每月不到约60美元的Copilot账单、900美元二手GPU做批处理：低成本的一端"
+    },
+    {
+     "name": "MakerGain——Google Ads cost about 1 euro per app open（Mahlzait账目整理，2026年12月1日）",
+     "date": "2026-12-01",
+     "url": "https://makergain.com/en/makers/ruslan-adilgereev-mahlzait/",
+     "note": "广告12,870+云3,900+工具3,000+账号360＝20,100欧元；总销售22,000欧元；扣费与增值税后14,300欧元；亏损5,800欧元；安装13,300次、订阅678份、月收入2,200美元；每次打开1欧元、每位付费用户22欧元；每月云费800至1,200欧元"
+    },
+    {
+     "name": "Reddit r/SaaS——Too good to be true? 13k installs, 47 stars, $2.2k MRR（u/SuspiciousSoftware74，2026）",
+     "date": "2026",
+     "url": "https://www.reddit.com/r/SaaS/comments/1wy4wbu/",
+     "note": "Mahlzait创始人本人的结算原帖"
+    },
+    {
+     "name": "TrustMRR——Mahlzait（公开RevenueCat快照，2026年12月1日核对）",
+     "date": "2026-12-01",
+     "url": "https://trustmrr.com/startup/mahlzait.md",
+     "note": "月经常性收入2,991美元、订阅901份、近30天4,695美元、累计33,681美元、11月4,715美元"
+    },
+    {
+     "name": "OPC Report——5 Days to Build, $5,000 a Month: The Slow-Burn Solo App Play（2026年12月3日）",
+     "date": "2026-12-03",
+     "url": "https://opcreport.cn/opc-report-2026-12-03-1150/",
+     "note": "Shaun Donnelly（英国）：2020年5月五天做出首版，六年间现金支出不到1,000美元（含每年99美元开发者账号），下载50万次以上、月活5万、月收入5,000美元"
+    },
+    {
+     "name": "Insight Brief——《The $10,000 wall》（2026年12月9日）",
+     "date": "2026-12-09",
+     "url": "https://insightbriefnews.com/en/a/sideproject-mrr-290-median-20261209.html",
+     "note": "Reddit 290篇收入帖的中位数2,500美元，用于比较渠道不同带来的样本差异"
+    },
+    {
+     "name": "韩亚银行外汇牌价第178次（2026年12月15日11:14，基准汇率）",
+     "date": "2026-12-15",
+     "url": "https://www.kebhana.com",
+     "note": "1美元兑1,331.10韩元；700美元换算（93万1,770韩元）与扣35%（60万5,650韩元）为本刊计算"
+    }
+   ]
+  },
+  "disclaimer": "本文基于截至2026年12月16日公开的Hacker News帖子、个人博客与创始人自行公布的账目。所有金额均为自报，未经我们审计。汇率采用2026年12月15日韩亚银行牌价，换算与扣减为本刊计算。副业或创业的判断请依据自身的成本结构与合同条件作出。",
+  "lang": "ko"
+ },
+ {
   "id": "gemini-cache-write-125-20261215",
   "category": "ai",
   "title": "1.25倍、翻倍、五分钟——谷歌 AI 账单上涨的两个日子",
