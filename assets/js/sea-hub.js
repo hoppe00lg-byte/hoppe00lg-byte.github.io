@@ -51,6 +51,7 @@
      from the discography · mv: YouTube id · sh: Shorts id (if published)
      m: BGM moods · qm/qs/h: quiz tags and hook lyric (quiz songs only)  */
   var SONGS = [
+    { n: 53, ti: ['먼저 말해', 'Say It First', '先に言って', '你先说'], g: 'krnb', gk: 'K-R&B 그루브 팝', mv: 'l3xudP_2C5o', sh: '4hNGqdNTBdU', m: ['night', 'rnb', 'drive'], qm: ['night', 'rnb'], qs: ['night'], h: ['먼저 말해 달라 해놓고, 사실은 내가 더 급했다', 'I asked you to say it first — but really I was the impatient one', '先に言ってと言ったけど、本当は私のほうが焦ってた', '嘴上说你先开口，其实我更着急'] },
     { n: 52, ti: ['사십칠', 'Forty-Seven', '四十七', '四十七'], g: 'acoustic', gk: 'K-어쿠스틱 발라드', mv: '9poV89c85uE', sh: 'rHzBoWu77pQ', m: ['warm', 'acoustic', 'night'], qm: ['warm', 'acoustic'], qs: ['warm'], h: ['47명. 이 골목에 사는 사람 수보다 많았다', 'Forty-seven names — more than the people who live in this alley', '47人。この路地に住む人より多かった', '47个人。比住在这条巷子里的人还多'] },
     { n: 51, ti: ['여섯 명', 'Six People', '六人', '六人'], g: 'indiefolk', gk: 'K-인디포크', mv: 'TbEKuNdPnJw', sh: 'uPZ152-z9XQ', m: ['warm', 'acoustic', 'night'], qm: ['warm', 'acoustic'], qs: ['warm'], h: ['몇 명이 뭘 할 수 있냐고 — 그래도 몇 명이 있긴 하잖아', 'What can a few people do, they asked — but a few people are still here', '何人で何ができるんだと — それでも何人かはいるじゃないか', '几个人能做什么 —— 但至少还有几个人在'] },
     { n: 50, ti: ['이름은 안 물을게', 'I Won't Ask Your Name', '名前は聞かないでおく', '不问你的名字'], g: 'krnb', gk: 'K-R&B 그루브 팝', mv: 'DNIvAnIkyQ0', sh: 'R_73pEQgIrk', m: ['night', 'sexy', 'groove'], qm: ['night', 'groove'], qs: ['night'], h: ['이름은 안 물을게, 대신 약속해 — 내일도 여기서 나를 기다려', 'I won't ask your name, just promise me — wait for me here again tomorrow', '名前は聞かないでおく、代わりに約束して — 明日もここで私を待っていて', '不问你的名字，只要你答应 —— 明天也在这里等我'] },
@@ -134,7 +135,7 @@
       bgmMv: 'MV', bgmShorts: '쇼츠', bgmCopy: '출처 복사', bgmCopied: '복사됨',
       bgmEmpty: '이 분위기의 곡을 준비 중입니다.',
       bgmNoteTitle: '쇼츠·릴스 배경음악으로 쓰기',
-      bgmNoteBody: '세아의 52곡은 유튜브에 공개된 그대로 쇼츠·릴스 배경음악으로 쓸 수 있습니다. 아래 조건만 지켜 주세요.',
+      bgmNoteBody: '세아의 53곡은 유튜브에 공개된 그대로 쇼츠·릴스 배경음악으로 쓸 수 있습니다. 아래 조건만 지켜 주세요.',
       bgmRules: [
         '<b>유튜브 쇼츠</b> — 각 곡의 쇼츠에서 ‘리믹스(동영상·오디오)’로 바로 붙여 쓸 수 있습니다. 리믹스 버튼이 보이지 않으면 사연함으로 알려 주세요. 열어 드립니다.',
         '<b>수익화 채널</b> — 광고가 붙는 채널에서도 사용할 수 있습니다.',
