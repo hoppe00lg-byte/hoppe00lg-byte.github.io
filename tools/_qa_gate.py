@@ -139,6 +139,27 @@ def translation_pages() -> None:
     expect(not report, f"외국어판 {len(report)}개 페이지에 한글·대표 오역이 없다", "")
 
 
+def adsense_gate() -> None:
+    """애드센스 스크립트가 운영 도메인에서만 로드되는지(127.0.0.1·localhost 제외)."""
+    print("\n[애드센스 로컬 요청 차단]")
+    root = Path(A.ROOT)
+    pages = [p for p in root.rglob("*.html") if "/node_modules/" not in str(p)]
+    guarded, direct, bare = 0, [], 0
+    for p in pages:
+        src = p.read_text(encoding="utf-8", errors="ignore")
+        if "adsbygoogle.js" not in src:
+            continue
+        if 'var ok=(h==="insightbriefnews.com"||h==="www.insightbriefnews.com")' in src:
+            guarded += 1
+        elif '<script async src="https://pagead2.googlesyndication.com' in src:
+            direct.append(str(p.relative_to(root)))
+        else:
+            bare += 1
+    expect(guarded > 900, f"운영 도메인 한정 로더를 쓰는 페이지 {guarded}개", str(guarded))
+    expect(not direct, "정적 adsbygoogle 스크립트 태그(로컬에서도 요청)가 없다", str(direct[:5]))
+    expect(bare == 0, "adsbygoogle 문자열만 있고 로더가 없는 페이지가 없다", str(bare))
+
+
 def sea_pages() -> None:
     """SEA 곡 페이지 — noindex + 사이트맵 제외(2026-12-15)."""
     print("\n[SEA 곡 페이지 색인 정리]")
@@ -296,6 +317,8 @@ if __name__ == "__main__":
         translation_gate()
     if only in (None, "i18n"):
         translation_pages()
+    if only in (None, "ads"):
+        adsense_gate()
     if only in (None, "sea"):
         sea_pages()
     if only in (None, "removed"):
