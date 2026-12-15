@@ -33,7 +33,7 @@ jobs:
           set -euo pipefail
           fetch() {
             local name="$1" out="$2"
-            local url="https://api.github.com/repos/hoppe00lg-byte/pickle-automation/contents/reports/resell-margin/${name}?ref=main"
+            local url="https://api.github.com/repos/hoppe00lg-byte/pickle-automation-public/contents/reports/resell-margin/${name}?ref=main"
             if [ -n "${MARGIN_REPORT_TOKEN:-}" ]; then
               curl -fsSL --retry 3 -H "Authorization: Bearer $MARGIN_REPORT_TOKEN" \
                 -H "Accept: application/vnd.github.raw" "$url" -o "$out"
