@@ -1,6 +1,173 @@
 /* 자동 생성 파일입니다. 직접 수정하지 말고 data/articles.json 을 고친 뒤 tools/build.py 를 실행하세요. */
 window.__ARTICLES__ = [
  {
+  "id": "nvidia-180-target-five-customers-20261215",
+  "category": "ai",
+  "title": "280달러에서 180달러로 — 엔비디아를 깎은 다섯 고객의 명단",
+  "deck": "123.60달러, 76%, 91% — 12월 14일 엔비디아는 19개월 만의 최저로 밀렸고, 회사가 12월 9일 낸 분기보고서에는 미국 매출의 76%와 대만 매출의 91%가 상위 다섯 직접 고객에서 나온다고 적혀 있었다. 목표가를 280달러에서 180달러로 내린 보고서의 세 가지 이유를, 그 다섯이 자기 칩을 만들기 시작한 표와 나란히 맞춰봤다.",
+  "date": "2026-12-15",
+  "sample": false,
+  "author": "인사이트 브리프 편집실",
+  "authorRole": "AI·테크팀",
+  "publishedAt": "2026-12-15T10:45:00+09:00",
+  "readMinutes": 7,
+  "tags": [
+   "엔비디아",
+   "브로드컴",
+   "BofA 목표가",
+   "고객 집중",
+   "커스텀 칩 XPU",
+   "HBM 수요",
+   "수출통제",
+   "상원 은행위원회",
+   "10-Q",
+   "AI 반도체"
+  ],
+  "views": 0,
+  "featured": false,
+  "cover": {
+   "label": "NVDA",
+   "word": "280 → 180"
+  },
+  "coverImage": "assets/img/articles/nvidia-180-target-five-customers-20261215.jpg",
+  "summary": [
+   "12월 14일 엔비디아는 3.1% 내린 123.60달러로 마감해 19개월 만의 최저를 기록했고 시가총액이 3조 달러 아래로 내려갔다. 같은 날 BofA는 목표가를 280달러에서 180달러로 낮췄는데, 이유 셋 중 둘은 실적이 아니라 고객 구성(자체 칩 전환, 네오클라우드 자금)이었다.",
+   "회사가 12월 9일 제출한 10-Q에는 미국 매출의 76%와 대만 매출의 91%가 각각 상위 다섯 직접 고객에서 나왔다고 적혀 있다. 두 지역 상위 다섯을 더하면 전체 매출의 71.6%(자체 계산)이고, 대만 통제 품목 배송은 과징금이 '중대할 수 있다'고 밝혔다.",
+   "그 고객들이 자기 칩을 만들면서 브로드컴의 XPU 매출은 1년 새 270% 늘어 AI 매출의 75%를 차지했고, 2027회계연도 AI 전망은 1,250억 달러다. 한국 메모리 수요의 명단도 바뀐다 — HBM 수요 중 엔비디아 비중은 55%에서 42%로, 내년 빅테크 자체 칩용 HBM은 GPU용보다 많아진다는 전망이다."
+  ],
+  "body": "2026년 12월 14일 뉴욕에서 엔비디아는 123.60달러에 마감했다. 하루에 3.1% 빠져 지난해 5월 이후 19개월 만의 최저였고, 시가총액은 2조9,668억 달러로 3조 달러 아래로 내려갔다(연합뉴스, 2026년 12월 15일). 같은 날 뱅크오브아메리카(BofA)는 목표주가를 280달러에서 180달러로 내렸는데, 보고서가 든 세 가지 이유 중 두 개는 엔비디아의 실적이 아니라 누가 사는가에 관한 것이었다. 이 기사는 그 답을 회사가 12월 9일 늦게 낸 분기보고서(10-Q)의 고객 집중 숫자와 맞춰봤다.\n\n![케이블 트레이가 늘어선 서버 생산 라인에서 흰 작업복을 입은 엔지니어가 태블릿을 들고 조립 중인 AI 서버 랙을 점검하는 모습, 왼쪽으로 출하용 팔레트가 쌓여 있다](assets/img/articles/nvidia-180-target-five-customers-20261215.jpg)\n\n## 목표가를 36% 깎은 세 가지 이유\n\nBofA는 12월 14일 보고서에서 목표가를 280달러에서 180달러로 낮추고도 매수 의견은 유지했다. 이유는 경영진과 재무보고에 대한 검증이 강해져 신뢰 회복이 늦어질 것, 대형 클라우드 고객이 자체 칩으로 옮겨가며 점유율을 내줄 위험, 임대형 AI 클라우드(네오클라우드)의 자금 조달 축소다(인베스팅닷컴, 2026년 12월 14일). 2027년 매출 성장률 전망은 65%로 시장 73%보다 8%포인트 낮고, 2028년은 13%로 27%의 절반이다. 주당순이익 전망도 16.11달러와 18.64달러로 각각 3%와 14% 밑돈다. 같은 날 에버코어 ISI도 184달러에서 151달러로 내렸다.\n\n그날 필라델피아 반도체지수(SOX)는 3.1% 내린 8,886.1에 마감했다. 장중 2.4%까지 올랐다가 11일 상승분의 4분의 3을 반납했다. 6월 22일 고점보다 39.3% 낮다. 인텔 5.1%, 퀄컴 4.7%, AMD 2.8%, SK하이닉스 예탁증서 3.7%가 빠졌고, 커스텀 칩을 만드는 브로드컴은 0.76% 하락에 그쳤다.\n\n## 네 명의 상원의원이 요구한 것은 허가 취소다\n\n같은 날 민주당 엘리자베스 워런·앤디 김, 공화당 짐 뱅크스·존 케네디 의원이 하워드 루트닉 상무장관에게 편지를 보냈다. 중국과 말레이시아·태국·베트남·싱가포르 중개업체로 가는 엔비디아 AI 칩·서버의 수출 허가를 즉시 취소하거나 정지하고, 회사가 정부에 허위 또는 오해를 살 만한 진술을 했는지 판단하는 등 모두 9개 조치를 요구했다(마켓워치, 2026년 12월 14일).\n\n> \"Commerce's ongoing delays in addressing documented national-security risks raise serious concerns.\"\n\n> — 워런·김·뱅크스·케네디 의원이 루트닉 장관에게 보낸 편지, 2026년 12월 14일\n\n루트닉 장관은 12월 17일 상원 은행위원회 청문회에 나온다. 다만 편지는 압력이지 정책이 아니다. 관문은 상무부 산업안보국(BIS)의 허가와 연방관보 규칙이고, AI 오버워치법·칩 시큐리티법 등은 국방수권법 협상 지연으로 올해를 넘길 가능성이 커졌다.\n\n## 10-Q가 적어 둔 두 개의 다섯\n\n회사가 12월 9일 제출한 10-Q에는 더 오래된 숫자가 있다. 10월 25일에 끝난 분기 매출 1,158억 달러 가운데 미국 고객 본사 기준이 729억 달러, 대만이 303억 달러, 중국·홍콩이 110억 달러다.\n\n문제는 그 안의 농도다. 미국 매출의 76%와 대만 매출의 91%가 각각 상위 다섯 직접 고객에서 나왔다. 두 지역의 상위 다섯을 그대로 더하면 전체 매출의 71.6%가 열 곳 남짓에서 나온다(자체 계산). 공시는 \"매출이 제한된 수의 직접·간접 고객에 집중돼 있고 이 추세는 이어질 수 있다\"고 적는다. 다섯 곳의 이름은 없다. 미국 쪽은 대형 제조사와 하이퍼스케일러, 대만 쪽은 서버를 조립하는 위탁생산 업체다.\n\n같은 보고서의 수출통제 항목에는 대만에서 한 고객에게 간 통제 품목 일부 배송을 검토 중이고, 위반이면 자진 신고와 함께 규모가 \"중대할 수 있는\" 과징금·제재를 받는다고 적혀 있다.\n\n## 그 다섯이 자기 칩을 만들 때\n\n브로드컴의 12월 9일 실적은 이 명단의 반대편을 보여준다. 4분기 AI 반도체 매출은 223억 달러로 1년 전보다 245% 늘었고, 맞춤형 가속기(XPU) 매출이 270% 늘어 그 75%를 차지했다. 회사는 2027회계연도 AI 매출 전망을 1,150억 달러에서 1,250억 달러로 올리고 1분기에는 260억 달러를 제시했다. XPU는 2024년 1개 고객 1종에서 2027년 4개 고객 4종, 2028년 5종으로 늘어난다.\n\n> \"Demand was never the question. Concentration is: a handful of hyperscalers and AI labs carry this business, and that is both the moat and maybe a risk.\"\n\n> — 패트릭 무어헤드, 무어 인사이츠 대표(로이터, 2026년 12월 9일)\n\n집중은 브로드컴에도 있다. 상위 다섯 최종 고객이 매출의 약 55%를 차지하고, 고객 두 곳의 컴퓨팅 비용 일부는 잔존가치 보증으로 떠안았는데 그 규모가 11월 1일 15억 달러에서 2027회계연도 말 500억 달러까지 늘어날 수 있다고 밝혔다. KGI증권은 구글·아마존·메타·마이크로소프트 네 회사의 자체 AI 칩 출하량이 올해 675만7,000개에서 내년 1,316만4,000개로 94.8% 늘 것으로 본다.\n\n## 한국 메모리의 표도 같이 바뀐다\n\n메모리 수요의 명단에서도 같은 이동이 보인다. 트렌드포스는 AI 반도체 출하량 기준 HBM 수요에서 엔비디아 비중이 올해 55%에서 내년 42%로 낮아지고 구글은 22%에서 31%로 높아진다고 전망했다. 하나증권은 내년 빅테크 자체 칩용 HBM 수요가 30억GB를 넘어 엔비디아와 AMD의 GPU용을 합친 24억8,000만GB를 웃돌 것으로 본다.\n\n공급 쪽도 움직였다. 삼성전자는 HBM4E 양산을 내년 상반기에서 3월로 앞당겨 엔비디아의 차세대 가속기 '베라 루빈 울트라' 일정에 맞췄고, SK하이닉스는 4분기에 HBM4 출하량과 매출이 HBM3E를 넘어설 것으로 봤다. SK하이닉스의 장기공급계약은 10월 기준 주요 고객 14곳, 2027~2028년 생산능력의 절반이 넘는 물량이다.\n\n| 항목 | 값 | 기준일 |\n| --- | --- | --- |\n| 엔비디아 목표가(BofA) | 280달러 → 180달러 | 2026-12-14 |\n| 엔비디아 미국·대만 상위 5개 고객 비중 | 76%·91% | 2026-10-25 분기(10-Q) |\n| 브로드컴 분기 AI 매출 | 223억 달러(+245%), XPU 75% | 2026-11-02 마감 분기 |\n| 브로드컴 2027회계연도 AI 전망 | 1,250억 달러, 4개 고객 4종 | 2026-12-09 |\n| 빅테크 4사 자체 AI 칩 출하 | 675만7,000개 → 1,316만4,000개 | 2026-12-15(전망) |\n| HBM 수요 중 엔비디아 비중 | 55% → 42% | 2026-12-15(전망) |\n\n반대쪽 숫자도 만만치 않다. BofA는 매수를 유지하며 2027년 예상이익의 8배를 근거로 들었다. SOX 14배, S&amp;P500 17배와 비교하면 신뢰 회복을 기다리는 완충이다. AI 데이터센터 시장은 2026년 6,000억 달러에서 2030년 1조9,000억 달러로 커지고, 점유율이 65%에서 48%로 내려도 주당순이익은 연 26%씩 늘 수 있다는 계산도 함께 내놨다. 실제로 엔비디아 매출은 1년 만에 두 배가 됐고, 미국 매출의 상위 다섯 집중도는 오히려 85%에서 76%로 낮아졌다.\n\n투자자라면 세 날짜를 보면 된다. 12월 17일 청문회에서 루트닉 장관이 허가 취소 요구에 답하는지, 연방관보에 BIS 규칙이 오르는지, 1월 말 브로드컴이 1분기 AI 매출 260억 달러를 채우는지다. 다만 다섯 고객의 이름은 공시에 없고, 71.6%는 두 지역 비중을 더한 자체 계산이며, 점유율과 HBM 수요 비중은 전망치다. 값이 오르내린 이유를 이 명단 하나로 다 설명할 수는 없다.",
+  "sources": [
+   {
+    "name": "Investing.com — NVIDIA stock price target cut to $180 from $280 by BofA Securities",
+    "date": "2026-12-14",
+    "url": "https://www.investing.com/news/analyst-ratings/nvidia-stock-price-target-cut-to-180-from-280-by-bofa-securities-93CH-5084975"
+   },
+   {
+    "name": "Proactive Investors — Nvidia faces custom chip competition as BofA cuts forecasts",
+    "date": "2026-12-14",
+    "url": "https://www.proactiveinvestors.com/companies/news/1103509/nvidia-faces-custom-chip-competition-as-bofa-cuts-forecasts-1103509.html"
+   },
+   {
+    "name": "TipRanks(The Fly) — Nvidia price target lowered to $180 from $280 at BofA",
+    "date": "2026-12-14",
+    "url": "https://www.tipranks.com/news/the-fly/nvidia-price-target-lowered-to-180-from-280-at-bofa-thefly-news"
+   },
+   {
+    "name": "MarketWatch — Senators push for an immediate halt of Nvidia AI chip sales to China and Southeast Asia",
+    "date": "2026-12-14",
+    "url": "https://www.marketwatch.com/story/senators-push-for-an-immediate-halt-of-nvidia-ai-chip-sales-to-china-and-southeast-asia-66c2ec36"
+   },
+   {
+    "name": "Dow Jones Newswires(Tiger Brokers 전재) — Senators Push for an Immediate Halt of Nvidia AI Chip Sales",
+    "date": "2026-12-15",
+    "url": "https://www.itiger.com/news/2691152608"
+   },
+   {
+    "name": "연합뉴스 — '美의회 압박' 엔비디아 19개월만에 최저…반도체지수 3%↓",
+    "date": "2026-12-15",
+    "url": "https://www.yna.co.kr/view/AKR20261215012700009"
+   },
+   {
+    "name": "Seoul Economic Daily(en) — Chip Index Tumbles 3% as Nvidia Market Cap Slips Below $3 Trillion",
+    "date": "2026-12-15",
+    "url": "https://en.sedaily.com/world/2026/12/15/chip-index-tumbles-3-percent-as-nvidia-market-cap-slips"
+   },
+   {
+    "name": "SEC — NVIDIA Corporation Form 10-Q (period ended October 25, 2026)",
+    "date": "2026-12-09",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+   },
+   {
+    "name": "CNBC — Nvidia files delayed 10-Q after Jensen Huang return",
+    "date": "2026-12-09",
+    "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html"
+   },
+   {
+    "name": "Broadcom — Announces Fourth Quarter and Fiscal Year 2026 Financial Results",
+    "date": "2026-12-09",
+    "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026"
+   },
+   {
+    "name": "Reuters(Investing.com) — Broadcom raises fiscal 2027 AI revenue forecast on strong chip demand",
+    "date": "2026-12-09",
+    "url": "https://www.investing.com/news/stock-market-news/broadcom-raises-fiscal-2027-ai-revenue-forecast-on-strong-chip-demand-5077479"
+   },
+   {
+    "name": "TrendForce — Broadcom Lifts FY2027 AI Revenue Outlook to $125B, Eyes 5+ XPUs for Four Customers in FY2028",
+    "date": "2026-12-10",
+    "url": "https://www.trendforce.com/news/2026/12/10/news-broadcom-lifts-fy2027-ai-revenue-outlook-to-125b-eyes-5-xpus-for-four-customers-in-fy2028/"
+   },
+   {
+    "name": "Chip Dispatch — Broadcom Custom AI Chip Revenue Surges 270% in Q4",
+    "date": "2026-12-12",
+    "url": "https://chipdispatch.com/articles/broadcom-s-custom-ai-chip-revenue-surged-270-in-q4"
+   },
+   {
+    "name": "Generational — Broadcom AI Revenue, Top Five Customers About 55% of Sales",
+    "date": "2026-12-07",
+    "url": "https://www.gogenerational.com/stories/broadcom-ai-revenue-reported-separately-q4-fy26-2026"
+   },
+   {
+    "name": "파이낸셜뉴스 — 빅테크 ASIC 1300만개 시대…삼전닉스, HBM 고객 넓어진다",
+    "date": "2026-12-15",
+    "url": "https://news.nate.com/view/20261215n02231"
+   },
+   {
+    "name": "아주경제 — SK하이닉스, 'HBM 왕좌' 굳히기…원천기술·맞춤형 메모리 승부수",
+    "date": "2026-12-15",
+    "url": "https://www.ajunews.com/view/20261215094009098"
+   },
+   {
+    "name": "AI LENS(서울경제) — 삼성전자, 엔비디아 일정 맞춰 HBM4E 양산 3월로 당기다",
+    "date": "2026-12-15",
+    "url": "https://ailens.sedaily.ai/industry/2026/12/15/2026-12-15-%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90-%EC%97%94%EB%B9%84%EB%94%94%EC%95%84-%EC%9D%BC%EC%A0%95-%EB%A7%9E%EC%B6%98-HBM4E-%EC%96%91%EC%82%B0-3%EC%9B%94%EB%A1%9C-%EB%8B%B9%EA%B8%B0%EB%8B%A4"
+   },
+   {
+    "name": "Seoul Economic Daily(en) — Samsung Pulls HBM4E Mass Production Forward by Three Months",
+    "date": "2026-12-15",
+    "url": "https://en.sedaily.com/business/2026/12/15/samsung-pulls-hbm4e-mass-production-forward-by-three-months"
+   }
+  ],
+  "factCheck": {
+   "title": "팩트체크 & 출처",
+   "note": "BofA의 목표가(280→180달러)·매수 유지·세 가지 이유·2027년 65%·2028년 13% 성장 전망, 주당순이익 16.11·18.64달러, 2027년 예상이익 8배, 시장 규모 6,000억→1조9,000억 달러, 점유율 65%→48%와 연 26% 이익 성장은 인베스팅닷컴·프로액티브인베스터스·팁랭크스(2026-12-14)가 전한 BofA 보고서 내용입니다. 같은 날 에버코어 ISI의 184→151달러 인하는 파이낸트렌츠 보도입니다. 주가 123.60달러(−3.1%)·시가총액 3조 달러 아래·SOX 8,886.1(−3.1%)·6월 22일 고점 대비 39.3%·종목별 등락은 연합뉴스와 서울경제(2026-12-15)로 확인했습니다. 상원의원 4인의 편지(워런·김·뱅크스·케네디), 중국과 말레이시아·태국·베트남·싱가포르 중개업체행 허가 취소 요구, 9개 추가 조치, 12월 17일 루트닉 청문회, NDAA 지연은 마켓워치(2026-12-14)와 다우존스 전재(2026-12-15) 보도입니다. 고객 집중 수치는 SEC에 제출된 엔비디아 10-Q(2026-12-09) 원문 그대로입니다 — 미국 상위 다섯 직접 고객 76%(전년 85%), 대만 91%(92%), 중국·홍콩 77%, 지역별 매출 729억·303억·110억 달러. 71.6%는 두 지역 상위 다섯 비중(76%×729억 + 91%×303억)을 전체 매출 1,158억 달러로 나눈 자체 계산이고, 36%는 280→180달러의 인하 폭입니다. 브로드컴 수치는 회사 보도자료(2026-12-09), 로이터·트렌드포스(2026-12-10), 칩디스패치(2026-12-12), 제너레이셔널(2026-12-07)로 확인했습니다. HBM 수요 비중(엔비디아 55→42%, 구글 22→31%)과 빅테크 4사 ASIC 출하(675만7,000→1,316만4,000개), 자체 칩용 HBM 30억GB는 트렌드포스·KGI증권·하나증권 전망을 파이낸셜뉴스(2026-12-15)가 전한 값입니다. HBM4E 3월 양산과 SK하이닉스 HBM4·장기공급계약 14곳은 AI LENS·서울경제·아주경제(2026-12-15) 보도입니다. 확인되지 않은 것: 다섯 고객의 이름(공시에 없음), BIS가 실제로 허가를 취소할지, 브로드컴 1분기 전망 달성 여부입니다.",
+   "sources": [
+    {
+     "name": "BofA 목표가·전망치",
+     "note": "인베스팅닷컴·프로액티브·팁랭크스(2026-12-14), 에버코어 ISI는 파이낸트렌츠"
+    },
+    {
+     "name": "주가·지수 마감",
+     "note": "연합뉴스·서울경제(2026-12-15)"
+    },
+    {
+     "name": "상원의원 편지·청문회",
+     "note": "마켓워치(2026-12-14), 다우존스 전재(2026-12-15)"
+    },
+    {
+     "name": "10-Q 고객 집중·수출통제",
+     "note": "SEC 원문(2026-12-09), CNBC"
+    },
+    {
+     "name": "브로드컴 4분기·가이던스",
+     "note": "회사 보도자료·로이터·트렌드포스(2026-12-09·10)"
+    },
+    {
+     "name": "잔존가치 보증·고객 55%",
+     "note": "칩디스패치(2026-12-12), 제너레이셔널(2026-12-07)"
+    },
+    {
+     "name": "HBM·ASIC 전망",
+     "note": "파이낸셜뉴스(트렌드포스·KGI·하나증권), 아주경제, AI LENS"
+    },
+    {
+     "name": "미확인·자체 계산",
+     "note": "고객 이름 비공개, 71.6%·36%는 자체 계산"
+    }
+   ]
+  }
+ },
+ {
   "id": "copper-tc-2027-no-benchmark-20261215",
   "category": "trade",
   "title": "80달러에서 마이너스로 — 2027년 구리에 기준가격이 없는 이유",
