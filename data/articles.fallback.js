@@ -1,6 +1,178 @@
 /* 자동 생성 파일입니다. 직접 수정하지 말고 data/articles.json 을 고친 뒤 tools/build.py 를 실행하세요. */
 window.__ARTICLES__ = [
  {
+  "id": "cma-whatsapp-ai-agents-5days-3years-20261216",
+  "category": "ai",
+  "title": "5영업일, 15영업일, 3년 — 영국이 왓츠앱에 다시 연 AI의 문",
+  "deck": "5영업일, 15영업일, 3년, 그리고 기준일 12월 8일 — 영국 경쟁시장청이 메타에 왓츠앱의 AI 에이전트 차단을 되돌리라고 명령했다. 조사 개시 닷새 만의 임시 조치가 연 문은 무엇이고, 왜 '기준일'이 조건이 됐는지 맞춰봤다.",
+  "date": "2026-12-16",
+  "sample": false,
+  "author": "인사이트 브리프 편집실",
+  "authorRole": "AI·테크팀",
+  "publishedAt": "2026-12-16T22:15:00+09:00",
+  "readMinutes": 7,
+  "tags": [
+   "영국 경쟁시장청",
+   "CMA",
+   "왓츠앱",
+   "메타",
+   "뮤즈",
+   "인스팅트",
+   "AI 에이전트",
+   "카카오톡",
+   "카나나 스페이스",
+   "공정거래위원회"
+  ],
+  "views": 0,
+  "featured": false,
+  "cover": {
+   "label": "WhatsApp",
+   "word": "12·08"
+  },
+  "coverImage": "assets/img/articles/cma-whatsapp-ai-agents-5days-3years-20261216.jpg",
+  "summary": [
+   "영국 경쟁시장청(CMA)은 12월 14일 17시 30분(GMT) 왓츠앱이 경쟁 AI 에이전트의 메시지 전달을 막지 못하도록 하는 임시 조치(사건번호 51816, 1998년 경쟁법 제35조)를 냈다. 조사는 12월 9일 시작됐고, 메타는 11월 23일 영국에 AI 에이전트 '뮤즈'를 출시했다.",
+   "지시는 12월 8일 왓츠앱 비즈니스 플랫폼 조건보다 불리하지 않은 약관으로 5영업일 안에 개정하고 15영업일 안에 이행을 보고하도록 했다. 어기면 전 세계 매출 5% 고정 벌금과 일일 매출 5% 일일 벌금이 붙고, 조치는 최대 3년 유효하다.",
+   "유럽연합은 6월 9일 같은 취지의 임시 조치를, 브라질 CADE는 예방 조치와 12월 11일 정식 행정 절차를 진행 중이다. 한국은 카카오톡 국내 MAU 4,963만 1,000명이지만 외부 AI 에이전트 접근은 각 플랫폼 정책에 맡겨져 있고, 공정위는 5월부터 실태조사 중이다."
+  ],
+  "body": "5영업일, 15영업일, 3년. 영국 경쟁시장청(CMA)이 12월 14일 왓츠앱에 내린 세 기한이다. 이 기사는 메타가 AI 에이전트 '뮤즈'를 영국에 내놓은 11월 23일부터 문이 다시 열린 12월 14일까지 왓츠앱 문턱에 적힌 숫자와 조건을 맞춰봤다.\n\n메타가 '뮤즈'를 왓츠앱 안에 눈에 띄게 들인 그 시기에 경쟁 AI 에이전트들이 왓츠앱에서 메시지를 보내는 길은 막혔다. CMA는 조사를 시작한 지 닷새 만인 12월 14일 17시 30분(GMT), 조사 개시 전날인 12월 8일의 조건 그대로 문을 다시 열라고 명령했다(GOV.UK·CMA, 2026-12-14).\n\n![두 손으로 금색 스마트폰을 들고 와츠앱 대화방에서 이모지가 뜬 키보드로 답장을 입력하는 모습. 사진: Helar Lukats / 위키미디어 공용, CC BY-SA 4.0](assets/img/articles/cma-whatsapp-ai-agents-5days-3years-20261216.jpg)\n\n## 12월 8일 — 닫기 하루 전의 조건으로 되돌린 세 기한\n\nCMA는 1998년 경쟁법 제35조제2항에 따라 메타에 구속력 있는 임시 조치를 냈다(사건번호 51816). 영국(+44) 번호 이용자에게 제3자 범용 AI 어시스턴트·에이전트가 메시지를 전달하도록 허용하되, 수수료 포함 약관은 12월 8일 왓츠앱 비즈니스 플랫폼을 쓰는 다른 사업자보다 불리하지 않아야 한다(지시문 제2항).\n\n기한은 셋이다. 5영업일 안에 약관을 바꿔 제4.7항 'AI 제공자' 제외국에 영국을 넣으면 되고(제3항), 그 전에는 이 조항을 집행할 수 없다(제4항). 15영업일 안에 이행 내용을 CMA에 서면 보고해야 하며(제7항), 지시는 대체·변경·철회 전까지 최대 3년 유효하다(제10항). 중단 안내를 냈던 사업자의 복구 안내(제5항)와 보복 금지(제6항)도 들어갔다.\n\n| 항목 | 값 | 기준일 |\n| --- | --- | --- |\n| 조건의 기준일 | 12월 8일 왓츠앱 비즈니스 플랫폼 조건 이상 | 2026-12-08 |\n| 약관 개정 기한 | 5영업일, AI 제공자 예외국에 영국 추가 가능 | 2026-12-14 기준 |\n| 이행 보고 기한 | 15영업일 | 2026-12-14 기준 |\n| 유효 기간 | 대체·철회 전까지, 최대 3년 | 2026-12-14 |\n| 제재 상한 | 전 세계 매출 5%, 일일 매출 5% 벌금 | 2026-12-14 |\n| 영국 왓츠앱 도달률 | 성인 온라인 인구 92%, 4,620만 명 | 2026-05 |\n\n어기면 전 세계 매출 5% 고정 벌금, 일일 매출 5% 일일 벌금, 또는 둘 다 부과된다(경쟁법 제35A·35B조).\n\n## 뮤즈는 11월 23일 들어왔고, 문은 12월 14일에 닫힐 예정이었다\n\nCMA는 메타가 11월 23일 영국에서 뮤즈를 내놓으면서 수백만 왓츠앱 이용자에게 눈에 띄는 자리로 연결했고, 또 여러 경쟁 에이전트의 접근을 되돌리거나 금지했다고 봤다(CMA, 2026-12-09).\n\n제한은 그 전부터 있었다. 유럽연합 집행위원회에 따르면 메타는 2025년 10월 15일 왓츠앱 비즈니스 API에서 제3자 범용 AI 어시스턴트를 금지해 '메타 AI'만 남겼다(IP/26/1276). 개인 AI 어시스턴트 '인스팅트' 창업자 노아 신은 12월 10일 \"12월 14일 메타가 왓츠앱에서 개인 비서 사용을 제한한다\"며 유럽·브라질·터키에서는 유지된다고 했다. 루지아·자피아·트윈도 영향을 받았다(TechCrunch, 2026-12-15).\n\n> \"We have acted swiftly given Meta's imminent threat to remove rival AI agents from WhatsApp. ... The CMA will not hesitate to act when we see risks to competition.\"\n> — 세라 카델, 영국 경쟁시장청 청장, CMA 보도자료, 2026년 12월 14일\n\n오프콤의 '온라인 네이션 2026'(12월 14일)에서 왓츠앱은 지난 5월 영국 성인 온라인 인구의 92%(4,620만 명)가 찾은 메신저로 페이스북 메신저(57%)와 구글 메시지(34%)를 앞섰고, 1인당 하루 18분을 썼다.\n\n## 유럽과 브라질은 먼저 문을 열게 했다\n\n유럽연합 집행위원회는 2025년 12월 조사를 연 뒤 6월 9일, 2025년 10월 15일 이전 조건(당시엔 무료)으로 경쟁 AI 어시스턴트의 접근을 되돌리라고 명령했다(IP/26/1276). 메타는 3월 4일 정책을 고쳐 다시 받았지만 요금을 붙였고, 집행위는 그 요금이 \"언뜻 보기에 이전 접근 금지와 사실상 같다\"고 판단했다. 위반 시 연매출 10% 과징금과 일일 매출 5% 강제금이 붙는다. 2009년 브로드컴 이후 두 번째 임시 조치였다.\n\n브라질 CADE는 루지아와 자피아의 제소로 2025년 12월 조사를 시작해 제한을 멈추라는 예방 조치를 냈고, 심판부가 만장일치로 확인했다. 메타가 3월 11일부터 AI 사업자에 요금을 매기자 하루 25만 헤알의 일일 벌금을 부과했고, 12월 11일 왓츠앱 LLC와 페이스북 세르비수스 온라인 두 브라질에 정식 행정 절차를 열었다(Valor Econômico, 2026-12-11).\n\n## 메타는 '앱스토어가 있다'고 반박한다 — 아직 위법 판단은 아니다\n\n메타는 영국 조치에도 같은 논리로 맞섰다. \"CMA가 왓츠앱 비즈니스 API에 개입할 이유가 없다\"며 \"AI 선택지는 많고 앱스토어·운영체제·기기·웹사이트·산업 제휴로 쓸 수 있다\"고 했다. \"왓츠앱 비즈니스 API가 이 챗봇들의 핵심 유통 채널이라는 전제가 틀렸다\"고도 했다(TechCrunch, 2026-12-15). 메타는 정책이 모든 AI 어시스턴트에 똑같이 적용되고 뮤즈는 이 API를 쓰지 않는다고 했다. 왓츠앱은 API 키로 개인 에이전트를 최대 5개까지 연결하게 했지만 1대1 대화만, 일부 국가에서만 된다.\n\nCMA도 이 조치가 본안 판단이 아니라고 못 박았다. 조사가 이어지는 동안 경쟁을 보호하려는 것이며 위법 여부를 미리 판단하지 않는다(CMA, 2026-12-14). 테크리퍼블릭은 이 명령이 왓츠앱의 모든 기능이나 제3자 연동까지 보장하지 않고, 아직 과징금도 없다고 보도했다(2026-12-15).\n\n## 카카오톡 4,963만 명 — 한국에는 그 12월 8일이 아직 없다\n\n한국의 지배적 메신저는 숫자부터 다르다. 카카오 2분기 실적 발표에서 카카오톡 국내 월간활성사용자(MAU)는 4,963만 1,000명이다(카카오 IR, 2026-08). 카카오는 선물하기와 톡딜 등 주요 서비스에 승인받지 않은 외부 AI 에이전트의 접근을 차단하고, '플레이MCP'로 연 선물하기도 선물 추천과 주문 내역 조회 정도다(대한경제, 2026-10-22). 자체 AI 비서 '카나나 스페이스'는 10월 13일 공개돼 12월 사전 신청자 대상 비공개 시험 중이고, 외부 에이전트 연결 공간은 내년 상반기 계획이다(디지털타임스, 2026-10-13).\n\n다른 플랫폼도 문을 잠갔다. 쿠키뉴스에 따르면 네이버는 12월 2일부터 외부 AI 비서의 계정 로그인 연동을 제한했고, 쿠팡은 12월 4일부터 자동화 프로그램에 사전 서면 승인을 요구했다. 무신사와 코레일, 통신 3사도 대리 접근을 제한해 왔다(쿠키뉴스, 2026-12-11). 경남의 한 음식점 운영자는 이 조치들을 조사해 달라며 12월 3일 공정위에 신고서를 냈다.\n\n공정위는 아직 위법 여부를 판단하지 않았고, 영국 같은 임시 조치도 내놓지 않았다. 공정위는 5월 21일 AI 개발사 29곳과 AI 탑재 제품 제공사 17곳을 대상으로 한 실태조사를 발표했고, 7월부터 소비자 조사를 거쳐 연내 「AI 하류시장과 경쟁」 보고서를 낼 계획이다(공정위, 2026-05-21). 과기정통부는 12월 4일 간담회에서 신원 확인과 위임 권한, 책임 소재를 논의했다(쿠키뉴스).\n\n독자가 확인할 지점은 약관과 조사 기록이다. CMA 사건 페이지(51816)의 12월 14일 지시문에서 제2~7항의 기한과 제10항의 만료 조건을 볼 수 있고, 왓츠앱 약관 제4.7항 'AI 제공자' 조항이 실제로 바뀌는지 추적하면 된다. 한국은 공정위 5월 21일 보도자료와 12월 3일 신고 처리 결과가 확인 지점이다. 다만 영국 조치는 위법 판단이 아니고 왓츠앱의 모든 기능을 보장하지 않으며, 한국은 아직 조사 단계다.",
+  "sources": [
+   {
+    "name": "CMA — CMA orders Meta to allow rival AI agents access to WhatsApp (press release)",
+    "date": "2026-12-14",
+    "url": "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp"
+   },
+   {
+    "name": "CMA — Case 51816: Suspected abuse of a dominant position by Meta in relation to its treatment of third-party AI assistants and agents on its WhatsApp platform in the UK",
+    "date": "2026-12-14",
+    "url": "https://www.gov.uk/cma-cases/suspected-abuse-of-a-dominant-position-by-meta-in-relation-to-its-treatment-of-third-party-ai-assistants-and-agents-on-its-whatsapp-platform-in-the-uk"
+   },
+   {
+    "name": "CMA — Interim Directions made under Section 35 of the Competition Act 1998 (PDF)",
+    "date": "2026-12-14",
+    "url": "https://assets.publishing.service.gov.uk/media/6b202bde78006c37f8f0c960/directions_made_under_section_35_of_the_CA98.pdf"
+   },
+   {
+    "name": "CMA — CMA launches investigation into Meta preventing rival AI agents being used via WhatsApp",
+    "date": "2026-12-09",
+    "url": "https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp"
+   },
+   {
+    "name": "European Commission — Commission imposes interim measures on Meta to preserve free access to WhatsApp for rival AI assistants (IP/26/1276)",
+    "date": "2026-06-09",
+    "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_1276/IP_26_1276_EN.pdf"
+   },
+   {
+    "name": "Ofcom — Online Nation 2026 report",
+    "date": "2026-12-14",
+    "url": "https://www.ofcom.org.uk/siteassets/resources/documents/research-and-data/online-research/online-nation/2026/online-nation-2026-report.pdf?v=430440"
+   },
+   {
+    "name": "TechCrunch — UK's CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+    "date": "2026-12-15",
+    "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/"
+   },
+   {
+    "name": "The Register — Brit competition cops order Meta to let rival AI agents back into WhatsApp",
+    "date": "2026-12-15",
+    "url": "https://www.theregister.com/applications/2026/12/15/brit-competition-cops-order-meta-to-let-rival-ai-agents-back-into-whatsapp/5316672"
+   },
+   {
+    "name": "TechRepublic — UK Orders Meta to Allow Rival AI Agents on WhatsApp",
+    "date": "2026-12-15",
+    "url": "https://www.techrepublic.com/article/news-uk-cma-meta-whatsapp-rival-ai-agents-emea/"
+   },
+   {
+    "name": "Engadget — Meta is banning a Muse rival from WhatsApp in the US and most other countries, founder says",
+    "date": "2026-12-10",
+    "url": "https://www.engadget.com/2342919/meta-is-banning-instinct-from-whatsapp-in-the-us-and-most-other-countries-founder-says/"
+   },
+   {
+    "name": "Valor Econômico — Cade abre investigação contra a Meta por restrições à oferta de serviços de IA no WhatsApp",
+    "date": "2026-12-11",
+    "url": "https://valor.globo.com/empresas/noticia/2026/12/11/cade-abre-investigao-contra-a-meta-por-restries-oferta-de-servios-de-ia-no-whatsapp.ghtml"
+   },
+   {
+    "name": "Valor International — Brazil's antitrust watchdog upholds penalty against Meta",
+    "date": "2026-03-31",
+    "url": "https://valorinternational.globo.com/business/news/2026/03/31/brazils-antitrust-watchdog-upholds-penalty-against-meta.ghtml"
+   },
+   {
+    "name": "카카오 IR — 2026년 2분기 실적발표 (Company Presentation, 2026-08)",
+    "date": "2026-08",
+    "url": "https://t1.kakaocdn.net/kakaocorp/admin/ir/results-announcement/6066.pdf"
+   },
+   {
+    "name": "대한경제 — [네카오의 AI 에이전트 전략]② 연패 늪 빠진 카카오…'AI 카톡'으로 반등 노린다",
+    "date": "2026-10-22",
+    "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202610211353081420518"
+   },
+   {
+    "name": "디지털타임스 — 카카오톡에 AI 비서 '라이언' 등장…말 한마디로 주문·결제까지",
+    "date": "2026-10-13",
+    "url": "https://www.dt.co.kr/article/12088794"
+   },
+   {
+    "name": "쿠키뉴스 — 내 대신 쇼핑하고 예약하는 AI…플랫폼 접근은 어디까지",
+    "date": "2026-12-11",
+    "url": "https://www.kukinews.com/article/view/kuk202612110165"
+   },
+   {
+    "name": "공정거래위원회 — AI 서비스 시장 실태조사 실시 (보도자료)",
+    "date": "2026-05-21",
+    "url": "https://www.ftc.go.kr/www/selectBbsNttView.do?bordCd=3&key=12&nttSn=47505"
+   },
+   {
+    "name": "Wikimedia Commons — File:Whatsapp texting.jpg (Helar Lukats, CC BY-SA 4.0)",
+    "date": "2015-10-22",
+    "url": "https://commons.wikimedia.org/wiki/File:Whatsapp_texting.jpg"
+   },
+   {
+    "name": "연합뉴스 — 메타, 왓츠앱서 경쟁사 AI 막았나…英 경쟁당국 조사 착수",
+    "date": "2026-12-10",
+    "url": "https://www.yna.co.kr/view/AKR20261210004500085"
+   }
+  ],
+  "factCheck": {
+   "title": "팩트체크 & 출처",
+   "note": "영국 경쟁시장청(CMA) 보도자료(2026-12-14)·사건 페이지(사건번호 51816)·임시 조치 지시문 PDF(제2~13항, 12월 14일 17시 30분 GMT 서명)와 조사 개시 보도자료(12월 9일)를 원문으로 대조했습니다. 지시문 제2항(12월 8일 왓츠앱 비즈니스 플랫폼 조건보다 불리하지 않은 약관), 제3항(5영업일 내 약관 개정, 'certain countries' 제외 목록에 영국 추가 가능), 제4항(제4.7항 AI Providers 집행 금지), 제5항(복구 안내 메시지), 제6항(보복·우회 금지), 제7항(15영업일 내 서면 보고), 제10항(대체·변경·철회 전까지 최대 3년), 제13항(발령 즉시 효력)은 지시문 원문입니다. 제재 상한은 CMA 보도자료 주2의 1998년 경쟁법 제35A·35B조 설명(전 세계 연매출 5% 고정 벌금, 일일 전 세계 매출 5% 일일 벌금, 병과 가능)을 따랐습니다. CMA는 조사 중이며 위법 여부를 판단하지 않았고, 임시 조치는 본안을 미리 판단하지 않습니다. 유럽연합 집행위원회 임시 조치 결정(IP/26/1276, 2026-06-09)에서 2025년 10월 15일 정책, 2026년 3월 4일 요금 부과 재허용, '언뜻 보기에 이전 접근 금지와 사실상 같다'는 판단, 5영업일 내 이행, 연매출 10% 과징금·일일 평균 매출 5% 강제금, 2009년 브로드컴 이후 규정 1/2003상 두 번째 임시 조치 결정을 확인했습니다. 브라질은 Valor Econômico(2026-12-11)와 Valor International(2026-03-31)에서 CADE의 루지아·자피아 제소(2025년 12월), 예방 조치와 심판부 만장일치 확인, 3월 11일 요금 부과와 하루 25만 헤알 벌금, 12월 11일 정식 행정 절차 개시를 대조했습니다. 오프콤 'Online Nation 2026'(2026-12-14)의 2026년 5월 기준 영국 성인 온라인 인구 92%(4,620만 명), 페이스북 메신저 57%, 구글 메시지 34%, 1인당 하루 18분은 원문 수치입니다. 메타·인스팅트 관련 발언은 TechCrunch(12-15)·Engadget(12-10)과 노아 신의 12월 10일 엑스 게시물을 교차 확인했고, 왓츠앱의 API 키 개인 에이전트 최대 5개·1대1 대화 한정은 TechCrunch 보도입니다. 국내 수치는 카카오 2026년 2분기 실적발표(국내 MAU 49,631천 명), 대한경제(10-22), 디지털타임스(10-13), 쿠키뉴스(12-11), 공정위 보도자료(5-21: AI 개발사 29곳·AI 탑재 제품 제공사 17곳, 7월부터 소비자 조사, 연내 「AI 하류시장과 경쟁」 보고서)에서 확인했습니다. 공정거래법 제7조 시정조치와 표시광고법 제8조·전자상거래법 제32조의4 임시중지명령 조문은 국가법령정보센터 원문을 확인했습니다. 대표 사진은 Helar Lukats가 2015년 10월 22일 촬영한 'Whatsapp texting.jpg'(위키미디어 공용, CC BY-SA 4.0)를 1600×900으로 크롭해 사용했으며, 본문 캡션에 촬영자와 라이선스를 밝혔습니다. 확인하지 못한 것: CMA가 요구한 약관 개정이나 메타의 15영업일 이행 보고가 실제로 이뤄졌는지, 한국 공정위의 12월 3일 신고 처리 결과와 조사 일정, 영국 조치가 다른 국가(미국 등) 메타 정책에 미칠 영향.",
+   "sources": [
+    {
+     "name": "영국 경쟁시장청(CMA) 보도자료·사건 페이지·지시문",
+     "note": "2026-12-09·12-14, 사건번호 51816"
+    },
+    {
+     "name": "유럽연합 집행위원회 임시 조치 결정",
+     "note": "2026-06-09, IP/26/1276, 사건번호 AT.41034"
+    },
+    {
+     "name": "브라질 CADE",
+     "note": "Valor Econômico 2026-12-11, Valor International 2026-03-31"
+    },
+    {
+     "name": "오프콤 Online Nation 2026",
+     "note": "2026-12-14, 2026년 5월 기준"
+    },
+    {
+     "name": "TechCrunch·Engadget·TechRepublic·The Register",
+     "note": "2026-12-10~15, 메타·인스팅트 반응"
+    },
+    {
+     "name": "카카오 IR·대한경제·디지털타임스·쿠키뉴스·공정위",
+     "note": "2026-05-21~12-11, 국내 현황"
+    },
+    {
+     "name": "대표 사진",
+     "note": "Helar Lukats, 위키미디어 공용 'Whatsapp texting.jpg', CC BY-SA 4.0, 1600×900 크롭"
+    },
+    {
+     "name": "미확인",
+     "note": "약관 개정·이행 보고 여부, 공정위 12월 3일 신고 처리 결과"
+    }
+   ]
+  }
+ },
+ {
   "id": "busan-port-2500-4256-kcci-20261216",
   "category": "trade",
   "title": "2,500만 TEU와 4,256 — 부산항 기록이 우리 화물이 아닌 이유",
