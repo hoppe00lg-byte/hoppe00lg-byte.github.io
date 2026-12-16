@@ -305,7 +305,7 @@
           </div>
           <div class="sc-field"><label for="sc-b-duty">Tariff rate (%)</label>
             <input id="sc-b-duty" class="num" type="number" inputmode="decimal" min="0" max="100" step="0.1" value="6.5">
-            <span class="hint">Enter the actually applied tax rate among the basic tax rate and FTA agreement tax rate.</span>
+            <span class="hint">Enter the actually applied tax rate among the base rate and FTA agreement tax rate.</span>
           </div>
           <div class="sc-field full"><label for="sc-b-memo">Specifications and usage notes <i>Excluding calculations</i></label>
             <textarea id="sc-b-memo" placeholder="Example: PC recycled pellets, MFI 12, grade A, for injection. MSDS·TDS confirmation required. Sample 25kg separately."></textarea>
@@ -389,7 +389,7 @@
         </div>
         <div class="sc-row-actions" style="display:flex;gap:8px;align-items:center;margin-top:11px;flex-wrap:wrap">
           <button class="fr-btn" id="sc-b-reset" type="button" style="font-family:var(--sans);font-size:12px;font-weight:800;border:1px solid var(--ink);background:#fff;padding:7px 12px;cursor:pointer">Reset to the example</button>
-          <span class="sc-table-note" style="margin:0">VAT is calculated as 10% of (duty price + tariff). For items subject to individual consumption tax and liquor tax, the actual results may differ.</span>
+          <span class="sc-table-note" style="margin:0">VAT is calculated as 10% of (duty price + tariff). For items subject to excise tax and liquor tax, the actual results may differ.</span>
         </div>
       </div>
 
@@ -430,7 +430,7 @@
           </a>
           <a class="sc-link plain" id="sc-b-unipass" href="https://unipass.customs.go.kr/clip/index.do" target="_blank" rel="noopener noreferrer">
             <span class="n">UNI-PASS Customs Law Information Portal</span><span class="e">HS · tariff</span>
-            <span class="t">If you enter the HS code in tax or product search, the basic tax rate and FTA agreement tax rate will appear.</span>
+            <span class="t">If you enter the HS code in tax or product search, the base rate and FTA agreement tax rate will appear.</span>
             <span class="go">Open site →</span>
           </a>
         </div>
@@ -508,7 +508,7 @@
           </div>
           <div class="sc-field"><label for="sc-c-localship">Local shipping</label>
             <input id="sc-c-localship" class="num" type="text" inputmode="decimal" value="0">
-            <span class="hint">Shopping mall → Baedaeji section. It is determined by including it in the price of the product.</span>
+            <span class="hint">Shopping mall → a forwarder section. It is determined by including it in the price of the product.</span>
           </div>
           <div class="sc-field"><label for="sc-c-intl">International shipping costs</label>
             <input id="sc-c-intl" class="num" type="text" inputmode="decimal" value="18">
@@ -610,7 +610,7 @@
           </a>
           <a class="sc-link" id="sc-c-iherb" href="#" target="_blank" rel="noopener noreferrer" aria-disabled="true">
             <span class="n">iHerb</span><span class="e">Supplements</span>
-            <span class="t">Health functional foods are excluded from customs clearance, so they are subject to import declaration regardless of the amount.</span>
+            <span class="t">Health functional foods are excluded from list clearance, so they are subject to import declaration regardless of the amount.</span>
             <span class="go">Open Search →</span>
           </a>
           <a class="sc-link plain" href="https://www.customs.go.kr/kcs/ad/tax/BuyTaxCalculation.do" target="_blank" rel="noopener noreferrer">
@@ -721,7 +721,7 @@
         </div>
         <div class="sc-row-actions" style="display:flex;gap:8px;align-items:center;margin-top:11px;flex-wrap:wrap">
           <button class="fr-btn" id="sc-d-reset" type="button" style="font-family:var(--sans);font-size:12px;font-weight:800;border:1px solid var(--ink);background:#fff;padding:7px 12px;cursor:pointer">Reset to the example</button>
-          <span class="sc-table-note" style="margin:0">Used goods are also imported goods and are therefore subject to customs duties and taxes. However, small amounts for self-use may be tax-exempt.</span>
+          <span class="sc-table-note" style="margin:0">Used goods are also imported goods and are therefore subject to customs duties and taxes. However, small amounts for personal use may be tax-exempt.</span>
         </div>
       </div>
 
@@ -812,10 +812,10 @@
       <div class="sc-sec-head"><h2 id="sc-faq-title">FAQ</h2><span>6 questions</span></div>
       <dl>
         <dt>What costs should be included in B2B calculations?</dt>
-        <dd>The cost of goods quoted by the supplier (FOB), international shipping charges, insurance premiums, tariff rates, customs clearance fees, and domestic inland transportation. This calculator automatically adds VAT. Items subject to individual consumption tax, liquor tax, and rural special tax (alcohol, cigarettes, automobiles, etc.) are subject to additional tax rates, so the results may differ from the actual results.</dd>
+        <dd>The cost of goods quoted by the supplier (FOB), international shipping charges, insurance premiums, tariff rates, customs clearance fees, and domestic inland transportation. This calculator automatically adds VAT. Items subject to excise tax, liquor tax, and rural special tax (alcohol, cigarettes, automobiles, etc.) are subject to additional tax rates, so the results may differ from the actual results.</dd>
 
         <dt>What exactly is 150 dollars for listing clearance and 200 US dollars?</dt>
-        <dd>If the goods for self-use are less than USD 150 (USD 200 for goods sent from the United States), they are cleared through list customs clearance without import declaration and are exempt from customs duties and value-added tax. Health functional foods, medicines, food, alcohol, cigarettes, functional cosmetics, agricultural and marine products subject to quarantine, wireless devices, etc. are excluded from customs clearance and are subject to import declaration regardless of the amount, and the duty-free limit at this time is $150 regardless of country.</dd>
+        <dd>If the goods for personal use are less than USD 150 (USD 200 for goods sent from the United States), they are cleared through list customs clearance without import declaration and are exempt from customs duties and value-added tax. Health functional foods, medicines, food, alcohol, cigarettes, functional cosmetics, agricultural and marine products subject to quarantine, wireless devices, etc. are excluded from list clearance and are subject to import declaration regardless of the amount, and the duty-free limit at this time is $150 regardless of country.</dd>
 
         <dt>Is it necessary to enter the personal customs clearance code?</dt>
         <dd>On this page, it is optional. In reality, it is often necessary for express delivery list customs clearance, so its use has been mandatory since December 2020, and a one-year validity period will apply from 2026. The entered code is only checked for format on the screen and is not sent or saved to the server.</dd>
@@ -824,7 +824,7 @@
         <dd>It's not going anywhere. It is only shown as a preview in the browser, and disappears when you reload the page. It is not stored on the server or database.</dd>
 
         <dt>Where do I check the duty rate?</dt>
-        <dd>Check with the HS code in the World HS → Tariff Table on the Customs Regulations Information Portal (UNI-PASS CLIP). Even for the same item, the basic tax rate, WTO agreement tax rate, and FTA agreement tax rate are different, so the actual applied tax rate must be entered for the calculation to be correct. If item classification is unclear, use a customs broker or item classification prior review.</dd>
+        <dd>Check with the HS code in the World HS → Tariff Table on the Customs Regulations Information Portal (UNI-PASS CLIP). Even for the same item, the base rate, WTO agreement tax rate, and FTA agreement tax rate are different, so the actual applied tax rate must be entered for the calculation to be correct. If item classification is unclear, use a customs broker or item classification prior review.</dd>
 
         <dt>Do used and limited editions also pay taxes?</dt>
         <dd>If it is an imported product, it is subject to second-hand customs and value-added tax. However, if it is for personal use and a small amount, it can be exempt from tax, but if it is for sale or business, it is taxable regardless of the amount. If an overseas platform handles shipping and customs clearance and collects tax in advance, it may already be included in the invoice, so don't count it twice.</dd>
@@ -843,7 +843,7 @@
 
     <section class="sc-legal" aria-labelledby="sc-legal-title">
       <h3 id="sc-legal-title">Calculation basis and privacy</h3>
-      <p><b>Scope</b> — This is a reference calculator that adds customs duties, VAT, and incidental costs based on the entered amount and exchange rate. The actual tax amount will vary depending on the tax exchange rate on the import declaration date, confirmed HS code, application of FTA, and customs judgment. Individual consumption tax, liquor tax, special tax for rural areas, and inspection and quarantine costs are not included.</p>
+      <p><b>Scope</b> — This is a reference calculator that adds customs duties, VAT, and incidental costs based on the entered amount and exchange rate. The actual tax amount will vary depending on the tax exchange rate on the import declaration date, confirmed HS code, application of FTA, and customs judgment. Excise tax, liquor tax, special tax for rural areas, and inspection and quarantine costs are not included.</p>
       <p><b>Privacy</b> — The entered item, amount, exchange rate, city, province, and personal customs clearance code are used for calculation only within the browser and are not transmitted or stored on the server. Photos are likewise for local preview only and are not uploaded. If you refresh, they all disappear.</p>
       <p><b>External links</b> — The names and trademarks of each site are the property of the respective company, and the link is to the official search address for the convenience of users. This page is not affiliated with or brokers transactions with any shopping mall, supplier, or platform.</p>
     </section>
