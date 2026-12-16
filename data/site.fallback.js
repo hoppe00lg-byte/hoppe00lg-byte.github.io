@@ -91,6 +91,10 @@ window.__SITE__ = {
  ],
  "ticker": [
   {
+   "text": "산업 데일리 12선 — 5,039 되찾은 코스피, 1,350원과 78달러",
+   "articleId": "industry-daily-12-20261217"
+  },
+  {
    "text": "산업 데일리 12선 — 5,010 지킨 코스피, 3주 만의 1,344원",
    "articleId": "industry-daily-12-20261216"
   },
@@ -101,10 +105,6 @@ window.__SITE__ = {
   {
    "text": "주간 원자재 — 브렌트 −7.5%인데 나프타 +1.0%, 중국 알루미늄은 18개월 최저",
    "articleId": "weekly-commodities-2026-12-14"
-  },
-  {
-   "text": "산업 데일리 12선 — 5,064에서 출발하는 월요일, 1조 달러 수출과 15일 G20",
-   "articleId": "industry-daily-12-20261214"
   }
  ],
  "editorNote": {
