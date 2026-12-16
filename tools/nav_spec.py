@@ -141,6 +141,10 @@ GROUPS = [
             {"key": "dutytax", "href": "travel-duty.html",
              "label": {"ko": "여행자 휴대품 관세", "en": "Traveler customs duty",
                        "zh": "旅客携带品关税", "ja": "旅行者の携帯品関税"}},
+            # 2026-12-16: 해외직구 관부가세 계산기 — 목록통관 150달러·미국 200달러·합산과세.
+            {"key": "cdutytax", "href": "customs-duty.html",
+             "label": {"ko": "해외직구 관부가세", "en": "Direct-purchase duty & VAT",
+                       "zh": "海淘关税·增值税", "ja": "海外通販の関税・VAT"}},
             {"key": "cost", "href": "biz.html#cost",
              "label": {"ko": "마진·원가·자금 계산기", "en": "Margin, cost & cash calculator",
                        "zh": "利润·成本·资金计算器", "ja": "粗利・原価・資金計算"}},
@@ -283,6 +287,7 @@ FILE_ACTIVE = {
     "global.html": ("trade", "email"),
     "biz.html": ("trade", None),
     "travel-duty.html": ("trade", "dutytax"),
+    "customs-duty.html": ("trade", "cdutytax"),
     "cbam-calculator.html": ("trade", "cbam"),
     "car-tax.html": ("life", "cartax"),
     "health-dependent.html": ("life", "dependent"),
