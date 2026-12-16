@@ -237,7 +237,7 @@
 <p>A few conditions attach. Automatic caching stays on by default, so without a code change any new input above 4,096 tokens picks up the surcharge on its own. To turn it off, set cache_control to off on each request: that request is billed at the 1.0x base input rate, while reads from a cache already built keep their discount. Gemini 3 and earlier models, and the Batch API, sit outside the change.</p>
 <h2 id="sec-3">The day three companies stand at the same 1.25x</h2>
 <p>The multiplier is not a new number in the industry. Two rivals already charge for cache writes. Anthropic bills 1.25 times input for a five-minute write and twice input for an hour, while OpenAI bills 1.25 times for a 30-minute write and 2.5 times for 12 hours. Only Google gave writes away, and it promised nothing about retention in return. January 12 is the day Google lines up with the two default values, and what it hands back is the shortest guarantee of the three: five minutes. The rivals&#39; 30-minute, one-hour and 12-hour guarantees remain more expensive tiers.</p>
-<div class="table-wrap"><table class="article-table"><thead><tr><th scope="col">Item</th><th scope="col">Value</th><th scope="col">As of</th></tr></thead><tbody><tr><th scope="row">Gemini 4 Neon cache write</th><td>$3.75 per 1M tokens (1.25x the $3.00 base input)</td><td>From 2027-01-12</td></tr><tr><th scope="row">Gemini 4 Neon cache read</th><td>$0.15 (0.05x base input)</td><td>2026-12-15</td></tr><tr><th scope="row">Gemini 3.8 Flash input and output</th><td>$0.75 and $3.75 → $1.50 and $7.50</td><td>Through 2026-12-31 → from 2027-01-01</td></tr><tr><th scope="row">Gemini 3.8 Flash cache storage</th><td>$0.50 per hour → $1.00</td><td>Same</td></tr><tr><th scope="row">Anthropic Claude Sonnet 5.5 cache write</th><td>$2.50 for 5 minutes (1.25x), $4.00 for 1 hour (2x)</td><td>2026-12-15</td></tr><tr><th scope="row">OpenAI gpt-6.3-astra cache write</th><td>$10.00 for 30 minutes (1.25x), $20.00 for 12 hours (2.5x)</td><td>2026-12-15</td></tr></tbody></table></div>
+<div class="table-wrap"><table class="article-table"><thead><tr><th scope="col">Item</th><th scope="col">Value</th><th scope="col">Reference date</th></tr></thead><tbody><tr><th scope="row">Gemini 4 Neon cache write</th><td>$3.75 per 1M tokens (1.25x the $3.00 base input)</td><td>From 2027-01-12</td></tr><tr><th scope="row">Gemini 4 Neon cache read</th><td>$0.15 (0.05x base input)</td><td>2026-12-15</td></tr><tr><th scope="row">Gemini 3.8 Flash input and output</th><td>$0.75 and $3.75 → $1.50 and $7.50</td><td>Through 2026-12-31 → from 2027-01-01</td></tr><tr><th scope="row">Gemini 3.8 Flash cache storage</th><td>$0.50 per hour → $1.00</td><td>Same</td></tr><tr><th scope="row">Anthropic Claude Sonnet 5.5 cache write</th><td>$2.50 for 5 minutes (1.25x), $4.00 for 1 hour (2x)</td><td>2026-12-15</td></tr><tr><th scope="row">OpenAI gpt-6.3-astra cache write</th><td>$10.00 for 30 minutes (1.25x), $20.00 for 12 hours (2.5x)</td><td>2026-12-15</td></tr></tbody></table></div>
 <h2 id="sec-4">The arithmetic that repays itself with one more read</h2>
 <p>For the side that caches, the math still works. Sending a one-million-token context to 4 Neon ten times costs $3.75 for the first write plus $1.35 for nine reads at $0.15, or $5.10 in all. Sending it ten times without a cache costs $30.00. The 0.25 premium is repaid by a single additional read at the 0.95 discount, which is why agent loops and coding tools that repeat the same prefix barely feel it. Google&#39;s own document says the same: work that reuses prefixes keeps the read discount.</p>
 <p>The side where the math flips is just as clear. A service that puts a different document in every request pays the write premium without ever reusing it. Send a million tokens once and $4.00 becomes $5.00, 25% more. Requests that recur at intervals longer than five minutes go the same way: what Google guarantees is five minutes, and after that an entry may stay in memory for up to 24 hours, but that is not a promise. Google&#39;s document says work used once, or whose input differs each time, pays 1.25 times on cacheable input unless cache writes are turned off.</p>
@@ -252,16 +252,16 @@
 <!-- IB:SEA-RECO -->
 <div class="container">
 <aside class="sea-reco" aria-label="SEA">
-  <a class="sea-reco__cv" href="../../sea/song-31.html">
+  <a class="sea-reco__cv" href="../sea/song-31.html">
     <img src="https://i.ytimg.com/vi/ZXBd2O8h2I0/mqdefault.jpg" width="320" height="180" alt="" loading="lazy" decoding="async">
     <span class="sea-reco__pl" aria-hidden="true"></span>
   </a>
   <div class="sea-reco__tx">
-    <p class="sea-reco__k">Rest your eyes for a minute</p>
-    <p class="sea-reco__t">The latest from SEA, the AI artist who sings the nights of Seoul — “The Ones Who Heard”</p>
-    <p class="sea-reco__b">For eyes and ears that have not rested while reading. Pick one of 31 songs for the mood you are in.</p>
+    <p class="sea-reco__k">Let your eyes rest a moment</p>
+    <p class="sea-reco__t">「The One Who Listened」, the new single from SEA, the AI artist who sings the nights of Seoul</p>
+    <p class="sea-reco__b">For eyes and ears that never rested while you read. Pick one of SEA's 31 songs that fits your mood right now.</p>
   </div>
-  <p class="sea-reco__go"><a href="../../sea/song-31.html">Hear the single →</a><a href="../../sea/">All 31 songs</a></p>
+  <p class="sea-reco__go"><a href="../sea/song-31.html">Listen to the new song →</a><a href="../sea/">All 31 songs</a></p>
 </aside>
 </div>
 <!-- /IB:SEA-RECO -->
