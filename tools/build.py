@@ -295,7 +295,7 @@ NAV_REQUIRED = ("market.html", "salary.html", "tax.html", "biz.html",
                 "sourcing.html", "realestate.html", "mfg-cost.html", "resell.html", "review-reply.html", "exhibitions.html", "trade-directory.html", "trade-sites-36.html",
                 "seller-seo.html", "seller-margin.html", "seller-thumb.html",
                 "insurance.html", "sitemap.html", "about.html", "ad.html", "contact.html",
-                "saju.html", "lotto.html", "music.html", "creator.html", "adsense.html", "margin-kr.html", "travel-duty.html", "customs-duty.html", "cbam-calculator.html", "car-tax.html", "health-dependent.html", "card-deduction.html", "visa-work.html", "style.html", "links.html")
+                "saju.html", "lotto.html", "music.html", "creator.html", "adsense.html", "margin-kr.html", "travel-duty.html", "customs-duty.html", "jeonse-guarantee.html", "cbam-calculator.html", "car-tax.html", "health-dependent.html", "card-deduction.html", "visa-work.html", "style.html", "links.html")
 
 
 def validate_nav():
@@ -609,6 +609,7 @@ LLMS_TOOLS = (
     ("review-reply.html", "리뷰 답글 생성기 — 네이버 플레이스·배달앱·구글맵"),
     ("travel-duty.html", "여행자 휴대품 관세 계산기 — 800달러 면세한도·간이세율·자진신고 감면"),
     ("customs-duty.html", "해외직구 관부가세 계산기 — 목록통관 150달러·미국 200달러·합산과세"),
+    ("jeonse-guarantee.html", "전세보증보험 보증료 계산기 — 가입한도·공시가 126%·HUG·HF·SGI 비교"),
     ("cbam-calculator.html", "EU CBAM 인증서 비용 계산기 — 기본값 vs 실측·2026~2034 무상할당 폐지"),
     ("car-tax.html", "자동차세 계산기 — 12월 2기분·차령 경감·1월 연납 절감액"),
     ("health-dependent.html", "건강보험 피부양자 자격 계산기 — 소득 2,000만원·재산 5.4억 탈락 판정"),
@@ -709,6 +710,7 @@ def write_sitemap(site, articles):
     ("travel-duty.html", "0.9"),
         ("travel-duty.html", "0.9"),
         ("customs-duty.html", "0.9"),
+        ("jeonse-guarantee.html", "0.9"),
         ("cbam-calculator.html", "0.9"),
         ("car-tax.html", "0.9"),
         ("health-dependent.html", "0.9"),

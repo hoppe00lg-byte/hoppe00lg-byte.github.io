@@ -74,6 +74,10 @@ GROUPS = [
             {"key": "realestate", "href": "realestate.html",
              "label": {"ko": "부동산·토지 인사이트", "en": "Real estate & land insight",
                        "zh": "房地产·土地洞察", "ja": "不動産・土地インサイト"}},
+            # 2026-12-17: 전세보증보험 보증료·가입한도 계산기 — HUG·HF·SGI, 공시가 126% 룰.
+            {"key": "jeonse", "href": "jeonse-guarantee.html",
+             "label": {"ko": "전세보증보험 보증료·한도", "en": "Jeonse deposit guarantee",
+                       "zh": "全租保证金保证", "ja": "チョンセ保証料・限度"}},
             {"key": "inv-stock", "group": {"ko": "주식", "en": "Stocks", "zh": "股票", "ja": "株式"}},
             {"key": "stock-profit", "href": "stock-profit.html",
              "label": {"ko": "수익률·손익분기점", "en": "Return & break-even",
@@ -298,6 +302,7 @@ FILE_ACTIVE = {
     "seller-margin.html": ("trade", "seller-margin"),
     "seller-thumb.html": ("trade", "seller-thumb"),
     "realestate.html": ("invest", "realestate"),
+    "jeonse-guarantee.html": ("invest", "jeonse"),
     "investment.html": ("invest", "investment"),
     "stock-profit.html": ("invest", "stock-profit"),
     "stock-avg.html": ("invest", "stock-avg"),

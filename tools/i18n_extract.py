@@ -42,6 +42,7 @@ PAGES = [
     ("cbam-calculator.html", "#cb-k-total", 1.2),
     ("car-tax.html", "#ct-k-dec", 1.2),
     ("customs-duty.html", "#cd-k-total", 1.4),
+    ("jeonse-guarantee.html", "#jg-k-hug", 1.4),
     ("health-dependent.html", "#hd-req-total", 1.4),
     ("card-deduction.html", "#cd-out .vw-kpis", 1.6),
     ("visa-work.html", "#sc-total", 1.2),
