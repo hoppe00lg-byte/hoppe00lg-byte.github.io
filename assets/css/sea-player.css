@@ -100,22 +100,34 @@
 .sp__vid{position:fixed;left:-9999px;top:0;width:320px;height:180px;overflow:hidden;pointer-events:none;opacity:.01}
 .sp__vid iframe,.sp__frame{width:320px;height:180px;border:0;display:block}
 
-/* 좁은 화면 — 공유 바·채팅 버튼과 겹치지 않게 위로 */
-@media (max-width:720px){
+/* 좁은 화면 — 공유 바·채팅 버튼과 겹치지 않게 위로, 초컴팩트(높이 28px·글자 11px·재생 20px) */
+@media (max-width:768px){
   .sp{
-    left:12px;
-    bottom:calc(74px + env(safe-area-inset-bottom));
-    width:min(292px,calc(100vw - 96px));
-    border-radius:8px;
+    left:10px;
+    bottom:calc(70px + env(safe-area-inset-bottom));
+    width:min(240px,calc(100vw - 168px));
+    border-radius:6px;
   }
-  .sp__row{padding:6px 7px 7px;gap:2px}
-  .sp__pp{width:34px;height:34px}
-  .sp__t{font-size:12px}
+  .sp__row{padding:3px 6px;gap:2px}
+  .sp__pp{width:20px;height:20px}
+  .sp__pp svg{width:10px;height:10px}
+  .sp__tx{padding:1px 4px}
+  .sp__t{font-size:11px;line-height:1.3}
+  .sp__g{font-size:8px}
+  .sp__nav{gap:0}
+  .sp__nav .sp__b{width:22px;height:20px}
+  .sp__b svg{width:11px;height:11px}
+  .sp__min{width:18px;height:20px}
+  .sp__min svg{width:11px;height:11px}
+  .sp__x{width:18px;height:20px}
+  .sp__x svg{width:10px;height:10px}
   .sp__all{display:none}
-  .sp.is-min{width:min(190px,calc(100vw - 96px))}
+  .sp.is-min{width:min(142px,calc(100vw - 168px))}
+  .sp.is-min .sp__t{font-size:11px}
+  .sp__bar{border-radius:0 0 6px 6px}
 }
 @media (max-width:380px){
-  .sp{width:calc(100vw - 88px)}
+  .sp.is-min{width:min(138px,calc(100vw - 150px))}
   .sp__all{display:none}
 }
 @media print{

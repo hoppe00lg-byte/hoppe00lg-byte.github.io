@@ -11,7 +11,7 @@
 import os, re, sys
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
-VER = "20261204a"
+VER = "20261217c"
 MARK = "<!-- IB:SEA-PLAYER -->"
 END = "<!-- /IB:SEA-PLAYER -->"
 SKIP_DIRS = {".git", "node_modules", "screenshots", "assets", "data", "supabase", ".github", "tools"}

@@ -13,7 +13,7 @@ import re
 import sys
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
-CSS_VER = "20261204a"
+CSS_VER = "20261217c"
 
 CARDS = {
     "ko": {

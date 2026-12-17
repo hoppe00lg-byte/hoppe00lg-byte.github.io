@@ -74,7 +74,7 @@ HEAD = '''<!DOCTYPE html>
 <script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
 <script src="{A}assets/js/vendors.js?v=20261126a" defer></script>
 <link rel="stylesheet" href="{A}assets/css/widgets.css?v=20261126a">
-<link rel="stylesheet" href="{A}assets/css/chat.css?v=20261217b">
+<link rel="stylesheet" href="{A}assets/css/chat.css?v=20261217c">
 <!-- /IB:VENDORS -->
 </head>
 '''
@@ -170,7 +170,7 @@ TAIL = '''<script src="{A}assets/js/monetize.js?v=20261129c" defer></script>
 <script src="{A}assets/js/area-marketing.js?v=20261201j" defer></script>
 <script src="{A}assets/js/nav.js?v=20261124c"></script>
 <!-- IB:CHAT-FLOAT -->
-<script src="{A}assets/js/chat-float.js?v=20261217b" defer></script>
+<script src="{A}assets/js/chat-float.js?v=20261217c" defer></script>
 <!-- /IB:CHAT-FLOAT -->
 </body>
 </html>
