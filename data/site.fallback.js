@@ -91,6 +91,10 @@ window.__SITE__ = {
  ],
  "ticker": [
   {
+   "text": "산업 데일리 12선 — 5,153 되찾은 코스피, 68억 달러 마이크론과 81달러 유가",
+   "articleId": "industry-daily-12-20261218"
+  },
+  {
    "text": "산업 데일리 12선 — 5,039 되찾은 코스피, 1,350원과 78달러",
    "articleId": "industry-daily-12-20261217"
   },
@@ -101,10 +105,6 @@ window.__SITE__ = {
   {
    "text": "산업 데일리 12선 — 8,000억 자사주가 멈춘 날, 밤엔 미 PPI와 미중 만찬",
    "articleId": "industry-daily-12-20261215"
-  },
-  {
-   "text": "주간 원자재 — 브렌트 −7.5%인데 나프타 +1.0%, 중국 알루미늄은 18개월 최저",
-   "articleId": "weekly-commodities-2026-12-14"
   }
  ],
  "editorNote": {
