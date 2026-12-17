@@ -60,7 +60,7 @@ CH_END = "<!-- /IB:CHANNELS -->"
 CHANNELS = {
     "kakao": "https://open.kakao.com/o/prc7jqYi",
     "telegram": "https://t.me/blockbrief_kr",
-    "whatsapp": "https://wa.me/821082888658",
+    "whatsapp": "https://open.kakao.com/o/prc7jqYi",
     "line": "https://line.me/ti/p/2Fl3Lc-4us",
     "wechat": "https://u.wechat.com/kG4FQ5o4KkB2BCJD7k6tZh4?s=2",
 }
