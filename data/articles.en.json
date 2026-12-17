@@ -1,5 +1,172 @@
 [
  {
+  "id": "hbm-8hi-stack-supply-math-20261217",
+  "category": "ai",
+  "title": "Memory rewrote the chip spec — 1.5x, 10-20%, 121%",
+  "deck": "1.5x, 10-20%, 121%. Drop HBM from 12-high to 8-high and the same dies make 1.5 times as many cubes, the price per gigabit rises 10-20%, and forecasts put the 2027 blended HBM price 121% higher. This story checks why the spec sheet for AI accelerators became a supply sheet, and whose costs and profits the difference lands on.",
+  "date": "2026-12-17",
+  "sample": false,
+  "author": "INSIGHT BRIEF Editorial Desk",
+  "authorRole": "AI & Tech Desk",
+  "publishedAt": "2026-12-17T22:15:00+09:00",
+  "readMinutes": 7,
+  "tags": [
+   "HBM4",
+   "HBM4E",
+   "SK hynix",
+   "Samsung Electronics",
+   "Nvidia",
+   "Rubin Ultra",
+   "TrendForce",
+   "stack height",
+   "base die",
+   "memory shortage"
+  ],
+  "views": 0,
+  "featured": false,
+  "cover": {
+   "label": "HBM stacking",
+   "word": "8-high"
+  },
+  "coverImage": "/assets/img/articles/hbm-8hi-stack-supply-math-20261217.jpg",
+  "summary": [
+   "SK hynix reported 104.6155 trillion won in revenue and 83.3338 trillion won in operating profit (an 80% margin) for the third quarter of 2026, and at the same briefing described some customers lowering HBM stack heights as evidence of supply shortage. Customer requests exceed available supply by more than two times.",
+   "Turning a 36GB 12-high HBM4 cube into a 24GB 8-high one removes a third of the dies, so the same dies yield 1.5 times as many cubes. But each cube still needs one base die, so cost per gigabit rises, and TrendForce expects 8-high HBM to sell 10-20% higher per gigabit in 2027.",
+   "Nvidia's Vera Rubin page shows per-GPU HBM4 bandwidth cut about 13%, from 22TB/s to 19.2TB/s, and Rubin Ultra is evaluating a mix of 8-high HBM4 and HBM4E. Forecasts for 2027 HBM prices range from 50% to 121%, and HBM's wafer-level profitability has already trailed server DDR5."
+  ],
+  "body": "When SK hynix reported 104.6155 trillion won in revenue and 83.3338 trillion won in operating profit, an 80% operating margin, for the third quarter on October 28, 2026, the most practical sentence at the briefing was not in the results table. The company said some customers are lowering the number of HBM layers they stack, and described the move as evidence of demand overwhelming supply (SK hynix third-quarter earnings call, October 28, 2026). The spec sheet for AI accelerators is now a supply sheet.\n\n![In a semiconductor back-end cleanroom, a technician in a white bunny suit and mask holds a single memory die with tweezers above a tray. Wafer cassettes and a die-bonding machine sit blurred behind.](/assets/img/articles/hbm-8hi-stack-supply-math-20261217.jpg)\n\n## Why customers pick 8-high over 12-high\n\nHBM stacks DRAM dies vertically and sits them on a base die. The 12-high HBM4 that SK hynix sampled first in the world in March 2025 holds 36GB with more than 2TB/s of bandwidth (SK hynix, March 19, 2025). An 8-high stack of 24Gb (3GB) dies holds 24GB. Going from 12-high to 8-high cuts the dies in a cube from 12 to 8, a third fewer, and turns the same die supply into 1.5 times as many cubes (own calculation).\n\nWhat customers want now is not capacity but unit count. A 12-high stack needs thinner dies bonded more precisely, which brings more heat and more yield loss. 8-high is easier to build, so the same capacity yields more units. SK hynix said HBM4 will pass HBM3E in both shipments and revenue in the fourth quarter, and that customer requests exceed available supply by more than two times (same call).\n\n> \"The recent move by some customers to adjust HBM specifications downward is a prime example of demand overwhelming supply. Customers with limited volumes have to build more AI accelerators and systems.\"\n> — SK hynix, third-quarter 2026 earnings call (October 28, 2026)\n\nChanges on Nvidia's side are also reported. Rubin Ultra was originally planned around 12-high HBM4E, but since the third quarter of 2026 Nvidia has been evaluating a mix of 8-high HBM4 and 8-high HBM4E (ZDNet Korea, October 26, 2026). Samsung Electronics and SK hynix are preparing to produce and ship 8-high HBM4 in the second quarter of 2027. Both have Nvidia qualification for 12-high; 8-high needs separate certification.\n\n## The arithmetic that makes fewer layers cost more\n\nFewer layers should mean a lower price. It works the other way. Every HBM cube carries one base die regardless of stack height. An 8-high stack has two-thirds the DRAM capacity over which to spread that base die, so cost per gigabit rises. TrendForce expects the per-gigabit selling price of 8-high HBM in 2027 to be 10-20% higher than 12-high (TrendForce, September 29, 2026). More finished units also mean more packaging and test work.\n\n| Item | Value | Basis |\n| --- | --- | --- |\n| HBM4 12-high cube capacity | 36GB, more than 2TB/s | SK hynix, 2025-03-19 |\n| HBM4 8-high cube capacity | 24GB | industry reports, 2026-10-26 |\n| Cubes from the same dies | 1 at 12-high to 1.5 at 8-high | own calculation, 2026-12-17 |\n| Price per gigabit of 8-high HBM | 10-20% above 12-high | TrendForce, 2026-09-29 |\n| 2027 blended HBM average selling price | up 121% from 2026 | TrendForce, 2026-09-29 |\n| Customer requests | more than 2x available supply | SK hynix, 2026-10-28 |\n| 2027 HBM bit shipments | up 50-60% from a year earlier | TrendForce, 2026-08-04 |\n\nIn short, the customer lowers the memory cost of one GPU and raises the number of GPUs, but pays more per gigabit of memory. SK hynix said supplying the same bits in shorter stacks increases the number of cubes, base dies and back-end steps needed, and that it has already folded that burden into its production and supply plans (October 28, 2026).\n\n## 13% has already left the spec sheet\n\nThe spec numbers have already moved. On Nvidia's published Vera Rubin NVL72 product page, HBM4 bandwidth per GPU fell from 22TB/s to 19.2TB/s, about 13%, and NVLink 6 from 3.6TB/s to 3TB/s, about 17% (checked November 15, 2026; reported by TrendForce on October 27, 2026). On HGX Rubin NVL8, HBM4 capacity dropped from 2.3TB to 2TB and memory bandwidth from 176TB/s to 130TB/s, up to 26%. Nvidia has not explained the revision publicly.\n\nLost capacity is being replaced with scale. Rubin Ultra links up to 576 GPUs in one domain, up from 72 (Market Ink, October 26, 2026). That is an option under review that depends on rack configuration, and the final specification has not been fixed.\n\n## What the 121% measures\n\nPrices move the other way. TrendForce sees the blended average selling price of HBM in 2027 rising 121% from 2026 (September 29, 2026). That is not the same product doubling. The mix shifts toward the pricier HBM4 and HBM4E joins in the second half, pulling the average up. The same report expects bit shipments to grow 50-60% in 2027 and still fall short of demand.\n\nSupply is already contracted. SK hynix has long-term agreements with 14 major customers covering more than half of its 2027-2028 capacity, and including volumes under negotiation it says three years of DRAM and HBM output through 2029 is effectively sold (October 28, 2026). Fourth-quarter DRAM shipments are planned to rise by a mid-20% percentage from the prior quarter.\n\nForecasts differ. UBS sees 2027 HBM average selling prices up 79% (TrendForce, August 25, 2026), and Samsung Securities sees 50% (Yonhap Infomax, October 29, 2026). The 121% figure sits near the high end.\n\n## Who pays and who gets paid\n\nValue is moving from the core die to the base die. Samsung said third-quarter HBM4 revenue tripled from the previous quarter to 60% of its HBM revenue, and cited HBM base-die sales growth as a reason its foundry business improved (Samsung Electronics, October 29, 2026). The shift to 8-high uses fewer dies but more base dies and back-end steps, which favors whoever owns that process.\n\nThe counter-case is also numeric. TrendForce found that in the first quarter of 2026 HBM's wafer-level revenue and profitability fell below server DDR5 64GB RDIMMs (June 2026). A higher HBM price does not by itself mean a fatter HBM margin. SK hynix also expects the profitability gap between HBM and commodity DRAM to narrow meaningfully next year.\n\nThree places to check. Whether SK hynix's fourth-quarter results, due in late January 2027, give an HBM4 revenue share and say anything about 8-high; whether Nvidia's Rubin Ultra page keeps 12-high; and whether TrendForce's 10-20% per-gigabit premium moves. No report has confirmed Rubin Ultra's final configuration, and the generation labels disagree: SK hynix describes a move from 12-high HBM4 to 8-high HBM4E, while foreign reports describe 12-high HBM4E to 8-high HBM4. Only the direction and timing match.",
+  "sources": [
+   {
+    "name": "SK hynix Newsroom — 3Q26 financial results",
+    "url": "https://news.skhynix.co.kr/q3-2026-business-results/",
+    "date": "2026-10-28"
+   },
+   {
+    "name": "The Elec — SK hynix 3Q26 earnings call transcript",
+    "url": "https://www.thelec.kr/news/articleView.html?idxno=64413",
+    "date": "2026-10-28"
+   },
+   {
+    "name": "Yonhap Infomax — HBM from 12-high to 8-high: the margin arithmetic",
+    "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4441753",
+    "date": "2026-10-29"
+   },
+   {
+    "name": "Yonhap — 2027 HBM average selling price seen up 121% (TrendForce)",
+    "url": "https://www.yna.co.kr/view/AKR20260929162200003",
+    "date": "2026-09-29"
+   },
+   {
+    "name": "TrendForce — DRAM supply to remain tight in 2027, NVIDIA lowering HBM configurations for Rubin Ultra",
+    "url": "https://www.trendforce.com/presscenter/news/20260804-13166.html",
+    "date": "2026-08-04"
+   },
+   {
+    "name": "TrendForce — Rubin Ultra rethinks 12-Hi HBM4E for 8-Hi HBM4, Rubin GPU bandwidth cut 13%",
+    "url": "https://www.trendforce.com/news/2026/10/27/news-nvidias-memory-shake-up-rubin-ultra-rethinks-12-hi-hbm4e-for-8-hi-hbm4-rubin-gpu-bandwidth-cut-13/",
+    "date": "2026-10-27"
+   },
+   {
+    "name": "SK hynix Newsroom — world's first HBM4 12-high sample",
+    "url": "https://news.skhynix.co.kr/sk-hynix-hbm4-sample/",
+    "date": "2025-03-19"
+   },
+   {
+    "name": "Market Ink — 8-high HBM4 joins the Nvidia supply chain",
+    "url": "https://www.market-ink.co.kr/news/articleView.html?idxno=14046",
+    "date": "2026-10-26"
+   },
+   {
+    "name": "Newspim — Nvidia lowers its sights as HBM runs short",
+    "url": "https://www.newspim.com/news/view/20261028001246",
+    "date": "2026-10-28"
+   },
+   {
+    "name": "Samsung Newsroom — 3Q26 results",
+    "url": "https://news.samsung.com/kr/%ec%82%bc%ec%84%b1%ec%a0%84%ec%9e%90-2026%eb%85%84-3%eb%b6%84%ea%b8%b0-%ec%8b%a4%ec%a0%81-%eb%b0%9c%ed%91%9c",
+    "date": "2026-10-29"
+   },
+   {
+    "name": "Newsis — Samsung 3Q call: HBM4 revenue triples, 60% of HBM",
+    "url": "https://www.newsis.com/view/NISX20261029_0003846277",
+    "date": "2026-10-29"
+   },
+   {
+    "name": "TrendForce — NVIDIA server price hike, HBM prices potentially up 50%+ in 2027",
+    "url": "https://www.trendforce.com/news/2026/08/25/news-nvidias-reported-15-server-hike-boosts-samsung-sk-hynix-with-hbm-prices-potentially-up-50-in-2027/",
+    "date": "2026-08-25"
+   }
+  ],
+  "factCheck": {
+   "title": "Fact check & sources",
+   "note": "Checked against SK hynix's third-quarter results and earnings call, Samsung Electronics' third-quarter release and call, TrendForce reports (August 4, August 25, September 29, October 16 and October 27, 2026) and the Korean coverage citing them. Verified: revenue of 104.6155 trillion won, operating profit of 83.3338 trillion won (80%), net profit of 39.7756 trillion won; HBM4 passing HBM3E in shipments and revenue in the fourth quarter; HBM4E samples shipped in the second quarter; long-term agreements with 14 customers covering more than 50% of 2027-2028 capacity; effectively sold out through 2029; customer requests above 2x available supply; fourth-quarter DRAM shipments up a mid-20% percentage. Products: HBM4 12-high at 36GB and more than 2TB/s, 8-high at 24GB on 24Gb dies. Prices: 2027 blended HBM ASP up 121%, 8-high price per gigabit 10-20% above 12-high, 2027 bit shipments up 50-60%, UBS at 79% and Samsung Securities at 50%. Nvidia: Rubin Ultra evaluating a mix of 8-high HBM4 and HBM4E (not final), Samsung and SK hynix preparing 8-high HBM4 for 2Q27, separate certification needed, per-GPU HBM4 bandwidth 22 to 19.2TB/s, NVLink 6 3.6 to 3TB/s, HGX NVL8 memory bandwidth 176 to 130TB/s (product page checked November 15, 2026; Nvidia has not commented). Samsung: HBM4 revenue tripled quarter on quarter to 60% of HBM; foundry gains from HBM base-die sales. Own calculation: 12-high to 8-high removes a third of the dies per cube and yields 1.5x the cubes. Not established: Rubin Ultra's final HBM configuration or mix, actual 8-high prices, SK hynix's fourth-quarter HBM4 revenue share. The generation labels conflict: SK hynix describes 12-high HBM4 to 8-high HBM4E, foreign reports describe 12-high HBM4E to 8-high HBM4. Only direction and timing are factual here.",
+   "confirmed": [],
+   "unconfirmed": [],
+   "sources": [
+    {
+     "name": "SK hynix Newsroom — 3Q26 financial results",
+     "url": "https://news.skhynix.co.kr/q3-2026-business-results/",
+     "date": "2026-10-28"
+    },
+    {
+     "name": "The Elec — SK hynix 3Q26 earnings call transcript",
+     "url": "https://www.thelec.kr/news/articleView.html?idxno=64413",
+     "date": "2026-10-28"
+    },
+    {
+     "name": "Yonhap Infomax — HBM from 12-high to 8-high: the margin arithmetic",
+     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4441753",
+     "date": "2026-10-29"
+    },
+    {
+     "name": "Yonhap — 2027 HBM average selling price seen up 121% (TrendForce)",
+     "url": "https://www.yna.co.kr/view/AKR20260929162200003",
+     "date": "2026-09-29"
+    },
+    {
+     "name": "TrendForce — DRAM supply to remain tight in 2027, NVIDIA lowering HBM configurations for Rubin Ultra",
+     "url": "https://www.trendforce.com/presscenter/news/20260804-13166.html",
+     "date": "2026-08-04"
+    },
+    {
+     "name": "TrendForce — Rubin Ultra rethinks 12-Hi HBM4E for 8-Hi HBM4, Rubin GPU bandwidth cut 13%",
+     "url": "https://www.trendforce.com/news/2026/10/27/news-nvidias-memory-shake-up-rubin-ultra-rethinks-12-hi-hbm4e-for-8-hi-hbm4-rubin-gpu-bandwidth-cut-13/",
+     "date": "2026-10-27"
+    },
+    {
+     "name": "SK hynix Newsroom — world's first HBM4 12-high sample",
+     "url": "https://news.skhynix.co.kr/sk-hynix-hbm4-sample/",
+     "date": "2025-03-19"
+    },
+    {
+     "name": "Market Ink — 8-high HBM4 joins the Nvidia supply chain",
+     "url": "https://www.market-ink.co.kr/news/articleView.html?idxno=14046",
+     "date": "2026-10-26"
+    },
+    {
+     "name": "Newspim — Nvidia lowers its sights as HBM runs short",
+     "url": "https://www.newspim.com/news/view/20261028001246",
+     "date": "2026-10-28"
+    },
+    {
+     "name": "Samsung Newsroom — 3Q26 results",
+     "url": "https://news.samsung.com/kr/%ec%82%bc%ec%84%b1%ec%a0%84%ec%9e%90-2026%eb%85%84-3%eb%b6%84%ea%b8%b0-%ec%8b%a4%ec%a0%81-%eb%b0%9c%ed%91%9c",
+     "date": "2026-10-29"
+    },
+    {
+     "name": "Newsis — Samsung 3Q call: HBM4 revenue triples, 60% of HBM",
+     "url": "https://www.newsis.com/view/NISX20261029_0003846277",
+     "date": "2026-10-29"
+    },
+    {
+     "name": "TrendForce — NVIDIA server price hike, HBM prices potentially up 50%+ in 2027",
+     "url": "https://www.trendforce.com/news/2026/08/25/news-nvidias-reported-15-server-hike-boosts-samsung-sk-hynix-with-hbm-prices-potentially-up-50-in-2027/",
+     "date": "2026-08-25"
+    }
+   ]
+  }
+ },
+ {
   "id": "ethyl-acetate-ad-412-1622-20261217",
   "category": "trade",
   "title": "16.22% and 5.5% - two rates stacked on one Chinese solvent",
