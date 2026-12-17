@@ -71,7 +71,7 @@
 
   /* 사용자가 확정한 채널 링크 (2026-11-24) */
   var LINKS = {
-    whatsapp: 'https://wa.me/821082888658',
+    whatsapp: 'https://open.kakao.com/o/prc7jqYi',
     line: 'https://line.me/ti/p/2Fl3Lc-4us',
     kakao: 'https://open.kakao.com/o/prc7jqYi',
     telegram: 'https://t.me/blockbrief_kr',
