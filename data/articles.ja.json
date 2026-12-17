@@ -1,5 +1,152 @@
 [
  {
+  "id": "openai-skydive-17x-26x-5x-20261217",
+  "category": "ai",
+  "title": "17倍、26倍、5.5倍 — OpenAIが変えたのはモデルではなく画面だった",
+  "deck": "17倍、26倍、5.5倍。OpenAIが12月14日に発表したMac向けのコンピューター操作機能「Skydive（スカイダイブ）」が掲げた三つの速度だ。応答は17〜26倍速くなったが、作業時間は11分から2分へと5.5倍の短縮にとどまり、韓国では月100ドル以上のProプランでしか使えない。各数字が何を測ったのか、料金・上限・除外地域を発表文とヘルプ文書で突き合わせた。",
+  "date": "2026-12-17",
+  "sample": false,
+  "author": "INSIGHT BRIEF 編集部",
+  "authorRole": "AI・テックチーム",
+  "publishedAt": "2026-12-17T10:45:00+09:00",
+  "readMinutes": 7,
+  "tags": [
+   "OpenAI",
+   "Skydive",
+   "コンピューター操作",
+   "GPT-6.1 Terra",
+   "OSWorld 2.1",
+   "ChatGPT Pro",
+   "macOS 26",
+   "リアルタイム映像",
+   "AIエージェント",
+   "Proプラン"
+  ],
+  "views": 0,
+  "featured": false,
+  "cover": {
+   "label": "Skydive",
+   "word": "17×"
+  },
+  "coverImage": "/assets/img/articles/openai-skydive-17x-26x-5x-20261217.jpg",
+  "summary": [
+   "OpenAIは2026年12月14日、macOS向けChatGPTデスクトップアプリにコンピューター操作機能「Skydive」を公開した。新しいモデルではなく、既存のコンピューター使用機能と同じGPT-6.1 Terraで動き、スクリーンショットをやり取りするループを、デスクトップ全体のリアルタイム映像と音声トークンのストリームに置き換えた。",
+   "既存機能の高速オプションGPT-6.1 Terraと比べ、応答速度はデフォルトで17倍、最速モードで26倍速くなり、OSWorld 2.1のタスク当たり時間は11分から約2分に縮んだ。正確さは既存機能と同程度で、人間のタスク当たり中央値は1.6時間だ。",
+   "韓国ではmacOS 26以上のChatGPTデスクトップアプリ、Pro 100・200・500でのみ使え、PlusとBusiness Standardは対象外。上限をすべてSkydiveに使うと、Pro 100は週5時間、Pro 500は週25時間・最速2.7時間で、ChatGPT Work・Codexと上限を分け合い、聞いているだけでも減る。"
+  ],
+  "body": "同じモデルで、応答は17倍速くなったのに作業時間は5.5倍しか縮まなかった。OpenAIが2026年12月14日に公開したMac向けコンピューター操作機能「Skydive（スカイダイブ）」は、既存のコンピューター使用機能と同じGPT-6.1 Terraで動き、正確さも既存機能と同程度だ（OpenAI、2026-12-14）。発表文冒頭の「10倍以上」とOSWorld 2.1の「5倍以上」が食い違うのは、速くなったのがモデルではなく、画面をモデルへ送る仕組みだからだ。\n\n![小さなオフィスで、女性がモニターの表計算画面の上に浮かぶ青い丸いアイコンとカーソルを見つめ、マウスに手を置いている。机の上にはキーボード、マグカップ、ノートがある。](/assets/img/articles/openai-skydive-17x-26x-5x-20261217.jpg)\n\n## スクリーンショットを捨て、画面を流し続ける\n\n従来のコンピューター使用機能は、スクリーンショットを求め、受け取り、操作したあとにまた求める、というやり取りを繰り返した。Skydiveはその繰り返しをなくし、デスクトップ全体のリアルタイム映像をモデルに送り続ける。操作中も画面を見続け、話しかければ音声が音声トークンのストリームとしてモデルに直接入る（OpenAI、2026-12-14）。\n\n> 「従来のコンピューター使用機能では、モデルはスクリーンショットの撮影を求め、そのスクリーンショットを受け取ったあと、操作の結果を確かめるために再びスクリーンショットを求める、という流れを繰り返していました。一方Skydiveはデスクトップ全体のリアルタイム映像を送信するため、モデルは操作の実行中も画面を見続けることができます。」\n> — OpenAI、2026年12月14日\n\n言葉や文字で指示すると、Skydiveはアプリ内でクリック・入力して作業を代行し、あるいは画面上に丸や文字を重ねて押すべきボタンを教える。既定のショートカットはControl+Spaceで、画面収録とアプリ制御の権限が必要だ（OpenAIヘルプ、2026-12-16確認）。\n\n効果は同じモデルでの比較から出た。既存機能の高速オプションGPT-6.1 Terraと比べ、応答速度はデフォルトモード17倍、最速モード26倍。デスクトップ作業のベンチマークOSWorld 2.1ではタスク当たり時間が11分から約2分に縮み、5倍以上速く、正確さは既存機能と同程度だった。人間の中央値はタスク当たり1.6時間だ（OpenAI、2026-12-14）。\n\n## 四つの倍数は、それぞれ別のものを測る\n\n発表文の速度の数字は四つある。冒頭の「10倍以上」、デフォルト17倍、最速26倍、OSWorld 2.1の「5倍以上」だ。17倍と26倍は、モデルが画面上の新しい情報を見てクリックするまでの一歩の時間で、作業全体は11分から約2分に縮んだ5.5倍の短縮にとどまった。「10倍以上」がどの試験に付けた数字かは発表文に記されていない。\n\n| 項目 | 値 | 基準日 |\n| --- | --- | --- |\n| 応答速度（デフォルト） | 既存機能の17倍 | 2026-12-14 |\n| 応答速度（最速） | 26倍（Pro 500専用） | 2026-12-14 |\n| OSWorld 2.1 タスク当たり時間 | 11分 → 約2分（5倍以上） | 2026-12-14 |\n| タスク当たり人間の中央値 | 1.6時間 | 2026-12-14 |\n\n17倍が5.5倍に縮まるのは、モデルがもうボトルネックではないからだ。OpenAIは、Skydiveもアプリやウェブサイトの応答を待たなければならず、ページの読み込みが遅い場合や一部のアプリが操作速度に上限を設けている場合は制限されると記した。デモを見たMacStoriesの記者も、ボトルネックは今や遅いアプリとウェブサイトだと書いた（MacStories、2026-12-14）。公開動画の「毎分300回以上のクリック」は、画面上を動く的を置いた合成試験の値だ（OpenAIのYouTube、2026-12-14）。\n\n## 韓国ではProプラン、しかもMacだけ\n\nSkydiveはmacOS向けChatGPTデスクトップアプリでしか使えず、macOS 26以上が必要だ。ChatGPT PlusとBusiness Standardのシートには含まれない。Pro 100・200・500は欧州経済領域（EEA）・英国・スイスを除くすべての地域で開放され、韓国も対象に入る。Business Premiumシートは欧州を含む全世界で使え、Windows版は「近日」とだけ述べた（OpenAIヘルプ、2026-12-16確認）。\n\n料金はChatGPT Proプランに含まれる。料金表はProを月100ドルからと記し、発表文は上限をすべてSkydiveに使った場合の最大時間を示した。\n\n| プラン | 月額 | 週当たり最大使用 | 時間当たり換算 | 基準日 |\n| --- | --- | --- | --- | --- |\n| Pro 100 | 100ドル | 5時間 | 約6,200ウォン | 2026-12-14 |\n| Pro 200 | 200ドル | 10時間 | 約6,200ウォン | 2026-12-14 |\n| Pro 500（デフォルト） | 500ドル | 25時間 | 約6,200ウォン | 2026-12-14 |\n| Pro 500（最速） | 500ドル | 2.7時間 | 約5万7,700ウォン | 2026-12-14 |\n\nウォン換算は12月17日のハナ銀行公示の基準レート1ドル＝1,352.60ウォン、月4.345週で計算した。Pro 100・200・500のデフォルトモードは時間当たり約4.60ドルで同じ。Pro 500の最速モードは同じ500ドルで週2.7時間しか使えず、時間当たり約42.60ドルまで上がり、上限の消費はデフォルトより約9.3倍速い（25÷2.7、独自計算）。\n\nこれは上限をすべてSkydiveに使った場合の最大値だ。ヘルプ文書は、SkydiveがChatGPT Work・Codexと同梱の上限を分け合い、話さず聞いているだけでも使用量が減ると記している。\n\n## 聞いているだけでも上限が減る\n\n使用量は入力し始めるか、Skydiveが聞き始めた時点から減る。5時間または週当たりの上限の50%を初めて超えると、作業と聞き取りを止め、続けるか尋ねる。10%・20%・30%・40%の通知は20秒後に消え、一度「続ける」を選べば同じ上限がリセットされるまで再び尋ねない。ChatGPT WorkやCodexで上限を使い切っていれば、Skydiveでも使い切ったものとみなす（OpenAIヘルプ）。\n\n上限のあとはクレジットで続けられる。Skydiveは秒単位で課金し、デフォルトモードでは毎分50クレジット、5分で250クレジット。最速モードでは同じ5分が2,500クレジットになる（OpenAIヘルプ）。\n\n## 画面を送る代償、安全装置と限界\n\nSkydiveは画面収録権限で見て、アプリ制御権限でクリック・入力し、マイクは聞き取りモードでだけ開く。OpenAIはSkydiveアプリの映像と音声を保存せず、AIの学習にも使わないと記し、アプリから開いたChatGPT・Codexの会話は通常のChatGPTと同じ学習設定に従うという。安全点検で懸念が検知された場合、入力・発話の記録、画面のテキスト要約、操作の記録を保存することがある（OpenAI、2026-12-14）。\n\nユーザーの入力は常にエージェントの入力より優先される。マウスを動かすと一時停止し、メッセージの送信やファイルの完全削除などの操作の前には確認を求め、数秒止まる。停止ボタン、1秒以内にEscを2回、開始ショートカットで即座に止められる（OpenAIヘルプ）。\n\nただし速度の数字はすべてOpenAIの自社測定だ。外部での再現はまだなく、比較相手も他社のエージェントではなく既存機能の同じモデルだ。正確さも「同程度」としか書かれておらず、数値は公開されていない。報道向けデモも最速モードで行われたため、Pro 100・200の利用者が実際に見る速度は17倍のほうだ（MacStories、2026-12-14）。\n\n同じGPT-6.1 Terraのシステムカード付録は、このモデルをサイバーセキュリティで最高等級「Critical」、生物・化学で「High」としている（OpenAI、2026-10-26発表・12-14付録）。コンピューターを操作する機能が速くなるほど、事故が起きたときに止まる速度も併せて見る必要がある。\n\n読者が自分で確認できるのは三つだ。MacのChatGPTアプリでプロフィールの横にSkydiveのアイコンが出るか、設定の使用量画面で5時間・週当たりの残りがどれだけか、クレジットが自動で付いて課金されていないか。確かめられなかったこともある。韓国のアプリや韓国語の音声指示での実際の速度、他社エージェントとの比較数値、クレジットのドル価格は、公式資料に数字がなかった。",
+  "sources": [
+   {
+    "name": "OpenAI — Meet Skydive（発表文）",
+    "date": "2026-12-14",
+    "url": "https://openai.com/index/meet-skydive/"
+   },
+   {
+    "name": "OpenAI — Meet Skydive（韓国語版）",
+    "date": "2026-12-14",
+    "url": "https://openai.com/ko-KR/index/meet-skydive/"
+   },
+   {
+    "name": "OpenAIヘルプセンター — Using Skydive on your Mac",
+    "date": "2026-12-16",
+    "url": "https://help.openai.com/articles/20001745"
+   },
+   {
+    "name": "OpenAI — ChatGPT プランと料金",
+    "date": "2026-12-17",
+    "url": "https://chatgpt.com/pricing/"
+   },
+   {
+    "name": "OpenAI Deployment Safety Hub — GPT-6 Astraシステムカード付録：GPT-6.1 Terra（Skydive付録）",
+    "date": "2026-12-14",
+    "url": "https://deploymentsafety.openai.com/gpt-6-1-terra/skydive"
+   },
+   {
+    "name": "OpenAI（YouTube）— Introducing Skydive in ChatGPT: Use your computer at the speed of thought",
+    "date": "2026-12-14",
+    "url": "https://www.youtube.com/watch?v=suIHOhNhgao"
+   },
+   {
+    "name": "MacStories — OpenAI's Skydive Redefines Computer Use, Again（Federico Viticci）",
+    "date": "2026-12-14",
+    "url": "https://www.macstories.net/stories/openais-skydive-redefines-computer-use-again/"
+   },
+   {
+    "name": "OrcaRouter — OpenAI Skydive: 5.5x Faster on the Same GPT-6.1 Terra",
+    "date": "2026-12-14",
+    "url": "https://www.orcarouter.ai/blog/openai-skydive-gpt-6-1-terra"
+   },
+   {
+    "name": "Data Studios — ChatGPT Skydive for Mac: plans from $100, 5 to 25 hours a week",
+    "date": "2026-12-15",
+    "url": "https://www.datastudios.org/post/chatgpt-skydive-mac-control-pro-business-premium"
+   },
+   {
+    "name": "ハナ銀行公示（Daumファイナンス）— ドル/ウォン基準レート1,352.60ウォン",
+    "date": "2026-12-17",
+    "url": "https://finance.daum.net/exchanges/FRX.KRWUSD"
+   }
+  ],
+  "factCheck": {
+   "title": "ファクトチェックと出典",
+   "note": "原文と突き合わせた資料：OpenAIの発表文「Meet Skydive」（2026年12月14日、英語版・韓国語版）、ヘルプセンター記事「Using Skydive on your Mac」（2026年12月17日確認）、ChatGPT料金表、GPT-6.1 Terraシステムカード付録（2026年12月14日Skydive付録を追加）、公開動画。発表文で確認した値：応答速度はデフォルト17倍・最速26倍（既存コンピューター使用機能の高速オプションGPT-6.1 Terraとの比較）、OSWorld 2.1のタスク当たり時間が11分から約2分へ・5倍以上、正確さは「同じモデルと同程度」、人間の中央値1.6時間、冒頭の「10倍以上」、リアルタイム映像と音声トークンのストリーム、EEA・英国・スイスのProを除外、Windowsは後日、Business Premiumは全世界、利用上限（Pro 100 週5時間・Pro 200 10時間・Pro 500 デフォルト25時間・最速2.7時間・Business Premium 5時間）、Skydiveアプリの映像・音声を保存しない、安全点検で懸念が検知された場合の入力・発話記録・画面テキスト要約・操作記録の保持、ユーザー入力の優先、メッセージ送信・完全削除前の確認、停止ボタン・Esc2回。ヘルプ文書で確認：macOS 26以上、macOS専用、Plus・Business Standard対象外、画面収録とアプリ制御の権限、入力または聞き始めから消費開始（バックグラウンドの聞き取りも含む）、ChatGPT Work・Codexと共用、5時間・週の上限を50%超えた時点で初回の一時停止、10・20・30・40%の通知は20秒、秒単位のクレジット課金（デフォルト毎分50クレジット・5分250クレジット・最速5分2,500クレジット）、既定ショートカットControl+Space。「毎分300回以上のクリック」と「動く的の合成試験」はOpenAI公式YouTubeの公開動画から。MacStories（2026年12月14日）は、報道向けデモが最速モードで行われたこと、Windows・EU・企業版が「近日」であること、ボトルネックは遅いアプリとウェブサイトだと記した。システムカードはGPT-6.1 TerraをサイバーセキュリティでCritical、生物・化学でHighとしている。独自計算：5.5倍（11÷2）、時間当たり換算（月4.345週、2026年12月17日10:46のハナ銀行基準レート1,352.60ウォン）、最速の上限消費が約9.3倍（25÷2.7）。確認できなかったもの：外部による独立再現、正確さの具体的な数値、韓国のアプリと韓国語音声指示での実際の速度、他社エージェントとの比較、クレジットのドル価格、Business Premiumの月額（シート）。速度の数字はすべてOpenAIの自社測定で、比較相手も既存機能の同じモデルであることを本文に明記した。",
+   "confirmed": [],
+   "unconfirmed": [],
+   "sources": [
+    {
+     "name": "OpenAI — Meet Skydive（発表文）",
+     "date": "2026-12-14",
+     "url": "https://openai.com/index/meet-skydive/"
+    },
+    {
+     "name": "OpenAI — Meet Skydive（韓国語版）",
+     "date": "2026-12-14",
+     "url": "https://openai.com/ko-KR/index/meet-skydive/"
+    },
+    {
+     "name": "OpenAIヘルプセンター — Using Skydive on your Mac",
+     "date": "2026-12-16",
+     "url": "https://help.openai.com/articles/20001745"
+    },
+    {
+     "name": "OpenAI — ChatGPT プランと料金",
+     "date": "2026-12-17",
+     "url": "https://chatgpt.com/pricing/"
+    },
+    {
+     "name": "OpenAI Deployment Safety Hub — GPT-6 Astraシステムカード付録：GPT-6.1 Terra（Skydive付録）",
+     "date": "2026-12-14",
+     "url": "https://deploymentsafety.openai.com/gpt-6-1-terra/skydive"
+    },
+    {
+     "name": "OpenAI（YouTube）— Introducing Skydive in ChatGPT: Use your computer at the speed of thought",
+     "date": "2026-12-14",
+     "url": "https://www.youtube.com/watch?v=suIHOhNhgao"
+    },
+    {
+     "name": "MacStories — OpenAI's Skydive Redefines Computer Use, Again（Federico Viticci）",
+     "date": "2026-12-14",
+     "url": "https://www.macstories.net/stories/openais-skydive-redefines-computer-use-again/"
+    },
+    {
+     "name": "OrcaRouter — OpenAI Skydive: 5.5x Faster on the Same GPT-6.1 Terra",
+     "date": "2026-12-14",
+     "url": "https://www.orcarouter.ai/blog/openai-skydive-gpt-6-1-terra"
+    },
+    {
+     "name": "Data Studios — ChatGPT Skydive for Mac: plans from $100, 5 to 25 hours a week",
+     "date": "2026-12-15",
+     "url": "https://www.datastudios.org/post/chatgpt-skydive-mac-control-pro-business-premium"
+    },
+    {
+     "name": "ハナ銀行公示（Daumファイナンス）— ドル/ウォン基準レート1,352.60ウォン",
+     "date": "2026-12-17",
+     "url": "https://finance.daum.net/exchanges/FRX.KRWUSD"
+    }
+   ]
+  }
+ },
+ {
   "id": "china-abs-import-export-flip-20261217",
   "category": "trade",
   "title": "輸入は13%減り輸出は61%増えた — 中国ABSの9か月",
@@ -354,7 +501,119 @@
   ],
   "factCheck": {
    "title": "ファクトチェックと出典",
-   "note": ""
+   "note": "",
+   "confirmed": [],
+   "unconfirmed": [],
+   "sources": [
+    {
+     "name": "재정경제부·금융위원회 「제4차 외환건전성협의회 겸 MSCI 선진국 지수 편입추진 TF 개최」 (보도참고, 2026. 12. 16.)",
+     "date": "2026-12-16",
+     "url": "https://www.fsc.go.kr/no010101/88375",
+     "note": "24시간 외환시장 거래동향(일평균 현물환 173.9억→189.8억 달러·+9.2%, 야간 비중 16.1%→24%·+7.9%p), 선도은행 시간대별 가중치 당초·개편안, 외환건전성부담금 감면 인센티브, 한은국제망 1.18(잠정) 개시·4개 국내은행, RFI-K 보고의무 2027.6까지 유예, IRC→LEI 등 5개 제도개선"
+    },
+    {
+     "name": "연합뉴스 「정부, 야간 외환거래 은행 우대…심야·새벽 최대 3배 가중치」",
+     "date": "2026-12-16",
+     "url": "https://www.yna.co.kr/view/AKR20261216124400002",
+     "note": "은행 간 일평균 현물환 173억9,000만 달러→189억8,000만 달러(+9.2%), 야간 비중 16.1%→24%(+7.9%p), 선도은행 1년 단위·부담금 감면, 주간 거래량 평가 제외, RFI-K 보고의무 내년 6월까지 유예"
+    },
+    {
+     "name": "연합인포맥스 「외환당국, 선도은행 선정시 23~02시 거래에 가중치 '3배'…야간 거래유인 제고」 (스톡플러스 전재)",
+     "date": "2026-12-16",
+     "url": "https://newsroom.stockplus.com/news/16676564",
+     "note": "시간대별 가중치 확정(23~02시 3배·05~09시 2배·18~23시 1배·02~05시 1배·09~18시 배제), 8월 회의에서 최대 3배 방안 제시, 선도은행 외환건전성부담금 최대 60% 감면, 한은국제망 1월 18일 개시 목표"
+    },
+    {
+     "name": "연합인포맥스 「[24시간 환시 D-DAY] 서울환시 24시간 시대…거래시간부터 제도변화까지」",
+     "date": "2026-07-06",
+     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4423443",
+     "note": "7월 6일 24시간 거래 개시(월 06시~토 06시, 동절기 07시~07시), 2시 종가 폐지·6시 종가 신설, 매매기준율 MAR→TWAP(내년 1월 1일), RFI 89곳 등록"
+    },
+    {
+     "name": "연합뉴스 「7월 6일부터 원/달러 24시간 거래된다…공휴일 포함」",
+     "date": "2026-05-31",
+     "url": "https://www.yna.co.kr/view/AKR20260530042800002",
+     "note": "서울외환시장운영협의회 5월 29일 총회 의결, 거래시간 09:00~02:00→월 06시~토 06시(서머타임), 첫 영업일 09시 개장·마지막 영업일 24시 폐장, 매매기준율 MAR→TWAP 추진"
+    },
+    {
+     "name": "한국은행 「외환시장 24시간 개장, 원화의 글로벌 도약의 시작」 (보도자료)",
+     "date": "2026-07-06",
+     "url": "https://www.bok.or.kr/portal/bbs/P0000559/view.do?menuNo=200690&nttId=11062621",
+     "note": "24시간 개장일 보도자료(첨부 PDF), 외환시장 24시간 개장 취지와 기대효과"
+    },
+    {
+     "name": "연합인포맥스 「24시간 외환거래 한 달…부족한 야간 거래량은 숙제」",
+     "date": "2026-08-06",
+     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4428908",
+     "note": "7월 6일~8월 5일 일평균 192.3억 달러(2025년 144.5억·+33.1%), 오전 2~9시 거래 수천만 달러·체결 공백, 주간 호가 0.10~0.30원 vs 새벽 수원 단위, 제헌절 1억1,900만 달러, 야간 교대근무 부담"
+    },
+    {
+     "name": "연합뉴스 「외환시장 24시간 개장 이후 일평균 거래량 10% 증가」",
+     "date": "2026-08-14",
+     "url": "https://www.yna.co.kr/view/AKR20260814072100002",
+     "note": "제3차 외환건전성협의회·MSCI TF: 일평균 173.9억→191.4억 달러(+10.1%), 로드맵 39개 과제 중 30건(77%) 완료, 심야 거래 완만, 선도은행 심야 거래량 가중치 검토"
+    },
+    {
+     "name": "매일신문 「외환시장 24시간 석 달, 거래 10% 늘고 가환율 5% 사라졌다」",
+     "date": "2026-09-23",
+     "url": "https://www.imaeil.com/page/view/2026092215523562912",
+     "note": "첫 거래 1,527원60전, 아침 갭 변동성 41.6% 감소(한화투자증권 7월 보고서), 가환율 5% 할증 폐지, 상반기 하루 평균 고저 변동폭 14.54원(2025년 11.59원)·6월 16.1원, 심야 우대율 축소"
+    },
+    {
+     "name": "MSCI 「MSCI Announces the Results of the MSCI 2026 Market Classification Review」",
+     "date": "2026-06-23",
+     "url": "https://www.streetinsider.com/Business+Wire/MSCI+Announces+the+Results+of+the+MSCI+2026+Market+Classification+Review/26680746.html",
+     "note": "한국 신흥국 유지·관찰대상국 미등재, \"The Korean won is not deliverable offshore. Even more concerning, onshore liquidity during the extended FX trading hours remains largely insufficient…\", 옴니버스 계좌·공매도 규제 부담 지적"
+    },
+    {
+     "name": "연합뉴스 「한국증시, 'MSCI 선진지수 관찰대상국' 등재 불발(종합2보)」",
+     "date": "2026-06-24",
+     "url": "https://www.yna.co.kr/view/AKR20260624008053072",
+     "note": "6월 19일 시장 접근성 리뷰 18개 항목 중 5개 마이너스·투자상품 가용성 플러스 상향, 2008년 관찰대상국→2014년 제외, 내년 6월 재도전·2028년 발표·2029년 5월 말 편입 가능"
+    },
+    {
+     "name": "아시아경제 「한국 증시, MSCI 선진국지수 편입 또 불발…관찰대상국 못 올라」",
+     "date": "2026-06-24",
+     "url": "https://www.asiae.co.kr/article/2026062406410411423",
+     "note": "MSCI 발표문의 국문 보도 문장(인용문 출처), 연장된 시간대 유동성 부족·옴니버스 계좌·현물 이전 활용 제한 지적"
+    },
+    {
+     "name": "이포커스 「한은, 원화국제결제망 시범운영을 국내은행 4곳으로 개시했다」",
+     "date": "2026-09-22",
+     "url": "https://www.e-focus.co.kr/news/articleView.html?idxno=3002911",
+     "note": "9월 21일 시범운영 개시, 4개 국내은행, 첫 거래 9시 30분경 약 14억 원, RFI-K 제도(9월 16일 고시)·RFI 83곳(6월 24일 기준)"
+    },
+    {
+     "name": "재정경제부 「제3차 글로벌 핵심 투자자 협의체 개최」 (회의자료)",
+     "date": "2026-11-10",
+     "url": "https://www.mofe.go.kr/com/cmm/fms/FileDown.do?atchFileId=ATCH_000000000033111&fileSn=1",
+     "note": "RFI-K 등록기관 9월 29일 6개→11월 10일 11개, 10월 말 싱가포르 금융투자회사의 한은국제망 활용 첫 국내투자 사례, 내년 1월 한은국제망 정식 가동"
+    },
+    {
+     "name": "연합뉴스 「원/달러 환율 이틀새 30원 가까이 상승…1,350원선 올라」",
+     "date": "2026-12-16",
+     "url": "https://www.yna.co.kr/view/AKR20261216140500002",
+     "note": "12월 16일 15:30 기준가 1,350.0원(+5.6원), 장중 1,356.7원, 이틀간 약 30원 상승, 달러 인덱스 106.047(전일 106.109, 2025년 3월 이후 최고)"
+    },
+    {
+     "name": "이데일리 「美 소비 호조에 강달러…환율 1350원대 중반 공방[외환브리핑]」",
+     "date": "2026-12-17",
+     "url": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01863046645679504",
+     "note": "12월 17일 새벽 6시 기준 1,355.0원(전거래일 동시간 대비 +15.9원), 달러 인덱스 106.56, 미 10년물 4.90%, 1월 인상 확률 80.4%"
+    },
+    {
+     "name": "한국자본시장연구원 「거래시간 연장의 외환시장 영향」 이슈페이퍼 26-11",
+     "date": "2026-05-13",
+     "url": "https://www.kcmi.re.kr/en/report/report_view?report_no=2295",
+     "note": "2024년 7월 거래시간 연장(새벽 2시) 분석: 유럽 시간대 정규장 변동성 NDF 대비 3.8% 낮음, 야간 갭 변동성 52.6% 감소, 변동성·꼬리위험 악화 증거 없음, 야간 유동성 제한 시 가격 왜곡 가능성 지적"
+    },
+    {
+     "name": "한국무역보험공사 「외환시장 24시간 개장에 따른 변화」 FX ISSUE NOTE 제28호",
+     "date": "2026-07-01",
+     "url": "https://www.ksure.or.kr/rh-fx/bbs/i-684/down.do?atfile_sn=1&bbs_id=2003&data_ty_cd=A&ntt_sn=38366",
+     "note": "매매기준율 MAR→2027년부터 최근 영업일 오후 4시 TWAP, 2026년까지 MAR 유지, 종가 06시·15시 30분 병행"
+    }
+   ]
   }
  },
  {
