@@ -33,7 +33,7 @@ CHAT_END = "<!-- /IB:CHAT-FLOAT -->"
 # 캐시 무효화용 버전(파일을 고치면 올립니다)
 WIDGETS_VER = "20261126a"
 VENDORS_VER = "20261126a"
-CHAT_VER = "20261217a"
+CHAT_VER = "20261217b"
 TODAY_VER = "20261215a"
 
 # Google Analytics 4 — insightbriefnews.com 웹 스트림(2026-11-26 발급)

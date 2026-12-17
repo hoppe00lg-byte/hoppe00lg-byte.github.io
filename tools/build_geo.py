@@ -385,7 +385,7 @@ def build_page(lang):
 <script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
 <script src="{A}assets/js/vendors.js?v=20261126a" defer></script>
 <link rel="stylesheet" href="{A}assets/css/widgets.css?v=20261126a">
-<link rel="stylesheet" href="{A}assets/css/chat.css?v=20261217a">
+<link rel="stylesheet" href="{A}assets/css/chat.css?v=20261217b">
 <!-- /IB:VENDORS -->
 </head>
 <body data-page="tool" data-tool="geo">
@@ -462,7 +462,7 @@ def build_page(lang):
 <script src="{A}assets/js/geo.js?v={JS_V}" defer></script>
 <script src="{A}assets/js/nav.js?v={NAV_JS_V}"></script>
 <!-- IB:CHAT-FLOAT -->
-<script src="{A}assets/js/chat-float.js?v=20261217a" defer></script>
+<script src="{A}assets/js/chat-float.js?v=20261217b" defer></script>
 <!-- /IB:CHAT-FLOAT -->
 </body>
 </html>

@@ -458,7 +458,7 @@ def build_page(code, policy_slug):
   </div>
 </footer>
 <!-- IB:CHAT-FLOAT -->
-<script src="%(pfx)sassets/js/chat-float.js?v=20261217a" defer></script>
+<script src="%(pfx)sassets/js/chat-float.js?v=20261217b" defer></script>
 <!-- /IB:CHAT-FLOAT -->
 </body>
 </html>

@@ -995,7 +995,7 @@ def render(lang):
 <script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
 <script src="{asset}assets/js/vendors.js?v=20261124c" defer></script>
 <link rel="stylesheet" href="{asset}assets/css/widgets.css?v=20261124c">
-<link rel="stylesheet" href="{asset}assets/css/chat.css?v=20261217a">
+<link rel="stylesheet" href="{asset}assets/css/chat.css?v=20261217b">
 <!-- /IB:VENDORS -->
 </head>
 <body data-page="sitemap">
@@ -1033,7 +1033,7 @@ def render(lang):
 <script src="{asset}assets/js/nav.js?v={NAV_JS_VER}"></script>{i18n_scripts}
 <script src="{asset}assets/js/app.js?v=20261207a"></script>
 <!-- IB:CHAT-FLOAT -->
-<script src="{asset}assets/js/chat-float.js?v=20261217a" defer></script>
+<script src="{asset}assets/js/chat-float.js?v=20261217b" defer></script>
 <!-- /IB:CHAT-FLOAT -->
 </body>
 </html>
