@@ -104,10 +104,12 @@
 @media (max-width:768px){
   .sp{
     left:10px;
-    bottom:calc(70px + env(safe-area-inset-bottom));
+    bottom:calc(10px + env(safe-area-inset-bottom));
     width:min(240px,calc(100vw - 168px));
     border-radius:6px;
   }
+  /* 하단 공유 바가 있는 페이지에서는 바(높이 약 61px) 위로 8px */
+  body.ib-has-fs:not(.ib-fs-rail) .sp{bottom:calc(62px + 8px + env(safe-area-inset-bottom))}
   .sp__row{padding:3px 6px;gap:2px}
   .sp__pp{width:20px;height:20px}
   .sp__pp svg{width:10px;height:10px}
