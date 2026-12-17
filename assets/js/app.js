@@ -2770,6 +2770,7 @@
             '<li><a href="' + U('about.html') + '">소개·편집 원칙</a></li>' +
             '<li><a href="' + U('contact.html#tip') + '">독자 제보</a></li>' +
             '<li><a href="' + U('ad.html') + '">광고·스폰서 단가표</a></li>' +
+            '<li><a href="' + U('advertise.html') + '">광고 안내</a></li>' +
             '<li><a href="' + U('ad.html') + '#b2b">B2B 소싱·원가 의뢰</a></li>' +
             '<li><a href="' + U('salary.html') + '">무료 도구 · 급여·노무 계산기</a></li>' +
             '<li><a href="' + U('biz.html') + '">무료 도구 · 1인 사업자 툴 5종</a></li>' +
