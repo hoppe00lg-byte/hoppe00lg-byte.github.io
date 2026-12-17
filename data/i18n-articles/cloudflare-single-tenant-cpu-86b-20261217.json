@@ -1,0 +1,469 @@
+{
+ "articleId": "cloudflare-single-tenant-cpu-86b-20261217",
+ "lang": "en,zh,ja",
+ "sourceHash": "1c76c05587b1",
+ "generatedAt": "2026-12-17T16:45:00+09:00",
+ "note": "2026-12-17 16:45 AI·테크 회차 — Cloudflare 86억 달러 단일 고객 CPU 계약. en/zh/ja 직접 번역 원고.",
+ "en": {
+  "title": "$8.6 billion, $7.9 billion, $2.3 billion — seven years sold to an unnamed customer",
+  "deck": "$8.6 billion, $7.9 billion, $2.3 billion. Those are the three figures in the seven-year agreement Cloudflare signed on December 10, 2026 and disclosed on December 14. This story checks what each figure buys and spends ahead of time, and how the fact that the revenue comes from one customer is written into the company's own filing.",
+  "summary": [
+   "On December 10, 2026, Cloudflare signed a seven-year agreement worth more than $8.6 billion with a single unnamed U.S. AI company and disclosed it on December 14. It combines $7.9 billion of CPU compute infrastructure with a pool of funds for more than $750 million of cloud services, and it is the first deal in which Cloudflare dedicates hardware capacity to one customer.",
+   "Services arrive in tranches through 2027, and each tranche's seven years starts at delivery and acceptance. No fees are owed before delivery; delays bring discounts and a right to terminate undelivered capacity. Incremental capital spending is $2.3 billion, about half of it in the fourth quarter of fiscal 2026, while the benefit to the 2026 outlook is called 'de minimis.'",
+   "The filing adds a risk factor that a significant portion of future revenue will depend on one customer; no customer reached 10% of revenue in fiscal 2023–2025. The customer is not named, and Bernstein's OpenAI attribution is unconfirmed. Korea's AI data center rules define facilities by GPU and NPU power, so a CPU-only site is judged by a different yardstick."
+  ],
+  "tags": [
+   "Cloudflare",
+   "CPU compute",
+   "AI infrastructure",
+   "single customer",
+   "SEC 8-K",
+   "AI agents",
+   "data centers",
+   "AIDC Act",
+   "capital expenditure",
+   "$8.6 billion"
+  ],
+  "body": "The counterparty that agreed to pay Cloudflare $8.6 billion over seven years is described in the filing only as \"a leading U.S.-based AI company\" (Cloudflare, SEC Form 8-K, December 14, 2026). The contract was signed on December 10 and announced on December 14, and in the same document the company added a new risk factor: that \"a significant portion of our future revenue\" will come from a single customer. In fiscal 2023 through 2025, no customer accounted for more than 10% of its revenue (2025 Form 10-K).\n\n![Black server racks line two rows of a newly built data center aisle, with coils of blue cable hanging from the ceiling trays. Sealed server boxes are stacked on a pallet in the foreground, and a technician in a safety vest stands at the far end of the corridor holding paperwork.](assets/img/articles/cloudflare-single-tenant-cpu-86b-20261217.jpg)\n\n## $7.9 billion buys seven years of usage, not servers\n\nThe deal has two parts: $7.9 billion for CPU compute infrastructure, and a pool-of-funds commitment that lets the customer spend more than $750 million on Cloudflare's cloud services. Together it exceeds $8.6 billion over seven years (Cloudflare, December 14, 2026). At the Hana Bank quote of 1,347.40 won on December 17, that is 11.5876 trillion won (own calculation).\n\nWhat Cloudflare sells is single-tenant CPU infrastructure. Dedicating hardware capacity to one customer is a first for the company, and Bloomberg reported it as Cloudflare's first single-customer dedicated deployment (The Next Web, December 14, 2026). The release says the customer is expanding a cloud commitment it already had.\n\nAI infrastructure spending centers on GPUs, but what this contract buys is CPU. Agents run code and call tools in sequence, and the company argues that this high-density work runs on CPUs. It adds its own estimate that within five years there will be 1,000 agents online for every person. The evidence it offers is its own server design, a network of more than 340 cities in 130 countries, and the isolate-based execution model of Workers (December 14, 2026).\n\nThe customer's name appears nowhere in the filing. Bernstein said on December 16 that OpenAI is the \"very likely\" counterparty, but neither company has confirmed it (Crypto Briefing). What is confirmed is the size and the structure.\n\n## Seven years count from delivery, not from the signature\n\nServices will be delivered in several tranches during 2027. Each tranche's term runs 84 months from the day it is delivered and accepted, not from signing, and the agreement runs until the last tranche's end date (8-K). The company expects to deliver about 45% of total capacity by the end of the second quarter of fiscal 2027 and all of it by year-end. If the last tranche is accepted at the end of 2027, payments run to 2034 (own calculation).\n\nNo fees are owed before delivery and acceptance. If a deadline slips, the customer owes nothing for undelivered capacity until it is delivered and accepted, receives discounts proportional to the delay, and may terminate undelivered services if the delay runs long. If uptime at a site falls below thresholds, the customer may terminate services at that site, and service-level misses carry credits (same 8-K).\n\nThere is also a change-of-control clause: if Cloudflare is acquired by certain specified companies, the customer may end the agreement without liability.\n\n> \"We recently entered into a new agreement which we expect will result in a significant portion of our future revenue coming from a single customer, and any adverse change in, or termination of, that agreement and customer relationship could materially and adversely affect our business, results of operations, and financial condition.\"\n> — Cloudflare, SEC Form 8-K risk factor (December 14, 2026)\n\n## Revenue starts in 2028; the cash leaves in the fourth quarter of 2026\n\nThe money goes out first. Incremental capital spending is about $2.3 billion, with roughly half in the fourth quarter of fiscal 2026, 40% in the first half of 2027 and the rest in the third quarter of 2027. At the end of the third quarter it held $5,128.7 million in cash and available-for-sale securities, and third-quarter free cash flow was $82.1 million, 10% of revenue (Cloudflare, November 5, 2026). It said the spending can be funded entirely from cash.\n\nThe same day, the fiscal 2026 outlook went up. Revenue guidance rose $30 million to $2,993.0–2,994.0 million, and fourth-quarter revenue guidance rose by the same $30 million to $875.0–876.0 million. Operating income guidance rose $30 million for both the quarter and the year. Yet the filing calls the deal's benefit to the outlook \"de minimis.\" The increase comes from the core business, not the contract.\n\nThe payback ends only when the contract does. Dividing $7.9 billion by 84 months gives $1,128.6 million a year. Depreciating $2.3 billion over a five-year server life puts $460 million a year into cost of revenue, 40.7% of that contract revenue (own calculation). Network capital spending for fiscal 2026 was guided at 14–15% of revenue, or $419–449 million. This single deal spends more than five times that in one year.\n\n| Item | Value | As of |\n| --- | --- | --- |\n| Total over seven years | More than $8.6 billion | Signed 2026-12-10 |\n| Average annual contract value | More than $1.2 billion | 2026-12-14 |\n| Incremental capital spending | $2.3 billion | 2026-12-14 |\n| Fiscal 2026 revenue outlook | $2,993.0–2,994.0 million | 2026-12-14 |\n| Cash and securities | $5,128.7 million | 2026-09-30 |\n| Largest customer share of revenue | Under 10% | 2025-12-31 |\n\n## Why CPUs, and where Korea draws the line\n\nGPU clusters took most of the AI infrastructure spending, but this contract is priced on CPUs. CEO Matthew Prince said the Workers developer platform built to expand the network \"turns out to be perfect to also deliver some of the densest, high performance compute in the world\" (December 14, 2026). The argument is that as agent work grows, the number of general-purpose servers running step-by-step tasks, not the throughput of one GPU, decides the cost.\n\nThe problem is margin. Gross margin fell from 76.4% in the fourth quarter of fiscal 2024 to 71.2% in the third quarter of fiscal 2026, a 5.2 percentage point drop, as server depreciation and third-party technology costs rose. Revenue from renting out dedicated hardware comes in at a lower margin than that.\n\nKorea's standard is built differently. On November 20 the Ministry of Science and ICT gave notice of an enforcement decree for the Act on Promotion of the AI Data Center Industry, ahead of the law taking effect on March 10, 2027, with comments open until December 30. A facility qualifies as an AI data center if its GPU or NPU accelerator power is at least 250 kilowatts and at least 50% of total IT equipment power, or if AI equipment power is at least 5 megawatts. Non-capital-region facilities with contracted power of 50 megawatts or less are exempt from the grid impact assessment (MSIT, November 20, 2026).\n\nA CPU-only single-tenant site does not fit that definition as written. Korea opens the door with power and permits; this contract locks in seven years of revenue on paper. The two are measuring the same AI infrastructure with different numbers.\n\n## What remains if the contract breaks\n\nThe filing lists the paths through which value leaks. Dedicated single-customer capacity is hard to place with other customers on comparable terms, leaving idle equipment and impairment charges; the customer also carries large obligations to other parties; existing customers that compete with it may cut ties; and Cloudflare has no experience supplying one customer at this scale. Unit prices also move with hardware component costs (same 8-K).\n\nThe other side has numbers too. UBS raised its target to $345 from $300, citing $3.40 of contracted revenue per $1 of capital spending, and Mizuho noted that the customer must pay regardless of actual utilisation (Invezz, GuruFocus, December 15, 2026). RBC kept $371 and Wells Fargo $400, while Guggenheim raised its target to $203 and kept a Sell rating.\n\nThere are three things to check. The contract text will be filed as an exhibit to the fiscal 2026 10-K, where the list of \"specified companies\" and the delay thresholds will appear. Acceptance of the first tranche in 2027 starts revenue recognition, so watch whether remaining performance obligations grow as the contract implies. And watch whether a customer above the 10% line appears in the 10-K's concentration disclosure. Some things remain unknown: the customer's name, the actual margin after 2028, and the 2027 delivery schedule, which is still the company's forecast.",
+  "sources": [
+   {
+    "name": "Cloudflare — Cloudflare Announces $8.6+ Billion Agreement with Leading AI Company (press release)",
+    "date": "2026-12-14",
+    "url": "https://www.cloudflare.com/press/press-releases/2026/cloudflare-announces-86-billion-agreement-with-leading-ai-company/"
+   },
+   {
+    "name": "Cloudflare — Korean edition of the announcement",
+    "date": "2026-12-14",
+    "url": "https://www.cloudflare.com/ko-kr/press/press-releases/2026/cloudflare-announces-86-billion-agreement-with-leading-ai-company/"
+   },
+   {
+    "name": "Cloudflare — Form 8-K (CPU Compute Infrastructure Agreement, signed 2026-12-10, filed 2026-12-14)",
+    "date": "2026-12-14",
+    "url": "https://www.sec.gov/Archives/edgar/data/1477333/000147733326000063/cloud-20261210.htm"
+   },
+   {
+    "name": "Cloudflare — Form 10-K (fiscal 2025)",
+    "date": "2026-02-26",
+    "url": "https://www.sec.gov/Archives/edgar/data/1477333/000147733326000016/cloud-20251231.htm"
+   },
+   {
+    "name": "Cloudflare — Third Quarter 2026 Financial Results",
+    "date": "2026-11-05",
+    "url": "https://www.cloudflare.com/press/press-releases/2026/cloudflare-announces-third-quarter-2026-financial-results/"
+   },
+   {
+    "name": "Cloudflare — Q3 2026 Earnings Call Transcript",
+    "date": "2026-11-05",
+    "url": "https://www.cloudflare.net/files/doc_financials/2026/q3/CORRECTED-TRANSCRIPT-Cloudflare-Inc-NET-US-Q3-2026-Earnings-Call-5-November-2026-5-00-PM-ET.pdf"
+   },
+   {
+    "name": "Reuters (Investing.com) — Cloudflare signs $8.6 billion AI deal, raises revenue forecasts",
+    "date": "2026-12-14",
+    "url": "https://www.investing.com/news/stock-market-news/cloudflare-signs-86-billion-ai-deal-raises-revenue-forecasts-5086044"
+   },
+   {
+    "name": "The Next Web — Cloudflare signs $8.6B deal to supply CPUs to an unnamed AI company",
+    "date": "2026-12-14",
+    "url": "https://thenextweb.com/news/cloudflare-8-6b-cpu-deal-unnamed-ai-company"
+   },
+   {
+    "name": "Newspim — Cloudflare wins $8.6 billion AI compute contract",
+    "date": "2026-12-14",
+    "url": "https://newspim.com/news/view/20261215000125"
+   },
+   {
+    "name": "Invezz — Cloudflare stock jumps 6% as $8.6B AI deal wins Wall Street support",
+    "date": "2026-12-15",
+    "url": "https://invezz.com/uk/news/2026/12/15/cloudflare-stock-jumps-6percent-as-dollar86b-ai-deal-wins-wall-street-support/"
+   },
+   {
+    "name": "GuruFocus — Cloudflare (NET) Stock Rises 6.5% on $8.6B AI Compute Deal",
+    "date": "2026-12-15",
+    "url": "https://www.gurufocus.com/news/9257462/cloudflare-net-stock-rises-65-on-86b-ai-compute-deal-valuation-stretched"
+   },
+   {
+    "name": "Trefis — NET Stock Jumps on Cloudflare's $8.6B AI Deal",
+    "date": "2026-12-15",
+    "url": "https://www.trefis.com/stock/net/articles/634875/net-stock-jumps-on-cloudflares-8-6b-ai-deal-can-growth-justify-43x-sales/2026-12-15"
+   },
+   {
+    "name": "Crypto Briefing — Bernstein says OpenAI is likely the customer behind Cloudflare's $8.6 billion AI deal",
+    "date": "2026-12-16",
+    "url": "https://cryptobriefing.com/bernstein-openai-cloudflare-ai-deal/"
+   },
+   {
+    "name": "The Desk — Cloudflare: Assessing the $7.9 Billion Compute Bet and the Floor on Margins",
+    "date": "2026-12-16",
+    "url": "https://www.thedeskresearch.com/publications/cloudflare-assessing-the-7-9-billion-compute-bet-fc55808c"
+   },
+   {
+    "name": "Korean Ministry of Government Legislation — Notice of the enforcement decree for the AI Data Center Industry Promotion Act (Notice No. 2026-1094)",
+    "date": "2026-11-20",
+    "url": "https://www.moleg.go.kr/lawinfo/makingInfo.mo?lawSeq=89548&mid=a10104010000"
+   },
+   {
+    "name": "Yonhap — Korea eases AI data center rules; grid review waived up to 50MW outside the capital region",
+    "date": "2026-11-20",
+    "url": "https://www.yna.co.kr/view/AKR20261120067000017"
+   },
+   {
+    "name": "Hana Bank quote (Daum Finance) — USD/KRW 1,347.40",
+    "date": "2026-12-17",
+    "url": "https://finance.daum.net/exchanges/FRX.KRWUSD"
+   }
+  ],
+  "factCheck": {
+   "title": "Fact check & sources",
+   "note": "Checked against the originals: Cloudflare's press release (December 14, 2026; English and Korean), SEC Form 8-K (agreement signed December 10, 2026, filed December 14), the fiscal 2025 Form 10-K, and the third-quarter 2026 results and earnings call. From the release: a seven-year agreement of more than $8.6 billion ($7.9 billion of CPU compute plus a pool of funds for more than $750 million of cloud services), average annual contract value above $1.2 billion, about 45% of capacity by the end of the second quarter of fiscal 2027 and full deployment by year-end, incremental capital spending of $2.3 billion (about half in Q4 2026, 40% in the first half of 2027, the rest in Q3 2027), $5.1 billion of cash at the end of the third quarter, Q4 revenue guidance of $875.0–876.0 million and fiscal 2026 revenue of $2,993.0–2,994.0 million, a network of more than 340 cities in 130 countries, and the estimate of 1,000 agents per person within five years. From the 8-K: 84 months per tranche counted from delivery and acceptance, no fees before delivery, delay discounts and a right to terminate undelivered services, service-level credits and site-level termination, termination without liability on a change of control in favour of specified companies, unit prices adjusted with hardware component costs, redeployment and impairment risk, the customer's other obligations, possible pullback by customers that compete with it, and limited experience supplying one customer at this scale. From the 10-K: no customer above 10% of revenue in fiscal 2023–2025, and a five-year life for network equipment. From the third-quarter results: revenue of $782.5 million (up 39% year on year), gross margin of 71.2%, free cash flow of $82.1 million (10% of revenue), $5,128.7 million of cash and securities, network capital spending at 15% of revenue with a 14–15% full-year outlook. The 76.4% gross margin for the fourth quarter of fiscal 2024 comes from the fiscal 2025 fourth-quarter results. Korea's criteria, from the Ministry of Government Legislation notice (No. 2026-1094, November 20 to December 30, 2026) and Yonhap: effective March 10, 2027; AI accelerator power of at least 250 kilowatts and at least 50% of total IT equipment power, or AI equipment power of at least 5 megawatts; a design power ratio of 1.5 or less; exemption from the grid impact assessment for non-capital-region facilities with contracted power of 50 megawatts or less. Own calculations: 11.5876 trillion won at 1,347.40 won, $1,128.6 million a year from $7.9 billion over 84 months, $460 million a year of depreciation on $2.3 billion over five years (40.7% of contract revenue), $419–449 million of fiscal 2026 network capital spending, and a 2034 end date if the last tranche is accepted at the end of 2027. The customer is not named in any filing, and Bernstein's OpenAI attribution (December 16, 2026) has not been confirmed by either company. The first single-customer dedicated deal and Bloomberg's report were confirmed through The Next Web and Quartz. The statement that a CPU-only site falls outside Korea's AI data center definition is a reading of the decree's text.",
+   "sources": [
+    {
+     "name": "Cloudflare press release (2026-12-14, English and Korean)",
+     "note": "$8.6bn, $7.9bn, $750m, $1.2bn a year, 45% and full deployment, $2.3bn capex, $5.1bn cash, 2026 outlook, 340 cities and 130 countries, 1,000-to-1 estimate"
+    },
+    {
+     "name": "Cloudflare SEC Form 8-K (filed 2026-12-14)",
+     "note": "Signed December 10, 84 months per tranche, no fees before delivery, delay discounts and termination rights, SLA credits, change-of-control clause, cost-linked pricing, six risk paths"
+    },
+    {
+     "name": "Cloudflare fiscal 2025 Form 10-K",
+     "note": "No customer above 10% of revenue in 2023–2025, five-year life for network equipment"
+    },
+    {
+     "name": "Cloudflare Q3 2026 results and call (2026-11-05)",
+     "note": "Revenue $782.5m (+39%), gross margin 71.2%, FCF $82.1m, cash $5,128.7m, network capex 14–15%"
+    },
+    {
+     "name": "Reuters, The Next Web, Newspim (2026-12-14)",
+     "note": "Customer unnamed, Bloomberg's first single-customer report, share move on the day"
+    },
+    {
+     "name": "Invezz, GuruFocus, Trefis (2026-12-15)",
+     "note": "UBS $3.40 of contract revenue per $1 of capex, Mizuho on payment regardless of utilisation, RBC $371, Wells Fargo $400, Guggenheim $203 Sell"
+    },
+    {
+     "name": "Crypto Briefing (2026-12-16), The Desk (2026-12-16)",
+     "note": "Bernstein's unconfirmed OpenAI attribution; 84-month and depreciation estimates"
+    },
+    {
+     "name": "Korean Ministry of Government Legislation (2026-11-20), Yonhap (2026-11-20)",
+     "note": "AIDC enforcement decree, effective 2027-03-10, 250kW, 50%, 5MW, 1.5, 50MW thresholds"
+    }
+   ]
+  },
+  "author": "INSIGHT BRIEF Editorial Desk",
+  "authorRole": "AI & Tech Desk",
+  "cover": {
+   "label": "Cloudflare",
+   "word": "$8.6B"
+  },
+  "readMinutes": 7
+ },
+ "zh": {
+  "title": "86亿美元、79亿美元、23亿美元——卖给无名客户的七年",
+  "deck": "86亿美元、79亿美元、23亿美元。这是Cloudflare于2026年12月10日签署、14日公布的七年协议中的三个数字。本文核对每个数字买到了什么、提前支出了什么，以及收入来自单一客户这一事实是如何写进公司申报文件的。",
+  "summary": [
+   "Cloudflare于2026年12月10日与一家未具名的美国AI企业签署七年期、总额超过86亿美元的协议，并于14日公布。协议由79亿美元CPU算力基础设施和7.5亿美元以上的云服务资金池组成，是该公司首次将硬件容量专供单一客户。",
+   "服务在2027年分批交付，每一批的七年从交付验收日起算。交付前不计费，延迟则给予折扣并可终止未交付部分。新增资本支出23亿美元，约一半落在2026财年第四季度，而对该年度指引的贡献被称作“微不足道”。",
+   "申报文件新增风险提示：未来收入的很大一部分将依赖单一客户；2023至2025财年没有任何客户达到收入的10%。客户名称未披露，伯恩斯坦关于OpenAI的推测也未获确认。韩国以GPU、NPU电力来界定AI数据中心，仅用CPU的设施适用另一套标准。"
+  ],
+  "tags": [
+   "Cloudflare",
+   "CPU算力",
+   "AI基础设施",
+   "单一客户",
+   "SEC 8-K",
+   "AI智能体",
+   "数据中心",
+   "AIDC特别法",
+   "资本支出",
+   "86亿美元"
+  ],
+  "body": "同意在七年内向Cloudflare支付86亿美元的对手方，在申报文件中只被称为“一家总部位于美国的领先AI企业”（Cloudflare，SEC 8-K，2026年12月14日）。合同于12月10日签署、14日公布，公司同时在同一份文件中新增了一项风险提示：“未来收入的很大一部分”将来自单一客户。2023至2025财年，其收入中没有任何单一客户超过10%（2025年10-K）。\n\n![新建成数据中心的通道里，两排黑色服务器机柜相对而立，天花板的桥架上垂着一圈圈蓝色线缆。前景的托盘上堆着封好的服务器纸箱，走廊尽头一位穿安全背心的技术人员拿着文件站着。](assets/img/articles/cloudflare-single-tenant-cpu-86b-20261217.jpg)\n\n## 79亿美元买的不是服务器，而是七年的使用权\n\n协议分为两块：79亿美元的CPU算力基础设施，以及让客户可在Cloudflare云服务上使用7.5亿美元以上的资金池承诺。合计超过86亿美元，期限七年（Cloudflare，2026-12-14）。按12月17日韩亚银行1,347.40韩元的告示汇率折算为11.5876万亿韩元（自算）。\n\n卖出的是单租户（single-tenant）CPU基础设施。把硬件容量整体分配给一个客户，对这家公司而言是首次，彭博报道称这是其首个单一客户专用案例（The Next Web，2026-12-14）。新闻稿写道，客户是在扩大已有的云服务承诺。\n\nAI基础设施支出以GPU为中心，但这份合同买的是CPU。智能体依次执行代码、调用工具，公司称这类高密度工作运行在CPU上，并给出自己的估算：五年内每位在线用户对应的智能体将达1,000个。其依据是自研服务器设计、覆盖130个国家340多个城市的网络，以及Workers的隔离执行结构（2026-12-14）。\n\n客户名称在申报文件中无处可寻。伯恩斯坦12月16日推测OpenAI“很可能”是对方，但两家公司均未确认（Crypto Briefing）。已确认的只有规模和结构。\n\n## 七年从交付日算起，而不是从签约日\n\n服务将在2027年分批交付。每一批的合约期自交付并经客户验收之日起算84个月，而非签约日，整份协议延续到最后一期的到期日（8-K）。公司预计到2027财年第二季度末交付总容量的约45%，年底前全部到位。若最后一期在2027年底验收，付款将持续到2034年（自算）。\n\n交付与验收之前不计费。逾期交付时，未交付部分在交付验收前不产生费用，并按延迟时间给予折扣；延迟过长，客户可终止未交付部分。若某站点的可用率低于标准，客户可终止该站点的服务，服务水平未达标则产生信用补偿（同一8-K）。\n\n还有控制权变更条款：若Cloudflare被特定公司收购，客户可无赔偿终止协议。文件未披露“特定公司”的名单。\n\n> “我们近期签订的这项新协议，预计将使未来收入的很大一部分来自单一客户；该协议及客户关系的任何不利变化或终止，都可能对公司的业务、经营成果和财务状况造成重大不利影响。”\n> — Cloudflare，SEC 8-K 风险因素（2026-12-14）\n\n## 收入从2028年开始，现金在2026年第四季度先出去\n\n钱先出去。新增资本支出约23亿美元，其中约一半在2026财年第四季度，40%在2027年上半年，其余在2027年第三季度。第三季度末现金、现金等价物及可供出售证券为51.287亿美元，第三季度自由现金流为8,210万美元，占收入的10%（Cloudflare，2026-11-05）。公司称这笔支出可全部以现金承担。\n\n同日，2026财年指引上调。收入指引上调3,000万美元至29.93亿至29.94亿美元，第四季度收入指引同样上调3,000万美元至8.75亿至8.76亿美元；季度与全年营业利润指引也各上调3,000万美元。但文件称该协议对指引的贡献“微不足道（de minimis）”。上调来自主业，而非这份合同。\n\n回收要到合同结束才算完成。79亿美元除以84个月，年均11.286亿美元。23亿美元按服务器五年折旧，每年4.6亿美元进入成本，相当于吃掉该合同收入的40.7%（自算）。2026财年网络资本支出指引为收入的14%至15%，即4.19亿至4.49亿美元。这一份合同一年就花掉其中五倍以上。\n\n| 项目 | 数值 | 基准日 |\n| --- | --- | --- |\n| 七年合同总额 | 86亿美元以上 | 2026-12-10 签署 |\n| 年均合同价值 | 12亿美元以上 | 2026-12-14 |\n| 新增资本支出 | 23亿美元 | 2026-12-14 |\n| 2026财年收入指引 | 29.93亿至29.94亿美元 | 2026-12-14 |\n| 现金及有价证券 | 51.287亿美元 | 2026-09-30 |\n| 最大客户收入占比 | 低于10% | 2025-12-31 |\n\n## 为什么是CPU而不是GPU，以及韩国的标准\n\nGPU集群拿走了大部分AI基础设施支出，但这份合同的价格按CPU来算。CEO马修·普林斯表示，为扩展网络而建的Workers开发者平台“正好适合提供世界上密度最高的高性能算力”（2026-12-14）。其逻辑是：智能体任务越多，决定成本的就不是单张GPU的吞吐，而是分步执行任务的通用服务器数量。\n\n问题在毛利。毛利率从2024财年第四季度的76.4%降至2026财年第三季度的71.2%，下滑5.2个百分点，原因是服务器折旧和第三方技术成本上升。铺设专用硬件再出租的收入，毛利率低于这一水平。\n\n韩国的标准另有写法。韩国科学技术信息通信部11月20日就《人工智能数据中心产业振兴相关特别法》施行令草案进行立法预告，该法将于2027年3月10日施行，意见征集至12月30日。施行令草案认定的AI数据中心，须满足GPU、NPU等AI加速器电力在250千瓦以上且占全部信息通信设备电力的50%以上，或AI设备电力在5兆瓦以上。非首都圈合同电力50兆瓦以下的设施可免于电网影响评估（科技信息通信部，2026-11-20）。\n\n仅用CPU的单租户设施并不当然落入这一定义。韩国以电力和许可开门，这份合同则以文件先锁定七年收入。面对同样的AI基础设施，两边核对的是不同的数字。\n\n## 合同破裂时剩下什么\n\n文件列出了价值流失的几条路径：为单一客户铺设的专用容量难以按同等条件转给别人，会留下闲置资产和减值损失；客户在别处也背负着大额债务；与该客户竞争的既有客户可能终止合作；公司也没有这一规模的单一客户长期供应经验。硬件零部件价格波动时，合同单价也会随之调整（同一8-K）。\n\n另一面也有数字。瑞银以“每1美元资本支出对应3.40美元合同收入”为由，将目标价从300美元上调至345美元；瑞穗指出，客户无论实际使用量多少都负有付款义务（Invezz、GuruFocus，2026-12-15）。RBC维持371美元、富国银行维持400美元，古根海姆虽上调至203美元但仍维持“卖出”。\n\n需要核对的有三点。合同原文将作为2026财年10-K的附件提交，届时可看到“特定公司”名单与延迟宽限期。2027年第一期的交付验收是收入确认的起点，应观察季度报告中的剩余履约义务是否按合同增长。还要看10-K的客户集中度披露中是否真的出现超过10%的客户。仍无法确认的部分：客户名称、2028年之后的实际毛利率，以及2027年的交付时间表——这些仍是公司的预测。",
+  "sources": [
+   {
+    "name": "Cloudflare — 与领先AI企业签署86亿美元以上协议的公告（新闻稿）",
+    "date": "2026-12-14",
+    "url": "https://www.cloudflare.com/press/press-releases/2026/cloudflare-announces-86-billion-agreement-with-leading-ai-company/"
+   },
+   {
+    "name": "Cloudflare — 公告韩文版",
+    "date": "2026-12-14",
+    "url": "https://www.cloudflare.com/ko-kr/press/press-releases/2026/cloudflare-announces-86-billion-agreement-with-leading-ai-company/"
+   },
+   {
+    "name": "Cloudflare — Form 8-K（CPU算力基础设施协议，2026-12-10签署、12-14提交）",
+    "date": "2026-12-14",
+    "url": "https://www.sec.gov/Archives/edgar/data/1477333/000147733326000063/cloud-20261210.htm"
+   },
+   {
+    "name": "Cloudflare — Form 10-K（2025财年）",
+    "date": "2026-02-26",
+    "url": "https://www.sec.gov/Archives/edgar/data/1477333/000147733326000016/cloud-20251231.htm"
+   },
+   {
+    "name": "Cloudflare — 2026年第三季度业绩",
+    "date": "2026-11-05",
+    "url": "https://www.cloudflare.com/press/press-releases/2026/cloudflare-announces-third-quarter-2026-financial-results/"
+   },
+   {
+    "name": "Cloudflare — 2026年第三季度财报电话会记录",
+    "date": "2026-11-05",
+    "url": "https://www.cloudflare.net/files/doc_financials/2026/q3/CORRECTED-TRANSCRIPT-Cloudflare-Inc-NET-US-Q3-2026-Earnings-Call-5-November-2026-5-00-PM-ET.pdf"
+   },
+   {
+    "name": "Reuters (Investing.com) — Cloudflare signs $8.6 billion AI deal, raises revenue forecasts",
+    "date": "2026-12-14",
+    "url": "https://www.investing.com/news/stock-market-news/cloudflare-signs-86-billion-ai-deal-raises-revenue-forecasts-5086044"
+   },
+   {
+    "name": "The Next Web — Cloudflare signs $8.6B deal to supply CPUs to an unnamed AI company",
+    "date": "2026-12-14",
+    "url": "https://thenextweb.com/news/cloudflare-8-6b-cpu-deal-unnamed-ai-company"
+   },
+   {
+    "name": "Newspim — Cloudflare获86亿美元AI算力合同",
+    "date": "2026-12-14",
+    "url": "https://newspim.com/news/view/20261215000125"
+   },
+   {
+    "name": "Invezz — Cloudflare stock jumps 6% as $8.6B AI deal wins Wall Street support",
+    "date": "2026-12-15",
+    "url": "https://invezz.com/uk/news/2026/12/15/cloudflare-stock-jumps-6percent-as-dollar86b-ai-deal-wins-wall-street-support/"
+   },
+   {
+    "name": "GuruFocus — Cloudflare (NET) Stock Rises 6.5% on $8.6B AI Compute Deal",
+    "date": "2026-12-15",
+    "url": "https://www.gurufocus.com/news/9257462/cloudflare-net-stock-rises-65-on-86b-ai-compute-deal-valuation-stretched"
+   },
+   {
+    "name": "Trefis — NET Stock Jumps on Cloudflare's $8.6B AI Deal",
+    "date": "2026-12-15",
+    "url": "https://www.trefis.com/stock/net/articles/634875/net-stock-jumps-on-cloudflares-8-6b-ai-deal-can-growth-justify-43x-sales/2026-12-15"
+   },
+   {
+    "name": "Crypto Briefing — Bernstein says OpenAI is likely the customer behind Cloudflare's $8.6 billion AI deal",
+    "date": "2026-12-16",
+    "url": "https://cryptobriefing.com/bernstein-openai-cloudflare-ai-deal/"
+   },
+   {
+    "name": "The Desk — Cloudflare: Assessing the $7.9 Billion Compute Bet and the Floor on Margins",
+    "date": "2026-12-16",
+    "url": "https://www.thedeskresearch.com/publications/cloudflare-assessing-the-7-9-billion-compute-bet-fc55808c"
+   },
+   {
+    "name": "韩国法制处 — 《人工智能数据中心产业振兴相关特别法》施行令草案立法预告（第2026-1094号）",
+    "date": "2026-11-20",
+    "url": "https://www.moleg.go.kr/lawinfo/makingInfo.mo?lawSeq=89548&mid=a10104010000"
+   },
+   {
+    "name": "韩联社 — 放宽AI数据中心管制，非首都圈50MW以下免于电网评估",
+    "date": "2026-11-20",
+    "url": "https://www.yna.co.kr/view/AKR20261120067000017"
+   },
+   {
+    "name": "韩亚银行告示（Daum金融）— 美元兑韩元1,347.40",
+    "date": "2026-12-17",
+    "url": "https://finance.daum.net/exchanges/FRX.KRWUSD"
+   }
+  ],
+  "factCheck": {
+   "title": "事实核查与来源",
+   "note": "以Cloudflare新闻稿（2026年12月14日，英文与韩文）、SEC Form 8-K（协议2026年12月10日签署、12月14日提交）、2025财年10-K、2026年第三季度业绩与财报电话会原文逐项对照。新闻稿确认：七年期协议86亿美元以上（CPU算力79亿美元＋云服务资金池7.5亿美元以上），年均合同价值12亿美元以上，2027财年第二季度末交付约45%、年末全部到位，新增资本支出23亿美元（2026年第四季度约一半、2027年上半年40%、2027年第三季度其余），第三季度末现金51亿美元，第四季度收入指引8.75亿至8.76亿美元、2026财年29.93亿至29.94亿美元，130个国家340多个城市，五年内人均1,000个智能体的自社估算。8-K确认：每批84个月自交付验收起算，交付前不计费，延迟折扣与未交付部分终止权，服务水平信用补偿与站点级终止，控制权变更时客户可无赔偿终止，单价随硬件成本调整，难以转租与减值风险，客户其他债务，与该客户竞争的既有客户可能流失，单一客户长期供应经验有限。10-K确认：2023至2025财年无客户超过收入10%，网络设备折旧年限五年。第三季度业绩确认：收入7.825亿美元（同比增39%）、毛利率71.2%、自由现金流8,210万美元（占收入10%）、现金及证券51.287亿美元、网络资本支出占收入15%且全年指引14%至15%。2024财年第四季度毛利率76.4%来自2025财年第四季度业绩公告。韩国标准依据法制处立法预告（第2026-1094号，2026年11月20日至12月30日）与韩联社报道：2027年3月10日施行；AI加速器电力250千瓦以上且占全部信息通信设备电力50%以上，或AI设备电力5兆瓦以上；设计电力比率1.5以下；非首都圈合同电力50兆瓦以下免于电网影响评估。自算部分：按1,347.40韩元折算11.5876万亿韩元；79亿美元÷84个月为年11.286亿美元；23亿美元按五年折旧为年4.6亿美元，相当于合同收入的40.7%；2026财年网络资本支出4.19亿至4.49亿美元；若最后一批在2027年底验收，合同延续至2034年。客户名称未在任何申报中披露，伯恩斯坦的OpenAI推测（2026年12月16日）未获双方确认。首个单一客户专用案例与彭博报道经The Next Web、Quartz确认。仅用CPU的设施不落入韩国AI数据中心定义，系依据施行令草案文本的解读。",
+   "sources": [
+    {
+     "name": "Cloudflare新闻稿（2026-12-14，英文与韩文）",
+     "note": "86亿、79亿、7.5亿美元，年均12亿美元，45%与年末全量，23亿美元资本支出，51亿美元现金，2026年指引，340城市130国家，1,000比1估算"
+    },
+    {
+     "name": "Cloudflare SEC Form 8-K（2026-12-14提交）",
+     "note": "12月10日签署，每批84个月，交付前不计费，延迟折扣与终止权，SLA补偿，控制权变更条款，价格联动，六条风险路径"
+    },
+    {
+     "name": "Cloudflare 2025财年10-K",
+     "note": "2023至2025财年无客户超过收入10%，网络设备折旧五年"
+    },
+    {
+     "name": "Cloudflare 2026年第三季度业绩与电话会（2026-11-05）",
+     "note": "收入7.825亿美元（+39%）、毛利率71.2%、自由现金流8,210万美元、现金51.287亿美元、网络资本支出14%至15%"
+    },
+    {
+     "name": "Reuters、The Next Web、Newspim（2026-12-14）",
+     "note": "客户未具名、彭博关于首个单一客户专用的报道、当日股价反应"
+    },
+    {
+     "name": "Invezz、GuruFocus、Trefis（2026-12-15）",
+     "note": "瑞银每1美元资本支出对应3.40美元合同收入、瑞穗关于不论使用量均需付款、RBC 371美元、富国400美元、古根海姆203美元卖出"
+    },
+    {
+     "name": "Crypto Briefing（2026-12-16）、The Desk（2026-12-16）",
+     "note": "伯恩斯坦对OpenAI的未确认推测；84个月与折旧估算"
+    },
+    {
+     "name": "韩国法制处（2026-11-20）、韩联社（2026-11-20）",
+     "note": "AIDC施行令草案，2027-03-10施行，250kW、50%、5MW、1.5、50MW标准"
+    }
+   ]
+  },
+  "author": "INSIGHT BRIEF 编辑部",
+  "authorRole": "AI·科技组",
+  "cover": {
+   "label": "Cloudflare",
+   "word": "$8.6B"
+  },
+  "readMinutes": 7
+ },
+ "ja": {
+  "title": "86億ドル、79億ドル、23億ドル — 名前のない顧客に売った7年",
+  "deck": "86億ドル、79億ドル、23億ドル。Cloudflareが2026年12月10日に署名し14日に開示した7年契約の三つの数字だ。本記事は、それぞれが何を買い、何を先に支出するのか、そして売上が単一顧客から来るという事実が開示文書にどう書かれたのかを原文で突き合わせた。",
+  "summary": [
+   "Cloudflareは2026年12月10日、名を明かさない米国のAI企業1社と7年間で86億ドル超の契約を結び、14日に開示した。CPUコンピュート基盤79億ドルとクラウドサービス7億5,000万ドル以上の資金プールで構成され、ハードウェア容量を1顧客に専用する初の契約だ。",
+   "サービスは2027年に複数のトランシェで届き、各トランシェの7年は引き渡し・検収日から始まる。引き渡し前は料金が発生せず、遅延すれば割引と未引き渡し分の解除権が付く。追加設備投資は23億ドルで、約半分が2026年度第4四半期に出る一方、2026年の見通しへの寄与は「ごく僅か」とされた。",
+   "開示は、今後の売上高の相当部分が単一顧客に依存するというリスク要因を新たに加えた。2023〜2025年度は売上高の10%を超える顧客がいなかった。顧客名は開示になく、バーンスタインのOpenAI推測も確認されていない。韓国はGPU・NPU電力でAIデータセンターを定義するため、CPU専用施設は別の物差しで見られる。"
+  ],
+  "tags": [
+   "Cloudflare",
+   "CPUコンピュート",
+   "AIインフラ",
+   "単一顧客",
+   "SEC 8-K",
+   "AIエージェント",
+   "データセンター",
+   "AIDC特別法",
+   "設備投資",
+   "86億ドル"
+  ],
+  "body": "7年間で8億6,000万ドルを受け取る相手は、開示資料では「米国に本社を置く大手AI企業」としか書かれていない（Cloudflare、SEC 8-K、2026年12月14日）。契約は12月10日に署名され14日に発表され、同社は同じ書類に「今後の売上高の相当部分が単一顧客から生じる」というリスク要因を新たに加えた。2023〜2025年度まで、売上高の10%を超える顧客は一社もなかった（2025年10-K）。\n\n![新設されたデータセンターの通路に黒いサーバーラックが二列に並び、天井のトレイから青いケーブルがコイル状に垂れ下がっている。手前のパレットには梱包されたサーバーの箱が積まれ、通路の奥には安全ベストを着た技術者が書類を持って立っている。](assets/img/articles/cloudflare-single-tenant-cpu-86b-20261217.jpg)\n\n## 79億ドルで買うのはサーバーではなく7年分の利用料\n\n契約は二つに分かれる。CPUコンピュート基盤に79億ドル、既存のクラウドサービスを7億5,000万ドル以上使えるようにする資金プールの約定が付く。合わせて86億ドル超、期間は7年だ（Cloudflare、2026-12-14）。12月17日のハナ銀行告示1,347.40ウォンで換算すると11兆5,876億ウォン（自算）。\n\n売るのは単一テナント（single-tenant）のCPU基盤である。ハードウェア容量を一顧客に丸ごと割り当てる契約は同社で初めてで、ブルームバーグは初の単一顧客専用案件と報じた（The Next Web、2026-12-14）。発表文は、顧客がすでに持っていたクラウド約定を拡大すると記している。\n\nAIインフラ支出の中心はGPUだが、この契約が買うのはCPUだ。エージェントはコードを実行し、道具を順に呼び出す。同社はこうした高密度の処理がCPUで動くと説明し、5年以内に利用者1人あたりエージェント1,000個になるとの自社推計を添えた。根拠として挙げるのは自社サーバー設計、130か国340都市超のネットワーク、Workersの分離実行構造だ（2026-12-14）。\n\n顧客名は開示のどこにもない。バーンスタインは12月16日、OpenAIが「有力」と推測したが、両社とも確認していない（Crypto Briefing）。確認できたのは規模と構造だけだ。\n\n## 7年は署名日ではなく引き渡し日から数える\n\nサービスは2027年に複数のトランシェで提供される。各トランシェの契約期間は署名日ではなく、引き渡して顧客が検収した日から84か月で、全体は最後のトランシェの満了日まで続く（8-K）。2027年度第2四半期末までに総容量の約45%、年度末までに全量を配備する計画だ。最後のトランシェが2027年末に検収されれば、支払いは2034年まで続く（自算）。\n\n料金は引き渡し・検収の前には請求されない。納期に遅れれば、未引き渡し分の料金は検収まで発生せず、遅延期間に応じた割引が付き、遅延が長引けば顧客は未引き渡し分を解除できる。稼働率が基準を下回れば当該データセンターのサービスのみ解除でき、サービス水準の未達にはクレジットが付く（同じ8-K）。\n\n支配権変更条項もある。Cloudflareが特定の企業に買収された場合、顧客は賠償なしで契約を終了できる。\n\n> 「当社は、今後の売上高の相当部分が単一の顧客から生じると見込まれる新たな契約を最近締結しました。当該契約および顧客関係の悪化または終了は、当社の事業、経営成績および財政状態に重大な悪影響を及ぼす可能性があります。」\n> — Cloudflare、SEC 8-K リスク要因（2026-12-14）\n\n## 売上は2028年、現金は2026年第4四半期に出ていく\n\n先に出ていくのは現金だ。追加設備投資は23億ドルで、約半分を2026年度第4四半期に、40%を2027年上半期に、残りを2027年第3四半期に投じる。第3四半期末の現金・現金同等物・売却可能有価証券は51億2,870万ドル、第3四半期のフリーキャッシュフローは8,210万ドルで売上高の10%だった（Cloudflare、2026-11-05）。現金で全額賄えると記している。\n\n同日、2026年度の見通しも引き上げた。売上高は3,000万ドル増の29億9,300万〜29億9,400万ドル、第4四半期は同じく3,000万ドル増の8億7,500万〜8億7,600万ドル。営業利益の見通しも四半期・通年で各3,000万ドル上がった。ただし開示は、この契約が見通しにもたらす利益は「ごく僅か（de minimis）」としている。引き上げ分は本業から出ている。\n\n回収は契約が終わるまで終わらない。79億ドルを84か月で割ると年11億2,860万ドル。23億ドルをサーバーの耐用年数5年で償却すると年4億6,000万ドルが原価に入り、契約売上の40.7%を食う（自算）。2026年度のネットワーク設備投資は売上高の14〜15%、4億1,900万〜4億4,900万ドルと案内された。この契約一つが、その五倍を1年で使う計算だ。\n\n| 項目 | 値 | 基準日 |\n| --- | --- | --- |\n| 7年契約の総額 | 86億ドル以上 | 2026-12-10 締結 |\n| 年平均契約価値 | 12億ドル以上 | 2026-12-14 |\n| 追加設備投資 | 23億ドル | 2026-12-14 |\n| 2026年度売上高見通し | 29億9,300万〜29億9,400万ドル | 2026-12-14 |\n| 現金・有価証券 | 51億2,870万ドル | 2026-09-30 |\n| 最大顧客の売上高比率 | 10%未満 | 2025-12-31 |\n\n## なぜGPUではなくCPUか、そして韓国の基準\n\nGPUクラスタがAIインフラ支出を奪ってきたが、この契約の値はCPUで付けられた。マシュー・プリンスCEOは「ネットワークを広げるために使ったWorkers開発者プラットフォームが、世界で最も高密度な高性能コンピュートを出すのにも向いていた」と述べた（2026-12-14）。エージェント作業が増えるほど、GPU一枚の処理量よりも、段階を分けて実行する汎用サーバーの数が原価を分けるという説明だ。\n\n問題はマージンだ。売上総利益率は2024年度第4四半期の76.4%から2026年度第3四半期の71.2%へ5.2ポイント下がった。サーバー償却と第三者技術コストが増えたためで、専用ハードを敷いて貸す売上はこれより低いマージンで入ってくる。\n\n韓国の基準は違う形をしている。科学技術情報通信部は11月20日、「人工知能データセンター産業振興に関する特別法」施行令制定案を立法予告した。2027年3月10日の施行を前に12月30日まで意見を募る。施行令案がAIデータセンターと認めるのは、GPU・NPUなどAIアクセラレータの電力が250キロワット以上かつ全情報通信設備電力の50%以上、またはAI設備電力が5メガワット以上の場合だ。非首都圏で契約電力50メガワット以下の施設は電力系統影響評価を免除される（科学技術情報通信部、2026-11-20）。\n\nCPU専用の単一テナント施設は、この定義にそのままは収まらない。韓国は電力と許認可で扉を開け、この契約は書面で7年分の売上を先に押さえる。同じAIインフラを、別の数字で確かめている。\n\n## 契約が破れたときに残るもの\n\n開示は価値が漏れる道を並べる。単一顧客専用に敷いた設備は同じ条件で他顧客に回しにくく、遊休と減損が残る。顧客はこの契約以外にも多額の債務を負い、顧客と競合する既存顧客が関係を断つ可能性があり、この規模の単一顧客への長期供給の経験もない。ハード部品の価格が動けば契約単価も調整される（同じ8-K）。\n\n反対側の数字もある。UBSは設備投資1ドルあたり契約売上3.40ドルとして目標株価を300ドルから345ドルへ上げ、みずほは顧客が実際の利用量にかかわらず支払義務を負う点を挙げた（Invezz、GuruFocus、2026-12-15）。RBCは371ドル、ウェルズ・ファーゴは400ドルを維持し、グッゲンハイムは203ドルへ上げつつ「売り」を維持した。\n\n確認する点は三つ。契約書の原文は2026年度10-Kの添付書類として提出されるので、「特定の企業」の一覧と遅延の猶予期間はそこで明らかになる。2027年の最初のトランシェの検収が売上認識の起点なので、四半期報告書の残存履行義務が契約どおり増えるかを見る。10-Kの顧客集中の開示に10%を超える顧客が現れるかも確認したい。分からないことも残る。顧客名、2028年以降の実際のマージン、2027年の納入日程は、まだ会社の見通しだ。",
+  "sources": [
+   {
+    "name": "Cloudflare — 大手AI企業との86億ドル超契約の発表（プレスリリース）",
+    "date": "2026-12-14",
+    "url": "https://www.cloudflare.com/press/press-releases/2026/cloudflare-announces-86-billion-agreement-with-leading-ai-company/"
+   },
+   {
+    "name": "Cloudflare — 発表の韓国語版",
+    "date": "2026-12-14",
+    "url": "https://www.cloudflare.com/ko-kr/press/press-releases/2026/cloudflare-announces-86-billion-agreement-with-leading-ai-company/"
+   },
+   {
+    "name": "Cloudflare — Form 8-K（CPUコンピュート基盤契約、2026-12-10締結・12-14提出）",
+    "date": "2026-12-14",
+    "url": "https://www.sec.gov/Archives/edgar/data/1477333/000147733326000063/cloud-20261210.htm"
+   },
+   {
+    "name": "Cloudflare — Form 10-K（2025年度）",
+    "date": "2026-02-26",
+    "url": "https://www.sec.gov/Archives/edgar/data/1477333/000147733326000016/cloud-20251231.htm"
+   },
+   {
+    "name": "Cloudflare — 2026年第3四半期決算",
+    "date": "2026-11-05",
+    "url": "https://www.cloudflare.com/press/press-releases/2026/cloudflare-announces-third-quarter-2026-financial-results/"
+   },
+   {
+    "name": "Cloudflare — 2026年第3四半期決算説明会の書き起こし",
+    "date": "2026-11-05",
+    "url": "https://www.cloudflare.net/files/doc_financials/2026/q3/CORRECTED-TRANSCRIPT-Cloudflare-Inc-NET-US-Q3-2026-Earnings-Call-5-November-2026-5-00-PM-ET.pdf"
+   },
+   {
+    "name": "Reuters (Investing.com) — Cloudflare signs $8.6 billion AI deal, raises revenue forecasts",
+    "date": "2026-12-14",
+    "url": "https://www.investing.com/news/stock-market-news/cloudflare-signs-86-billion-ai-deal-raises-revenue-forecasts-5086044"
+   },
+   {
+    "name": "The Next Web — Cloudflare signs $8.6B deal to supply CPUs to an unnamed AI company",
+    "date": "2026-12-14",
+    "url": "https://thenextweb.com/news/cloudflare-8-6b-cpu-deal-unnamed-ai-company"
+   },
+   {
+    "name": "Newspim — Cloudflare、86億ドルのAI演算契約を受注",
+    "date": "2026-12-14",
+    "url": "https://newspim.com/news/view/20261215000125"
+   },
+   {
+    "name": "Invezz — Cloudflare stock jumps 6% as $8.6B AI deal wins Wall Street support",
+    "date": "2026-12-15",
+    "url": "https://invezz.com/uk/news/2026/12/15/cloudflare-stock-jumps-6percent-as-dollar86b-ai-deal-wins-wall-street-support/"
+   },
+   {
+    "name": "GuruFocus — Cloudflare (NET) Stock Rises 6.5% on $8.6B AI Compute Deal",
+    "date": "2026-12-15",
+    "url": "https://www.gurufocus.com/news/9257462/cloudflare-net-stock-rises-65-on-86b-ai-compute-deal-valuation-stretched"
+   },
+   {
+    "name": "Trefis — NET Stock Jumps on Cloudflare's $8.6B AI Deal",
+    "date": "2026-12-15",
+    "url": "https://www.trefis.com/stock/net/articles/634875/net-stock-jumps-on-cloudflares-8-6b-ai-deal-can-growth-justify-43x-sales/2026-12-15"
+   },
+   {
+    "name": "Crypto Briefing — Bernstein says OpenAI is likely the customer behind Cloudflare's $8.6 billion AI deal",
+    "date": "2026-12-16",
+    "url": "https://cryptobriefing.com/bernstein-openai-cloudflare-ai-deal/"
+   },
+   {
+    "name": "The Desk — Cloudflare: Assessing the $7.9 Billion Compute Bet and the Floor on Margins",
+    "date": "2026-12-16",
+    "url": "https://www.thedeskresearch.com/publications/cloudflare-assessing-the-7-9-billion-compute-bet-fc55808c"
+   },
+   {
+    "name": "韓国法制処 — 「人工知能データセンター産業振興に関する特別法」施行令制定案の立法予告（第2026-1094号）",
+    "date": "2026-11-20",
+    "url": "https://www.moleg.go.kr/lawinfo/makingInfo.mo?lawSeq=89548&mid=a10104010000"
+   },
+   {
+    "name": "聯合ニュース — AIデータセンター規制を緩和、非首都圏50MWまで電力評価免除",
+    "date": "2026-11-20",
+    "url": "https://www.yna.co.kr/view/AKR20261120067000017"
+   },
+   {
+    "name": "ハナ銀行告示（Daum金融）— ドル・ウォン1,347.40",
+    "date": "2026-12-17",
+    "url": "https://finance.daum.net/exchanges/FRX.KRWUSD"
+   }
+  ],
+  "factCheck": {
+   "title": "ファクトチェックと出典",
+   "note": "Cloudflareのプレスリリース（2026年12月14日、英語・韓国語）、SEC Form 8-K（契約は2026年12月10日締結、12月14日提出）、2025年度10-K、2026年第3四半期決算と説明会を原文で突き合わせた。リリースで確認した値：7年契約86億ドル超（CPUコンピュート79億ドル＋クラウドサービス資金プール7億5,000万ドル超）、年平均契約価値12億ドル超、2027年度第2四半期末に総容量の約45%・年度末に全量、追加設備投資23億ドル（2026年第4四半期に約半分、2027年上半期に40%、2027年第3四半期に残り）、第3四半期末の現金51億ドル、第4四半期売上高見通し8億7,500万〜8億7,600万ドル・2026年度29億9,300万〜29億9,400万ドル、130か国340都市超、5年以内に1人あたりエージェント1,000個という自社推計。8-Kで確認した値：各トランシェ84か月（引き渡し・検収日から起算）、引き渡し前は料金不発生、遅延割引と未引き渡し分の解除権、サービス水準クレジットとサイト単位の解除、支配権変更時の無賠償解除、ハード部品価格に連動する単価調整、再配置・減損リスク、顧客の他の債務、顧客と競合する既存顧客の離反可能性、単一顧客への長期供給経験の不足。10-Kで確認した値：2023〜2025年度に売上高10%超の顧客なし、ネットワーク機器の耐用年数5年。第3四半期決算で確認した値：売上高7億8,250万ドル（前年比39%増）、売上総利益率71.2%、フリーキャッシュフロー8,210万ドル（売上高の10%）、現金・有価証券51億2,870万ドル、ネットワーク設備投資は売上高の15%で通年14〜15%の見通し。2024年度第4四半期の売上総利益率76.4%は2025年度第4四半期決算の公表値。韓国の基準は法制処の立法予告（第2026-1094号、2026年11月20日〜12月30日）と聯合ニュースで確認：2027年3月10日施行、AIアクセラレータ電力250キロワット以上かつ全情報通信設備電力の50%以上、またはAI設備電力5メガワット以上、設計電力比率1.5以下、非首都圏の契約電力50メガワット以下は電力系統影響評価を免除。自算：1,347.40ウォンで11兆5,876億ウォン、79億ドル÷84か月で年11億2,860万ドル、23億ドルを5年償却で年4億6,000万ドル（契約売上の40.7%）、2026年度ネットワーク設備投資4億1,900万〜4億4,900万ドル、最後のトランシェを2027年末に検収した場合の契約終了は2034年。顧客名はどの開示にもなく、バーンスタインのOpenAI推測（2026年12月16日）は両社が確認していない。初の単一顧客専用案件とブルームバーグの報道はThe Next Web、Quartzを通じて確認した。CPU専用施設が韓国のAIデータセンター定義に収まらないという記述は、施行令案の文言に基づく解釈である。",
+   "sources": [
+    {
+     "name": "Cloudflareプレスリリース（2026-12-14、英語・韓国語）",
+     "note": "86億・79億・7億5,000万ドル、年平均12億ドル、45%と年末全量、23億ドル設備投資、現金51億ドル、2026年見通し、340都市130か国、1,000対1の推計"
+    },
+    {
+     "name": "Cloudflare SEC Form 8-K（2026-12-14提出）",
+     "note": "12月10日締結、トランシェごと84か月、引き渡し前の料金不発生、遅延割引と解除権、SLAクレジット、支配権変更条項、価格連動、六つのリスク経路"
+    },
+    {
+     "name": "Cloudflare 2025年度10-K",
+     "note": "2023〜2025年度に売上高10%超の顧客なし、ネットワーク機器の耐用年数5年"
+    },
+    {
+     "name": "Cloudflare 2026年第3四半期決算と説明会（2026-11-05）",
+     "note": "売上高7億8,250万ドル（+39%）、売上総利益率71.2%、FCF 8,210万ドル、現金51億2,870万ドル、ネットワーク設備投資14〜15%"
+    },
+    {
+     "name": "Reuters、The Next Web、Newspim（2026-12-14）",
+     "note": "顧客非公表、ブルームバーグの初の単一顧客専用報道、当日の株価反応"
+    },
+    {
+     "name": "Invezz、GuruFocus、Trefis（2026-12-15）",
+     "note": "UBSの設備投資1ドルあたり契約売上3.40ドル、みずほの利用量無関係の支払義務、RBC 371ドル、ウェルズ・ファーゴ400ドル、グッゲンハイム203ドル売り"
+    },
+    {
+     "name": "Crypto Briefing（2026-12-16）、The Desk（2026-12-16）",
+     "note": "バーンスタインの未確認のOpenAI推測、84か月・償却の推計"
+    },
+    {
+     "name": "韓国法制処（2026-11-20）、聯合ニュース（2026-11-20）",
+     "note": "AIDC施行令案、2027-03-10施行、250kW・50%・5MW・1.5・50MWの基準"
+    }
+   ]
+  },
+  "author": "INSIGHT BRIEF 編集部",
+  "authorRole": "AI・テックチーム",
+  "cover": {
+   "label": "Cloudflare",
+   "word": "$8.6B"
+  },
+  "readMinutes": 7
+ }
+}
