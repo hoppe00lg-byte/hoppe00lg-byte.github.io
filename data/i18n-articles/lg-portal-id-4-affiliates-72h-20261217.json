@@ -1,0 +1,478 @@
+{
+ "articleId": "lg-portal-id-4-affiliates-72h-20261217",
+ "lang": "en,zh,ja",
+ "sourceHash": "032d1ff298d4",
+ "generatedAt": "2026-12-17T18:00:00+09:00",
+ "note": "2026-12-17 18:00 커뮤니티·뉴스 핫이슈 — LG 4개 계열사 포털 ID 유출. en/zh/ja 직접 번역 원고.",
+ "en": {
+  "title": "15 plants, 4 affiliates, 72 hours — why an ID-only leak still had to be reported",
+  "deck": "Four LG affiliates confirmed signs that employee portal IDs had leaked and reported to the privacy regulator. What leaked was an ID; what they asked for was a password change. This story traces why an ID is reportable and why one cloud produced four notices in a single month, using disclosures, company notices and the statutes themselves.",
+  "summary": [
+   "Four LG affiliates — LG CNS, LG Energy Solution, LG Electronics and LG Chem — confirmed signs on December 15–16 that employee portal account IDs had leaked and reported to the Personal Information Protection Commission. The leaked item is the ID; passwords, contact details and customer data did not leak, according to the companies, and the path and scale remain under investigation.",
+   "An ID is neither sensitive nor unique identifying information, but Article 40(1)(3) of the enforcement decree — a leak caused by external unauthorized access — requires a report within 72 hours even for IDs alone and fewer than 1,000 people. A late report brings a fine of up to 30 million won.",
+   "The trail starts with the December 6 intrusion into LG CNS cloud PCs and the halt of 15 LG Energy Solution plants. Under the possibility-notice duty added by the March 2026 amendment, LG CNS told staff on December 14 that employee numbers, names and VM information might have leaked; three days later, four affiliates reported ID leaks."
+  ],
+  "tags": [
+   "LG CNS",
+   "LG Energy Solution",
+   "personal data breach",
+   "PIPC",
+   "cloud PC",
+   "VDI",
+   "ransomware",
+   "72-hour report",
+   "possibility notice",
+   "statutory damages"
+  ],
+  "body": "At 9:36 a.m. on December 17, the Dong-A Ilbo published an exclusive report: four LG affiliates — LG CNS, LG Energy Solution, LG Electronics and LG Chem — had confirmed signs that employee portal account IDs had leaked, and had reported the matter to the Personal Information Protection Commission (PIPC). The four companies spotted the signs on December 15–16, notified the affected employees as they filed, and asked them to change their passwords and watch for impersonation (Dong-A Ilbo and Electronic Times, December 17, 2026).\n\nWhat leaked was an ID. What the companies asked for was a password change. That mismatch describes the incident. A single ID logs nobody in. What happens next depends on where that ID was used and how.\n\n![An office desk after a night shift. An employee badge on its lanyard lies beside a laptop showing a blurred login screen, and a card reader on the wall shows a red light. Outside the window, plant equipment is lit for the night. This is not a real workplace or case document, but a staged illustration the editorial desk made to explain the story. Image: INSIGHT BRIEF Editorial Desk (AI-generated illustration).](assets/img/articles/lg-portal-id-4-affiliates-72h-20261217.jpg)\n\n## Four notices in one month, one cloud\n\nThe story runs back to the early hours of December 6. LG Energy Solution confirmed an external cyberattack before dawn and pre-emptively cut its domestic and overseas networks to stop the spread. Production stopped at all 15 plants in six countries, including the Ochang 1 and 2 plants in Korea (Financial Supervisory Service electronic disclosure, December 7, 2026). The company suspected ransomware (News1, December 7, 2026).\n\nThe same day, LG CNS found signs of a cyber intrusion in the cloud PC (virtual desktop infrastructure, VDI) environment it runs for some LG affiliates, blocked the systems and reported to the Korea Internet and Security Agency, KISA (Yonhap News, December 7, 2026).\n\n| Date | What was confirmed | Source |\n| --- | --- | --- |\n| November 27 | Unauthorized access to LG Energy Solution's customer account management system (VARS); possible leak of employee work email addresses and other data | Newsis, Financial News |\n| November 29 | A file containing personal data left LG Energy Solution's 4MCC system | LG Energy Solution notice (December 10) |\n| December 2 | PIPC received LG Energy Solution's breach report | Newsis, Financial News |\n| December 6 | An early-morning cyberattack, suspected ransomware, halted production at 15 plants at home and abroad | Financial Supervisory Service disclosure |\n| December 6 | LG CNS confirmed suspected intrusion in affiliate cloud PCs, blocked systems and reported to KISA | LG CNS statement |\n| December 7 | LG CNS: \"No leakage of personal or customer information has been confirmed\" | LG CNS statement |\n| December 9 | LG CNS confirmed unauthorized access and the possibility of a leak (employee number, name, VM-related information) | LG CNS website notice |\n| December 10 | LG Energy Solution notified suppliers of the 4MCC personal data breach through its supplier portal | LG Energy Solution notice |\n| December 11 | The Ministry of Science and ICT formed a public-private joint investigation team covering LG CNS, LG Energy Solution and LG Electronics | Yonhap News, Newsis |\n| December 14 | LG CNS posted a notice on the possibility of a leak to current and former staff and partner-company employees | LG CNS website notice |\n| December 15–16 | Four affiliates confirmed signs that portal IDs had leaked, reported to PIPC and notified employees | Dong-A Ilbo, Electronic Times |\n| December 17 | The story was published at 9:36 a.m. | Dong-A Ilbo |\n\nThe cost of the shutdown is on the record. The revenue of the affected production segment was 7.66158 trillion won, 32.4% of the 23.671759 trillion won in recent revenue the company reported (disclosure). The Electronic Times took third-quarter battery output of 8.0833 trillion won and calculated an average of 87.9 billion won lost per day; it also reported an estimate that the loss passed 100 billion won on the second day.\n\nThe plants are 15 sites in six countries: eight in the United States, three in China, and one each in Korea, Poland, Indonesia and Canada (News1). Seven had restarted after inspection by 3 p.m. on December 7 (Electronic Times), and all production sites were running again from 10 p.m. on December 9 (Mega Economy).\n\nThe ID leak surfaced during the investigation of that incident. Yonhap News TV reported that the signs were found in a security review begun after the December 6 cloud PC attack (Yonhap News TV, December 17, 2026).\n\n## An ID is reportable too\n\nAn ID is neither sensitive information nor unique identifying information. Unique identifiers under Korean law are the resident registration number, passport number, driver's licence number and alien registration number. Four companies still reported to PIPC for another reason. Article 40(1) of the enforcement decree of the Personal Information Protection Act imposes the duty to report when any one of three conditions is met.\n\n> Where personal information has been leaked through external unauthorized access to a personal information processing system, or to equipment a personal information handler uses to process personal information\n> — Enforcement Decree of the Personal Information Protection Act, Article 40(1)(3)\n\nThe deadline is 72 hours. The same article requires a report in writing or equivalent to the commission or KISA within 72 hours of learning that a reportable event occurred. Missing the deadline brings an administrative fine of up to 30 million won, according to the PIPC's own guidance.\n\n| Reporting condition | What the law sets | This case |\n| --- | --- | --- |\n| Personal information of 1,000 or more data subjects leaked | A headcount test | Leak size under investigation, not confirmed |\n| Sensitive or unique identifying information leaked | A data-type test | IDs and employee numbers do not qualify |\n| Leak caused by external unauthorized access | A cause test | The company says it was found while investigating the cloud PC intrusion |\n\nThe third row is what made this a reportable event. If information left through external unauthorized access, the duty applies even when the only item is an ID and the number of people is under 1,000. The companies' statement that \"only IDs\" leaked does not exempt them from reporting. That is also why they say the path and scale are still under investigation. The decree lets a company file first on what it knows and report further findings as soon as they are confirmed.\n\nAn earlier report in the same month is already a test case. LG Energy Solution reported the November 27 VARS access to PIPC on December 2 and told employees on December 3 (Newsis). Five days separate the incident from the report. When the company \"learned\" of it has not been disclosed, so whether the 72 hours were met cannot be judged from these records.\n\n## Between \"not confirmed\" and \"possibility\"\n\nThe sentence LG CNS issued on December 7 and the notice it posted on December 14 are different statements by the same company.\n\n> No leakage of personal or customer information has been confirmed so far\n> — LG CNS statement, December 7, 2026\n\n> Whether personal information was actually leaked, and the precise scope of impact, have not been confirmed so far … the items that may have leaked are employee number, name and VM-related information\n> — LG CNS website notice, December 14, 2026\n\nThe two sentences are not a contradiction; the scope changed. The December 7 statement described the hours after the intrusion was found. The December 14 notice came after the investigation confirmed unauthorized access and the possibility of a leak. The notice adds that the actual leak and its items may change as the investigation proceeds.\n\nThat \"possibility\" notice is a duty created this year. Article 34(2) of the Personal Information Protection Act, amended on March 10, 2026 and in force since September 11, requires a company that learns of a possibility of a leak, as defined by presidential decree in light of the type of data, its impact and the degree of risk, to tell the affected data subjects without delay. Article 39-2 of the enforcement decree sets 72 hours from learning of the unauthorized access when the data subjects cannot be identified. Article 39-3 requires an immediate correction notice if the leak is later shown not to have happened.\n\nWhat the law demands is not only confirmed facts. A state that is unconfirmed but carries high risk is also a trigger. The December 14 notice, which listed employee number, name and VM information as possible items while saying the leak was unconfirmed, follows that structure.\n\n## What an ID leaves behind\n\nWhy ask for a password change when only an ID leaked is spelled out more plainly in the notice LG Energy Solution posted to its supplier portal on December 10.\n\n> Passwords were not leaked, but please change the password for that account, and if you used the same password on other services, please change those as well.\n> — LG Energy Solution notice on a personal data breach, December 10, 2026\n\nThe key word is reuse. For anyone who uses one ID and password across services, an ID leak is half a leak. The warning about impersonation belongs to the same logic: someone holding a leaked ID, a name and a company can write a convincing message posing as an internal contact or a business partner.\n\nThere is also statutory damages. Article 39-2 of the Personal Information Protection Act lets a data subject claim up to 3 million won as damages when personal information leaks through the processor's intent or negligence. The amount is not fixed. In a ruling on December 4, 2025 (case 2023da311184), the Supreme Court held that a processor can escape liability for statutory damages by proving that no emotional harm warranting compensation occurred. The type of data, whether it could identify a person, whether a third party viewed it and how far it spread all enter that judgment (statute and case summary via Lawin).\n\nWhat a data subject can do now is keep the notice. Check whether the company's message lists the items, the timing, the cause and the steps to limit harm, and ask the company's contact point whether your information was included. LG CNS lists its security governance team's email; LG Energy Solution lists its security strategy team's. Dispute mediation can be requested from the Personal Information Dispute Mediation Committee at 1833-6972.\n\n## The numbers are still missing\n\nWhat is confirmed is four companies, a December 15–16 detection, a PIPC report, and IDs as the leaked item. The number of employees affected, the path of the leak, the attacker, and the link to the cloud PC intrusion are all under investigation. The \"IDs only\" statement is also the current state of the inquiry.\n\nThe investigation runs on several tracks. The Ministry of Science and ICT grouped the LG CNS, LG Energy Solution and LG Electronics incidents into a public-private joint team on December 11 (Yonhap News, Newsis), and PIPC has taken up the report. The Ministry of Trade, Industry and Energy and KISA visited the site, including the Ochang plant servers, on December 8 and said they would also examine the possibility that national core technology leaked (Yonhap News, December 8, 2026).\n\nWhat remains is the fact that one company sent four notices in about three weeks: the customer account system on November 27, 4MCC on November 29, the cloud PC and the production halt on December 6, and portal IDs on December 15–16. Neither the companies nor the authorities have said whether one intrusion produced all four. Whether other companies share the same structure will be answered by the results of this investigation.\n\n## Frequently asked questions\n\n**Q. Is there no harm if only an ID leaked?**\nA. An ID alone does not log anyone in. The risk comes from reuse and impersonation. If the same password was used on other services, change it there too, and verify any contact claiming to be the company or a partner through an official number.\n\n**Q. Why report when fewer than 1,000 people are affected?**\nA. If a leak comes from external unauthorized access, the duty applies regardless of headcount or data type. That is Article 40(1)(3) of the enforcement decree.\n\n**Q. I received a notice. Can I claim damages?**\nA. Notices also go out at the possibility stage, which differs from a confirmed leak. A data subject whose information is confirmed to have leaked can claim statutory damages of up to 3 million won and can request mediation. Whether damages are recognised, and how much, is decided by the court or the mediation process.\n\n**Q. Does this matter if I do not work there?**\nA. The 4MCC leak included names, company names, email addresses, mobile numbers and office numbers, so supplier and partner contacts may be affected. Check whether you received an individual notice, and if not, ask the company's contact point.\n\nFour IDs and 15 plants are numbers of different size, but they came from the same company in the same month. What is confirmed so far is only where the connection begins.\n",
+  "sources": [
+   {
+    "name": "Dong-A Ilbo — Employee portal IDs leaked at four LG affiliates, reported to PIPC (2026-12-17)",
+    "date": "2026-12-17",
+    "url": "https://www.donga.com/news/Economy/article/all/20261217/135216214/1"
+   },
+   {
+    "name": "Electronic Times — Four LG affiliates report employee ID leak to PIPC (2026-12-17)",
+    "date": "2026-12-17",
+    "url": "https://www.etnews.com/20261217000451"
+   },
+   {
+    "name": "Yonhap News TV — LG reports portal ID leak signs at four affiliates (2026-12-17)",
+    "date": "2026-12-17",
+    "url": "https://www.yonhapnewstv.co.kr/news/AKR20261217105946N3K"
+   },
+   {
+    "name": "LG CNS — Notice on the possibility of a personal data breach (2026-12-14)",
+    "date": "2026-12-14",
+    "url": "https://www.lgcns.com/kr/notice/privacy-leak-notice"
+   },
+   {
+    "name": "Financial Supervisory Service electronic disclosure — LG Energy Solution production halt (2026-12-07)",
+    "date": "2026-12-07",
+    "url": "https://kind.krx.co.kr/external/2026/12/07/000244/20261207000421/61241.htm"
+   },
+   {
+    "name": "Yonhap News — LG CNS finds intrusion signs in cloud PC management server (2026-12-07)",
+    "date": "2026-12-07",
+    "url": "https://www.yna.co.kr/view/AKR20261207084151017"
+   },
+   {
+    "name": "News1 — LG Energy Solution hit by ransomware; all global plants halted (2026-12-07)",
+    "date": "2026-12-07",
+    "url": "https://www.news1.kr/industry/general-industry/6378291"
+   },
+   {
+    "name": "Electronic Times — Ransomware reaches the factory floor (2026-12-07)",
+    "date": "2026-12-07",
+    "url": "https://www.etnews.com/20261207000350"
+   },
+   {
+    "name": "Newsis via Financial News — LG Energy Solution reports breach to PIPC (2026-12-07)",
+    "date": "2026-12-07",
+    "url": "https://www.fnnews.com/news/202612071716225137"
+   },
+   {
+    "name": "LG Energy Solution — Notice of a personal data breach, supplier portal (2026-12-10)",
+    "date": "2026-12-10",
+    "url": "https://teollim.com/incident/lgensol-4mcc-2026/"
+   },
+   {
+    "name": "Yonhap News — Ministry and KISA inspect LG Energy Solution site (2026-12-08)",
+    "date": "2026-12-08",
+    "url": "https://www.yna.co.kr/view/AKR20261208027000003"
+   },
+   {
+    "name": "Korean Law Information Center — Personal Information Protection Act (in force 2026-09-11), Articles 34 and 39-2",
+    "date": "2026-12-17",
+    "url": "https://www.law.go.kr/LSW/lsLinkProc.do?chrClsCd=010202&datClsCd=010102&joNo=003402000&lsNm=%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4+%EB%B3%B4%ED%98%B8%EB%B2%95&mode=10&print=print"
+   },
+   {
+    "name": "Korean Law Information Center — Enforcement Decree (in force 2026-11-10), Articles 39-2, 39-3 and 40",
+    "date": "2026-12-17",
+    "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1027192393"
+   },
+   {
+    "name": "Personal Information Protection Commission — Guidance on breach reporting (thresholds, deadline, fines)",
+    "date": "2026-12-17",
+    "url": "https://pipc.go.kr/np/default/page.do?mCode=D030040000"
+   },
+   {
+    "name": "Mega Economy — Portal ID leak at four LG affiliates; joint investigation under way (2026-12-17)",
+    "date": "2026-12-17",
+    "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065592098912094"
+   },
+   {
+    "name": "Issuebbal — Community hot issues, December 17, 16:00–18:00 (18:00 snapshot)",
+    "date": "2026-12-17",
+    "url": "https://www.issuebbal.com/t"
+   }
+  ],
+  "factCheck": {
+   "title": "Fact check and sources",
+   "note": "Checked against the Dong-A Ilbo exclusive (2026-12-17 09:36), Electronic Times (16:38), Yonhap News TV (10:59) and Mega Economy (14:59), the LG CNS website notice, the Financial Supervisory Service disclosure on the production halt, the statutes and the PIPC guidance. Confirmed: four affiliates (LG CNS, LG Energy Solution, LG Electronics, LG Chem); signs detected December 15–16; report filed with PIPC; leaked item is the portal account ID; no passwords, contact details or customer data leaked according to the companies; path and scale under investigation. LG CNS notice: unauthorized access confirmed around December 9; possible items are employee number, name and VM-related information; actual leak unconfirmed. FSS disclosure: affected-segment revenue 7.661584 trillion won, recent revenue 23.671759 trillion won, 32.4% of revenue; cause is a pre-emptive network cut after an external attack detected in the early hours of December 6. Plants are 15 sites in six countries — eight in the US, three in China, one each in Korea, Poland, Indonesia and Canada (News1). The 87.9 billion won per day and the estimate above 100 billion won on day two are the Electronic Times' calculations from third-quarter output of 8.0833 trillion won, and the article attributes them to the paper. Seven plants restarted by December 7 (Electronic Times) and full restart from 10 p.m. on December 9 (Mega Economy) are reports from different points in time. The November 27 VARS access, the December 2 PIPC report and the December 3 employee notice come from Newsis via Financial News. When the company learned of the possibility has not been disclosed, so compliance with the 72-hour deadline was not judged. The 4MCC incident (leak November 29, detected December 8, supplier-portal notice December 10; items: name, company name, email, mobile and office numbers; no passwords) was checked through secondary records that quote the LG Energy Solution notice verbatim. The public-private joint investigation team (December 11, covering LG CNS, LG Energy Solution and LG Electronics) and the December 8 site inspection by the industry ministry and KISA come from Yonhap News and Newsis. Statutes: Personal Information Protection Act in force 2026-09-11 (Act No. 21445, amended 2026-03-10), Articles 34(1), 34(2), 34(4) and 39-2 (statutory damages up to 3 million won); Enforcement Decree in force 2026-11-10 (Presidential Decree No. 36804), Articles 39-2 and 39-3 (notice of possible leaks, 72 hours, immediate correction notice if no leak occurred), and Article 40(1) (report within 72 hours; third condition). The fine of up to 30 million won for a late report follows the PIPC guidance. The possibility of escaping statutory damages comes from the Supreme Court ruling of 2025-12-04, case 2023da311184, as summarised by Lawin. Not confirmed: the number of employees affected, the leak path, the attacker, whether the four incidents are related, and any PIPC finding or sanction. Passages written as 'reported' rest on press reports, not company statements.",
+   "sources": [
+    {
+     "name": "Dong-A Ilbo, Electronic Times, Yonhap News TV (2026-12-17)",
+     "note": "Four affiliates, detection December 15–16, PIPC report, ID leak, password change and impersonation warning, scale under investigation"
+    },
+    {
+     "name": "LG CNS website notice (2026-12-14)",
+     "note": "Unauthorized access around December 9, possible items employee number/name/VM information, actual leak unconfirmed, contact point"
+    },
+    {
+     "name": "LG CNS statement (2026-12-07, via Yonhap News)",
+     "note": "Cloud PC intrusion signs, systems blocked, KISA report, no personal or customer data leak confirmed"
+    },
+    {
+     "name": "FSS electronic disclosure (2026-12-07)",
+     "note": "Revenue of halted segment 7.661584 trillion won, 32.4%, December 6 attack, pre-emptive network cut"
+    },
+    {
+     "name": "News1 and Electronic Times (2026-12-07)",
+     "note": "15 plants in six countries, 87.9 billion won per day, seven plants restarted"
+    },
+    {
+     "name": "Newsis via Financial News (2026-12-07)",
+     "note": "November 27 VARS access, December 2 report, December 3 employee notice, amended law's 72-hour possibility notice"
+    },
+    {
+     "name": "LG Energy Solution notice (2026-12-10)",
+     "note": "4MCC leak on November 29, detected December 8, five leaked items, no passwords, change reused passwords"
+    },
+    {
+     "name": "Yonhap News and Newsis (2026-12-08, 2026-12-11)",
+     "note": "Joint investigation team, ministry and KISA site visit, review of national core technology exposure"
+    },
+    {
+     "name": "Statutes and PIPC guidance",
+     "note": "Article 34, Article 39-2 (up to 3 million won), Decree Article 40 (72 hours, third condition), fine up to 30 million won"
+    },
+    {
+     "name": "Issuebbal 18:00 snapshot",
+     "note": "This case was not in the top 10 community items for 16:00–18:00 — selection rested on news prominence and the security angle"
+    }
+   ]
+  },
+  "author": "INSIGHT BRIEF Editorial Desk",
+  "authorRole": "",
+  "cover": {
+   "label": "Breach report",
+   "word": "72h"
+  },
+  "readMinutes": 7
+ },
+ "zh": {
+  "title": "15处工厂、4家公司、72小时——只泄露ID为何也要申报",
+  "deck": "LG四家关联公司确认员工门户ID出现泄露迹象并向个人信息保护委员会申报。泄露的是ID，要求的却是修改密码。本文以公示、公司公告与法条原文，梳理ID为何属于申报对象，以及同一个云为何在一个月内引出四次通报。",
+  "summary": [
+   "LG CNS、LG能源解决方案、LG电子、LG化学四家关联公司于12月15日至16日确认员工门户账号ID出现泄露迹象，并向个人信息保护委员会申报。泄露项目为ID；据公司说明，密码、联系方式与客户信息未泄露，泄露路径与规模仍在调查中。",
+   "ID既非敏感信息也非唯一识别信息，但若属于《个人信息保护法》施行令第40条第1款第3项（外部不法访问导致的泄露），即使不足1,000人、仅泄露ID，也须在72小时内申报。逾期将被处以3,000万韩元以下罚款。",
+   "源头是12月6日LG CNS云PC入侵与LG能源解决方案15处工厂停产。依据2026年3月修订新增的“泄露可能性”告知义务，LG CNS于12月14日以工号、姓名、VM信息为可能项目发出告知，三天后四家公司申报了ID泄露。"
+  ],
+  "tags": [
+   "LG CNS",
+   "LG能源解决方案",
+   "个人信息泄露",
+   "个人信息保护委员会",
+   "云PC",
+   "VDI",
+   "勒索软件",
+   "72小时申报",
+   "泄露可能性告知",
+   "法定损害赔偿"
+  ],
+  "body": "12月17日上午9时36分，东亚日报发布独家报道：LG CNS、LG能源解决方案、LG电子、LG化学四家关联公司确认出现员工门户账号ID泄露迹象，并已向韩国个人信息保护委员会（PIPC）申报。四家公司于12月15日至16日发现迹象，在申报的同时通知了相关员工，并要求其修改密码、警惕冒名联系（东亚日报、电子新闻，2026年12月17日）。\n\n泄露的项目是ID，而公司要求的是修改密码。这一错位恰恰说明了事件的性质。仅凭一个ID无法登录，但该ID曾在何处、如何使用，决定了下一步会发生什么。\n\n![夜班结束后的办公桌。登录界面模糊亮起的笔记本电脑旁放着带挂绳的员工证，墙上的门禁读卡器亮着红灯。窗外是夜间亮灯的工厂设备。这不是真实工作场所或案件资料，而是编辑部为说明报道内容制作的示意图片。图片：INSIGHT BRIEF 编辑部（AI生成示意图）。](assets/img/articles/lg-portal-id-4-affiliates-72h-20261217.jpg)\n\n## 一个月内四次通报，同一个云\n\n事件要回溯到12月6日凌晨。LG能源解决方案当天凌晨确认来自外部的网络攻击，为阻止扩散而预先切断了国内外网络。此举导致包括梧仓1、2工厂在内的六个国家15处生产设施停产（金融监督院电子公示，2026年12月7日）。公司推测攻击迹象为勒索软件（News1，2026年12月7日）。\n\n同一天，LG CNS也确认其为部分LG关联公司提供的云PC（虚拟桌面，VDI）环境出现网络入侵迹象，随即切断系统并向韩国互联网振兴院（KISA）申报（韩联社，2026年12月7日）。\n\n| 日期 | 已确认事项 | 依据 |\n| --- | --- | --- |\n| 11月27日 | LG能源解决方案客户账号管理系统（VARS）遭外部人员擅自访问，员工公司邮箱等可能泄露 | Newsis、Financial News |\n| 11月29日 | LG能源解决方案4MCC系统中含个人信息的文件外泄 | LG能源解决方案公告（12月10日） |\n| 12月2日 | 个人信息保护委员会受理LG能源解决方案的泄露申报 | Newsis、Financial News |\n| 12月6日 | 凌晨网络攻击（推测为勒索软件），国内外15处工厂停产 | 金融监督院电子公示 |\n| 12月6日 | LG CNS确认关联公司云PC遭入侵迹象，切断系统并向KISA申报 | LG CNS立场文 |\n| 12月7日 | LG CNS：“目前未确认个人信息及客户信息泄露” | LG CNS立场文 |\n| 12月9日 | LG CNS确认擅自访问与泄露可能性（工号、姓名、VM相关信息） | LG CNS官网公告 |\n| 12月10日 | LG能源解决方案通过合作公司门户公告4MCC个人信息泄露 | LG能源解决方案公告 |\n| 12月11日 | 科学技术信息通信部组建覆盖LG CNS、LG能源解决方案、LG电子的官民联合调查团 | 韩联社、Newsis |\n| 12月14日 | LG CNS向现任及前任员工、合作公司员工发布泄露可能性告知 | LG CNS官网公告 |\n| 12月15日至16日 | 四家公司确认员工门户ID泄露迹象，向PIPC申报并通知员工 | 东亚日报、电子新闻 |\n| 12月17日 | 上午9时36分报道 | 东亚日报 |\n\n停产代价以数字留在公示中。停产领域的销售额为7兆6,615亿韩元，占公司申报的最近销售额23兆6,717亿韩元的32.4%（电子公示）。电子新闻以第三季度国内外电池生产业绩8兆833亿韩元推算，日均损失879亿韩元，并报道停产第二天损失已超过1,000亿韩元的估算。\n\n工厂共六个国家15处：美国8处、中国3处，韩国、波兰、印度尼西亚、加拿大各1处（News1）。以12月7日下午3时为准7处完成检查并复产（电子新闻），12月9日晚10时起全部生产设施重新运转（Mega Economy）。\n\nID泄露是在调查这起事故的过程中发现的。韩联社TV报道称，迹象是在12月6日云PC攻击后进行的安保检查中发现的（韩联社TV，2026年12月17日）。\n\n## ID也是申报对象\n\nID既不是敏感信息，也不是唯一识别信息。韩国的唯一识别信息指居民登录号、护照号、驾驶证号、外国人登录号。四家公司仍向PIPC申报，另有原因。《个人信息保护法》施行令第40条第1款规定，只要符合三种情形之一，就产生申报义务。\n\n> 因外部对个人信息处理系统或个人信息处理者用于处理个人信息的设备实施不法访问，导致个人信息泄露等的情形\n> ——《个人信息保护法》施行令第40条第1款第3项\n\n期限为72小时。同一条规定，在知悉构成申报事项之时起72小时内，须以书面等方式向保护委员会或韩国互联网振兴院申报。据个人信息保护委员会指引，逾期将被处以3,000万韩元以下罚款。\n\n| 申报条件 | 法律所定 | 本案 |\n| --- | --- | --- |\n| 1,000名以上信息主体的个人信息泄露 | 人数标准 | 泄露规模调查中，尚未确认 |\n| 敏感信息或唯一识别信息泄露 | 项目标准 | ID、工号不属于此类 |\n| 因外部不法访问导致的泄露 | 经过标准 | 公司称在云PC入侵调查中发现 |\n\n表中第三行是把本案变成申报事项的条款。若是外部不法访问导致信息外泄，即使项目只有ID、人数不足1,000名，也必须申报。公司所称“只有ID”并不构成免于申报的依据。这也是公司表示仍在调查泄露路径与规模的原因。施行令规定，未能确认具体内容时可以先申报，随后确认的内容须立即补充申报。\n\n本月更早的一次申报已经成为试验案例。LG能源解决方案于11月27日发生VARS擅自访问，12月2日向PIPC申报，12月3日通知员工（Newsis）。发生日与受理日相隔5天。但公司“知悉”的时点未公开，仅凭这些资料无法判断是否遵守了72小时。\n\n## “未确认”与“可能性”之间\n\nLG CNS在12月7日的表述与12月14日的公告，是同一家公司写下的两句不同的话。\n\n> 目前未确认个人信息及客户信息泄露\n> ——LG CNS立场文（2026年12月7日）\n\n> 目前尚未确认个人信息是否实际泄露及具体影响范围……可能泄露的个人信息项目为工号、姓名、VM相关信息\n> ——LG CNS官网公告（2026年12月14日）\n\n两句话并非矛盾，而是范围发生了变化。7日的表态是发现入侵迹象后不久的状态，14日的公告是在调查中确认擅自访问与泄露可能性之后的状态。公告还补充，实际是否泄露及项目可能随调查结果变化。\n\n这种“可能性”告知是今年新增的义务。2026年3月10日修订、9月11日施行的《个人信息保护法》第34条第2款规定，考虑到信息类型、对信息主体的影响和泄露风险程度，在知悉总统令所定的泄露可能性时，须立即告知相关所有信息主体。施行令第39条之2规定，存在不法访问但难以特定信息主体时，应自获知该访问之时起72小时内告知。施行令第39条之3则要求，若后来确认并未实际泄露，须立即再次告知该事实。\n\n法律要求的不只是“已确认的事实”。尚未确认但风险很高的状态同样属于告知对象。14日的告知把工号、姓名、VM信息列为项目、同时写明泄露与否尚未确认，正是遵循这一结构。\n\n## 一个ID留下的东西\n\n公司一边说只泄露了ID、一边要求修改密码，理由在LG能源解决方案12月10日发布在合作公司门户的公告中写得更清楚。\n\n> 虽然密码未曾泄露，仍请修改该账号的密码；若在其他服务中使用了相同密码，也请一并修改。\n> ——LG能源解决方案个人信息泄露事实告知（2026年12月10日）\n\n关键在于重复使用。对在多个服务中使用同一ID与密码的人而言，ID泄露等于泄露了一半。公司同时叮嘱的冒名警惕也是同一逻辑：掌握泄露ID、姓名与所属公司的人，可以伪造成内部负责人或合作公司，写出像样的邮件。\n\n还有法定损害赔偿。《个人信息保护法》第39条之2规定，因处理者的故意或过失导致个人信息泄露时，信息主体可以在300万韩元以下范围内以相当金额作为损失额请求赔偿。但金额并非自动确定。大法院在2025年12月4日宣判的2023da311184判决中认为，处理者如能证明未发生值得赔偿的精神损害，可以免除法定损害赔偿责任。泄露信息的种类、可识别性、第三方是否阅览及扩散范围都进入判断（法律人条文与判例整理）。\n\n本案信息主体当下能做的是保存告知书。核对公司发来的告知是否列明泄露项目、时点、经过与减少损害的方法，并向公司窗口询问本人信息是否包含在内。LG CNS在告知中列了安全治理团队的邮箱，LG能源解决方案列了安全战略团队的邮箱。纠纷调解可向个人信息纠纷调解委员会（1833-6972）申请。\n\n## 数字仍然缺失\n\n本案已确认的只到四家公司、12月15日至16日发现、向PIPC申报、泄露项目为ID。泄露员工人数、泄露路径、攻击主体、与云PC入侵的因果关系均在调查中。各公司“只有ID”的说法也是目前的调查结果。\n\n调查在多条线上进行。科学技术信息通信部于12月11日将LG CNS、LG能源解决方案、LG电子的入侵事故合并组建官民联合调查团（韩联社、Newsis），PIPC已受理申报并着手核实。产业通商资源部与KISA于12月8日赴梧仓工厂服务器等现场调查，并表示将一并评估国家核心技术外泄的可能性（韩联社，2026年12月8日）。\n\n留下的事实是：一家企业在约三周内发出了四次通报。11月27日客户账号管理系统、11月29日4MCC、12月6日云PC与停产、12月15日至16日门户ID。这四起是否源自同一次入侵，公司与当局均未说明。其他企业是否存在相同结构，要等调查结果。\n\n## 常见问题\n\n**Q. 只泄露ID就没有损失吗？**\nA. 仅凭ID无法登录。风险来自重复使用与冒名。若同一密码用于其他服务，应一并修改；对自称公司或合作公司的联系，应通过官方号码核实。\n\n**Q. 不足1,000名为何也要申报？**\nA. 若泄露源于外部不法访问，则不问人数与项目，均属申报对象。即施行令第40条第1款第3项。\n\n**Q. 收到告知书可以要求赔偿吗？**\nA. 告知在“可能性”阶段也会发出，与确认实际泄露不同。确认实际泄露的信息主体可请求300万韩元以下的法定损害赔偿，也可申请调解。是否认可及范围由法院或调解程序决定。\n\n**Q. 不是员工就无关吗？**\nA. 4MCC泄露项目包括姓名、所属公司名、邮箱、手机号与公司电话，合作公司与客户联系人可能在内。请确认是否收到个别通知，若未收到，建议向公司窗口询问。\n\n四个ID与15处工厂是大小不同的数字，却出自同一家公司的同一个月。目前确认的，只是这条连接的起点。\n",
+  "sources": [
+   {
+    "name": "Dong-A Ilbo — Employee portal IDs leaked at four LG affiliates, reported to PIPC (2026-12-17)",
+    "date": "2026-12-17",
+    "url": "https://www.donga.com/news/Economy/article/all/20261217/135216214/1"
+   },
+   {
+    "name": "Electronic Times — Four LG affiliates report employee ID leak to PIPC (2026-12-17)",
+    "date": "2026-12-17",
+    "url": "https://www.etnews.com/20261217000451"
+   },
+   {
+    "name": "Yonhap News TV — LG reports portal ID leak signs at four affiliates (2026-12-17)",
+    "date": "2026-12-17",
+    "url": "https://www.yonhapnewstv.co.kr/news/AKR20261217105946N3K"
+   },
+   {
+    "name": "LG CNS — Notice on the possibility of a personal data breach (2026-12-14)",
+    "date": "2026-12-14",
+    "url": "https://www.lgcns.com/kr/notice/privacy-leak-notice"
+   },
+   {
+    "name": "Financial Supervisory Service electronic disclosure — LG Energy Solution production halt (2026-12-07)",
+    "date": "2026-12-07",
+    "url": "https://kind.krx.co.kr/external/2026/12/07/000244/20261207000421/61241.htm"
+   },
+   {
+    "name": "Yonhap News — LG CNS finds intrusion signs in cloud PC management server (2026-12-07)",
+    "date": "2026-12-07",
+    "url": "https://www.yna.co.kr/view/AKR20261207084151017"
+   },
+   {
+    "name": "News1 — LG Energy Solution hit by ransomware; all global plants halted (2026-12-07)",
+    "date": "2026-12-07",
+    "url": "https://www.news1.kr/industry/general-industry/6378291"
+   },
+   {
+    "name": "Electronic Times — Ransomware reaches the factory floor (2026-12-07)",
+    "date": "2026-12-07",
+    "url": "https://www.etnews.com/20261207000350"
+   },
+   {
+    "name": "Newsis via Financial News — LG Energy Solution reports breach to PIPC (2026-12-07)",
+    "date": "2026-12-07",
+    "url": "https://www.fnnews.com/news/202612071716225137"
+   },
+   {
+    "name": "LG Energy Solution — Notice of a personal data breach, supplier portal (2026-12-10)",
+    "date": "2026-12-10",
+    "url": "https://teollim.com/incident/lgensol-4mcc-2026/"
+   },
+   {
+    "name": "Yonhap News — Ministry and KISA inspect LG Energy Solution site (2026-12-08)",
+    "date": "2026-12-08",
+    "url": "https://www.yna.co.kr/view/AKR20261208027000003"
+   },
+   {
+    "name": "Korean Law Information Center — Personal Information Protection Act (in force 2026-09-11), Articles 34 and 39-2",
+    "date": "2026-12-17",
+    "url": "https://www.law.go.kr/LSW/lsLinkProc.do?chrClsCd=010202&datClsCd=010102&joNo=003402000&lsNm=%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4+%EB%B3%B4%ED%98%B8%EB%B2%95&mode=10&print=print"
+   },
+   {
+    "name": "Korean Law Information Center — Enforcement Decree (in force 2026-11-10), Articles 39-2, 39-3 and 40",
+    "date": "2026-12-17",
+    "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1027192393"
+   },
+   {
+    "name": "Personal Information Protection Commission — Guidance on breach reporting (thresholds, deadline, fines)",
+    "date": "2026-12-17",
+    "url": "https://pipc.go.kr/np/default/page.do?mCode=D030040000"
+   },
+   {
+    "name": "Mega Economy — Portal ID leak at four LG affiliates; joint investigation under way (2026-12-17)",
+    "date": "2026-12-17",
+    "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065592098912094"
+   },
+   {
+    "name": "Issuebbal — Community hot issues, December 17, 16:00–18:00 (18:00 snapshot)",
+    "date": "2026-12-17",
+    "url": "https://www.issuebbal.com/t"
+   }
+  ],
+  "factCheck": {
+   "title": "Fact check and sources",
+   "note": "Checked against the Dong-A Ilbo exclusive (2026-12-17 09:36), Electronic Times (16:38), Yonhap News TV (10:59) and Mega Economy (14:59), the LG CNS website notice, the Financial Supervisory Service disclosure on the production halt, the statutes and the PIPC guidance. Confirmed: four affiliates (LG CNS, LG Energy Solution, LG Electronics, LG Chem); signs detected December 15–16; report filed with PIPC; leaked item is the portal account ID; no passwords, contact details or customer data leaked according to the companies; path and scale under investigation. LG CNS notice: unauthorized access confirmed around December 9; possible items are employee number, name and VM-related information; actual leak unconfirmed. FSS disclosure: affected-segment revenue 7.661584 trillion won, recent revenue 23.671759 trillion won, 32.4% of revenue; cause is a pre-emptive network cut after an external attack detected in the early hours of December 6. Plants are 15 sites in six countries — eight in the US, three in China, one each in Korea, Poland, Indonesia and Canada (News1). The 87.9 billion won per day and the estimate above 100 billion won on day two are the Electronic Times' calculations from third-quarter output of 8.0833 trillion won, and the article attributes them to the paper. Seven plants restarted by December 7 (Electronic Times) and full restart from 10 p.m. on December 9 (Mega Economy) are reports from different points in time. The November 27 VARS access, the December 2 PIPC report and the December 3 employee notice come from Newsis via Financial News. When the company learned of the possibility has not been disclosed, so compliance with the 72-hour deadline was not judged. The 4MCC incident (leak November 29, detected December 8, supplier-portal notice December 10; items: name, company name, email, mobile and office numbers; no passwords) was checked through secondary records that quote the LG Energy Solution notice verbatim. The public-private joint investigation team (December 11, covering LG CNS, LG Energy Solution and LG Electronics) and the December 8 site inspection by the industry ministry and KISA come from Yonhap News and Newsis. Statutes: Personal Information Protection Act in force 2026-09-11 (Act No. 21445, amended 2026-03-10), Articles 34(1), 34(2), 34(4) and 39-2 (statutory damages up to 3 million won); Enforcement Decree in force 2026-11-10 (Presidential Decree No. 36804), Articles 39-2 and 39-3 (notice of possible leaks, 72 hours, immediate correction notice if no leak occurred), and Article 40(1) (report within 72 hours; third condition). The fine of up to 30 million won for a late report follows the PIPC guidance. The possibility of escaping statutory damages comes from the Supreme Court ruling of 2025-12-04, case 2023da311184, as summarised by Lawin. Not confirmed: the number of employees affected, the leak path, the attacker, whether the four incidents are related, and any PIPC finding or sanction. Passages written as 'reported' rest on press reports, not company statements.",
+   "sources": [
+    {
+     "name": "Dong-A Ilbo, Electronic Times, Yonhap News TV (2026-12-17)",
+     "note": "Four affiliates, detection December 15–16, PIPC report, ID leak, password change and impersonation warning, scale under investigation"
+    },
+    {
+     "name": "LG CNS website notice (2026-12-14)",
+     "note": "Unauthorized access around December 9, possible items employee number/name/VM information, actual leak unconfirmed, contact point"
+    },
+    {
+     "name": "LG CNS statement (2026-12-07, via Yonhap News)",
+     "note": "Cloud PC intrusion signs, systems blocked, KISA report, no personal or customer data leak confirmed"
+    },
+    {
+     "name": "FSS electronic disclosure (2026-12-07)",
+     "note": "Revenue of halted segment 7.661584 trillion won, 32.4%, December 6 attack, pre-emptive network cut"
+    },
+    {
+     "name": "News1 and Electronic Times (2026-12-07)",
+     "note": "15 plants in six countries, 87.9 billion won per day, seven plants restarted"
+    },
+    {
+     "name": "Newsis via Financial News (2026-12-07)",
+     "note": "November 27 VARS access, December 2 report, December 3 employee notice, amended law's 72-hour possibility notice"
+    },
+    {
+     "name": "LG Energy Solution notice (2026-12-10)",
+     "note": "4MCC leak on November 29, detected December 8, five leaked items, no passwords, change reused passwords"
+    },
+    {
+     "name": "Yonhap News and Newsis (2026-12-08, 2026-12-11)",
+     "note": "Joint investigation team, ministry and KISA site visit, review of national core technology exposure"
+    },
+    {
+     "name": "Statutes and PIPC guidance",
+     "note": "Article 34, Article 39-2 (up to 3 million won), Decree Article 40 (72 hours, third condition), fine up to 30 million won"
+    },
+    {
+     "name": "Issuebbal 18:00 snapshot",
+     "note": "This case was not in the top 10 community items for 16:00–18:00 — selection rested on news prominence and the security angle"
+    }
+   ]
+  },
+  "author": "INSIGHT BRIEF 编辑部",
+  "authorRole": "",
+  "cover": {
+   "label": "个人信息申报",
+   "word": "72小时"
+  },
+  "readMinutes": 7
+ },
+ "ja": {
+  "title": "15か所、4社、72時間——IDだけの流出でも申告が必要だった理由",
+  "deck": "LGの4系列会社が役職員ポータルIDの流出の兆候を確認し、個人情報保護委員会に申告した。流出したのはID、求められたのはパスワード変更。なぜIDが申告対象になるのか、同じクラウドからひと月に4回の通知が出た理由を、公示・会社告知・法令の原文でたどる。",
+  "summary": [
+   "LG CNS、LGエナジーソリューション、LG電子、LG化学の4社が12月15〜16日に役職員ポータルのアカウントID流出の兆候を確認し、個人情報保護委員会に申告した。流出項目はIDで、パスワード・連絡先・顧客情報は流出していないと会社は説明し、経路と規模は調査中だ。",
+   "IDは敏感情報でも固有識別情報でもないが、個人情報保護法施行令第40条第1項第3号（外部の不法アクセスによる流出）に当たれば、1,000人未満・IDのみでも72時間以内の申告義務が生じる。期限を過ぎれば3,000万ウォン以下の過料だ。",
+   "発端は12月6日のLG CNSクラウドPC侵害とLGエナジーソリューション15工場の停止。2026年3月改正で新設された「流出の可能性」通知義務により、LG CNSは12月14日に社員番号・氏名・VM情報を項目として案内し、3日後に4社がID流出を申告した。"
+  ],
+  "tags": [
+   "LG CNS",
+   "LGエナジーソリューション",
+   "個人情報流出",
+   "個人情報保護委員会",
+   "クラウドPC",
+   "VDI",
+   "ランサムウェア",
+   "72時間申告",
+   "流出可能性の通知",
+   "法定損害賠償"
+  ],
+  "body": "12月17日午前9時36分、東亜日報が単独記事を出した。LG CNS、LGエナジーソリューション、LG電子、LG化学の4社で役職員のポータルアカウントIDの流出の兆候が確認され、個人情報保護委員会（PIPC）に申告したという内容だ。4社が兆候を把握したのは12月15〜16日で、申告とともに該当する役職員に事実を知らせ、パスワードの変更となりすましへの注意を求めた（東亜日報、電子新聞、2026年12月17日）。\n\n流出した項目はIDである。求められたのはパスワードの変更だ。このずれが事件の性格を語っている。IDひとつではログインはできない。だがそのIDがどこでどう使われていたかによって、次の段階が変わる。\n\n![夜勤が終わった事務室の机。ログイン画面がぼんやり光るノートパソコンの脇に、ストラップ付きの社員証が置かれ、壁の入退室カードリーダーには赤い表示が灯っている。窓の外には夜間に照明のついた工場設備が見える。実際の事業場や事件資料ではなく、記事の内容を説明するために編集部が作成したイメージだ。画像：INSIGHT BRIEF 編集部（AI生成イメージ）。](assets/img/articles/lg-portal-id-4-affiliates-72h-20261217.jpg)\n\n## ひと月に4回、同じクラウド\n\n話は12月6日未明にさかのぼる。LGエナジーソリューションはその日の未明に外部からのサイバー攻撃を確認し、拡大を防ぐため国内外のネットワークを先制的に遮断した。この措置で梧倉（オチャン）1・2工場を含む6か国15か所の生産設備が停止した（金融監督院電子公示、2026年12月7日）。会社は攻撃の兆候をランサムウェアと推定した（News1、2026年12月7日）。\n\n同じ日、LG CNSも一部のLG系列会社に提供するクラウドPC（仮想デスクトップ、VDI）環境でサイバー侵害の疑いを確認し、システムを遮断したうえで韓国インターネット振興院（KISA）に申告した（聯合ニュース、2026年12月7日）。\n\n| 日付 | 確認されたこと | 根拠 |\n| --- | --- | --- |\n| 11月27日 | LGエナジーソリューションの顧客アカウント管理システム（VARS）への外部からの無断アクセス、役職員の会社メールなどが流出した可能性 | Newsis、Financial News |\n| 11月29日 | LGエナジーソリューションの4MCCシステムから個人情報を含むファイルが流出 | LGエナジーソリューション告知（12月10日） |\n| 12月2日 | 個人情報保護委員会がLGエナジーソリューションの流出申告を受理 | Newsis、Financial News |\n| 12月6日 | 未明のサイバー攻撃（ランサムウェアと推定）で国内外15工場が停止 | 金融監督院電子公示 |\n| 12月6日 | LG CNSが系列会社のクラウドPC侵害の疑いを確認、遮断しKISAに申告 | LG CNSコメント |\n| 12月7日 | LG CNS「個人情報および顧客情報の流出は確認されていない」 | LG CNSコメント |\n| 12月9日 | LG CNSが不正アクセスと流出の可能性を確認（社員番号・氏名・VM関連情報） | LG CNSホームページ告知 |\n| 12月10日 | LGエナジーソリューションが取引先ポータルに4MCCの個人情報流出を告知 | LGエナジーソリューション告知 |\n| 12月11日 | 科学技術情報通信部がLG CNS・LGエナジーソリューション・LG電子の官民合同調査団を構成 | 聯合ニュース、Newsis |\n| 12月14日 | LG CNSが現旧職員・協力会社社員に流出可能性の案内を掲載 | LG CNSホームページ告知 |\n| 12月15〜16日 | 4社がポータルID流出の兆候を確認しPIPCに申告、役職員に通知 | 東亜日報、電子新聞 |\n| 12月17日 | 午前9時36分に報道 | 東亜日報 |\n\n停止の代価は数字で公示に残った。生産中断部門の売上額は7兆6,615億ウォンで、会社が申告した最近の売上額23兆6,717億ウォンの32.4%にあたる（電子公示）。電子新聞は第3四半期の国内外電池生産実績8兆833億ウォンをもとに1日平均879億ウォンが失われたと計算し、停止2日目に損失が1,000億ウォンを超えたとの推計も伝えた。\n\n工場は6か国15か所。米国8か所、中国3か所、韓国・ポーランド・インドネシア・カナダが各1か所だ（News1）。12月7日午後3時時点で7か所が点検を終えて生産を再開し（電子新聞）、12月9日午後10時を起点に全生産設備が再稼働した（Mega Economy）。\n\nIDの流出はこの事故を調べる過程で出てきた。聯合ニュースTVは、12月6日のクラウドPC攻撃後に進めていた保安点検で兆候が見つかったと伝えた（聯合ニュースTV、2026年12月17日）。\n\n## IDも申告対象だ\n\nIDは敏感情報でも固有識別情報でもない。固有識別情報とは住民登録番号、旅券番号、運転免許番号、外国人登録番号を指す。それでも4社がPIPCに申告した理由は別にある。個人情報保護法施行令第40条第1項は、三つの場合のいずれか一つに当たれば申告義務を課す。\n\n> 個人情報処理システムまたは個人情報取扱者が個人情報の処理に用いる情報機器に対する外部からの不法なアクセスにより個人情報が流出等された場合\n> ——個人情報保護法施行令第40条第1項第3号\n\n期限は72時間だ。同条は、申告対象となる事実を知った時から72時間以内に書面などの方法で保護委員会または韓国インターネット振興院に申告するよう定める。期限を過ぎれば3,000万ウォン以下の過料が科される、と個人情報保護委員会は案内している。\n\n| 申告要件 | 法律が定めるもの | 本事案 |\n| --- | --- | --- |\n| 1,000人以上の情報主体の個人情報流出 | 人数の基準 | 流出規模は調査中、未確認 |\n| 敏感情報または固有識別情報の流出 | 項目の基準 | ID・社員番号は該当しない |\n| 外部の不法アクセスによる流出 | 経緯の基準 | クラウドPC侵害の調査中に確認したと会社が説明 |\n\n表の3行目が本事案を申告事項にした条文だ。外部からの不法アクセスで情報が外に出たのであれば、項目がIDだけであっても、対象が1,000人未満でも申告しなければならない。会社の「IDのみ」という説明は申告を免除する根拠にはならない。会社が流出経路と規模を調査中だと述べる理由もここにある。施行令は、具体的な内容を確認できない場合にまず申告し、追加で確認された内容は直ちに申告するよう定めている。\n\n今月前半の申告はすでに試験台に載っている。LGエナジーソリューションは11月27日のVARS無断アクセスを12月2日にPIPCへ申告し、12月3日に役職員へ知らせた（Newsis）。発生から受理まで5日だ。ただし会社がいつ「知った」かは公開されておらず、72時間を守ったかはこの資料だけでは判断できない。\n\n## 「確認されていない」と「可能性」のあいだ\n\nLG CNSが12月7日に出した文と12月14日の告知は、同じ会社が書いた別の文だ。\n\n> これまで個人情報および顧客情報の流出は確認されていない\n> ——LG CNSコメント（2026年12月7日）\n\n> これまで実際の個人情報流出の有無と具体的な影響範囲は確認されておらず……流出した可能性がある個人情報の項目は社員番号、氏名、VM関連情報であり\n> ——LG CNSホームページ告知（2026年12月14日）\n\n二つの文は矛盾ではなく、範囲が変わったものだ。7日の発表は侵害の兆候を確認した直後の状態で、14日の告知は調査の過程で不正アクセスと流出の可能性を確認した後の状態である。会社は告知で、実際の流出の有無と項目は調査結果によって変わり得ると付け加えた。\n\nこの「可能性」の通知は今年生まれた義務だ。2026年3月10日に改正され9月11日に施行された個人情報保護法第34条第2項は、情報の類型・情報主体への影響・リスクの程度を考慮し、大統領令で定める流出の可能性を知ったときは、遅滞なく該当するすべての情報主体に知らせるよう定める。施行令第39条の2は、不法アクセスがあったが情報主体を特定し難い場合、そのアクセスを知った時から72時間以内に知らせることを求める。施行令第39条の3は、後に実際の流出でないと確認された場合、直ちにその事実を再通知するよう付けた。\n\n法律が求めるのは「確認された事実」だけではない。未確認だがリスクが高い状態も通知の対象だ。14日の案内が社員番号・氏名・VM情報を項目として挙げながら流出の有無は未確認と記したのは、この構造に沿った文である。\n\n## IDひとつが残すもの\n\nIDだけが流出したと言いながらパスワード変更を求めた理由は、LGエナジーソリューションが12月10日に取引先ポータルへ掲載した告知により明確に書かれている。\n\n> パスワードの流出はありませんが、当該アカウントのパスワードを変更し、他のサービスでも同じパスワードを使用していた場合はそのパスワードも変更してください。\n> ——LGエナジーソリューション個人情報流出事実のご案内（2026年12月10日）\n\n鍵は使い回しだ。ひとつのIDとパスワードを複数のサービスで使う人にとって、IDの流出は半分の流出になる。会社が併せて求めたなりすましへの注意も同じ文脈だ。流出したIDと氏名、所属を知る人物が社内の担当者や取引先を装えば、もっともらしいメールが作れる。\n\n法定損害賠償もある。個人情報保護法第39条の2は、処理者の故意または過失で個人情報が流出した場合、情報主体が300万ウォン以下の範囲で相当な額を損害額として賠償を請求できると定める。ただ自動的に決まる額ではない。最高裁は2025年12月4日宣告の2023ダ311184判決で、慰謝料として賠償すべき精神的損害が生じていないことを処理者が立証すれば法定損害賠償責任を免れ得るとした。流出した情報の種類と識別可能性、第三者の閲覧の有無、拡散の範囲が判断に入る（法律人の条文・判例整理）。\n\n本事案で情報主体が今できるのは通知文を保管することだ。会社の案内に流出項目・時点・経緯・被害を最小化する方法が書かれているかを確かめ、本人の情報が含まれるかを会社の窓口に問い合わせる。LG CNSはセキュリティガバナンスチームのメールを、LGエナジーソリューションはセキュリティ戦略チームのメールを案内に記した。紛争調停は個人情報紛争調停委員会（1833-6972）に申請できる。\n\n## 数字はまだない\n\n確認されたのは4社、12月15〜16日の把握、PIPCへの申告、流出項目がIDであることまでだ。流出した役職員の数、流出経路、攻撃主体、クラウドPC侵害との因果関係はいずれも調査中である。各社の「IDのみ」という説明も現時点の調査結果だ。\n\n調査は複数の線で進む。科学技術情報通信部は12月11日にLG CNS・LGエナジーソリューション・LG電子の侵害事故をまとめて官民合同調査団を構成し（聯合ニュース、Newsis）、PIPCは申告を受理して確認に入った。産業通商資源部とKISAは12月8日、梧倉工場のサーバーを含む現場調査に着手し、国家核心技術の流出可能性も併せて点検するとした（聯合ニュース、2026年12月8日）。\n\n残るのは、一企業がおよそ3週間に4回の通知を出したという事実だ。11月27日の顧客アカウント管理システム、11月29日の4MCC、12月6日のクラウドPCと生産停止、12月15〜16日のポータルID。この4件が一つの侵入から来たのかは会社も当局も明らかにしていない。他社に同じ構造があるかは今回の調査結果を待たねばならない。\n\n## よくある質問\n\n**Q. IDだけの流出なら被害はないのか。**\nA. IDだけではログインできない。リスクは使い回しとなりすましから来る。同じパスワードを他のサービスで使っていたならそこも変更し、会社や取引先を装う連絡は公式番号で確認すべきだ。\n\n**Q. 1,000人未満なのになぜ申告するのか。**\nA. 外部の不法アクセスによる流出なら、人数や項目を問わず申告対象になる。施行令第40条第1項第3号だ。\n\n**Q. 通知文が届いたが賠償は請求できるか。**\nA. 通知は可能性の段階でも出る。実際の流出確認とは異なる。流出が確認された情報主体は300万ウォン以下の法定損害賠償を請求でき、調停も申請できる。認容の可否と範囲は裁判所や調停手続が決める。\n\n**Q. 社員でなければ関係ないのか。**\nA. 4MCCの流出項目には氏名、所属会社名、メール、携帯番号、会社電話が含まれていた。協力会社や取引先の担当者が対象の可能性がある。個別通知が届いたかを確認し、届いていなければ窓口に問い合わせるのがよい。\n\n4つのIDと15の工場は大きさの違う数字だが、同じ会社の同じ月に出てきた。いま確認できているのは、そのつながりの始点までだ。\n",
+  "sources": [
+   {
+    "name": "Dong-A Ilbo — Employee portal IDs leaked at four LG affiliates, reported to PIPC (2026-12-17)",
+    "date": "2026-12-17",
+    "url": "https://www.donga.com/news/Economy/article/all/20261217/135216214/1"
+   },
+   {
+    "name": "Electronic Times — Four LG affiliates report employee ID leak to PIPC (2026-12-17)",
+    "date": "2026-12-17",
+    "url": "https://www.etnews.com/20261217000451"
+   },
+   {
+    "name": "Yonhap News TV — LG reports portal ID leak signs at four affiliates (2026-12-17)",
+    "date": "2026-12-17",
+    "url": "https://www.yonhapnewstv.co.kr/news/AKR20261217105946N3K"
+   },
+   {
+    "name": "LG CNS — Notice on the possibility of a personal data breach (2026-12-14)",
+    "date": "2026-12-14",
+    "url": "https://www.lgcns.com/kr/notice/privacy-leak-notice"
+   },
+   {
+    "name": "Financial Supervisory Service electronic disclosure — LG Energy Solution production halt (2026-12-07)",
+    "date": "2026-12-07",
+    "url": "https://kind.krx.co.kr/external/2026/12/07/000244/20261207000421/61241.htm"
+   },
+   {
+    "name": "Yonhap News — LG CNS finds intrusion signs in cloud PC management server (2026-12-07)",
+    "date": "2026-12-07",
+    "url": "https://www.yna.co.kr/view/AKR20261207084151017"
+   },
+   {
+    "name": "News1 — LG Energy Solution hit by ransomware; all global plants halted (2026-12-07)",
+    "date": "2026-12-07",
+    "url": "https://www.news1.kr/industry/general-industry/6378291"
+   },
+   {
+    "name": "Electronic Times — Ransomware reaches the factory floor (2026-12-07)",
+    "date": "2026-12-07",
+    "url": "https://www.etnews.com/20261207000350"
+   },
+   {
+    "name": "Newsis via Financial News — LG Energy Solution reports breach to PIPC (2026-12-07)",
+    "date": "2026-12-07",
+    "url": "https://www.fnnews.com/news/202612071716225137"
+   },
+   {
+    "name": "LG Energy Solution — Notice of a personal data breach, supplier portal (2026-12-10)",
+    "date": "2026-12-10",
+    "url": "https://teollim.com/incident/lgensol-4mcc-2026/"
+   },
+   {
+    "name": "Yonhap News — Ministry and KISA inspect LG Energy Solution site (2026-12-08)",
+    "date": "2026-12-08",
+    "url": "https://www.yna.co.kr/view/AKR20261208027000003"
+   },
+   {
+    "name": "Korean Law Information Center — Personal Information Protection Act (in force 2026-09-11), Articles 34 and 39-2",
+    "date": "2026-12-17",
+    "url": "https://www.law.go.kr/LSW/lsLinkProc.do?chrClsCd=010202&datClsCd=010102&joNo=003402000&lsNm=%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4+%EB%B3%B4%ED%98%B8%EB%B2%95&mode=10&print=print"
+   },
+   {
+    "name": "Korean Law Information Center — Enforcement Decree (in force 2026-11-10), Articles 39-2, 39-3 and 40",
+    "date": "2026-12-17",
+    "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1027192393"
+   },
+   {
+    "name": "Personal Information Protection Commission — Guidance on breach reporting (thresholds, deadline, fines)",
+    "date": "2026-12-17",
+    "url": "https://pipc.go.kr/np/default/page.do?mCode=D030040000"
+   },
+   {
+    "name": "Mega Economy — Portal ID leak at four LG affiliates; joint investigation under way (2026-12-17)",
+    "date": "2026-12-17",
+    "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065592098912094"
+   },
+   {
+    "name": "Issuebbal — Community hot issues, December 17, 16:00–18:00 (18:00 snapshot)",
+    "date": "2026-12-17",
+    "url": "https://www.issuebbal.com/t"
+   }
+  ],
+  "factCheck": {
+   "title": "Fact check and sources",
+   "note": "Checked against the Dong-A Ilbo exclusive (2026-12-17 09:36), Electronic Times (16:38), Yonhap News TV (10:59) and Mega Economy (14:59), the LG CNS website notice, the Financial Supervisory Service disclosure on the production halt, the statutes and the PIPC guidance. Confirmed: four affiliates (LG CNS, LG Energy Solution, LG Electronics, LG Chem); signs detected December 15–16; report filed with PIPC; leaked item is the portal account ID; no passwords, contact details or customer data leaked according to the companies; path and scale under investigation. LG CNS notice: unauthorized access confirmed around December 9; possible items are employee number, name and VM-related information; actual leak unconfirmed. FSS disclosure: affected-segment revenue 7.661584 trillion won, recent revenue 23.671759 trillion won, 32.4% of revenue; cause is a pre-emptive network cut after an external attack detected in the early hours of December 6. Plants are 15 sites in six countries — eight in the US, three in China, one each in Korea, Poland, Indonesia and Canada (News1). The 87.9 billion won per day and the estimate above 100 billion won on day two are the Electronic Times' calculations from third-quarter output of 8.0833 trillion won, and the article attributes them to the paper. Seven plants restarted by December 7 (Electronic Times) and full restart from 10 p.m. on December 9 (Mega Economy) are reports from different points in time. The November 27 VARS access, the December 2 PIPC report and the December 3 employee notice come from Newsis via Financial News. When the company learned of the possibility has not been disclosed, so compliance with the 72-hour deadline was not judged. The 4MCC incident (leak November 29, detected December 8, supplier-portal notice December 10; items: name, company name, email, mobile and office numbers; no passwords) was checked through secondary records that quote the LG Energy Solution notice verbatim. The public-private joint investigation team (December 11, covering LG CNS, LG Energy Solution and LG Electronics) and the December 8 site inspection by the industry ministry and KISA come from Yonhap News and Newsis. Statutes: Personal Information Protection Act in force 2026-09-11 (Act No. 21445, amended 2026-03-10), Articles 34(1), 34(2), 34(4) and 39-2 (statutory damages up to 3 million won); Enforcement Decree in force 2026-11-10 (Presidential Decree No. 36804), Articles 39-2 and 39-3 (notice of possible leaks, 72 hours, immediate correction notice if no leak occurred), and Article 40(1) (report within 72 hours; third condition). The fine of up to 30 million won for a late report follows the PIPC guidance. The possibility of escaping statutory damages comes from the Supreme Court ruling of 2025-12-04, case 2023da311184, as summarised by Lawin. Not confirmed: the number of employees affected, the leak path, the attacker, whether the four incidents are related, and any PIPC finding or sanction. Passages written as 'reported' rest on press reports, not company statements.",
+   "sources": [
+    {
+     "name": "Dong-A Ilbo, Electronic Times, Yonhap News TV (2026-12-17)",
+     "note": "Four affiliates, detection December 15–16, PIPC report, ID leak, password change and impersonation warning, scale under investigation"
+    },
+    {
+     "name": "LG CNS website notice (2026-12-14)",
+     "note": "Unauthorized access around December 9, possible items employee number/name/VM information, actual leak unconfirmed, contact point"
+    },
+    {
+     "name": "LG CNS statement (2026-12-07, via Yonhap News)",
+     "note": "Cloud PC intrusion signs, systems blocked, KISA report, no personal or customer data leak confirmed"
+    },
+    {
+     "name": "FSS electronic disclosure (2026-12-07)",
+     "note": "Revenue of halted segment 7.661584 trillion won, 32.4%, December 6 attack, pre-emptive network cut"
+    },
+    {
+     "name": "News1 and Electronic Times (2026-12-07)",
+     "note": "15 plants in six countries, 87.9 billion won per day, seven plants restarted"
+    },
+    {
+     "name": "Newsis via Financial News (2026-12-07)",
+     "note": "November 27 VARS access, December 2 report, December 3 employee notice, amended law's 72-hour possibility notice"
+    },
+    {
+     "name": "LG Energy Solution notice (2026-12-10)",
+     "note": "4MCC leak on November 29, detected December 8, five leaked items, no passwords, change reused passwords"
+    },
+    {
+     "name": "Yonhap News and Newsis (2026-12-08, 2026-12-11)",
+     "note": "Joint investigation team, ministry and KISA site visit, review of national core technology exposure"
+    },
+    {
+     "name": "Statutes and PIPC guidance",
+     "note": "Article 34, Article 39-2 (up to 3 million won), Decree Article 40 (72 hours, third condition), fine up to 30 million won"
+    },
+    {
+     "name": "Issuebbal 18:00 snapshot",
+     "note": "This case was not in the top 10 community items for 16:00–18:00 — selection rested on news prominence and the security angle"
+    }
+   ]
+  },
+  "author": "INSIGHT BRIEF 編集部",
+  "authorRole": "",
+  "cover": {
+   "label": "個人情報申告",
+   "word": "72時間"
+  },
+  "readMinutes": 7
+ }
+}
