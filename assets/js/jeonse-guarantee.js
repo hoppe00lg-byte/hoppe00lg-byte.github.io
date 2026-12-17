@@ -405,15 +405,15 @@
 
     /* ---------- KPI ---------- */
     setKpi('jg-k-hug', hugOk ? won(Math.round(hugFinal)) : L.fail,
-      hugOk ? fmt(L.subHug, { r: rateText(hugRate), d: pct1(debtRatio * 100) }) : fmt(L.subFail, {}));
+      hugOk ? fmt(L.subHug, { r: rateText(hugRate), d: pct1(debtRatio) }) : fmt(L.subFail, {}));
     if (hfloan) {
       setKpi('jg-k-hf', hfOk ? won(Math.round(hfFinal)) : L.fail,
-        hfOk ? fmt(L.subLtv, { r: rateText(hfRate), l: pct1(ltv * 100) }) : fmt(L.subFail, {}));
+        hfOk ? fmt(L.subLtv, { r: rateText(hfRate), l: pct1(ltv) }) : fmt(L.subFail, {}));
     } else {
       setKpi('jg-k-hf', L.off, fmt(L.subHfOff, {}));
     }
     setKpi('jg-k-sgi', sgiOk ? won(Math.round(sgiFinal)) : L.fail,
-      sgiOk ? fmt(L.subLtv, { r: rateText(sgiRate), l: pct1(ltvSgi * 100) }) : fmt(L.subFail, {}));
+      sgiOk ? fmt(L.subLtv, { r: rateText(sgiRate), l: pct1(ltvSgi) }) : fmt(L.subFail, {}));
     setKpi('jg-k-limit', won(Math.round(hugLimit)),
       fmt(L.limitSub, { d: won(dep), c: won(limit) }));
 
@@ -439,19 +439,19 @@
     /* ---------- 판정 문구 ---------- */
     var aimed;
     if (hugOk) {
-      aimed = fmt(L.vHugPass, { d: pct1(debtRatio * 100), r: rateText(hugRate), days: days, fee: won(Math.round(hugFinal)) });
+      aimed = fmt(L.vHugPass, { d: pct1(debtRatio), r: rateText(hugRate), days: days, fee: won(Math.round(hugFinal)) });
     } else {
       aimed = fmt(L.vHugFail, { reasons: hugReasons.join(L.sep) });
     }
     if (hfloan) {
       aimed += ' ' + (hfOk
-        ? fmt(L.vHfPass, { l: pct1(ltv * 100), r: rateText(hfRate), fee: won(Math.round(hfFinal)) })
+        ? fmt(L.vHfPass, { l: pct1(ltv), r: rateText(hfRate), fee: won(Math.round(hfFinal)) })
         : fmt(L.vHfFail, { reasons: hfReasons.join(L.sep) }));
     } else {
-      aimed += ' ' + fmt(L.vHfOff, { l: pct1(ltv * 100), r: rateText(hfRate), fee: won(Math.round(hfFinal)) });
+      aimed += ' ' + fmt(L.vHfOff, { l: pct1(ltv), r: rateText(hfRate), fee: won(Math.round(hfFinal)) });
     }
     aimed += ' ' + (sgiOk
-      ? fmt(L.vSgiPass, { l: pct1(ltvSgi * 100), b: comma(sgiBaseRate, 3), adj: (sgiAdj === 0 ? '0%' : (sgiAdj > 0 ? '+' : '') + Math.round(sgiAdj * 100) + '%'), r: rateText(sgiRate), fee: won(Math.round(sgiFinal)) })
+      ? fmt(L.vSgiPass, { l: pct1(ltvSgi), b: comma(sgiBaseRate, 3), adj: (sgiAdj === 0 ? '0%' : (sgiAdj > 0 ? '+' : '') + Math.round(sgiAdj * 100) + '%'), r: rateText(sgiRate), fee: won(Math.round(sgiFinal)) })
       : fmt(L.vSgiFail, { reasons: sgiReasons.join(L.sep) }));
     var vm = $('jg-verdict-msg');
     if (vm) vm.innerHTML = aimed;
@@ -466,9 +466,9 @@
     var rows = [
       [L.rowPrice, won(hugPrice), won(hugPrice), won(sgiPrice)],
       [L.rowLimit, won(Math.round(hugLimit)), won(Math.round(hugLimit)), '≤ ' + won(sgiPrice)],
-      [L.rowDebt, '부채비율 ' + pct1(debtRatio * 100) + '%', 'LTV ' + pct1(ltv * 100) + '%', 'LTV ' + pct1(ltvSgi * 100) + '%'],
-      [L.rowRate, rateText(hugRate), rateText(hfRate), rateText(sgiRate) + ' (' + comma(sgiBaseRate, 3) + '%)'.replace(')', ')')],
-      [L.rowBase, won(Math.round(hugBase)), won(Math.round(hfFinal)), won(Math.round(sgiFinal))],
+      [L.rowDebt, '부채비율 ' + pct1(debtRatio) + '%', 'LTV ' + pct1(ltv) + '%', 'LTV ' + pct1(ltvSgi) + '%'],
+      [L.rowRate, rateText(hugRate), rateText(hfRate), rateText(sgiRate) + (sgiAdj ? ' (' + comma(sgiBaseRate, 3) + '% ' + (sgiAdj > 0 ? '+' : '−') + Math.round(Math.abs(sgiAdj) * 100) + '%)' : '')],
+      [fmt(L.rowBase, { days: days }), won(Math.round(hugBase)), won(Math.round(hfFinal)), won(Math.round(sgiFinal))],
       [L.rowDisc, discBadge + (hugAdd > 0 ? ' · ' + L.addText : ''), L.none, L.none],
       [L.rowFinal, '<b>' + (hugOk ? won(Math.round(hugFinal)) : L.fail) + '</b>',
         '<b>' + (hfloan ? (hfOk ? won(Math.round(hfFinal)) : L.fail) : L.off) + '</b>',
@@ -488,14 +488,14 @@
     /* ---------- 체크리스트 ---------- */
     var checks = [];
     checks.push([hugOk ? 'is-ok' : 'is-no', hugOk
-      ? fmt(L.chkHugOk, { d: pct1(debtRatio * 100), r: rateText(hugRate), days: days, fee: won(Math.round(hugFinal)) })
+      ? fmt(L.chkHugOk, { d: pct1(debtRatio), r: rateText(hugRate), days: days, fee: won(Math.round(hugFinal)) })
       : fmt(L.chkHugNo, { reasons: hugReasons.join(L.sep) })]);
     checks.push([hfloan ? (hfOk ? 'is-ok' : 'is-no') : 'is-note', hfloan
-      ? (hfOk ? fmt(L.chkHfOk, { l: pct1(ltv * 100), r: rateText(hfRate), days: days, fee: won(Math.round(hfFinal)) })
+      ? (hfOk ? fmt(L.chkHfOk, { l: pct1(ltv), r: rateText(hfRate), days: days, fee: won(Math.round(hfFinal)) })
               : fmt(L.chkHfNo, { reasons: hfReasons.join(L.sep) }))
-      : fmt(L.chkHfOff, { l: pct1(ltv * 100), r: rateText(hfRate), days: days, fee: won(Math.round(hfFinal)) })]);
+      : fmt(L.chkHfOff, { l: pct1(ltv), r: rateText(hfRate), days: days, fee: won(Math.round(hfFinal)) })]);
     checks.push([sgiOk ? 'is-ok' : 'is-no', sgiOk
-      ? fmt(L.chkSgiOk, { l: pct1(ltvSgi * 100), b: comma(sgiBaseRate, 3), adj: (sgiAdj === 0 ? '0%' : (sgiAdj > 0 ? '+' : '') + Math.round(sgiAdj * 100) + '%'), r: rateText(sgiRate), fee: won(Math.round(sgiFinal)) })
+      ? fmt(L.chkSgiOk, { l: pct1(ltvSgi), b: comma(sgiBaseRate, 3), adj: (sgiAdj === 0 ? '0%' : (sgiAdj > 0 ? '+' : '') + Math.round(sgiAdj * 100) + '%'), r: rateText(sgiRate), days: days, fee: won(Math.round(sgiFinal)) })
       : fmt(L.chkSgiNo, { reasons: sgiReasons.join(L.sep) })]);
     if (!nohouse) checks.push(['is-note', L.chkDiscNa]);
     else checks.push(['', fmt(L.chkDisc, { d: (social > 0 ? Math.round(social * 100) + '%' + (hugEcon ? ' + ' + Math.round(hugEcon * 100) + '%' : '') : (hugEcon ? Math.round(hugEcon * 100) + '%' : '0%')) })]);
