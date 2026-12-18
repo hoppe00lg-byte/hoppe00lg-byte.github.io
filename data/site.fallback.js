@@ -91,6 +91,10 @@ window.__SITE__ = {
  ],
  "ticker": [
   {
+   "text": "장바구니의 공백 — AI 구독료와 마라탕이 채운 455개 품목",
+   "articleId": "cpi-basket-ai-mala-2026-20261218"
+  },
+  {
    "text": "산업 데일리 12선 — 5,153 되찾은 코스피, 68억 달러 마이크론과 81달러 유가",
    "articleId": "industry-daily-12-20261218"
   },
@@ -101,10 +105,6 @@ window.__SITE__ = {
   {
    "text": "산업 데일리 12선 — 5,010 지킨 코스피, 3주 만의 1,344원",
    "articleId": "industry-daily-12-20261216"
-  },
-  {
-   "text": "산업 데일리 12선 — 8,000억 자사주가 멈춘 날, 밤엔 미 PPI와 미중 만찬",
-   "articleId": "industry-daily-12-20261215"
   }
  ],
  "editorNote": {

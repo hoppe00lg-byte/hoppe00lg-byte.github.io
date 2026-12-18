@@ -1,28 +1,28 @@
 {
  "note": "섹션별 매일 발행 기록 — 워크플로(tools/section_daily.py)가 커밋한다. 러너가 사라져도 남는다. sections=오늘 섹션별 기사 ID · budget=UTC 날짜별 모델 토큰 사용량(Groq 무료 한도 200,000/모델) · dead=그날 소진된 모델 · used=같은 사건을 다시 쓰지 않도록 기록한 근거 URL.",
  "sections": {
-  "2026-12-03": {
-   "economy": "fed-reserve-reserve-balance-survey-dec-2026-20261203"
+  "2026-12-18": {
+   "economy": "cpi-basket-ai-mala-2026-20261218"
   }
  },
  "budget": {
-  "2026-12-03": {
-   "openai/gpt-oss-120b": 23776,
-   "openai/gpt-oss-20b": 19961,
-   "qwen/qwen3.8-27b": 23927
+  "2026-12-18": {
+   "openai/gpt-oss-120b": 11813,
+   "openai/gpt-oss-20b": 6567,
+   "qwen/qwen3.8-27b": 40704
   }
  },
  "dead": {},
  "used": {
-  "2026-12-03": {
+  "2026-12-18": {
    "economy": [
-    "https://www.federalreserve.gov/newsevents/pressreleases/other20261120a.htm",
-    "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
-    "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
-    "https://www.federalreserve.gov/newsevents/pressreleases/other20261120b.htm"
+    "https://www.hani.co.kr/arti/economy/economy_general/1292635.html",
+    "https://www.yna.co.kr/view/AKR20261218058051002",
+    "https://www.yna.co.kr/view/AKR20261218063000002",
+    "https://www.mk.co.kr/news/stock/12237724"
    ]
   }
  },
  "runs": [],
- "last_run": "2026-12-03T12:49:19+09:00"
+ "last_run": "2026-12-18T14:59:35+09:00"
 }
