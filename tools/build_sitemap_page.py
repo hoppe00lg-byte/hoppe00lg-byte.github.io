@@ -585,6 +585,16 @@ SECTIONS = [
                       "zh": "判定房价×90%减去优先债权后的保证限额与公示价140%×90%=126%规则，并按 HUG 0.097~0.211%、HF 0.04~0.18%、SGI 0.229~0.260% 费率比较三家机构的保险费，同时反映60%·40%社会关怀折扣、3%电子合同折扣与优先债权超过50%时加收10%。",
                       "ja": "住宅価格×90%から先順位債権を差し引いた保証限度と公示価格140%×90%=126%ルールを判定し、HUG 0.097〜0.211%・HF 0.04〜0.18%・SGI 0.229〜0.260%の料率で三機関の保証料を比較します。社会配慮割引60%・40%、電子契約3%、先順位50%超過時の10%割増も反映します。"},
              "tag": {"ko": "무료", "en": "Free", "zh": "免费", "ja": "無料"}},
+            {"href": "medical-credit.html", "tool": True, "ko_only": True,
+             "title": {"ko": "의료비 세액공제 계산기 — 실손보험금 차감·총급여 3% 문턱·700만 한도",
+                       "en": "Korea medical expense tax credit calculator — insurance deduction, 3% threshold, ₩7m cap",
+                       "zh": "韩国医疗费税额抵扣计算器 — 实损保险扣除·总收入3%门槛·700万韩元上限",
+                       "ja": "韓国 医療費の税額控除計算機 — 実損保険金の差引・総給与3%の敷居・700万ウォン上限"},
+             "desc": {"ko": "실손보험금·본인부담상한제 환급금을 빼고 총급여 3%를 넘는 금액에 15%(미숙아 20%·난임 30%)를 적용합니다. 일반 부양가족 700만 원 한도, 안경 1명당 50만 원, 산후조리원 출산 1회당 200만 원까지 반영합니다.",
+                      "en": "Deducts indemnity insurance payouts, applies 15% (20% for premature infants, 30% for fertility treatment) above 3% of gross salary, with the ₩7m cap for general dependents, ₩500k per person for glasses and ₩2m per birth for postpartum care.",
+                      "zh": "扣除实损保险金与本人负担上限制退款，对超过总收入3%的金额适用15%（早产儿20%·不孕治疗30%），并反映一般被抚养人700万韩元上限、每人50万韩元眼镜、每次生育200万韩元产后调理院。",
+                      "ja": "実損保険金を差し引いたうえで総給与の3%を超える金額に15%（未熟児20%・不妊治療30%）を適用し、一般扶養家族700万ウォン上限、眼鏡1人50万ウォン、産後調理院1回200万ウォンまで反映します。"},
+             "tag": {"ko": "무료", "en": "Free", "zh": "免费", "ja": "無料"}},
             {"href": "customs-duty.html", "tool": True,
              "title": {"ko": "해외직구 관부가세 계산기 — 목록통관 150달러·미국 200달러·합산과세",
                        "en": "Korea direct-purchase customs duty & VAT calculator — $150 list clearance, $200 from the US",
@@ -888,6 +898,9 @@ def section_block(lang, sec):
            '  </div>',
            '  <div class="sm-grid">']
     for it in sec["items"]:
+        if it.get("ko_only") and lang != "ko":
+            # 한국어판만 배포한 도구 — 다른 언어판에는 아직 페이지가 없어 링크하지 않습니다.
+            continue
         if it.get("bundle"):
             # 한 묶음 카드 — 제목 + 서식별 바로가기(PI·CI·PL)를 한 칸에 모아 보여 줍니다.
             out.append('    <div class="sm-bundle" role="group" aria-label="%s">' % e(it["title"][lang]))

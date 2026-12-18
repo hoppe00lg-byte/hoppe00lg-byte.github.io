@@ -614,6 +614,7 @@ LLMS_TOOLS = (
     ("car-tax.html", "자동차세 계산기 — 12월 2기분·차령 경감·1월 연납 절감액"),
     ("health-dependent.html", "건강보험 피부양자 자격 계산기 — 소득 2,000만원·재산 5.4억 탈락 판정"),
     ("card-deduction.html", "신용카드 등 소득공제 계산기 — 총급여 25% 문턱·자녀 가산 한도·12월 카드 전략"),
+    ("medical-credit.html", "의료비 세액공제 계산기 — 실손보험금 차감·총급여 3% 문턱·700만 한도"),
     ("seller.html", "셀러 무료툴 — 썸네일·상세페이지 860·SEO 분석·QR/UTM"),
     ("seller-seo.html", "상품명 SEO·상세 카피 생성기 — 상품명 5종·헤드라인·FAQ·태그"),
     ("seller-margin.html", "경쟁사 가격·수수료·마진 시뮬레이터 — 원가 상한·손익분기 ROAS"),
@@ -715,6 +716,7 @@ def write_sitemap(site, articles):
         ("car-tax.html", "0.9"),
         ("health-dependent.html", "0.9"),
         ("card-deduction.html", "0.9"),
+        ("medical-credit.html", "0.9"),
         ("visa-work.html", "0.9"),
         ("style.html", "0.8"),
         ("freight.html", "0.8"),
@@ -764,7 +766,7 @@ def write_sitemap(site, articles):
     ]
     # 한국어 단일 페이지 — 4개국어 복제가 없는 페이지는 ko 주소만 넣습니다.
     # (없는 /en·/zh·/ja 주소를 사이트맵에 넣으면 검색엔진이 404 를 받습니다.)
-    KO_ONLY_PAGES = {"db-partners.html"}
+    KO_ONLY_PAGES = {"db-partners.html", "medical-credit.html"}
     groups = [(path, today, prio, (["ko"] if path in KO_ONLY_PAGES else list(LANG_FOLDER)))
               for path, prio in pages]
     # 기사는 그 기사가 실제로 발행된 언어만 사이트맵·hreflang 에 넣습니다.
