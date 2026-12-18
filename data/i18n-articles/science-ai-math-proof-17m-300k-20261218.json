@@ -1,0 +1,472 @@
+{
+ "articleId": "science-ai-math-proof-17m-300k-20261218",
+ "lang": "en,zh,ja",
+ "sourceHash": "3521307f24e6",
+ "generatedAt": "2026-12-18T10:45:00+09:00",
+ "note": "2026-12-18 10:45 AI·테크 회차 — Science 2026 Breakthrough of the Year: AI transforms mathematics. en/zh/ja 직접 번역 원고.",
+ "en": {
+  "title": "17 million lines, 300,000 lines, 2 years — Science's 2026 Breakthrough of the Year",
+  "deck": "17 million lines, 300,000 lines, 2 years. On December 17, 2026, Science named AI's transformation of mathematics its Breakthrough of the Year. This story checks the numbers behind a Riemann hypothesis proof that shrank from 17 million lines to 300,000, and why machine verification, human understanding and the Clay Mathematics Institute's $1 million prize still hang on separate conditions.",
+  "summary": [
+   "Science named 'the transformation of mathematics by artificial intelligence' its 2026 Breakthrough of the Year on December 17, 2026. The runners-up were the pancreatic cancer drug daraxonrasib (500 patients with metastatic cancer, median survival 13.2 months vs 6.7 months on chemotherapy), brain implants that restored speech, the first nuclear clocks and research on gluons.",
+   "On November 20, Anthropic mathematician Levent Alpöge said he had proved the Riemann hypothesis with Claude and released 17 million lines of Lean code; on November 25 Anthropic released a version cut to 300,000 lines. The Clay Mathematics Institute called it 'a moment of enormous historic significance' on December 4, yet said the road to rigorous human understanding would be arduous, keeps its rule of refereed publication plus two years plus general acceptance, and still lists the problem as Active.",
+   "OpenAI CEO Sam Altman acknowledged spending 'hundreds of millions' of dollars on AI proofs, close to the $233 million the U.S. National Science Foundation committed to all of mathematics last year. Of 1,193 members of the Association for Human Mathematics, 772 (64.7%) pledged not to use AI in mathematical research, and rebuttal papers have appeared but are not peer-reviewed."
+  ],
+  "tags": [
+   "Science",
+   "Breakthrough of the Year",
+   "Riemann hypothesis",
+   "Lean",
+   "Anthropic",
+   "Claude",
+   "Clay Mathematics Institute",
+   "Terence Tao",
+   "AI mathematics",
+   "mathematics proof"
+  ],
+  "body": "On December 17, 2026 (U.S. time), the journal Science named artificial intelligence's transformation of mathematics its Breakthrough of the Year (Science vol. 394, issue 6830). A computer finding no error in a proof and a person understanding that proof are two different things, and the Clay Mathematics Institute's $1 million prize waits until both are done.\n\n![In a dark office at night, a researcher sits at a desk watching a monitor filled with code. On the chalkboard at left several curves and geometric figures are drawn, and stacks of printed papers sit on the desk and shelves.](assets/img/articles/science-ai-math-proof-17m-300k-20261218.jpg)\n\n## The breakthrough Science picked for 2026\n\nOn December 17 Science declared \"the transformation of mathematics by artificial intelligence\" the year's top advance, running the cover story \"Math's metamorphosis\" (Tom Howarth, p. 1290) and editor-in-chief H. Holden Thorp's editorial \"Science is more than the answer\" (p. 1279). The runners-up were the pancreatic cancer drug daraxonrasib (500 patients, median survival 13.2 months against 6.7 months on chemotherapy), brain implants that restored speech, the first nuclear clocks and gluons (EL PAÍS, December 17, 2026).\n\nScience recalled that a few years ago chatbots could not even count the r's in \"strawberry\", and wrote that in 2026 the child prodigy overturned mathematics.\n\n> \"Advances mean little if there are no humans capable of turning lines of code into knowledge that serves the common good.\"\n> — H. Holden Thorp, Editor-in-Chief of Science, editorial (December 17, 2026)\n\n## How 17 million lines became 300,000\n\nOn November 20, Levent Alpöge, a mathematician at Anthropic, posted a four-page paper on his personal website saying \"I believe I have, working with Claude, discovered a proof of the Riemann hypothesis\", and released 17 million lines of Lean code formally verifying the generalized Riemann hypothesis (Science, November 20, 2026). Alpöge said a human-readable explanation would run more than 250,000 pages. The Riemann hypothesis, posed by Bernhard Riemann in 1859, says that all the zeros of the zeta function lie on the line with real part 1/2; it had stood unsolved for 167 years and is one of the seven Millennium Prize Problems set by the Clay institute.\n\nThe next day the Lean FRO and the Mathlib Initiative issued a joint statement that they were \"fully confident\" the proof is correct, and within a day dozens had reproduced it with independent tools. On November 25 Anthropic's Luke Sernau released a version cut to 300,000 lines, which the Lean community verified and adopted (Science, November 30, 2026).\n\nThe trimming continued outside. More than 100 collaborators gathered by San Francisco technology founder Rohan Arun used swarms of AI agents to remove about 500,000 lines, and a team led by Shigang Ou of the University of the Chinese Academy of Sciences cut some sections to a third within a week. A 16-year-old participant used AI to solve more than 100 open conjectures (same article).\n\n## The computer verified it; humans have not yet\n\nOn December 4 the Clay Mathematics Institute called Alpöge's announcement \"a moment of enormous historic significance\", yet said the journey to the required state of rigorous human understanding would be \"arduous\". Its prize rules (revised in September 2018) require publication in a refereed journal of worldwide repute, two years since publication and general acceptance by the global mathematics community (Clay Mathematics Institute, rule 4). The institute does not accept direct submissions. As of December 15 its website still listed the Riemann hypothesis as \"Active\", and there was no refereed publication (math.observer, December 15, 2026).\n\n| Item | Value | Date |\n| --- | --- | --- |\n| Riemann hypothesis posed | 1859, unsolved for 167 years | Science, 2026-12-17 |\n| First Lean code released | 17 million lines → 300,000 lines | 2026-11-20, 11-25 |\n| Human-readable explanation | more than 250,000 pages | Science, 2026-11-20 |\n| Millennium Prize | $1 million; journal + 2 years + community acceptance | CMI rules, 2018-09-26 |\n| Clay institute status | Active | 2026-12-15 |\n\nFields Medalist Terence Tao's metaphor explains why mathematicians ask for an explanation: \"AI is like taking a helicopter with no window. It flies straight to the waterfall, takes one photo and goes home\" (EL PAÍS). Verifying and knowing why are different. Tao called the task of picking out which proofs matter \"Mathematics 2.0\".\n\n## Who pays, and what gets pushed aside\n\nCompanies paid. In the editorial, Thorp said Sam Altman, OpenAI's CEO, acknowledged spending \"hundreds of millions\" of dollars on AI proofs, comparable to the $233 million the U.S. National Science Foundation committed to all of mathematics last year (Science, December 17, 2026). EL PAÍS reported that OpenAI put 10,000 AI agents to work for 88 hours on the Navier-Stokes equations, at an estimated cost of millions of dollars. Oxford's Marcus du Sautoy wrote in the Financial Times that OpenAI said a customer using the same method would need $15 million (about 19.8 billion won) (Edaily, December 6, 2026).\n\nSpeed came too. OpenAI claimed a Navier-Stokes solution in September and on December 12 posted 12 manuscripts including the extended Riemann hypothesis and the ABC conjecture (Dong-A Science, December 14, 2026). In the week before the award, after Anthropic said it had solved eight number theory problems, OpenAI posted solutions in the same field (EL PAÍS). The same pattern is moving beyond mathematics: on December 17 Anthropic released 270 biology \"Claude Conjectures\" and offered scientists up to $100 million in grants to test them ($120,000 in cash and $100,000 in Claude credits per project). None has been confirmed in a living organism (Nature, Reuters).\n\nNumbers on the other side. The Association for Human Mathematics, launched in September, said that as of November 26, 772 of its 1,193 members (64.7%) had pledged not to use AI in mathematical research (SBS, December 6, 2026). Tristan Buckmaster of NYU said AI is \"destroying the discipline\", and Harvard's Melanie Wood called it \"the beginning of an incredible transformation\" (EL PAÍS). Oxford's James Maynard put the chance the proof is right at 98-99%, but said \"what we really wanted to know was why it is true\" (Edaily, November 21, 2026). Kim Chan-ju, a physics professor at Ewha Womans University, said AI could complete research on its own where no new survey or data is needed and the work proceeds by logic (same article).\n\nRebuttals exist too. J. L. Nielsen argued that a geometry condition in the code is defined to be \"true\" for any input, and Zeng Zhizhen of UCSI University countered that only 30 of 1,468,418 items rely on that condition while the core is proved from 38 other assumptions. Neither has been peer-reviewed (Herald Business).\n\n## What readers can check\n\nOn the Clay Mathematics Institute's Millennium Problems page you can see whether the Riemann hypothesis is still \"Active\" and read the rules; Science's editorial (DOI 10.1126/science.aeo8932), the Lean community's verification records and the shortened proof (github.com/lsernau/grh-lean) are public. What to watch next is refereed publication, the two years that start then, and a human-readable explanation.\n\nThe limits are clear. Alpöge did not disclose computing costs, and \"millions of dollars\" is an estimate. The Nielsen and Zeng papers are not peer-reviewed, and only some of OpenAI's manuscripts have independent verification. Science's choice is an editorial judgment, not recognition by the mathematics community.",
+  "sources": [
+   {
+    "name": "Science — Science is more than the answer (H. Holden Thorp, Editorial, 394(6830):1279)",
+    "date": "2026-12-17",
+    "url": "https://www.science.org/doi/full/10.1126/science.aeo8932",
+    "note": "Editorial of Science 394(6830), p. 1279. Declares AI's transformation of mathematics the 2026 Breakthrough of the Year, the '42' analogy, Terence Tao's windowless helicopter, Sam Altman's hundreds of millions, NSF's $233 million for all of mathematics, and the line quoted in the article."
+   },
+   {
+    "name": "Science — Vol 394, Issue 6830 contents (2026-12-17): Math's metamorphosis (T. Howarth, p. 1290)",
+    "date": "2026-12-17",
+    "url": "https://www.science.org/cms/asset/cc272cd3-2700-4c25-a7f2-9a88692c9e0e/science.2026.394.issue-6830.toc.pdf",
+    "note": "Contents of the December 17, 2026 issue: covers the 2026 Breakthrough of the Year, the 167-year unproved Riemann hypothesis, cover story at p. 1290 and editorial at p. 1279."
+   },
+   {
+    "name": "Science — AI may have solved math's greatest mystery. Can humans understand the answer? (Zack Savitsky)",
+    "date": "2026-11-20",
+    "url": "https://www.science.org/content/article/ai-may-have-solved-math-s-greatest-mystery-can-humans-understand-answer",
+    "note": "November 20, 2026. Alpöge's four-page paper and 17 million lines of Lean code verifying the generalized Riemann hypothesis, explanation over 250,000 pages, the 1859 conjecture, Navier-Stokes and Euler advances, compute cost estimated at millions of dollars."
+   },
+   {
+    "name": "Science — Inside the global effort to make sense of AI's massive Riemann proof (Zack Savitsky)",
+    "date": "2026-11-30",
+    "url": "https://www.science.org/content/article/inside-global-effort-make-sense-ai-s-massive-riemann-proof",
+    "note": "November 30, 2026. Independent verification within a day, Luke Sernau's 300,000-line version (over 98% cut), Rohan Arun's 100-plus collaborators removing about 500,000 lines, Shigang Ou's team cutting sections by a third, a 16-year-old solving 100+ open conjectures."
+   },
+   {
+    "name": "Clay Mathematics Institute — Rules for the Millennium Prize Problems (revised 2018-09-26)",
+    "date": "2018-09-26",
+    "url": "https://www.claymath.org/millennium-problems/rules/",
+    "note": "Rule 4: publication in a Qualifying Outlet, at least two years since publication, general acceptance by the global mathematics community; the institute accepts no direct submissions (rule 1)."
+   },
+   {
+    "name": "math.observer — CMI statement on the Riemann Hypothesis announcement",
+    "date": "2026-12-15",
+    "url": "https://math.observer/breakthroughs/cmi-riemann-hypothesis-statement-2026/",
+    "note": "December 15, 2026. Clay's December 4 statement ('a moment of enormous historic significance'; the road to rigorous human understanding will be arduous); the problem still listed as Active; no refereed publication."
+   },
+   {
+    "name": "EL PAÍS — AI that turned mathematics upside down, named scientific milestone of the year",
+    "date": "2026-12-17",
+    "url": "https://english.elpais.com/science-tech/2026-12-17/ai-that-turned-mathematics-upside-down-named-scientific-milestone-of-the-year.html",
+    "note": "December 17, 2026. Runners-up, 167 years, OpenAI's 10,000 agents for 88 hours and cost of millions, Terence Tao's metaphor and 'Mathematics 2.0', Melanie Wood and Tristan Buckmaster."
+   },
+   {
+    "name": "Anthropic — Introducing Claude Conjectures",
+    "date": "2026-12-17",
+    "url": "https://www.anthropic.com/conjectures",
+    "note": "December 17, 2026. Claude Conjectures biology catalog, grants up to $100 million, $120,000 cash (including up to $20,000 indirect) and $100,000 Claude credits per project, reviews from the first week of January, none confirmed in living organisms."
+   },
+   {
+    "name": "Nature — Anthropic releases hundreds of AI biology 'conjectures' — and offers $100 million for testing them",
+    "date": "2026-12-17",
+    "url": "https://www.nature.com/articles/d41586-026-04156-y",
+    "note": "December 17, 2026. Hundreds of biological conjectures, none confirmed in a living organism, technical report not peer-reviewed."
+   },
+   {
+    "name": "Reuters (Yahoo) — Anthropic offers scientists up to $100 million in grants to test biology 'conjectures'",
+    "date": "2026-12-17",
+    "url": "https://tech.yahoo.com/ai/claude/articles/anthropic-offers-scientists-100-million-182036747.html",
+    "note": "December 17, 2026. Thousands of Claude agents over two months, up to $100 million, $120,000 cash and $100,000 credits per project, review starting January."
+   },
+   {
+    "name": "SiliconANGLE — Anthropic launches Claude Conjectures biology catalog with up to $100M in grants",
+    "date": "2026-12-17",
+    "url": "https://siliconangle.com/2026/12/17/anthropic-launches-claude-conjectures-biology-catalog-with-up-to-100m-in-grants/",
+    "note": "December 17, 2026. 270 conjectures listed in the catalog at launch."
+   },
+   {
+    "name": "Yonhap — Science names AI transforming mathematics its Breakthrough of the Year",
+    "date": "2026-12-18",
+    "url": "https://www.yna.co.kr/view/AKR20261217191700009",
+    "note": "December 18, 2026. Korean report of the Science choice; translation of Thorp's editorial line quoted in the article; Tao and Strogatz remarks."
+   },
+   {
+    "name": "Dong-A Science — Math world strained as OpenAI and Anthropic race on AI proofs",
+    "date": "2026-12-14",
+    "url": "https://www.dongascience.com/ko/news/81391",
+    "note": "December 14, 2026. OpenAI's December 12 GitHub posting of further proofs including the extended Riemann hypothesis; mathematicians' reactions."
+   },
+   {
+    "name": "Edaily — Oxford scholar on the AI Riemann proof: 'mathematicians will be needed more'",
+    "date": "2026-12-06",
+    "url": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01689206645675896",
+    "note": "December 6, 2026. Marcus du Sautoy's FT column: OpenAI said a customer would need $15 million (about 19.8 billion won) for a Navier-Stokes solution the same way; research funding gap; Association for Human Mathematics."
+   },
+   {
+    "name": "Edaily — Did AI solve the 167-year-old Riemann hypothesis? Korea's Kim Chan-ju says research will change",
+    "date": "2026-11-21",
+    "url": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01095526645648344",
+    "note": "November 21, 2026. James Maynard's 98-99% confidence and 'what we really wanted to know was why it is true'; Kim Chan-ju of Ewha Womans University."
+   },
+   {
+    "name": "SBS — AI solves even the 160-year-old Riemann hypothesis; will human mathematicians become translators?",
+    "date": "2026-12-06",
+    "url": "https://premium.sbs.co.kr/article/3inK3TiJ9b",
+    "note": "December 6, 2026. As of November 26, 1,193 members of the Association for Human Mathematics (launched September), 772 (64.7%) pledged not to use AI in mathematical research."
+   },
+   {
+    "name": "Herald Business — AI 'solved' the Riemann hypothesis; proof passed verification, but a rebuttal says it is not a proof",
+    "date": "2026-11-23",
+    "url": "https://biz.heraldcorp.com/article/10946511",
+    "note": "November 23, 2026. J. L. Nielsen's 16-page rebuttal (PhilArchive) and Zeng Zhizhen's 26-page counter (GitHub; 30 of 1,468,418 items rely on the always-true condition, 38 other assumptions); neither peer-reviewed."
+   },
+   {
+    "name": "YTN — 160-year problems in hours: mathematicians stunned by successive AI proofs",
+    "date": "2026-12-13",
+    "url": "https://www.ytn.co.kr/_ln/0545_202612131757368373",
+    "note": "December 13, 2026. OpenAI's December 12 posting of 12 new manuscripts (extended Riemann hypothesis, ABC conjecture, Schanuel conjecture); Anthropic's December 7 ABC claim; distinction between machine verification and matching the conjecture."
+   },
+   {
+    "name": "ScienceNews — Math's holy grail, the Riemann hypothesis, appears solved with AI's help",
+    "date": "2026-11-23",
+    "url": "https://www.sciencenews.org/article/riemann-hypothesis-solved-math-ai",
+    "note": "November 23, 2026. Joint statement of Lean FRO and the Mathlib Initiative; six weeks of back-and-forth with Claude; Association for Human Mathematics objection."
+   },
+   {
+    "name": "Hankyung — Now the hard problems are AI's job; humans become mathematical archaeologists",
+    "date": "2026-12-06",
+    "url": "https://www.hankyung.com/article/2026120623081",
+    "note": "December 6, 2026. The debate over mathematics as a human activity and the translator/archaeologist role of mathematicians."
+   }
+  ],
+  "factCheck": {
+   "title": "Fact check & sources",
+   "note": "Checked against Science's December 17, 2026 issue (vol. 394, issue 6830) editorial, cover story and contents; Science's articles of November 20 and November 30; the Clay Mathematics Institute's rules (revised September 26, 2018) and coverage of its December 4 statement (math.observer); EL PAÍS of December 17; Anthropic, Nature, Reuters and SiliconANGLE on Claude Conjectures (December 17); and Korean coverage (Yonhap, Dong-A Science, Edaily, SBS, Herald Business, YTN, Hankyung). Verified: Science vol. 394 issue 6830 dated December 17; cover story 'Math's metamorphosis' at p. 1290 and editorial at p. 1279; the Riemann hypothesis posed in 1859, unproved for 167 years, a Clay Millennium Prize Problem with a $1 million award; Alpöge's four-page paper of November 20, 17 million lines of Lean code and an explanation over 250,000 pages; the Lean FRO and Mathlib Initiative joint statement of November 21; dozens of independent checks within a day; Luke Sernau's 300,000-line version of November 25 (over 98% cut); Rohan Arun's more than 100 collaborators removing about 500,000 lines; Shigang Ou's team cutting sections by a third; a 16-year-old solving 100+ open conjectures; Clay rule 4 (refereed publication, two years, general acceptance) and no direct submissions; the December 4 statement and the 'Active' listing of December 15; Terence Tao's windowless-helicopter metaphor and 'Mathematics 2.0'; remarks by Melanie Wood, Tristan Buckmaster and James Maynard (98-99%); Sam Altman's 'hundreds of millions' against the NSF's $233 million for all of mathematics; OpenAI's 10,000 agents for 88 hours on Navier-Stokes, estimated at millions of dollars, and the $15 million (about 19.8 billion won) a customer would need; OpenAI's 12 manuscripts of December 12; Anthropic's eight number theory problems; 270 Claude Conjectures, up to $100 million, $120,000 cash and $100,000 credits per project; 772 of 1,193 Association for Human Mathematics members (64.7%); the Nielsen and Zeng rebuttals (30 of 1,468,418 items, 38 other assumptions). Could not verify: the actual computing cost of the Riemann proof (Alpöge did not disclose it; 'millions of dollars' is an estimate by mathematicians), when a refereed journal will publish, the peer-review results of the Nielsen and Zeng papers, the exact number of OpenAI manuscripts with independent verification, and the 270 count is from launch-day coverage. Science's Breakthrough of the Year is an editorial pick, not a formal endorsement by the mathematics community or a ruling by the Clay institute."
+  },
+  "author": "INSIGHT BRIEF Editorial Desk",
+  "authorRole": "AI & Tech Desk",
+  "cover": {
+   "label": "Science Breakthrough",
+   "word": "17M"
+  },
+  "readMinutes": 7
+ },
+ "zh": {
+  "title": "1700万行、30万行、2年 — 《Science》选出的2026年年度突破",
+  "deck": "1700万行、30万行、2年。2026年12月17日，《Science》将人工智能对数学的变革评为年度突破。本文用数字核对：当黎曼猜想的证明代码从1700万行压缩到30万行时，机器的验证、人类的理解以及克雷数学研究所100万美元奖金的条件，仍然分别挂着不同的门槛。",
+  "summary": [
+   "《Science》于2026年12月17日将“人工智能对数学的变革”评为2026年年度“突破”。候选第二名包括胰腺癌新药 daraxonrasib（500名转移性癌症患者，中位生存期13.2个月，化疗为6.7个月）、让失语者重获语言的脑植入装置、首台核钟以及胶子研究。",
+   "11月20日，Anthropic数学家莱文特·阿尔珀格称与Claude一起证明了黎曼猜想，公开了1700万行Lean代码；11月25日Anthropic发布压缩到30万行的版本。克雷数学研究所12月4日称其为“具有巨大历史意义的时刻”，但通往严格人类理解之路艰难，仍维持同行评审期刊发表、满两年、数学界普遍认可的条件，并将该问题标为Active。",
+   "OpenAI首席执行官萨姆·奥特曼承认在AI证明上花了“数亿美元”，与美国国家科学基金会去年给整个数学领域的2.33亿美元预算相近。人类数学协会1193名会员中有772人（64.7%）宣布在数学研究中不使用AI，也出现了反驳论文，但都未经同行评审。"
+  ],
+  "tags": [
+   "Science",
+   "年度突破",
+   "黎曼猜想",
+   "Lean",
+   "Anthropic",
+   "Claude",
+   "克雷数学研究所",
+   "陶哲轩",
+   "AI数学",
+   "数学证明"
+  ],
+  "body": "2026年12月17日（美国时间），科学期刊《Science》将人工智能（AI）对数学的变革评为年度“突破”（Breakthrough of the Year）（《Science》第394卷第6830期）。计算机没有在证明中找出逻辑错误，与人理解这道证明，是两回事；克雷数学研究所的100万美元奖金，要等这两件事都完成之后才谈得上。\n\n![在昏暗的办公室里，一名研究者坐在桌前注视着满是代码的显示器。左侧墙上的黑板上画着多条曲线和几何图形，桌上和书架上堆着打印好的论文。](assets/img/articles/science-ai-math-proof-17m-300k-20261218.jpg)\n\n## 《Science》选出的2026年突破\n\n《Science》12月17日宣布“人工智能对数学的变革”为2026年最高成就，刊登封面报道《Math's metamorphosis》（汤姆·豪沃思，第1290页）和主编H·霍尔登·索普的社论《Science is more than the answer》（第1279页）。候选第二名包括胰腺癌新药 daraxonrasib（500名患者临床试验，中位生存期13.2个月，化疗为6.7个月）、让失语者重获语言的脑植入装置、首台核钟以及胶子研究（EL PAÍS，2026-12-17）。\n\n《Science》回顾说，几年前聊天机器人连“strawberry”里有多少个r都数不清；并写道，这个孩子在2026年颠覆了数学。\n\n> “如果没有能够把一行行代码变成造福公众知识的人，再重大的成就也意义有限。”\n> —— H·霍尔登·索普，《Science》主编，社论（2026-12-17）\n\n## 1700万行如何变成30万行\n\n11月20日，Anthropic的数学家莱文特·阿尔珀格在个人主页发布了一份4页文件，称“我相信我与Claude一起发现了黎曼猜想的证明”，并公开了1700万行Lean代码，用于形式化验证广义黎曼猜想（《Science》，2026-11-20）。阿尔珀格说，人类可读的解释超过25万页。黎曼猜想由伯恩哈德·黎曼于1859年提出，认为ζ函数的零点全部位于实部为1/2的直线上；它悬而未决167年，是克雷数学研究所七大千禧年难题之一。\n\n第二天，Lean FRO与数学库Mathlib倡议发表联合声明，称“完全确信该证明正确”，一天之内就有数十人用独立工具复现。11月25日，Anthropic的卢克·塞尔瑙发布了压缩到30万行的版本，Lean社区验证并采纳（《Science》，2026-11-30）。\n\n精简也在外部继续。旧金山创业者罗汉·阿伦召集的100多名合作者用AI智能体群删去了约50万行；中国科学院大学的 Shigang Ou 团队在一周内把部分章节压缩到三分之一。一名16岁的参与者用AI解决了100多个未解猜想（同上）。\n\n## 计算机通过了，人还没有\n\n克雷数学研究所12月4日声明称，阿尔珀格的宣布是“具有巨大历史意义的时刻”，但同时说，通往“严格的人类理解”之路将“艰难”。奖金规则（2018年9月修订）要求：在全球公认的同行评审数学期刊发表、发表后满两年、获得全球数学界普遍认可（克雷数学研究所，规则第4条）。研究所不接受直接提交。截至12月15日，其官网仍将黎曼猜想标为“Active（未解决）”，也没有同行评审期刊的发表（math.observer，2026-12-15）。\n\n| 项目 | 数值 | 基准日 |\n| --- | --- | --- |\n| 黎曼猜想提出 | 1859年，167年未解 | Science, 2026-12-17 |\n| 首次公开的Lean代码 | 1700万行 → 30万行 | 2026-11-20·11-25 |\n| 人类可读的解释 | 超过25万页 | Science, 2026-11-20 |\n| 千禧年奖金 | 100万美元，期刊发表+2年+数学界认可 | 克雷规则，2018-09-26 |\n| 克雷研究所状态 | Active（未解决） | 2026-12-15 |\n\n数学家为什么要求解释，可以从菲尔兹奖得主陶哲轩的比喻看出：“AI就像一架没有窗户的直升机。直接飞到瀑布前，拍一张照片就回去”（EL PAÍS）。验证和知道“为什么”是两回事。陶哲轩把判断哪些证明重要的任务称为“数学2.0”。\n\n## 谁出钱，什么被挤出\n\n钱由公司出。索普在社论中说，OpenAI首席执行官萨姆·奥特曼承认在AI证明上花了“数亿美元”，这和美国国家科学基金会（NSF）去年给整个数学领域的2.33亿美元预算差不多（《Science》，2026-12-17）。EL PAÍS报道，OpenAI在纳维-斯托克斯方程上投入了1万个AI智能体、运转88小时，费用估计数百万美元。牛津大学的马库斯·杜·索托伊在《金融时报》专栏中称，OpenAI说客户若用同样方法需要1500万美元（约198亿韩元）（Edaily，2026-12-06）。\n\n速度也上来了。OpenAI 9月声称解决了纳维-斯托克斯方程，12月12日又公开了包含广义黎曼猜想、ABC猜想等内容的12篇文稿（东亚科学，2026-12-14）。颁奖前一周，Anthropic称解决了8个数论问题后，OpenAI随即发表了同一领域的解法（EL PAÍS）。这套方式也正走向数学之外：12月17日，Anthropic公开了270条生物学“Claude猜想”，并向验证它们的科学家提供最多1亿美元研究经费（每个项目12万美元现金和10万美元Claude额度）。目前还没有在任何活体生物中得到证实（Nature、Reuters）。\n\n也有另一面的数字。9月成立的“人类数学协会”（AHM）称，截至11月26日，1193名会员中有772人（64.7%）宣布在数学研究中不使用AI（SBS，2026-12-06）。纽约大学的特里斯坦·巴克马斯特说AI“正在毁掉这门学科”，哈佛大学的梅拉妮·伍德则称这是“难以置信的变革的开端”（EL PAÍS）。牛津大学的詹姆斯·梅纳德认为证明正确的可能性为98~99%，但说“我们真正想知道的是它为什么成立”（Edaily，2026-11-21）。梨花女子大学物理学教授 Kim Chan-ju认为，如果是不需要新的调查或数据、仅靠逻辑推进的研究，AI也可能独立完成（同上）。\n\n也有反驳论文。J·L·尼尔森主张代码中的几何条件对任何输入都被定义为“真”；马来西亚UCSI大学的 Zeng Zhizhen则反驳说，146万8418个条目中依赖该条件的只有30个，核心由另外38个假设证明。两篇都未经同行评审（Herald Business）。\n\n## 读者可以查的地方\n\n在克雷数学研究所的千禧年难题页面，可以看到黎曼猜想是否仍为“Active”，也能读到奖金规则原文；《Science》社论（DOI 10.1126/science.aeo8932）、Lean社区的验证记录以及精简版仓库（github.com/lsernau/grh-lean）也都公开。下一步要观察的是同行评审期刊的发表、随后开始的两年，以及人类可读解释的出现。\n\n局限也很清楚。阿尔珀格没有公布计算成本，“数百万美元”只是估计。尼尔森和 Zeng Zhizhen 的反驳与再反驳都未经同行评审，OpenAI的文稿中也只有一部分完成了独立验证。《Science》的选择是编辑部的判断，不是数学界的认可。",
+  "sources": [
+   {
+    "name": "《Science》— Science is more than the answer（H·霍尔登·索普社论，394(6830):1279）",
+    "date": "2026-12-17",
+    "url": "https://www.science.org/doi/full/10.1126/science.aeo8932",
+    "note": "2026-12-17。Science第394卷第6830号社论（第1279页）。宣布AI对数学的变革为2026年年度突破，“42”的比喻、陶哲轩“没有窗户的直升机”、奥特曼“数亿美元”、NSF给数学全领域的2.33亿美元，以及本文所引原句。"
+   },
+   {
+    "name": "《Science》— 第394卷第6830期目录（2026-12-17）：Math's metamorphosis（T·豪沃思，第1290页）",
+    "date": "2026-12-17",
+    "url": "https://www.science.org/cms/asset/cc272cd3-2700-4c25-a7f2-9a88692c9e0e/science.2026.394.issue-6830.toc.pdf",
+    "note": "2026-12-17。第394卷第6830期目录：年度突破、167年未解的黎曼猜想、封面报道第1290页、社论第1279页。"
+   },
+   {
+    "name": "《Science》— AI may have solved math's greatest mystery. Can humans understand the answer?",
+    "date": "2026-11-20",
+    "url": "https://www.science.org/content/article/ai-may-have-solved-math-s-greatest-mystery-can-humans-understand-answer",
+    "note": "2026-11-20。阿尔珀格4页文件与1700万行Lean代码（广义黎曼猜想）、超过25万页的解释、1859年猜想、纳维-斯托克斯与欧拉方程的进展、计算成本估计数百万美元。"
+   },
+   {
+    "name": "《Science》— Inside the global effort to make sense of AI's massive Riemann proof",
+    "date": "2026-11-30",
+    "url": "https://www.science.org/content/article/inside-global-effort-make-sense-ai-s-massive-riemann-proof",
+    "note": "2026-11-30。一天内独立验证、卢克·塞尔瑙30万行版本（压缩98%以上）、罗汉·阿伦百余名合作者删去约50万行、欧世刚团队压缩三分之一、16岁参与者解决100多个未解猜想。"
+   },
+   {
+    "name": "克雷数学研究所 — 千禧年大奖难题规则（2018-09-26修订）",
+    "date": "2018-09-26",
+    "url": "https://www.claymath.org/millennium-problems/rules/",
+    "note": "第4条：在合格刊物（全球公认的同行评审数学期刊）发表、发表后满两年、获全球数学界普遍认可；不接受直接提交（第1条）。"
+   },
+   {
+    "name": "math.observer — 克雷数学研究所关于黎曼猜想声明的报道",
+    "date": "2026-12-15",
+    "url": "https://math.observer/breakthroughs/cmi-riemann-hypothesis-statement-2026/",
+    "note": "2026-12-15。克雷研究所12月4日声明（“具有巨大历史意义的时刻”；通往严格人类理解之路艰难）；黎曼猜想仍标为Active；无同行评审发表。"
+   },
+   {
+    "name": "EL PAÍS — 颠覆数学的AI被选为年度科学里程碑",
+    "date": "2026-12-17",
+    "url": "https://english.elpais.com/science-tech/2026-12-17/ai-that-turned-mathematics-upside-down-named-scientific-milestone-of-the-year.html",
+    "note": "2026-12-17。候选第二名、167年、OpenAI一万个智能体88小时·数百万美元、陶哲轩的比喻与“数学2.0”、伍德与巴克马斯特。"
+   },
+   {
+    "name": "Anthropic — 推出 Claude Conjectures",
+    "date": "2026-12-17",
+    "url": "https://www.anthropic.com/conjectures",
+    "note": "2026-12-17。Claude Conjectures生物学目录、最多1亿美元资助、每个项目12万美元现金（含最高2万美元间接费）和10万美元Claude额度、1月第一周开始评审、活体生物未证实。"
+   },
+   {
+    "name": "Nature — Anthropic发布数百条AI生物学“猜想”，并出资1亿美元检验",
+    "date": "2026-12-17",
+    "url": "https://www.nature.com/articles/d41586-026-04156-y",
+    "note": "2026-12-17。数百条生物学猜想、无活体证实、技术报告未经同行评审。"
+   },
+   {
+    "name": "Reuters（Yahoo）— Anthropic向科学家提供最多1亿美元资助检验生物学“猜想”",
+    "date": "2026-12-17",
+    "url": "https://tech.yahoo.com/ai/claude/articles/anthropic-offers-scientists-100-million-182036747.html",
+    "note": "2026-12-17。两个月内数千个Claude智能体、最多1亿美元、每个项目12万美元现金和10万美元额度、1月开始评审。"
+   },
+   {
+    "name": "SiliconANGLE — Anthropic推出Claude Conjectures生物学目录，资助最多1亿美元",
+    "date": "2026-12-17",
+    "url": "https://siliconangle.com/2026/12/17/anthropic-launches-claude-conjectures-biology-catalog-with-up-to-100m-in-grants/",
+    "note": "2026-12-17。发布时目录内列有270条猜想。"
+   },
+   {
+    "name": "联合通讯社 — 《Science》“年度创新”是改变数学的人工智能",
+    "date": "2026-12-18",
+    "url": "https://www.yna.co.kr/view/AKR20261217191700009",
+    "note": "2026-12-18。韩国对Science评选的报道；本文所引索普社论原句的译文；陶哲轩、斯特罗加茨发言。"
+   },
+   {
+    "name": "东亚科学 — AI“数学难题抢答”之争令数学界头疼",
+    "date": "2026-12-14",
+    "url": "https://www.dongascience.com/ko/news/81391",
+    "note": "2026-12-14。OpenAI 12月12日在GitHub公开包含广义黎曼猜想的更多证明；数学界反应。"
+   },
+   {
+    "name": "Edaily — 解开黎曼猜想的AI，牛津学者称“更需要数学家”",
+    "date": "2026-12-06",
+    "url": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01689206645675896",
+    "note": "2026-12-06。杜·索托伊在《金融时报》专栏：OpenAI称客户若用同样方法解决纳维-斯托克斯需要1500万美元（约198亿韩元）；研究经费差距；人类数学协会。"
+   },
+   {
+    "name": "Edaily — “AI解开167年难题黎曼猜想？”世界数学界哗然，韩国教授 Kim Chan-ju 称研究方式将变",
+    "date": "2026-11-21",
+    "url": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01095526645648344",
+    "note": "2026-11-21。梅纳德98~99%的把握与“我们真正想知道的是它为什么成立”；梨花女子大学 Kim Chan-ju 教授。"
+   },
+   {
+    "name": "SBS — 连160年难题黎曼猜想也被AI解开，人类数学家会沦为翻译吗",
+    "date": "2026-12-06",
+    "url": "https://premium.sbs.co.kr/article/3inK3TiJ9b",
+    "note": "2026-12-06。截至11月26日，人类数学协会（9月成立）1193名会员中772人（64.7%）宣布在数学研究中不使用AI。"
+   },
+   {
+    "name": "Herald Business — 称解开黎曼猜想的AI：验证通过，却有“不是证明”的反驳",
+    "date": "2026-11-23",
+    "url": "https://biz.heraldcorp.com/article/10946511",
+    "note": "2026-11-23。尼尔森16页反驳文（PhilArchive）与曾志真26页再反驳（GitHub；146万8418项中30项依赖“恒真”条件，另38个假设证明核心）；均未经同行评审。"
+   },
+   {
+    "name": "YTN — 160年难题数小时告破？AI接连“证明”震动数学界",
+    "date": "2026-12-13",
+    "url": "https://www.ytn.co.kr/_ln/0545_202612131757368373",
+    "note": "2026-12-13。OpenAI 12月12日公开12篇新文稿（广义黎曼猜想、ABC猜想、沙努埃尔猜想）；Anthropic 12月7日ABC猜想声明；机器验证与命题一致的区分。"
+   },
+   {
+    "name": "ScienceNews — 数学圣杯黎曼猜想似在AI帮助下告破",
+    "date": "2026-11-23",
+    "url": "https://www.sciencenews.org/article/riemann-hypothesis-solved-math-ai",
+    "note": "2026-11-23。Lean FRO与Mathlib倡议联合声明；与Claude数月、六周往返；人类数学协会反对声明。"
+   },
+   {
+    "name": "韩国经济 — 如今难题归AI，人类成为翻检证明的数学考古学家",
+    "date": "2026-12-06",
+    "url": "https://www.hankyung.com/article/2026120623081",
+    "note": "2026-12-06。把数学视为人类活动的争论与数学家“翻译者/考古学家”角色的讨论。"
+   }
+  ],
+  "factCheck": {
+   "title": "事实核查与出处",
+   "note": "对照了《Science》2026年12月17日刊（第394卷第6830期）社论、封面报道与目录，《Science》11月20日、11月30日报道，克雷数学研究所规则原文（2018年9月26日修订）与其12月4日声明的报道（math.observer），EL PAÍS 12月17日文章，Anthropic、Nature、Reuters、SiliconANGLE的Claude Conjectures报道（12月17日），以及韩国媒体报道（联合通讯社、东亚科学、Edaily、SBS、Herald Business、YTN、韩国经济）。已核实：Science第394卷第6830期日期12月17日，封面报道'Math's metamorphosis'第1290页、社论第1279页；黎曼猜想1859年提出、167年未解、克雷研究所千禧年难题、奖金100万美元；阿尔珀格11月20日4页文件、1700万行Lean代码、超过25万页的解释；11月21日Lean FRO与Mathlib倡议联合声明；一天内数十人独立验证；11月25日卢克·塞尔瑙30万行版（压缩98%以上）；罗汉·阿伦100多名合作者删去约50万行；欧世刚团队把部分章节压缩到三分之一；16岁参与者解决100多个未解猜想；克雷规则第4条（同行评审期刊发表、2年、普遍认可）与不接受直接提交；12月4日声明与12月15日仍标'Active'；陶哲轩“没有窗户的直升机”与“数学2.0”；伍德、巴克马斯特、梅纳德（98~99%）的发言；奥特曼“数亿美元”与NSF给数学全领域的2.33亿美元；OpenAI在纳维-斯托克斯投入一万个智能体88小时、数百万美元估计、客户需1500万美元（约198亿韩元）；OpenAI 12月12日12篇文稿；Anthropic数论问题8个；Claude Conjectures 270条、最多1亿美元、每个项目12万美元现金和10万美元额度；人类数学协会1,193名会员中772人（64.7%）；尼尔森与 Zeng Zhizhen 的反驳（146万8418项中30项、另38个假设）。未能确认：黎曼证明的实际计算成本（阿尔珀格未公开，“数百万美元”是数学家的估计）、同行评审期刊的发表时间、尼尔森与 Zeng Zhizhen 论文的同行评审结果、OpenAI文稿中完成独立验证的确切数量，270条为发布当日报道口径。《Science》的年度突破是编辑部评选，不是数学界的正式认可，也不是克雷数学研究所的裁定。"
+  },
+  "author": "INSIGHT BRIEF 编辑部",
+  "authorRole": "AI·科技组",
+  "cover": {
+   "label": "Science Breakthrough",
+   "word": "17M"
+  },
+  "readMinutes": 7
+ },
+ "ja": {
+  "title": "1700万行、30万行、2年 — Scienceが選んだ2026年のブレークスルー",
+  "deck": "1700万行、30万行、2年。2026年12月17日、Scienceは人工知能による数学の変革を年間ブレークスルーに選んだ。本稿は、リーマン予想の証明コードが1700万行から30万行に縮む間にも、機械の検証、人間の理解、クレイ数学研究所の100万ドル賞の条件はそれぞれ別に掛かっていることを数字で突き合わせた。",
+  "summary": [
+   "Scienceは2026年12月17日、「人工知能による数学の変革」を2026年の「ブレークスルー」に選んだ。次点は膵臓がん新薬ダラクソンラシブ（転移性がん患者500人、中央生存13.2か月対化学療法6.7か月）、言葉を取り戻させた脳インプラント、初の核時計、グルーオン研究だった。",
+   "11月20日、Anthropicの数学者レベント・アルポーゲがクロードとともにリーマン予想を証明したとして1700万行のLeanコードを公開し、11月25日にAnthropicが30万行（98%以上短縮）の版を出した。クレイ数学研究所は12月4日に「歴史的意義を持つ瞬間」としつつ、厳密な人間の理解までは過酷な道だと述べ、査読誌掲載・2年経過・数学界の承認という規則を維持して問題をActiveのままにしている。",
+   "OpenAIのサム・アルトマンCEOはAIによる証明に「数億ドル」を使ったと認め、昨年アメリカ国立科学財団が数学全体に配分した2億3300万ドルと同程度だった。人間数学協会の会員1193人中772人（64.7%）が数学研究にAIを使わないと宣言し、反論文も出たが査読前だ。"
+  ],
+  "tags": [
+   "Science",
+   "年間ブレークスルー",
+   "リーマン予想",
+   "Lean",
+   "Anthropic",
+   "Claude",
+   "クレイ数学研究所",
+   "テレンス・タオ",
+   "AI数学",
+   "数学の証明"
+  ],
+  "body": "2026年12月17日（米国時間）、科学誌Scienceは今年の「ブレークスルー（Breakthrough of the Year）」に人工知能（AI）による数学の変革を選んだ（Science第394巻6830号）。コンピューターが証明の誤りを見つけなかったことと、人がその証明を理解することは別のことであり、クレイ数学研究所の100万ドル賞はその両方が終わってから初めて掛かる。\n\n![暗い研究室内で、研究者がコードの並ぶモニターを見ながら机に向かって座っている。左の壁の黒板にはいくつもの曲線と図形が描かれ、机と書棚には印刷した論文の束が積まれている。](assets/img/articles/science-ai-math-proof-17m-300k-20261218.jpg)\n\n## Scienceが選んだ2026年のブレークスルー\n\nScienceは12月17日、「人工知能による数学の変革」を2026年最高の成果と宣言し、カバーストーリー「Math's metamorphosis」（トム・ハワース、1290ページ）と編集長H・ホールデン・ソープの社説「Science is more than the answer」（1279ページ）を掲載した。次点には膵臓がん新薬ダラクソンラシブ（臨床500人、中央生存13.2か月対化学療法6.7か月）、言葉を取り戻させた脳インプラント、初の核時計、グルーオン研究が並んだ（EL PAÍS、2026-12-17）。\n\nScienceは数年前までチャットボットが「strawberry」のrの数を数えられなかったことを振り返り、その子どもが2026年に数学をひっくり返したと書いた。\n\n> 「コードの一行一行を公益に資する知識に変えられる人間がいなければ、画期的な成果もほとんど意味を持たない。」\n> — H・ホールデン・ソープ、Science編集長、社説（2026-12-17）\n\n## 1700万行が30万行になるまで\n\n11月20日、Anthropicの数学者レベント・アルポーゲが個人サイトに4ページの文書を載せ、「クロードとともにリーマン予想の証明を発見したと信じている」と述べ、一般化リーマン予想を検証する1700万行の「Lean（リーン）」コードを公開した（Science、2026-11-20）。人の読める説明は25万ページを超えるという。リーマン予想は1859年、ベルンハルト・リーマンがゼータ関数の零点がすべて実部1/2の直線上にあると提唱した予想で、167年未解決のままクレイ数学研究所の7大ミレニアム問題の一つとなっている。\n\n翌日、Lean FROとライブラリMathlibのイニシアチブは「証明は正しいと全面的に確信している」と共同声明を出し、1日で数十人が独立したツールで再現した。11月25日にはAnthropicのルーク・サーノーが30万行に縮めた版を公開し、Leanコミュニティが検証して受け入れた（Science、2026-11-30）。\n\n短縮は外でも続いた。サンフランシスコの起業家ローハン・アルンが集めた100人余りの協力者は、AIエージェントの群れで約50万行を取り除き、中国科学院大学のシガン・オウのチームは一部の区間を1週間で3分の1に縮めた。16歳の参加者はAIで未解決の予想を100件以上解いた（同記事）。\n\n## コンピューターは通った、人はまだ\n\nクレイ数学研究所は12月4日の声明で、アルポーゲの発表を「途方もない歴史的意義を持つ瞬間」としつつ、「厳密な人間の理解」に至る道は「過酷」だと書いた。賞の規則（2018年9月改定）は、世界的に権威ある査読数学誌への掲載、掲載から2年の経過、世界の数学界による一般的な承認をすべて求める（クレイ数学研究所、規則第4条）。研究所は直接の提出を受け付けない。12月15日時点で公式サイトはリーマン予想を依然「Active（未解決）」と表示し、査読誌への掲載もない（math.observer、2026-12-15）。\n\n| 項目 | 値 | 基準日 |\n| --- | --- | --- |\n| リーマン予想の提唱 | 1859年、167年未解決 | Science, 2026-12-17 |\n| 最初に公開されたLeanコード | 1700万行 → 30万行 | 2026-11-20・11-25 |\n| 人が読む説明 | 25万ページ超 | Science, 2026-11-20 |\n| ミレニアム賞 | 100万ドル、査読誌掲載+2年+数学界の承認 | クレイ規則、2018-09-26 |\n| クレイ研究所の状態 | Active（未解決） | 2026-12-15 |\n\n数学者が説明を求める理由は、フィールズ賞受賞者テレンス・タオの比喩にある。「AIは窓のないヘリコプターのようだ。滝の前まで飛んでいって写真を一枚撮り、帰ってくる」（EL PAÍS）。検証することと「なぜ」を知ることは別だ。タオは、どの証明が重要かを見分ける仕事を「数学2.0」と呼んだ。\n\n## 誰が払い、何が押しのけられるか\n\n費用は企業が払った。ソープ編集長は社説で、OpenAIのサム・アルトマンCEOがAIによる証明に「数億ドル」を使ったと認めたと伝え、これは昨年美国国立科学財団（NSF）が数学全体に配分した2億3300万ドルと同程度だと書いた（Science、2026-12-17）。EL PAÍSは、OpenAIがナビエ・ストークス方程式にAIエージェント1万個を88時間投入し、費用は数百万ドルと推定されると報じた。オックスフォード大のマーカス・デュ・ソートイ教授はフィナンシャル・タイムズの寄稿で、OpenAIが同じ手法を望む顧客には1500万ドル（約198億ウォン）がかかると述べたと伝えられている（Edaily、2026-12-06）。\n\n速度も付いた。OpenAIは9月にナビエ・ストークス方程式の解決を主張し、12月12日には一般化リーマン予想やABC予想などを含む論文12本を公開した（東亜サイエンス、2026-12-14）。受賞の直前の週には、Anthropicが数論の重要問題8件を解いたと発表すると、OpenAIが同じ分野の解を出した（EL PAÍS）。同じ動きは数学の外にも広がる。Anthropicは12月17日、生物学の「クロード予想」270件を公開し、それを検証する科学者に最大1億ドルの研究費（プロジェクト当たり現金12万ドル・クレジット10万ドル）を用意した。生きた生物で確認されたものはまだない（Nature、Reuters）。\n\n反対側の数字もある。9月に発足した「人間数学協会」（AHM）は11月26日時点で、会員1193人のうち772人（64.7%）が数学研究にAIを使わないと宣言した（SBS、2026-12-06）。NYUのトリスタン・バックマスターはAIが「学問を破壊している」といい、ハーバード大のメラニー・ウッドは「信じがたい変革の始まり」と評した（EL PAÍS）。オックスフォード大のジェームズ・メイナード教授は証明が正しい可能性を98〜99%とみつつ、「本当に知りたかったのは『なぜ』成り立つかだった」と語った（Edaily、2026-11-21）。梨花女子大学の物理学教授キム・チャンジュは「新しい調査やデータなしに論理だけで進める研究なら、AIが独立して完成させることもありうる」とみる（同記事）。\n\n反論論文もある。J・L・ニールセンはコードの幾何条件があらゆる入力に対して「真」と定義されていると主張し、マレーシアUCSI大学のゼン・ジージェンは146万8418項目のうちその条件に頼るのは30項目だけで、核心は別の仮定38個で証明されると反論した。どちらも査読前だ（ヘラルド経済）。\n\n## 読者が確かめられる場所\n\nクレイ数学研究所のミレニアム問題のページでは、リーマン予想がまだ「Active」かどうかと規則の原文を見られる。Scienceの社説（DOI 10.1126/science.aeo8932）、Leanコミュニティの検証記録、短縮版のリポジトリ（github.com/lsernau/grh-lean）も公開されている。次に見るのは査読誌への掲載、そこから始まる2年、そして人が読める説明の登場だ。\n\n限界もはっきりしている。アルポーゲは計算費用を明かしておらず、「数百万ドル」は推定だ。ニールセンとゼンの反論・再反論は査読前で、OpenAIの論文のうち独立した検証まで終わったのは一部にすぎない。Scienceの選択も編集部の判断であり、数学界の承認ではない。",
+  "sources": [
+   {
+    "name": "Science — Science is more than the answer（H・ホールデン・ソープ社説、394(6830):1279）",
+    "date": "2026-12-17",
+    "url": "https://www.science.org/doi/full/10.1126/science.aeo8932",
+    "note": "2026-12-17。Science第394巻6830号社説（1279ページ）。AIによる数学の変革を2026年のブレークスルーと宣言、「42」の比喩、テレンス・タオの「窓のないヘリコプター」、アルトマン「数億ドル」、NSFの数学全体への2億3300万ドル、本文所引の原句。"
+   },
+   {
+    "name": "Science — 第394巻6830号目次（2026-12-17）：Math's metamorphosis（T・ハワース、1290ページ）",
+    "date": "2026-12-17",
+    "url": "https://www.science.org/cms/asset/cc272cd3-2700-4c25-a7f2-9a88692c9e0e/science.2026.394.issue-6830.toc.pdf",
+    "note": "2026-12-17。第394巻6830号目次：年間ブレークスルー、167年未解決のリーマン予想、カバーストーリー1290ページ、社説1279ページ。"
+   },
+   {
+    "name": "Science — AI may have solved math's greatest mystery. Can humans understand the answer?",
+    "date": "2026-11-20",
+    "url": "https://www.science.org/content/article/ai-may-have-solved-math-s-greatest-mystery-can-humans-understand-answer",
+    "note": "2026-11-20。アルポーゲの4ページ文書と1700万行のLeanコード（一般化リーマン予想）、25万ページ超の説明、1859年の予想、ナビエ・ストークス・オイラー方程式の進展、計算費用は数百万ドルと推定。"
+   },
+   {
+    "name": "Science — Inside the global effort to make sense of AI's massive Riemann proof",
+    "date": "2026-11-30",
+    "url": "https://www.science.org/content/article/inside-global-effort-make-sense-ai-s-massive-riemann-proof",
+    "note": "2026-11-30。1日以内の独立検証、ルーク・サーノーの30万行版（98%以上短縮）、ローハン・アルンの100人余りが約50万行を削除、シガン・オウのチームが3分の1に短縮、16歳が100件超の未解決予想を解決。"
+   },
+   {
+    "name": "クレイ数学研究所 — ミレニアム賞問題の規則（2018-09-26改定）",
+    "date": "2018-09-26",
+    "url": "https://www.claymath.org/millennium-problems/rules/",
+    "note": "第4条：世界的に権威ある査読数学誌（Qualifying Outlet）への掲載、掲載から2年以上の経過、世界の数学界による一般的承認。直接の提出は受け付けない（第1条）。"
+   },
+   {
+    "name": "math.observer — クレイ数学研究所のリーマン予想声明に関する報道",
+    "date": "2026-12-15",
+    "url": "https://math.observer/breakthroughs/cmi-riemann-hypothesis-statement-2026/",
+    "note": "2026-12-15。クレイ研究所の12月4日声明（「途方もない歴史的意義を持つ瞬間」、厳密な人間の理解への道は過酷）、リーマン予想は依然Active、査読誌掲載なし。"
+   },
+   {
+    "name": "EL PAÍS — 数学を覆したAI、年間科学ハイライトに選出",
+    "date": "2026-12-17",
+    "url": "https://english.elpais.com/science-tech/2026-12-17/ai-that-turned-mathematics-upside-down-named-scientific-milestone-of-the-year.html",
+    "note": "2026-12-17。次点候補、167年、OpenAIの1万エージェント88時間・数百万ドル、タオの比喩と「数学2.0」、ウッドとバックマスター。"
+   },
+   {
+    "name": "Anthropic — Claude Conjectures 公開",
+    "date": "2026-12-17",
+    "url": "https://www.anthropic.com/conjectures",
+    "note": "2026-12-17。Claude Conjecturesの生物学カタログ、最大1億ドルの助成、プロジェクト当たり現金12万ドル（間接費最大2万ドル含む）とClaudeクレジット10万ドル、1月第1週から審査、生きた生物では未確認。"
+   },
+   {
+    "name": "Nature — Anthropicが数百件のAI生物学「予想」を公開、検証に1億ドル提供",
+    "date": "2026-12-17",
+    "url": "https://www.nature.com/articles/d41586-026-04156-y",
+    "note": "2026-12-17。数百件の生物学的予想、生きた生物での確認なし、技術報告は査読前。"
+   },
+   {
+    "name": "Reuters（Yahoo）— Anthropic、生物学「予想」検証の科学者に最大1億ドルの助成",
+    "date": "2026-12-17",
+    "url": "https://tech.yahoo.com/ai/claude/articles/anthropic-offers-scientists-100-million-182036747.html",
+    "note": "2026-12-17。2か月間で数千のClaudeエージェント、最大1億ドル、プロジェクト当たり現金12万ドルとクレジット10万ドル、1月から審査。"
+   },
+   {
+    "name": "SiliconANGLE — Anthropic、最大1億ドル助成付きClaude Conjectures生物学カタログ公開",
+    "date": "2026-12-17",
+    "url": "https://siliconangle.com/2026/12/17/anthropic-launches-claude-conjectures-biology-catalog-with-up-to-100m-in-grants/",
+    "note": "2026-12-17。公開時点のカタログに270件。"
+   },
+   {
+    "name": "聯合ニュース — Science「今年の革新」は数学を変える人工知能",
+    "date": "2026-12-18",
+    "url": "https://www.yna.co.kr/view/AKR20261217191700009",
+    "note": "2026-12-18。韓国によるScience選定の報道、本文所引のソープ社説の翻訳、タオ・ストロガッツの発言。"
+   },
+   {
+    "name": "東亜サイエンス — AI「数学難問解き」競争で数学界が悲鳴",
+    "date": "2026-12-14",
+    "url": "https://www.dongascience.com/ko/news/81391",
+    "note": "2026-12-14。OpenAIが12月12日にGitHubで公開した一般化リーマン予想を含む追加証明、数学界の反応。"
+   },
+   {
+    "name": "Edaily — リーマン予想を解いたAI、オックスフォードの碩学「数学者はむしろ必要になる」",
+    "date": "2026-12-06",
+    "url": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01689206645675896",
+    "note": "2026-12-06。デュ・ソートイのFT寄稿：OpenAIは同じ方法を望む顧客に1500万ドル（約198億ウォン）が必要と述べた、研究費格差、人間数学協会。"
+   },
+   {
+    "name": "Edaily — 「AIが167年の難問リーマン予想を解いたか」世界の数学界騒然、韓国の教授「研究方式が変わる」",
+    "date": "2026-11-21",
+    "url": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01095526645648344",
+    "note": "2026-11-21。メイナードの98〜99%の確信と「本当に知りたかったのはなぜ成り立つか」、梨花女子大学キム・チャンジュ教授。"
+   },
+   {
+    "name": "SBS — 160年の難問リーマン予想まで解いたAI、人間の数学者は翻訳者に転落するか",
+    "date": "2026-12-06",
+    "url": "https://premium.sbs.co.kr/article/3inK3TiJ9b",
+    "note": "2026-12-06。11月26日時点で人間数学協会（9月発足）の会員1193人中772人（64.7%）が数学研究にAIを使わないと宣言。"
+   },
+   {
+    "name": "Herald Business — リーマン予想を「解いた」AI、検証は通過したが「証明ではない」との反論",
+    "date": "2026-11-23",
+    "url": "https://biz.heraldcorp.com/article/10946511",
+    "note": "2026-11-23。ニールセンの16ページ反論文（PhilArchive）とゼン・ジージェンの26ページ再反論（GitHub、146万8418項目のうち30項目が「常に真」条件に依存、別の仮定38個で核心を証明）、いずれも査読前。"
+   },
+   {
+    "name": "YTN — 160年の難問も数時間で、AIの相次ぐ「証明」に数学界に衝撃",
+    "date": "2026-12-13",
+    "url": "https://www.ytn.co.kr/_ln/0545_202612131757368373",
+    "note": "2026-12-13。OpenAIが12月12日に公開した新稿12本（一般化リーマン予想、ABC予想、シャヌエル予想）、Anthropicの12月7日ABC主張、機械検証と命題一致の区別。"
+   },
+   {
+    "name": "ScienceNews — 数学の聖杯リーマン予想、AIの助けで解決か",
+    "date": "2026-11-23",
+    "url": "https://www.sciencenews.org/article/riemann-hypothesis-solved-math-ai",
+    "note": "2026-11-23。Lean FROとMathlibイニシアチブの共同声明、Claudeとの数か月・6週間の往復、人間数学協会の反対声明。"
+   },
+   {
+    "name": "韓国経済 — 難問はAIの仕事に、人間は証明を掘り起こす数学考古学者になる",
+    "date": "2026-12-06",
+    "url": "https://www.hankyung.com/article/2026120623081",
+    "note": "2026-12-06。数学を人間の活動とみなす議論と、数学者の「翻訳者・考古学者」役割をめぐる論争。"
+   }
+  ],
+  "factCheck": {
+   "title": "ファクトチェックと出典",
+   "note": "Science 2026年12月17日号（第394巻6830号）の社説・カバーストーリー・目次、Scienceの11月20日・11月30日記事、クレイ数学研究所の規則原文（2018年9月26日改定）と12月4日声明の報道（math.observer）、EL PAÍS 12月17日記事、Anthropic・Nature・Reuters・SiliconANGLEのClaude Conjectures報道（12月17日）、韓国メディア（聯合ニュース・東亜サイエンス・Edaily・SBS・Herald Business・YTN・韓国経済）と突き合わせた。確認した値：Science第394巻6830号12月17日、カバーストーリー'Math's metamorphosis'1290ページ・社説1279ページ、リーマン予想1859年提唱・167年未解決・クレイ数学研究所ミレニアム問題・賞金100万ドル、アルポーゲ11月20日の4ページ文書・1700万行のLeanコード・25万ページ超の説明、11月21日のLean FRO・Mathlibイニシアチブ共同声明、1日で数十人が独立検証、11月25日のルーク・サーノー30万行版（98%以上短縮）、ローハン・アルンの100人余りが約50万行を削除、シガン・オウのチームが一部区間を3分の1に短縮、16歳が未解決予想100件超を解決、クレイ規則第4条（査読誌掲載・2年・一般的承認）と直接提出不可、12月4日声明と12月15日時点の'Active'表示、テレンス・タオの「窓のないヘリコプター」と「数学2.0」、ウッド・バックマスター・メイナード（98〜99%）の発言、アルトマン「数億ドル」とNSFの数学全体2億3300万ドル、OpenAIのナビエ・ストークス1万エージェント88時間・数百万ドル推定・顧客1500万ドル（約198億ウォン）、OpenAIの12月12日論文12本、Anthropicの数論問題8件、Claude Conjectures 270件・最大1億ドル・プロジェクト当たり現金12万ドルとクレジット10万ドル、人間数学協会1193人中772人（64.7%）、ニールセンとゼンの反論（146万8418項目中30項目、別の仮定38個）。確認できなかったこと：リーマン証明の実際の計算費用（アルポーゲは非公開、「数百万ドル」は数学者の推定）、査読誌掲載の時期、ニールセンとゼンの論文の査読結果、OpenAI論文のうち独立検証が終わった正確な本数、270件は公開当日の報道時点。Scienceの年間ブレークスルーは編集部の選定であり、数学界の公式な承認やクレイ数学研究所の判定ではない。"
+  },
+  "author": "INSIGHT BRIEF 編集部",
+  "authorRole": "AI・テックチーム",
+  "cover": {
+   "label": "Science Breakthrough",
+   "word": "17M"
+  },
+  "readMinutes": 7
+ }
+}
