@@ -56,19 +56,19 @@ UI = {
     "ko": {"summary": "핵심 요약", "top": "TOP STORY", "read": lambda n: f"{n}분 읽기",
            "caption": "리포트", "investigate": "이어지는 단서가 있나요?",
            "tip": "기사에 대한 정정 요청이나 추가 제보를 보내 주세요. 제보자의 신원은 공개하지 않습니다.",
-           "tip_cta": "제보하기"},
+           "tip_cta": "제보하기", "toc": "기사 목차"},
     "en": {"summary": "Key points", "top": "TOP STORY", "read": lambda n: f"{n} min read",
            "caption": "report", "investigate": "Have a lead for us?",
            "tip": "Send corrections or additional tips about this story. We do not publish the identity of tipsters.",
-           "tip_cta": "Send a tip"},
+           "tip_cta": "Send a tip", "toc": "Article contents"},
     "zh": {"summary": "核心摘要", "top": "TOP STORY", "read": lambda n: f"阅读 {n} 分钟",
            "caption": "报道", "investigate": "还有后续线索吗？",
            "tip": "关于本篇报道的更正请求或补充线索，欢迎发送给我们。举报者身份不予公开。",
-           "tip_cta": "提交线索"},
+           "tip_cta": "提交线索", "toc": "文章目录"},
     "ja": {"summary": "要点まとめ", "top": "TOP STORY", "read": lambda n: f"{n}分で読めます",
            "caption": "レポート", "investigate": "続く手がかりはありますか？",
            "tip": "この記事への訂正依頼や追加の情報提供はメールでお寄せください。提供者の身元は公開しません。",
-           "tip_cta": "情報提供"},
+           "tip_cta": "情報提供", "toc": "記事の目次"},
 }
 
 MONTHS_EN = ("January", "February", "March", "April", "May", "June", "July",
@@ -492,7 +492,7 @@ def article_html(site, a, lang="ko"):
         + next_path_block(a, lang)
         + related_block(site, a, lang)
         + "</div>"
-        '<aside class="article-side"><nav class="toc" id="toc" aria-label="기사 목차"></nav></aside>'
+        f'<aside class="article-side"><nav class="toc" id="toc" aria-label="{attr(t["toc"])}"></nav></aside>'
         "</div>")
 
 
