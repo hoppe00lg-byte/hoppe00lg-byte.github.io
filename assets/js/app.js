@@ -799,6 +799,9 @@
       '<div class="mkg-hero-foot">' + mkcFootHTML(m, code, tab) + '</div>';
   }
 
+  /* 이미지 경로 — /en/ /zh/ /ja/ 페이지는 assets 폴더가 한 단계 위에 있습니다. */
+  function assetUrl(path) { return BASE + (IBLANG ? '../' : '') + path; }
+
   function mkgPanelHTML(m, cat) {
     var c = mkgCat(cat);
     var on = cat === state.mkChart;
@@ -806,7 +809,7 @@
     return '<div class="mkg-panel" id="mkg-panel-' + attr(cat) + '" role="tabpanel" aria-labelledby="mkg-tab-' + attr(cat) + '"' +
         ' data-mkg-panel="' + attr(cat) + '"' + (on ? '' : ' hidden') + '>' +
       '<figure class="mkg-banner">' +
-        '<img src="' + attr(U(c.banner)) + '" alt="' + attr(T(c.caption)) + '" width="1280" height="720" loading="lazy" decoding="async">' +
+        '<img src="' + attr(assetUrl(c.banner)) + '" alt="' + attr(T(c.caption)) + '" width="1280" height="720" loading="lazy" decoding="async">' +
         '<figcaption>' + esc(T(c.caption)) + '</figcaption>' +
       '</figure>' +
       '<div class="mkg-hero" data-mkg-hero="' + attr(cat) + '">' + mkgHeroInner(m, cat) + '</div>' +
