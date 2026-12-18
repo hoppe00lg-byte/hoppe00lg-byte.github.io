@@ -68,6 +68,68 @@ YAHOO = [
      "CBOT 옥수수 근월 연속 종가입니다. 표의 값은 12월물 종가입니다."),
     ("ZS", "ZS=F", "CBOT 대두", "USc/bu", 2, 1,
      "CBOT 대두 근월 연속 종가입니다. 표의 값은 1월물 종가입니다."),
+    # ---- 글로벌 증시·반도체 지수 (2026-12-18 확장)
+    ("SOX", "^SOX", "필라델피아 반도체지수", "포인트", 2, 1,
+     "미국 반도체 30종 시가총액 가중 지수(Philadelphia Semiconductor Index)의 일별 종가입니다."),
+    ("DJI", "^DJI", "다우존스 산업평균", "포인트", 2, 1,
+     "다우존스 산업평균 30종 가격 가중 지수의 일별 종가입니다."),
+    ("SPX", "^GSPC", "S&P 500", "포인트", 2, 1,
+     "S&P 500 대형주 500종 시가총액 가중 지수의 일별 종가입니다."),
+    ("IXIC", "^IXIC", "나스닥 종합", "포인트", 2, 1,
+     "나스닥 종합지수의 일별 종가입니다."),
+    ("RUT", "^RUT", "러셀 2000", "포인트", 2, 1,
+     "미국 소형주 러셀 2000 지수의 일별 종가입니다."),
+    ("VIX", "^VIX", "VIX 변동성지수", "포인트", 2, 1,
+     "CBOE 변동성지수(VIX)의 일별 종가입니다. 오르면 기대 변동성이 커진 것으로 읽습니다."),
+    ("KOSPI", "^KS11", "코스피", "포인트", 2, 1,
+     "유가증권시장 코스피 지수의 일별 종가입니다."),
+    ("KOSDAQ", "^KQ11", "코스닥", "포인트", 2, 1,
+     "코스닥시장 지수의 일별 종가입니다."),
+    ("N225", "^N225", "니케이 225", "포인트", 2, 1,
+     "닛케이 225 지수의 일별 종가입니다."),
+    ("SHCOMP", "000001.SS", "상해종합", "포인트", 2, 1,
+     "상하이증권거래소 종합지수의 일별 종가입니다."),
+    ("DAX", "^GDAXI", "DAX", "포인트", 2, 1,
+     "독일 DAX 40 지수의 일별 종가입니다."),
+    ("FTSE", "^FTSE", "FTSE 100", "포인트", 2, 1,
+     "영국 FTSE 100 지수의 일별 종가입니다."),
+    # ---- 에너지·귀금속·농산 선물 (2026-12-18 확장)
+    ("NG", "NG=F", "천연가스", "USD/MMBtu", 3, 1,
+     "NYMEX 천연가스 근월 연속 종가입니다."),
+    ("RB", "RB=F", "가솔린 (RBOB)", "USD/gal", 3, 1,
+     "NYMEX 개질 무연휘발유(RBOB) 근월 연속 종가입니다."),
+    ("HO", "HO=F", "난방유 (ULSD)", "USD/gal", 3, 1,
+     "NYMEX 난방유(저유류 경유) 근월 연속 종가입니다."),
+    ("PL", "PL=F", "백금", "USD/oz", 2, 1,
+     "NYMEX 백금 근월 연속 종가입니다. 표의 값과 같은 선물 가격대입니다."),
+    ("PA", "PA=F", "팔라듐", "USD/oz", 2, 1,
+     "NYMEX 팔라듐 근월 연속 종가입니다."),
+    ("SB", "SB=F", "원당", "¢/lb", 2, 1,
+     "ICE 원당 11호 근월 연속 종가(센트/파운드)입니다."),
+    ("KC", "KC=F", "커피 (아라비카)", "¢/lb", 2, 1,
+     "ICE 아라비카 커피 근월 연속 종가(센트/파운드)입니다."),
+    ("CC", "CC=F", "코코아", "USD/t", 0, 1,
+     "ICE 코코아 근월 연속 종가(달러/톤)입니다."),
+    ("CT", "CT=F", "면화", "¢/lb", 2, 1,
+     "ICE 면화 2호 근월 연속 종가(센트/파운드)입니다."),
+    # ---- 24시간 시장 환율 (2026-12-18 확장)
+    ("DXY", "DX-Y.NYB", "달러인덱스 (DXY)", "포인트", 2, 1,
+     "ICE 달러인덱스 선물의 일별 종가입니다."),
+    ("EUR/USD", "EURUSD=X", "유로·달러", "USD", 4, 1,
+     "시장 환율 종가입니다. 표의 값도 24시간 시장 환율입니다."),
+    ("USD/JPY", "USDJPY=X", "달러·엔", "엔", 3, 1,
+     "시장 환율 종가입니다. 표의 원·엔은 하나은행 고시라 기준이 다릅니다."),
+    ("USD/CNY", "USDCNY=X", "달러·위안", "위안", 4, 1,
+     "시장 환율 종가입니다. 표의 원·위안은 하나은행 고시라 기준이 다릅니다."),
+]
+
+# 원화 교차환율 직통 심볼 — 하나은행 고시와 기준이 다른 '시장 환율 종가'입니다.
+KRW_CROSS = [
+    ("EUR/KRW", "EURKRW=X", "원·유로", "원/유로"),
+    ("GBP/KRW", "GBPKRW=X", "원·파운드", "원/파운드"),
+    ("AUD/KRW", "AUDKRW=X", "원·호주달러", "원/호주달러"),
+    ("CAD/KRW", "CADKRW=X", "원·캐나다달러", "원/캐나다달러"),
+    ("CHF/KRW", "CHFKRW=X", "원·스위스프랑", "원/스위스프랑"),
 ]
 
 # 중국 3대 선물거래소 (시나파이낸스 일별 K선)
@@ -309,6 +371,31 @@ def main():
             errors.append("%s: %s" % (code, e))
             print("ERR %-8s cross    %s" % (code, e))
             carry(code, "cross", e)
+
+    for code, sym, name, unit in KRW_CROSS:
+        late = out_of_time()
+        if late:
+            errors.append("%s(%s): %s" % (code, sym, late))
+            carry(code, sym, late)
+            continue
+        try:
+            pts = trim(fetch_yahoo(sym))
+            if len(pts) < 30:
+                raise RuntimeError("점이 %d개뿐입니다" % len(pts))
+            series[code] = {
+                "code": code, "name": name, "unit": unit, "decimals": 2,
+                "symbol": sym, "market": "yahoo",
+                "sourceName": "Yahoo Finance · %s" % sym,
+                "sourceUrl": yahoo_quote_url(sym),
+                "note": "시장 환율(24시간) 일별 종가입니다. 표의 값은 하나은행 고시 매매기준율이라 고시 시각·기준이 다릅니다.",
+                "points": pts,
+            }
+            fresh += 1
+            print("OK  %-8s %-8s %4d points  %s ~ %s" % (code, sym, len(pts), pts[0][0], pts[-1][0]))
+        except Exception as e:
+            errors.append("%s(%s): %s" % (code, sym, e))
+            print("ERR %-8s %-8s %s" % (code, sym, e))
+            carry(code, sym, e)
 
     for code, sym, name, unit, dec, mult, note in SINA:
         late = out_of_time()

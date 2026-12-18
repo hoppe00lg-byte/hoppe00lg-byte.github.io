@@ -31,7 +31,7 @@ from i18n_core import ALL_LANGS, article_locales, article_source_lang  # noqa: E
 REQUIRED_SITE = ["brand", "categories", "ticker", "footer"]
 REQUIRED_ARTICLE = ["id", "category", "title", "deck", "author", "publishedAt", "body"]
 REQUIRED_MARKET = ["updatedAt", "oilFx", "commodities"]
-MARKET_GROUPS = ("metal", "petrochem", "shipping", "agri", "chinafutures", "koreamacro")
+MARKET_GROUPS = ("metal", "petrochem", "shipping", "agri", "chinafutures", "koreamacro", "indices", "energy")
 MARKET_ITEM_FIELDS = ["name", "code", "price", "unit", "date", "sourceName", "sourceUrl"]
 
 errors, warnings = [], []

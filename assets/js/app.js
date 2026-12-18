@@ -25,7 +25,8 @@
     glCat: 'all',
     glQ: '',
     mkTab: 'daily',
-    mkChart: 'energy',
+    mkChart: 'indices',
+    mkgSel: {},
     page: document.body.getAttribute('data-page') || 'home',
     cat: 'all',
     q: ''
@@ -363,6 +364,8 @@
       (week ? '<div class="mk-week"><span class="mk-w-label">주간</span>' + week + '</div>' : '') +
       '<div class="mk-quotes" id="t-fx">' + (m.oilFx || []).map(quoteHTML).join('') + '</div>' +
       '<div class="mkc-fx-slot" id="mkc-fx-slot" hidden></div>' +
+      tableHTML('GLOBAL MARKETS — 글로벌 증시·반도체 지수 (종가)', grp('indices'), 't-indices') +
+      tableHTML('ENERGY FUTURES — 에너지 선물 (NYMEX · ICE)', grp('energy'), 't-energy') +
       tableHTML('METALS — 금속 · 비철금속 (LME · KOMIS · 조달청)', grp('metal'), 't-metals') +
       tableHTML('CHINA FUTURES — 중국 3대 선물거래소 (SHFE · DCE · ZCE)', grp('chinafutures'), 't-chinafutures') +
       tableHTML('PETROCHEMICALS — 석유화학·플라스틱 원료 (중국 현물)', grp('petrochem'), 't-petrochem') +
@@ -427,40 +430,55 @@
   var MKG_W = 320, MKG_H = 118;
   var MKG_REG = {};
 
-  var MKG_TABS = [
+  /* =========================================================
+     카테고리별 멀티 차트 (2026-12-18 확장)
+     · 탭으로 분류(글로벌 증시·반도체 / 에너지 / 금속·농산 / 주요 통화 / 석유화학 / 해운)를 고르고,
+       분류 안의 지표 카드를 누르면 위 큰 상세 차트가 그 지표로 바뀝니다.
+     · 카드의 작은 선(스파크라인)과 큰 차트 모두 data/market-series.json 의 실제 일별 종가를
+       쓰고, 그 파일에 없는 품목은 market.json 실측 기준점·누적 스냅샷만 이어 그립니다.
+     ========================================================= */
+  var MKG_CATS = [
     {
-      id: 'energy', label: '에너지·환율',
-      items: [
-        { id: 'wti', pcode: 'WTI', qcode: 'WTI', snap: 'WTI', name: 'WTI 원유', sub: 'NYMEX 근월물', unit: 'USD/bbl', dec: 2 },
-        { id: 'brent', pcode: 'BRENT', qcode: 'BRENT', snap: 'BRENT', name: '브렌트유', sub: 'ICE 근월물', unit: 'USD/bbl', dec: 2 },
-        { id: 'usdkrw', pcode: 'USD/KRW', qcode: 'USD/KRW', snap: 'USD/KRW', name: '원·달러', sub: '서울외환시장 주간거래 종가', unit: '원', dec: 2 }
-      ]
+      id: 'indices', label: '글로벌 증시·반도체',
+      banner: 'assets/img/market/sec-indices.jpg',
+      caption: '반도체 생산라인 — 필라델피아 반도체지수(SOX)와 뉴욕 3대 지수, 코스피·코스닥·니케이·상해·유럽 지수를 한 화면에서 봅니다.',
+      codes: ['SOX', 'DJI', 'SPX', 'IXIC', 'RUT', 'VIX', 'KOSPI', 'KOSDAQ', 'N225', 'SHCOMP', 'DAX', 'FTSE']
     },
     {
-      id: 'metals', label: '비철·중국선물',
-      items: [
-        { id: 'cu', pcode: 'CU', qcode: 'CU', snap: 'CU', name: 'LME 구리', sub: '현물 결제가', unit: 'USD/t', dec: 2 },
-        { id: 'al', pcode: 'AL', qcode: 'AL', snap: 'AL', name: 'LME 알루미늄', sub: '현물 결제가', unit: 'USD/t', dec: 2 },
-        { id: 'shfecu', pcode: 'SHFE-CU', qcode: 'SHFE-CU', snap: 'SHFE-CU', name: 'SHFE 구리', sub: '주력 계약(1월물)', unit: 'RMB/t', dec: 0 }
-      ]
+      id: 'energy', label: '에너지 선물',
+      banner: 'assets/img/market/sec-energy.jpg',
+      caption: '원유·가스 수송 — WTI·브렌트와 함께 천연가스·가솔린(RBOB)·난방유 선물의 최근 흐름을 봅니다.',
+      codes: ['WTI', 'BRENT', 'NG', 'RB', 'HO']
+    },
+    {
+      id: 'commodity', label: '금속·농산',
+      banner: 'assets/img/market/sec-metals.jpg',
+      caption: '비철·귀금속 창고 — 구리·알루미늄·금·은·백금·팔라듐과 곡물·원당·커피·코코아·면화 선물을 함께 봅니다.',
+      codes: ['CU', 'AL', 'SHFE-CU', 'AU', 'AG', 'PL', 'PA', 'ZW', 'ZC', 'ZS', 'SB', 'KC', 'CC', 'CT']
+    },
+    {
+      id: 'fx', label: '주요 통화',
+      banner: 'assets/img/market/sec-fx.jpg',
+      caption: '외환 딜링룸 — 하나은행 고시 매매기준율(원·달러·엔·유로·파운드·호주·캐나다·스위스)과 달러지수·주요 환율을 봅니다.',
+      codes: ['USD/KRW', 'EUR/KRW', 'JPY/KRW', 'CNY/KRW', 'GBP/KRW', 'AUD/KRW', 'CAD/KRW', 'CHF/KRW', 'DXY', 'EUR/USD', 'USD/JPY', 'USD/CNY']
     },
     {
       id: 'petchem', label: '석유화학 원가',
-      items: [
-        { id: 'nap', pcode: 'NAP-JP', qcode: 'NAP', snap: 'NAP', name: '나프타 (MOPJ)', sub: 'CFR Japan 평가가', unit: 'USD/t', dec: 2 },
-        { id: 'dcepp', pcode: 'DCE-PP', qcode: 'DCE-PP', snap: 'DCE-PP', name: 'PP (DCE)', sub: '다롄 PP 선물', unit: 'RMB/t', dec: 0 },
-        { id: 'dcel', pcode: 'DCE-L', qcode: 'DCE-L', snap: 'DCE-L', name: 'LLDPE (DCE)', sub: '다롄 LLDPE 선물', unit: 'RMB/t', dec: 0 }
-      ]
+      banner: 'assets/img/market/sec-petchem.jpg',
+      caption: '석유화학 플랜트 — 나프타(MOPJ)와 중국 PP·LLDPE 선물로 원료 원가의 방향을 봅니다.',
+      codes: ['NAP', 'DCE-PP', 'DCE-L']
     },
     {
       id: 'shipping', label: '해운·크립토',
-      items: [
-        { id: 'scfi', pcode: 'SCFI', qcode: 'SCFI', snap: 'SCFI', name: 'SCFI 해상운임', sub: '상하이컨테이너운임지수', unit: '포인트', dec: 2 },
-        { id: 'bdi', pcode: 'BDI', qcode: 'BDI', snap: 'BDI', name: '건화물 BDI', sub: '발틱 건화물운임지수', unit: '포인트', dec: 0 },
-        { id: 'btc', pcode: 'BTC', qcode: 'BTC', snap: 'BTC', name: '비트코인', sub: '달러 현물', unit: 'USD', dec: 0 }
-      ]
+      banner: 'assets/img/market/sec-shipping.jpg',
+      caption: '컨테이너 부두 — SCFI·BDI 해상운임과 비트코인을 함께 봅니다.',
+      codes: ['SCFI', 'BDI', 'BTC']
     }
   ];
+  function mkgCat(id) {
+    for (var i = 0; i < MKG_CATS.length; i++) if (MKG_CATS[i].id === id) return MKG_CATS[i];
+    return MKG_CATS[0];
+  }
 
   function mk2(n) { return (n < 10 ? '0' : '') + n; }
   function mkMonthEnd(y, mo) {
@@ -692,37 +710,128 @@
   }
 
   function mkgTabsHTML() {
-    return '<div class="mkg-tabs" role="tablist" aria-label="핵심 지표 분류">' + MKG_TABS.map(function (t) {
+    return '<div class="mkg-tabs" role="tablist" aria-label="' + attr(T('핵심 지표 분류')) + '">' + MKG_CATS.map(function (t) {
       var on = t.id === state.mkChart;
       return '<button type="button" class="mkg-tab' + (on ? ' is-active' : '') + '" role="tab" id="mkg-tab-' + attr(t.id) + '"' +
         ' aria-controls="mkg-panel-' + attr(t.id) + '" aria-selected="' + (on ? 'true' : 'false') + '" tabindex="' + (on ? '0' : '-1') + '"' +
-        ' data-mkg-tab="' + attr(t.id) + '">' + esc(t.label) + '</button>';
+        ' data-mkg-tab="' + attr(t.id) + '">' + esc(T(t.label)) + '</button>';
     }).join('') + '</div>';
   }
 
-  function chartsHTML(m) {
-    var hist = state.marketHistory;
-    var panels = MKG_TABS.map(function (t) {
-      var on = t.id === state.mkChart;
-      var cards = t.items.map(function (item, i) { return mkChartCardHTML(m, hist, item, t.id + '-' + i); }).join('');
-      return '<div class="mkg-panel" id="mkg-panel-' + attr(t.id) + '" role="tabpanel" aria-labelledby="mkg-tab-' + attr(t.id) + '"' +
-        ' data-mkg-panel="' + attr(t.id) + '"' + (on ? '' : ' hidden') + '>' +
-        '<div class="mkg-grid">' + cards + '</div>' +
-      '</div>';
-    }).join('');
+  /* 지표 카드 안의 작은 선 — 실제 종가만 이어 그립니다(값이 1개면 선 없이 둡니다). */
+  function mkgSparkHTML(pts) {
+    if (!pts || pts.length < 2) return '<span class="mkg-spark is-empty" aria-hidden="true"></span>';
+    var W = 132, H = 36, pad = 2.5;
+    var lo = Infinity, hi = -Infinity;
+    pts.forEach(function (p) { if (p.v < lo) lo = p.v; if (p.v > hi) hi = p.v; });
+    if (hi === lo) { hi += Math.abs(hi || 1) * 0.01 + 1; lo -= Math.abs(lo || 1) * 0.01 + 1; }
+    var n = pts.length, xs = [], ys = [];
+    for (var i = 0; i < n; i++) {
+      xs.push(pad + (W - pad * 2) * i / (n - 1));
+      ys.push(pad + (H - pad * 2) * (1 - (pts[i].v - lo) / (hi - lo)));
+    }
+    var d = xs.map(function (x, k) { return (k ? 'L' : 'M') + x.toFixed(1) + ' ' + ys[k].toFixed(1); }).join(' ');
+    var cls = pts[n - 1].v > pts[0].v ? ' is-up' : (pts[n - 1].v < pts[0].v ? ' is-down' : ' is-flat');
+    return '<svg class="mkg-spark' + cls + '" viewBox="0 0 ' + W + ' ' + H + '" preserveAspectRatio="none" aria-hidden="true" focusable="false">' +
+      '<path class="mkg-spark-line" d="' + d + '"></path></svg>';
+  }
 
+  /* 카드에 쓸 최근 구간: 일별 종가가 있으면 최근 1개월, 없으면 3개월·마지막 기준점들. */
+  function mkgMiniPoints(m, code) {
+    var data = mkcPoints(m, code);
+    var end = mkcEnd(m, data.pts);
+    var pts = mkcWindow(data.pts, 'd', data.dense, end);
+    if (pts.length < 2) pts = mkcWindow(data.pts, 'w', data.dense, end);
+    if (pts.length < 2) pts = data.pts.slice(-13);
+    return pts;
+  }
+
+  function mkgMiniHTML(m, cat, code) {
+    var item = mkFindQuote(m, code) || {};
+    var pts = mkgMiniPoints(m, code);
+    var pct = item.changePct;
+    if (pct == null) pct = changePctOf(pts);
+    var dec = (item.decimals != null) ? item.decimals : 2;
+    var on = state.mkgSel[cat] === code;
+    var dir = (pct == null) ? 'flat' : (pct > 0 ? 'up' : (pct < 0 ? 'down' : 'flat'));
+    var name = T(item.name || code);
+    return '<button type="button" class="mkg-mini' + (on ? ' is-on' : '') + '" data-mkg-pick="' + attr(code) + '"' +
+        ' data-mkg-cat="' + attr(cat) + '" aria-pressed="' + (on ? 'true' : 'false') + '"' +
+        ' title="' + attr(name + ' — ' + T('위 큰 차트로 보기')) + '">' +
+      '<span class="mkg-mini-name">' + esc(name) + '</span>' +
+      '<span class="mkg-mini-fig"><b>' + esc(fmtPrice(item.price, dec)) + '</b><em>' + esc(mkUnit(item.unit || '')) + '</em></span>' +
+      '<span class="mkg-mini-meta"><span class="mk-delta is-' + dir + '">' + (pct == null ? '—' : fmtPct(pct)) + '</span>' +
+        '<span class="mkg-mini-day">' + esc(koDate(item.date)) + '</span></span>' +
+      mkgSparkHTML(pts) +
+    '</button>';
+  }
+
+  /* 두 기준점 사이 등락률 — 카드의 공표 등락률이 없을 때만 씁니다. */
+  function changePctOf(pts) {
+    if (!pts || pts.length < 2) return null;
+    var a = pts[0].v, b = pts[pts.length - 1].v;
+    if (!a) return null;
+    return (b / a - 1) * 100;
+  }
+
+  /* 위 큰 차트 — 고른 지표의 기간별 추이(mkcBodyHTML)와 출처·기준일을 그대로 씁니다. */
+  function mkgHeroInner(m, cat) {
+    var c = mkgCat(cat);
+    var code = state.mkgSel[cat] || c.codes[0];
+    var item = mkFindQuote(m, code) || {};
+    var tab = MKC_TAB[code];
+    if (tab !== 'd' && tab !== 'w' && tab !== 'y') tab = mkcSer(code) ? 'd' : 'y';
+    MKC_TAB[code] = tab;
+    var tabs = ['d', 'w', 'y'].map(function (t) {
+      var on = t === tab;
+      return '<button type="button" class="mkg-hero-tab' + (on ? ' is-active' : '') + '" data-mkg-period="' + t + '"' +
+        ' aria-selected="' + (on ? 'true' : 'false') + '">' + esc(T(MKC_LABEL[t])) + '</button>';
+    }).join('');
+    return '<div class="mkg-hero-head">' +
+        '<div class="mkg-hero-title">' +
+          '<span class="mkg-hero-kicker">' + esc(item.code || code) + ' · ' + esc(T(c.label)) + '</span>' +
+          '<b>' + esc(T(item.name || code)) + '</b>' +
+          (item.nameEn ? '<em>' + esc(item.nameEn) + '</em>' : '') +
+        '</div>' +
+        '<div class="mkg-hero-tabs" role="group" aria-label="' + attr(T('그래프 기간')) + '">' + tabs + '</div>' +
+      '</div>' +
+      '<div class="mkg-hero-body">' + mkcBodyHTML(m, code, tab) + '</div>' +
+      '<div class="mkg-hero-foot">' + mkcFootHTML(m, code, tab) + '</div>';
+  }
+
+  function mkgPanelHTML(m, cat) {
+    var c = mkgCat(cat);
+    var on = cat === state.mkChart;
+    var minis = c.codes.map(function (code) { return mkgMiniHTML(m, cat, code); }).join('');
+    return '<div class="mkg-panel" id="mkg-panel-' + attr(cat) + '" role="tabpanel" aria-labelledby="mkg-tab-' + attr(cat) + '"' +
+        ' data-mkg-panel="' + attr(cat) + '"' + (on ? '' : ' hidden') + '>' +
+      '<figure class="mkg-banner">' +
+        '<img src="' + attr(U(c.banner)) + '" alt="' + attr(T(c.caption)) + '" width="1280" height="720" loading="lazy" decoding="async">' +
+        '<figcaption>' + esc(T(c.caption)) + '</figcaption>' +
+      '</figure>' +
+      '<div class="mkg-hero" data-mkg-hero="' + attr(cat) + '">' + mkgHeroInner(m, cat) + '</div>' +
+      '<div class="mkg-minis" role="group" aria-label="' + attr(T(c.label) + ' · ' + T('지표 목록')) + '">' + minis + '</div>' +
+    '</div>';
+  }
+
+  var MKG_SUB = '카테고리를 고르면 분류별 지표가 카드로 나오고, 카드를 누르면 위 큰 차트가 그 지표로 바뀝니다. 선은 공개 시세의 실제 일별 종가만 이어 그렸고(값이 없는 날은 만들지 않음), 기간은 일간·주간·연간에서 고를 수 있습니다. 달러·포인트 등 단위와 기준일은 지표마다 표시합니다.';
+
+  function chartsHTML(m) {
+    var ids = MKG_CATS.map(function (c) { return c.id; });
+    if (ids.indexOf(state.mkChart) < 0) state.mkChart = ids[0];
+    var panels = MKG_CATS.map(function (c) { return mkgPanelHTML(m, c.id); }).join('');
     return '<section class="mkg" id="market-charts" aria-labelledby="mkg-title">' +
       '<div class="mkg-head"><div class="mkg-head-main">' +
         '<span class="kicker">KEY INDICATORS</span>' +
-        '<h2 id="mkg-title">핵심 지표 추세</h2>' +
-        '<p class="mkg-sub">시황판에 실제로 실린 기준점만 이어 그린 선입니다. <b>2025년 말·10월 평균은 월평균 고시값</b>이고 그 뒤 점은 주간·일별 종가입니다. 점을 누르거나 마우스를 올리면 시점별 값과 앞 기준점 대비 등락률이 나오고, 일별 스냅샷이 쌓이면 최근 구간이 일 단위로 자동으로 이어집니다.</p>' +
+        '<h2 id="mkg-title">' + esc(T('핵심 지표 추세')) + '</h2>' +
+        '<p class="mkg-sub">' + esc(T(MKG_SUB)) + '</p>' +
       '</div></div>' +
       mkgTabsHTML() + panels +
     '</section>';
   }
 
   function applyMkgTab(wrap) {
-    var ids = MKG_TABS.map(function (t) { return t.id; });
+    var ids = MKG_CATS.map(function (t) { return t.id; });
     if (ids.indexOf(state.mkChart) < 0) state.mkChart = ids[0];
     $$('[data-mkg-tab]', wrap).forEach(function (b) {
       var on = b.getAttribute('data-mkg-tab') === state.mkChart;
@@ -795,12 +904,58 @@
     svg.addEventListener('pointerleave', function (ev) { if (ev.pointerType !== 'touch') hide(); });
   }
 
+  /* 지표 카드를 눌렀을 때 — 위 큰 차트를 그 지표로 바꿉니다. */
+  function mkgPick(btn, wrap) {
+    var cat = btn.getAttribute('data-mkg-cat') || state.mkChart;
+    var code = btn.getAttribute('data-mkg-pick');
+    if (!code) return;
+    state.mkgSel[cat] = code;
+    var panel = (btn.closest && btn.closest('.mkg-panel')) || wrap;
+    var hero = panel.querySelector ? panel.querySelector('[data-mkg-hero]') : null;
+    $$('.mkg-mini', panel).forEach(function (b) {
+      var on = b.getAttribute('data-mkg-pick') === code;
+      b.classList.toggle('is-on', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    if (!hero || !state.market) return;
+    hero.innerHTML = mkgHeroInner(state.market, cat);
+    var svg = hero.querySelector('.mkc-svg');
+    if (svg) mkcBindPlot(svg);
+    /* 모바일에서 카드를 눌렀을 때 바뀐 큰 차트가 화면 밖이면 그 자리로 데려갑니다. */
+    try {
+      var box = hero.getBoundingClientRect();
+      if (box.top < 0 || box.top > window.innerHeight * 0.6) {
+        hero.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    } catch (e) { /* 무시 */ }
+  }
+
+  /* 큰 차트의 기간(일간·주간·연간)을 바꿉니다. */
+  function mkgPeriod(btn) {
+    var hero = btn.closest && btn.closest('[data-mkg-hero]');
+    if (!hero || !state.market) return;
+    var cat = hero.getAttribute('data-mkg-hero');
+    var code = state.mkgSel[cat] || mkgCat(cat).codes[0];
+    MKC_TAB[code] = btn.getAttribute('data-mkg-period');
+    hero.innerHTML = mkgHeroInner(state.market, cat);
+    var svg = hero.querySelector('.mkc-svg');
+    if (svg) mkcBindPlot(svg);
+  }
+
   function bindMarketCharts(wrap) {
     if (!wrap || wrap.__mkgBound) return;
     wrap.__mkgBound = true;
     wrap.addEventListener('click', function (ev) {
       var el = ev.target;
       while (el && el !== wrap) {
+        if (el.getAttribute && el.getAttribute('data-mkg-pick')) {
+          mkgPick(el, wrap);
+          return;
+        }
+        if (el.getAttribute && el.getAttribute('data-mkg-period')) {
+          mkgPeriod(el);
+          return;
+        }
         if (el.getAttribute && el.getAttribute('data-mkg-tab')) {
           state.mkChart = el.getAttribute('data-mkg-tab');
           applyMkgTab(wrap);
@@ -814,7 +969,7 @@
       if (key !== 'ArrowRight' && key !== 'ArrowLeft') return;
       var t = ev.target;
       if (!t || !t.getAttribute || !t.getAttribute('data-mkg-tab')) return;
-      var ids = MKG_TABS.map(function (x) { return x.id; });
+      var ids = MKG_CATS.map(function (x) { return x.id; });
       var i = ids.indexOf(state.mkChart);
       if (i < 0) i = 0;
       i = (key === 'ArrowRight') ? (i + 1) % ids.length : (i - 1 + ids.length) % ids.length;
@@ -843,8 +998,8 @@
      ========================================================= */
   var MKC_W = 360, MKC_H = 164;
   var MKC_WIN = { d: 32, w: 93, y: 367 };
-  var MKC_LABEL = { d: '일간', w: '주간', y: '연간' };
-  var MKC_SUB = { d: '최근 1개월 · 일별', w: '최근 3개월 · 주별', y: '최근 1년 · 주별' };
+  var MKC_LABEL = { d: T('일간'), w: T('주간'), y: T('연간') };
+  var MKC_SUB = { d: T('최근 1개월 · 일별'), w: T('최근 3개월 · 주별'), y: T('최근 1년 · 주별') };
   var MKC_TAB = {};
 
   function mkcId(code) { return 'mkc-' + String(code).replace(/[^A-Za-z0-9]+/g, '-').replace(/^-|-$/g, ''); }
@@ -1000,7 +1155,7 @@
     var yTop = '<text class="mkc-yax" x="' + (W - padR + 5) + '" y="' + (padT + 4) + '">' + esc(fmtPrice(hi, dec)) + '</text>';
     var yBot = '<text class="mkc-yax" x="' + (W - padR + 5) + '" y="' + (padT + plotH + 1) + '">' + esc(fmtPrice(lo, dec)) + '</text>';
 
-    var aria = pts[0].label + ' ' + fmtPrice(pts[0].v, dec) + unit + '에서 ' + pts[n - 1].label + ' ' + fmtPrice(pts[n - 1].v, dec) + unit + '까지, 고점 ' + fmtPrice(hi, dec) + ', 저점 ' + fmtPrice(lo, dec) + '.';
+    var aria = T('기간 추이') + ': ' + pts[0].label + ' ' + fmtPrice(pts[0].v, dec) + unit + ' → ' + pts[n - 1].label + ' ' + fmtPrice(pts[n - 1].v, dec) + unit + ' · ' + T('고점') + ' ' + fmtPrice(hi, dec) + ' · ' + T('저점') + ' ' + fmtPrice(lo, dec);
 
     return '<div class="mkc-plot">' +
       '<svg class="mkc-svg' + dir + '" data-mkc-svg="' + attr(key) + '" viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="' + attr(aria) + '">' +
@@ -1015,7 +1170,7 @@
     '</div>';
   }
 
-  var MKC_SUB_ANCHOR = { d: '최근 1개월', w: '최근 3개월', y: '최근 1년' };
+  var MKC_SUB_ANCHOR = { d: T('최근 1개월'), w: T('최근 3개월'), y: T('최근 1년') };
   function mkcStatsHTML(pts, tab, dec, unit, dense) {
     if (!pts.length) return '';
     var hi = pts[0], lo = pts[0];
@@ -1024,21 +1179,21 @@
     var pct = (pts.length > 1 && first.v) ? (last.v / first.v - 1) * 100 : null;
     var pdir = (pct == null) ? 'flat' : (pct > 0 ? 'up' : (pct < 0 ? 'down' : 'flat'));
     return '<ul class="mkc-stats">' +
-      '<li><span>기간 고점</span><b>' + esc(fmtPrice(hi.v, dec)) + '</b><i>' + esc(hi.label || mkcAxisLabel(hi.d, tab)) + '</i></li>' +
-      '<li><span>기간 저점</span><b>' + esc(fmtPrice(lo.v, dec)) + '</b><i>' + esc(lo.label || mkcAxisLabel(lo.d, tab)) + '</i></li>' +
-      '<li><span>' + esc((dense ? MKC_SUB[tab] : (MKC_SUB_ANCHOR[tab] + ' 실측')) || '기간') + ' 등락</span><b class="is-' + pdir + '">' + (pct == null ? '—' : fmtPct(pct)) + '</b><i>' + esc(pts.length) + '개 기준점</i></li>' +
+      '<li><span>' + esc(T('기간 고점')) + '</span><b>' + esc(fmtPrice(hi.v, dec)) + '</b><i>' + esc(hi.label || mkcAxisLabel(hi.d, tab)) + '</i></li>' +
+      '<li><span>' + esc(T('기간 저점')) + '</span><b>' + esc(fmtPrice(lo.v, dec)) + '</b><i>' + esc(lo.label || mkcAxisLabel(lo.d, tab)) + '</i></li>' +
+      '<li><span>' + esc((dense ? MKC_SUB[tab] : (MKC_SUB_ANCHOR[tab] + ' ' + T('실측'))) + ' ' + T('등락')) + '</span><b class="is-' + pdir + '">' + (pct == null ? '—' : fmtPct(pct)) + '</b><i>' + esc(T(pts.length + '개 기준점')) + '</i></li>' +
     '</ul>';
   }
 
   function mkcEmptyHTML(tab, n, hasSer) {
     if (n >= 4) return '';
     var start = (n === 0)
-      ? ('<b>' + esc(MKC_LABEL[tab]) + ' 구간에 실측 기준점이 없습니다.</b> ')
-      : ('<b>' + esc(MKC_LABEL[tab]) + ' 구간 실측 기준점 ' + esc(n) + '개</b>로 그린 선입니다. ');
+      ? ('<b>' + esc(T('이 구간에는 실측 기준점이 없습니다.')) + '</b> ')
+      : ('<b>' + esc(T('실측 기준점 ' + n + '개로 그린 선입니다.')) + ' ');
     return '<div class="mkc-empty">' +
       '<p>' + start +
-      (hasSer ? '' : '이 품목은 공개 일별 시계열이 없어 시황표에 실제로 기록된 고시값만 이어 그립니다. ') +
-      '시황 스냅샷이 매일 쌓이면 이 구간도 자동으로 촘촘해집니다.</p>' +
+      (hasSer ? '' : esc(T('이 품목은 공개 일별 시계열이 없어 시황표에 실제로 기록된 고시값만 이어 그립니다.')) + ' ') +
+      esc(T('시황 스냅샷이 매일 쌓이면 이 구간도 자동으로 촘촘해집니다.')) + '</p>' +
     '</div>';
   }
 
@@ -1084,7 +1239,7 @@
   function mkcHeadHTML(m, code, tab) {
     var item = mkcItem(m, code) || {};
     var ser = mkcSer(code);
-    var badge = ser ? '일별 종가' : '실측 기준점 비교';
+    var badge = T(ser ? '일별 종가' : '실측 기준점 비교');
     var tabs = ['d', 'w', 'y'].map(function (t) {
       var on = t === tab;
       return '<button type="button" class="mkc-tab' + (on ? ' is-active' : '') + '" role="tab" aria-selected="' + (on ? 'true' : 'false') + '" data-mkc-tab-on="' + t + '">' + MKC_LABEL[t] + '</button>';
@@ -1106,11 +1261,11 @@
     var pts = mkcWindow(data.pts, tab, data.dense, end);
     var lastD = pts.length ? pts[pts.length - 1].d : (ser && ser.points && ser.points.length ? ser.points[ser.points.length - 1][0] : item.date);
     var src = ser
-      ? '<a href="' + attr(ser.sourceUrl) + '" target="_blank" rel="noopener noreferrer">' + esc(ser.sourceName) + '</a><span>' + esc(koDate(lastD)) + ' 종가 · 일별 ' + esc((ser.points || []).length) + '거래일</span>'
-      : '<a href="' + attr(item.sourceUrl || '#') + '" target="_blank" rel="noopener noreferrer">' + esc(item.sourceName || '출처') + '</a><span>' + esc(koDate(item.date)) + ' 기준 · 실측 기준점 비교(매일 자동 누적 중)</span>';
-    var note = ser ? (ser.note || '') : '공개 일별 시계열이 없는 지표라 시황표에 실제로 기록된 기준점(전일·1주 전·1달 전·1년 전)과 누적 스냅샷만 이어 그립니다. 값이 없는 날은 만들지 않습니다.';
+      ? '<a href="' + attr(ser.sourceUrl) + '" target="_blank" rel="noopener noreferrer">' + esc(ser.sourceName) + '</a><span>' + esc(koDate(lastD)) + ' ' + esc(T('종가')) + ' · ' + esc(T('일별')) + ' ' + esc(T((ser.points || []).length + '거래일')) + '</span>'
+      : '<a href="' + attr(item.sourceUrl || '#') + '" target="_blank" rel="noopener noreferrer">' + esc(item.sourceName || T('출처')) + '</a><span>' + esc(koDate(item.date)) + ' ' + esc(T('기준')) + ' · ' + esc(T('실측 기준점 비교(매일 자동 누적 중)')) + '</span>';
+    var note = ser ? (ser.note || '') : T('공개 일별 시계열이 없는 지표라 시황표에 실제로 기록된 기준점(전일·1주 전·1달 전·1년 전)과 누적 스냅샷만 이어 그립니다. 값이 없는 날은 만들지 않습니다.');
     var tableVal = (ser && item.price != null)
-      ? '<span class="mkc-table-val">시황표 값 ' + esc(fmtPrice(item.price, item.decimals)) + ' ' + esc(mkUnit(item.unit || '')) + ' (' + esc(koDate(item.date)) + ')</span>'
+      ? '<span class="mkc-table-val">' + esc(T('시황표 값 ' + fmtPrice(item.price, item.decimals) + ' ' + mkUnit(item.unit || '') + ' (' + koDate(item.date) + ')')) + '</span>'
       : '';
     return '<div class="mkc-foot">' + src + tableVal + '</div>' +
       (note ? '<p class="mkc-note">' + esc(note) + '</p>' : '');
@@ -1305,7 +1460,7 @@
       '<div class="mk-head">' +
         '<div class="mk-head-main">' +
           '<span class="kicker">MARKET &amp; COMMODITIES</span>' +
-          '<' + htag + ' id="market-title">중국 선물 · 원자재 · 해상운임 시황</' + htag + '>' +
+          '<' + htag + ' id="market-title">증시 · 원자재 · 환율 시황</' + htag + '>' +
           '<p class="mk-sub">유가·환율, 중국 3대 선물거래소(SHFE·DCE·ZCE), SCFI·CCFI, 비철금속·석유화학·곡물, 국내 물가지표를 한 화면에. <b>품목마다 붙은 「📈 차트」를 누르면 그 자리에서 일간·주간·연간 그래프</b>가 열립니다(실제 종가 시계열만, 없는 값은 그리지 않습니다). <b>재생원자재</b> 탭에는 한국환경공단이 매달 공표하는 재활용가능자원 가격조사(폐플라스틱 압축·플레이크·펠렛, 폐지, 폐금속, 폐유리병) 월간 공시값을 권역·성상과 함께 싣습니다. 아래로 석유화학·철강/비철·농산품·에너지 4개 산업 계통도와 원단위(Unit Consumption) 90품목 표가 이어집니다. 공개 출처로 확인된 값만 싣고 기준일과 출처를 함께 표시합니다.</p>' +
         '</div>' +
         '<div class="mk-stamp">' +
@@ -1315,6 +1470,7 @@
       '</div>';
 
     var jump = '<nav class="mk-jump" aria-label="시황판 바로가기">' +
+      '<a href="#market-charts" data-mk-jump="market-charts">지수·차트</a>' +
       '<a href="#market-quotes" data-mk-jump="mk-daily" class="is-on">시황표</a>' +
       '<a href="#mk-panel-recycled" data-mk-tab="recycled">재생원자재</a>' +
       '<a href="#industry-flow">산업 계통도</a>' +
