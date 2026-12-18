@@ -91,6 +91,10 @@ window.__SITE__ = {
  ],
  "ticker": [
   {
+   "text": "산업 데일리 12선 — 5,150 지킨 코스피, 1,912조 나랏빚과 10조 새만금",
+   "articleId": "industry-daily-12-20261219"
+  },
+  {
    "text": "장바구니의 공백 — AI 구독료와 마라탕이 채운 455개 품목",
    "articleId": "cpi-basket-ai-mala-2026-20261218"
   },
@@ -101,10 +105,6 @@ window.__SITE__ = {
   {
    "text": "산업 데일리 12선 — 5,039 되찾은 코스피, 1,350원과 78달러",
    "articleId": "industry-daily-12-20261217"
-  },
-  {
-   "text": "산업 데일리 12선 — 5,010 지킨 코스피, 3주 만의 1,344원",
-   "articleId": "industry-daily-12-20261216"
   }
  ],
  "editorNote": {
