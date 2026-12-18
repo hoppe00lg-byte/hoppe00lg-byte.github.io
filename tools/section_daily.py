@@ -404,12 +404,13 @@ def verify_pages(article_id: str) -> list[str]:
         if hits:
             problems.append(f"{lang} 페이지에 개인정보 문자열: {', '.join(sorted(set(hits)))}")
         if lang != "ko":
-            hits = re.findall(r"[가-힣]+", text)
-            if hits:
-                visible = re.findall(r"[가-힣]+", COMMENT_RE.sub("", text))
+            # HTML 주석은 화면에 나오지 않는다 — 템플릿 주석(예: 애드센스 안내)의
+            # 한글까지 세면 외국어판이 항상 검증에 걸린다. 화면·속성 글자만 센다.
+            visible = re.findall(r"[가-힣]+", COMMENT_RE.sub("", text))
+            if visible:
                 problems.append(
-                    f"{lang} 페이지에 한글이 {sum(len(h) for h in hits)}자 남았다"
-                    f" (화면 글자 {sum(len(h) for h in visible)}자 · 예: {' / '.join(hits[:4])})")
+                    f"{lang} 페이지에 한글이 {sum(len(h) for h in visible)}자 남았다"
+                    f" (예: {' / '.join(visible[:4])})")
     return problems
 
 
