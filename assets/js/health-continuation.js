@@ -63,9 +63,11 @@
       vNext: ' 2027년 1월부터는 장기요양보험료율 0.9994%가 적용되어 월 {total27}입니다.',
       vOther: ' 보수 외 소득월액보험료 {other}이 더해집니다.',
       vEmp: ' 재직 중 본인부담(3.595%)은 월 {emp}원입니다.',
-      vEmpSame: '임의계속 월 합계와 사실상 같습니다.',
-      vEmpHigher: '임의계속 월 합계가 {diff} 더 큽니다.',
-      vEmpLower: '임의계속 월 합계가 {diff} 더 작습니다.',
+      vEmpSame: ' 임의계속 월 합계와 사실상 같습니다.',
+      vEmpHigher: ' 임의계속 월 합계가 {diff} 더 큽니다.',
+      vEmpLower: ' 임의계속 월 합계가 {diff} 더 작습니다.',
+      good: '저렴', bad: '비쌈',
+      subYear: '2027년 1월부터 · 7.19% + 0.9994%',
       vRegionCheaper: ' 첫 지역보험료 {region}보다 임의계속가입이 월 {diff} 저렴합니다. 36개월 단순 차이는 {diff36}입니다.',
       vRegionDearer: ' 첫 지역보험료 {region}보다 임의계속가입이 월 {diff} 비쌉니다. 이 금액이면 지역가입이 유리할 수 있습니다. 36개월 단순 차이는 {diff36}입니다.',
       vNoElig: ' 다만 퇴직 전 18개월 중 직장가입 기간이 통산 1년(365일)에 못 미치면 신청할 수 없습니다(시행규칙 제62조). 다른 직장 기간을 합쳐 365일이 넘으면 가능합니다.',
@@ -125,9 +127,11 @@
       vNext: ' From January 2027 the long-term care rate rises to 0.9994%, making it {total27} a month.',
       vOther: ' A non-wage income premium of {other} is added.',
       vEmp: ' Your employee share while working (3.595%) was {emp} a month.',
-      vEmpSame: 'This is practically the same as the continued total.',
-      vEmpHigher: 'The continued total is {diff} higher.',
-      vEmpLower: 'The continued total is {diff} lower.',
+      vEmpSame: ' This is practically the same as the continued total.',
+      vEmpHigher: ' The continued total is {diff} higher.',
+      vEmpLower: ' The continued total is {diff} lower.',
+      good: 'cheaper', bad: 'dearer',
+      subYear: 'from Jan 2027 · 7.19% + 0.9994%',
       vRegionCheaper: ' Compared with the first regional bill of {region}, continued coverage is {diff} a month cheaper. The 36-month difference is {diff36}.',
       vRegionDearer: ' Compared with the first regional bill of {region}, continued coverage is {diff} a month more expensive. At this level the regional plan may suit you better. The 36-month difference is {diff36}.',
       vNoElig: ' However, you cannot apply if your workplace-insured periods total less than 365 days in the 18 months before retirement (Enforcement Rule Art. 62). Periods at other employers count together.',
@@ -187,9 +191,11 @@
       vNext: ' 2027年1月起长期护理保险费率升至0.9994%，月保险费为 {total27}。',
       vOther: ' 另加薪酬外收入月额保险费 {other}。',
       vEmp: ' 在职时本人负担（3.595%）为每月 {emp}。',
-      vEmpSame: '与自愿继续参保月合计实际相同。',
-      vEmpHigher: '自愿继续参保月合计多 {diff}。',
-      vEmpLower: '自愿继续参保月合计少 {diff}。',
+      vEmpSame: ' 与自愿继续参保月合计实际相同。',
+      vEmpHigher: ' 自愿继续参保月合计多 {diff}。',
+      vEmpLower: ' 自愿继续参保月合计少 {diff}。',
+      good: '便宜', bad: '贵',
+      subYear: '2027年1月起 · 7.19% + 0.9994%',
       vRegionCheaper: ' 与第一张地区保险费 {region} 相比，自愿继续参保每月便宜 {diff}。36个月差额为 {diff36}。',
       vRegionDearer: ' 与第一张地区保险费 {region} 相比，自愿继续参保每月贵 {diff}。按此金额，地区参保可能更有利。36个月差额为 {diff36}。',
       vNoElig: ' 但退休前18个月内职工参保期间累计不满365天则不能申请（施行规则第62条）。其他单位的期间可以合并计算。',
@@ -249,9 +255,11 @@
       vNext: ' 2027年1月からは介護保険料率が0.9994%となり、月額 {total27} です。',
       vOther: ' 報酬外所得月額保険料 {other} が加算されます。',
       vEmp: ' 在職時の本人負担（3.595%）は月額 {emp} でした。',
-      vEmpSame: '任意継続の月合計と実質同じです。',
-      vEmpHigher: '任意継続の月合計が {diff} 高いです。',
-      vEmpLower: '任意継続の月合計が {diff} 安いです。',
+      vEmpSame: ' 任意継続の月合計と実質同じです。',
+      vEmpHigher: ' 任意継続の月合計が {diff} 高いです。',
+      vEmpLower: ' 任意継続の月合計が {diff} 安いです。',
+      good: '安い', bad: '高い',
+      subYear: '2027年1月から · 7.19% + 0.9994%',
       vRegionCheaper: ' 初回の地域保険料 {region} と比べると、任意継続のほうが月額 {diff} 安いです。36か月の単純差は {diff36} です。',
       vRegionDearer: ' 初回の地域保険料 {region} と比べると、任意継続のほうが月額 {diff} 高いです。この金額なら地域加入のほうが有利かもしれません。36か月の単純差は {diff36} です。',
       vNoElig: ' ただし、退職前18か月間の健康保険の被保険者期間が通算1年（365日）に満たない場合は申請できません（施行規則第62条）。他の事業所の期間は合算できます。',
@@ -450,7 +458,7 @@
     } else {
       setReq('hc-st-period', 'check', L.pdVNone, L.pdDNone);
     }
-    setReq('hc-st-year', 'pass', won(r.total27), fmt(L.subNext, { v: '2027 · 7.19% + 0.9994%' }));
+    setReq('hc-st-year', 'pass', won(r.total27), L.subYear);
 
     /* 판정 */
     var parts = [];
@@ -490,7 +498,7 @@
         var d = region - r.total26;
         var c = $('hc-cmp-cont'); if (c) c.textContent = won(r.total26);
         var c2 = $('hc-cmp-region'); if (c2) c2.textContent = won(region);
-        var c3 = $('hc-cmp-diff'); if (c3) c3.textContent = (d >= 0 ? '' : '+') + won(Math.abs(d)) + (d >= 0 ? ' 저렴' : ' 비쌈');
+        var c3 = $('hc-cmp-diff'); if (c3) c3.textContent = (d >= 0 ? '' : '+') + won(Math.abs(d)) + ' ' + (d >= 0 ? L.good : L.bad);
         var c4 = $('hc-cmp-diff36'); if (c4) c4.textContent = won(Math.abs(d) * 36);
         var cn = $('hc-cmp-note'); if (cn) cn.textContent = L.cmpNote;
       } else {

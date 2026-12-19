@@ -372,7 +372,7 @@
             <div class="sl-field" style="display:flex;align-items:flex-end">
               <label class="sl-check" for="pay-severance">
                 <input type="checkbox" id="pay-severance" checked>
-                <span><b>Including severance pay accumulation</b><br>1/12 of monthly salary is added to company expenses (for more than 1 year of continuous employment)</span>
+                <span><b>Including severance pay accumulation</b><br>1/12 of monthly remuneration is added to company expenses (for more than 1 year of continuous employment)</span>
               </label>
             </div>
           </div>
@@ -685,7 +685,7 @@ Computes <b>Reason for job change</b>WoW (week-over-week) <b>Insured unit period
 
           <div class="sl-grid two" style="margin-top:12px">
             <div class="sl-field">
-              <div class="lbl"><span>Average monthly salary for 3 months before retirement</span><span class="hint">Before tax, excluding tax exemption</span></div>
+              <div class="lbl"><span>Average monthly remuneration for 3 months before retirement</span><span class="hint">Before tax, excluding tax exemption</span></div>
               <div class="unit">
                 <input type="number" id="ui-pay" inputmode="numeric" min="0" step="10000" value="2236300">
                 <span>KRW</span>
@@ -843,14 +843,14 @@ Check the value in
       <h3>Calculation formula</h3>
       <dl>
         <dt>Monthly conversion working hours and salary</dt>
-        <dd>Add the weekly working hours to the weekly vacation time (if the weekly working hours are more than 15 hours, weekly working hours ÷ 5, maximum 8 hours) and multiply by 365/12/7. 40 hours a week is (40+8) × 4.3452 ≒ 209 hours, and multiply this by the hourly wage to get the monthly salary.</dd>
+        <dd>Add the weekly working hours to the weekly vacation time (if the weekly working hours are more than 15 hours, weekly working hours ÷ 5, maximum 8 hours) and multiply by 365/12/7. 40 hours a week is (40+8) × 4.3452 ≒ 209 hours, and multiply this by the hourly wage to get the monthly remuneration.</dd>
         <dt>Four major insurance premiums</dt>
-        <dd>The national pension multiplies the standard monthly income (monthly compensation rounded off to less than 1,000 won, range from 410,000 to 6.59 million won) by 5%. Health insurance is 3.595% of the monthly salary (rounded down to 10 won or less), and long-term care is 13.90% of the health insurance premium (rounded down to 10 won or less). Employment insurance multiplies the monthly compensation amount by 0.9% (1.0% when reorganized), and the employer adds the job security and vocational skills development rate by size to this. Industrial accident insurance is fully borne by the employer at the rate of monthly compensation × (industry rate + 0.06%).</dd>
+        <dd>The national pension multiplies the standard monthly income (monthly remuneration rounded off to less than 1,000 won, range from 410,000 to 6.59 million won) by 5%. Health insurance is 3.595% of the monthly remuneration (rounded down to 10 won or less), and long-term care is 13.90% of the health insurance premium (rounded down to 10 won or less). Employment insurance multiplies the monthly remuneration by 0.9% (1.0% when reorganized), and the employer adds the job security and vocational skills development rate by size to this. Industrial accident insurance is fully borne by the employer at the rate of monthly remuneration × (industry rate + 0.06%).</dd>
         <dt>Earned income tax</dt>
-        <dd>From the National Tax Service’s Simplified Tax Amount Table on Earned Income (Appendix 2 of the Enforcement Decree of the Income Tax Act) <b>Monthly salary section excluding tax exemption</b>and <b>Number of families eligible for deduction</b>meets. Local income tax is 10% of income tax. The simplified tax table is a value that reflects the earned income deduction, basic deduction, pension insurance premium deduction, and earned income tax credit in advance, so it is recalculated with the actual tax at the year-end tax settlement.
+        <dd>From the National Tax Service’s Simplified Tax Amount Table on Earned Income (Appendix 2 of the Enforcement Decree of the Income Tax Act) <b>Monthly remuneration section excluding tax exemption</b>and <b>Number of families eligible for deduction</b>meets. Local income tax is 10% of income tax. The simplified tax table is a value that reflects the earned income deduction, basic deduction, pension insurance premium deduction, and earned income tax credit in advance, so it is recalculated with the actual tax at the year-end tax settlement.
 It starts at the moment</dd>
         <dt>Severance pay</dt>
-        <dd>If you continue to work for more than one year, upon retirement you will receive the average daily wage × 30 days × (number of days of employment ÷ 365). If you look at the monthly savings, it is about 1/12 of the monthly salary, so that amount was included in the company expenses (DC type retirement pension with a statutory saving obligation is more than 1/12 of the monthly salary).</dd>
+        <dd>If you continue to work for more than one year, upon retirement you will receive the average daily wage × 30 days × (number of days of employment ÷ 365). If you look at the monthly savings, it is about 1/12 of the monthly remuneration, so that amount was included in the company expenses (DC type retirement pension with a statutory saving obligation is more than 1/12 of the monthly remuneration).</dd>
         <dt>Annual paid leave</dt>
         <dd>Less than 1 year: 1 day per month of perfect attendance (up to 11 days). Attendance at least 80% of the time for more than one year: 15 days. Over 3 years: 1 day added for every 2 years of continuous employment beyond the first year, up to a total of 25 days. Unused allowance is the regular hourly wage × 8 hours × the number of unused days.</dd>
         <dt>National Pension</dt>
@@ -928,7 +928,7 @@ It starts at the moment</dd>
           </div>
           <div>
             <label for="sal-inq-msg">Details <span class="req">*</span></label>
-            <textarea id="sal-inq-msg" name="message" required placeholder="Example) 7 full-time employees, monthly salary system. A salary ledger and employment contract form are required."></textarea>
+            <textarea id="sal-inq-msg" name="message" required placeholder="Example) 7 full-time employees, monthly remuneration system. A salary ledger and employment contract form are required."></textarea>
           </div>
           <p class="mo-note">The contact information you leave will be used only for replies and will be destroyed once the purpose has been achieved.</p>
           <p class="mo-msg" data-ib-msg role="status" aria-live="polite" hidden></p>
@@ -973,6 +973,7 @@ It starts at the moment</dd>
           <li><a href="ad.html">Ad &amp; sponsor rate card</a></li>
           <li><a href="ad.html#b2b">B2B sourcing &amp; cost inquiry</a></li>
           <li><a href="salary.html">Free tool · Payroll &amp; labour calculator</a></li>
+          <li><a href="health-continuation.html">Free tool · Health insurance voluntary continued subscription premium calculator (36 months after retirement)</a></li>
           <li><a href="medical-credit.html">Free Tool · Medical Expense Tax Deduction Calculator (Actual Loss Deduction)</a></li>
           <li><a href="tax.html">Tax &amp; closing</a></li>
           <li><a href="biz.html">Free tool · 9 tools for solo business owners</a></li>
