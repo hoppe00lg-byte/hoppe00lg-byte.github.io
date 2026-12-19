@@ -91,6 +91,10 @@ window.__SITE__ = {
  ],
  "ticker": [
   {
+   "text": "물가 바구니의 교체 — AI 구독료와 마라탕이 채운 455개 품목",
+   "articleId": "cpi-revision-ai-subscription-2026-20261219"
+  },
+  {
    "text": "산업 데일리 12선 — 5,150 지킨 코스피, 1,912조 나랏빚과 10조 새만금",
    "articleId": "industry-daily-12-20261219"
   },
@@ -101,10 +105,6 @@ window.__SITE__ = {
   {
    "text": "산업 데일리 12선 — 5,153 되찾은 코스피, 68억 달러 마이크론과 81달러 유가",
    "articleId": "industry-daily-12-20261218"
-  },
-  {
-   "text": "산업 데일리 12선 — 5,039 되찾은 코스피, 1,350원과 78달러",
-   "articleId": "industry-daily-12-20261217"
   }
  ],
  "editorNote": {
