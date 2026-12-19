@@ -44,6 +44,7 @@ PAGES = [
     ("customs-duty.html", "#cd-k-total", 1.4),
     ("jeonse-guarantee.html", "#jg-k-hug", 1.4),
     ("health-dependent.html", "#hd-req-total", 1.4),
+    ("health-continuation.html", "#hc-k-total", 1.4),
     ("card-deduction.html", "#cd-out .vw-kpis", 1.6),
     ("visa-work.html", "#sc-total", 1.2),
     ("music.html", ".mu-head", 0.8),

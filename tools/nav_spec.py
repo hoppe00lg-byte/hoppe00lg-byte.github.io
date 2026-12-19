@@ -209,6 +209,10 @@ GROUPS = [
             {"key": "dependent", "href": "health-dependent.html",
              "label": {"ko": "건강보험 피부양자 자격", "en": "Health insurance dependent status",
                        "zh": "健康保险被抚养人资格", "ja": "健康保険 被扶養者資格"}},
+            # 2026-12-19: 퇴직 후 건강보험 임의계속가입 보험료·신청 기한 계산기
+            {"key": "healthcont", "href": "health-continuation.html",
+             "label": {"ko": "건강보험 임의계속가입", "en": "Health cover after leaving a job",
+                       "zh": "健康保险自愿继续参保", "ja": "健康保険 任意継続加入"}},
             # 2026-12-15: 2026년 귀속 신용카드 등 소득공제(12월 결제 전략) 계산기
             {"key": "carddeduct", "href": "card-deduction.html",
              "label": {"ko": "신용카드 소득공제·12월 전략", "en": "Card income deduction (Dec)",
@@ -295,6 +299,7 @@ FILE_ACTIVE = {
     "cbam-calculator.html": ("trade", "cbam"),
     "car-tax.html": ("life", "cartax"),
     "health-dependent.html": ("life", "dependent"),
+    "health-continuation.html": ("life", "healthcont"),
     "card-deduction.html": ("life", "carddeduct"),
     "seller.html": ("trade", "seller"),
     "margin-kr.html": ("trade", "margin"),
