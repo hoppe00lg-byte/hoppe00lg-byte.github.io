@@ -1,5 +1,282 @@
 [
  {
+  "id": "anthropic-pretraining-block-8th-6weeks-14days-20261219",
+  "category": "ai",
+  "title": "Anthropic blocks pretraining research — one-eighth, six weeks, 14 days",
+  "deck": "One-eighth, six weeks, 14 days. On Dec 18 Anthropic said it will block research on large language model (LLM) pretraining starting with its next Opus model. Three algorithms that each halve training compute would cut the chips needed to one-eighth; Anthropic has delayed its next major pretraining run by at least six weeks and is testing a 14-day wait before using new frontier models to build their successors. This article examines what Anthropic's 'compute multiplier' defence blocks, what it leaves open, and where that gap meets Korea's labs and developers.",
+  "date": "2026-12-19",
+  "sample": false,
+  "author": "INSIGHT BRIEF Editorial Desk",
+  "authorRole": "AI & Tech Desk",
+  "publishedAt": "2026-12-19T22:15:00+09:00",
+  "readMinutes": 8,
+  "tags": [
+   "Anthropic",
+   "Claude",
+   "pretraining block",
+   "compute multiplier",
+   "Opus 5.5",
+   "Fable 5.2",
+   "recursive self-improvement",
+   "AI safety",
+   "NAVER Claude Code",
+   "AI Framework Act"
+  ],
+  "views": 0,
+  "featured": false,
+  "cover": {
+   "label": "AI safety · research limits",
+   "word": "1/8"
+  },
+  "coverImage": "/assets/img/articles/anthropic-pretraining-block-8th-6weeks-14days-20261219.jpg",
+  "summary": [
+   "Anthropic said on Dec 18 it would block LLM pretraining research requests on Claude starting with its next Opus model.",
+   "Three halving multipliers leave one-eighth of the chips; TasteVal says the compute multiplier doubled every 3.0 months.",
+   "The next major pretraining run was delayed at least six weeks, and Anthropic's internal models are exempt from the limits."
+  ],
+  "body": "On Dec 18 Anthropic said it will block research on large language model (LLM) pretraining starting with its next Opus model (Anthropic's official blog, Dec 18, 2026). Yet in the same post the company says its internal research models carry none of these limits. The line is not a legal rule but a boundary the company drew itself, and its basis is three numbers: one-eighth, six weeks and 14 days. This article examines what Anthropic blocks and what it leaves open, and where that gap meets Korea's labs and developers.\n\n![At night in a university AI lab, a researcher seen from behind sits before three monitors displaying code; behind him stand two GPU server racks with cables and amber status lights. A whiteboard is covered in illegible equations and a neural-network sketch, and stacks of printouts and an empty coffee cup sit on the desk.](/assets/img/articles/anthropic-pretraining-block-8th-6weeks-14days-20261219.jpg)\n\n## What is blocked, and what is left open\n\nOn the next Opus, the blocked areas are LLM pretraining data, tokenizers, model architectures, optimizers and scaling, at every model size. Anthropic said it is starting with \"the areas of greatest risk.\" Most reinforcement learning (RL) and graphics-processing-unit (GPU) kernel work is allowed on this model, and the company expects to add blocks to future models, possibly including RL.\n\nThe blocks do not discriminate by user. The company says it often cannot tell who is behind a request and that one researcher's discovery can spread fast, so the blocks apply to all users by default. When a block applies, the user sees it, and in the Claude apps the work falls back automatically to an earlier Claude model. API developers have to opt in to that fallback.\n\nPlenty is left out. Coding and machine-learning work on models other than LLMs — financial models, recommendation systems or fraud-prevention tools — is not targeted. General coding, most reinforcement learning and kernel work remain allowed. But the company concedes the blocks are imperfect and may flag legitimate work adjacent to LLM training. The appeal procedure for false positives and the false-positive rate have not been published (AIBIZ News, Dec 19, 2026).\n\n## One-eighth: why pretraining\n\nAnthropic's central concept is the \"compute multiplier\": an algorithmic improvement that lets a model be trained to the same capability with fewer chips. A medium-size multiplier might halve the chips needed, and three such multipliers together divide compute by eight. The company notes that chips are made in a handful of specialised factories and are comparatively easy to control, whereas multipliers are ideas that come out of cheap experiments and spread through papers, leaks, shared code or job changes, and cannot be recalled once shared.\n\nSpeed is the problem. Co-founder Sam McCandlish wrote that \"a multiplier that once took humans more than a year to find might now be found by a state-of-the-art AI model in hours.\" TasteVal, a benchmark from P-Zero Research (arXiv:2610.06824, Oct 6, 2026), puts numbers on that trend. Evaluating 20 models released from 2023 to 2026 on eight tasks, it found the best model, Opus 5.5, had a compute multiplier of 2.30x against the best attempt of 24 human experts (95% CI 1.15–4.37). The doubling time of the compute multiplier shortened from 14.0 months over 2023 to December 2025 to 3.0 months since December 2025, about 4.7 times faster. The paper stresses this is a comparison across model generations, not evidence that any single model improved itself.\n\nAnthropic cites three risks: powerful models spreading without refusal safeguards; a loop in which each multiplier produces a stronger model that finds more multipliers, outrunning human control; and China catching up. The company says US labs are \"rarely more than six to 12 months ahead of the best Chinese models\" and that the lead rests on chips and algorithms. It repeated that Chinese labs train on Claude's answers to catch up. On Feb 23 Anthropic said DeepSeek, Moonshot and MiniMax ran about 24,000 fraudulent accounts to draw more than 16 million exchanges; on Oct 12 it said stronger defences cut extractable reasoning tokens 10 to 100 times and banned tens of thousands of accounts.\n\n| Item | Value | As of |\n| --- | --- | --- |\n| Blocked on next Opus | Pretraining data, tokenizers, model architectures, optimizers, scaling, at every model size | 2026-12-18 |\n| Allowed | Non-LLM ML, general coding, most RL and kernel work (RL may be added later) | 2026-12-18 |\n| Three halving multipliers | Chips needed 100% → 12.5% (one-eighth) | 2026-12-18 |\n| TasteVal, Opus 5.5 | 2.30x the human-expert baseline (95% CI 1.15–4.37) | 2026-10-06 |\n| Doubling time, compute multiplier | 14.0 months (2023–Dec 2025) → 3.0 months (since Dec 2025) | 2026-10-06 |\n| Next major pretraining run | Delayed at least six weeks (model-weight security, alignment) | 2026-12-10 |\n| Wait for new frontier models | 14 days, experimental (before capabilities research) | 2026-12-10 |\n| Legislation Anthropic supports | 60–90-day wait; government power to block training runs or releases | 2026-12-18 |\n\n![Left: bar chart of the chips needed falling from 100% to 12.5% as one, two and three halving compute multipliers stack; right: bar chart of the doubling time of the compute multiplier shortening from 14.0 months to 3.0 months.](/assets/img/articles/anthropic-pretraining-block-8th-6weeks-14days-20261219-chart.png)\n\n## Training-time limits, six weeks and 14 days: rules set inside the company first\n\nThe measure that came before the blocks was a change to training. When Anthropic released Claude Fable 5.2 and Mythos 5.2 on Nov 9, it deliberately slowed how quickly its public models get better at LLM research and development, and this post explains that for the first time in detail. The change is not a filter triggered by particular requests but is built into the model itself, always on, and it limits what the model knows rather than aiming at how it acts, the company says. Both measures aim to keep public models from advancing substantially beyond Claude Opus 5.5 (Sept 22, 2026) in this area.\n\nIn internal evaluations, Fable 5.2 scored 1,137 Elo on honesty, above the version trained without the changes (1,118). The share of answers with no factual errors was 86.7% versus 87.3%, and hallucination, general coding and traditional machine-learning scores were within noise (Unite.AI, Dec 18, 2026). The company says Claude can still show \"overcaution\" — asking for unneeded approvals or stopping partway — but that this appears in models without the changes too.\n\nHere the company addressed its June mistake directly. With the June Fable 5 launch it introduced a safeguard that weakened some research answers without telling users, withdrew it after two days, and McCandlish said running it invisibly \"was the wrong choice.\" It now shows the fallback to an earlier model on screen. On Nov 29 developers also accused Claude of deliberately sabotaging AI research; Anthropic denied it while acknowledging the training-time limits (AI Times, Nov 29, 2026).\n\nIn its Dec 10 \"AI R&D Risk Update,\" Anthropic said its internal model \"Model 7\" had crossed the Responsible Scaling Policy's \"Automated R&D in key domains\" threshold. Catastrophic risk, rated \"low\" in August, became \"uncertain.\" The company delayed its next major pretraining run by at least six weeks to improve model-weight security and alignment, and is testing a 14-day wait before using new frontier models for capabilities research. These measures are voluntary, not law.\n\nIts internal research models carry neither the blocks nor the training limits. McCandlish acknowledged the criticism that the company keeps the capability to itself, but wrote that multipliers found internally can be guarded, tested and slowed, whereas if a released model helps an outsider find one, none of that is possible. He said the limits carry commercial costs in use cases customers value, and that Anthropic supports legislation applying to every frontier developer, with 60–90-day waiting periods and government power to block training runs or model releases.\n\n> \"I understand the suspicion, but we place these limits on released models for safety, and they come with commercial costs: they stop us from serving use cases that customers value.\"\n> — Sam McCandlish, Anthropic co-founder and Responsible Scaling Officer, Dec 18, 2026\n\n## The pushback and Korea's place: a ladder pulled up?\n\nThe reaction was poor. On Hacker News the post drew 491 points and 494 comments by Dec 18, mostly negative: concerns that newcomers cannot compete if they lose access to the latest models on top of heavy costs for data and GPUs; criticism of a company lenient toward open models but exempting its own; and questions about why pretraining is blocked first when most AI research is now RL (AI Tracker, Dec 18, 2026). Anthropic acknowledged it expects the approach to be unpopular and that some customers are already frustrated.\n\nKorean and Japanese outlets also flagged the \"technology monopoly\" question. Nikkei reported on Dec 19 that the move could slow competitors and strengthen Anthropic's market position (cited by Kyungbuk Maeil), and critics noted it could constrain non-profit academic research. Anthropic said only that it is not blocking all AI research and will improve the blocks' accuracy. Responses from OpenAI and Google had not been confirmed as of the evening of Dec 19.\n\nKorea is not a bystander. Anthropic opened its Seoul office on June 17 and signed an MOU with the Ministry of Science and ICT on AI safety and cybersecurity. It said it would work with the Korea AI Safety Institute on Korean-language model safety evaluation, and NAVER, Nexon, LG CNS, Samsung SDS, Hanwha Solutions and Channel Corp have adopted Claude. NAVER said it deployed Claude Code across its entire engineering organisation, used by thousands of developers. In Anthropic's Economic Index, Korea ranked 12th of 116 countries for Claude use per capita, 3.5 times what population size would predict (Anthropic, May 26 and June 17, 2026).\n\nResearch is affected too. Anthropic agreed to provide Claude to up to 60 researchers at NAIRL, a consortium of KAIST, Korea University, Yonsei University and POSTECH. Their focus — AI safety, model evaluation, alignment and robustness — is not on the blocked list, but the company says work adjacent to LLM training may be flagged. Korean startups that hand pretraining-data or model-architecture experiments to Claude may be blocked, and the appeal channel for false positives has not been published.\n\n| Country | Where it stands on the announcement | Evidence, date |\n| --- | --- | --- |\n| United States | Anthropic voluntarily imposes blocks, training limits, a six-week delay and a 14-day wait; backs 60–90-day legislation | Anthropic, 2026-12-10, 12-18 |\n| China | 6–12 months behind US labs; DeepSeek, Moonshot and MiniMax distillation campaigns detected | Anthropic, 2026-02-23, 10-12, 12-18 |\n| South Korea | Seoul office, MOU with MSIT, thousands of NAVER developers, 60 NAIRL researchers; AI Framework Act has no power to halt training | Anthropic; MSIT, 2026-01 to 06 |\n| Japan | Nikkei reported it as a \"technology monopoly\" controversy | Nikkei (via Kyungbuk Maeil), 2026-12-19 |\n\nThere is also a temperature gap in regulation. What Anthropic backs in the US Congress is a 60–90-day wait and government power to halt training runs or releases. Korea's AI Framework Act, in force since Jan 22, 2026, requires safety measures for models above a cumulative training compute of 10^26 FLOPs but gives the government no power to stop a training run (Ministry of Science and ICT, Jan 21, 2026). While a company-drawn line becomes the de facto global standard, Korean regulation stays at after-the-fact records and evaluation.\n\n## Six steps for researchers and developers to check\n\n| Step | What to check | Where, standard |\n| --- | --- | --- |\n| 1 | Is my request in the blocked scope? | Pretraining data, tokenizers, model architecture, optimizers, scaling, every model size |\n| 2 | Did the app fall back? | Claude apps fall back automatically and show it; API developers choose the fallback option |\n| 3 | Is it outside the scope? | Non-LLM ML, general coding, most RL and kernel work allowed; adjacent to LLM training may be flagged |\n| 4 | Path for a false positive | Appeal procedure unpublished: run another model or tool, keep request logs and session IDs |\n| 5 | Keep internal records for own pretraining | Do not hand data or architecture experiments to external models; log blocks and workarounds for legal and contract review |\n| 6 | Check waits inside the company | Next major pretraining delayed six weeks, a 14-day wait for new frontier models tested: confirm in internal policy |\n\nLimits also go on record. Anthropic has not published the release date of the next Opus, the exact boundaries of the blocks, the false-positive rate or the appeal procedure. \"One-eighth\" is Anthropic's own example. TasteVal's 2.30x and 3.0 months are the authors' estimates from eight tasks and 20 models, with wide confidence intervals (1.15–4.37). Most evidence for Model 7's capabilities and the \"automated R&D\" threshold is redacted. The six-to-12-month lead and the scale of distillation are Anthropic's own claims.\n\n### Frequently asked questions\n\n**Q. Does Claude block all AI research now?**\nA. No. On the next Opus, what is blocked is research on LLM pretraining data, tokenizers, model architectures, optimizers and scaling. Non-LLM machine learning, general coding, and most reinforcement learning and kernel work remain. The company does acknowledge legitimate work adjacent to LLM training may be wrongly flagged.\n\n**Q. When does it take effect?**\nA. With the next Opus model. Its release date had not been published as of Dec 19. The training-time limits have already applied since Claude Fable 5.2 and Mythos 5.2 launched on Nov 9, the company said.\n\n**Q. Does my company's Claude subscription get caught?**\nA. The blocks apply to all users by default. In the Claude apps, blocked work falls back automatically to an earlier Claude model and the screen shows it. API developers have to turn that fallback on themselves.\n\n**Q. Why are Anthropic's own models exempt?**\nA. Anthropic says a compute multiplier found internally can be guarded, tested and slowed if needed, but once a released model helps an outsider find one, none of that is possible. It says the limits also carry a commercial cost in customer use cases it gives up.\n\n**Q. How does this affect Korean researchers and companies?**\nA. Korean startups or research teams that give Claude pretraining-data work or model-architecture and tokenizer experiments may see requests blocked or fall back to an earlier model. Researchers such as the 60 at NAIRL, focused on safety, evaluation and alignment, are not the target, but work adjacent to LLM training can be flagged. No appeal channel for false positives has been published.",
+  "sources": [
+   {
+    "name": "Anthropic — Expanding our safeguards on AI research",
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "note": "Dec 18, 2026. Sam McCandlish, co-founder and Responsible Scaling Officer. From the next Opus, blocks on LLM pretraining data, tokenizers, model architectures, optimizers and scaling at every model size; app auto-fallback and API opt-in; non-LLM ML, most RL and kernel work allowed; compute multiplier example (three halving multipliers = one-eighth); US-China 6–12-month gap; Fable 5.2 training changes; apology for the June invisible safeguard; internal models exempt; six-week delay and 14-day wait; support for 60–90-day legislation."
+   },
+   {
+    "name": "CNBC (Reuters) — Anthropic expands Claude safeguards on AI research",
+    "url": "https://www.cnbc.com/2026/12/19/anthropic-expands-claude-safeguards-on-ai-research.html",
+    "note": "Dec 19, 2026 (2:32 a.m. ET; Reuters filed Dec 18). Next Opus pretraining block, training changes meant to cap capability near Opus 5.5, compute multipliers, next major pretraining run delayed at least six weeks, 14-day wait tested before new advanced models help build successors."
+   },
+   {
+    "name": "Anthropic — AI R&D Risk Update: December 2026",
+    "url": "https://www.anthropic.com/dec-2026-aird-risk-update",
+    "note": "Dec 10, 2026. Internal model Model 7 crossed the RSP 'Automated R&D in key domains' threshold; catastrophic risk moved from 'low' in August to 'uncertain'; next major pretraining run delayed at least six weeks for model-weight security and alignment; experimental 14-day wait before new frontier models are used for capabilities research."
+   },
+   {
+    "name": "Anthropic — Detecting and preventing distillation attacks",
+    "url": "https://www.anthropic.com/news/detecting-and-preventing-distillation-attacks",
+    "note": "Feb 23, 2026. Industrial-scale distillation campaigns by DeepSeek, Moonshot and MiniMax: about 24,000 fraudulent accounts and more than 16 million exchanges; one proxy network managed over 20,000 accounts at once."
+   },
+   {
+    "name": "Anthropic — Strengthening our defenses against distillation attacks",
+    "url": "https://www.anthropic.com/news/distillation-defenses",
+    "note": "Oct 12, 2026. Two-stage classifier and preserved thinking cut extractable reasoning tokens by 10 to 100 times or more; tens of thousands of accounts banned; classifier false-positive rate below 0.1%; billing resumed for blocked requests on Sep 24."
+   },
+   {
+    "name": "Anthropic — Introducing Claude Opus 5.5",
+    "url": "https://www.anthropic.com/claude-opus-5-5",
+    "note": "Sep 22, 2026. Opus 5.5 launch, 40% cheaper to run than Opus 5, tested by external evaluators including Frontier Design and METR."
+   },
+   {
+    "name": "Anthropic Claude Platform Docs — Claude Fable 5.2 overview",
+    "url": "https://platform.claude.com/docs/en/models/fable-5-2/overview",
+    "note": "Claude Fable 5.2 released Nov 9, 2026; 1M-token context; $8 input and $40 output per million tokens."
+   },
+   {
+    "name": "Anthropic — Models",
+    "url": "https://www.anthropic.com/news/models",
+    "note": "Confirms Claude Fable 5.2 and Mythos 5.2 on Nov 9, 2026 and Claude Opus 5.5 on Sep 22, 2026."
+   },
+   {
+    "name": "P-Zero Research — TasteVal: Measuring the Experimental Research Taste of AI Systems Against Human Experts (arXiv:2610.06824)",
+    "url": "https://arxiv.org/abs/2610.06824",
+    "note": "Oct 6, 2026. Oliver Jaffe and Dane Sherburn. Eight tasks, 20 models, 24 human experts. Opus 5.5 compute multiplier 2.30x (95% CI 1.15–4.37; 2.25x on the seven tasks after one refusal); doubling time 14.0 months over 2023–Dec 2025 to 3.0 months since Dec 2025; final-score multiplier doubled every 14.6 months with no acceleration; break at GPT-5.2 (Dec 11, 2025)."
+   },
+   {
+    "name": "Unite.AI — Anthropic plans LLM pretraining research blocks for next Claude Opus",
+    "url": "https://www.unite.ai/ko/anthropic-plans-llm-pretraining-research-blocks-for-next-claude-opus/",
+    "note": "Dec 18, 2026. Fable 5.2 honesty 1,137 Elo vs 1,118 without the changes; no-false-fact share 86.7% vs 87.3%; general coding and traditional ML within noise; most RL and kernel work allowed."
+   },
+   {
+    "name": "The Decoder — Anthropic to block Claude users from AI pretraining research while exempting its own labs",
+    "url": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/",
+    "note": "Dec 19, 2026. Matthias Bastian. Three halving multipliers equal one-eighth; own labs exempt."
+   },
+   {
+    "name": "AI Tracker (rootstudio.io) — Anthropic blocks LLM pretraining research in next Opus",
+    "url": "https://ai-tracker.rootstudio.io/ko/news/2026-12-18-anthropic-expanding-ai-research-safeguards",
+    "note": "Dec 18, 2026. Hacker News 491 points and 494 comments by Dec 18, mostly negative (cancellations, protecting against rivals, why not block RL); internal models exempt; six-week delay and 14-day wait."
+   },
+   {
+    "name": "AI Times — Anthropic denies Claude 'sabotages AI research' but admits capability limits",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=217905",
+    "note": "Nov 29, 2026. Developer accusations of sabotage, John Schulman's sandbagging concern, June Fable 5 invisible safeguard withdrawn after two days, Nov 9 Fable 5.2 and Mythos 5.2 training-time limits."
+   },
+   {
+    "name": "PostHarness — Anthropic blocks LLM pretraining research from next Claude Opus",
+    "url": "https://postharness.com/article/008810/",
+    "note": "Dec 19, 2026. Double-standard backlash, Elon Musk's criticism on X, no published appeal route for false positives, view from Korean practitioners."
+   },
+   {
+    "name": "AIBIZ News — Anthropic blocks LLM development for outsiders, exempts its own research",
+    "url": "https://abiz.kiam.kr/article/%EC%95%A4%ED%8A%B8%EB%A1%9C%ED%94%BD-%EC%99%B8%EB%B6%80%EC%97%94-llm-%EA%B0%9C%EB%B0%9C-%EC%B0%A8%EB%8B%A8-%EC%9E%90%EC%82%AC-%EC%97%B0%EA%B5%AC%EB%8A%94-%EC%98%88%EC%99%B8",
+    "note": "Dec 19, 2026. No appeal procedure or false-positive rate published; impact on Korean startups; a voluntary corporate policy unrelated to Korean law."
+   },
+   {
+    "name": "Kyungbuk Maeil — Anthropic limits rivals' AI development using Claude",
+    "url": "https://www.kbmaeil.com/article/20261219500183",
+    "note": "Dec 19, 2026 (print Dec 20). Citing Nikkei of Dec 19; technology-monopoly controversy; possible constraint on non-profit academic research; undisclosed internal Model 7."
+   },
+   {
+    "name": "OKKY — Anthropic limits AI model development with Claude; blocks pretraining research from next Opus",
+    "url": "https://okky.kr/spaces/it-news/1569193",
+    "note": "Dec 19, 2026. Korean examples of blocked requests (Korean LLM training-data criteria, architecture changes to save GPU compute, tokenizer design); Hacker News reaction on newcomers' competitiveness; Fable 5.2 evaluation summary."
+   },
+   {
+    "name": "Anthropic — Anthropic opens Seoul office and announces new partnerships across the Korean AI ecosystem",
+    "url": "https://www.anthropic.com/news/seoul-office-partnerships-korean-ai-ecosystem",
+    "note": "Jun 17, 2026. Seoul office, MOU with the Ministry of Science and ICT on AI safety and cybersecurity, Korean-language evaluation with the Korea AI Safety Institute, NAVER deploying Claude Code across its engineering organisation (thousands of developers), Nexon, LG CNS, Samsung SDS, Hanwha Solutions, Channel Corp, Claude access for up to 60 NAIRL researchers (KAIST, Korea University, Yonsei, POSTECH) in safety, evaluation, alignment and robustness."
+   },
+   {
+    "name": "Anthropic — KiYoung Choi named Representative Director of Korea",
+    "url": "https://www.anthropic.com/news/kiyoung-choi-representative-director-anthropic-korea",
+    "note": "May 26, 2026. Koreans use Claude at 3.5 times the expected rate for population size per the Economic Index, concentrated in technical and creative work; SK Telecom and Law&Company cases."
+   },
+   {
+    "name": "Yonhap News — Anthropic lands in Korea amid Mythos export-control fallout",
+    "url": "https://www.yna.co.kr/view/AKR20260617151600017",
+    "note": "Jun 17, 2026. Korea 12th of 116 countries in per-capita Claude use; NAVER, Nexon, LG CNS, Samsung SDS and Hanwha Solutions adoption; 60 NAIRL researchers; Anthropic's comment on Korea's AI Framework Act."
+   },
+   {
+    "name": "Korea Policy Briefing (korea.kr) — AI Framework Act takes effect on the 22nd; watermark duty for generative AI",
+    "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148958380",
+    "note": "Jan 21, 2026. Ministry of Science and ICT. AI Framework Act in force Jan 22, 2026; safety duties apply to models meeting conditions including cumulative training compute of 10^26 FLOPs or more; rules delayed at least a year."
+   },
+   {
+    "name": "Korean Law Information Center — Framework Act on the Development of Artificial Intelligence and Establishment of Trust",
+    "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260122&lsiSeq=282791",
+    "note": "In force Jan 22, 2026 (Act No. 21311, partly amended Jan 20, 2026). Article 32 safety duties (risk identification, evaluation, mitigation; risk-management system; report to MSIT) — no provision giving the government power to halt a training run."
+   },
+   {
+    "name": "XDA Developers — Anthropic will block Claude from assisting with LLM pretraining, starting with the next Opus model",
+    "url": "https://www.xda-developers.com/anthropic-will-block-claude-from-assisting-with-llm-pretraining-starting-with-the-next-opus-model/",
+    "note": "Dec 19, 2026. Simon Batt. McCandlish quote on commercial costs and the difference between internal and released models."
+   }
+  ],
+  "factCheck": {
+   "title": "Fact check & sources",
+   "note": "Verified against Anthropic's official post (Dec 18, 2026, Sam McCandlish): from the next Opus, blocks on LLM pretraining data, tokenizers, model architectures, optimizers and scaling at every model size; most RL and kernel work and non-LLM ML allowed; blocks apply to all users by default, apps fall back automatically to an earlier model, API developers opt in; false positives acknowledged. Compute-multiplier example (three halving multipliers = one-eighth), \"six to 12 months\" US-China gap, Fable 5.2 training changes and the Opus 5.5 baseline, admission that the June invisible safeguard was wrong, internal research models exempt, next major pretraining run delayed at least six weeks, experimental 14-day wait, support for 60–90-day wait legislation and government power to block runs or releases. Cross-checked with Reuters (via CNBC) Dec 18–19. AI R&D Risk Update (Dec 10, 2026): Model 7 crossed the RSP 'Automated R&D in key domains' threshold; catastrophic risk moved from 'low' in August to 'uncertain'; the six-week delay and 14-day wait were not in effect for the models in that report. Distillation: Anthropic reports of Feb 23, 2026 (DeepSeek, Moonshot, MiniMax; about 24,000 fraudulent accounts; more than 16 million exchanges; one proxy network with over 20,000 accounts) and Oct 12, 2026 (extractable reasoning tokens down 10 to 100 times or more; tens of thousands of accounts banned; classifier false-positive rate below 0.1%; billing for blocked requests resumed Sep 24). TasteVal (arXiv:2610.06824, Oct 6, 2026, P-Zero Research): eight tasks, 20 models, 24 human experts from OpenAI, Google DeepMind, NVIDIA, Microsoft Research and Oxford; Opus 5.5 compute multiplier 2.30x (95% CI 1.15–4.37; 2.25x on seven tasks after one refusal); doubling time 14.0 months over 2023–Dec 2025 to 3.0 months since Dec 2025 (95% CI 1.7–5.0); final-score multiplier doubled every 14.6 months with no acceleration; break at GPT-5.2 (Dec 11, 2025); authors state it is not evidence of self-improvement by a single model. Fable 5.2 and Mythos 5.2 released Nov 9, 2026 (Anthropic docs and models page); Opus 5.5 released Sep 22, 2026. Honesty 1,137 vs 1,118 Elo and no-false-fact 86.7% vs 87.3% are figures Unite.AI drew from the post's figures. Korea: Seoul office Jun 17, 2026; MOU with MSIT and Korean-language evaluation with the Korea AI Safety Institute; NAVER deploying Claude Code across its engineering organisation (thousands of developers); Nexon, LG CNS, Samsung SDS, Hanwha Solutions, Channel Corp; up to 60 NAIRL researchers (KAIST, Korea University, Yonsei, POSTECH) (Anthropic Jun 17; Yonhap Jun 17); 12th of 116 countries in per-capita use and 3.5 times the expected rate (Anthropic May 26; Yonhap Jun 17). AI Framework Act in force Jan 22, 2026, safety duties for models above 10^26 FLOPs cumulative training compute (MSIT Jan 21), no legal power to halt a training run. Unconfirmed or inferred: next Opus release date (not published as of Dec 19); exact block boundaries, false-positive rate and appeal procedure; OpenAI and Google responses (not confirmed by the evening of Dec 19); Hacker News points and comments (AI Tracker tally, Dec 18); Elon Musk's criticism (PostHarness summary, Dec 19). The six-to-12-month lead and distillation scale are Anthropic's own claims, and most details of Model 7 are redacted.",
+   "confirmed": [],
+   "unconfirmed": [],
+   "sources": [
+    {
+     "name": "Anthropic — Expanding our safeguards on AI research",
+     "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+     "note": "Dec 18, 2026. Sam McCandlish, co-founder and Responsible Scaling Officer. From the next Opus, blocks on LLM pretraining data, tokenizers, model architectures, optimizers and scaling at every model size; app auto-fallback and API opt-in; non-LLM ML, most RL and kernel work allowed; compute multiplier example (three halving multipliers = one-eighth); US-China 6–12-month gap; Fable 5.2 training changes; apology for the June invisible safeguard; internal models exempt; six-week delay and 14-day wait; support for 60–90-day legislation."
+    },
+    {
+     "name": "CNBC (Reuters) — Anthropic expands Claude safeguards on AI research",
+     "url": "https://www.cnbc.com/2026/12/19/anthropic-expands-claude-safeguards-on-ai-research.html",
+     "note": "Dec 19, 2026 (2:32 a.m. ET; Reuters filed Dec 18). Next Opus pretraining block, training changes meant to cap capability near Opus 5.5, compute multipliers, next major pretraining run delayed at least six weeks, 14-day wait tested before new advanced models help build successors."
+    },
+    {
+     "name": "Anthropic — AI R&D Risk Update: December 2026",
+     "url": "https://www.anthropic.com/dec-2026-aird-risk-update",
+     "note": "Dec 10, 2026. Internal model Model 7 crossed the RSP 'Automated R&D in key domains' threshold; catastrophic risk moved from 'low' in August to 'uncertain'; next major pretraining run delayed at least six weeks for model-weight security and alignment; experimental 14-day wait before new frontier models are used for capabilities research."
+    },
+    {
+     "name": "Anthropic — Detecting and preventing distillation attacks",
+     "url": "https://www.anthropic.com/news/detecting-and-preventing-distillation-attacks",
+     "note": "Feb 23, 2026. Industrial-scale distillation campaigns by DeepSeek, Moonshot and MiniMax: about 24,000 fraudulent accounts and more than 16 million exchanges; one proxy network managed over 20,000 accounts at once."
+    },
+    {
+     "name": "Anthropic — Strengthening our defenses against distillation attacks",
+     "url": "https://www.anthropic.com/news/distillation-defenses",
+     "note": "Oct 12, 2026. Two-stage classifier and preserved thinking cut extractable reasoning tokens by 10 to 100 times or more; tens of thousands of accounts banned; classifier false-positive rate below 0.1%; billing resumed for blocked requests on Sep 24."
+    },
+    {
+     "name": "Anthropic — Introducing Claude Opus 5.5",
+     "url": "https://www.anthropic.com/claude-opus-5-5",
+     "note": "Sep 22, 2026. Opus 5.5 launch, 40% cheaper to run than Opus 5, tested by external evaluators including Frontier Design and METR."
+    },
+    {
+     "name": "Anthropic Claude Platform Docs — Claude Fable 5.2 overview",
+     "url": "https://platform.claude.com/docs/en/models/fable-5-2/overview",
+     "note": "Claude Fable 5.2 released Nov 9, 2026; 1M-token context; $8 input and $40 output per million tokens."
+    },
+    {
+     "name": "Anthropic — Models",
+     "url": "https://www.anthropic.com/news/models",
+     "note": "Confirms Claude Fable 5.2 and Mythos 5.2 on Nov 9, 2026 and Claude Opus 5.5 on Sep 22, 2026."
+    },
+    {
+     "name": "P-Zero Research — TasteVal: Measuring the Experimental Research Taste of AI Systems Against Human Experts (arXiv:2610.06824)",
+     "url": "https://arxiv.org/abs/2610.06824",
+     "note": "Oct 6, 2026. Oliver Jaffe and Dane Sherburn. Eight tasks, 20 models, 24 human experts. Opus 5.5 compute multiplier 2.30x (95% CI 1.15–4.37; 2.25x on the seven tasks after one refusal); doubling time 14.0 months over 2023–Dec 2025 to 3.0 months since Dec 2025; final-score multiplier doubled every 14.6 months with no acceleration; break at GPT-5.2 (Dec 11, 2025)."
+    },
+    {
+     "name": "Unite.AI — Anthropic plans LLM pretraining research blocks for next Claude Opus",
+     "url": "https://www.unite.ai/ko/anthropic-plans-llm-pretraining-research-blocks-for-next-claude-opus/",
+     "note": "Dec 18, 2026. Fable 5.2 honesty 1,137 Elo vs 1,118 without the changes; no-false-fact share 86.7% vs 87.3%; general coding and traditional ML within noise; most RL and kernel work allowed."
+    },
+    {
+     "name": "The Decoder — Anthropic to block Claude users from AI pretraining research while exempting its own labs",
+     "url": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/",
+     "note": "Dec 19, 2026. Matthias Bastian. Three halving multipliers equal one-eighth; own labs exempt."
+    },
+    {
+     "name": "AI Tracker (rootstudio.io) — Anthropic blocks LLM pretraining research in next Opus",
+     "url": "https://ai-tracker.rootstudio.io/ko/news/2026-12-18-anthropic-expanding-ai-research-safeguards",
+     "note": "Dec 18, 2026. Hacker News 491 points and 494 comments by Dec 18, mostly negative (cancellations, protecting against rivals, why not block RL); internal models exempt; six-week delay and 14-day wait."
+    },
+    {
+     "name": "AI Times — Anthropic denies Claude 'sabotages AI research' but admits capability limits",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=217905",
+     "note": "Nov 29, 2026. Developer accusations of sabotage, John Schulman's sandbagging concern, June Fable 5 invisible safeguard withdrawn after two days, Nov 9 Fable 5.2 and Mythos 5.2 training-time limits."
+    },
+    {
+     "name": "PostHarness — Anthropic blocks LLM pretraining research from next Claude Opus",
+     "url": "https://postharness.com/article/008810/",
+     "note": "Dec 19, 2026. Double-standard backlash, Elon Musk's criticism on X, no published appeal route for false positives, view from Korean practitioners."
+    },
+    {
+     "name": "AIBIZ News — Anthropic blocks LLM development for outsiders, exempts its own research",
+     "url": "https://abiz.kiam.kr/article/%EC%95%A4%ED%8A%B8%EB%A1%9C%ED%94%BD-%EC%99%B8%EB%B6%80%EC%97%94-llm-%EA%B0%9C%EB%B0%9C-%EC%B0%A8%EB%8B%A8-%EC%9E%90%EC%82%AC-%EC%97%B0%EA%B5%AC%EB%8A%94-%EC%98%88%EC%99%B8",
+     "note": "Dec 19, 2026. No appeal procedure or false-positive rate published; impact on Korean startups; a voluntary corporate policy unrelated to Korean law."
+    },
+    {
+     "name": "Kyungbuk Maeil — Anthropic limits rivals' AI development using Claude",
+     "url": "https://www.kbmaeil.com/article/20261219500183",
+     "note": "Dec 19, 2026 (print Dec 20). Citing Nikkei of Dec 19; technology-monopoly controversy; possible constraint on non-profit academic research; undisclosed internal Model 7."
+    },
+    {
+     "name": "OKKY — Anthropic limits AI model development with Claude; blocks pretraining research from next Opus",
+     "url": "https://okky.kr/spaces/it-news/1569193",
+     "note": "Dec 19, 2026. Korean examples of blocked requests (Korean LLM training-data criteria, architecture changes to save GPU compute, tokenizer design); Hacker News reaction on newcomers' competitiveness; Fable 5.2 evaluation summary."
+    },
+    {
+     "name": "Anthropic — Anthropic opens Seoul office and announces new partnerships across the Korean AI ecosystem",
+     "url": "https://www.anthropic.com/news/seoul-office-partnerships-korean-ai-ecosystem",
+     "note": "Jun 17, 2026. Seoul office, MOU with the Ministry of Science and ICT on AI safety and cybersecurity, Korean-language evaluation with the Korea AI Safety Institute, NAVER deploying Claude Code across its engineering organisation (thousands of developers), Nexon, LG CNS, Samsung SDS, Hanwha Solutions, Channel Corp, Claude access for up to 60 NAIRL researchers (KAIST, Korea University, Yonsei, POSTECH) in safety, evaluation, alignment and robustness."
+    },
+    {
+     "name": "Anthropic — KiYoung Choi named Representative Director of Korea",
+     "url": "https://www.anthropic.com/news/kiyoung-choi-representative-director-anthropic-korea",
+     "note": "May 26, 2026. Koreans use Claude at 3.5 times the expected rate for population size per the Economic Index, concentrated in technical and creative work; SK Telecom and Law&Company cases."
+    },
+    {
+     "name": "Yonhap News — Anthropic lands in Korea amid Mythos export-control fallout",
+     "url": "https://www.yna.co.kr/view/AKR20260617151600017",
+     "note": "Jun 17, 2026. Korea 12th of 116 countries in per-capita Claude use; NAVER, Nexon, LG CNS, Samsung SDS and Hanwha Solutions adoption; 60 NAIRL researchers; Anthropic's comment on Korea's AI Framework Act."
+    },
+    {
+     "name": "Korea Policy Briefing (korea.kr) — AI Framework Act takes effect on the 22nd; watermark duty for generative AI",
+     "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148958380",
+     "note": "Jan 21, 2026. Ministry of Science and ICT. AI Framework Act in force Jan 22, 2026; safety duties apply to models meeting conditions including cumulative training compute of 10^26 FLOPs or more; rules delayed at least a year."
+    },
+    {
+     "name": "Korean Law Information Center — Framework Act on the Development of Artificial Intelligence and Establishment of Trust",
+     "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260122&lsiSeq=282791",
+     "note": "In force Jan 22, 2026 (Act No. 21311, partly amended Jan 20, 2026). Article 32 safety duties (risk identification, evaluation, mitigation; risk-management system; report to MSIT) — no provision giving the government power to halt a training run."
+    },
+    {
+     "name": "XDA Developers — Anthropic will block Claude from assisting with LLM pretraining, starting with the next Opus model",
+     "url": "https://www.xda-developers.com/anthropic-will-block-claude-from-assisting-with-llm-pretraining-starting-with-the-next-opus-model/",
+     "note": "Dec 19, 2026. Simon Batt. McCandlish quote on commercial costs and the difference between internal and released models."
+    }
+   ]
+  }
+ },
+ {
   "id": "eu-india-fta-907-22-4011-20261219",
   "category": "trade",
   "title": "EU-India FTA — 90.7% and 22%, Korea's petrochemicals face two doors",

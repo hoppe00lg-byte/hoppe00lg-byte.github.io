@@ -1,5 +1,282 @@
 [
  {
+  "id": "anthropic-pretraining-block-8th-6weeks-14days-20261219",
+  "category": "ai",
+  "title": "Anthropic封锁预训练研究——八分之一、6周、14天",
+  "deck": "八分之一、6周、14天。Anthropic 12月18日宣布，从下一代Opus模型起封锁大语言模型（LLM）预训练研究。三个各把训练算力减半的算法叠加，芯片需求只剩八分之一；Anthropic已把下一次大规模预训练推迟至少6周，并在试验用14天等待期限制新前沿模型帮助构建下一代模型。本文梳理Anthropic的“算力倍数”防线封锁了什么、留下了什么空白，以及这一空白落在韩国研究和开发现场的哪里。",
+  "date": "2026-12-19",
+  "sample": false,
+  "author": "INSIGHT BRIEF 编辑部",
+  "authorRole": "AI·科技组",
+  "publishedAt": "2026-12-19T22:15:00+09:00",
+  "readMinutes": 8,
+  "tags": [
+   "Anthropic",
+   "Claude",
+   "封锁预训练",
+   "算力倍数",
+   "Opus 5.5",
+   "Fable 5.2",
+   "递归自我改进",
+   "AI安全",
+   "NAVER Claude Code",
+   "AI基本法"
+  ],
+  "views": 0,
+  "featured": false,
+  "cover": {
+   "label": "AI安全·研究限制",
+   "word": "1/8"
+  },
+  "coverImage": "/assets/img/articles/anthropic-pretraining-block-8th-6weeks-14days-20261219.jpg",
+  "summary": [
+   "Anthropic 12月18日宣布，从下一代Opus起封锁Claude的大语言模型预训练研究请求。",
+   "三个减半的算力倍数叠加只剩八分之一，TasteVal显示算力倍数每3.0个月翻倍。",
+   "下一次大规模预训练推迟至少6周，限制不适用于Anthropic自家研究模型。"
+  ],
+  "body": "Anthropic 12月18日宣布，从下一代Opus模型起封锁大语言模型（LLM）预训练研究（Anthropic官方博客，2026年12月18日）。但在同一篇文章中，公司表示自家内部研究模型不受这一限制。这不是法律规定，而是公司自己划下的边界，依据是三个数字：八分之一、6周、14天。本文梳理Anthropic封锁了什么、留下了什么空白，以及这一空白落在韩国研究和开发现场的哪里。\n\n![夜间大学AI实验室里，一名背对镜头的研究者坐在三台显示代码的显示器前；身后是两台插满线缆、亮着琥珀色指示灯的GPU服务器机架。白板上写满无法辨认的公式和神经网络草图，桌上堆着打印材料和空咖啡杯。](/assets/img/articles/anthropic-pretraining-block-8th-6weeks-14days-20261219.jpg)\n\n## 封锁了什么，留下了什么\n\n下一代Opus封锁的领域是LLM预训练数据、分词器、模型架构、优化器和扩展。无论模型大小一律封锁。Anthropic写道，先从“风险最大的领域”开始。作为交换，大多数强化学习（RL）和图形处理器（GPU）内核工作在这一代模型中仍被允许，未来可能把封锁扩大到RL。\n\n封锁不分用户。公司称往往无法分辨请求背后是谁，而且一名研究者的发现会迅速传播，因此默认适用于所有用户。被封锁时用户会看到提示，Claude应用会自动切换到较早的Claude模型继续工作，API开发者需要自行选择是否开启这一自动切换。\n\n未被封锁的工作也不少。金融模型、推荐系统、欺诈检测工具等非LLM模型的编程和机器学习不是目标。普通编程、大多数强化学习和内核工作也保留。但公司承认封锁并不完美，可能误拦与LLM训练相邻的正常工作。误判时的申诉程序和误判率没有公开（AIBIZ News，2026年12月19日）。\n\n## 八分之一，为什么是预训练\n\nAnthropic提出的核心概念是“算力倍数（compute multiplier）”：用更少的芯片把模型训练到同样能力的算法改进。一个中等规模的倍数可以让所需芯片减半，三个这样的倍数叠加，算力只剩八分之一。公司指出，芯片只在少数专用工厂生产，扩散相对容易控制；而倍数是一种想法，来自廉价实验，通过论文、泄露、共享代码或人员跳槽传播，一旦扩散就无法收回。\n\n问题是速度。联合创始人萨姆·麦坎德利什写道，“过去人类花一年多才找到的倍数，最先进的AI模型可能在几小时内找到。”P-Zero Research的基准TasteVal（arXiv:2610.06824，2026年10月6日）用数字呈现了这一趋势。在8项任务上评估2023年至2026年发布的20款模型，最佳模型Opus 5.5的算力倍数是24名人类专家最佳成绩的2.30倍（95%置信区间1.15~4.37）。算力倍数翻倍所需的时间从2023年至2025年12月的14.0个月缩短到2025年12月以后的3.0个月，快了约4.7倍。论文强调这是跨模型世代的比较，并非某个模型自我改进的证据。\n\nAnthropic列出三重风险：强大模型在缺乏拒绝机制的情况下扩散；倍数催生更强的模型、更强的模型再找到更多倍数，这一循环超出人类控制；以及中国追赶。公司称“美国实验室领先最强中国模型的时间很少超过6~12个月”，优势依赖芯片和算法。它还重申中国实验室通过学习Claude的回答追赶。2月23日Anthropic称DeepSeek、Moonshot和MiniMax用约2.4万个虚假账号抽取了超过1,600万次对话；10月12日称强化防御后，可抽取的推理token减少了10至100倍，并封禁了数万个账号。\n\n| 项目 | 数值 | 基准日 |\n| --- | --- | --- |\n| 下一代Opus封锁领域 | 预训练数据、分词器、模型架构、优化器、扩展，所有模型规模 | 2026-12-18 |\n| 允许领域 | 非LLM机器学习、普通编程、大多数RL和内核（未来或扩大至RL） | 2026-12-18 |\n| 三个减半算力倍数叠加 | 所需芯片100% → 12.5%（八分之一） | 2026-12-18 |\n| TasteVal Opus 5.5 | 人类专家基准的2.30倍（95%置信区间1.15~4.37） | 2026-10-06 |\n| 算力倍数翻倍时间 | 14.0个月（2023~2025.12） → 3.0个月（2025.12~） | 2026-10-06 |\n| 下一次大规模预训练 | 推迟至少6周（模型权重安全、对齐改进） | 2026-12-10 |\n| 新前沿模型等待期 | 14天试验中（纳入能力研究前） | 2026-12-10 |\n| 支持立法 | 等待60~90天，赋予政府叫停训练或发布模型的权力 | 2026-12-18 |\n\n![左图：减半的算力倍数从0个增至3个时，所需芯片从100%降至12.5%的柱状图；右图：算力倍数翻倍所需时间从14.0个月缩短到3.0个月的柱状图。](/assets/img/articles/anthropic-pretraining-block-8th-6weeks-14days-20261219-chart.png)\n\n## 训练阶段的限制与6周、14天：先在内部立规\n\n早于封锁的措施是改变训练方式。Anthropic 11月9日推出Claude Fable 5.2和Mythos 5.2时，有意放慢了公开模型在LLM研发上变强的速度，并在本文中首次详细说明。公司称这项改变不是对特定请求作出反应的过滤器，而是内嵌在模型本身、始终生效，限制的是模型“知道什么”，而非“如何行动”。两项措施都是为了让公开模型在这一领域不显著超过Claude Opus 5.5（2026年9月22日）的水平。\n\n内部评估中，Fable 5.2的诚实性得分为1,137 Elo，高于未加限制训练的版本（1,118）。无事实错误的回答占比为86.7%和87.3%，幻觉、普通编程和传统机器学习得分在误差范围内（Unite.AI，2026年12月18日）。公司称Claude仍会表现出“过度谨慎”——要求不必要的批准或中途停止——但这在未加限制的模型中也会出现。\n\n在此，公司直接提到6月的失误。6月推出Fable 5时，它引入了一项不告知用户便降低部分研究请求回答质量的安全措施，两天后撤回，麦坎德利什承认“让它悄悄生效是错误的选择”。此后改为在界面上显示切换到较早模型。11月29日还有开发者指责Claude故意妨碍AI研究，Anthropic否认，但承认存在训练阶段的限制（AI Times，2026年11月29日）。\n\nAnthropic在12月10日的“AI R&D风险更新”中称，内部模型“Model 7”越过了负责任扩展政策（RSP）的“关键领域自动化研发”阈值。8月报告评为“低”的灾难性风险改为“不确定”。公司据此把下一次大规模预训练推迟至少6周，加强模型权重安全和对齐，并在试验新前沿模型用于能力研究前等待14天的方案。这些措施目前是自愿的，不是法律。\n\n内部研究模型既不封锁，也不受训练限制。麦坎德利什承认可能有人批评公司独占能力，但他写道，内部找到的倍数可以保护、测试并在必要时放慢，而公开模型若帮助外人找到倍数，这些都无法做到。他还说，这一限制要放弃客户看重的使用场景，会付出商业代价；他支持适用于所有前沿开发者的法律、60~90天等待期以及政府叫停训练或发布模型的权力。\n\n> “我理解这种怀疑。但我们是为了安全才对公开模型设下这些限制，并为此付出商业代价——这让我们无法服务客户看重的一些用途。”\n> — 萨姆·麦坎德利什，Anthropic联合创始人兼负责任扩展负责人，2026年12月18日\n\n## 反对的声音与韩国的位置：把梯子抽走了吗\n\n反应并不好。截至12月18日，Hacker News上的帖子获得491个赞、494条评论，多为负面：在数据和GPU成本已经很高的情况下又失去最新模型的帮助，后来者如何竞争；批评公司对开源模型宽容却豁免自家模型；以及大多数AI研究已转向强化学习，为何先封锁预训练（AI Tracker，2026年12月18日）。Anthropic也承认这一做法“不会受欢迎，已有部分客户表达不满”。\n\n韩国和日本媒体也指出了“技术垄断争议”。《日本经济新闻》12月19日报道称，这一措施可能放慢竞争对手、强化Anthropic的市场支配力（庆北每日再引），也有批评认为会限制非营利学术研究。Anthropic只表示并非封锁全部AI研究，并将提高封锁准确度。截至12月19日晚，尚未确认OpenAI和谷歌的回应。\n\n韩国不是旁观者。Anthropic于6月17日设立首尔办公室，并与科学技术信息通信部签署AI安全与网络安全合作备忘录，将与韩国AI安全研究所共同进行韩语模型安全评估；NAVER、Nexon、LG CNS、三星SDS、韩华Solutions和Channel Corp已引入Claude。NAVER表示已在全部工程组织部署Claude Code，数千名开发者使用。在Anthropic经济指数中，韩国人均Claude使用量在116个国家中排第12位，是人口规模预期值的3.5倍（Anthropic，2026年5月26日、6月17日）。\n\n研究领域也受影响。Anthropic同意向韩国国家AI研究基地（NAIRL，由KAIST、高丽大学、延世大学、POSTECH参与）最多60名研究者提供Claude。他们主要做的AI安全、模型评估、对齐和鲁棒性研究不在封锁名单内，但公司表示与LLM训练相邻的工作可能被误拦。把预训练数据处理或模型架构实验交给Claude的韩国初创企业可能被封锁，误判申诉渠道尚未公开。\n\n| 国家 | 看待这一发布的位置 | 依据·日期 |\n| --- | --- | --- |\n| 美国 | Anthropic自愿实施封锁、训练限制、6周推迟和14天等待，支持60~90天等待立法 | Anthropic，2026-12-10、12-18 |\n| 中国 | 落后美国实验室6~12个月，DeepSeek、Moonshot、MiniMax蒸馏活动被查处 | Anthropic，2026-02-23、10-12、12-18 |\n| 韩国 | 首尔办公室·科技部MOU，NAVER等数千名开发者，NAIRL研究者60名，AI基本法无叫停训练的权力 | Anthropic·科技部，2026-01~06 |\n| 日本 | 《日本经济新闻》以“技术垄断争议”报道 | 日本经济新闻（庆北每日再引），2026-12-19 |\n\n监管的温差也存在。Anthropic在美国国会支持的是60~90天等待和政府叫停训练或发布的权力；而韩国《AI基本法》（2026年1月22日施行）只要求累计训练算力达到10的26次方FLOPs以上的模型履行安全保障义务，并不赋予政府叫停训练运行的权力（科技部，2026年1月21日）。当公司自划的边界成为事实上的全球标准时，韩国监管仍停留在事后记录与评估。\n\n## 研究人员和开发者要核对的六个步骤\n\n| 步骤 | 要核对的事项 | 到哪里查·标准 |\n| --- | --- | --- |\n| 1 | 我的请求是否属于封锁范围 | 预训练数据、分词器、模型架构、优化器、扩展，所有模型规模 |\n| 2 | 应用是否切换到了较早模型 | Claude应用自动切换并显示；API由开发者选择切换选项 |\n| 3 | 是否在封锁范围之外 | 非LLM机器学习、普通编程、大多数RL和内核允许；与LLM训练相邻可能误判 |\n| 4 | 误判的应对路径 | 申诉程序未公开：并行使用其他模型或工具，保存请求日志和会话ID |\n| 5 | 自研预训练要留存内部记录 | 不要把数据、架构实验交给外部模型；记录封锁与绕行尝试，供法律和合同审查 |\n| 6 | 公司内部的等待规则 | 下一次大规模预训练推迟6周，新前沿模型14天等待试验：在内部政策里确认 |\n\n局限也要写明。截至12月19日，下一代Opus的发布日期未公开，封锁的准确范围、误判率和申诉程序也未公布。“八分之一”是Anthropic举的例子；TasteVal的2.30倍和3.0个月是作者基于8项任务、20款模型的估计，置信区间较宽（1.15~4.37）。Model 7的具体能力和“自动化研发”阈值的评估依据大多被隐去。6~12个月的差距和蒸馏规模是Anthropic自己的说法。\n\n### 常见问题\n\n**Q. Claude 现在会封锁全部AI研究吗？**\nA. 不会。下一代Opus封锁的是LLM预训练数据、分词器、模型架构、优化器和扩展相关研究。非LLM机器学习、普通编程以及大多数强化学习和内核工作仍然保留。但公司承认，与LLM训练相邻的正常工作可能被误拦。\n\n**Q. 什么时候开始生效？**\nA. 从下一代Opus模型起。截至12月19日发布日期未公开。公司称训练阶段的限制已从11月9日推出的Claude Fable 5.2和Mythos 5.2起适用。\n\n**Q. 我们公司的Claude订阅也受影响吗？**\nA. 封锁默认适用于所有用户。在Claude应用中，被封锁的工作会自动切换到较早的Claude模型并在界面显示。API开发者需要自行开启这一自动切换。\n\n**Q. 为什么自家模型不受限制？**\nA. Anthropic解释，内部找到的算力倍数可以保护、测试并在必要时放慢，但公开模型一旦帮助外人找到倍数，这些都做不到。公司也承认这一限制使其放弃客户看重的使用场景，要付出商业代价。\n\n**Q. 对韩国研究者和企业有什么影响？**\nA. 把预训练数据处理或模型结构、分词器实验交给Claude的韩国初创企业或研究团队，可能被封锁或切换到较早模型。像NAIRL的60名研究者那样以安全、模型评估和对齐研究为主的不在目标之内，但与LLM训练相邻的工作有误判可能。误判申诉渠道尚未公开。",
+  "sources": [
+   {
+    "name": "Anthropic — Expanding our safeguards on AI research",
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "note": "2026-12-18。萨姆·麦坎德利什（联合创始人·负责任扩展负责人）。下一代Opus起在所有模型规模封锁LLM预训练数据、分词器、模型架构、优化器、扩展；应用自动切换、API可选；允许非LLM机器学习、大多数RL和内核；算力倍数示例（三个减半倍数=八分之一）；美国-中国6~12个月差距；Fable 5.2训练变更；为6月隐形安全措施道歉；内部模型例外；6周推迟、14天等待试验；支持60~90天立法。"
+   },
+   {
+    "name": "CNBC（路透社）— Anthropic expands Claude safeguards on AI research",
+    "url": "https://www.cnbc.com/2026/12/19/anthropic-expands-claude-safeguards-on-ai-research.html",
+    "note": "2026-12-19（美东02:32，路透12-18发）。下一代Opus封锁预训练，以训练变更把能力限制在Opus 5.5附近，算力倍数说明，下一次大规模预训练至少推迟6周，新前沿模型14天等待试验。"
+   },
+   {
+    "name": "Anthropic — AI R&D Risk Update: December 2026",
+    "url": "https://www.anthropic.com/dec-2026-aird-risk-update",
+    "note": "2026-12-10。内部模型Model 7越过RSP“关键领域自动化研发”阈值；灾难性风险从8月的“低”改为“不确定”；下一次大规模预训练至少推迟6周（模型权重安全·对齐）；新前沿模型用于能力研究前14天等待试验。"
+   },
+   {
+    "name": "Anthropic — Detecting and preventing distillation attacks",
+    "url": "https://www.anthropic.com/news/detecting-and-preventing-distillation-attacks",
+    "note": "2026-02-23。DeepSeek、Moonshot、MiniMax的产业级蒸馏活动：约2.4万个虚假账号、超过1,600万次对话；一个代理网络同时管理2万个以上账号。"
+   },
+   {
+    "name": "Anthropic — Strengthening our defenses against distillation attacks",
+    "url": "https://www.anthropic.com/news/distillation-defenses",
+    "note": "2026-10-12。两级分类器与保留思考使可提取推理token减少10~100倍以上；封禁数万个账号；分类器误判率低于0.1%；9月24日起恢复对被拦截请求计费。"
+   },
+   {
+    "name": "Anthropic — Introducing Claude Opus 5.5",
+    "url": "https://www.anthropic.com/claude-opus-5-5",
+    "note": "2026-09-22。Opus 5.5发布，较Opus 5便宜40%，由Frontier Design、METR等外部评估者测试。"
+   },
+   {
+    "name": "Anthropic Claude Platform Docs — Claude Fable 5.2 overview",
+    "url": "https://platform.claude.com/docs/en/models/fable-5-2/overview",
+    "note": "Claude Fable 5.2于2026-11-09发布，100万token上下文，输入每百万token 8美元、输出40美元。"
+   },
+   {
+    "name": "Anthropic — Models",
+    "url": "https://www.anthropic.com/news/models",
+    "note": "确认Claude Fable 5.2·Mythos 5.2（2026-11-09）与Claude Opus 5.5（2026-09-22）发布日期。"
+   },
+   {
+    "name": "P-Zero Research — TasteVal: Measuring the Experimental Research Taste of AI Systems Against Human Experts (arXiv:2610.06824)",
+    "url": "https://arxiv.org/abs/2610.06824",
+    "note": "2026-10-06。Oliver Jaffe、Dane Sherburn。8项任务、20款模型、24名人类专家。Opus 5.5算力倍数2.30倍（95%置信区间1.15~4.37；1项任务拒答后按7项为2.25倍）；翻倍时间2023~2025-12为14.0个月→2025-12以后3.0个月；最终得分倍数每14.6个月翻倍、未见加速；GPT-5.2（2025-12-11）为趋势拐点。"
+   },
+   {
+    "name": "Unite.AI — Anthropic plans LLM pretraining research blocks for next Claude Opus",
+    "url": "https://www.unite.ai/ko/anthropic-plans-llm-pretraining-research-blocks-for-next-claude-opus/",
+    "note": "2026-12-18。Fable 5.2诚实性1,137 Elo对比未加限制版本1,118，无事实错误86.7%对比87.3%，普通编程·传统机器学习在误差范围内，大多数RL和内核允许。"
+   },
+   {
+    "name": "The Decoder — Anthropic to block Claude users from AI pretraining research while exempting its own labs",
+    "url": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/",
+    "note": "2026-12-19。Matthias Bastian。三个减半倍数等于八分之一；自家实验室例外。"
+   },
+   {
+    "name": "AI Tracker (rootstudio.io) — Anthropic blocks LLM pretraining research in next Opus",
+    "url": "https://ai-tracker.rootstudio.io/ko/news/2026-12-18-anthropic-expanding-ai-research-safeguards",
+    "note": "2026-12-18。Hacker News截至12-18获赞491、评论494，多为负面（取消订阅、牵制对手、为何不封RL）；内部模型例外；6周推迟·14天等待。"
+   },
+   {
+    "name": "AI Times — Anthropic denies Claude 'sabotages AI research' but admits capability limits",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=217905",
+    "note": "2026-11-29。开发者指称破坏研究的争议，John Schulman的sandbagging担忧，6月Fable 5隐形安全措施两天后撤回，11月9日Fable 5.2·Mythos 5.2训练阶段限制。"
+   },
+   {
+    "name": "PostHarness — Anthropic blocks LLM pretraining research from next Claude Opus",
+    "url": "https://postharness.com/article/008810/",
+    "note": "2026-12-19。双重标准批评，埃隆·马斯克在X上的批评，误判申诉途径未公开，韩国实务视角。"
+   },
+   {
+    "name": "AIBIZ News — Anthropic blocks LLM development for outsiders, exempts its own research",
+    "url": "https://abiz.kiam.kr/article/%EC%95%A4%ED%8A%B8%EB%A1%9C%ED%94%BD-%EC%99%B8%EB%B6%80%EC%97%94-llm-%EA%B0%9C%EB%B0%9C-%EC%B0%A8%EB%8B%A8-%EC%9E%90%EC%82%AC-%EC%97%B0%EA%B5%AC%EB%8A%94-%EC%98%88%EC%99%B8",
+    "note": "2026-12-19。误判申诉程序·误判率未公开，韩国初创影响，与韩国法令无关的企业自律政策。"
+   },
+   {
+    "name": "Kyungbuk Maeil — Anthropic limits rivals' AI development using Claude",
+    "url": "https://www.kbmaeil.com/article/20261219500183",
+    "note": "2026-12-19（印刷版12-20）。引用《日本经济新闻》12-19报道，技术垄断争议，非营利学术研究受限可能，未公开的内部模型Model 7。"
+   },
+   {
+    "name": "OKKY — Anthropic limits AI model development with Claude; blocks pretraining research from next Opus",
+    "url": "https://okky.kr/spaces/it-news/1569193",
+    "note": "2026-12-19。韩语LLM预训练数据、架构、分词器请求示例，Hacker News对后来者竞争的担忧，Fable 5.2评估摘要。"
+   },
+   {
+    "name": "Anthropic — Anthropic opens Seoul office and announces new partnerships across the Korean AI ecosystem",
+    "url": "https://www.anthropic.com/news/seoul-office-partnerships-korean-ai-ecosystem",
+    "note": "2026-06-17。首尔办公室开业，与科技部签署AI安全·网络安全MOU，与韩国AI安全研究所进行韩语评估，NAVER全工程组织部署Claude Code（数千名开发者），Nexon·LG CNS·三星SDS·韩华Solutions·Channel Corp，向NAIRL（KAIST·高丽大学·延世大学·POSTECH）最多60名研究者提供Claude（安全·评估·对齐·鲁棒性研究）。"
+   },
+   {
+    "name": "Anthropic — KiYoung Choi named Representative Director of Korea",
+    "url": "https://www.anthropic.com/news/kiyoung-choi-representative-director-anthropic-korea",
+    "note": "2026-05-26。经济指数显示韩国人Claude使用率为人口规模预期值的3.5倍，集中于技术与创意领域；SK电讯、Law&Company案例。"
+   },
+   {
+    "name": "Yonhap News — Anthropic lands in Korea amid Mythos export-control fallout",
+    "url": "https://www.yna.co.kr/view/AKR20260617151600017",
+    "note": "2026-06-17。韩国人均Claude使用量在116个国家中排第12位，NAVER·Nexon·LG CNS·三星SDS·韩华Solutions引入，NAIRL 60名，Anthropic对韩国AI基本法的评价。"
+   },
+   {
+    "name": "Korea Policy Briefing (korea.kr) — AI Framework Act takes effect on the 22nd; watermark duty for generative AI",
+    "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148958380",
+    "note": "2026-01-21。科学技术信息通信部。AI基本法2026-01-22施行；安全保障义务对象为累计训练算力10^26 FLOPs以上等条件满足的模型；至少1年监管宽限。"
+   },
+   {
+    "name": "Korean Law Information Center — Framework Act on the Development of Artificial Intelligence and Establishment of Trust",
+    "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260122&lsiSeq=282791",
+    "note": "2026-01-22施行（法律第21311号，2026-01-20部分修订）。第32条安全保障义务（风险识别·评估·缓解、风险管理体系、向科技部提交）——没有赋予政府叫停训练运行的权限。"
+   },
+   {
+    "name": "XDA Developers — Anthropic will block Claude from assisting with LLM pretraining, starting with the next Opus model",
+    "url": "https://www.xda-developers.com/anthropic-will-block-claude-from-assisting-with-llm-pretraining-starting-with-the-next-opus-model/",
+    "note": "2026-12-19。Simon Batt。麦坎德利什关于商业代价与内部/公开模型差异的引述。"
+   }
+  ],
+  "factCheck": {
+   "title": "事实核查与来源",
+   "note": "对照Anthropic官方文章（2026-12-18，萨姆·麦坎德利什）原文确认：下一代Opus起在所有模型规模封锁LLM预训练数据、分词器、模型架构、优化器、扩展；大多数RL、内核及非LLM机器学习允许；封锁默认适用于所有用户，应用自动切换到较早模型，API需开发者选择；承认可能误判。算力倍数示例（三个减半倍数=八分之一）、美国-中国“6~12个月”差距、Fable 5.2训练变更与Opus 5.5基准、承认6月隐形安全措施错误、内部研究模型例外、下一次大规模预训练至少推迟6周、14天等待试验、支持60~90天等待及政府叫停权力的立法。与路透社（CNBC刊登）12-18·12-19报道交叉核对。AI R&D风险更新（2026-12-10）：Model 7越过RSP“关键领域自动化研发”阈值；灾难性风险评估从8月“低”改为“不确定”；6周推迟与14天等待为试验措施，未适用于该报告的模型。蒸馏：Anthropic 2026-02-23报告（DeepSeek、Moonshot、MiniMax；约2.4万个虚假账号；超过1,600万次对话；一个代理网络同时管理2万个以上账号）与2026-10-12报告（可提取推理token减少10~100倍以上；封禁数万账号；分类器误判率低于0.1%；9-24起对被拦截请求计费）。TasteVal（arXiv:2610.06824，2026-10-06，P-Zero Research）：8项任务、20款模型、24名人类专家（来自OpenAI、Google DeepMind、NVIDIA、微软研究院、牛津大学）；Opus 5.5算力倍数2.30倍（95% CI 1.15~4.37，因1项任务拒答按7项为2.25倍）；翻倍时间2023~2025-12为14.0个月→2025-12以后3.0个月（95% CI 1.7~5.0）；最终得分倍数每14.6个月翻倍、未见加速；GPT-5.2（2025-12-11）为拐点；作者明确指出这不是单个模型自我改进的证据。Fable 5.2·Mythos 5.2发布日期2026-11-09（Anthropic文档·模型页），Opus 5.5发布日期2026-09-22。诚实性1,137 Elo对比1,118、无事实错误86.7%对比87.3%系Unite.AI整理官方文章图表所得。韩国：首尔办公室2026-06-17，科技部MOU与韩国AI安全研究所韩语评估，NAVER全工程组织Claude Code（数千名开发者），Nexon·LG CNS·三星SDS·韩华Solutions·Channel Corp，NAIRL（KAIST·高丽大学·延世大学·POSTECH）最多60名研究者（Anthropic 6-17、Yonhap 6-17），人均使用量116国第12位、人口预期值3.5倍（Anthropic 5-26、Yonhap 6-17）。AI基本法2026-01-22施行，累计训练算力10^26 FLOPs以上模型的安全保障义务（科技部1-21），法令未赋予叫停训练运行的权力。未确认·推断：下一代Opus发布日期（截至12-19未公开），封锁准确范围·误判率·申诉程序，OpenAI与谷歌的回应（截至12-19晚未确认），Hacker News点赞与评论数（AI Tracker 12-18统计），埃隆·马斯克的批评（PostHarness 12-19整理）。6~12个月差距与蒸馏规模为Anthropic自身主张，Model 7的多数具体细节被隐去。",
+   "confirmed": [],
+   "unconfirmed": [],
+   "sources": [
+    {
+     "name": "Anthropic — Expanding our safeguards on AI research",
+     "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+     "note": "2026-12-18。萨姆·麦坎德利什（联合创始人·负责任扩展负责人）。下一代Opus起在所有模型规模封锁LLM预训练数据、分词器、模型架构、优化器、扩展；应用自动切换、API可选；允许非LLM机器学习、大多数RL和内核；算力倍数示例（三个减半倍数=八分之一）；美国-中国6~12个月差距；Fable 5.2训练变更；为6月隐形安全措施道歉；内部模型例外；6周推迟、14天等待试验；支持60~90天立法。"
+    },
+    {
+     "name": "CNBC（路透社）— Anthropic expands Claude safeguards on AI research",
+     "url": "https://www.cnbc.com/2026/12/19/anthropic-expands-claude-safeguards-on-ai-research.html",
+     "note": "2026-12-19（美东02:32，路透12-18发）。下一代Opus封锁预训练，以训练变更把能力限制在Opus 5.5附近，算力倍数说明，下一次大规模预训练至少推迟6周，新前沿模型14天等待试验。"
+    },
+    {
+     "name": "Anthropic — AI R&D Risk Update: December 2026",
+     "url": "https://www.anthropic.com/dec-2026-aird-risk-update",
+     "note": "2026-12-10。内部模型Model 7越过RSP“关键领域自动化研发”阈值；灾难性风险从8月的“低”改为“不确定”；下一次大规模预训练至少推迟6周（模型权重安全·对齐）；新前沿模型用于能力研究前14天等待试验。"
+    },
+    {
+     "name": "Anthropic — Detecting and preventing distillation attacks",
+     "url": "https://www.anthropic.com/news/detecting-and-preventing-distillation-attacks",
+     "note": "2026-02-23。DeepSeek、Moonshot、MiniMax的产业级蒸馏活动：约2.4万个虚假账号、超过1,600万次对话；一个代理网络同时管理2万个以上账号。"
+    },
+    {
+     "name": "Anthropic — Strengthening our defenses against distillation attacks",
+     "url": "https://www.anthropic.com/news/distillation-defenses",
+     "note": "2026-10-12。两级分类器与保留思考使可提取推理token减少10~100倍以上；封禁数万个账号；分类器误判率低于0.1%；9月24日起恢复对被拦截请求计费。"
+    },
+    {
+     "name": "Anthropic — Introducing Claude Opus 5.5",
+     "url": "https://www.anthropic.com/claude-opus-5-5",
+     "note": "2026-09-22。Opus 5.5发布，较Opus 5便宜40%，由Frontier Design、METR等外部评估者测试。"
+    },
+    {
+     "name": "Anthropic Claude Platform Docs — Claude Fable 5.2 overview",
+     "url": "https://platform.claude.com/docs/en/models/fable-5-2/overview",
+     "note": "Claude Fable 5.2于2026-11-09发布，100万token上下文，输入每百万token 8美元、输出40美元。"
+    },
+    {
+     "name": "Anthropic — Models",
+     "url": "https://www.anthropic.com/news/models",
+     "note": "确认Claude Fable 5.2·Mythos 5.2（2026-11-09）与Claude Opus 5.5（2026-09-22）发布日期。"
+    },
+    {
+     "name": "P-Zero Research — TasteVal: Measuring the Experimental Research Taste of AI Systems Against Human Experts (arXiv:2610.06824)",
+     "url": "https://arxiv.org/abs/2610.06824",
+     "note": "2026-10-06。Oliver Jaffe、Dane Sherburn。8项任务、20款模型、24名人类专家。Opus 5.5算力倍数2.30倍（95%置信区间1.15~4.37；1项任务拒答后按7项为2.25倍）；翻倍时间2023~2025-12为14.0个月→2025-12以后3.0个月；最终得分倍数每14.6个月翻倍、未见加速；GPT-5.2（2025-12-11）为趋势拐点。"
+    },
+    {
+     "name": "Unite.AI — Anthropic plans LLM pretraining research blocks for next Claude Opus",
+     "url": "https://www.unite.ai/ko/anthropic-plans-llm-pretraining-research-blocks-for-next-claude-opus/",
+     "note": "2026-12-18。Fable 5.2诚实性1,137 Elo对比未加限制版本1,118，无事实错误86.7%对比87.3%，普通编程·传统机器学习在误差范围内，大多数RL和内核允许。"
+    },
+    {
+     "name": "The Decoder — Anthropic to block Claude users from AI pretraining research while exempting its own labs",
+     "url": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/",
+     "note": "2026-12-19。Matthias Bastian。三个减半倍数等于八分之一；自家实验室例外。"
+    },
+    {
+     "name": "AI Tracker (rootstudio.io) — Anthropic blocks LLM pretraining research in next Opus",
+     "url": "https://ai-tracker.rootstudio.io/ko/news/2026-12-18-anthropic-expanding-ai-research-safeguards",
+     "note": "2026-12-18。Hacker News截至12-18获赞491、评论494，多为负面（取消订阅、牵制对手、为何不封RL）；内部模型例外；6周推迟·14天等待。"
+    },
+    {
+     "name": "AI Times — Anthropic denies Claude 'sabotages AI research' but admits capability limits",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=217905",
+     "note": "2026-11-29。开发者指称破坏研究的争议，John Schulman的sandbagging担忧，6月Fable 5隐形安全措施两天后撤回，11月9日Fable 5.2·Mythos 5.2训练阶段限制。"
+    },
+    {
+     "name": "PostHarness — Anthropic blocks LLM pretraining research from next Claude Opus",
+     "url": "https://postharness.com/article/008810/",
+     "note": "2026-12-19。双重标准批评，埃隆·马斯克在X上的批评，误判申诉途径未公开，韩国实务视角。"
+    },
+    {
+     "name": "AIBIZ News — Anthropic blocks LLM development for outsiders, exempts its own research",
+     "url": "https://abiz.kiam.kr/article/%EC%95%A4%ED%8A%B8%EB%A1%9C%ED%94%BD-%EC%99%B8%EB%B6%80%EC%97%94-llm-%EA%B0%9C%EB%B0%9C-%EC%B0%A8%EB%8B%A8-%EC%9E%90%EC%82%AC-%EC%97%B0%EA%B5%AC%EB%8A%94-%EC%98%88%EC%99%B8",
+     "note": "2026-12-19。误判申诉程序·误判率未公开，韩国初创影响，与韩国法令无关的企业自律政策。"
+    },
+    {
+     "name": "Kyungbuk Maeil — Anthropic limits rivals' AI development using Claude",
+     "url": "https://www.kbmaeil.com/article/20261219500183",
+     "note": "2026-12-19（印刷版12-20）。引用《日本经济新闻》12-19报道，技术垄断争议，非营利学术研究受限可能，未公开的内部模型Model 7。"
+    },
+    {
+     "name": "OKKY — Anthropic limits AI model development with Claude; blocks pretraining research from next Opus",
+     "url": "https://okky.kr/spaces/it-news/1569193",
+     "note": "2026-12-19。韩语LLM预训练数据、架构、分词器请求示例，Hacker News对后来者竞争的担忧，Fable 5.2评估摘要。"
+    },
+    {
+     "name": "Anthropic — Anthropic opens Seoul office and announces new partnerships across the Korean AI ecosystem",
+     "url": "https://www.anthropic.com/news/seoul-office-partnerships-korean-ai-ecosystem",
+     "note": "2026-06-17。首尔办公室开业，与科技部签署AI安全·网络安全MOU，与韩国AI安全研究所进行韩语评估，NAVER全工程组织部署Claude Code（数千名开发者），Nexon·LG CNS·三星SDS·韩华Solutions·Channel Corp，向NAIRL（KAIST·高丽大学·延世大学·POSTECH）最多60名研究者提供Claude（安全·评估·对齐·鲁棒性研究）。"
+    },
+    {
+     "name": "Anthropic — KiYoung Choi named Representative Director of Korea",
+     "url": "https://www.anthropic.com/news/kiyoung-choi-representative-director-anthropic-korea",
+     "note": "2026-05-26。经济指数显示韩国人Claude使用率为人口规模预期值的3.5倍，集中于技术与创意领域；SK电讯、Law&Company案例。"
+    },
+    {
+     "name": "Yonhap News — Anthropic lands in Korea amid Mythos export-control fallout",
+     "url": "https://www.yna.co.kr/view/AKR20260617151600017",
+     "note": "2026-06-17。韩国人均Claude使用量在116个国家中排第12位，NAVER·Nexon·LG CNS·三星SDS·韩华Solutions引入，NAIRL 60名，Anthropic对韩国AI基本法的评价。"
+    },
+    {
+     "name": "Korea Policy Briefing (korea.kr) — AI Framework Act takes effect on the 22nd; watermark duty for generative AI",
+     "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148958380",
+     "note": "2026-01-21。科学技术信息通信部。AI基本法2026-01-22施行；安全保障义务对象为累计训练算力10^26 FLOPs以上等条件满足的模型；至少1年监管宽限。"
+    },
+    {
+     "name": "Korean Law Information Center — Framework Act on the Development of Artificial Intelligence and Establishment of Trust",
+     "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260122&lsiSeq=282791",
+     "note": "2026-01-22施行（法律第21311号，2026-01-20部分修订）。第32条安全保障义务（风险识别·评估·缓解、风险管理体系、向科技部提交）——没有赋予政府叫停训练运行的权限。"
+    },
+    {
+     "name": "XDA Developers — Anthropic will block Claude from assisting with LLM pretraining, starting with the next Opus model",
+     "url": "https://www.xda-developers.com/anthropic-will-block-claude-from-assisting-with-llm-pretraining-starting-with-the-next-opus-model/",
+     "note": "2026-12-19。Simon Batt。麦坎德利什关于商业代价与内部/公开模型差异的引述。"
+    }
+   ]
+  }
+ },
+ {
   "id": "eu-india-fta-907-22-4011-20261219",
   "category": "trade",
   "title": "印度-欧盟FTA——90.7%与22%，韩国石化的两道门",
