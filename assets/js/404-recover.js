@@ -22,6 +22,21 @@
     location.replace(url + search + hash);
   }
 
+  /* 2026-12-20 GA4 404 정리 — 공유·인용 과정에서 주소 끝에 붙은 문자 제거.
+     .html) · .html/ · .html. 처럼 끝나면 GA4가 404로 세기 전에 즉시 정상 주소로 보냅니다.
+     주소 중간 공백(/en/a/scfi-e europe-…)은 하이픈으로 바꿉니다. */
+  var decodedEarly = path;
+  try { decodedEarly = decodeURIComponent(path); } catch (e) { decodedEarly = path; }
+  var cleaned = decodedEarly
+    .replace(/\.html[)\]}.,;:'"”’]+$/i, '.html')
+    .replace(/\.html\/+$/i, '.html')
+    .replace(/%20/g, '-')
+    .replace(/ /g, '-');
+  if (cleaned !== decodedEarly && /\.html$/i.test(cleaned)) {
+    go(cleaned);
+    return;
+  }
+
   /* 정확히 일치하는 404 주소 → 정상 페이지 (2026-12-02)
      · 11-30 삭제한 오류 기사 6편: 같은 주제의 정상 기사나 해당 카테고리로
      · 경로가 바뀐 페이지(주간 리셀 리포트 → resell.html PDF 전용)
@@ -73,7 +88,25 @@
     '/market.html시장': '/market.html',
     '/style.html시장': '/style.html',
     /* 중국어판에 없는 금 시세 주소 → 원자재 시황판 */
-    '/zh/gold.html': '/zh/market.html'
+    '/zh/gold.html': '/zh/market.html',
+    /* 2026-12-13~19 GA4 404 — 짧게 줄인 기사 주소·없는 언어 경로 */
+    '/a/micron-20261217.html': '/a/micron-61-5b-86-25-8-5b-december-17-20261217.html',
+    '/en/a/micron-61-5b-86-25-8b-december-17-20261217.html': '/en/a/micron-61-5b-86-25-8-5b-december-17-20261217.html',
+    '/a/cloudflare-86-79-23-7-20261217.html': '/a/cloudflare-single-tenant-cpu-86b-20261217.html',
+    '/a/vietnam-pet-antidumping-china-300kt-20261219.html': '/a/vietnam-pet-ad26-china-304226-20261219.html',
+    '/a/vietnam-china-pet-antidumping-recycled-20261219.html': '/a/vietnam-pet-ad26-china-304226-20261219.html',
+    '/a/hbm4-2026-20261217.html': '/index.html?cat=ai',
+    '/a/hbm4-20261217.html': '/index.html?cat=ai',
+    '/ja/a/hbm4-2026-20261217.html': '/ja/index.html?cat=ai',
+    '/a/meta-muse-image-20261217.html': '/index.html?cat=ai',
+    '/a/google-ai-20261217.html': '/index.html?cat=ai',
+    '/a/openai-nonprofit-260b-20261217.html': '/index.html?cat=ai',
+    '/a/china-2026-20261217.html': '/index.html?cat=world',
+    '/a/iea-20261217.html': '/index.html?cat=energy',
+    '/a/samsung-20261217.html': '/index.html?cat=economy',
+    '/a/spacex-20261217.html': '/index.html?cat=world',
+    '/kceleb-site': '/',
+    '/zh/margin-jp.html': '/zh/margin-kr.html'
   };
 
   function goExact(url) {
