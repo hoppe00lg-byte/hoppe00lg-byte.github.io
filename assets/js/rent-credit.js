@@ -459,7 +459,7 @@
       html = !datesOk ? L.dateBad : L.vNoDays;
     } else {
       cls = 'is-pass';
-      html = tpl(L.vOk, { b: fmtWon(base), r: fmtPct(Math.round(rate * 100)), c: fmtWon(credit), s: fmtWon(save) });
+      html = tpl(L.vOk, { b: fmtWon(base), r: Math.round(rate * 100), c: fmtWon(credit), s: fmtWon(save) });
       if (cut > 0) html += tpl(L.vCut, { cut: fmtWon(cut) });
       if (role === 'spouse' && spouseEligible > 0) html += tpl(L.vSpouseNote, { o: fmtWon(ownEligible), sp: fmtWon(spouseEligible) });
       html += L.vZeroTax;
