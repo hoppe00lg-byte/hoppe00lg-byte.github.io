@@ -329,6 +329,7 @@
           <a href="health-dependent.html" data-nav-key="dependent">健康保险被抚养人资格</a>
           <a href="health-continuation.html" data-nav-key="healthcont" class="is-active" aria-current="page">健康保险自愿继续参保</a>
           <a href="card-deduction.html" data-nav-key="carddeduct">信用卡所得扣除</a>
+          <a href="rent-credit.html" data-nav-key="rentcredit">月租税额扣除</a>
           <a href="insurance.html" data-nav-key="insurance">实损·车险计算器</a>
           <a href="law.html" data-nav-key="law">法律·合同·催告书</a>
           <a href="forms.html" data-nav-key="forms">表单·电子签名 138种</a>
@@ -383,7 +384,7 @@
       <h1>韩国健康保险自愿继续参保保险费计算器 — 退职后36个月，维持在职时本人负担水平</h1>
       <p class="vw-dek">离开公司后，健康保险会转为地区参保人，保险费可能因收入和财产涨到在职时的两三倍。自愿继续参保是按退职前12个月的平均月薪酬计算、最长可维持36个月职工参保人资格的制度。输入平均月薪酬、退职日和第一张地区保险费账单，即可在同一屏幕看到50%减免后的月保险费（健康+长期护理）、申请截止日、资格维持结束日以及与地区保险费的差额。所有输入只在浏览器内计算，不上传服务器。</p>
       <div class="vw-badges">
-        <span>免费，无需注册</span><span>不上传服务器</span><span>已反映50%减免</span><span>300万韩元 → 122,020韩元</span><span>2026·2027年费率</span>
+        <span>免费·无需注册</span><span>不向服务器发送</span><span>已反映50%减免</span><span>300万韩元 → 122,020韩元</span><span>2026·2027年费率</span>
       </div>
       <nav class="vw-jump" aria-label="本页内容">
         <a href="#hc-calc"><span>01</span>保险费计算</a>
@@ -399,10 +400,10 @@
     </div>
 
     <section class="vw-scope" aria-labelledby="hc-scope-h">
-      <h2 class="vw-scope-h" id="hc-scope-h">本计算器做什么、不做什么</h2>
+      <h2 class="vw-scope-h" id="hc-scope-h">本计算器做与不做的事</h2>
       <div class="vw-scope-grid">
         <div class="vw-scope-cell">
-          <h3>做什么</h3>
+          <h3>做的事</h3>
           <ul>
             <li>以最近12个月的平均月薪酬计算50%减免后的自愿继续参保月保险费（健康保险费+长期护理保险费）。</li>
             <li>并排显示2026年费率（7.19%·0.9448%）与2027年费率（7.19%·0.9994%）。</li>
@@ -412,7 +413,7 @@
           </ul>
         </div>
         <div class="vw-scope-cell is-no">
-          <h3>不做什么</h3>
+          <h3>不做的事</h3>
           <ul>
             <li>地区保险费本身的计算 — 反映收入·财产（赋课点数）的按户账单需用公团模拟计算确认。</li>
             <li>查询本人月薪酬 — 需由工资单健康保险费倒推后输入（01号助手）。</li>
@@ -654,7 +655,7 @@
         </div>
         <div class="vw-tbl-wrap">
           <table class="vw-tbl is-wide">
-            <thead><tr><th>区分</th><th>计算</th><th>金额</th></tr></thead>
+            <thead><tr><th>项目</th><th>计算</th><th>金额</th></tr></thead>
             <tbody>
               <tr><td>全额赔偿每月保险费</td><td>4,000,000 × 7.19%</td><td class="num">287,600 韩元</td></tr>
               <tr><td>减少 50%</td><td>287,600 × 50%</td><td class="num">-143,800 韩元</td></tr>
@@ -716,7 +717,7 @@
       <div class="ad-body">
         <div class="vw-tbl-wrap">
           <table class="vw-tbl is-wide">
-            <thead><tr><th>区分</th><th>自愿继续参保</th><th>地区参保人</th><th>被扶养人</th></tr></thead>
+            <thead><tr><th>项目</th><th>自愿继续参保</th><th>地区参保人</th><th>被扶养人</th></tr></thead>
             <tbody>
               <tr><td>基于保险费</td><td>过去12个月平均每月赔偿金×7.19%×50%（+除赔偿金外的每月收入保险费）</td><td>家庭月收入×7.19%+财产分数×211.5韩元</td><td>无 (0 胜)</td></tr>
               <tr><td>期间</td><td>最长 36 个月</td><td>继续直至符合条件</td><td>在保持资格的同时</td></tr>
@@ -871,7 +872,7 @@
     </section>
 
     <div class="vw-disclaim">
-      <h2>依据与局限</h2>
+      <h2>基准与局限</h2>
       <p>本计算器依据2026年12月19日国民健康保险法第110条、该法施行令第77条、第44条、施行细则第62条、第63条、2026年保险费率（健康保险7.19%、长期护理0.9448%）、保健福祉部保险费减免告示（第2025-221号），每月 这是根据《关于健康保险费上下限的通知》（第2025-222号）制定的参考工具。实际的自愿继续参保资格和保险费由本公司根据国税厅的收入数据和退休结算情况确定，即使自愿继续参保后，保险费也可能因月薪酬和年终结算的变化而调整。金额是以 10 韩元为单位的算术值，剔除较低的韩元单位，因此可能与实际账单金额存在几韩元的差异。此页面不提供税务或法律建议。请在申请前向国民健康保险公团（1577-1000）确认您的情况。</p>
       <span class="asof">基准2026-12-19·2026年比率7.19%·0.9448%·2027年比率7.19%·0.9994%·国民健康保险法[2026年11月27日第21687号法施行]</span>
     </div>
@@ -918,6 +919,7 @@
           <li><a href="car-tax.html">免费工具 · 汽车税计算器（12月第二期·年缴）</a></li>
           <li><a href="jeonse-guarantee.html">免费工具 · 全租保证金保证保险费·限额</a></li>
           <li><a href="health-continuation.html">免费工具·健康保险自愿继续参保保险费计算器（退休后36个月）</a></li>
+          <li><a href="rent-credit.html">免费工具·月租税额扣除计算器（迁入日折算·2027上限）</a></li>
           <li><a href="sourcing.html">免费工具·全球采购·目的地成本计算器</a></li>
           <li><a href="freight.html">免费工具 · 海运运价与物流成本</a></li>
           <li><a href="biz.html">免费工具 · 个体经营者工具 9 种</a></li>

@@ -217,6 +217,10 @@ GROUPS = [
             {"key": "carddeduct", "href": "card-deduction.html",
              "label": {"ko": "신용카드 소득공제·12월 전략", "en": "Card income deduction (Dec)",
                        "zh": "信用卡所得扣除", "ja": "カード所得控除"}},
+            # 2026-12-20: 월세 세액공제 계산기 — 전입일 일할·주말부부 배우자·2027년 1,400만 원 한도.
+            {"key": "rentcredit", "href": "rent-credit.html",
+             "label": {"ko": "월세 세액공제", "en": "Monthly rent tax credit",
+                       "zh": "月租税额扣除", "ja": "家賃税額控除"}},
             {"key": "insurance", "href": "insurance.html",
              "label": {"ko": "실손·자동차보험 계산기", "en": "Indemnity & car insurance",
                        "zh": "实损·车险计算器", "ja": "実損・自動車保険計算"}},
@@ -301,6 +305,7 @@ FILE_ACTIVE = {
     "health-dependent.html": ("life", "dependent"),
     "health-continuation.html": ("life", "healthcont"),
     "card-deduction.html": ("life", "carddeduct"),
+    "rent-credit.html": ("life", "rentcredit"),
     "seller.html": ("trade", "seller"),
     "margin-kr.html": ("trade", "margin"),
     "seller-seo.html": ("trade", "seller-seo"),
