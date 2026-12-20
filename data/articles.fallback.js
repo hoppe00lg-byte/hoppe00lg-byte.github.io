@@ -1,6 +1,219 @@
 /* 자동 생성 파일입니다. 직접 수정하지 말고 data/articles.json 을 고친 뒤 tools/build.py 를 실행하세요. */
 window.__ARTICLES__ = [
  {
+  "id": "congo-copper-45-500-428-20261220",
+  "category": "trade",
+  "title": "콩고 구리 45개사 통관 보류 — 500달러와 42.8%",
+  "deck": "45개사, 500달러, 42.8%. 콩고민주공화국 세관이 12월 10일 구리·코발트 벨트의 45개 광산·가공 회사 수출을 연료 사용 증빙까지 통관에 보류했다. 같은 주 런던금속거래소(LME) 구리 현물 값은 1년 만의 최저로 내려앉았지만 중국 양산항 프리미엄은 사상 최고 500달러를 찍고 420달러를 유지했다. 이 기사는 종이 값과 실물 값이 엇갈리는 이유를 민주콩고 통관 공지, 코발트 수출 중단, 중국 통관 통계로 맞춰봤다.",
+  "date": "2026-12-20",
+  "sample": false,
+  "author": "인사이트 브리프 편집실",
+  "authorRole": "무역·원자재팀",
+  "publishedAt": "2026-12-20T09:45:00+09:00",
+  "readMinutes": 7,
+  "tags": [
+   "콩고민주공화국",
+   "구리",
+   "코발트",
+   "양산 프리미엄",
+   "LME",
+   "구리 음극",
+   "통관 보류",
+   "연료 증빙",
+   "ARECOMS",
+   "전기동 고시가",
+   "NCM 배터리",
+   "원자재 공급망"
+  ],
+  "views": 0,
+  "featured": false,
+  "cover": {
+   "label": "CONGO COPPER",
+   "word": "500달러"
+  },
+  "coverImage": "assets/img/articles/congo-copper-45-500-428-20261220.jpg",
+  "summary": [
+   "콩고민주공화국 세관이 12월 10일 구리·코발트 벨트 45개 회사의 수출을 연료 사용 증빙까지 통관에 보류했다.",
+   "LME 구리 현물은 12월 15일 1만 1,601.50달러로 1년 만의 최저, 양산항 프리미엄은 사상 최고 500달러다.",
+   "한국은 LME와 프리미엄으로 국내 전기동값을 정하고, 코발트 산화물·수산화물의 69.7%를 중국에서 들여온다."
+  ],
+  "body": "45개사, 500달러, 42.8%. 콩고민주공화국(민주콩고) 남부 구리·코발트 벨트의 세관이 12월 10일 45개 광산·가공 회사의 수출을 연료 사용 증빙이 나올 때까지 통관에 붙잡아 두라고 했다(로이터, 2026년 12월 15일). 같은 기간 런던금속거래소(LME) 구리 현물 값은 12월 15일 톤당 1만 1,601.50달러로 1년 만의 최저까지 내려앉았고, 중국 양산항 수입 프리미엄은 11월 19일 사상 최고 500달러를 찍은 뒤 12월 16일 420달러를 유지했다(SMM). 이 기사는 종이 값과 실물 값이 엇갈리는 이유를 민주콩고 통관 공지, 코발트 수출 중단, 중국 통관 통계로 맞춰봤다.\n\n공지는 오트카탕가주 세관(DGDA)이 12월 10일 자로 낸 것이다. 로이터가 확인한 공지에 따르면 세관은 해당 회사들의 수출 화물을 세관 시설에 보관하라고 지시했고, 기업이 연료 사용 증빙 서류를 주 당국에 제출하면 풀어 주기로 했다. 어떤 연료 문제인지, 대상 물량과 금액이 얼마인지, 이미 억류된 화물이 있는지는 적혀 있지 않다. SMM은 공지가 12월 10일 나왔지만 15일에야 시장에 돌았다고 전했다.\n\n![콩고민주공화국 콜웨지의 카모토(Kamoto) 구리·코발트 광산. 흐린 하늘 아래 권양탑과 선광 설비, 사무동 건물 사이로 난 도로 끝에 차량 한 대가 서 있다. 촬영 Martin Tuchscherer, 2006년, CC BY-SA 3.0, 위키미디어 공용.](assets/img/articles/congo-copper-45-500-428-20261220.jpg)\n\n## 12월 10일 공지는 누구를 불렀나\n\nSMM과 블룸버그가 전한 45개사 명단에는 국영 광산 제카민(Gécamines), 국영 코발트 거래사 EGC, 중국계 천툰광업(Chengtun Mining), 진촨그룹(Jinchuan), 간저우 텅위안 코발트, 중국비철금속(CNMC) 계열이 있다. 구리 음극, 구리 정광, 조동, 코발트 제품을 만드는 회사들이다(SMM, 2026년 12월 17일). 반대로 CMOC, 글렌코어, 쯔진광업, 아이반호마인즈의 주요 광산은 명단에 없다(블룸버그). SMM은 통지가 \"일부 기업이 일정 기간 연료 소비 기록이 없었다\"고 적었다고 전했다.\n\n공지는 2025년 8월부터 이어진 연료 단속의 연장선이다. 민주콩고는 광산 기업이 석유제품을 세관을 거쳐 사고 세금을 내도록 하고, 광산용 연료에 표식을 달아 일반 판매용과 구분했다. 면세로 들여온 연료를 되파는 관행을 끊겠다는 것이다. 레푸앵(Le Point CD)은 세관의 월 석유 수입이 2025년 1~7월 월평균 약 44억 콩고프랑에서 그해 8~12월 약 785억 콩고프랑으로 늘었다고 전했다(2026년 12월 17일). 공지는 위반을 적시하지 않은 행정적 보류다.\n\n## 종이 구리는 20% 빠졌고, 항구는 500달러를 불렀다\n\nLME 구리 3개월물은 9월 10일 톤당 1만 4,875달러로 사상 최고를 찍었다(CWIEME 베를린·디스커버리알러트). 그 뒤 12월 15일 현물 공식가는 1만 1,601.50달러로 2025년 12월 이후 가장 낮은 수준을 기록했고(The Edge), 12월 18일에는 1만 1,866달러였다(웨스트메탈). 사상 최고와 비교하면 22%가량 빠진 값이다.\n\n현물 시장은 반대로 움직였다. SMM의 양산 구리 프리미엄(창구 기준)은 11월 18일 톤당 360달러에서 11월 19일 500달러로 뛰어 사상 최고를 기록했고(LME 인사이트), 12월 16일에도 평균 420달러(범위 370~470달러)를 유지했다. 상하이 선물거래소(SHFE) 전기동 2701 계약 대비 현물 프리미엄은 12월 16일 평균 3,500위안/톤으로 전날보다 2,275위안 올랐다(SMM). 중국 보세구역 구리 재고는 12월 17일 9,000톤으로 전주보다 2,500톤 줄었다. 짙은 안개로 선적이 늦어지자 SHFE가 역사적인 쇼트 스퀴즈를 풀기 위해 두 번째 조치를 냈다(블룸버그, 2026년 12월 16일).\n\n| 항목 | 값 | 기준일 |\n| --- | --- | --- |\n| LME 구리 3개월물 사상 최고 | 1만 4,875달러/톤 | 2026-09-10 |\n| LME 구리 현물 공식가(1년 만의 최저) | 1만 1,601.50달러/톤 | 2026-12-15 |\n| LME 구리 현물 공식가 | 1만 1,866달러/톤 | 2026-12-18 |\n| 양산 구리 프리미엄(창구) 사상 최고 | 500달러/톤 | 2026-11-19 |\n| 양산 구리 프리미엄(창구 평균) | 420달러/톤(범위 370~470달러) | 2026-12-16 |\n| 상하이 전기동 현물 프리미엄(2701 계약 대비) | 3,500위안/톤 | 2026-12-16 |\n| 중국 보세구역 구리 재고 | 9,000톤 | 2026-12-17 |\n| LME 구리 재고 | 34만 5,150톤 | 2026-12-18 |\n| 중국 구리 음극 수입 중 민주콩고산 | 42.8%(1~10월 약 101만 톤) | 2026-12-17 |\n| 민주콩고 구리 수출 | 1~6월 172만 톤(사상 최대) | 2026-12-15 |\n| 세계 코발트 채굴 중 민주콩고 | 73%(2025년) | 2026-11-24 |\n| 국내 전기동 고시가(세전) | 12월 1,838만 4,000원/톤(11월 2,019만 원) | 2026-12 |\n\n![LME 구리 현물 공식가와 중국 양산 구리 프리미엄을 비교한 도표. 왼쪽 막대는 9월 8일 1만 4,737달러에서 12월 11일 1만 2,007달러, 12월 15일 1만 1,601.50달러(1년 만의 최저)까지 내려간 뒤 12월 18일 1만 1,866달러로 반등한 흐름이고, 오른쪽 막대는 양산 구리 프리미엄(창구)이 11월 18일 360달러에서 11월 19일 500달러로 사상 최고를 찍고 12월 16일 420달러를 유지한 것을 보여준다. 아래 띠에는 중국 구리 음극 수입의 42.8%가 민주콩고산이고, 세계 코발트 채굴의 73%가 민주콩고에서 나온다는 수치를 적었다.](assets/img/articles/congo-copper-45-500-428-20261220-chart.png)\n\n같은 금속인데 값이 갈린 이유는 사는 쪽이 다르기 때문이다. LME 값은 AI 데이터센터 투자 회의론, 달러 강세, 미국 금리 상승으로 투자자들이 숏 포지션을 늘리면서 11월 한 달에만 15% 가까이 빠졌다(인베스팅닷컴, 2026년 12월 17일). 중국 현물은 당장 들어올 화물이 없어 웃돈이 붙었다.\n\n영향이 제한적이라는 계산도 숫자로 받쳐져 있다. 큰 수출사들이 명단에 빠졌고, SMM은 화물이 세관에 머물러 있을 뿐 생산에는 영향이 없을 것으로 보는 분석가와 실물 공급보다 시장 심리에 더 영향을 줄 것이라는 트레이더의 말을 전했다(2026년 12월 17일). LME 구리 재고는 12월 11일 33만 2,850톤에서 12월 18일 34만 5,150톤으로 늘었다(웨스트메탈). 공지에는 물량도 금액도 없고, 서류를 내면 화물이 풀린다.\n\n> \"단기적이고 정책에서 비롯한 수급 차질일 가능성이 크고, 문제는 곧 풀릴 것으로 본다.\"\n> — 수이첸훙, 상하이 그랜드넷 공급망 비철금속 리서치 책임자, 블룸버그 인용, 2026년 12월 16일\n\n## 코발트 문은 11월 30일 먼저 닫혔다\n\n민주콩고는 세계 구리 생산 2위이자 코발트 생산 1위다. 2026년 상반기 구리 수출은 172만 톤으로 사상 최대를 기록했고(로이터), 2분기만 보면 전년 동기보다 4.5% 늘어난 82만 3,887톤이었다(민주콩고 국가경제부 반기 보고서, KBS RDC 인용, 2026년 12월 17일).\n\n전략광물시장규제청(ARECOMS)은 11월 30일부터 모든 코발트 수출을 별도 통지 때까지 중단했다. 산업 광산부터 소규모·수공업 광산까지 모두 대상이다. 2025년 2월 첫 전면 금지 뒤 그해 10월 수출 쿼터로 바꿨다가 21개월 만에 다시 문을 닫았다. 4개월 뒤인 2027년 3월 말께 첫 재검토가 예고됐지만 재개를 뜻하지는 않는다(AP·벤치마크 미네랄 인텔리전스, 2026년 11월). 벤치마크는 이번 중단으로 2027년 콩고산 수출 상한이 6만 5,250톤으로 묶여 시장에서 2만 9,000톤이 빠진다고 계산했다.\n\n값은 먼저 반응했다. 한국광해광업공단 한국자원정보서비스 기준 코발트 가격은 11월 24일 톤당 3만 5,535달러에서 11월 26일 4만 6,300달러로 이틀 만에 30.3% 올랐다(뉴스1, 2026년 11월 30일). USGS에 따르면 2025년 세계 코발트 채굴량의 73%가 민주콩고에서 나왔고, 정련은 중국이 2025년 세계 생산의 79%를 맡았다(코발트 연구소, 2026년). 중국은 2026년 1~10월 민주콩고산 구리 음극 101만 톤을 들여와 전체 수입의 42.8%를 채웠고, 정광은 35만 3,351톤으로 1.5%에 그쳤다(SMM).\n\n## 한국 장부에는 어떻게 닿나\n\n한국은 구리 광산이 거의 없어 원료를 수입한다. USGS에 따르면 2024년 구리 정광 약 170만 톤을 들여왔고 이 가운데 34%가 칠레산이었다. 1차 정련동 생산량은 43만 8,200톤이다. 국내 전기동 값은 전월 LME 평균가에 프리미엄과 환율을 얹어 정한다. 한국전선공업협동조합의 2026년 12월 전기동 고시가는 전월 LME 평균 1만 3,165.88달러, 프리미엄 415달러, 환율 1,353.69원을 적용해 톤당 1,838만 4,000원(세전)으로 11월의 2,019만 원보다 180만 6,000원 내렸다.\n\n코발트는 통로가 다르다. 한국은 2025년 코발트 산화물·수산화물을 5,831만 달러어치 들여왔고 이 가운데 69.7%가 중국산이었다. 2024년 민주콩고에서 직접 들여온 비중은 1%를 조금 넘었다(유엔 무역통계, NEXT 인용, 2026년 11월 24일). NCM·NCA 양극재를 쓰는 국내 배터리 업계에는 이번 보류가 중국 정련업체를 거쳐, 그리고 가격으로 먼저 닿는다.\n\n## 계약서와 통관에서 확인할 다섯 단계\n\n민주콩고 통관 보류는 서류가 도착하면 하루아침에 풀릴 수도, 몇 주 이어질 수도 있다. 공지에 시한이 없고 연말에는 거래가 줄어 변동 폭이 커질 수 있다. 구리·코발트를 사들이거나 실물 계약을 맺는 기업이 확인할 지점은 아래 다섯 개다.\n\n### 계약서·통관 확인 다섯 단계\n\n| 단계 | 점검 항목 | 확인할 내용 | 근거·기준 |\n| --- | --- | --- | --- |\n| 1 | 원산지와 통관 항구 | 오트카탕가주(콜베지·카숨발레사 등) 통관 물량인지, 통지에 든 45개사 명단에 걸리는지 확인 | 로이터·SMM이 전한 12월 10일 공지, 2026-12-15 |\n| 2 | 연료 사용 증빙 | 광산·협력업체의 연료 구매·신고·세금 납부 서류와 광산용 연료 표식 확인 | 민주콩고 2025년 재정법 22조, 2025년 8월 시행 |\n| 3 | 코발트 수출 중단 | 2026-11-30 이후 코발트 전 품목 수출 정지, 2027년 3월 말 재검토는 재개 보장이 아님 | ARECOMS 공지 2026/004(2026-11-23) |\n| 4 | 가격 기준 | LME 현물 공식가·월평균, 양산 프리미엄, 국내 전기동 고시가(전월 LME 평균+프리미엄+환율) | LME, SMM, 한국전선공업협동조합 |\n| 5 | 계약 조항 | 선적 지연·통관 보류에 따른 가격 조정, 불가항력, 대체 선적지 조항과 재고·운송 중 물량 확인 | 개별 계약서 |\n\n한계도 적어 둔다. 로이터가 본 공지에는 대상 물량과 금액, 이미 억류된 화물의 유무가 없다. 45개사 전체 명단도 공개되지 않아 일부 기업명은 블룸버그·SMM 보도로 확인한 것이다. 172만 톤은 로이터가 전한 값이고, 중국 수입 비중은 SMM 집계로 해관총서 원표와 대조하지 못했다. 9월 사상 최고(3개월물)와 12월 15일 최저(현물)는 계약 만기가 달라 직접 비교에 한계가 있다.\n\n### 자주 묻는 질문\n\n**Q. 민주콩고는 왜 45개 회사의 수출을 붙잡았나요?**\nA. 세관이 12월 10일 자 공지에서 연료 사용 증빙 서류를 주 당국에 제출할 때까지 수출 화물을 세관에 보류하라고 지시했습니다. 2025년 8월부터 광산 연료의 세금·통관을 단속해 온 조치와 같은 선상에 있습니다.\n\n**Q. 큰 광산 회사들은 영향권 밖인가요?**\nA. CMOC, 글렌코어, 쯔진광업, 아이반호마인즈의 주요 광산은 명단에 없다고 블룸버그와 SMM이 전했습니다. 영향은 소규모·중간 규모 생산자와 가공업체에 집중될 수 있습니다.\n\n**Q. 코발트 수출 중단과 같은 조치인가요?**\nA. 아닙니다. 코발트 수출 중단은 ARECOMS가 11월 30일부터 모든 코발트에 대해 내린 별도 조치이고, 12월 10일 공지는 오트카탕가주 세관이 45개 회사의 구리·코발트 화물을 연료 서류 때문에 보류한 것입니다.\n\n**Q. 한국 구리 가격에는 어떻게 반영되나요?**\nA. 국내 전기동 고시가는 전월 LME 평균가에 프리미엄과 환율을 반영해 정해집니다. 2026년 12월 고시가는 11월보다 톤당 180만 6,000원 내린 1,838만 4,000원입니다. LME 하락은 한 달 시차를 두고 국내 가격에 반영됩니다.\n\n**Q. 중국 물량이 막히면 가격은 오르나요?**\nA. 중국 현물 시장의 양산 프리미엄은 이미 500달러까지 올랐고 12월 16일 420달러를 유지하고 있습니다. 다만 큰 광산이 명단에 빠졌고 LME 재고도 늘어, 실제 공급 차질보다 시장 심리와 단기 조달 비용에 먼저 나타날 수 있습니다.",
+  "factCheck": {
+   "title": "팩트체크 & 출처",
+   "note": "원문 대조로 확인한 것: 로이터(2026-12-15, 마이닝닷컴 게재) — 오트카탕가주 세관의 12월 10일 자 공지가 45개 광산·가공 기업의 수출을 연료 사용 관련 문제로 '보류'하고, 기업이 주 당국에 증빙 서류를 낼 때까지 세관 시설에 보관하라고 지시. 연료 문제의 구체적 내용·물량·금액·이미 억류된 화물의 유무는 미기재. 명단에 제카민·EGC·중국계 다수. 민주콩고 상반기 구리 수출 172만 톤(사상 최대), 코발트 수출은 11월 30일부터 중단. SMM(2026-12-17) — 공지 12월 10일 발행·15일 시장 전달, 일부 기업은 일정 기간 연료 소비 기록이 없었다고 기재. 대상은 구리 음극·정광·조동·코발트 제품 생산사, 물량 불명, 대형 생산사 제외. 2026년 1~10월 중국의 콩고산 구리 음극 약 101만 톤(전체 42.8%)·정광 353,351톤(1.5%). 트레이더·분석가 코멘트. SMM(2026-12-15) — 천툰광업·진촨그룹·텅위안코발트·CNMC 계열과 제카민·EGC가 명단에 이름. AME Research(2026-12-17)·블룸버그 — CMOC·글렌코어·쯔진·아이반호 주요 광산은 명단 밖. 레푸앵(2026-12-17) — 2025년 8월부터 광산 연료 세관 신고·과세·표식, 세관 월 석유 수입 2025년 1~7월 평균 약 44억 콩고프랑 → 8~12월 약 785억 콩고프랑. 프론트라인 아프리카(2026-12-15) — 2025년 재정법 제22조, 2025년 5월 시행 세칙, 공지는 위반을 적시하지 않은 행정적 보류. KBS RDC(2026-12-17) — 국가경제부 반기 보고서(12월 15일 발표): 2026년 2분기 구리 수출 823,887톤(+4.5%), 그랑카탕가 3개 생산사 920,706톤(상반기 53.4%). CWIEME(2026-09-15) — 9월 10일 LME 구리 3개월물 사상 최고 14,875달러, 9월 8일 현물 14,737달러. The Edge(2026-12-16) — 12월 15일 종가 11,601.50달러(2025년 12월 이후 최저), 12월 16일 11,744달러 부근 반등, SHFE 두 번째 조치, 짙은 안개 선적 지연. 웨스트메탈 — 12월 16일 11,637·17일 11,892.50·18일 11,866달러, 재고 12월 11일 332,850톤 → 18일 345,150톤. SMM(2026-12-16) — 양산 창구 평균 420달러(범위 370~470), SHFE 2701 대비 SMM #1 평균 프리미엄 3,500위안(+2,275위안). SMM(2026-12-17) — 보세구역 재고 9,000톤(전주 대비 -2,500톤). SMM(2026-11-19)·LME 인사이트(2026-11-20) — 양산 창구 프리미엄 11월 19일 사상 최고 500달러(전일 360달러). 인베스팅닷컴(2026-12-17) — 12월 17일 장중 12,047달러(+3.5%), 11월 한 달 약 15% 하락. 미네랄프라이시스(2026-12-17) — 9월 이후 20% 이상 하락. AP(2026-11-30)·벤치마크(2026-11-23)·로우 사이언스(2026-11-29) — ARECOMS communiqué 2026/004, 11월 30일부터 코발트 전면 수출 중단(산업·소규모·수공업 포함), 4개월 뒤인 2027년 3월 말 첫 재검토(재개 보장 아님), 2026~2027년 쿼터 연 96,600톤, 2027년 수출 상한 65,250톤·시장에서 29,000톤 제거. USGS(2026, 앙25·로우 사이언스 인용) — 2025년 콩고 코발트 채굴 73%·인도네시아 14%; 코발트 연구소(2026) — 중국 정련 79%. 뉴스1·파이낸셜뉴스(2026-11-29) — 한국자원정보서비스 코발트 11월 24일 35,535달러 → 26일 46,300달러(+30.3%). NEXT(2026-11-24) — 유엔 무역통계 2025년 코발트 산화물·수산화물 수입 5,831만 달러, 69.7% 중국산, 2024년 콩고 직접 수입 1% 초과. 한국전선공업협동조합 — 2026년 12월 전기동 고시가 18,384,000원(전월 LME 평균 13,165.88달러·프리미엄 415달러·환율 1,353.69원), 11월 20,190,000원. USGS Minerals Yearbook 2024(KCORNER 인용) — 2024년 구리 정광 약 170만 톤 수입·칠레 34%, 1차 정련동 생산 438,200톤. 철강금속신문(2026-11-02) — LS MnM 국내 전기동 판매가격은 전월 LME 평균·프리미엄·환율로 산정. 확인 못 한 것: 공지의 대상 물량·금액·실제 억류 여부·45개사 전체 명단(일부만 보도로 확인), 코발트 수출 재개 시점, 중국 수입 비중은 SMM 집계로 해관총서 원표와 대조하지 못함, 172만 톤은 로이터 보도값(정부 원자료 미확인), 코발트 가격 상승률은 한국자원정보서비스의 서로 다른 날짜 고시 비교치, 9월 사상 최고(3개월물)와 12월 15일 최저(현물)는 계약 만기가 달라 직접 비교에 한계. 대표 사진: images 생성 불가(화상 크레딧 소진)로 위키미디어 공용 무료 라이선스 사진 File:Kamoto Mine - panoramio.jpg(촬영 Martin Tuchscherer, 2006-07-22, CC BY-SA 3.0)를 16:9 중앙 크롭해 1600×900으로 사용. 본문 캡션과 출처에 촬영자·라이선스·위키미디어 공용 표기."
+  },
+  "sources": [
+   {
+    "name": "Reuters (MINING.COM 게재) — Congo restricts exports from 45 copper, cobalt firms over fuel use",
+    "date": "2026-12-15",
+    "url": "https://www.mining.com/web/congo-restricts-exports-from-45-copper-cobalt-firms-over-fuel-use/",
+    "note": "오트카탕가주 세관의 12월 10일 자 공지. 45개 광산·가공 기업 수출을 연료 사용 관련 문제로 '보류(retained)'하고, 증빙 서류를 주 당국에 낼 때까지 세관 시설에 보관. 물량·금액·억류 여부는 미기재. 명단에 제카민·EGC·중국계 다수. 민주콩고 상반기 구리 수출 172만 톤 사상 최대. 코발트 수출은 11월 30일부터 중단."
+   },
+   {
+    "name": "SMM (Shanghai Metals Market) — DRC copper export restrictions raise shipment delay concerns, but immediate impact expected to be limited",
+    "date": "2026-12-17",
+    "url": "https://news.metal.com/newscontent/B76W2QYJU7MXRAQV2OZTJXUINKRMY7S7NEHZEWI-drc-copper-export-restrictions-raise-shipment-delay-concerns-but-immediate-impact-expected-to-be-limited",
+    "note": "공지 12월 10일 발행·15일 시장 전달, 일부 기업은 일정 기간 연료 소비 기록이 없었다고 기재. 대상은 구리 음극·구리 정광·조동·코발트 제품 생산사. 대형 생산사는 명단 제외. 2026년 1~10월 중국의 콩고산 구리 음극 약 101만 톤(전체 수입의 42.8%)·정광 353,351톤(1.5%). 트레이더·분석가 코멘트."
+   },
+   {
+    "name": "SMM — DRC Customs Temporarily Restricts Copper Exports by 45 Producers; Major Operators Unaffected",
+    "date": "2026-12-15",
+    "url": "https://news.metal.com/newscontent/EKWB5YQBMGHFDPFIITG2DOGZ5HR4METHAMPRB7A-drc-customs-temporarily-restricts-copper-exports-by-45-producers-major-operators-unaffected",
+    "note": "명단에 천툰광업(Chengtun)·진촨그룹(Jinchuan)·텅위안코발트·중국비철금속(CNMC) 계열과 국영사 제카민·EGC."
+   },
+   {
+    "name": "AME Research — Daily Briefing: DRC Holds Exports From 45 Copper and Cobalt Companies Over Fuel Use",
+    "date": "2026-12-17",
+    "url": "https://usa.amegroup.com/daily-briefing-detail?p=XFy%2FHIUwCvBMgAVJ1JJjRsKg8PSVnlO2jVwvFxhYdrI%3D",
+    "note": "CMOC·글렌코어·쯔진·아이반호 주요 광산은 영향권 밖. 물량·금액 미공개. 증빙 제출 뒤 선적 재개 전망."
+   },
+   {
+    "name": "Le Point CD — Carburant : la douane du Haut-Katanga retient les exportations de 45 entreprises minières",
+    "date": "2026-12-17",
+    "url": "https://lepoint.cd/dgda-haut-katanga-retient-exportations-45-entreprises-minieres-carburant/",
+    "note": "2025년 8월부터 광산 연료 세관 신고·과세·표식 도입. 세관 월 석유 수입 2025년 1~7월 평균 약 44억 콩고프랑 → 2025년 8~12월 약 785억 콩고프랑. 상반기 구리 수출 172만 톤. 코발트는 11월 30일부터 중단."
+   },
+   {
+    "name": "Frontline Africa — DR Congo holds 45 mining firms' exports pending fuel records",
+    "date": "2026-12-15",
+    "url": "https://frontlineafrica.tv/dr-congo-holds-45-mining-firms-exports-fuel-records/amp/",
+    "note": "2025년 재정법 제22조가 광산·협력업체 연료를 보조·면세에서 제외, 시행 세칙 2025년 5월. 12월 10일 공지는 위반 적시 없는 행정적 보류."
+   },
+   {
+    "name": "KBS RDC — Cuivre : 823 887 tonnes exportées au 2e trimestre, mais 45 entreprises retenues à la douane pour le carburant",
+    "date": "2026-12-17",
+    "url": "https://www.kbs-rdc.com/cuivre-823-887-tonnes-exportees-au-2e-trimestre-mais-45-entreprises-retenues-a-la-douane-pour-le-carburant",
+    "note": "민주콩고 국가경제부 반기 보고서(12월 15일 발표): 2026년 2분기 구리 수출 823,887톤(+4.5%), 그랑카탕가 3개 생산사 920,706톤(상반기 수출의 53.4%)."
+   },
+   {
+    "name": "SMM — SHFE/LME price ratio strengthens, imported copper premium transaction center rises (SMM Yangshan spot copper)",
+    "date": "2026-12-16",
+    "url": "https://news.metal.com/newscontent/WNR6WIYG6OVQX3ETMQSMFZTHF7YORT6FLTDR6HA-shfelme-price-ratio-strengthens-imported-copper-premium-transaction-center-rises-smm-yangshan-spot-copper",
+    "note": "12월 16일 양산 구리 프리미엄 창구 평균 420달러/톤(범위 370~470), 빌오브레이딩 평균 285달러, EQ 190달러."
+   },
+   {
+    "name": "SMM — Spot premiums return to high levels after delivery and contract rollover (SMM Shanghai Spot Copper)",
+    "date": "2026-12-16",
+    "url": "https://news.metal.com/newscontent/BESVZCZPYBEQGKFGZ3EWD3KNWCASKXF2MAJOGRY-spot-premiums-return-to-high-levels-after-delivery-and-contract-rollover-price-spread-between-non-registered-and-standard-quality-copper-narrows-rapidly-smm-shanghai-spot-copper",
+    "note": "SHFE 전기동 2701 계약 대비 SMM #1 전기동 현물 프리미엄 평균 3,500위안/톤(범위 3,200~3,800), 전일 대비 +2,275위안."
+   },
+   {
+    "name": "SMM — Shipping delays tighten port supply; SHFE/LME price ratio strengthens and premiums rise (SMM Yangshan Copper Weekly Review)",
+    "date": "2026-12-17",
+    "url": "https://news.metal.com/newscontent/FF7X6FQ6IHAA4HAYKDQOVJZ26NAIHCMV2XIUDLI-shipping-delays-tighten-port-supply-shfelme-price-ratio-strengthens-and-premiums-rise-smm-yangshan-copper-weekly-review",
+    "note": "12월 17일 보세구역 구리 재고 9,000톤(전주 대비 -2,500톤), 상하이 7,500톤·광둥 1,500톤. 아프리카 항만 선적 지연·국내 항만 혼잡."
+   },
+   {
+    "name": "SMM — [SMM Flash] Rising Yangshan Premiums Draw Copper Cathode Shipments to China",
+    "date": "2026-11-19",
+    "url": "https://news.metal.com/newscontent/25UCYLDERVFESP2OWFGVY5GQB3D2GTKWAX7QFRI-smm-flash-rising-yangshan-premiums-draw-copper-cathode-shipments-to-china-outpacing-other-markets",
+    "note": "11월 19일 양산 창구 프리미엄 500달러/톤(전일 360달러), 빌오브레이딩 평균 425달러, EQ CIF 300달러."
+   },
+   {
+    "name": "LME Insight — Copper Prices Extend Losses as China's Physical Market Tightens",
+    "date": "2026-11-20",
+    "url": "https://www.lmeinsight.com/copper-prices-extend-losses-as-chinas-physical-market-tightens/",
+    "note": "양산 구리 수입 창구 프리미엄이 11월 19일 사상 최고 500달러/톤, 11월 20일 495달러."
+   },
+   {
+    "name": "The Edge Malaysia (Bloomberg) — Copper rebounds from one-year low on risks to Chinese imports",
+    "date": "2026-12-16",
+    "url": "https://theedgemalaysia.com/node/829929",
+    "note": "LME 구리 12월 15일 종가 11,601.50달러(2025년 12월 이후 최저), 12월 16일 11,744달러 부근 반등. SHFE가 역사적 스퀴즈 완화를 위해 두 번째 조치, 짙은 안개로 선적 지연."
+   },
+   {
+    "name": "Westmetall — LME Copper Cash-Settlement, 3-month, stock",
+    "date": "2026-12-18",
+    "url": "https://www.westmetall.com/en/markdaten.php/?action=table&field=LME_Cu_cash",
+    "note": "현물 공식가 12월 11일 12,007·16일 11,637·17일 11,892.50·18일 11,866달러, 재고 12월 11일 332,850톤 → 18일 345,150톤."
+   },
+   {
+    "name": "CWIEME Berlin — Record copper prices put electrical manufacturers under pressure",
+    "date": "2026-09-15",
+    "url": "https://berlin.cwiemeevents.com/articles/record-copper-prices-under-pressure",
+    "note": "LME 구리 3개월물 9월 10일 사상 최고 14,875달러/톤, 9월 8일 현물 14,737달러."
+   },
+   {
+    "name": "MineralPrices.com — Congo holds up exports from 45 miners, and copper bounces off a one-year low",
+    "date": "2026-12-17",
+    "url": "https://mineralprices.com/articles/congo-holds-exports-45-copper-cobalt-miners-copper-rebounds/",
+    "note": "구리 9월 이후 20% 이상 하락. 12월 16일 장중 저점 약 11,480달러. 달러 강세·미국 금리·AI 데이터센터 투자 회의론으로 투자자 포지션 축소."
+   },
+   {
+    "name": "Investing.com — Copper rebounds from one-year low on supply fears",
+    "date": "2026-12-17",
+    "url": "https://www.investing.com/news/commodities-news/copper-rebounds-from-oneyear-low-on-supply-fears-93CH-5093316",
+    "note": "12월 17일 LME 구리 장중 최대 3.5% 상승해 12,047달러. 11월 한 달 약 15% 하락."
+   },
+   {
+    "name": "AP — World's biggest producer Congo suspends export of cobalt critical for rechargeable batteries",
+    "date": "2026-11-30",
+    "url": "https://apnews.com/article/congo-minerals-cobalt-exports-8940b18155b090c03e74aefe30f0ecb5",
+    "note": "ARECOMS 11월 30일부터 모든 코발트 수출 중단(산업·소규모·수공업 광산 모두)."
+   },
+   {
+    "name": "Benchmark Mineral Intelligence — DRC announces new four-month cobalt export ban",
+    "date": "2026-11-23",
+    "url": "https://source.benchmarkminerals.com/article/drc-announces-new-four-month-cobalt-export-ban",
+    "note": "2026년 11월 30일부터 4개월 코발트 수출 금지. 2027년 DRC 수출 상한 65,250톤, 시장에서 29,000톤 제거. 2025년 2월 첫 금지, 2025년 10월 쿼터 전환."
+   },
+   {
+    "name": "Raw Science — Cobalt export ban: who it hits and Congo's 280 kt stockpile",
+    "date": "2026-11-29",
+    "url": "https://raw-science.org/congo-cobalt-export-ban-hydroxide-stockpile/",
+    "note": "ARECOMS communiqué 2026/004. 2026~2027년 연 96,600톤 쿼터. 4개월 뒤(2027년 3월 말) 평가는 수출 재개가 아님. 2025년 콩고 코발트 채굴 약 197,000톤(세계 73%)."
+   },
+   {
+    "name": "ANG25 — 콩고, 30일부터 코발트 수출 재중단…한국 배터리 3사 대응 시험대",
+    "date": "2026-11-24",
+    "url": "https://ang25.com/pages/news/view.php?id=745",
+    "note": "USGS 2026 보고서: 2025년 세계 코발트 채굴 중 콩고 약 73%·인도네시아 약 14%. 코발트산업협회 2026: 2025년 세계 정련 코발트의 약 79%가 중국."
+   },
+   {
+    "name": "파이낸셜뉴스(뉴스1) — 콩고 '수출 중단' 예고에 양극재 원료 코발트 30%↑…K-배터리 촉각",
+    "date": "2026-11-29",
+    "url": "https://www.fnnews.com/news/202611300715308991",
+    "note": "한국광해광업공단 한국자원정보서비스: 코발트 가격 11월 24일 톤당 35,535달러 → 11월 26일 46,300달러(+30.3%). NCM·NCA 양극재 원료."
+   },
+   {
+    "name": "NEXT — Government vowed six months of cobalt, but as Congo halts exports again its stockpile is undisclosed",
+    "date": "2026-11-24",
+    "url": "https://nextjournal.kr/en/cobalt-congo-export-halt-stockpile",
+    "note": "유엔 무역통계: 2025년 한국의 코발트 산화물·수산화물 수입 5,831만 달러, 69.7%가 중국산. 2024년 콩고 직접 수입 비중 1% 초과."
+   },
+   {
+    "name": "한국전선공업협동조합 — 월별 LME 고시가 전기동 고시가",
+    "date": "2026-12-01",
+    "url": "https://www.koreacable.or.kr/04.industry/monthlylme.jsp?MENUCODE=p40101",
+    "note": "2026년 12월 전기동 고시가 18,384,000원/톤(전월 LME 평균 13,165.88달러, 프리미엄 415달러, 환율 1,353.69원). 2026년 11월 20,190,000원(14,532.48달러, 415달러, 1,350.72원)."
+   },
+   {
+    "name": "KCORNER — 칠레 구리 수입 구조 한눈에: 한국은 칠레산 정광과 캐소드를 얼마나, 누구를 통해 사나",
+    "date": "2026-11-25",
+    "url": "https://kcorner.co/insights/vender-cobre-a-corea",
+    "note": "USGS Minerals Yearbook 2024 인용: 2024년 한국 구리 정광 약 170만 톤 수입, 칠레산 34%, 1차 정련동 생산 438,200톤."
+   },
+   {
+    "name": "철강금속신문 — 11월 국내 전기동價 하락…환율 하락에 전월比 25.5만원↓",
+    "date": "2026-11-02",
+    "url": "https://v.daum.net/v/PgfH1UwaA6",
+    "note": "LS MnM 국내 전기동 판매가격은 전월 LME 평균가격과 프리미엄, 환율을 적용해 산정."
+   },
+   {
+    "name": "Copperbelt Katanga Mining — DRC Customs Orders Export Hold on 45 Mining Firms in Haut-Katanga",
+    "date": "2026-12-19",
+    "url": "https://copperbeltkatangamining.com/drc-customs-orders-export-hold-on-45-mining-firms-in-haut-katanga/",
+    "note": "12월 10일 공지와 11월 30일 코발트 중단은 별개 조치. 국경(카숨발레사 등) 통행 영향은 미확인."
+   },
+   {
+    "name": "Wikimedia Commons — File:Kamoto Mine - panoramio.jpg (대표 사진)",
+    "date": "2006-07-22",
+    "url": "https://commons.wikimedia.org/wiki/File:Kamoto_Mine_-_panoramio.jpg",
+    "note": "촬영 Martin Tuchscherer, CC BY-SA 3.0. 콜웨지 카모토 광산. 원본 2238×1181을 16:9 중앙 크롭해 1600×900으로 사용."
+   }
+  ]
+ },
+ {
   "id": "policy-finance-2605-1604-43-20261220",
   "category": "economy",
   "title": "정책금융 260.5조 — 160.4조가 다섯 곳에 쏠린 이유",
