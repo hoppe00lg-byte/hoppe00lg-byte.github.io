@@ -1,0 +1,722 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="google-adsense-account" content="ca-pub-7853253075143438">
+<!-- 애드센스: 운영 도메인(insightbriefnews.com)에서만 로드 — 로컬·미리보기에서는 요청하지 않습니다 -->
+<script>(function(){var h=(location.hostname||"").toLowerCase();var ok=(h==="insightbriefnews.com"||h==="www.insightbriefnews.com");window.__ibAdsAllowed=ok;if(!ok)return;var s=document.createElement("script");s.async=true;s.src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7853253075143438";s.crossOrigin="anonymous";s.setAttribute("data-adsense-loader","");document.head.appendChild(s);})();</script>
+<title>ITLG 偽トークン判定ツール — Base・Solana 偽装アドレス確認・保有数量シナリオ | INSIGHT BRIEF</title>
+<meta name="description" content="InterLink Network $ITLG のアドレス・ティッカーを入力すると、Base（0x36b6…5208）・Solana（DK8Q…pump、5j4A…pump）の偽装トークンかどうかを即座に判定します。公式資産 Mined ITLG・oITLG・vITLG と公式クレームポータル itlg.interlinklabs.ai の違い、2026年11〜12月に確認された進捗（11/2 メインネット・12/2 KYC 終了390万人・12/4 回次別配布開始・12/12 LinkersMap 決済連携）、ユーザーが入力した仮定単価による保有数量の換算参考値、P2P 詐欺・韓国特金法の注意5ステップを掲載。公式上場日・価格は 2026-12-20 時点で未確定です。入力値はブラウザ内だけで処理します。">
+<meta name="theme-color" content="#17140f">
+<link rel="canonical" href="https://insightbriefnews.com/ja/itlg.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="INSIGHT BRIEF">
+<meta property="og:title" content="ITLG 偽トークン判定ツール — Base・Solana 偽装アドレス確認と保有数量シナリオ">
+<meta property="og:description" content="Base 0x36b6…5208、Solana DK8Q…pump・5j4A…pump は InterLink 公式 ITLG ではありません。アドレスを入力すれば即判定し、公式資産（Mined ITLG・oITLG・vITLG）と12月の状況、保有数量シナリオ・P2P 5ステップを1画面で確認できます。">
+<meta property="og:url" content="https://insightbriefnews.com/ja/itlg.html">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:image" content="https://insightbriefnews.com/assets/img/og.ja.png">
+<meta name="twitter:image" content="https://insightbriefnews.com/assets/img/og.ja.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ITLG 偽トークン判定ツール — Base・Solana 偽装アドレス確認と保有数量シナリオ">
+<meta name="twitter:description" content="Base 0x36b6…5208、Solana DK8Q…pump・5j4A…pump は InterLink 公式 ITLG ではありません。アドレスを入力すれば即判定し、公式資産（Mined ITLG・oITLG・vITLG）と12月の状況、保有数量シナリオ・P2P 5ステップを1画面で確認できます。">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="INSIGHT BRIEF RSS" href="feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;500;600;700;900&family=Noto+Sans+JP:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../assets/css/style.css?v=20261213a">
+<link rel="stylesheet" href="../assets/css/b2b.css?v=20261204a">
+<link rel="stylesheet" href="../assets/css/adsense.css?v=20261129a">
+<link rel="stylesheet" href="../assets/css/itlg.css?v=20261220a">
+<link rel="stylesheet" href="../assets/css/nav.css?v=20261130a">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "ITLG 偽トークン判定ツール — Base・Solana 偽装アドレス確認・保有数量シナリオ",
+      "url": "https://insightbriefnews.com/ja/itlg.html",
+      "applicationCategory": "FinanceApplication",
+      "operatingSystem": "Any",
+      "inLanguage": "ja",
+      "description": "InterLink Network $ITLG のアドレス・ティッカーを Base・Solana の偽装トークン疑い3種と照合して即判定し、公式資産 Mined ITLG・oITLG・vITLG の違い、2026年11〜12月に確認された進捗、ユーザーが入力した仮定単価による保有数量の換算参考値、P2P 詐欺・韓国特金法の注意5ステップを提供します。公式上場日・価格は 2026-12-20 時点で未確定です。",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "KRW"
+      },
+      "isAccessibleForFree": true,
+      "publisher": {
+        "@type": "Organization",
+        "name": "INSIGHT BRIEF",
+        "url": "https://insightbriefnews.com"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "INSIGHT BRIEF",
+          "item": "https://insightbriefnews.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "ITLG 偽トークン判定ツール",
+          "item": "https://insightbriefnews.com/ja/itlg.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "今、取引所で ITLG を売買できますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "いいえ。2026年12月20日時点で InterLink は公式取引所上場を発表しておらず、公式 ITLG の価格も確認されていません。CoinGecko も公式 ITLG を取引所市場のないプレビュー資産としてのみ表示しています。取引所や DEX のページに「ITLG」の価格が表示されていれば、Base・Solana に配布された偽装トークンの相場である可能性があるため、先に公式チャネル（interlinklabs.ai）の告知を確認してください。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Base や Solana で見た ITLG（0x36b6…5208、DK8Q…pump、5j4A…pump）は公式ですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "公式プロジェクトとの関連が確認されていない別トークンです。Base の 0x36b60f9E95Eb59FAfBdA4DDD805BeF65Bb1d5208（「InterLink Network」）、Solana の DK8QXwcQkPnc4RrkkYKdY6JBcjS5mhmYHrC9tSE6pump（「Intelink Network」）と 5j4A64gJPpVACBCapVbNX75eXeR5dcRomEtJGZDzpump（「İNTERLİNK GENESİS」）は、ティッカーだけ ITLG に似せた未検証トークンです。公式 ITLG はアプリのマイニング残高（Mined ITLG）、オンチェーン oITLG、検証済み vITLG の3状態にだけ存在し、公式クレームポータルは itlg.interlinklabs.ai の1か所だけです。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Mined ITLG・oITLG・vITLG はどう違いますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Mined ITLG はアプリに表示されるマイニング残高、oITLG はオンチェーンに記録された ITLG（資格を通った対象者に回次別に配布される送金可能トークンを含む）、vITLG は InterLink の検証手続きで認められた ITLG です。どの状態でも 1 ITLG は 1 ITLG で、12月13日の告知により oITLG と vITLG は1トークンあたり同等のガバナンス投票権を持ちます。アプリ残高とウォレットに届いた送金可能 ITLG は別物なので、アプリ残高だけを見て判断しないでください。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "KYC を通ったのに ITLG まだ届いていません。どうすればいいですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "配布は一度に全額支給されるのではなく、回次（リリース）ごとにクレームポータル itlg.interlinklabs.ai でクレームする仕組みです。回次ごとの日付と数量の算出式はまだ公式発表前で、公式チャネルは配布が続きながら支給されると案内しています。「優先割当」や「ウォレットアドレスだけ教えて」という連絡は詐欺で、InterLink は秘密鍵やリカバリーフレーズを決して求めません。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "P2P で ITLG を売買するとどんなリスクがありますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "InterLink は12月12日の告知で、どの P2P 取引所とも公式に提携・保証せず、P2P で形成された価格を公式基準価格とは認めないと明言しました。また、韓国で業として仮想資産の売買・仲介・移転代行を行うには特定金融情報法（特金法）上の仮想資産事業者登録が必要で、無登録で P2P 仲介・エスクロー・両替を行うと処罰や紛争責任を負う可能性があります。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<!-- IB:I18N-HEAD -->
+<link rel="alternate" hreflang="ko" href="https://insightbriefnews.com/itlg.html">
+<link rel="alternate" hreflang="en" href="https://insightbriefnews.com/en/itlg.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://insightbriefnews.com/zh/itlg.html">
+<link rel="alternate" hreflang="ja" href="https://insightbriefnews.com/ja/itlg.html">
+<link rel="alternate" hreflang="x-default" href="https://insightbriefnews.com/itlg.html">
+<link rel="stylesheet" href="../assets/css/i18n.css?v=20261124a">
+<!-- /IB:I18N-HEAD -->
+<!-- IB:VENDORS -->
+<script src="../assets/js/today-date.js?v=20261215a" defer></script>
+<!-- Google Analytics 4 (insightbriefnews.com web stream) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-GXYJ52M3GC"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-GXYJ52M3GC");</script>
+<script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
+<script src="../assets/js/vendors.js?v=20261126a" defer></script>
+<link rel="stylesheet" href="../assets/css/widgets.css?v=20261126a">
+<link rel="stylesheet" href="../assets/css/chat.css?v=20261217c">
+<!-- /IB:VENDORS -->
+</head>
+<body data-page="tool">
+<a class="skip" href="#main">本文へ</a>
+
+<header class="site-header">
+  <div class="topbar">
+    <div class="container">
+      <div class="tb-left">
+        <span class="live"><i></i>INDEPENDENT</span>
+        <span class="tb-sep"></span>
+        <span id="today-date">2026年12月20日(日曜日)</span>
+      </div>
+      <div class="tb-right"><!-- IB:I18N-SWITCH --><div class="lang-switch" role="group" aria-label="Language"><a href="../itlg.html" hreflang="ko" lang="ko">KO</a><a href="../en/itlg.html" hreflang="en" lang="en">EN</a><a href="../zh/itlg.html" hreflang="zh-Hans" lang="zh-Hans">CN</a><a href="itlg.html" hreflang="ja" lang="ja" class="is-on" aria-current="true">JP</a></div><!-- /IB:I18N-SWITCH -->
+        <span class="opt">独立系・経済調査報道リサーチ誌</span>
+        <span class="tb-sep opt"></span>
+        <span>VOL. 01</span>
+      </div>
+    </div>
+  </div>
+  <div class="masthead">
+    <div class="container">
+      <div class="brand">
+        <a href="./" aria-label="INSIGHT BRIEF ホームへ">
+          <span class="mark" aria-hidden="true"></span>
+          <span class="name">INSIGHT <em>BRIEF</em></span>
+        </a>
+        <div class="sub">
+          <b>インサイトブリーフ</b>
+          <span class="bar" aria-hidden="true"></span>
+          <span>数字の向こうの文脈を読む</span>
+        </div>
+      </div>
+      <div class="mast-tools">
+        <a class="btn btn-ghost btn-sm" href="contact.html#tip">情報提供</a>
+        <a class="btn btn-accent btn-sm" href="./#subscribe">週刊ブリーフを購読</a>
+        <button class="icon-btn search-toggle" type="button" aria-label="検索を開く" aria-expanded="false" aria-controls="search-mobile">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="1.7"></circle><path d="m20 20-3.6-3.6" fill="none" stroke="currentColor" stroke-width="1.7"></path></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="nav-wrap">
+  <div class="container">
+    <ul class="nav" id="site-nav">
+      <li class="nav-group" data-nav="news">
+        <button class="nav-top" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="nav-news">ニュース<svg class="nav-caret" viewBox="0 0 10 6" aria-hidden="true" focusable="false"><path d="M1 1.2 5 5l4-3.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+        <div class="nav-panel" id="nav-news" role="group" aria-label="ニュース">
+          <a href="./" data-nav-key="all">すべての記事</a>
+          <a href="./?cat=ai" data-nav-key="ai">AI・テック</a>
+          <a href="./?cat=economy" data-nav-key="economy">経済・金融</a>
+          <a href="./?cat=trade" data-nav-key="trade">貿易・原材料</a>
+          <a href="./?cat=fire" data-nav-key="fire">災害・安全</a>
+          <a href="./?cat=world" data-nav-key="world">国際・地政学</a>
+          <a href="./?cat=property" data-nav-key="property">不動産・税金</a>
+          <a href="./?cat=energy" data-nav-key="energy">エネルギー・気候</a>
+          <a href="./?cat=health" data-nav-key="health">バイオ・健康</a>
+          <a href="./?cat=culture" data-nav-key="culture">Kカルチャー</a>
+          <a href="./?cat=trends" data-nav-key="trends">話題・トレンド</a>
+          <a href="./?cat=investigative" data-nav-key="weekly">週刊調査報道</a>
+        </div>
+      </li>
+      <li class="nav-group" data-nav="invest">
+        <button class="nav-top is-active" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="nav-invest">投資・不動産<svg class="nav-caret" viewBox="0 0 10 6" aria-hidden="true" focusable="false"><path d="M1 1.2 5 5l4-3.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+        <div class="nav-panel" id="nav-invest" role="group" aria-label="投資・不動産">
+          <a href="investment.html" data-nav-key="investment">株式・債券 投資分析センター</a>
+          <a href="realestate.html" data-nav-key="realestate">不動産・土地インサイト</a>
+          <a href="jeonse-guarantee.html" data-nav-key="jeonse">チョンセ保証料・限度</a>
+          <span class="nav-head">株式</span>
+          <a href="stock-profit.html" data-nav-key="stock-profit">リターン・損益分岐</a>
+          <a href="stock-avg.html" data-nav-key="stock-avg">平均単価・買い増し</a>
+          <a href="stock-target.html" data-nav-key="stock-target">目標株価・リターン</a>
+          <a href="stock-dividend.html" data-nav-key="stock-dividend">配当・再投資の複利</a>
+          <span class="nav-head">債券</span>
+          <a href="bond-ytm.html" data-nav-key="bond-ytm">債券YTM・税引後利息</a>
+          <a href="bond-price.html" data-nav-key="bond-price">債券価格・デュレーション</a>
+          <span class="nav-head">資産配分</span>
+          <a href="portfolio.html" data-nav-key="portfolio">株式・債券・現金の配分</a>
+          <a href="itlg.html" data-nav-key="itlg" class="is-active" aria-current="page">ITLG 偽トークン判定</a>
+        </div>
+      </li>
+      <li class="nav-group" data-nav="trade">
+        <button class="nav-top" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="nav-trade">貿易・調達・市況<svg class="nav-caret" viewBox="0 0 10 6" aria-hidden="true" focusable="false"><path d="M1 1.2 5 5l4-3.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+        <div class="nav-panel" id="nav-trade" role="group" aria-label="貿易・調達・市況">
+          <a href="biz.html#trade" data-nav-key="tdoc">貿易書式 (PI·CI·PL)</a>
+          <a href="freight.html" data-nav-key="freight">海上運賃・物流コスト</a>
+          <a href="sourcing.html" data-nav-key="sourcing">グローバル調達・着地原価計算</a>
+          <a href="market.html" data-nav-key="market">原材料・為替市況板</a>
+          <a href="global.html#portal" data-nav-key="portal">調達庁・企業審査ポータル</a>
+          <a href="trade-directory.html" data-nav-key="trade-dir">貿易照会サイト30選</a>
+          <a href="trade-sites-36.html" data-nav-key="buyer36">バイヤー開拓サイト36選</a>
+          <a href="global.html#email" data-nav-key="email">貿易メール作成</a>
+          <a href="global.html#trip" data-nav-key="trip">出張ハブ</a>
+          <a href="cbam-calculator.html" data-nav-key="cbam">EU CBAM 証明書コスト</a>
+          <a href="travel-duty.html" data-nav-key="dutytax">旅行者の携帯品関税</a>
+          <a href="customs-duty.html" data-nav-key="cdutytax">海外通販の関税・VAT</a>
+          <a href="biz.html#cost" data-nav-key="cost">粗利・原価・資金計算</a>
+          <a href="mfg-cost.html" data-nav-key="mfgcost">内製・外注 原価計算</a>
+          <a href="resell.html" data-nav-key="resell">海外購入・中古リセール粗利計算</a>
+          <a href="seller.html" data-nav-key="seller">セラー・マーケター向けツール</a>
+          <a href="seller-seo.html" data-nav-key="seller-seo">商品名SEO・詳細コピー</a>
+          <a href="seller-margin.html" data-nav-key="seller-margin">競合価格・粗利</a>
+          <a href="seller-thumb.html" data-nav-key="seller-thumb">サムネイルバッジ・サイズ</a>
+          <a href="margin-kr.html" data-nav-key="margin">国内粗利・損益分岐ROAS</a>
+          <a href="review-reply.html" data-nav-key="review">レビュー返信ジェネレーター</a>
+          <a href="geo.html" data-nav-key="geo">AI検索・GEO診断ツール</a>
+          <a href="area-marketing.html" data-nav-key="area">商圏・ターゲットレポート</a>
+          <a href="exhibitions.html" data-nav-key="exhibitions">世界の展示会カレンダー</a>
+        </div>
+      </li>
+      <li class="nav-group" data-nav="life">
+        <button class="nav-top" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="nav-life">税務・法律・ツール<svg class="nav-caret" viewBox="0 0 10 6" aria-hidden="true" focusable="false"><path d="M1 1.2 5 5l4-3.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+        <div class="nav-panel" id="nav-life" role="group" aria-label="税務・法律・ツール">
+          <a href="tax.html" data-nav-key="tax">税金・年収・社会保険</a>
+          <a href="salary.html" data-nav-key="salary">給与・最低賃金・社会保険</a>
+          <a href="visa-work.html" data-nav-key="visa">外国人ビザ・給与</a>
+          <a href="car-tax.html" data-nav-key="cartax">自動車税計算機</a>
+          <a href="health-dependent.html" data-nav-key="dependent">健康保険 被扶養者資格</a>
+          <a href="health-continuation.html" data-nav-key="healthcont">健康保険 任意継続加入</a>
+          <a href="card-deduction.html" data-nav-key="carddeduct">カード所得控除</a>
+          <a href="rent-credit.html" data-nav-key="rentcredit">家賃税額控除</a>
+          <a href="insurance.html" data-nav-key="insurance">実損・自動車保険計算</a>
+          <a href="law.html" data-nav-key="law">法律・契約書・内容証明</a>
+          <a href="forms.html" data-nav-key="forms">書式・電子署名 138種</a>
+        </div>
+      </li>
+      <li class="nav-group" data-nav="creator">
+        <button class="nav-top" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="nav-creator">クリエイター・生活<svg class="nav-caret" viewBox="0 0 10 6" aria-hidden="true" focusable="false"><path d="M1 1.2 5 5l4-3.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+        <div class="nav-panel" id="nav-creator" role="group" aria-label="クリエイター・生活">
+          <a href="store.html" data-nav-key="store">BRIEF ストア</a>
+          <a href="saju.html" data-nav-key="saju">四柱推命・2027年運勢</a>
+          <a href="lotto.html" data-nav-key="lotto">ロト6/45 数字生成</a>
+          <a href="music.html" data-nav-key="music">AI音楽・BGM作成</a>
+          <a href="creator.html" data-nav-key="creator">ブログ・ショート動画制作</a>
+          <a href="adsense.html" data-nav-key="adsense">AdSense 収益・承認診断</a>
+          <a href="style.html" data-nav-key="style">体型・スタイル提案</a>
+          <a href="links.html" data-nav-key="links">おすすめ商品・用品 (Coupang)</a>
+        </div>
+      </li>
+      <li class="nav-group" data-nav="guide">
+        <button class="nav-top" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="nav-guide">案内・サイトマップ<svg class="nav-caret" viewBox="0 0 10 6" aria-hidden="true" focusable="false"><path d="M1 1.2 5 5l4-3.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+        <div class="nav-panel" id="nav-guide" role="group" aria-label="案内・サイトマップ">
+          <a href="sitemap.html" data-nav-key="sitemap">サイトマップ</a>
+          <a href="about.html" data-nav-key="about">媒体紹介</a>
+          <a href="ad.html" data-nav-key="ad">広告・提携</a>
+          <a href="contact.html" data-nav-key="contact">情報提供・お問い合わせ</a>
+        </div>
+      </li>
+    </ul>
+    <form class="search search-desktop" role="search" action="./" method="get">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="1.7"></circle><path d="m20 20-3.6-3.6" fill="none" stroke="currentColor" stroke-width="1.7"></path></svg>
+      <input type="search" name="q" placeholder="キーワードで検索" aria-label="記事を検索" autocomplete="off">
+    </form>
+  </div>
+</div>
+<div class="search-mobile" id="search-mobile" hidden>
+  <form class="search" role="search" action="./" method="get">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="1.7"></circle><path d="m20 20-3.6-3.6" fill="none" stroke="currentColor" stroke-width="1.7"></path></svg>
+    <input type="search" name="q" placeholder="キーワードで検索" aria-label="記事を検索" autocomplete="off">
+  </form>
+</div>
+
+<main id="main" class="vw-main">
+  <div class="container vw-wrap">
+
+    <div class="vw-banner">
+      <span class="b-k">ITLG ハブ · 2026-12-20 時点</span>
+      <p>このページは InterLink Network（$ITLG）の<b>偽トークンコントラクト判定ツール</b>と<b>保有数量シナリオ計算機</b>です。公式チャネル（interlinklabs.ai · itlg.interlinklabs.ai）と 2026-12-02〜16 の公開報道で確認された事実だけを記載し、公式上場日・価格など未確定の情報は「未確定」と表示しています。入力値はブラウザ内だけで処理します。</p>
+    </div>
+
+    <div class="vw-head">
+      <span class="vw-kicker">FREE TOOL · ITLG FAKE TOKEN CHECKER &amp; HOLDINGS SCENARIO</span>
+      <h1>ITLG 偽トークン判定ツール — Base・Solana 偽装アドレス確認と保有数量シナリオ</h1>
+      <p class="vw-dek">InterLink Network（$ITLG）は 2026年11月2日のメインネット時代を皮切りに、12月4日から送金可能なオンチェーン ITLG を回次別に配布しています。しかし12月20日時点で<b>公式取引所上場と価格は確定しておらず</b>、その隙間で Base・Solana には同名トークンが配布され、相場ページに価格が載っています。アドレスやティッカーを入力すれば偽装トークンかどうかを即判定し、Mined ITLG・oITLG・vITLG の違い、ご自身で入力した仮定単価による換算参考値、P2P 詐欺・特金法の注意5ステップを1画面で確認できます。入力値はブラウザ内だけで計算し、サーバーには送りません。</p>
+      <div class="vw-badges">
+        <span>登録不要・無料</span><span>サーバー送信なし</span><span>2026-12-20 時点</span><span class="itlg-badge-fake">Base・Solana 偽装疑い3種</span><span class="itlg-badge-good">公式ポータル itlg.interlinklabs.ai</span><span>公式上場・価格は未確定</span>
+      </div>
+      <nav class="vw-jump" aria-label="このページの内容">
+        <a href="#itlg-check"><span>01</span>偽トークン判定ツール</a>
+        <a href="#itlg-status"><span>02</span>12月の進捗状況</a>
+        <a href="#itlg-assets"><span>03</span>公式資産の区分</a>
+        <a href="#itlg-calc"><span>04</span>保有数量シナリオ</a>
+        <a href="#itlg-p2p"><span>05</span>P2P 5ステップチェック</a>
+        <a href="#itlg-sources"><span>06</span>公式出典</a>
+        <a href="#itlg-faq"><span>07</span>よくある質問</a>
+      </nav>
+    </div>
+
+    <section class="vw-scope" aria-labelledby="itlg-scope-h">
+      <h2 class="vw-scope-h" id="itlg-scope-h">このページがすること / しないこと</h2>
+      <div class="vw-scope-grid">
+        <div class="vw-scope-cell">
+          <h3>すること</h3>
+          <ul>
+            <li>入力したアドレス・ティッカーを Base・Solana の偽装疑いトークン3種、ITLG ティッカー、公式ポータル（itlg.interlinklabs.ai）と即座に照合します。</li>
+            <li>公式資産 Mined ITLG・oITLG・vITLG と ITL、公開取引所市場の違いを案内します。</li>
+            <li>2026年11〜12月に公式チャネルで確認された進捗だけを表にまとめます。</li>
+            <li>保有数量と、ご自身で入力した仮定単価・仮定為替レートによる換算参考値を算術計算します。</li>
+            <li>P2P 詐欺と特金法（特定金融情報法）の注意点を5ステップのチェックリストで点検します。</li>
+          </ul>
+        </div>
+        <div class="vw-scope-cell is-no">
+          <h3>しないこと</h3>
+          <ul>
+            <li>リアルタイム相場・上場価格の照会や収益予測 — 2026-12-20 時点で公式上場・価格はありません。</li>
+            <li>ウォレット接続・署名・トークン送金、KYC 代行 — 秘密鍵やリカバリーフレーズは求めません。</li>
+            <li>P2P 相手の身元・取引履歴の検証、法律・投資の判断。</li>
+            <li>入力した仮定単価の妥当性の判断 — 金額はすべて入力した仮定の算術結果です。</li>
+          </ul>
+        </div>
+      </div>
+      <p class="vw-scope-note">このツールは情報提供目的で、投資勧誘ではありません。仮想資産には元本損失のリスクがあり、未確定の日程・価格は「未確定」と表示しています。判定結果は既知の偽装疑いアドレス3種との照合結果で、それ以外のアドレスも公式 ITLG ではありません。</p>
+    </section>
+
+    <!-- ============================ 01 判定 ============================ -->
+    <section class="ad-card" id="itlg-check" aria-labelledby="itlg-check-h">
+      <h2 id="itlg-check-h"><span class="ad-n">01</span>偽トークンコントラクト判定ツール <small>アドレス・ティッカーを入力するか例を押すと即判定</small></h2>
+      <div class="ad-body">
+
+        <div class="vw-grp">
+          <h3 class="vw-grp-h">トークンアドレス・mint アドレス・ティッカーの確認 <span>Base · Solana · 公式ポータル</span></h3>
+          <label for="itlg-q">アドレスまたはティッカー（または公式ポータルのアドレス）</label>
+          <div class="itlg-search">
+            <input id="itlg-q" type="text" inputmode="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="例：0x36b6…5208 · DK8Q…pump · ITLG · itlg.interlinklabs.ai" aria-describedby="itlg-q-hint">
+            <button id="itlg-go" class="itlg-btn" type="button">判定</button>
+          </div>
+          <p class="ad-hint" id="itlg-q-hint">アドレス全体を貼り付けると、Base・Solana の偽装疑いトークン3種と照合します。<b>ティッカーだけでは本物を区別できない</b>ため、「ITLG」を入れると公式資産の種類と確認窓口を案内します。照合・計算はこのブラウザ内だけで行います。</p>
+          <div class="itlg-chips" role="group" aria-label="クイック例">
+            <button type="button" class="itlg-chip is-fake" data-itlg-sample="0x36b60f9E95Eb59FAfBdA4DDD805BeF65Bb1d5208">Base 0x36b6…5208</button>
+            <button type="button" class="itlg-chip is-fake" data-itlg-sample="DK8QXwcQkPnc4RrkkYKdY6JBcjS5mhmYHrC9tSE6pump">Solana DK8Q…pump</button>
+            <button type="button" class="itlg-chip is-fake" data-itlg-sample="5j4A64gJPpVACBCapVbNX75eXeR5dcRomEtJGZDzpump">Solana 5j4A…pump</button>
+            <button type="button" class="itlg-chip is-neutral" data-itlg-sample="ITLG">ティッカー ITLG</button>
+            <button type="button" class="itlg-chip is-good" data-itlg-sample="itlg.interlinklabs.ai">公式ポータル itlg.interlinklabs.ai</button>
+          </div>
+          <div class="itlg-res is-empty" id="itlg-verdict" role="status" aria-live="polite">
+            <span class="tag">待機</span>
+            <h3>アドレスまたはティッカーを入力するか、上の例を押してください</h3>
+            <p>入力値はこのブラウザ内だけで照合し、サーバーには送りません。Base・Solana の偽トークン疑いアドレス3件、ティッカー、公式ポータルをすぐに判定します。</p>
+          </div>
+          <p class="itlg-after">※ 判定結果は 2026-12-16〜20 の公開報道・公開スキャン・公式チャネルの告知で確認された事実だけに基づきます。コントラクトアドレスは大文字・小文字まで一致させて確認してください。</p>
+        </div>
+
+        <div class="vw-grp">
+          <h3 class="vw-grp-h">公式 ITLG vs Base・Solana 偽装疑いトークン <span>— 2026-12-20 時点</span></h3>
+          <div class="vw-tbl-wrap">
+            <table class="vw-tbl is-wide">
+              <thead><tr><th>区分</th><th>チェーン</th><th>コントラクト · mint アドレス</th><th>トークン名 · ティッカー</th><th>確認された事実</th></tr></thead>
+              <tbody>
+                <tr class="is-now"><td><b>公式 ITLG</b><br>InterLink Genesis Token</td><td>InterLink アプリ · ITLX ウォレット · InterLink チェーン</td><td>Base・Solana の公開コントラクト<b>なし</b> · 公式ポータル itlg.interlinklabs.ai</td><td>ITLG</td><td>アプリの Mined ITLG → オンチェーン oITLG → 検証済み vITLG。2026-12-20 時点で公式上場・価格なし。</td></tr>
+                <tr><td><b>偽装疑い ①</b></td><td>Base</td><td class="mono">0x36b60f9E95Eb59FAfBdA4DDD805BeF65Bb1d5208</td><td>InterLink Network (ITLG)</td><td>公式との関連未確認。総供給10億枚、保有ウォレット35個・上位10個が100%（GoPlus）。DEX 集計ページに価格表示。</td></tr>
+                <tr><td><b>偽装疑い ②</b></td><td>Solana (pump.fun)</td><td class="mono">DK8QXwcQkPnc4RrkkYKdY6JBcjS5mhmYHrC9tSE6pump</td><td>Intelink Network (ITLG)</td><td>2025-08-01 作成。Solflare 危険（Danger）評価・未検証・作成者のラグ履歴・流動性低い。</td></tr>
+                <tr><td><b>偽装疑い ③</b></td><td>Solana (pump.fun)</td><td class="mono">5j4A64gJPpVACBCapVbNX75eXeR5dcRomEtJGZDzpump</td><td>İNTERLİNK GENESİS (İTLG)</td><td>アクセント文字（İ）で「INTERLINK GENESIS」に見せかけた名前・ティッカー。総供給10億枚。公式との関連未確認。</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="vw-note">出典：InterLink 公式ブログ（2026-11-03・12-02・12-16）、MEXC ブログ（2026-12-16）、GoPlus トークンセキュリティスキャン（Base）、Solflare・pump.fun（Solana）、Coinbase・Birdeye の相場ページ。数値は照会時点により変わることがあります。<b>名前・ティッカーが「ITLG」だけの別トークンが Base・Solana に存在し、InterLink 公式 ITLG とは無関係です。</b></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================ 02 状況 ============================ -->
+    <section class="ad-card" id="itlg-status" aria-labelledby="itlg-status-h">
+      <h2 id="itlg-status-h"><span class="ad-n">02</span>2026年12月 公式の進捗一覧 <small>確認された事実のみ · 上場日・価格は未確定</small></h2>
+      <div class="ad-body vw-prose">
+        <p>InterLink の公式チャネル・公式ブログ・公開報道で<b>2026年12月20日時点で確認された事実</b>だけを日付順にまとめました。確定したものとまだでないものを分けて記載しているので、この表にない日付・価格は公式発表とみなさないでください。</p>
+        <div class="vw-tbl-wrap">
+          <table class="vw-tbl is-wide">
+            <thead><tr><th>日付</th><th>項目</th><th>確認された内容</th></tr></thead>
+            <tbody>
+              <tr><td class="num">2026-11-02</td><td><b>ITLG メインネット時代開始</b></td><td>送金可能なオンチェーン ITLG への変換を開始し、ワンステップ KYC の受付を開始（会員1,100万人突破を告知）。</td></tr>
+              <tr><td class="num">2026-11-25</td><td><b>最終スナップショット</b></td><td>今回ラウンドの配布基準日（11-26 完了告知）。以降のマイニング・活動は今回の回次に反映されない。</td></tr>
+              <tr><td class="num">2026-12-02</td><td><b>KYC 第1ラウンド終了</b></td><td>参加390万人（ミニアプリ90万・ITLG KYC ウェブアプリ300万）。<b>参加者数 ≠ 検証通過者数。</b></td></tr>
+              <tr class="is-now"><td class="num">2026-12-04</td><td><b>オンチェーン回次別配布開始</b></td><td>資格を通過した対象者に送金可能 ITLG を回次（リリース）別に配布開始。公式クレームポータル itlg.interlinklabs.ai で回次ごとにクレーム。</td></tr>
+              <tr><td class="num">2026-12-09</td><td><b>アプリ v6.0.4 配信</b></td><td>ITLG 残高表示を含むアプリ更新。</td></tr>
+              <tr class="is-now"><td class="num">2026-12-12</td><td><b>LinkersMap 決済連携</b></td><td>地域店舗・生活サービスアプリ LinkersMap で ITL とともに ITLG による商品・サービス決済が可能に。同日、公式チャネルが P2P 取引の注意を告知。</td></tr>
+              <tr><td class="num">2026-12-13</td><td><b>oITLG・vITLG 投票権の告知</b></td><td>oITLG と vITLG は1トークンあたり同等のガバナンス投票権（1トークン=1票）を持つと発表。ガバナンス投票機能がすでに稼働しているという意味ではない。</td></tr>
+              <tr><td class="num">2026-12-20</td><td><b>公式上場日・取引所・価格</b></td><td><b>未確定</b> — 公式発表なし。CoinGecko も公式 ITLG を取引所市場のないプレビュー資産としてのみ表示。</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="itlg-callout"><b>まだ公式発表がないもの（未確定）</b> — 公式上場の有無・取引所・日程・価格、回次ごとの日付と数量の算出式、却下者向け追加 KYC ポータルの開始日、企業ステーキング参加企業の名簿。コミュニティで流れる「3月 TGE」「第1四半期上場」のような日付は、公式チャネルが確認した内容ではありません。</div>
+        <p class="vw-note">出典：InterLink 公式ブログ「ITLG Mainnet Era」（2026-11-03）・「ITLG スナップショット締切」（2026-12-02）・「ITLG 配布とクレーム」（2026-12-16）、InterLink 公式チャネルの P2P 注意告知（2026-12-12）、MEXC ブログ（2026-12-16）、韓国語のまとめ報道（2026-12-16）。390万人は KYC 参加者数であり、最終承認の受取人数ではありません。</p>
+      </div>
+    </section>
+
+    <!-- ============================ 03 資産 ============================ -->
+    <section class="ad-card" id="itlg-assets" aria-labelledby="itlg-assets-h">
+      <h2 id="itlg-assets-h"><span class="ad-n">03</span>公式資産の区分 — Mined ITLG · oITLG · vITLG <small>アプリ残高とウォレットのトークンは別物</small></h2>
+      <div class="ad-body vw-prose">
+        <p>InterLink は同じ ITLG を状態によって呼び分けています。名前が似ていて紛らわしいので、まず自分が何を持っているかを区別してください。<b>1 ITLG はどの状態でも 1 ITLG</b> で、送金可能な段階では ITLG を vITLG に転換できます。</p>
+        <div class="vw-tbl-wrap">
+          <table class="vw-tbl is-wide">
+            <thead><tr><th>区分</th><th>定義</th><th>確認方法 · 注意点</th></tr></thead>
+            <tbody>
+              <tr><td><b>Mined ITLG</b></td><td>InterLink アプリに表示されるマイニング残高。まだオンチェーンに移されていないアプリ内の数値。</td><td>InterLink アプリのホーム・プロフィール。アプリ残高のすべてが送金可能 ITLG になるわけではなく、資格を通過した人に回次別に配布。</td></tr>
+              <tr class="is-now"><td><b>oITLG</b><br>On-chain ITLG</td><td>オンチェーンに記録された ITLG。資格を通過した対象者に回次別に配布される送金可能トークンを含む。</td><td>ITLX ウォレット、公式クレームポータル itlg.interlinklabs.ai。回次ごとにクレームし、回次日程・数量算出式は未公表。</td></tr>
+              <tr><td><b>vITLG</b><br>Verified ITLG</td><td>InterLink の検証手続きで認められた ITLG。送金可能な段階で ITLG を vITLG に転換できる。</td><td>公式チャネル告知。2026-12-13 oITLG と vITLG は1トークンあたり同等のガバナンス投票権（1トークン=1票）。</td></tr>
+              <tr><td><b>ITL</b><br>InterLink Token</td><td>ITLG とは別のエコシステム用ユーティリティトークン（ガス代・決済など）。公開トークノミクスで総発行100億枚（ITLG は1,000億枚）。</td><td>interlinklabs.ai の公式資料。ITLG と ITL を同じトークンと取り違えないでください。</td></tr>
+              <tr><td><b>公開取引所市場</b></td><td>2026-12-20 時点で公式上場なし。</td><td>取引所・DEX に見える「ITLG」価格は偽装トークンの可能性。公式チャネルの告知が基準。</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="vw-note">出典：InterLink 公式ブログ（2026-11-03 — 状態別 1 ITLG = 1 ITLG、vITLG への転換）、MEXC ブログ（2026-12-16 — Mined/oITLG/vITLG の区分とトークノミクス）、韓国語のまとめ報道（2026-12-16 — 回次別クレームの仕組み）。総発行量は公開トークノミクス基準で、流通量は別です。</p>
+      </div>
+    </section>
+
+    <!-- ============================ 04 計算 ============================ -->
+    <section class="ad-card" id="itlg-calc" aria-labelledby="itlg-calc-h">
+      <h2 id="itlg-calc-h"><span class="ad-n">04</span>保有数量シナリオ計算機 <small>入力した仮定単価だけで換算</small></h2>
+      <div class="ad-body">
+        <div class="vw-grp">
+          <h3 class="vw-grp-h">保有数量と仮定単価 <span>価格はすべてご自身で入力する仮定値</span></h3>
+          <div class="ad-grid">
+            <div class="ad-f">
+              <label for="itlg-bal">保有 ITLG 数量</label>
+              <input id="itlg-bal" type="number" inputmode="decimal" min="0" step="1" value="10000">
+            </div>
+            <div class="ad-f">
+              <label for="itlg-p1">仮定単価 A（USD / ITLG）</label>
+              <input id="itlg-p1" type="number" inputmode="decimal" min="0" step="any" value="" placeholder="例：0.01">
+            </div>
+            <div class="ad-f">
+              <label for="itlg-p2">仮定単価 B（USD / ITLG · 任意）</label>
+              <input id="itlg-p2" type="number" inputmode="decimal" min="0" step="any" value="" placeholder="例：0.05">
+            </div>
+            <div class="ad-f">
+              <label for="itlg-p3">仮定単価 C（USD / ITLG · 任意）</label>
+              <input id="itlg-p3" type="number" inputmode="decimal" min="0" step="any" value="" placeholder="例：0.10">
+            </div>
+            <div class="ad-f">
+              <label for="itlg-fx">仮定為替レート（ウォン / ドル）</label>
+              <input id="itlg-fx" type="number" inputmode="decimal" min="1" step="1" value="1345">
+            </div>
+          </div>
+          <p class="ad-hint">仮定為替レート 1,345 ウォンは 2026-12-18 の市況板の USD/KRW 値（1,345.00 ウォン）を初期値にしたもので、自由に変更できます。<b>仮定単価は空欄です — 公式価格でも予想上場価格でもないため、参考にしたい数字をご自身で入力しないと計算されません。</b>例ボタンは計算方法を示すだけで、価格予想ではありません。</p>
+          <p class="itlg-calc-note">例で埋める：<button class="itlg-chip" type="button" data-itlg-price="0.01">0.01ドル</button> <button class="itlg-chip" type="button" data-itlg-price="0.05">0.05ドル</button> <button class="itlg-chip" type="button" data-itlg-price="0.10">0.10ドル</button> <button class="itlg-chip" type="button" data-itlg-price="">クリア</button></p>
+        </div>
+
+        <div class="vw-grp">
+          <h3 class="vw-grp-h">計算結果 <span>ユーザーの仮定に基づく算術参考値</span></h3>
+          <div class="vw-kpis">
+            <div class="vw-kpi is-key"><span class="k">シナリオ A 参考額</span><b id="itlg-k1">—</b><i id="itlg-k1-sub">仮定単価の入力前</i></div>
+            <div class="vw-kpi"><span class="k">シナリオ B 参考額</span><b id="itlg-k2">—</b><i id="itlg-k2-sub">仮定単価の入力前</i></div>
+            <div class="vw-kpi"><span class="k">シナリオ C 参考額</span><b id="itlg-k3">—</b><i id="itlg-k3-sub">仮定単価の入力前</i></div>
+            <div class="vw-kpi"><span class="k">保有数量</span><b id="itlg-kqty">—</b><i>ITLG</i></div>
+            <div class="vw-kpi"><span class="k">適用仮定為替</span><b id="itlg-kfx">—</b><i>ウォン / ドル</i></div>
+          </div>
+          <div class="vw-tbl-wrap">
+            <table class="vw-tbl is-wide" aria-label="保有数量シナリオの計算内訳">
+              <thead><tr><th>シナリオ</th><th>計算式</th><th>換算参考値</th></tr></thead>
+              <tbody id="itlg-calc-body"><tr><td colspan="3">保有数量と仮定単価を入力すると計算されます。</td></tr></tbody>
+            </table>
+          </div>
+          <div class="vw-verdict is-pass">
+            <span class="v-h">仮定の説明</span>
+            <p>この金額は<b>ユーザーが入力した仮定単価と仮定為替レートを掛けた算術参考値</b>です。公式価格・上場価格・予想収益ではなく、公式上場・価格は 2026-12-20 時点で未確定です。公式チャネルは 2026-12-12、P2P で形成された価格を今後のエコシステムの基準価格として認めないと明言しました。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================ 05 チェック ============================ -->
+    <section class="ad-card" id="itlg-p2p" aria-labelledby="itlg-p2p-h">
+      <h2 id="itlg-p2p-h"><span class="ad-n">05</span>P2P 詐欺・特金法注意 5ステップチェック <small>取引前に1つずつ確認</small></h2>
+      <div class="ad-body vw-prose">
+        <p>2026年12月に入り、InterLink $ITLG を売買する P2P・OTC 取引が増えるにつれて詐欺被害も増えています。公式チャネルは<b>どの P2P 取引所とも提携・保証せず、P2P 価格を公式基準価格として認めない</b>と明言しました（2026-12-12）。取引前に下の5ステップを確認してチェックしてください。</p>
+
+        <label class="itlg-check" for="itlg-ck1">
+          <input id="itlg-ck1" type="checkbox">
+          <span><span class="n">01</span><b>公式チャネル外の P2P 取引の提案は断ります。</b>InterLink はどの P2P 取引所・Telegram DM・個人間取引も公式に提携・保証していません。 <small>根拠：InterLink 公式チャネル 2026-12-12 告知 — P2P 取引急増に伴う詐欺注意。</small></span>
+        </label>
+        <label class="itlg-check" for="itlg-ck2">
+          <input id="itlg-ck2" type="checkbox">
+          <span><span class="n">02</span><b>秘密鍵・リカバリーフレーズ（シード）は決して求めず、入力しません。</b>InterLink と公式チャネルは秘密鍵・リカバリーフレーズを求めません。相手が求めればその場で取引を中止してください。 <small>アドレスが偽装トークンなら、ウォレットの承認（approve）・署名要求でも資産が抜き取られることがあります。</small></span>
+        </label>
+        <label class="itlg-check" for="itlg-ck3">
+          <input id="itlg-ck3" type="checkbox">
+          <span><span class="n">03</span><b>「優先割当」「ウォレットアドレスだけ教えて」「配布代行」のメッセージは詐欺です。</b>配布・クレームは公式クレームポータル（itlg.interlinklabs.ai）で回次別にのみ行います。 <small>公式チャネルはリリースごとにクレームする仕組みで、回次日程・数量算出式はまだ未公表です。</small></span>
+        </label>
+        <label class="itlg-check" for="itlg-ck4">
+          <input id="itlg-ck4" type="checkbox">
+          <span><span class="n">04</span><b>相手が送ってきたアドレス・ティッカーが Base・Solana の偽装トークンでないことを、上の 01 判定ツールで確認しました。</b>取引所・DEX の相場ページや「ITLG」ティッカーだけでは公式上場の証拠になりません。 <small>ティッカーが同じでもコントラクトアドレスが違えば別の資産です。アドレス全体を照合してください。</small></span>
+        </label>
+        <label class="itlg-check" for="itlg-ck5">
+          <input id="itlg-ck5" type="checkbox">
+          <span><span class="n">05</span><b>韓国で業として P2P 仲介・エスクロー・両替を行いません。</b>特定金融情報法（特金法）上、仮想資産事業者の登録なしに仮想資産の売買・仲介・移転代行を業として行うと処罰される可能性があり、踏み倒し・紛争の責任を自ら負います。 <small>登録事業者を介さない取引は法的保護を受けにくいです。この案内は一般情報であり法律相談ではありません。</small></span>
+        </label>
+
+        <div class="vw-verdict" id="itlg-ck-verdict" role="status" aria-live="polite">
+          <span class="v-h">チェックリスト点検</span>
+          <p>まだ確認した項目はありません。5項目を一つずつ点検してください。</p>
+        </div>
+        <div class="itlg-callout"><b>アプリ残高とウォレット残高は別物です。</b>アプリに表示される Mined ITLG のすべてが送金可能 ITLG になるわけではなく、ウォレットに届いた oITLG とアプリ残高を同じものと見なして取引を約束すると紛争になります。回次別クレームと保有状態は公式クレームポータルで確認してください。</div>
+      </div>
+    </section>
+
+    <!-- ============================ 06 出典 ============================ -->
+    <section class="ad-card" id="itlg-sources" aria-labelledby="itlg-sources-h">
+      <h2 id="itlg-sources-h"><span class="ad-n">06</span>公式出典 <small>公式チャネル · 公開報道 · オンチェーンスキャン</small></h2>
+      <div class="ad-body">
+        <div class="vw-official">
+          <a href="https://interlinklabs.ai" target="_blank" rel="noopener noreferrer">
+            <b>InterLink Labs 公式サイト</b>
+            <span class="u">interlinklabs.ai</span>
+            <span class="d">InterLink 公式告知・ブログ・アプリ案内。</span>
+          </a>
+          <a href="https://itlg.interlinklabs.ai/" target="_blank" rel="noopener noreferrer">
+            <b>ITLG 公式クレームポータル</b>
+            <span class="u">itlg.interlinklabs.ai</span>
+            <span class="d">KYC 通過者がリリース（回次）ごとに送金可能 ITLG をクレームする公式ポータル。</span>
+          </a>
+          <a href="https://interlinklabs.ai/interlink-blog/en/itlg-mainnet-era-one-step-kyc-on-chain-itlg" target="_blank" rel="noopener noreferrer">
+            <b>ITLG Mainnet Era: One-Step KYC For On-Chain ITLG</b>
+            <span class="u">interlinklabs.ai — InterLink Blog (2026-11-03)</span>
+            <span class="d">メインネット時代開始、ワンステップ KYC、1 ITLG = 1 ITLG・vITLG への転換。</span>
+          </a>
+          <a href="https://interlinklabs.ai/interlink-blog/ko/itlg-snapshot-deadline" target="_blank" rel="noopener noreferrer">
+            <b>ITLG Snapshot Deadline</b>
+            <span class="u">interlinklabs.ai — InterLink Blog (2026-12-02)</span>
+            <span class="d">最終スナップショット（11-25）と配布方式・支給日の未発表案内。</span>
+          </a>
+          <a href="https://interlinklabs.ai/interlink-blog/ko/interlink-itlg-distribution-how-to-claim-transferable-itlg" target="_blank" rel="noopener noreferrer">
+            <b>ITLG Distribution: How To Claim Transferable ITLG</b>
+            <span class="u">interlinklabs.ai — InterLink Blog (2026-12-16)</span>
+            <span class="d">KYC 390万人の参加と回次別クレームの手順。</span>
+          </a>
+          <a href="https://tg.me/interlink_labs/3018" target="_blank" rel="noopener noreferrer">
+            <b>InterLink 公式チャネル — P2P 取引注意告知</b>
+            <span class="u">tg.me/interlink_labs (2026-12-12)</span>
+            <span class="d">どの P2P 取引所とも提携・保証せず、P2P 価格は公式基準価格ではない。</span>
+          </a>
+          <a href="https://blog.mexc.com/crypto-knowledge/interlink-coin-price-itlg-worth-can-you-sell-it/" target="_blank" rel="noopener noreferrer">
+            <b>Interlink Coin Price: Is There A Real ITLG Price Yet?</b>
+            <span class="u">blog.mexc.com (2026-12-16)</span>
+            <span class="d">公式価格なし・CoinGecko プレビュー資産・Base/Solana 偽装トークン3種・Mined/oITLG/vITLG の区分。</span>
+          </a>
+          <a href="https://console.gopluslabs.io/token-security/8453/0x36b60f9e95eb59fafbda4ddd805bef65bb1d5208" target="_blank" rel="noopener noreferrer">
+            <b>GoPlus Token Security — Base 0x36b6…5208</b>
+            <span class="u">console.gopluslabs.io</span>
+            <span class="d">トークン名 InterLink Network・保有ウォレット35個・上位10個が100%・総供給10億枚。</span>
+          </a>
+          <a href="https://www.solflare.com/prices/intelink-network/DK8QXwcQkPnc4RrkkYKdY6JBcjS5mhmYHrC9tSE6pump/" target="_blank" rel="noopener noreferrer">
+            <b>Solflare — Intelink Network (DK8Q…) リスク</b>
+            <span class="u">solflare.com</span>
+            <span class="d">危険（Danger）評価・未検証・作成者のラグ履歴・流動性低い。</span>
+          </a>
+          <a href="https://pump.fun/coin/DK8QXwcQkPnc4RrkkYKdY6JBcjS5mhmYHrC9tSE6pump" target="_blank" rel="noopener noreferrer">
+            <b>pump.fun — Intelink Network コインページ</b>
+            <span class="u">pump.fun</span>
+            <span class="d">2025-08-01 作成、Solana mint DK8Q…pump。</span>
+          </a>
+          <a href="https://insightbriefnews.com/market.html" target="_blank" rel="noopener noreferrer">
+            <b>INSIGHT BRIEF — 原材料・為替市況板</b>
+            <span class="u">insightbriefnews.com/market.html</span>
+            <span class="d">初期仮定為替レート 1,345 ウォンの出典（USD/KRW 1,345.00、2026-12-18）。</span>
+          </a>
+        </div>
+        <p class="vw-note">上の出典は 2026-12-20 までに確認した内容です。公式チャネルの告知やコントラクトの状態はその後変わりうるため、取引・送金の前に公式チャネル（interlinklabs.ai · itlg.interlinklabs.ai）で再確認してください。</p>
+      </div>
+    </section>
+
+    <!-- ============================ 07 FAQ ============================ -->
+    <section class="ad-card" id="itlg-faq" aria-labelledby="itlg-faq-h">
+      <h2 id="itlg-faq-h"><span class="ad-n">07</span>よくある質問 <small>上場 · 偽装トークン · 公式資産 · P2P</small></h2>
+      <div class="ad-body vw-faq">
+        <details open>
+          <summary>今、取引所で ITLG を売買できますか？</summary>
+          <p>いいえ。2026年12月20日時点で InterLink は公式取引所上場を発表しておらず、公式 ITLG の価格も確認されていません。CoinGecko も公式 ITLG を取引所市場のないプレビュー資産としてのみ表示しています。取引所や DEX のページに「ITLG」の価格が表示されていれば、Base・Solana に配布された偽装トークンの相場である可能性があるため、先に公式チャネル（interlinklabs.ai）の告知を確認してください。</p>
+        </details>
+        <details>
+          <summary>Base や Solana で見た ITLG（0x36b6…5208、DK8Q…pump、5j4A…pump）は公式ですか？</summary>
+          <p>公式プロジェクトとの関連が確認されていない別トークンです。Base の 0x36b60f9E95Eb59FAfBdA4DDD805BeF65Bb1d5208（「InterLink Network」）、Solana の DK8QXwcQkPnc4RrkkYKdY6JBcjS5mhmYHrC9tSE6pump（「Intelink Network」）と 5j4A64gJPpVACBCapVbNX75eXeR5dcRomEtJGZDzpump（「İNTERLİNK GENESİS」）は、ティッカーだけ ITLG に似せた未検証トークンです。公式 ITLG はアプリのマイニング残高（Mined ITLG）、オンチェーン oITLG、検証済み vITLG の3状態にだけ存在し、公式クレームポータルは itlg.interlinklabs.ai の1か所だけです。</p>
+        </details>
+        <details>
+          <summary>Mined ITLG・oITLG・vITLG はどう違いますか？</summary>
+          <p>Mined ITLG はアプリに表示されるマイニング残高、oITLG はオンチェーンに記録された ITLG（資格を通った対象者に回次別に配布される送金可能トークンを含む）、vITLG は InterLink の検証手続きで認められた ITLG です。どの状態でも 1 ITLG は 1 ITLG で、12月13日の告知により oITLG と vITLG は1トークンあたり同等のガバナンス投票権を持ちます。アプリ残高とウォレットに届いた送金可能 ITLG は別物なので、アプリ残高だけを見て判断しないでください。</p>
+        </details>
+        <details>
+          <summary>KYC を通ったのに ITLG まだ届いていません。どうすればいいですか？</summary>
+          <p>配布は一度に全額支給されるのではなく、回次（リリース）ごとにクレームポータル itlg.interlinklabs.ai でクレームする仕組みです。回次ごとの日付と数量の算出式はまだ公式発表前で、公式チャネルは配布が続きながら支給されると案内しています。「優先割当」や「ウォレットアドレスだけ教えて」という連絡は詐欺で、InterLink は秘密鍵やリカバリーフレーズを決して求めません。</p>
+        </details>
+        <details>
+          <summary>P2P で ITLG を売買するとどんなリスクがありますか？</summary>
+          <p>InterLink は12月12日の告知で、どの P2P 取引所とも公式に提携・保証せず、P2P で形成された価格を公式基準価格とは認めないと明言しました。また、韓国で業として仮想資産の売買・仲介・移転代行を行うには特定金融情報法（特金法）上の仮想資産事業者登録が必要で、無登録で P2P 仲介・エスクロー・両替を行うと処罰や紛争責任を負う可能性があります。</p>
+        </details>
+      </div>
+    </section>
+
+    <div class="vw-disclaim">
+      <h2>免責事項</h2>
+      <p>このページは INSIGHT BRIEF が公開された公式チャネル・報道・オンチェーンスキャンを整理した情報ツールで、InterLink（InterLink Labs）の公式ページではなく、投資勧誘でもありません。仮想資産には元本損失のリスクがあります。コントラクトアドレス・価格・日程は随時変わるため、取引・送金の前に公式チャネル（interlinklabs.ai · itlg.interlinklabs.ai）で再確認してください。</p>
+      <span class="asof">2026-12-20 時点 · 入力値はブラウザ内だけで処理</span>
+    </div>
+
+    <p class="vw-xlink">あわせて読む — <a href="market.html">原材料・為替市況板（USD/KRW）</a> · <a href="investment.html">株式・債券 投資分析センター</a> · <a href="adsense.html">AdSense 収益・承認診断</a> · <a href="sitemap.html">全ツール一覧（サイトマップ）</a></p>
+
+  </div>
+</main>
+
+
+
+
+
+
+<footer class="site-footer" id="site-footer">
+  <div class="container">
+    <!-- IB:LEGAL-NAV -->
+<nav class="f-legal" aria-label="ポリシー・お問い合わせリンク"><a href="about.html">会社紹介</a><a href="privacy.html">プライバシーポリシー</a><a href="affiliate-disclosure.html">アフィリエイト開示</a><a href="contact.html">お問い合わせ</a></nav>
+<!-- /IB:LEGAL-NAV -->
+    <div class="f-top">
+      <div class="f-brand">
+        <div class="mark-line"><i></i><span>独立系・経済調査報道リサーチ誌</span></div>
+        <div class="name">INSIGHT BRIEF</div>
+        <p>INSIGHT BRIEF は経済・金融、貿易・原材料、AI・テックの現場をデータと取材で追う独立系リサーチ媒体です。正式なインターネット新聞の登録媒体ではなく、取材・編集5人以上などの登録要件を満たしていません。</p>
+      </div>
+      <div class="f-col">
+        <h4>セクション</h4>
+        <ul>
+          <li><a href="./?cat=investigative">調査報道</a></li>
+          <li><a href="./?cat=economy">経済・金融</a></li>
+          <li><a href="./?cat=trade">貿易・原材料</a></li>
+          <li><a href="market.html">市況ボード</a></li>
+          <li><a href="./?cat=ai">AI・テック</a></li>
+        </ul>
+      </div>
+      <div class="f-col">
+        <h4>媒体</h4>
+        <ul>
+          <li><a href="about.html">紹介・編集方針</a></li>
+          <li><a href="contact.html#tip">読者からの情報</a></li>
+          <li><a href="ad.html">広告・スポンサー料金表</a></li>
+          <li><a href="ad.html#b2b">B2B 調達・原価相談</a></li>
+          <li><a href="margin-kr.html">無料ツール・韓国モール粗利・ROAS計算</a></li>
+          <li><a href="cbam-calculator.html">無料ツール · EU CBAM 証明書費用計算機</a></li>
+          <li><a href="car-tax.html">無料ツール・自動車税計算機（12月第2期・年納）</a></li>
+          <li><a href="jeonse-guarantee.html">無料ツール・チョンセ保証料・加入限度</a></li>
+          <li><a href="health-continuation.html">無料ツール・健康保険任意継続加入保険料計算機（退職後36ヶ月）</a></li>
+          <li><a href="itlg.html">無料ツール・家賃税額控除計算機（転入日日割り・2027上限）</a></li>
+          <li><a href="sourcing.html">無料ツール・グローバルソーシング・到着原価計算機</a></li>
+          <li><a href="freight.html">無料ツール · 海上運賃・物流コスト</a></li>
+          <li><a href="biz.html">無料ツール · 個人事業主ツール 9 種</a></li>
+          <li><a href="adsense.html">無料ツール・AdSense 収益・承認診断</a></li>
+          <li><a href="market.html">無料ツール・原材料・為替相場</a></li>
+          <li><a href="sea.html">公式スポンサーアーティスト · SEA</a></li>
+          <li><a href="feed.xml">RSS フィード</a></li>
+          <li><a href="sitemap.html">サイトマップ</a></li>
+        </ul>
+      </div>
+      <div class="f-col mail-col">
+        <h4>お問い合わせ</h4>
+        <ul>
+          <li><a class="mail" href="mailto:contact@insightbriefnews.com">contact@insightbriefnews.com</a></li>
+          <li><a class="mail" href="mailto:contact@insightbriefnews.com">情報提供 contact@insightbriefnews.com</a></li>
+          <li><a class="mail" href="mailto:contact@insightbriefnews.com">広告 contact@insightbriefnews.com</a></li>
+          <li><span style="font-size:11px;opacity:.55">ソウル · VOL. 01</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="f-note">
+      <p>本媒体はインターネット新聞の登録をしていない独立メディアです。記事・写真の無断転載・再配布を禁じます。協賛・広告コンテンツは「広告」と明記します。</p>
+      <div class="copy"><span>© 2026 INSIGHT BRIEF. All rights reserved.</span><span>INSIGHT BRIEF · 独立系・経済調査報道リサーチ誌</span></div>
+    </div>
+  </div>
+<!-- IB:CHANNELS --><section class="ib-ch ib-ch--footer" aria-label="ウィークリーレポート購読"><div class="ib-ch-main"><span class="ib-ch-kicker">WEEKLY REPORT</span><h3>ウィークリーレポート購読</h3><p>新しいレポートと市況は、メールでも、普段お使いのメッセンジャーでも受け取れます。</p></div><div class="ib-ch-act"><a class="btn btn-accent" href="pro.html">メールで無料レポートを購読</a><a class="btn btn-ghost" href="https://line.me/ti/p/2Fl3Lc-4us" target="_blank" rel="noopener noreferrer">LINE</a></div></section><!-- /IB:CHANNELS -->
+</footer>
+
+<script src="../assets/js/itlg.js?v=20261220a" defer></script>
+<script src="../assets/js/nav.js?v=20261124c"></script>
+
+<!-- IB:SEA-PLAYER -->
+<link rel="stylesheet" href="../assets/css/sea-player.css?v=20261217d">
+<script src="../assets/js/sea-player.js?v=20261204a" defer></script>
+<!-- /IB:SEA-PLAYER -->
+<script src="data/i18n.fallback.js?v=20261124a"></script>
+<script src="../assets/js/i18n.js?v=20261124a"></script>
+<!-- IB:CHAT-FLOAT -->
+<script src="../assets/js/chat-float.js?v=20261217c" defer></script>
+<!-- /IB:CHAT-FLOAT -->
+</body>
+</html>

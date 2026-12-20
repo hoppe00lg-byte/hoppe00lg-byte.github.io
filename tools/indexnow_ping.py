@@ -74,6 +74,7 @@ CORE_PATHS = [
     "/privacy.html",
     "/affiliate-disclosure.html",
     "/sitemap.html",
+    "/itlg.html",
 ]
 LOCALE_PREFIXES = ["", "/en", "/zh", "/ja"]
 

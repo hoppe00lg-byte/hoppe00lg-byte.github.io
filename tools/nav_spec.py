@@ -102,6 +102,10 @@ GROUPS = [
             {"key": "portfolio", "href": "portfolio.html",
              "label": {"ko": "주식·채권·현금 배분", "en": "Stock, bond & cash mix",
                        "zh": "股票·债券·现金配置", "ja": "株式・債券・現金の配分"}},
+            # 2026-12-20: ITLG 가짜 토큰 판별기 — Base·Solana 사칭 주소 확인·보유 수량 시나리오·P2P 5단계.
+            {"key": "itlg", "href": "itlg.html",
+             "label": {"ko": "ITLG 가짜 토큰 판별기", "en": "ITLG fake token checker",
+                       "zh": "ITLG 假代币识别器", "ja": "ITLG 偽トークン判定"}},
         ],
     },
     {
@@ -321,6 +325,7 @@ FILE_ACTIVE = {
     "bond-ytm.html": ("invest", "bond-ytm"),
     "bond-price.html": ("invest", "bond-price"),
     "portfolio.html": ("invest", "portfolio"),
+    "itlg.html": ("invest", "itlg"),
     "review-reply.html": ("trade", "review"),
     "geo.html": ("trade", "geo"),
     "exhibitions.html": ("trade", "exhibitions"),
