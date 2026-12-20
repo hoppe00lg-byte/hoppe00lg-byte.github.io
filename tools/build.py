@@ -768,6 +768,7 @@ def write_sitemap(site, articles):
         ("about.html", "0.4"),
         ("contact.html", "0.4"),
         ("privacy.html", "0.3"),
+        ("terms.html", "0.3"),
         ("affiliate-disclosure.html", "0.3"),
     ]
     # 한국어 단일 페이지 — 4개국어 복제가 없는 페이지는 ko 주소만 넣습니다.

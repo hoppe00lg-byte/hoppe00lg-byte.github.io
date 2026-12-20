@@ -2911,6 +2911,7 @@
     var legal = '<nav class="f-legal" aria-label="' + attr(T('정책·문의 링크')) + '">' +
       '<a href="' + U('about.html') + '">' + esc(T('회사 소개')) + '</a>' +
       '<a href="' + U('privacy.html') + '">' + esc(T('개인정보처리방침')) + '</a>' +
+      '<a href="' + U('terms.html') + '">' + esc(T('이용약관')) + '</a>' +
       '<a href="' + U('affiliate-disclosure.html') + '">' + esc(T('제휴 고지')) + '</a>' +
       '<a href="' + U('contact.html') + '">' + esc(T('문의')) + '</a>' +
     '</nav>';

@@ -4,7 +4,7 @@
 
   python3 tools/add_footer_legal.py
 
-  회사 소개 | 개인정보처리방침 | 제휴 고지 | 문의
+  회사 소개 | 개인정보처리방침 | 이용약관 | 제휴 고지 | 문의
 
 · 한국어 원본 페이지의 <footer class="site-footer"> 안에 <!-- IB:LEGAL-NAV --> 블록을 넣습니다.
   en·zh·ja 페이지는 tools/i18n_pages.py 가 사전으로 번역해 다시 만들므로 손대지 않습니다.
@@ -26,6 +26,7 @@ LEGAL = (
     '<nav class="f-legal" aria-label="정책·문의 링크">'
     '<a href="about.html">회사 소개</a>'
     '<a href="privacy.html">개인정보처리방침</a>'
+    '<a href="terms.html">이용약관</a>'
     '<a href="affiliate-disclosure.html">제휴 고지</a>'
     '<a href="contact.html">문의</a>'
     "</nav>\n"

@@ -514,18 +514,18 @@ def list_block(lang, articles, labels, counts):
 
 
 LEGAL_NAV = {
-    "ko": ("정책·문의 링크", "회사 소개", "개인정보처리방침", "제휴 고지", "문의"),
-    "en": ("Policy and contact links", "About us", "Privacy policy", "Affiliate Disclosure", "Contact"),
-    "zh": ("政策与联系链接", "关于我们", "隐私政策", "联盟营销披露", "联系"),
-    "ja": ("ポリシー・お問い合わせリンク", "会社紹介", "プライバシーポリシー", "アフィリエイト開示", "お問い合わせ"),
+    "ko": ("정책·문의 링크", "회사 소개", "개인정보처리방침", "이용약관", "제휴 고지", "문의"),
+    "en": ("Policy and contact links", "About us", "Privacy policy", "Terms of Service", "Affiliate Disclosure", "Contact"),
+    "zh": ("政策与联系链接", "关于我们", "隐私政策", "使用条款", "联盟营销披露", "联系"),
+    "ja": ("ポリシー・お問い合わせリンク", "会社紹介", "プライバシーポリシー", "利用規約", "アフィリエイト開示", "お問い合わせ"),
 }
 
 
 def legal_nav(lang):
-    aria, about, privacy, aff, contact = LEGAL_NAV.get(lang, LEGAL_NAV["ko"])
+    aria, about, privacy, terms, aff, contact = LEGAL_NAV.get(lang, LEGAL_NAV["ko"])
     return ('<nav class="f-legal" aria-label="%s"><a href="../about.html">%s</a>'
-            '<a href="../privacy.html">%s</a><a href="../affiliate-disclosure.html">%s</a>'
-            '<a href="../contact.html">%s</a></nav>' % (aria, about, privacy, aff, contact))
+            '<a href="../privacy.html">%s</a><a href="../terms.html">%s</a><a href="../affiliate-disclosure.html">%s</a>'
+            '<a href="../contact.html">%s</a></nav>' % (aria, about, privacy, terms, aff, contact))
 
 
 def footer_block(lang, site):

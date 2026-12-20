@@ -56,7 +56,7 @@ T = {
   hub_lead="최신곡부터. 곡을 누르면 그 곡의 스토리와 가사, 공식 뮤직비디오가 있는 페이지로 갑니다.",
   hub_all="아티스트 페이지로",
   foot_note="© 2026 INSIGHT BRIEF · SEA(세아) 공식 아티스트 페이지",
-  foot_about="매체 소개", foot_contact="문의", foot_privacy="개인정보처리방침", foot_home="홈",
+  foot_about="매체 소개", foot_contact="문의", foot_privacy="개인정보처리방침", foot_terms="이용약관", foot_home="홈",
   skip="본문 바로가기", lang_label="언어", breadcrumb="위치",
   empty_lyrics="가사는 곧 올립니다.",
  ),
@@ -81,7 +81,7 @@ T = {
   hub_lead="Newest first. Open a track for its story, lyrics and official video.",
   hub_all="Artist page",
   foot_note="© 2026 INSIGHT BRIEF · official SEA artist page",
-  foot_about="About", foot_contact="Contact", foot_privacy="Privacy", foot_home="Home",
+  foot_about="About", foot_contact="Contact", foot_privacy="Privacy", foot_terms="Terms", foot_home="Home",
   skip="Skip to content", lang_label="Language", breadcrumb="Breadcrumb",
   empty_lyrics="Lyrics coming soon.",
   ko_note="The full lyrics are in Korean on the Korean page.",
@@ -108,7 +108,7 @@ T = {
   hub_lead="从最新一首开始。点开就是那首歌的故事、歌词和官方视频。",
   hub_all="艺人页",
   foot_note="© 2026 INSIGHT BRIEF · SEA 官方艺人页",
-  foot_about="关于", foot_contact="联系", foot_privacy="隐私", foot_home="首页",
+  foot_about="关于", foot_contact="联系", foot_privacy="隐私", foot_terms="使用条款", foot_home="首页",
   skip="跳到正文", lang_label="语言", breadcrumb="位置",
   empty_lyrics="歌词即将上传。",
   ko_note="完整歌词为韩语，在韩语页面。",
@@ -135,7 +135,7 @@ T = {
   hub_lead="最新曲から。曲を開くと、その曲のストーリーと歌詞、公式映像のページへ。",
   hub_all="アーティストページ",
   foot_note="© 2026 INSIGHT BRIEF · SEA 公式アーティストページ",
-  foot_about="媒体紹介", foot_contact="お問い合わせ", foot_privacy="個人情報", foot_home="ホーム",
+  foot_about="媒体紹介", foot_contact="お問い合わせ", foot_privacy="個人情報", foot_terms="利用規約", foot_home="ホーム",
   skip="本文へ", lang_label="言語", breadcrumb="現在位置",
   empty_lyrics="歌詞は近日公開です。",
   ko_note="歌詞の全文は韓国語で、韓国語ページにあります。",
@@ -246,6 +246,7 @@ def footer(lang):
       <a href="{p}about.html">{t['foot_about']}</a>
       <a href="{p}contact.html">{t['foot_contact']}</a>
       <a href="{p}privacy.html">{t['foot_privacy']}</a>
+      <a href="{p}terms.html">{t['foot_terms']}</a>
       <a href="{p}">{t['foot_home']}</a>
     </nav>
   </div>
