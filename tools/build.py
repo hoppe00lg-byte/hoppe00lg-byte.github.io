@@ -894,6 +894,7 @@ def article_head(site, a):
     return (
         f'<title>{e(title)} — {e(name)}</title>\n'
         f'<meta name="description" content="{e(desc)}">\n'
+        '<meta name="robots" content="max-image-preview:large">\n'
         '<meta name="theme-color" content="#17140f">\n'
         f'<link rel="canonical" href="{e(url)}">\n'
         '<meta property="og:type" content="article">\n'

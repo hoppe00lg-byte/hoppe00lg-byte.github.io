@@ -37,6 +37,9 @@ OGURL_RE = re.compile(r'<meta property="og:url" content="([^"]*)">')
 OGLOC_RE = re.compile(r'<meta property="og:locale" content="([^"]*)">')
 HREFLANG_RE = re.compile(r'<link rel="alternate" hreflang="([^"]+)" href="([^"]*)">')
 DESC_RE = re.compile(r'<meta name="description" content="([^"]*)">')
+ROBOTS_RE = re.compile(r'<meta name="robots" content="([^"]*)">')
+VIEWPORT_RE = re.compile(r'<meta name="viewport" content="[^"]*">')
+ROBOTS_LARGE = '<meta name="robots" content="max-image-preview:large">'
 
 
 VERIFY_RE = re.compile(r"^(google|naver)[0-9a-z]+\.html$")
@@ -121,6 +124,27 @@ def check_file(relpath: str, fix: bool) -> tuple[list[str], list[str]]:
             if fix:
                 src = src.replace(m.group(0), f'<link rel="canonical" href="{want}">', 1)
                 fixed.append("canonical")
+
+    # 1b) max-image-preview:large — 구글 디스커버·검색 결과에서 큰 썸네일 허용.
+    #     noindex 페이지(404·리다이렉트·비공개·검색 제외 페이지)는 색인하지 않으므로 넣지 않습니다.
+    m = ROBOTS_RE.search(src)
+    if m and "noindex" in m.group(1).lower():
+        pass
+    elif m:
+        if "max-image-preview" not in m.group(1).lower():
+            issues.append(f"{relpath}: robots 에 max-image-preview:large 없음 ({m.group(1)})")
+            if fix:
+                parts = [p.strip() for p in m.group(1).split(",") if p.strip()]
+                parts.append("max-image-preview:large")
+                src = src.replace(m.group(0), f'<meta name="robots" content="{",".join(parts)}">', 1)
+                fixed.append("max-image-preview")
+    else:
+        issues.append(f"{relpath}: max-image-preview:large 메타 없음")
+        if fix:
+            anchor = VIEWPORT_RE.search(src) or re.search(r"<head[^>]*>", src)
+            if anchor:
+                src = src.replace(anchor.group(0), anchor.group(0) + "\n" + ROBOTS_LARGE, 1)
+            fixed.append("max-image-preview")
 
     # 2) og:image
     m = OGIMG_RE.search(src)
