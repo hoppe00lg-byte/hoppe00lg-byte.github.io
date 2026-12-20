@@ -1,6 +1,156 @@
 /* 자동 생성 파일입니다. 직접 수정하지 말고 data/articles.json 을 고친 뒤 tools/build.py 를 실행하세요. */
 window.__ARTICLES__ = [
  {
+  "id": "openai-etched-kernel-97-28-hours-20261220",
+  "category": "ai",
+  "title": "97%, 28시간, 116% — 오픈AI가 낯선 칩에 쓴 커널",
+  "deck": "97%, 28시간, 116%. 오픈AI는 12월 18일 자사 모델이 학습 데이터에 없던 에치드(Etched)의 추론 칩 프로그래밍 문서만 받아 Kimi-K3 어텐션 커널을 28시간 만에 로우플라인(roofline)의 97%까지 최적화했고, 이미 사람이 다듬은 DeepSeek-V3.1의 디코드도 동시 요청 256에서 116% 빨라졌다고 밝혔다. 이 기사는 네 숫자가 무엇을 분모로 잰 것인지, 그 분모를 왜 밖에서 다시 계산할 수 없는지를 맞춰봤다.",
+  "date": "2026-12-20",
+  "sample": false,
+  "author": "인사이트 브리프 편집실",
+  "authorRole": "AI·테크팀",
+  "publishedAt": "2026-12-20T22:15:00+09:00",
+  "readMinutes": 8,
+  "tags": [
+   "오픈AI",
+   "에치드",
+   "Etched",
+   "소후",
+   "로우플라인",
+   "추론 칩 커널",
+   "Kimi-K3",
+   "DeepSeek-V3.1",
+   "HBM3E",
+   "SK하이닉스",
+   "NPU",
+   "CUDA"
+  ],
+  "views": 0,
+  "featured": false,
+  "cover": {
+   "label": "오픈AI·에치드 커널",
+   "word": "97%"
+  },
+  "coverImage": "assets/img/articles/openai-etched-kernel-97-28-hours-20261220.jpg",
+  "summary": [
+   "오픈AI 모델이 학습 데이터에 없던 에치드 칩용 Kimi-K3 커널을 28시간 만에 로우플라인 97%까지 최적화했다.",
+   "네 결과 중 셋은 이미 엔지니어가 최적화해 둔 코드에서 출발했고, 모델·칩 이름과 절대 수치는 공개되지 않았다.",
+   "97%의 분모인 소후의 피크 연산량과 메모리 대역폭은 공개되지 않아 외부에서 다시 계산할 수 없다."
+  ],
+  "body": "오픈AI가 12월 18일 공개한 에치드(Etched) 협업 결과는 AI 모델이 학습 데이터에 없던 추론 칩용 소프트웨어를 며칠 만에 쓸 수 있음을 보여준 사례다(OpenAI, 2026년 12월 18일). 그런데 발표문에는 커널을 쓴 오픈AI 모델의 이름도, 대상 칩의 세대도, 초당 토큰 같은 절대 수치도 없다. 네 결과 가운데 셋은 이미 엔지니어와 AI 에이전트가 최적화해 둔 코드에서 출발했고, 남은 하나의 ‘97%’는 에치드가 피크 연산량과 메모리 대역폭을 공개한 적이 없는 칩 위에 그린 천장에 대한 비율이다.\n\n![시험실 책상 위에 서버 섀시에서 꺼낸 추론 가속기 보드가 놓여 있고, 구리 방열판과 검은 전원 케이블, 뒤편 모니터에는 코드가 떠 있다.](assets/img/articles/openai-etched-kernel-97-28-hours-20261220.jpg)\n\n## ‘로우플라인 97%’의 천장은 누가 그었나\n\n로우플라인(roofline)은 2008년 윌리엄스·워터만·패터슨이 제안한 성능 상한 모델이다. 어떤 커널이 낼 수 있는 최고 속도를 피크 연산량과 (연산 강도 × 피크 메모리 대역폭) 가운데 작은 값으로 잡는다. 이 두 값은 커널마다가 아니라 기계마다 한 번 정해지는 상수다. 그래서 ‘로우플라인의 97%’는 어떤 피크 연산량과 대역폭을 넣었느냐에 따라 달라지는 비율이다(anotherdns, 2026년 12월 19일).\n\n에치드는 주력 추론 칩 ‘소후(Sohu)’의 피크 연산량(FLOPS)과 메모리 대역폭을 사양서로 공개하지 않았다. 회사는 대신 기준 모델에서의 초당 토큰 수를 내세운다. 2024년 발표 당시 소후는 TSMC 4나노, 칩당 144GB HBM3E, 8칩 서버 구성으로 소개됐고, 8칩 서버가 Llama-3 70B에서 초당 50만 토큰 이상을 낸다거나 H100 160장을 대신한다는 주장이 붙었다(AI Wiki·Aquanode, 2026년 10월). 외부 추정은 엇갈린다. 더 레지스터는 약 4TB/s, 2026년에 돌던 사양표는 약 4,800GB/s로 적었고, 어떤 계산은 20배 주장이 물리적으로 성립하려면 칩당 FP8 기준 약 9.7PFLOPS가 필요하다고 역산한다(anotherdns, 2026년 12월 19일).\n\n반대쪽 계산도 있다. 데이터시트의 피크는 낙관적인 끝값이고 실제 도달 가능한 연산량은 그보다 낮다. AMD는 최신 행렬 연산 하드웨어에서 이론 피크와 최대 달성 연산량의 간격을 44~70%로 본다. 2026년 마이크로벤치마크에서는 엔비디아 B200이 데이터시트 2,250TFLOPS에 1,100~1,400TFLOPS, HBM은 8.0TB/s에 6.8~7.1TB/s를 기록했다(anotherdns, 2026년 12월 19일). 이 간격을 감안하면 천장의 97%라는 수치가 뜻하는 바는 크지만, 천장 자체가 에치드가 공개하지 않은 값으로 그려졌다는 점은 남는다.\n\n## 네 개의 숫자, 셋은 이미 사람이 다듬은 코드에서 출발했다\n\n오픈AI가 공개한 결과는 네 개다. 첫째, 에치드의 프로그래밍 모델과 아키텍처 문서만 받아 Kimi-K3의 Gated MLA 어텐션 커널을 써 내려가 28시간 만에 로우플라인의 97%까지 최적화했다. 수치 정확도는 코사인 유사도 0.999 초과로 확인했다는 것이 회사의 설명이다(OpenAI, 2026년 12월 18일).\n\n둘째, 엔지니어와 AI 에이전트가 이미 최적화해 둔 Kimi-K3-2.8T 구현에서 출발해 칩당 프리필(prefill) 처리량을 30시간 만에 14.2% 늘렸다. 본문에는 14.2%, 그림 설명에는 14.21%로 적혀 있다. 셋째, DeepSeek-V3.1 671B의 디코드(decode) 성능을 동시 요청 1에서 27%, 16에서 49%, 256에서 116% 올렸다. KL 발산은 0.015 이하라고 밝혔다. 넷째, Kimi KDA 디코드 커널은 동시 요청 8에서 엔지니어 최적화 기준선보다 21.25% 빨라졌다(OpenAI, 2026년 12월 18일).\n\n| 결과 | 대상 | 개선폭 | 걸린 시간 | 정확도 확인 | 기준선 |\n| --- | --- | --- | --- | --- | --- |\n| (a) | Kimi-K3 Gated MLA 커널 | 로우플라인 97% | 28시간 | 코사인 유사도 0.999 초과 | 문서만 주고 처음부터 |\n| (b) | Kimi-K3-2.8T 프리필(칩당) | +14.2% | 30시간 | 코사인 유사도 0.999 초과 | 엔지니어·AI 에이전트 최적화본 |\n| (c) | DeepSeek-V3.1 671B 디코드 | C=1 +27%, C=16 +49%, C=256 +116% | 미공개 | KL 발산 0.015 이하 | 미공개 |\n| (d) | Kimi KDA 디코드 커널(C=8) | +21.25% | 미공개 | 미공개 | 엔지니어 최적화본 |\n\n![왼쪽: 이미 다듬어진 코드에서 다시 얻은 개선율(%). Kimi-K3-2.8T 프리필 14.2%, Kimi KDA 디코드 C=8 21.25%, DeepSeek-V3.1 디코드 C=1 27%·C=16 49%·C=256 116%. 오른쪽: 소후 메모리 대역폭 외부 추정 더 레지스터 4TB/s와 2026년 사양표 4.8TB/s. 에치드 공식 사양은 미공개다.](assets/img/articles/openai-etched-kernel-97-28-hours-20261220-chart.png)\n\n빠진 것도 있다. 어떤 오픈AI 모델이 작업했는지, 에치드 칩이 어느 세대인지, 초당 토큰 수와 프롬프트 길이, 시도 횟수, 컴퓨트 예산, 사람이 개입한 시간이 모두 발표문에 없다. 28시간과 30시간은 실제 경과 시간이다. 같은 작업을 열 번 시도해 한 번 성공했는지, 사람이 얼마나 손을 봤는지에 따라 재현 가능한 자원 추정치는 달라진다(Chip Dispatch·anotherdns, 2026년 12월 19일). 정확도 지표인 코사인 유사도와 KL 발산이 어느 텐서·프롬프트·기준 구현 위에서 계산됐는지도 적혀 있지 않다. 코사인 유사도는 크기 변화에 무감하고 국소 오류를 가릴 수 있다.\n\n## 낯선 칩에 커널을 쓴다는 것: 에치드와 SK하이닉스\n\n에치드는 2022년 하버드대 중퇴생 세 명이 세운 샌호세의 AI 반도체 스타트업이다. 트랜스포머 전용 추론 칩 소후를 만들고, 칩 단독이 아니라 칩과 랙, 소프트웨어를 묶은 추론 시스템을 공급하려 한다(TechCrunch, 2026년 7월 23일·파이낸셜뉴스, 7월 24일). 2026년 7월 23일엔 세쿼이아캐피털이 이끄는 3억 달러 시리즈 C를 103억 달러 기업가치에 받았다. 앤드리슨호로위츠, 제인스트리트, 디퓨전캐피털과 함께 SK하이닉스가 참여했고, 개별 투자액은 공개되지 않았다(Etched, 2026년 7월 23일·더구루, 7월 24일). 한 달 뒤인 8월 18일에는 제인스트리트가 이끄는 7억 달러를 210억 달러 기업가치에 받았다(VLSI Korea, 2026년 10월 19일). 직원은 400명으로, 엔비디아·브로드컴·구글 TPU·SK하이닉스 출신 엔지니어를 뽑았다고 회사는 밝혔다(Etched, 2026년 7월 23일). 회사는 첫 랙을 트레이딩회사 제인스트리트에 출하했고, 10억 달러어치 주문을 확보했다고 했다(TechCrunch, 2026년 7월 23일·VLSI Korea, 10월 19일).\n\n오픈AI는 이 칩의 “아키텍처와 프로그래밍 환경이 우리 모델의 학습 데이터에 없었다”고 했다. 커널(kernel)은 모델 추론에서 한 연산을 맡는 작은 코드지만, 칩이 실제로 내는 성능을 좌우한다. 커널이 잘 짜이지 않으면 빠른 칩도 느리게 돌고, 도전자 칩에는 엔비디아의 CUDA·cuDNN·텐서RT로 이어지는 소프트웨어 스택이 가장 높은 벽으로 불린다(VLSI Korea, 2026년 11월 7일). 에치드 공동창업자 개빈 우버티는 X에서 이렇게 썼다.\n\n> “오픈AI와의 작업 일부를 나눌 수 있어 기쁩니다. 그들의 모델로 Kimi와 DeepSeek용 커널을 이틀 안에 만들었습니다. AI가 새 하드웨어 채택을 앞당길 수 있다는 것을 보여줍니다.”\n> — 개빈 우버티 에치드 공동창업자, 2026년 12월 18일 X(테크메미 정리)\n\n오픈AI는 발표문 끝에서 “이종 컴퓨팅 플랫폼으로의 일반화가 중요한 새 능력이 되고 있다”고 적었다(OpenAI, 2026년 12월 18일).\n\n## 한국의 자리: SK하이닉스는 투자자, 국내 NPU는 소프트웨어가 병목\n\n한국은 이 발표에서 투자자 쪽에 서 있다. SK하이닉스는 에치드의 3억 달러 시리즈 C에 이름을 올렸고, 에치드는 HBM3E를 얹는 추론 칩을 만든다. 소후의 2024년 사양에는 칩당 144GB HBM3E가 들어갔고, 국내 2세대 NPU 리벨100도 144GB HBM3E를 결합한 칩렛 구조다(NQ Brief, 2026년 10월 17일). 추론 칩이 늘면 HBM 수요가 늘어나는 구조다.\n\n국내 NPU 진영의 과제는 별개로 소프트웨어다. 정부와 KT·네이버·NHN 등이 묶인 K-클라우드 사업은 당초 사업당 10페타플롭스에서 39.9페타플롭스로 커졌고, 2026년 6월 KT클라우드는 리벨리온 NPU를 올린 공공기관 전용 서비스로 클라우드 보안인증(CSAP)을 받았다. 정부는 2030년까지 AI 반도체 유니콘 5개를 키우겠다는 목표를 걸었다. 그런데 리벨리온과 퓨리오사AI가 각자 독자 컴파일러를 짜는 동안 현장의 병목은 기존 GPU 코드를 얼마나 손대지 않고 옮기는지(전환비용)와 실제 쓰는 모델·연산자를 얼마나 덮는지(모델 커버리지)로 옮겨갔다(Pedien, 2026년 11월 24일·VLSI Korea, 2026년 11월 7일).\n\n반대 논거도 적어 둔다. 커널 자동 작성이 곧 소프트웨어 해자의 붕괴를 뜻하지는 않는다. CUDA의 벽은 커널 하나로 끝나지 않는다. 컴파일러, 런타임, 프로파일러, 추론 서버, 검증된 모델 레시피, 문서와 업데이트 주기까지 쌓아 올린 전체 스택이다(VLSI Korea, 2026년 11월 7일). 이번 결과도 오픈AI와 에치드가 스스로 낸 수치이고, 독립 재현은 아직 없다(Chip Dispatch, 2026년 12월 19일). 다만 낯선 칩용 커널을 쓰는 데 몇 달 걸리던 일이 며칠로 줄어든다는 사실만으로도, 후발 칩이 소프트웨어 지원 목록을 늘리는 속도와 한국 NPU들이 쌓아야 할 전환 비용의 계산이 달라진다.\n\n## 독자가 확인할 다섯 단계\n\n| 단계 | 확인할 것 | 어디서·기준 |\n| --- | --- | --- |\n| 1 | 97%의 분모 | 에치드가 소후의 피크 FLOPS·메모리 대역폭을 공개했는지(에치드 기술자료·사양서) |\n| 2 | 절대 수치 | 초당 토큰 수·프롬프트 길이·배치 조건이 나중에 공개되는지(OpenAI 후속 글) |\n| 3 | 독립 재현 | 제3자가 같은 커널을 다시 돌려 같은 성능이 나오는지(공개 하네스·벤치마크) |\n| 4 | 모델·칩 명칭 | 어떤 오픈AI 모델과 어느 세대 칩인지(발표문·후속 인터뷰) |\n| 5 | 회사 실적 | 에치드 랙 출하·수주 잔고와 고객 검증(에치드 발표, 투자사 공시) |\n\n한계도 적어 둔다. 이번 수치는 전부 오픈AI와 에치드가 자체 발표한 것이고, 외부 독립 벤치마크는 확인되지 않는다. 97%는 커널 하나의 로우플라인 대비 비율이지, 칩 전체나 랙 전체, 또는 다른 가속기와의 처리량·전력·비용 비교가 아니다. 커널을 쓴 모델의 이름과 칩 세대, 초당 토큰, 시도 횟수, 컴퓨트 예산은 발표문에 없고, 로우플라인의 분모가 되는 피크 연산량과 메모리 대역폭도 에치드가 공개하지 않았다. 에치드의 기업가치·수주잔고는 언론 보도와 회사 발표 기준이며 감사받은 실적이 아니다. 국내 NPU의 전환비용·모델 커버리지 수치는 공개된 단일 통계가 없어, 매체가 발표를 종합한 추정이다.\n\n### 자주 묻는 질문\n\n**Q. 97%는 무엇의 97%인가요?**\nA. 에치드 추론 칩에서 Kimi-K3 Gated MLA 어텐션 커널이 낸 성능이, 오픈AI와 에치드가 잡은 로우플라인(피크 연산량과 메모리 대역폭으로 계산한 성능 천장)의 97%에 닿았다는 뜻입니다. 칩 전체의 처리량이 97%라는 말이 아니고, 천장을 만든 두 수치도 공개되지 않았습니다.\n\n**Q. 오픈AI 모델이 무엇을 썼나요?**\nA. 발표문에는 어느 모델이 작업했는지 적혀 있지 않습니다. 대상 칩의 세대와 초당 토큰 수, 시도 횟수, 컴퓨트 예산도 공개되지 않았습니다.\n\n**Q. 그럼 결과를 믿기 어렵나요?**\nA. 수치는 오픈AI와 에치드가 스스로 잰 것이고 독립 재현은 아직 확인되지 않습니다. 다만 28시간 만에 문서만으로 동작하는 커널을 써서 로우플라인에 근접하게 만들었다는 결과는 두 회사가 밝힌 수치 정확도(코사인 유사도 0.999 초과)와 함께 제시돼 있습니다.\n\n**Q. 왜 한국과 관련이 있나요?**\nA. 에치드의 시리즈 C에 SK하이닉스가 참여했고, 에치드는 HBM3E를 얹는 추론 칩을 만듭니다. 국내 NPU 업체들도 CUDA 전환 비용과 모델 커버리지라는 같은 소프트웨어 병목을 안고 있습니다.\n\n**Q. 다음에 무엇을 봐야 하나요?**\nA. 에치드가 소후의 피크 FLOPS와 메모리 대역폭을 공개하는지, 오픈AI가 초당 토큰 같은 절대 수치를 내놓는지, 제3자가 같은 커널을 재현하는지가 다음 확인 지점입니다.",
+  "factCheck": {
+   "title": "팩트체크 & 출처",
+   "note": "오픈AI 2026-12-18 공식 글(「From better models to faster inference with Etched」)에서 확인: 에치드 프로그래밍 모델·아키텍처 문서만으로 Kimi-K3 Gated MLA 커널을 써서 28시간 만에 로우플라인 97%·코사인 유사도 0.999 초과, 엔지니어·AI 에이전트 최적화 Kimi-K3-2.8T에서 칩당 프리필 +14.2%(그림 캡션 14.21%)·30시간, DeepSeek-V3.1 671B 디코드 C=1 +27%·C=16 +49%·C=256 +116%(KL 발산 0.015 이하), Kimi KDA 디코드 C=8 +21.25%, 아키텍처·프로그래밍 환경이 학습 데이터에 없었음, 에치드 1세대 시스템, 양산 확대 언급. 발표문에 모델명·칩 세대·초당 토큰·프롬프트 길이·시도 횟수·컴퓨트 예산·인간 개입 시간 없음(Chip Dispatch·anotherdns·DataCenterFeed 12-19). 로우플라인: Williams·Waterman·Patterson(2008), 피크 연산량과 연산 강도×메모리 대역폭 중 작은 값, 기계별 상수. 에치드 소후: 2024-06-25 발표, TSMC 4나노(N4P), 144GB HBM3E, 8칩 서버, Llama-3 70B 초당 50만 토큰 이상·H100 160장 대체는 회사 주장으로 독립 검증 없음(AI Wiki·Aquanode 10월). 에치드 피크 FLOPS·메모리 대역폭 미공개, 외부 추정 더 레지스터 약 4TB/s·2026 사양표 약 4,800GB/s·파생 약 9.7PFLOPS FP8(anotherdns 12-19). AMD 이론 피크 대비 최대 달성 44~70%, 2026 마이크로벤치마크 B200 1,100~1,400TFLOPS(데이터시트 2,250)·HBM 6.8~7.1TB/s(8.0)(anotherdns 12-19). 에치드: 2022년 하버드 중퇴생 3인 창업·샌호세, 2026-07-23 시리즈 C 3억 달러·기업가치 103억 달러(세쿼이아 주도, a16z·제인스트리트·디퓨전·SK하이닉스 참여, 개별 투자액 비공개), 8-18 시리즈 D 7억 달러·210억 달러(제인스트리트 주도, VLSI Korea 10-19), 직원 400명·엔비디아·브로드컴·구글 TPU·SK하이닉스 출신(GlobeNewswire 7-23), 10억 달러어치 주문(TechCrunch 7-23, 매출 아님), 첫 랙 제인스트리트 출하(vlsi.kr은 7월, AI Wiki는 8월로 표기해 시점 엇갈림). 개빈 우버티 X 글(12-18, 테크메미 정리): 'Kimi와 DeepSeek용 커널을 이틀 안에'. 국내: K-클라우드 10→39.9PF, 2026년 6월 KT클라우드 리벨리온 NPU 공공 서비스 CSAP(국내 NPUaaS 첫), 2030년 AI 반도체 유니콘 5개 목표, 리벨리온·퓨리오사AI 독자 컴파일러, CUDA 전환비용·모델 커버리지 병목(Pedien 11-24·VLSI Korea 11-7), 리벨100 144GB HBM3E(NQ Brief 10-17). 미확인·추정: 독립 재현·제3자 벤치마크 없음, 모델·칩 명칭, 절대 처리량·전력·비용, 에치드 기업가치·수주잔고는 비감사 보도·회사 발표, 국내 전환비용·모델 커버리지 수치는 매체 추정."
+  },
+  "sources": [
+   {
+    "name": "OpenAI — From better models to faster inference with Etched",
+    "url": "https://openai.com/index/faster-inference-with-etched/",
+    "note": "2026-12-18. 에치드 프로그래밍 모델·아키텍처 문서만 받아 Kimi-K3 Gated MLA 커널을 써서 28시간 만에 로우플라인 97%·코사인 유사도 0.999 초과. 엔지니어·AI 에이전트 최적화 Kimi-K3-2.8T에서 칩당 프리필 +14.2%(그림 캡션 14.21%)·30시간, DeepSeek-V3.1 671B 디코드 C=1 +27%·C=16 +49%·C=256 +116%(KL 발산 0.015 이하), Kimi KDA 디코드 C=8 +21.25%. 아키텍처가 학습 데이터 밖, 모델·칩 이름 없음."
+   },
+   {
+    "name": "anotherdns — OpenAI's kernels hit 97% of Etched's roofline. Nobody outside can check it.",
+    "url": "https://anotherdns.com/blog/etched-97-roofline-claim-decomposed",
+    "note": "2026-12-19. 네 결과 표, 모델·칩 명칭·절대 처리량·시도 횟수·컴퓨트 예산 누락, 로우플라인 분모 미공개. 외부 추정 더 레지스터 약 4TB/s·2026 사양표 약 4,800GB/s·파생 약 9.7PFLOPS FP8. AMD 44~70% 간격, B200 1,100~1,400TFLOPS(2,250)·HBM 6.8~7.1TB/s(8.0)."
+   },
+   {
+    "name": "Chip Dispatch — OpenAI-Written Kernels Hit 97% Roofline on Etched's AI Chip",
+    "url": "https://chipdispatch.com/articles/etched-s-chip-hits-97-of-roofline-with-openai-written-kernels",
+    "note": "2026-12-19. 모델·칩 미공개, 상업 조건·독립 벤치마크 없음. 로우플라인은 천장이지 처리량 보장이 아님."
+   },
+   {
+    "name": "DataCenterFeed — OpenAI Says Its Models Wrote an Inference Kernel for Etched's Unfamiliar Chip to 97% of Roofline in 28 Hours",
+    "url": "https://datacenterfeed.com/article/openai-models-etched-inference-kernel-97-percent-roofline-december-2026",
+    "note": "2026-12-19. 모든 수치의 출처는 오픈AI 하나뿐, 독립 벤치마크 없음. 커널·모델 수준 이득이지 시스템 전체 처리량·전력·비용이 아님."
+   },
+   {
+    "name": "Techmeme — OpenAI says its models can write inference software for unfamiliar chips (2026-12-18 archive)",
+    "url": "https://www.techmeme.com/261218/p44",
+    "note": "2026-12-18. 반응 정리. 에치드 공동창업자 개빈 우버티 X 글 'Kimi와 DeepSeek용 커널을 이틀 안에'."
+   },
+   {
+    "name": "Interesting Engineering — OpenAI models get unfamiliar chips to 97% of peak speed in 28 hours",
+    "url": "https://interestingengineering.com/ai-robotics/openai-models-etched-chips-97-percent-roofline-28-hours",
+    "note": "2026-12-19. 초기 협업 결과로 모든 하드웨어에서의 성능을 보이지는 않음."
+   },
+   {
+    "name": "Sanctity AI — OpenAI's models wrote kernels for a chip absent from their training data, reaching 97% of ceiling",
+    "url": "https://www.sanctity.ai/signal/openai-etched-kernels-e164",
+    "note": "2026-12-18. 97%는 독립 천장이 아니라 오픈AI 자체 추정 천장 대비."
+   },
+   {
+    "name": "AI Frontier Post — OpenAI's models wrote a kernel for a chip they'd never seen — and hit 97% of its speed ceiling in 28 hours",
+    "url": "https://aifrontierpost.com/articles/openai-etched-kimi-k3-kernel-97-roofline-28-hours-dec18/",
+    "note": "2026-12-18. 모델 정체·컴퓨트 예산·절대 처리량 누락, 상대 개선율만."
+   },
+   {
+    "name": "Singularity.Kiwi — OpenAI's Models Wrote Inference Software for a Chip They'd Never Seen",
+    "url": "https://singularity.kiwi/openai-etched-kernel-97-roofline-2026/",
+    "note": "2026-12-20. 두 회사의 자체 발표 벤치마크, 독립 실행 없음, '추정치의 97%'."
+   },
+   {
+    "name": "Sulat — OpenAI's models wrote a Kimi K3 kernel for Etched's chip",
+    "url": "https://news.sulat.com/2026/12/19/openai-etched-kernels/",
+    "note": "2026-12-19. 에치드 8월 7억 달러·210억 달러(제인스트리트 주도), 첫 랙 출하."
+   },
+   {
+    "name": "Etched (GlobeNewswire) — Etched raises $300M at a $10.3B Valuation to Scale Production of Frontier Scale Inference Hardware",
+    "url": "https://www.globenewswire.com/news-release/2026/07/23/3332366/0/en/etched-raises-300m-at-a-10-3-billion-valuation-to-scale-production-of-frontier-scale-inference-hardware.html",
+    "note": "2026-07-23. 시리즈 C 세쿼이아 주도, a16z·제인스트리트·디퓨전·SK하이닉스 참여. 직원 400명, 엔비디아·브로드컴·구글 TPU·SK하이닉스 출신."
+   },
+   {
+    "name": "TechCrunch — AI chip startup Etched defies skeptics, hits $10.3B valuation from big-name investors",
+    "url": "https://techcrunch.com/2026/07/23/ai-chip-startup-etched-defies-skeptics-hits-10-3b-valuation-from-big-name-investors/",
+    "note": "2026-07-23. 2022년 하버드 중퇴생 3인 창업, 3억 달러 시리즈 C·103억 달러, 10억 달러어치 주문, 첫 시스템 시험 중."
+   },
+   {
+    "name": "Sequoia Capital — Partnering with Etched: Building the Inference Machine",
+    "url": "https://sequoiacap.com/article/partnering-with-etched-building-the-inference-machine",
+    "note": "2026-07-23. 3억 달러 시리즈 C(프리머니 100억 달러) 주도, 제인스트리트·a16z·디퓨전·SK하이닉스 참여."
+   },
+   {
+    "name": "더구루 — [단독] SK하이닉스, '엔비디아 대항마' 美추론반도체 스타트업 에치드 투자",
+    "url": "https://www.theguru.co.kr/news/article.html?no=104870",
+    "note": "2026-07-24. SK하이닉스 시리즈 C 참여(개별 투자액 비공개), 와천 CEO 블룸버그 인터뷰 '테스트 단계에서 총 10억 달러 판매 계약'."
+   },
+   {
+    "name": "파이낸셜뉴스(뉴시스) — SK하이닉스도 투자한 AI 칩 스타트업 '에치드'…7개월 새 몸값 2배",
+    "url": "https://www.fnnews.com/news/202607241406409658",
+    "note": "2026-07-24. TSMC 첫 생산, 랙 10억 달러 이상 수주(매출 아님), 독립 성능검증·대량생산은 과제."
+   },
+   {
+    "name": "VLSI Korea — Etched at $21B: Anatomy of a Transformer-Only Chip Valuation",
+    "url": "https://www.vlsi.kr/en/etched-ai-chip-deep-dive-en/",
+    "note": "2026-10-19. 2026-08-18 시리즈 D 7억 달러·210억 달러(제인스트리트 주도), 소후 TSMC N4P, 첫 랙 제인스트리트 출하, 10억 달러 이상 계약."
+   },
+   {
+    "name": "AI Wiki — Etched Sohu",
+    "url": "https://aiwiki.ai/wiki/etched_sohu",
+    "note": "2024-06-25 발표, TSMC 4나노(2026 A0 N4P), 144GB HBM3E, 8칩 서버, 'Llama-3 70B 초당 50만 토큰'·'8x 소후=H100 160장'은 회사 주장, 피크 FLOPS 미공개, 더 레지스터 약 4TB/s 추정, 첫 랙 출하(항목에는 2026년 8월로 표기)."
+   },
+   {
+    "name": "Aquanode — Etched Sohu vs NVIDIA: Claims, Status, Facts (2026)",
+    "url": "https://www.aquanode.io/blog/etched-sohu-vs-nvidia",
+    "note": "2026-10-08. 에치드 하드웨어 독립 벤치마크 없음, 메모리 용량·대역폭 제조사 미공개, 2024 사양 주장이 2026 랙 제품을 설명하지 않을 수 있음."
+   },
+   {
+    "name": "Pedien — [심층] 국산 NPU 소프트웨어 생태계, 쿠다 종속의 진짜 병목은 '전환비용'",
+    "url": "https://www.pedien.com/html/view.php?idx=1248953",
+    "note": "2026-11-24. K-클라우드 사업당 10→39.9PF, 2026년 6월 KT클라우드 리벨리온 NPU 공공 서비스 CSAP(NPUaaS 첫), 2030년 AI 반도체 유니콘 5개 목표, CUDA 전환비용·모델 커버리지 병목, 리벨리온·퓨리오사AI 독자 컴파일러."
+   },
+   {
+    "name": "VLSI Korea — AI 반도체 승부는 칩이 아니라 소프트웨어 플랫폼에서 갈린다",
+    "url": "https://www.vlsi.kr/ko/ai-chip-software-platform-decides-ko/",
+    "note": "2026-11-07. 엔비디아 해자로 CUDA Toolkit·cuDNN·텐서RT·프로파일러·컨테이너 전체 스택, 국내 NPU 기업은 제한적·문서화된 소프트웨어 경로로 경쟁."
+   },
+   {
+    "name": "NQ Brief — 리벨리온·퓨리오사AI, 서울서 추론 NPU 카드·서버 공개",
+    "url": "https://nqbrief.com/ko/tech/rebellion-furiosaai-inference-npu-seoul/",
+    "note": "2026-10-17. 리벨100은 연산 칩렛 4개와 144GB HBM3E 결합, 퓨리오사AI 레니게이드 48GB HBM3."
+   }
+  ]
+ },
+ {
   "id": "channelview-fire-ethylene-33-1125-20261220",
   "category": "trade",
   "title": "Channelview 화재 — 33.5센트와 1,125달러",

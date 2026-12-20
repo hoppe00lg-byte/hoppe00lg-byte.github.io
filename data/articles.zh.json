@@ -1,5 +1,262 @@
 [
  {
+  "id": "openai-etched-kernel-97-28-hours-20261220",
+  "category": "ai",
+  "title": "97%、28小时、116% — OpenAI为陌生芯片写下的内核",
+  "deck": "97%，28小时，116%。OpenAI 12月18日称，其模型仅凭 Etched 推理芯片的编程模型与架构文档，在28小时内写出 Kimi-K3 注意力内核并优化到 roofline 的97%；已经在人工调优过的 DeepSeek-V3.1 上，并发256的解码速度也提升了116%。本文核对这四个数字的分母是什么，以及为什么外部无法重新计算这个分母。",
+  "date": "2026-12-20",
+  "sample": false,
+  "author": "INSIGHT BRIEF 编辑部",
+  "authorRole": "AI·科技组",
+  "publishedAt": "2026-12-20T22:15:00+09:00",
+  "readMinutes": 8,
+  "tags": [
+   "OpenAI",
+   "Etched",
+   "Sohu",
+   "roofline",
+   "推理内核",
+   "Kimi-K3",
+   "DeepSeek-V3.1",
+   "HBM3E",
+   "SK海力士",
+   "NPU"
+  ],
+  "views": 0,
+  "featured": false,
+  "cover": {
+   "label": "OpenAI·Etched 内核",
+   "word": "97%"
+  },
+  "coverImage": "/assets/img/articles/openai-etched-kernel-97-28-hours-20261220.jpg",
+  "summary": [
+   "OpenAI 模型仅凭文档，在28小时内把陌生芯片上的 Kimi-K3 内核优化到 roofline 的97%。",
+   "四项结果中三项从已由工程师调优的代码出发，所用模型、芯片名称与绝对吞吐均未公开。",
+   "支撑97%的 Sohu 峰值算力与内存带宽未公开，外部无法重新计算。"
+  ],
+  "body": "OpenAI 12月18日公开的与 Etched 的合作结果，展示了 AI 模型能在几天内为训练数据中不存在的推理芯片编写软件（OpenAI，2026年12月18日）。但公告里既没有写出完成这项工作的 OpenAI 模型名称，也没有目标芯片的代际，更没有每秒 token 之类的绝对数字。四项结果中有三项是从工程师和 AI 智能体已经优化过的代码出发；剩下的那个“97%”，是在 Etched 从未公开过峰值算力和内存带宽的芯片上画出的天花板之上的比例。\n\n![试验室桌面上放着从服务器机箱取出的推理加速卡，旁边是铜制散热片和黑色电源线，后方显示器上亮着代码。](/assets/img/articles/openai-etched-kernel-97-28-hours-20261220.jpg)\n\n## “roofline 的 97%”——天花板是谁画的\n\nRoofline 是 Williams、Waterman 与 Patterson 在2008年提出的性能上限模型。它把内核能达到的最高速度限定为峰值算力与（运算强度 × 峰值内存带宽）两者中的较小值。这两个值是每台机器设定一次的常数，而非每个内核各自不同。因此“roofline 的 97%”是一个取决于代入哪个峰值算力和带宽数字的比例（anotherdns，2026年12月19日）。\n\nEtched 没有在规格书中公开主力推理芯片“Sohu”的峰值算力（FLOPS）和内存带宽。公司转而强调参考模型上的每秒 token 数。2024年发布时，Sohu 被介绍为台积电4纳米、每芯片144GB HBM3E、8芯片服务器配置，并附有8芯片服务器在 Llama-3 70B 上每秒输出50万 token 以上、可替代160张 H100 的说法（AI Wiki、Aquanode，2026年10月）。外部估算并不一致。The Register 写约4TB/s，2026年流传的规格表写约4,800GB/s，还有计算反推说若20倍主张要在物理上成立，每芯片 FP8 需要约9.7PFLOPS（anotherdns，2026年12月19日）。\n\n另一边也有算术。数据表上的峰值是乐观的上限，实际可达算力更低。AMD 认为在现代矩阵运算硬件上，理论峰值与最大可达算力之间的差距为44~70%。2026年的微基准测试中，英伟达 B200 在数据表2,250TFLOPS下实际为1,100~1,400TFLOPS，HBM 在8.0TB/s下为6.8~7.1TB/s（anotherdns，2026年12月19日）。考虑这一差距，天花板之上的97%这个数字仍然很大，但天花板本身是用 Etched 未公开的数值画出来的。\n\n## 四个数字，三个从被人调优过的代码出发\n\nOpenAI 公开了四项结果。第一，仅凭 Etched 的编程模型与架构文档，其模型为 Kimi-K3 写出 Gated MLA 注意力内核，并在28小时内优化到 roofline 的97%。公司称数值精度以余弦相似度超过0.999确认（OpenAI，2026年12月18日）。\n\n第二，从工程师和 AI 智能体已经优化过的 Kimi-K3-2.8T 实现出发，模型在30小时内把每芯片 prefill 吞吐提高了14.2%。正文写14.2%，插图说明写14.21%。第三，在 DeepSeek-V3.1 671B 上，并发1、16、256的解码性能分别提升27%、49%、116%，KL 散度不超过0.015。第四，Kimi KDA 解码内核在并发8下比工程师优化基线快21.25%（OpenAI，2026年12月18日）。\n\n| 结果 | 对象 | 提升 | 耗时 | 精度确认 | 基线 |\n| --- | --- | --- | --- | --- | --- |\n| (a) | Kimi-K3 Gated MLA 内核 | roofline 97% | 28小时 | 余弦相似度超过0.999 | 仅给文档从头编写 |\n| (b) | Kimi-K3-2.8T prefill（每芯片） | +14.2% | 30小时 | 余弦相似度超过0.999 | 工程师·AI 智能体优化版 |\n| (c) | DeepSeek-V3.1 671B 解码 | C=1 +27%，C=16 +49%，C=256 +116% | 未公开 | KL 散度 ≤0.015 | 未公开 |\n| (d) | Kimi KDA 解码内核（C=8） | +21.25% | 未公开 | 未公开 | 工程师优化版 |\n\n![左：在已经调优过的代码上再次获得的提升率（%）。Kimi-K3-2.8T prefill 14.2%，Kimi KDA 解码 C=8 21.25%，DeepSeek-V3.1 解码 C=1 27%、C=16 49%、C=256 116%。右：Sohu 内存带宽的外部估算 The Register 4TB/s 与2026年规格表4.8TB/s。Etched 官方规格未公开。](/assets/img/articles/openai-etched-kernel-97-28-hours-20261220-chart.png)\n\n缺失的也有。哪个 OpenAI 模型完成了工作、Etched 芯片是哪一代、每秒 token 数、提示长度、尝试次数、算力预算、人工介入时间，公告里都没有。28小时和30小时是实际经过的时间。十次尝试一次成功，还是人工改了多少，都会改变可复现的资源估算（Chip Dispatch、anotherdns，2026年12月19日）。余弦相似度与 KL 散度是在哪些张量、哪些提示、哪个参考实现上算出来的，也没有写。余弦相似度对缩放不敏感，可能掩盖局部错误。\n\n## 为陌生芯片写内核意味着什么：Etched 与 SK海力士\n\nEtched 是2022年由三名哈佛辍学生创办、位于圣何塞的 AI 芯片初创公司。它制造只跑 Transformer 的推理芯片 Sohu，并计划不只卖芯片，而是供应芯片、机架和软件打包的推理系统（TechCrunch，2026年7月23日；Financial News，7月24日）。2026年7月23日，它以103亿美元估值获得由红杉资本领投的3亿美元 C 轮融资，Andreessen Horowitz、Jane Street、Diffusion Capital 与 SK海力士参与，个别投资额未公开（Etched，2026年7月23日；The Guru，7月24日）。一个月后的8月18日，它又获得 Jane Street 领投的7亿美元，估值210亿美元（VLSI Korea，2026年10月19日）。公司称员工400人，从英伟达、博通、谷歌 TPU 和 SK海力士招来工程师（Etched，2026年7月23日）。公司已向交易公司 Jane Street 交付首批机架，并表示已获得10亿美元订单（TechCrunch，2026年7月23日；VLSI Korea，10月19日）。\n\nOpenAI 称，该芯片“架构与编程环境不在我们模型的训练数据中”。内核是模型推理中负责一个运算的小段代码，却决定芯片实际跑出多少性能。内核写得不好，再快的芯片也会跑得慢；对后来者芯片来说，英伟达从 CUDA、cuDNN 到 TensorRT 的软件栈被称为最高的墙（VLSI Korea，2026年11月7日）。Etched 联合创始人 Gavin Uberti 在 X 上写道：\n\n> “很高兴分享我们与 OpenAI 的部分合作。用他们的模型，我们在不到2天内为 Kimi 和 DeepSeek 做出了内核，展示了 AI 如何加快新硬件的采用。”\n> — Gavin Uberti，Etched 联合创始人，2026年12月18日 X（Techmeme 整理）\n\nOpenAI 在公告结尾写道，“向异构计算平台泛化正在成为一项重要的新能力”（OpenAI，2026年12月18日）。\n\n## 韩国的位置：SK海力士是投资人，韩国 NPU 的瓶颈在软件\n\n韩国在这份公告里站在投资方一侧。SK海力士参与了 Etched 3亿美元 C 轮，而 Etched 制造搭载 HBM3E 的推理芯片。Sohu 的2024年规格包含每芯片144GB HBM3E，韩国第二代 NPU Rebel100 同样把4个计算 chiplet 与144GB HBM3E 组合在一起（NQ Brief，2026年10月17日）。推理芯片越多，HBM 需求越大。\n\n韩国 NPU 阵营的课题另在软件。把政府与 KT、Naver、NHN 等绑在一起的 K-Cloud 项目从每项目10PF扩大到39.9PF，2026年6月 KT Cloud 以搭载 Rebellions NPU 的公共机构专用服务拿下云安全认证（CSAP），成为韩国 NPUaaS 首个。政府提出到2030年培育5家 AI 芯片独角兽的目标。但 Rebellions 与 FuriosaAI 各自做独立编译器的同时，现场瓶颈已经转向：现有 GPU 代码不改动多少就能迁移（转换成本），以及实际使用的模型和算子被覆盖多少（模型覆盖率）（Pedien，2026年11月24日；VLSI Korea，2026年11月7日）。\n\n反方论据也要写下来。自动编写内核并不等于软件护城河就此崩塌。CUDA 的墙并不止于一个内核，而是编译器、运行时、分析器、推理服务器、经过验证的模型配方、文档和更新周期堆起来的整个栈（VLSI Korea，2026年11月7日）。这次结果也全是 OpenAI 与 Etched 自己公布的数字，尚无独立复现（Chip Dispatch，2026年12月19日）。不过，仅凭“为陌生芯片写内核从数月缩短到数天”这一点，后来者芯片扩大软件支持名单的速度，以及韩国 NPU 需要积累的转换成本的计算，就已经发生变化。\n\n## 读者要核对的五个步骤\n\n| 步骤 | 核对什么 | 在哪里·基准 |\n| --- | --- | --- |\n| 1 | 97%的分母 | Etched 是否公开 Sohu 的峰值 FLOPS·内存带宽（Etched 技术资料·规格书） |\n| 2 | 绝对数字 | 每秒 token 数·提示长度·批处理条件之后是否公开（OpenAI 后续文章） |\n| 3 | 独立复现 | 第三方重跑同一内核能否得到同样性能（公开测试框架·基准） |\n| 4 | 模型·芯片名称 | 是哪个 OpenAI 模型与哪一代芯片（公告·后续采访） |\n| 5 | 公司业绩 | Etched 机架出货·订单余额与客户验证（Etched 公告、投资方披露） |\n\n局限也要写明。本次数字全部由 OpenAI 与 Etched 自行发布，未确认到外部独立基准。97% 是单个内核对 roofline 的比例，不是整颗芯片、整个机架，也不是与其他加速器的吞吐、功耗、成本比较。完成内核的模型名称、芯片代际、每秒 token、尝试次数、算力预算都不在公告里，构成 roofline 分母的峰值算力与内存带宽也没有公开。Etched 的估值与订单余额来自媒体报道和公司公告，不是经审计的业绩。韩国 NPU 的转换成本·模型覆盖率数字没有公开的单一统计，是媒体综合公告得出的估算。\n\n### 常见问题\n\n**Q. 97% 是什么的97%？**\nA. 是说 Etched 推理芯片上 Kimi-K3 Gated MLA 注意力内核的性能，达到了 OpenAI 与 Etched 设定的 roofline（用峰值算力和内存带宽算出的性能天花板）的97%。不是整颗芯片的吞吐为97%，画出天花板的两个数值也没有公开。\n\n**Q. 用的是哪个 OpenAI 模型？**\nA. 公告没有写是哪个模型完成的。目标芯片的代际、每秒 token 数、尝试次数、算力预算也未公开。\n\n**Q. 那这个结果难以相信吗？**\nA. 数字是 OpenAI 与 Etched 自测的，尚未确认到独立复现。不过，仅凭文档在28小时内写出可运行的内核并接近 roofline 这一结果，是与两家公司公布的精度的数字（余弦相似度超过0.999）一同给出的。\n\n**Q. 为什么与韩国有关？**\nA. SK海力士参与了 Etched 的 C 轮，Etched 制造搭载 HBM3E 的推理芯片。韩国 NPU 企业也背着同样的软件瓶颈：CUDA 转换成本与模型覆盖率。\n\n**Q. 接下来该看什么？**\nA. Etched 是否公开 Sohu 的峰值 FLOPS 和内存带宽、OpenAI 是否给出每秒 token 这类绝对数字、第三方能否复现同一内核，是接下来的确认点。\n",
+  "factCheck": {
+   "title": "事实核查与来源",
+   "note": "据 OpenAI 2026-12-18 官方文章（《From better models to faster inference with Etched》）核实：仅凭 Etched 编程模型与架构文档，模型写出 Kimi-K3 Gated MLA 内核并在28小时内优化到 roofline 97%、余弦相似度超过0.999；在工程师与 AI 智能体优化过的 Kimi-K3-2.8T 上，每芯片 prefill 30小时 +14.2%（图注 14.21%）；DeepSeek-V3.1 671B 解码 C=1 +27%、C=16 +49%、C=256 +116%（KL 散度 ≤0.015）；Kimi KDA 解码 C=8 +21.25%；架构与编程环境不在训练数据内；Etched 第一代系统；提及量产扩大。公告未给模型名、芯片代际、每秒 token、提示长度、尝试次数、算力预算与人工时间（Chip Dispatch、anotherdns、DataCenterFeed，12-19）。Roofline：Williams、Waterman、Patterson（2008），峰值算力与运算强度×峰值内存带宽中的较小值，每台机器一次设定。Etched Sohu：2024-06-25 发布，台积电4纳米（N4P），144GB HBM3E，8芯片服务器；『Llama-3 70B 每秒50万 token』『160张 H100』为公司说法，无独立验证（AI Wiki、Aquanode，10月）。Etched 未公开峰值 FLOPS 与内存带宽；外部估算 The Register 约4TB/s、2026年规格表约4,800GB/s、反推约9.7PFLOPS FP8（anotherdns，12-19）。AMD 理论峰值与最大可达差44~70%；2026年微基准 B200 1,100~1,400TFLOPS（2,250）、HBM 6.8~7.1TB/s（8.0）（anotherdns，12-19）。Etched：2022年三名哈佛辍学生在圣何塞创办；2026-07-23 C 轮3亿美元、103亿美元估值（红杉领投，a16z、Jane Street、Diffusion、SK海力士参与，个别金额未公开）；8-18 D 轮7亿美元、210亿美元估值（Jane Street 领投，VLSI Korea 10-19）；员工400人，来自英伟达、博通、谷歌 TPU、SK海力士（GlobeNewswire 7-23）；10亿美元订单（TechCrunch 7-23，非营收）；首批机架交付 Jane Street（vlsi.kr 记7月、AI Wiki 记8月，时点不一）。Gavin Uberti X 帖（12-18，Techmeme 整理）：不到两天做出 Kimi 与 DeepSeek 内核。韩国：K-Cloud 10→39.9PF；2026年6月 KT Cloud 以 Rebellions NPU 公共服务获 CSAP（韩国 NPUaaS 首个）；2030年培育5家 AI 芯片独角兽目标；Rebellions 与 FuriosaAI 各自做编译器；CUDA 转换成本与模型覆盖率瓶颈（Pedien 11-24、VLSI Korea 11-7）；Rebel100 144GB HBM3E（NQ Brief 10-17）。未确认·估算：无独立复现或第三方基准；模型与芯片名称；绝对吞吐、功耗、成本；Etched 估值与订单余额为未经审计的报道与公司公告；韩国转换成本·模型覆盖率数字为媒体估算。",
+   "confirmed": [],
+   "unconfirmed": [],
+   "sources": [
+    {
+     "name": "OpenAI — From better models to faster inference with Etched",
+     "url": "https://openai.com/index/faster-inference-with-etched/",
+     "note": "2026-12-18。仅凭 Etched 编程模型与架构文档，模型写出 Kimi-K3 Gated MLA 内核，28小时优化到 roofline 97%、余弦相似度超过0.999；在工程师与 AI 智能体优化过的 Kimi-K3-2.8T 上，每芯片 prefill 30小时 +14.2%（图注 14.21%）；DeepSeek-V3.1 671B 解码 C=1 +27%、C=16 +49%、C=256 +116%（KL 散度 ≤0.015）；Kimi KDA 解码 C=8 +21.25%；架构在训练数据之外；未公开模型与芯片名称。"
+    },
+    {
+     "name": "anotherdns — OpenAI's kernels hit 97% of Etched's roofline. Nobody outside can check it.",
+     "url": "https://anotherdns.com/blog/etched-97-roofline-claim-decomposed",
+     "note": "2026-12-19。四项结果表；缺少模型/芯片名称、绝对吞吐、尝试次数与算力预算；roofline 分母未公开；外部估算 The Register 约4TB/s、2026年规格表约4,800GB/s、按20倍主张反推约9.7PFLOPS FP8；AMD 44~70% 差距；B200 1,100~1,400TFLOPS（2,250）、HBM 6.8~7.1TB/s（8.0）；余弦/KL 是漂移检查。"
+    },
+    {
+     "name": "Chip Dispatch — OpenAI-Written Kernels Hit 97% Roofline on Etched's AI Chip",
+     "url": "https://chipdispatch.com/articles/etched-s-chip-hits-97-of-roofline-with-openai-written-kernels",
+     "note": "2026-12-19。未点名模型与芯片，未披露商业条款或独立基准；roofline 是天花板，不是吞吐保证。"
+    },
+    {
+     "name": "DataCenterFeed — OpenAI Says Its Models Wrote an Inference Kernel for Etched's Unfamiliar Chip to 97% of Roofline in 28 Hours",
+     "url": "https://datacenterfeed.com/article/openai-models-etched-inference-kernel-97-percent-roofline-december-2026",
+     "note": "2026-12-19。所有性能数字的唯一来源是 OpenAI，无独立基准；属于内核与模型层面的收益，不是系统整体吞吐、功耗或成本。"
+    },
+    {
+     "name": "Techmeme — OpenAI says its models can write inference software for unfamiliar chips (2026-12-18 archive)",
+     "url": "https://www.techmeme.com/261218/p44",
+     "note": "2026-12-18。反应汇总，含 Etched 联合创始人 Gavin Uberti 的 X 帖：不到两天为 Kimi 与 DeepSeek 做出内核。"
+    },
+    {
+     "name": "Interesting Engineering — OpenAI models get unfamiliar chips to 97% of peak speed in 28 hours",
+     "url": "https://interestingengineering.com/ai-robotics/openai-models-etched-chips-97-percent-roofline-28-hours",
+     "note": "2026-12-19。早期合作结果，未展示所有硬件平台上的表现。"
+    },
+    {
+     "name": "Sanctity AI — OpenAI's models wrote kernels for a chip absent from their training data, reaching 97% of ceiling",
+     "url": "https://www.sanctity.ai/signal/openai-etched-kernels-e164",
+     "note": "2026-12-18。97% 是相对 OpenAI 自估的天花板，而非独立天花板。"
+    },
+    {
+     "name": "AI Frontier Post — OpenAI's models wrote a kernel for a chip they'd never seen — and hit 97% of its speed ceiling in 28 hours",
+     "url": "https://aifrontierpost.com/articles/openai-etched-kimi-k3-kernel-97-roofline-28-hours-dec18/",
+     "note": "2026-12-18。缺少模型身份、算力预算与绝对吞吐，只有相对提升。"
+    },
+    {
+     "name": "Singularity.Kiwi — OpenAI's Models Wrote Inference Software for a Chip They'd Never Seen",
+     "url": "https://singularity.kiwi/openai-etched-kernel-97-roofline-2026/",
+     "note": "2026-12-20。两家公司自报的基准，无独立复现，『估算值的97%』。"
+    },
+    {
+     "name": "Sulat — OpenAI's models wrote a Kimi K3 kernel for Etched's chip",
+     "url": "https://news.sulat.com/2026/12/19/openai-etched-kernels/",
+     "note": "2026-12-19。Etched 8月7亿美元、210亿美元估值（Jane Street 领投），首批机架出货。"
+    },
+    {
+     "name": "Etched (GlobeNewswire) — Etched raises $300M at a $10.3B Valuation to Scale Production of Frontier Scale Inference Hardware",
+     "url": "https://www.globenewswire.com/news-release/2026/07/23/3332366/0/en/etched-raises-300m-at-a-10-3-billion-valuation-to-scale-production-of-frontier-scale-inference-hardware.html",
+     "note": "2026-07-23。C 轮由红杉领投，a16z、Jane Street、Diffusion、SK海力士参与；员工400人，来自英伟达、博通、谷歌 TPU、SK海力士。"
+    },
+    {
+     "name": "TechCrunch — AI chip startup Etched defies skeptics, hits $10.3B valuation from big-name investors",
+     "url": "https://techcrunch.com/2026/07/23/ai-chip-startup-etched-defies-skeptics-hits-10-3b-valuation-from-big-name-investors/",
+     "note": "2026-07-23。2022年三名哈佛辍学生创办；3亿美元 C 轮、103亿美元估值；已获10亿美元订单；首批系统测试中。"
+    },
+    {
+     "name": "Sequoia Capital — Partnering with Etched: Building the Inference Machine",
+     "url": "https://sequoiacap.com/article/partnering-with-etched-building-the-inference-machine",
+     "note": "2026-07-23。领投3亿美元 C 轮（投前100亿美元），Jane Street、a16z、Diffusion、SK海力士参与。"
+    },
+    {
+     "name": "The Guru (Korea) — SK hynix invests in US inference-chip startup Etched",
+     "url": "https://www.theguru.co.kr/news/article.html?no=104870",
+     "note": "2026-07-24。SK海力士参与 C 轮（个别投资额未公开）；CEO Robert Wachen 对彭博称测试阶段共10亿美元销售合同。"
+    },
+    {
+     "name": "Financial News (Newsis) — Etched, backed by SK hynix, doubles valuation in seven months",
+     "url": "https://www.fnnews.com/news/202607241406409658",
+     "note": "2026-07-24。台积电首次生产； rack 订单10亿美元以上（尚非营收）；独立性能验证与量产仍是课题。"
+    },
+    {
+     "name": "VLSI Korea — Etched at $21B: Anatomy of a Transformer-Only Chip Valuation",
+     "url": "https://www.vlsi.kr/en/etched-ai-chip-deep-dive-en/",
+     "note": "2026-10-19。2026-08-18 D 轮7亿美元、210亿美元估值（Jane Street 领投），Sohu 采用台积电 N4P，首批机架交付 Jane Street，10亿美元以上合同。"
+    },
+    {
+     "name": "AI Wiki — Etched Sohu",
+     "url": "https://aiwiki.ai/wiki/etched_sohu",
+     "note": "2024-06-25 发布，台积电4纳米（2026 A0 为 N4P），144GB HBM3E，8芯片服务器；『Llama-3 70B 每秒50万 token』『8颗 Sohu 等于160张 H100』为公司说法，无独立验证；峰值 FLOPS 未公开；The Register 估算约4TB/s；首批机架出货（条目记为2026年8月）。"
+    },
+    {
+     "name": "Aquanode — Etched Sohu vs NVIDIA: Claims, Status, Facts (2026)",
+     "url": "https://www.aquanode.io/blog/etched-sohu-vs-nvidia",
+     "note": "2026-10-08。Etched 硬件无独立基准；厂商未公开内存容量与带宽；2024年规格说法未必描述2026年机架产品。"
+    },
+    {
+     "name": "Pedien — Korea's NPU software ecosystem and the real bottleneck of CUDA dependence: switching cost",
+     "url": "https://www.pedien.com/html/view.php?idx=1248953",
+     "note": "2026-11-24。K-Cloud 每项目10→39.9PF；2026年6月 KT Cloud 以 Rebellions NPU 公共服务获 CSAP（韩国 NPUaaS 首个）；2030年培育5家 AI 芯片独角兽目标；CUDA 转换成本与模型覆盖率为瓶颈；Rebellions 与 FuriosaAI 各自做编译器。"
+    },
+    {
+     "name": "VLSI Korea — The AI chip race is decided by the software platform, not the chip",
+     "url": "https://www.vlsi.kr/ko/ai-chip-software-platform-decides-ko/",
+     "note": "2026-11-07。英伟达护城河是 CUDA Toolkit、cuDNN、TensorRT、分析器、容器组成的完整栈；韩国 NPU 企业以有限且有文档的软件路径竞争。"
+    },
+    {
+     "name": "NQ Brief — Rebellion and FuriosaAI show inference NPU cards and servers in Seoul",
+     "url": "https://nqbrief.com/ko/tech/rebellion-furiosaai-inference-npu-seoul/",
+     "note": "2026-10-17。Rebel100 把4个计算 chiplet 与144GB HBM3E 结合；FuriosaAI Renegeade 48GB HBM3。"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "OpenAI — From better models to faster inference with Etched",
+    "url": "https://openai.com/index/faster-inference-with-etched/",
+    "note": "2026-12-18。仅凭 Etched 编程模型与架构文档，模型写出 Kimi-K3 Gated MLA 内核，28小时优化到 roofline 97%、余弦相似度超过0.999；在工程师与 AI 智能体优化过的 Kimi-K3-2.8T 上，每芯片 prefill 30小时 +14.2%（图注 14.21%）；DeepSeek-V3.1 671B 解码 C=1 +27%、C=16 +49%、C=256 +116%（KL 散度 ≤0.015）；Kimi KDA 解码 C=8 +21.25%；架构在训练数据之外；未公开模型与芯片名称。"
+   },
+   {
+    "name": "anotherdns — OpenAI's kernels hit 97% of Etched's roofline. Nobody outside can check it.",
+    "url": "https://anotherdns.com/blog/etched-97-roofline-claim-decomposed",
+    "note": "2026-12-19。四项结果表；缺少模型/芯片名称、绝对吞吐、尝试次数与算力预算；roofline 分母未公开；外部估算 The Register 约4TB/s、2026年规格表约4,800GB/s、按20倍主张反推约9.7PFLOPS FP8；AMD 44~70% 差距；B200 1,100~1,400TFLOPS（2,250）、HBM 6.8~7.1TB/s（8.0）；余弦/KL 是漂移检查。"
+   },
+   {
+    "name": "Chip Dispatch — OpenAI-Written Kernels Hit 97% Roofline on Etched's AI Chip",
+    "url": "https://chipdispatch.com/articles/etched-s-chip-hits-97-of-roofline-with-openai-written-kernels",
+    "note": "2026-12-19。未点名模型与芯片，未披露商业条款或独立基准；roofline 是天花板，不是吞吐保证。"
+   },
+   {
+    "name": "DataCenterFeed — OpenAI Says Its Models Wrote an Inference Kernel for Etched's Unfamiliar Chip to 97% of Roofline in 28 Hours",
+    "url": "https://datacenterfeed.com/article/openai-models-etched-inference-kernel-97-percent-roofline-december-2026",
+    "note": "2026-12-19。所有性能数字的唯一来源是 OpenAI，无独立基准；属于内核与模型层面的收益，不是系统整体吞吐、功耗或成本。"
+   },
+   {
+    "name": "Techmeme — OpenAI says its models can write inference software for unfamiliar chips (2026-12-18 archive)",
+    "url": "https://www.techmeme.com/261218/p44",
+    "note": "2026-12-18。反应汇总，含 Etched 联合创始人 Gavin Uberti 的 X 帖：不到两天为 Kimi 与 DeepSeek 做出内核。"
+   },
+   {
+    "name": "Interesting Engineering — OpenAI models get unfamiliar chips to 97% of peak speed in 28 hours",
+    "url": "https://interestingengineering.com/ai-robotics/openai-models-etched-chips-97-percent-roofline-28-hours",
+    "note": "2026-12-19。早期合作结果，未展示所有硬件平台上的表现。"
+   },
+   {
+    "name": "Sanctity AI — OpenAI's models wrote kernels for a chip absent from their training data, reaching 97% of ceiling",
+    "url": "https://www.sanctity.ai/signal/openai-etched-kernels-e164",
+    "note": "2026-12-18。97% 是相对 OpenAI 自估的天花板，而非独立天花板。"
+   },
+   {
+    "name": "AI Frontier Post — OpenAI's models wrote a kernel for a chip they'd never seen — and hit 97% of its speed ceiling in 28 hours",
+    "url": "https://aifrontierpost.com/articles/openai-etched-kimi-k3-kernel-97-roofline-28-hours-dec18/",
+    "note": "2026-12-18。缺少模型身份、算力预算与绝对吞吐，只有相对提升。"
+   },
+   {
+    "name": "Singularity.Kiwi — OpenAI's Models Wrote Inference Software for a Chip They'd Never Seen",
+    "url": "https://singularity.kiwi/openai-etched-kernel-97-roofline-2026/",
+    "note": "2026-12-20。两家公司自报的基准，无独立复现，『估算值的97%』。"
+   },
+   {
+    "name": "Sulat — OpenAI's models wrote a Kimi K3 kernel for Etched's chip",
+    "url": "https://news.sulat.com/2026/12/19/openai-etched-kernels/",
+    "note": "2026-12-19。Etched 8月7亿美元、210亿美元估值（Jane Street 领投），首批机架出货。"
+   },
+   {
+    "name": "Etched (GlobeNewswire) — Etched raises $300M at a $10.3B Valuation to Scale Production of Frontier Scale Inference Hardware",
+    "url": "https://www.globenewswire.com/news-release/2026/07/23/3332366/0/en/etched-raises-300m-at-a-10-3-billion-valuation-to-scale-production-of-frontier-scale-inference-hardware.html",
+    "note": "2026-07-23。C 轮由红杉领投，a16z、Jane Street、Diffusion、SK海力士参与；员工400人，来自英伟达、博通、谷歌 TPU、SK海力士。"
+   },
+   {
+    "name": "TechCrunch — AI chip startup Etched defies skeptics, hits $10.3B valuation from big-name investors",
+    "url": "https://techcrunch.com/2026/07/23/ai-chip-startup-etched-defies-skeptics-hits-10-3b-valuation-from-big-name-investors/",
+    "note": "2026-07-23。2022年三名哈佛辍学生创办；3亿美元 C 轮、103亿美元估值；已获10亿美元订单；首批系统测试中。"
+   },
+   {
+    "name": "Sequoia Capital — Partnering with Etched: Building the Inference Machine",
+    "url": "https://sequoiacap.com/article/partnering-with-etched-building-the-inference-machine",
+    "note": "2026-07-23。领投3亿美元 C 轮（投前100亿美元），Jane Street、a16z、Diffusion、SK海力士参与。"
+   },
+   {
+    "name": "The Guru (Korea) — SK hynix invests in US inference-chip startup Etched",
+    "url": "https://www.theguru.co.kr/news/article.html?no=104870",
+    "note": "2026-07-24。SK海力士参与 C 轮（个别投资额未公开）；CEO Robert Wachen 对彭博称测试阶段共10亿美元销售合同。"
+   },
+   {
+    "name": "Financial News (Newsis) — Etched, backed by SK hynix, doubles valuation in seven months",
+    "url": "https://www.fnnews.com/news/202607241406409658",
+    "note": "2026-07-24。台积电首次生产； rack 订单10亿美元以上（尚非营收）；独立性能验证与量产仍是课题。"
+   },
+   {
+    "name": "VLSI Korea — Etched at $21B: Anatomy of a Transformer-Only Chip Valuation",
+    "url": "https://www.vlsi.kr/en/etched-ai-chip-deep-dive-en/",
+    "note": "2026-10-19。2026-08-18 D 轮7亿美元、210亿美元估值（Jane Street 领投），Sohu 采用台积电 N4P，首批机架交付 Jane Street，10亿美元以上合同。"
+   },
+   {
+    "name": "AI Wiki — Etched Sohu",
+    "url": "https://aiwiki.ai/wiki/etched_sohu",
+    "note": "2024-06-25 发布，台积电4纳米（2026 A0 为 N4P），144GB HBM3E，8芯片服务器；『Llama-3 70B 每秒50万 token』『8颗 Sohu 等于160张 H100』为公司说法，无独立验证；峰值 FLOPS 未公开；The Register 估算约4TB/s；首批机架出货（条目记为2026年8月）。"
+   },
+   {
+    "name": "Aquanode — Etched Sohu vs NVIDIA: Claims, Status, Facts (2026)",
+    "url": "https://www.aquanode.io/blog/etched-sohu-vs-nvidia",
+    "note": "2026-10-08。Etched 硬件无独立基准；厂商未公开内存容量与带宽；2024年规格说法未必描述2026年机架产品。"
+   },
+   {
+    "name": "Pedien — Korea's NPU software ecosystem and the real bottleneck of CUDA dependence: switching cost",
+    "url": "https://www.pedien.com/html/view.php?idx=1248953",
+    "note": "2026-11-24。K-Cloud 每项目10→39.9PF；2026年6月 KT Cloud 以 Rebellions NPU 公共服务获 CSAP（韩国 NPUaaS 首个）；2030年培育5家 AI 芯片独角兽目标；CUDA 转换成本与模型覆盖率为瓶颈；Rebellions 与 FuriosaAI 各自做编译器。"
+   },
+   {
+    "name": "VLSI Korea — The AI chip race is decided by the software platform, not the chip",
+    "url": "https://www.vlsi.kr/ko/ai-chip-software-platform-decides-ko/",
+    "note": "2026-11-07。英伟达护城河是 CUDA Toolkit、cuDNN、TensorRT、分析器、容器组成的完整栈；韩国 NPU 企业以有限且有文档的软件路径竞争。"
+   },
+   {
+    "name": "NQ Brief — Rebellion and FuriosaAI show inference NPU cards and servers in Seoul",
+    "url": "https://nqbrief.com/ko/tech/rebellion-furiosaai-inference-npu-seoul/",
+    "note": "2026-10-17。Rebel100 把4个计算 chiplet 与144GB HBM3E 结合；FuriosaAI Renegeade 48GB HBM3。"
+   }
+  ]
+ },
+ {
   "id": "channelview-fire-ethylene-33-1125-20261220",
   "category": "trade",
   "title": "Channelview火灾——33.5美分与每吨1,125美元",
