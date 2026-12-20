@@ -72,10 +72,10 @@ def article_ld(site, a, lang):
         "inLanguage": meta["htmlLang"],
         "author": author_node,
         "publisher": {
-            "@type": "Organization",
+            "@type": "NewsMediaOrganization",
             "name": name,
             "url": f"{BASE}/",
-            "logo": {"@type": "ImageObject", "url": f"{BASE}/assets/img/og.png", "width": 1200, "height": 630},
+            "logo": {"@type": "ImageObject", "url": f"{BASE}/assets/img/logo-masthead.png", "width": 1344, "height": 756},
         },
         "articleSection": cat.get("label") or a.get("category") or "",
         "keywords": ", ".join(a.get("tags") or []),
@@ -206,11 +206,11 @@ def website_ld(site, lang):
         "name": name,
         "inLanguage": lang_meta(lang)["htmlLang"],
         "publisher": {
-            "@type": "Organization",
+            "@type": "NewsMediaOrganization",
             "@id": f"{BASE}/#organization",
             "name": name,
             "url": f"{BASE}/",
-            "logo": {"@type": "ImageObject", "url": f"{BASE}/assets/img/og.png", "width": 1200, "height": 630},
+            "logo": {"@type": "ImageObject", "url": f"{BASE}/assets/img/logo-masthead.png", "width": 1344, "height": 756},
         },
     }
     alt = brand.get("nameKo") or brand.get("name")

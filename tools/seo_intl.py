@@ -40,6 +40,18 @@ DESC_RE = re.compile(r'<meta name="description" content="([^"]*)">')
 ROBOTS_RE = re.compile(r'<meta name="robots" content="([^"]*)">')
 VIEWPORT_RE = re.compile(r'<meta name="viewport" content="[^"]*">')
 ROBOTS_LARGE = '<meta name="robots" content="max-image-preview:large">'
+ICON_RE = re.compile(r'<link rel="icon"[^>]*>')
+PNG_ICON_MARK = "favicon-32x32.png"
+
+
+def png_icon_links(prefix: str) -> str:
+    """정식 IB 로고(2026-12-21 승인) PNG 파비콘·apple-touch-icon 링크. 기존 favicon.svg 와 병행합니다."""
+    return (
+        f'<link rel="icon" type="image/png" sizes="32x32" href="{prefix}assets/img/favicon-32x32.png">\n'
+        f'<link rel="icon" type="image/png" sizes="16x16" href="{prefix}assets/img/favicon-16x16.png">\n'
+        f'<link rel="icon" type="image/png" sizes="192x192" href="{prefix}assets/img/favicon-192.png">\n'
+        f'<link rel="apple-touch-icon" sizes="180x180" href="{prefix}assets/img/apple-touch-icon.png">'
+    )
 
 
 VERIFY_RE = re.compile(r"^(google|naver)[0-9a-z]+\.html$")
@@ -145,6 +157,19 @@ def check_file(relpath: str, fix: bool) -> tuple[list[str], list[str]]:
             if anchor:
                 src = src.replace(anchor.group(0), anchor.group(0) + "\n" + ROBOTS_LARGE, 1)
             fixed.append("max-image-preview")
+
+    # 1c) 정식 PNG 로고 아이콘 — favicon.svg(기존)와 병행. 32x32·16x16·192·apple-touch-icon.
+    if PNG_ICON_MARK not in src:
+        issues.append(f"{relpath}: PNG 파비콘·apple-touch-icon 링크 없음")
+        if fix:
+            depth = relpath.replace(os.sep, "/").count("/")
+            links = png_icon_links("../" * depth)
+            m = ICON_RE.search(src)
+            if m:
+                src = src.replace(m.group(0), m.group(0) + "\n" + links, 1)
+            elif "</head>" in src:
+                src = src.replace("</head>", links + "\n</head>", 1)
+            fixed.append("png-icons")
 
     # 2) og:image
     m = OGIMG_RE.search(src)
