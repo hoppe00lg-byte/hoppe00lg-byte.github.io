@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1013" viewBox="0 0 1800 1013" role="img" aria-labelledby="title desc">
+<title id="title">인사이트 브리프 활성 사용자 성장 그래프</title>
+<desc id="desc">전체 418명에서 824명으로 97.1% 증가, 한국 106명에서 182명으로 71.7% 증가, 미국 148명에서 229명으로 54.7% 증가</desc>
+<rect width="1800" height="1013" fill="#ffffff"/>
+<style>
+text{font-family:Pretendard,'Noto Sans KR',sans-serif;fill:#17140f}
+.kicker{font-size:30px;font-weight:800;fill:#1455a3;letter-spacing:2px}
+.h{font-size:64px;font-weight:800}
+.sub{font-size:32px;fill:#5c6672}
+.label{font-size:34px}
+.val{font-size:34px;fill:#5c6672}
+.big{font-size:40px;font-weight:800}
+.axis{font-size:24px;fill:#7a8492}
+.note{font-size:24px;fill:#7a8492}
+.grid{stroke:#d9dee6;stroke-width:1}
+.old{fill:#d8dee8}.new{fill:#1455a3}
+</style>
+<text x="90" y="70" class="kicker">INSIGHT BRIEF</text>
+<text x="90" y="145" class="h">활성 사용자, 한 주 만에 거의 2배</text>
+<text x="90" y="198" class="sub">전체 418명 → 824명 (+97.1%) · 한국 독자도 106명 → 182명 (+71.7%)</text>
+<!-- grid: x=360 is 0, scale 1.25 px per user, max 900 -->
+<g class="grid"><path d="M360 250V860M610 250V860M860 250V860M1110 250V860M1360 250V860M360 860H1700"/></g>
+<g class="axis"><text x="352" y="900">0</text><text x="585" y="900">200</text><text x="835" y="900">400</text><text x="1085" y="900">600</text><text x="1335" y="900">800</text></g>
+<text x="90" y="345" class="label">전체 활성 사용자</text>
+<rect x="360" y="262" width="523" height="58" class="old"/><text x="898" y="303" class="val">418</text>
+<rect x="360" y="330" width="1030" height="58" class="new"/><text x="1405" y="373" class="big">824  +97.1%</text>
+<text x="255" y="545" class="label">한국</text>
+<rect x="360" y="462" width="133" height="58" class="old"/><text x="508" y="503" class="val">106</text>
+<rect x="360" y="530" width="228" height="58" class="new"/><text x="603" y="573" class="big">182  +71.7%</text>
+<text x="255" y="745" class="label">미국</text>
+<rect x="360" y="662" width="185" height="58" class="old"/><text x="560" y="703" class="val">148</text>
+<rect x="360" y="730" width="286" height="58" class="new"/><text x="661" y="773" class="big">229  +54.7%</text>
+<rect x="1430" y="742" width="54" height="24" class="old"/><text x="1498" y="764" class="label">12월 7~13일</text>
+<rect x="1430" y="790" width="54" height="24" class="new"/><text x="1498" y="812" class="label">12월 14~20일</text>
+<text x="90" y="950" class="note">Google Analytics 활성 사용자 기준 · 2026년 12월 14~20일, 전주(12월 7~13일) 대비</text>
+<text x="90" y="988" class="note">Microsoft Clarity 세션도 같은 흐름: 562건, 전주 대비 +90.5% (12월 13~19일)</text>
+</svg>
