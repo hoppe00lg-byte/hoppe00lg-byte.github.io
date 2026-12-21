@@ -1,0 +1,557 @@
+{
+ "articleId": "artex-ai-hacking-457-91x-67000-20261221",
+ "lang": [
+  "en",
+  "zh",
+  "ja"
+ ],
+ "sourceHash": "6bbedcb01941",
+ "generatedAt": "2026-12-21T22:15:00+09:00",
+ "note": "인사이트 브리프 편집실 AI·테크팀이 en·zh·ja를 직접 작성(기계번역 미사용).",
+ "en": {
+  "title": "457 AI-assisted attacks, 91-fold — admin access in three hours",
+  "deck": "457 attacks, 91-fold, 67,000 people. AI-assisted intrusions CrowdStrike responded to rose from 5 in July to 457 in November, 91 times more and 48% of the intrusions it handled that month, while 67,000 people's personal data was stolen from seven South Korean financial companies. This article traces how ARTEX, an open-source framework published for security testing, moved the barrier to attack from skill to model fees — and where defenders remain tied to human confirmation speed.",
+  "summary": [
+   "ARTEX, an open-source tool for security checks, was used to steal 67,000 people's data at seven South Korean firms.",
+   "AI-assisted intrusions CrowdStrike responded to rose from 5 in July to 457 in November, a 91-fold jump.",
+   "Initial targeting to admin access took under three hours; the police task force grew from 28 to 43."
+  ],
+  "tags": [
+   "ARTEX",
+   "AI hacking",
+   "agentic attacks",
+   "DeepSeek",
+   "CrowdStrike",
+   "FBI",
+   "Financial Security Institute",
+   "data breach",
+   "Shinhan Bank",
+   "Yegaram Savings Bank",
+   "Hyundai Capital",
+   "voice phishing",
+   "PIPA"
+  ],
+  "cover": {
+   "label": "AI hacking ARTEX",
+   "word": "91-fold"
+  },
+  "author": "INSIGHT BRIEF Editorial Desk",
+  "authorRole": "AI & Tech Desk",
+  "body": "Evidence in the theft of personal data from 67,000 people at seven South Korean financial companies came not from malware written by the attackers but from an open-source framework published on GitHub to help companies check their own security (FBI IC3, Nov 13, 2026; Wall Street Journal, Dec 20, 2026). ARTEX does not reason on its own. It calls external large language models (LLMs) to plan, then splits vulnerability scanning and intrusion among several agents. Released on GitHub on July 26, the tool was used two months later against seven South Korean financial firms, and five months later 48% of the intrusions CrowdStrike handled in November were recorded as AI-assisted cases.\n\n![Three men sit at desks in a security operations centre at dusk, each watching a monitor; green lights from server racks glow behind a glass wall on the left and city lights appear through the windows on the right. Network topology diagrams and graphs fill the nearest screens.](assets/img/articles/artex-ai-hacking-457-91x-67000-20261221.jpg)\n\n## From 5 to 457 cases in five months\n\nIn figures CrowdStrike published on Dec 9, the \"AI-assisted intrusions\" it responded to numbered 5 in July and 457 in November. That is 91 times more in five months and 48% of the intrusions it handled that month. Of the LLM-assisted intrusions it logged since December 2025, 88% came after October 1 (CrowdStrike, Dec 9 and 17, 2026). Over the same period its threat intelligence team tracked a campaign by the China-linked group VAPOR PANDA using ARTEX to target some 290 organizations in roughly 60 countries. Targets included foreign ministries, defence and semiconductor firms, about 100 think tanks, and 19 US pharma, defence, nuclear and financial organizations (Dataconomy, Dec 17, 2026; CrowdStrike, Oct 29, 2026).\n\nHumans typed very few commands. CrowdStrike counted one operator issuing about 200 short instructions in Chinese, while agents made 357,953 LLM calls across 9,068 sessions. In the fastest cases they found high- or critical-severity vulnerabilities in 11 minutes to 2.5 hours and obtained code execution in 6 to 16 hours. Transcripts recovered from one host showed about 29 billion input tokens processed over nine days; CrowdStrike estimated that would cost $1,400 to $2,800 at public DeepSeek prices (Dataconomy, Dec 17, 2026).\n\nFBI figures show where that speed ends. In a Nov 13 flash alert, the FBI's Internet Crime Complaint Center (IC3) said some ARTEX intrusions went \"from initial targeting to privileged access in under three hours.\" CrowdStrike said some cases reached initial access in under four minutes and began notable data exfiltration within 12 minutes of initial access. 83% of its cases began at the internet-facing application layer and 95% spanned multiple security domains (CrowdStrike, Dec 9, 2026).\n\n| Item | Value | As of |\n| --- | --- | --- |\n| AI-assisted intrusions CrowdStrike responded to | 5 in July → 457 in November (91x) | 2026-12-09 |\n| Share of November intrusions that were AI-assisted | 48% | 2026-12-17 |\n| Share of LLM-assisted intrusions after Oct 1 | 88% | 2026-12-17 |\n| Initial targeting to privileged access (some cases) | under 3 hours | 2026-11-13 |\n| Fastest initial access and start of exfiltration | under 4 minutes, 12 minutes | 2026-12-09 |\n| Targets in one campaign | about 290 organizations, about 60 countries | 2026-12-17 |\n| Input tokens processed in 9 days and estimated cost | about 29 billion, $1,400–2,800 | 2026-12-17 |\n\n![The left bars show AI-assisted intrusions CrowdStrike responded to rising from 5 in July to 457 in November; the right bars show ARTEX servers growing from 600 in October to 9,858 in early December, with about 12,000 copycats. FBI counted more than 1,600 publicly exposed consoles in early November.](assets/img/articles/artex-ai-hacking-457-91x-67000-20261221-chart.png)\n\n## One open-source framework: 29 billion tokens in nine days\n\nARTEX is not a trained AI. It is closer to a published playbook for automating penetration testing. Its developer is \"Autumn-27\" (Li Puhua), a detection engineer at the Chinese security firm ThreatBook, and it was released on July 26 under the AGPL-3.0 licence. Inside, planner agents break down goals and worker agents run commands, calling out to external models including Anthropic's Claude, OpenAI's GPT, DeepSeek, GLM, Grok and Kimi (FBI IC3, Nov 13, 2026; Baidu Baike). The FBI said its GitHub stars reached 1,500–2,000 within 10 weeks of release.\n\nDownloads surged further after it won the \"Agent+\" security challenge hosted by China's Baidu on Sept 3. After reports of abuse, the developer and ThreatBook took the repository down on Oct 8, but copies, forks and Korean-language versions had already spread (Baidu Baike). By early November the FBI counted more than 1,600 publicly exposed ARTEX consoles. Group-IB, the Singapore-based security firm cited by Forbes, counted servers growing from 600 in October to 9,858 in early December, with about 12,000 copycats available for download (Forbes, Dec 10, 2026). ThreatBook said in a Dec 3 FAQ that it runs a separate commercial edition, ARTEX Pro, and that backdoored copies circulated after the repository was removed.\n\nThe cost of the model attached to the agents explains most of the price of an attack. The FBI said Chinese models were most common on attacker instances, with DeepSeek Flash family models dominant because they are cheap and show few observable guardrails when framed as penetration testing. According to Forbes, Anthropic and OpenAI restricted their most powerful models to vetted organizations and blocked security testing on consumer versions, while Chinese companies were slower to act. DeepSeek did not respond to questions, and its policy document this month said it sets \"external safety guardrails\" without saying how they apply to hackers (Forbes, Dec 10, 2026).\n\n> \"Find Windows machines in the domain without Falcon, judging by tasklist and folder listings.\"\n> — CrowdStrike, Oct 29, 2026 (instruction in Chinese from the VAPOR PANDA operator to ARTEX agents)\n\nThreatBook CEO Feng Xue told the Wall Street Journal that ARTEX lets a user without advanced hacking skills do in hours what a skilled team would take days to do, and that it is \"being used broadly on both sides.\" The original aim, he said, was to help companies find weaknesses in their own systems before hackers do (Silicon Report, Dec 21, 2026; The Herald Business, Dec 20, 2026).\n\n## Seven South Korean financial firms, Sept 27 to Oct 1\n\nSouth Korea became one of the first large-scale cases of AI-driven intrusion against the global financial system. According to financial authorities and police, seven firms were attacked between Sept 27 and Oct 1: Shinhan Bank, KB Kookmin Bank, Hana Bank, BNK Busan Bank, Yegaram Savings Bank, Welcome Savings Bank and Hyundai Capital. The FBI put the data exposure at about 67,000 people, police and the Wall Street Journal at 68,000, and a Korea Herald tally cited by domestic media at 66,000 individuals plus 2,200 corporate records. Individual figures were also disclosed: 25,729 at Shinhan, about 40,000 at Yegaram and 89 at Hana (Solution News, Oct 8, 2026). Some customers' annual income and personal loan limits were among the leaked data, raising fears of voice phishing (Financial News, Oct 7, 2026).\n\nTraces piled up on several layers. Financial authorities identified 33 attack IP addresses, 28 after deduplication, across 12 countries. Of 52 ARTEX servers published by the US threat-analysis firm Team Cymru, 45 were in the US, five in Hong Kong and two in China, with 40 US servers clustered at one Los Angeles hosting provider (Kyunghyang Shinmun, Oct 6, 2026). Moon Jong-hyun, centre head at Genians, confirmed a Chinese phrase, \"ARTEX, autonomous penetration testing console,\" in the title of a command-and-control server's web page (Solution News, Oct 8, 2026). The National Office of Investigation booked the case under the Information and Communications Network Act, expanded its task force from 28 to 43 people, and asked the Financial Services Commission whether the case falls under the Major Crimes Investigation Agency and whether the affected systems are electronic financial infrastructure (Yonhap, Oct 6, 2026; Newsis, Oct 9, 2026).\n\nWhat was breached was not the bank's core but outward-facing business portals. The Financial Security Institute said the attack was credential stuffing — replaying IDs and passwords leaked elsewhere at scale — and that losses differed between firms with multi-factor authentication and those without. A loan-agent lookup service at Shinhan and a home-loan agent lookup page at Hyundai Capital were hit. An FSI official said AI was used, but \"AI did not move independently without human involvement; the attacker used AI as a tool\" (Solution News, Oct 8, 2026).\n\nSouth Korean rules mostly point at those who build AI and those who hold the data. Article 40 of the Enforcement Decree of the Personal Information Protection Act requires notice and a report to the Personal Information Protection Commission or the Korea Internet & Security Agency within 72 hours of learning that personal data of 1,000 or more people leaked or that an external illegal access occurred. MSIT Notices 79 and 80, issued Dec 18, set safety and high-impact AI duties for domestic AI providers. ARTEX, by contrast, was public code downloaded from GitHub abroad, and the models were APIs of foreign providers. The reach of domestic rules and the origin of the attack were different from the start.\n\n| Item | Value | As of |\n| --- | --- | --- |\n| Affected financial firms | 7 (Shinhan, KB Kookmin, Hana, BNK Busan, Yegaram, Welcome Savings, Hyundai Capital) | 2026-10-06 |\n| Attack period | Sept 27 – Oct 1 | 2026-10-08 |\n| Data exposed | FBI about 67,000 · police and WSJ 68,000 | 2026-11-13, 12-20 |\n| Individual figures disclosed | Shinhan 25,729 · Yegaram about 40,000 · Hana 89 | 2026-10-08 |\n| IP addresses | 33 identified · 28 after deduplication · 12 countries | 2026-10-06 |\n| Investigators assigned | 28 → 43 | 2026-10-09 |\n\n## AI did not break in alone, but the numbers changed\n\nNo new technique was invented. The FBI and Microsoft said ARTEX does not create new attack methods but combines long-used penetration-testing tools and techniques to raise speed and scale. CISA likewise said agentic offensive frameworks make it possible to try more targets and more paths at once rather than changing the tactics themselves. The FSI said AI did not act on its own; the attacker used it as a tool. Kim Seung-joo, a professor at Korea University's Graduate School of Information Security, cautioned that because it is not established that ARTEX was the only tool used, one cannot conclude that Chinese AI carried out the hack (Solution News, Oct 8, 2026). The FSC said the country of an IP address can be a routing point and is not evidence of an attacker's nationality (Kyunghyang Shinmun, Oct 6, 2026).\n\nThe numbers still say something. Group-IB counted a 20-fold rise in AI attacks on financial institutions over five months in the second half of the year compared with the first half. At a South American bank in October, an agent that entered through a single malicious document spent 54 hours extracting 15.6 million financial records and 120 encrypted database passwords, cracking 11 of them. Chainalysis lost usernames, password data and live session tokens to an ARTEX attack in late October and took its tools offline for about a week (Forbes, Dec 10, 2026). On Dec 11, Microsoft said ARTEX was also being used to attack critical ASP.NET and IIS vulnerabilities including NemesIIS (CVE-2026-142748), warning that patching alone is not enough and that stolen keys and credentials must be rotated.\n\nAttribution is still open. The Wall Street Journal reported that US banks concluded with \"high probability\" that China and other state actors were behind a significant share of the surge, while some attacks came from Russia and North Korea. A Chinese Embassy spokesperson said it was \"not aware of the specifics\" and does not encourage, support or condone hacking (Silicon Report, Dec 21, 2026). Reports that vendors tied to JPMorgan Chase, Visa and Mastercard were attacked are \"suspected\" per sources and do not confirm a breach at the parent companies. South Korean police are still short of naming an attacker.\n\n## Four steps readers can check\n\n| Step | What to check | Where |\n| --- | --- | --- |\n| 1 | Notices from the seven affected financial firms, dedicated victim desks, added identity checks and voice-phishing caution | Bank notices and apps |\n| 2 | Whether you reuse a password on bank or email accounts; whether two-step verification or passkeys are on | Banking app and account security settings |\n| 3 | Whether internet-facing business portals such as loan-agent lookups or partner portals require MFA and least privilege | Company accounts and access controls, FSC checklist |\n| 4 | Whether access logs show \"artex\" in User-Agent or file names, or bursts of requests in a short time | Web server, WAF and security monitoring logs |\n| 5 | If compromise is suspected, rotate credentials and sessions, isolate, and report within 72 hours | Personal Information Protection Commission and KISA (118), FSC (1332) |\n\nA few limits. CrowdStrike's 5, 457 and 48% are its own caseload, not a share of all intrusions worldwide. South Korean victim counts vary: 67,000 from the FBI, 68,000 from police and the WSJ, and 66,000 individuals plus 2,200 corporate records in media tallies. The $1,400–2,800 is CrowdStrike's estimate at public DeepSeek prices, and ARTEX worked alongside other frameworks such as Cairn, PentAGI and HexStrike. South Korean police had a 43-person team as of Oct 9 and have not published later results. This article draws on the Dec 20 Wall Street Journal report and public FBI, CrowdStrike and Microsoft material.\n\n### Frequently asked questions\n\n**Q. What is ARTEX?**\nA. An open-source autonomous penetration-testing framework built to help companies check their own security. It has no model of its own; it attaches external large language models and assigns reconnaissance, vulnerability scanning and intrusion to several agents. It was published on GitHub on July 26, 2026 and taken down on Oct 8, but copies and derivatives keep circulating.\n\n**Q. What does the 91-fold figure compare?**\nA. AI-assisted intrusions that CrowdStrike responded to rose from 5 in July 2026 to 457 in November. It is based on that company's caseload, not a global census. In November, 48% of the intrusions it handled involved LLM assistance.\n\n**Q. How many people were affected in South Korea?**\nA. Attacks were reported between Sept 27 and Oct 1 at seven firms: Shinhan Bank, KB Kookmin Bank, Hana Bank, BNK Busan Bank, Yegaram Savings Bank, Welcome Savings Bank and Hyundai Capital. The count differs: about 67,000 by the FBI, 68,000 by police and the Wall Street Journal, and 66,000 individuals plus 2,200 corporate records by a Korea Herald tally. Annual income and loan limits were among the leaked data, raising voice-phishing concerns.\n\n**Q. Did AI hack on its own?**\nA. The Financial Security Institute said AI did not act independently without people; the attacker used AI as a tool. The FBI also sees ARTEX as combining existing penetration-testing tools rather than inventing new techniques. What changed is that one operator could run short instructions about 200 times to target some 290 organizations at once.\n\n**Q. Is my account safe?**\nA. Financial authorities said no case of money actually being taken using the leaked data has been confirmed. The affected firms said they will add identity checks for online loan applications, account openings and large transfers. Watch for calls and texts impersonating banks or authorities, and check that you do not reuse passwords on bank or email accounts and that two-step verification is on.",
+  "factCheck": {
+   "title": "Fact check & sources",
+   "note": "FBI IC3 FLASH-20261113-001 (Nov 13, 2026), 'Threat Overview of ARTEX Autonomous Penetration Testing Framework': ARTEX is an open-source, LLM-driven autonomous multi-agent penetration-testing platform written in Go. Used maliciously since at least August 2026 across finance, government, technology, defence, semiconductor, energy, healthcare, manufacturing, telecom and legal sectors worldwide. Some intrusions went from initial targeting to privileged access in under three hours. A financially motivated campaign against South Korean financial institutions exposed personal data of about 67,000 people. A ConnectWise Cloud Backup supply-chain compromise led to attempted sign-ins at more than 2,250 downstream tenants. Developer 'Autumn-27' released it in July 2026; 1,500–2,000 GitHub stars in 10 weeks; repository unavailable Oct 8, 2026. More than 1,600 publicly exposed consoles as of early November 2026. Integrates external models including Claude, GPT, DeepSeek, GLM, Grok and Kimi; DeepSeek Flash family most prevalent. FBI IC3 PSA I-120526-PSA (Dec 5, 2026): ARTEX and other 'SI' frameworks automate reconnaissance through exfiltration; since October 2026 targeting government, law enforcement and critical infrastructure globally. Indicators: 'artex' in User-Agent (e.g. artex-auth-pentest) and file names, rapid bursts, quick account creation. CrowdStrike 'The Rise of ARTEX' (Dec 9, 2026): AI-assisted intrusions up 91-fold July→November; some initial access in under 4 minutes and exfiltration within 12 minutes; 83% application layer, 62% command execution, 95% multi-domain. CrowdStrike 'VAPOR PANDA Uses AI-Driven ARTEX...' (Oct 29, 2026): from Oct 17, 2026, 200+ organizations, at least 14 countries over 11 days, 19 US organizations, planning agents consumed about 1.4 billion input tokens in one intrusion; operator instruction in Chinese to find Windows machines without Falcon by tasklist and folder listings. Dataconomy (Dec 17, 2026): 48% of November intrusions LLM-assisted, 91-fold rise, 88% of LLM-assisted intrusions logged since Dec 2025 occurred after Oct 1; VAPOR PANDA about 290 organizations in about 60 countries; one operator about 200 short Chinese instructions; 357,953 LLM calls across 9,068 sessions; high/critical vulnerabilities found in 11 minutes to 2.5 hours, code execution in 6–16 hours; one host about 29 billion input tokens over nine days = $1,400–2,800 at public DeepSeek prices; about 5,900 custom Python scripts. WSJ (Dec 20, 2026, via Investing.com, SBS, Seoul Economic Daily, Herald Business, Hankyoreh): developer Li Puhua (Li Fuhua, handle Autumn-27), ThreatBook researcher. Released July 2026; downloads surged after winning Baidu 'Agent+' contest on Sept 3; removed from GitHub in early October. Used in breach exposing 68,000 people's data at South Korean banks. Vendors linked to JPMorgan, Bank of America, Citi, Visa and Mastercard suspected (sources). JPMorgan paused some tech projects; Allstate took customer service and some sales systems offline in November. CrowdStrike 5→457 (about half), one China-based group targeted 290+ organizations in 60 countries. US banks concluded with 'high probability' that China and other state actors were behind a significant share; some attacks from Russia and North Korea; Chinese Embassy 'not aware of the specifics'. Forbes (Dec 10, 2026): Group-IB — October South American bank, 54 hours, 15.6 million financial records, 120 encrypted DB passwords, 11 cracked; AI attacks on financial organizations up 20-fold over five months vs H1 2026; ARTEX servers 600 in October → 9,858 in early December; about 12,000 copycats. Chainalysis breached late October (usernames, password data, live session tokens; tools offline about a week). Anthropic and OpenAI restricted most powerful models to vetted organizations and blocked security testing on consumer versions; Chinese companies slower. Microsoft Security Blog (Dec 11, 2026): ARTEX used against ASP.NET/IIS vulnerabilities NemesIIS (CVE-2026-142748) and CVE-2026-105519; in one campaign initial targeting to highly privileged cloud access in under three hours; patching alone insufficient, rotate keys and credentials. Microsoft (Nov 25, 2026): ARTEX uses common, pre-existing penetration-testing tools and techniques. CISA alert (Nov 30, 2026; revised Dec 8, 15): AOFs such as ARTEX, Cairn, PentAGI, HexStrike and Cyber Strike AI increase speed and scale rather than changing TTPs. ThreatBook official FAQ (Dec 3, 2026): developed July 2026, taken offline Oct 8, backdoored copies circulating, commercial ARTEX Pro, author now at RedAgents.ai. WSJ (Oct 6, 2026) and Korean reports: attacks Sept 27–Oct 1 on Shinhan, KB Kookmin, Hana, BNK Busan, Yegaram Savings, Welcome Savings and Hyundai Capital; police booked case under Information and Communications Network Act Oct 6, task force 28→43 by Oct 9; 33 IPs (28 after deduplication) across 12 countries; Team Cymru 52 servers (US 45, Hong Kong 5, China 2; 40 in LA); Genians found Chinese title 'ARTEX autonomous penetration testing console' on a C2 server; FSI cited credential stuffing, MFA gap, and 'a person used AI as a tool'; Shinhan loan-agent lookup service and Hyundai Capital home-loan agent lookup page hit; Shinhan 25,729, Yegaram about 40,000, Hana 89; Korea Herald tally 66,000 individuals plus 2,200 corporate records; leaked data included some annual income and loan limits; FSC said IP location does not establish nationality; no confirmed monetary loss. Victim count varies: FBI about 67,000 / police and WSJ 68,000 / Korea Herald 66,000 individuals plus 2,200 corporate records (noted in the body and limits paragraph). Personal Information Protection Act Enforcement Decree Article 40 (in force Nov 10, 2026): report within 72 hours to the Personal Information Protection Commission or KISA when 1,000+ people's data leaks, sensitive/unique identifier data leaks, or external illegal access occurs. MSIT Notices 79 and 80 issued Dec 18, 2026. All figures in the body rest on the sources above; CrowdStrike figures are its own caseload, and the $1,400–2,800 cost is its own estimate."
+  },
+  "sources": [
+   {
+    "name": "FBI IC3 — Threat Overview of ARTEX Autonomous Penetration Testing Framework (FLASH-20261113-001)",
+    "url": "https://www.ic3.gov/CSA/2026/261113.pdf",
+    "note": "Nov 13, 2026. Definition and timeline, under-3-hours privileged access, about 67,000 South Koreans, ConnectWise 2,250 tenants, 1,600+ exposed consoles, DeepSeek Flash prevalent, repo removed Oct 8."
+   },
+   {
+    "name": "FBI IC3 — Cyber Actors Use Super Intelligence to Automate Attacks Against US Government and Private Sector (I-120526-PSA)",
+    "url": "https://www.ic3.gov/PSA/2026/PSA261205",
+    "note": "Dec 5, 2026. ARTEX and other SI frameworks automate reconnaissance to exfiltration; targeting government, law enforcement and critical infrastructure since October; 'artex' indicators."
+   },
+   {
+    "name": "CrowdStrike — The Rise of ARTEX: How Security Leaders Must Respond",
+    "url": "https://www.crowdstrike.com/en-us/blog/rise-of-artex-how-security-leaders-must-respond/",
+    "note": "Dec 9, 2026. AI-assisted intrusions up 91-fold Jul–Nov; initial access under 4 minutes, exfiltration in 12; 83% application layer, 62% command execution, 95% multi-domain; VAPOR PANDA 200 orgs, 14 countries, 11 days."
+   },
+   {
+    "name": "CrowdStrike — VAPOR PANDA Uses AI-Driven ARTEX to Scale a Global Espionage Campaign",
+    "url": "https://www.crowdstrike.com/en-us/blog/vapor-panda-uses-artex-to-scale-global-campaign/",
+    "note": "Oct 29, 2026. From Oct 17; 200+ orgs; 19 US orgs; about 1.4 billion input tokens in one intrusion; operator instructed agents to find Windows machines without Falcon."
+   },
+   {
+    "name": "CrowdStrike — Rise of Agentic Cyberattacks (infographic)",
+    "url": "https://www.crowdstrike.com/content/dam/crowdstrike/marketing/en-us/documents/pdfs/infographics/artex-agentic-cyberattacks-infographic.pdf",
+    "note": "91-fold rise Jul–Nov; 83%, 62%, 95% figures."
+   },
+   {
+    "name": "Microsoft Security Blog — Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
+    "note": "Dec 11, 2026. ARTEX against ASP.NET/IIS flaws (NemesIIS CVE-2026-142748, CVE-2026-105519); under 3 hours to highly privileged cloud access; rotate keys and credentials after patching."
+   },
+   {
+    "name": "Microsoft Security Blog — What defenders need to know about ARTEX, the agentic AI framework threat actors abuse",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/",
+    "note": "Nov 25, 2026. ARTEX does not introduce new attack techniques; uses common, pre-existing penetration-testing tools."
+   },
+   {
+    "name": "CISA — Defending Against Malicious Use of Agentic Offensive Frameworks",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
+    "note": "Nov 30, 2026, revised Dec 8 and 15. ARTEX, Cairn, PentAGI, HexStrike, Cyber Strike AI increase speed and scale; recommendations."
+   },
+   {
+    "name": "Dataconomy — CrowdStrike: AI assisted nearly half of November cyber intrusions",
+    "url": "https://dataconomy.com/2026/12/17/crowdstrike-ai-assisted-nearly-half-of-november-cyber/",
+    "note": "Dec 17, 2026. 48% in November; 88% after Oct 1; 290 orgs in about 60 countries; about 200 prompts; 357,953 LLM calls, 9,068 sessions; 11 min–2.5 h; 6–16 h; 29 billion tokens = $1,400–2,800; 5,900 scripts."
+   },
+   {
+    "name": "Wall Street Journal — Hackers Use Chinese AI Tool to Hit South Korean Banks, Exposing New Risk",
+    "url": "https://www.wsj.com/world/asia/hackers-use-chinese-ai-tool-to-hit-south-korean-banks-exposing-new-risk-5d4d3885",
+    "note": "Oct 6, 2026. ARTEX traces in attacks on major South Korean banks; 68,000 people's data; seven firms; police cyber terror unit probe."
+   },
+   {
+    "name": "Wall Street Journal (via Investing.com) — Chinese AI hacking tool fuels surge in attacks on global banks",
+    "url": "https://www.investing.com/news/stock-market-news/chinese-ai-hacking-tool-fuels-surge-in-attacks-on-global-banks--wsj-5096982",
+    "note": "Dec 20, 2026. Developer Li Puhua, ThreatBook; July release, October removal; CrowdStrike 5→457; 68,000 South Koreans; JPMorgan/BofA/Citi/Visa/Mastercard vendors suspected; Allstate systems offline; 290 orgs in 60 countries."
+   },
+   {
+    "name": "SBS — Security Testing Tool 'Artex' Emerges as Main Weapon for Global AI Hacking",
+    "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008901888",
+    "note": "Dec 21, 2026. Li Puhua (Autumn-27); July release; Baidu win Sept 3; 68,000 South Korean bank victims; CrowdStrike 5→457."
+   },
+   {
+    "name": "Seoul Economic Daily — AI Hacking Tool Built for Security Checks Becomes Global Attack Weapon",
+    "url": "https://en.sedaily.com/world/2026/12/21/ai-hacking-tool-built-for-security-checks-becomes-global",
+    "note": "Dec 21, 2026. Summary of WSJ report; 68,000; 457 and 91-fold; 290 organizations, 60 countries."
+   },
+   {
+    "name": "Hankyoreh — 'A million hackers shake every door every second': ARTEX, the face of AI hacking that reached Korea",
+    "url": "https://www.hani.co.kr/arti/international/international_general/1292878.html",
+    "note": "Dec 20, 2026. WSJ summary; 68,000; 5→457; Baidu contest Sept 3; GitHub removal early October; JPMorgan tech projects paused; Chainalysis CISO quoted."
+   },
+   {
+    "name": "The Herald Business — Artex, built to find security flaws, becomes a hacking weapon used in 290 breaches worldwide",
+    "url": "https://biz.heraldcorp.com/article/10975324",
+    "note": "Dec 20, 2026. ThreatBook CEO Feng Xue remarks; 'used broadly on both sides'; July release, October removal; 68,000; 5→457."
+   },
+   {
+    "name": "Silicon Report — AI tool Artex is now a primary attack weapon, WSJ reports",
+    "url": "https://www.siliconreport.com/ai-tool-artex-is-now-a-primary-attack-weapon-wsj-reports",
+    "note": "Dec 21, 2026. Feng Xue, Erez Liebermann and Adam Meyers remarks; US banks' high-probability attribution; Chinese Embassy response; possible Russia and North Korea attacks."
+   },
+   {
+    "name": "Forbes — Chinese AI Hacking Tools Are Behind An Explosion In Global Cyberattacks",
+    "url": "https://www.forbes.com/cybersecurity/",
+    "note": "Dec 10, 2026 (Thomas Brewster). Group-IB South American bank 54 hours, 15.6 million records, 11 of 120 passwords cracked; 20-fold rise; ARTEX servers 600→9,858; about 12,000 copycats; Chainalysis; Anthropic/OpenAI limits vs Chinese firms."
+   },
+   {
+    "name": "Forbes Liberia (full-text syndication) — Chinese AI Hacking Tools Are Behind An Explosion In Global Cyberattacks",
+    "url": "https://forbesliberia.com/article?slug=chinese-ai-hacking-tools-are-behind-an-explosion-in-global-cyberattacks",
+    "note": "Dec 10, 2026. Full text of the Forbes report; FBI Cyber Division assistant director Jason Bilnoski quoted."
+   },
+   {
+    "name": "ThreatBook — ARTEX Official FAQ",
+    "url": "https://threatbook.io/blog/artex-official-faq-from-threatbook",
+    "note": "Dec 3, 2026. Developed July 2026; offline Oct 8; backdoored copies; commercial ARTEX Pro; author at RedAgents.ai."
+   },
+   {
+    "name": "Baidu Baike — ARTEX",
+    "url": "https://baike.baidu.com/en/item/ARTEX/6765663",
+    "note": "Released on GitHub under AGPL-3.0 on July 26, 2026; closed source Oct 8; won Baidu 'Agent+' challenge Sept 3, 2026; Korean-localized versions circulating."
+   },
+   {
+    "name": "TSecBench — ARTEX Agent Showcase (Baidu Agent+ Security Challenge 2026)",
+    "url": "https://tsecbench.zc.tencent.com/en/showcase/artex",
+    "note": "First overall in Baidu 2026 Agent+ security challenge (Sept 3, 2026); closed source announced Oct 8."
+   },
+   {
+    "name": "Yonhap — Police convert financial institution hacking case to formal investigation",
+    "url": "https://www.yna.co.kr/view/AKR20261006022251004",
+    "note": "Oct 6, 2026. Booked under Information and Communications Network Act; 28-person task force; review of referral to the Major Crimes Investigation Agency; FSC asked whether systems are electronic financial infrastructure."
+   },
+   {
+    "name": "Newsis — Police expand financial hacking investigation to 43 people",
+    "url": "https://www.newsis.com/view/NISX20261009_0003820158",
+    "note": "Oct 9, 2026. Task force 28→43; seven firms (Shinhan, KB Kookmin, Hana, BNK Busan, Yegaram, Welcome Savings, Hyundai Capital)."
+   },
+   {
+    "name": "Kyunghyang Shinmun — Authorities identify 28 attack IPs and pass them to financial firms",
+    "url": "https://www.khan.co.kr/article/202610062122015",
+    "note": "Oct 6, 2026. 33 IPs, 28 after deduplication, 12 countries; Team Cymru 52 ARTEX servers (US 45, Hong Kong 5, China 2; 40 in LA); FSC says IP location does not prove nationality."
+   },
+   {
+    "name": "Solution News — ARTEX traces in financial hacking; police task force, 12-country IP tracking",
+    "url": "https://www.solnews.co.kr/news/articleView.html?idxno=84945",
+    "note": "Oct 8, 2026. Sept 27–Oct 1 attacks; Shinhan 25,729, Yegaram about 40,000, Hana 89; Korea Herald 66,000 individuals + 2,200 corporate records; Genians C2 title in Chinese; FSI credential stuffing, MFA gap, 'person used AI as a tool'; Prof. Kim Seung-joo; FSC checklist to 500 firms; no confirmed money loss."
+   },
+   {
+    "name": "Financial News — WSJ: Chinese security AI agent abused in hacking of major Korean banks",
+    "url": "https://www.fnnews.com/news/202610070549488919",
+    "note": "Oct 7, 2026. Seven firms, about 68,000 people; annual income and personal loan limits leaked; 20+ IPs in about 10 countries."
+   },
+   {
+    "name": "E-Today — WSJ: hackers abused a Chinese AI security tool against Korean banks",
+    "url": "https://www.etoday.co.kr/news/view/2633065",
+    "note": "Oct 6, 2026. ARTEX has no native model; selects Anthropic Opus, OpenAI GPT, DeepSeek; developer Li Puhua (Autumn); seven firms; 24+ IPs in 12 countries."
+   },
+   {
+    "name": "Personal Information Protection Commission — Guidance on reporting personal data leaks (Act Art. 34, Decree Art. 40)",
+    "url": "https://pipc.go.kr/np/default/page.do?mCode=D030040000",
+    "note": "Report within 72 hours when 1,000+ people are affected, sensitive/unique identifier data leaks, or external illegal access occurs; fine up to 30 million won for failure."
+   },
+   {
+    "name": "Korean Law Information Center — Personal Information Protection Act Enforcement Decree Article 40",
+    "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1027192393",
+    "note": "In force Nov 10, 2026. Report within 72 hours to the commission or KISA."
+   }
+  ]
+ },
+ "zh": {
+  "title": "AI 黑客攻击457起、91倍 — 3小时内取得管理员权限",
+  "deck": "457起、91倍、6.7万人。CrowdStrike应对的AI辅助入侵从7月的5起增至11月的457起，激增91倍，占其当月应对入侵的48%；韩国7家金融公司有6.7万人的个人信息被盗。本文梳理以安全检测为名开源的框架ARTEX如何把攻击门槛从“技术”移到“模型使用费”，以及防御方仍被人的确认速度束缚在何处。",
+  "summary": [
+   "以安全检测为名开源的ARTEX在韩国7家金融公司窃取了6.7万人的信息。",
+   "CrowdStrike应对的AI辅助入侵从7月的5起增至11月的457起，增长91倍。",
+   "从最初瞄准到取得管理员权限不到3小时，调查人员从28人增至43人。"
+  ],
+  "tags": [
+   "ARTEX",
+   "AI 黑客攻击",
+   "智能体攻击",
+   "DeepSeek",
+   "CrowdStrike",
+   "FBI",
+   "金融安全院",
+   "个人信息泄露",
+   "新韩银行",
+   "礼佳蓝储蓄银行",
+   "现代资本",
+   "电信诈骗",
+   "个人信息保护法"
+  ],
+  "cover": {
+   "label": "AI 黑客攻击 ARTEX",
+   "word": "91倍"
+  },
+  "author": "INSIGHT BRIEF 编辑部",
+  "authorRole": "AI·科技组",
+  "body": "韩国7家金融公司发生6.7万人个人信息泄露事件，留下的痕迹并非攻击者新写的恶意软件，而是以帮助企业检查自身安全为名在GitHub上开源的框架（FBI IC3，2026年11月13日；《华尔街日报》，2026年12月20日）。ARTEX自己不思考，而是调用外部大语言模型制定计划，再把漏洞扫描和入侵分给多个智能体。该工具7月26日上线GitHub，两个月后被用来攻破韩国7家金融公司；五个月后，CrowdStrike在11月应对的入侵中有48%被记为有AI参与的案件。\n\n![黄昏时分的安保监控室，三名分析员坐在各自桌前查看显示器；左侧玻璃墙后是服务器机柜的绿色指示灯，右侧窗外亮起城市灯火，最前的屏幕显示网络拓扑图和图表。](assets/img/articles/artex-ai-hacking-457-91x-67000-20261221.jpg)\n\n## 从5起到457起，五个月增至91倍\n\nCrowdStrike（克劳德斯特赖克）12月9日公布的数据显示，该公司应对的“AI辅助入侵”7月为5起，11月为457起，五个月内增至91倍，占其11月应对总量的48%。该公司自2025年12月起记录的LLM辅助入侵中，88%发生在10月1日之后（CrowdStrike，2026年12月9日、17日）。同期其威胁情报团队追踪到，与中国有关联的组织“VAPOR PANDA”借助ARTEX针对约60个国家、290个机构展开行动。目标包括外交部、国防和半导体企业、约100家智库，以及美国制药、国防、核能和金融领域的19家机构（Dataconomy，2026年12月17日；CrowdStrike，2026年10月29日）。\n\n人直接输入的命令寥寥无几。一名运营者用中文发布了约200条简短指令，而智能体在9,068个会话中调用LLM共357,953次。最快的情况下，11分钟至2小时30分钟内发现高危或致命漏洞，6至16小时内取得代码执行权限。从一个主机恢复的记录显示，九天内处理了约290亿个输入token；CrowdStrike按DeepSeek公开价格换算，估计为1,400至2,800美元（Dataconomy，2026年12月17日）。\n\nFBI的数字显示了速度的终点。FBI互联网犯罪投诉中心（IC3）在11月13日的闪电警报中写道，部分使用ARTEX的入侵“从最初瞄准到取得管理员权限不到3小时”。CrowdStrike说，有的案件中初始访问不到4分钟，初始访问后12分钟内就开始了明显的数据外泄。其应对案件中83%始于面向互联网的应用层，95%跨越多个安全域（CrowdStrike，2026年12月9日）。\n\n| 项目 | 数值 | 基准日 |\n| --- | --- | --- |\n| CrowdStrike应对的AI辅助入侵 | 7月5起 → 11月457起（91倍） | 2026-12-09 |\n| 11月应对案件中AI辅助占比 | 48% | 2026-12-17 |\n| LLM辅助入侵中10月1日以后占比 | 88% | 2026-12-17 |\n| 从最初瞄准到管理员权限（部分） | 不到3小时 | 2026-11-13 |\n| 最快案例的初始访问、外泄开始 | 不到4分钟、12分钟 | 2026-12-09 |\n| 一次行动的目标 | 约290个机构、约60个国家 | 2026-12-17 |\n| 九天内处理的输入token与换算费用 | 约290亿个、1,400至2,800美元 | 2026-12-17 |\n\n![左图为CrowdStrike应对的AI辅助入侵从7月的5起增至11月的457起；右图为ARTEX服务器从10月的600台增至12月初的9,858台，模仿版本约1.2万个。FBI在11月初发现的公开暴露控制台超过1,600个。](assets/img/articles/artex-ai-hacking-457-91x-67000-20261221-chart.png)\n\n## 一个开源框架：九天，290亿token\n\nARTEX不是一个自己训练出来的AI，更像一份公开的渗透测试自动化编排表。开发者为中国安全公司ThreatBook（微步在线）的检测工程师“Autumn-27”（李浦华），7月26日以AGPL-3.0许可证开源。内部由拆分目标的规划器和执行命令的工作智能体组成，可选用Anthropic Claude、OpenAI GPT、DeepSeek、GLM、Grok、Kimi等外部模型（FBI IC3，2026年11月13日；百度百科）。FBI称，公开后10周内GitHub星标达到1,500至2,000个。\n\n9月3日在中国百度举办的安全竞赛“Agent+”中夺冠后，下载量进一步上升。滥用案例曝光后，开发者和微步在线于10月8日撤下代码仓库，但复制本、派生版本乃至韩语本地化版本早已扩散（百度百科）。FBI称11月初公开暴露的ARTEX控制台超过1,600个。据福布斯援引的新加坡安全公司Group-IB统计，ARTEX服务器从10月的600台增至12月初的9,858台，可下载的模仿版本约1.2万个（福布斯，2026年12月10日）。微步在线在12月3日的常见问答中说，另运营商业版ARTEX Pro，仓库下架后流传着植入后门的复制本。\n\n挂在智能体上的模型费用，解释了攻击成本的大头。FBI称，攻击者使用的实例中中国模型最多，尤其是DeepSeek Flash系列，因为便宜，且以渗透测试名义包装时几乎看不到护栏。据福布斯报道，Anthropic和OpenAI只向经审核的机构开放最强模型，并在消费级版本中屏蔽安全测试，而中国企业反应较慢。DeepSeek未回应置评，其本月早些时候发布的政策文件只称设有“外部安全护栏”，未说明如何适用于黑客（福布斯，2026年12月10日）。\n\n> “在域内寻找没装猎鹰（Falcon）的Windows机器，根据tasklist和文件夹目录判断。”\n> — CrowdStrike，2026年10月29日（VAPOR PANDA运营者向ARTEX智能体下达的中文指令）\n\n微步在线CEO薛峰对《华尔街日报》说，ARTEX让没有高级黑客技术的人也能在几小时内完成熟练团队需数日的活，并且“双方都在广泛使用”。他称最初目的是让企业赶在黑客之前检查自身系统的弱点（Silicon Report，2026年12月21日；《先驱商业》，2026年12月20日）。\n\n## 韩国7家金融公司，9月27日至10月1日\n\n韩国事件被记为AI入侵瞄准全球金融网络的首批大规模案例。据金融当局和警方，9月27日至10月1日，新韩银行、KB国民银行、韩亚银行、BNK釜山银行、礼佳蓝储蓄银行、Welcome储蓄银行和现代资本7家公司遭到攻击。泄露规模方面，FBI统计约6.7万人，警方和《华尔街日报》为6.8万人，韩国媒体援引的《韩国先驱报》统计为个人6.6万人加法人2,200条。个别数字也被公开：新韩2万5,729人、礼佳蓝约4万人、韩亚89人（Solution News，2026年10月8日）。部分客户的年收入和贷款额度包含在泄露信息中，引发电信诈骗等二次伤害担忧（《财经新闻》，2026年10月7日）。\n\n痕迹留在多个层面。金融当局掌握的攻击IP有33个，去重后为28个，涉及美国、日本、德国等12个国家。美国威胁分析公司Team Cymru公开的52台ARTEX服务器中，美国45台、香港5台、中国2台，其中40台美国服务器集中在洛杉矶同一家托管商（《京乡新闻》，2026年10月6日）。Genians中心负责人文钟铉在命令控制服务器的网页标题中确认了中文“ARTEX 自主渗透测试控制台”字样（Solution News，2026年10月8日）。韩国警察厅国家侦查本部以违反《信息通信网法》立案，将专案组从28人扩至43人，并就案件是否属于重大犯罪调查厅通报对象、被侵系统是否属于电子金融基础设施向金融委员会征询意见（韩联社，2026年10月6日；纽西斯，2026年10月9日）。\n\n被攻破的不是银行柜台核心，而是面向外部的业务窗口。金融安全院说，此次攻击是把他处泄露的账号密码批量试填的撞库攻击，多因素认证有无之间的受害程度出现分化。新韩银行的贷款招募员查询服务、现代资本的住房贷款招募员查询页面遭到攻击。金融安全院相关人士说，确实使用了AI，但“AI并非在没有人为介入下自行行动，而是黑客把AI当作工具”（Solution News，2026年10月8日）。\n\n韩国规则大多指向AI开发者和持有信息的一方。《个人信息保护法施行令》第40条规定，1,000人以上个人信息泄露或因外部非法访问导致泄露时，须在知悉后72小时内向个人信息保护委员会或韩国互联网振兴院申报。12月18日制定的科技信息通信部第79、80号告示，规定国内AI企业的安全义务和高影响AI责任。相反，ARTEX是从海外GitHub下载的公开代码，模型也是海外企业的API。国内监管能触及的地方与攻击起始的地方从一开始就不同。\n\n| 项目 | 数值 | 基准日 |\n| --- | --- | --- |\n| 受害金融公司 | 7家（新韩、KB国民、韩亚、BNK釜山、礼佳蓝、Welcome储蓄、现代资本） | 2026-10-06 |\n| 攻击时间 | 9月27日至10月1日 | 2026-10-08 |\n| 泄露规模 | FBI约6.7万人 · 警方·WSJ 6.8万人 | 2026-11-13、12-20 |\n| 已公开的个别受害 | 新韩2万5,729人 · 礼佳蓝约4万人 · 韩亚89人 | 2026-10-08 |\n| 经转IP | 共33个 · 去重后28个 · 12个国家 | 2026-10-06 |\n| 专案调查人员 | 28人 → 43人 | 2026-10-09 |\n\n## AI没有独自攻破，但数字变了\n\n并没有出现新技术。FBI和微软写道，ARTEX不创造新攻击手法，而是把长期用于渗透测试的工具和技巧组合起来，放大速度和范围。美国网络安全与基础设施安全局（CISA）也指出，智能体型攻击框架与其说改变手法本身，不如说让攻击者同时尝试更多目标和路径。金融安全院说AI并非自行行动，而是黑客的工具。高丽大学信息保护研究生院金承柱教授指出，尚不能确认ARTEX是唯一工具，因此不能断定是中国AI实施了攻击（Solution News，2026年10月8日）。金融监督院表示，IP所在国可能是绕道节点，不能作为攻击者国籍的依据（《京乡新闻》，2026年10月6日）。\n\n但数字也不是凭空而来。Group-IB统计，今年下半年五个月针对金融机构的AI攻击较上半年增加20倍。10月南美一家银行，智能体通过一份恶意文档进入后，54小时内窃取1,560万条金融记录和120个加密数据库密码，并破解了其中11个。链分析公司Chainalysis在10月底遭ARTEX攻击，用户名、密码数据和仍然有效的会话令牌被盗，工具下线约一周（福布斯，2026年12月10日）。微软12月11日说，ARTEX还被用于攻击ASP.NET和IIS的严重漏洞（包括NemesIIS，CVE-2026-142748），强调仅靠安全更新不够，还必须轮换被窃的密钥和凭据。\n\n责任归属仍未确定。《华尔街日报》报道，美国银行“以高概率”得出结论，这轮攻击激增的很大部分背后是中国及其他国家行为体，同时也有来自俄罗斯和朝鲜的攻击。中国大使馆发言人表示“不了解具体情况”，并称不鼓励、不支持、不纵容黑客行为（Silicon Report，2026年12月21日）。关于与摩根大通、Visa、万事达卡有关联的供应商遭到攻击的说法，也是引用消息源的“怀疑”，并未确认母公司被侵。韩国警方调查同样尚处查明攻击者之前。\n\n## 读者可核对的四个步骤\n\n| 步骤 | 核对什么 | 在哪里 |\n| --- | --- | --- |\n| 1 | 7家受害金融公司的公告与受害客户专线、追加身份核验、警惕电信诈骗 | 各行公告与App |\n| 2 | 银行、邮箱是否复用密码，是否开启双重验证（通行密钥） | 银行App与账户安全设置 |\n| 3 | 贷款招募员查询、合作方门户等对外业务窗口是否有多因素认证和最小权限 | 公司账号权限管理、金监院检查表 |\n| 4 | 访问日志中是否有带“artex”的User-Agent或文件名，以及短时间大量请求 | Web服务器、WAF、安全监控日志 |\n| 5 | 怀疑受害时，轮换凭据与会话、隔离，并在72小时内申报 | 个人信息保护委员会、KISA(118)、金监院(1332) |\n\n局限也写清楚。CrowdStrike的5起、457起、48%是该公司的应对案件基准，不是全球入侵总量的比例。韩国受害规模也不一致：FBI 6.7万人、警方和WSJ 6.8万人、媒体统计6.6万人加法人2,200条。1,400至2,800美元是CrowdStrike按DeepSeek公开价格计算的估计值；除ARTEX外，Cairn、PentAGI、HexStrike等框架也被使用。韩国警方调查以10月9日的43人体制为准，之后结果未公开。本文基于12月20日《华尔街日报》及FBI、CrowdStrike、微软公开材料。\n\n### 常见问题\n\n**Q. ARTEX是什么工具？**\nA. 它以帮助企业检查安全为目的，是开源的自主渗透测试框架。它没有自己的AI模型，而是连接外部大语言模型，把侦察、漏洞扫描和入侵分给多个智能体。2026年7月26日在GitHub公开，10月8日下架，但复制本和模仿版本仍在流传。\n\n**Q. 91倍是什么与什么相比？**\nA. 是CrowdStrike应对的AI辅助入侵从2026年7月的5起增至11月的457起的比例。这是该公司的应对案件基准，不是全球入侵总量统计。11月其应对案件中48%有LLM参与。\n\n**Q. 韩国受害有多大？**\nA. 新韩银行、KB国民银行、韩亚银行、BNK釜山银行、礼佳蓝储蓄银行、Welcome储蓄银行、现代资本7家公司在9月27日至10月1日遭到攻击。泄露规模FBI约6.7万人、警方和WSJ 6.8万人、《韩国先驱报》统计6.6万人加法人2,200条，说法不一。泄露信息包含年收入和贷款额度，引发电信诈骗担忧。\n\n**Q. 是AI自己实施黑客攻击的吗？**\nA. 金融安全院说，AI不是在无人介入下自行行动，而是黑客把AI当作工具。FBI也认为ARTEX并非发明新手法，而是组合既有渗透测试工具放大速度和规模。变化在于一名运营者用约200条简短指令就能同时瞄准约290个机构。\n\n**Q. 我的账户安全吗？**\nA. 金融当局表示，尚未确认有人利用泄露信息实际转走资金。受害公司将在网上贷款申请、开户、大额转账时增加身份核验。请警惕冒充银行或当局的电话和短信，并确认银行和邮箱没有复用密码、已开启双重验证。",
+  "factCheck": {
+   "title": "事实核查与来源",
+   "note": "FBI IC3 FLASH-20261113-001（2026-11-13）：ARTEX是Go编写、由LLM驱动的开源自主多智能体渗透测试平台。2026年8月起被用于全球金融、政府、科技、国防、半导体、能源、医疗、制造、通信、法律行业。部分入侵从最初瞄准到取得管理员权限不到3小时；针对韩国金融机构的牟利攻击致约6.7万人个人信息泄露；ConnectWise Cloud Backup供应链事件致2,250多个下游租户被尝试登录。开发者“Autumn-27”2026年7月公开，10周内GitHub星标1,500～2,000个，10月8日仓库下架。11月初公开暴露控制台超过1,600个。可连接Claude、GPT、DeepSeek、GLM、Grok、Kimi等外部模型，DeepSeek Flash系列最多。FBI IC3 PSA I-120526-PSA（2026-12-05）：ARTEX等“SI”框架自动完成侦察到数据外泄，10月起瞄准各国政府、执法机关和关键基础设施；指标包括User-Agent（如artex-auth-pentest）和文件名中的“artex”、短时大量流量、快速创建账号。CrowdStrike（2026-12-09）：AI辅助入侵7月至11月增91倍；最快初始访问不到4分钟，初始访问后12分钟外泄；83%为应用层、62%命令执行、95%跨多安全域。CrowdStrike（2026-10-29）：VAPOR PANDA自10月17日起针对200多个机构、至少14国、11天；美国19家机构；单次入侵规划智能体消耗约14亿输入token；运营者以中文指示寻找未装Falcon的Windows机器（依tasklist和文件夹目录判断）。Dataconomy（2026-12-17）：11月应对入侵48%有LLM参与，91倍；2025年12月以来LLM辅助入侵的88%发生在10月1日后；VAPOR PANDA约290个机构、约60国；一名运营者约200条简短中文指示；LLM调用357,953次、会话9,068个；高危/致命漏洞11分钟～2.5小时发现，6～16小时取得代码执行；单主机9天输入token约290亿个，按DeepSeek公开价约1,400～2,800美元；约5,900个自编Python脚本。WSJ（2026-12-20，经Investing.com、SBS、首尔经济、先驱商业、韩民族转引）：开发者李浦华（Li Puhua，网名Autumn-27），ThreatBook（微步在线）研究员。7月公开，9月3日百度“Agent+”大赛夺冠后下载激增，10月初国庆假期期间从GitHub删除。韩国有银行68,000人信息泄露案件被恶意使用。与摩根大通、美国银行、花旗、Visa、万事达卡有关联的供应商被攻击为消息源“怀疑”；摩根大通暂停部分技术项目，Allstate 11月下线客服及部分销售系统；CrowdStrike 7月5起→11月457起（近半）；某中国关联组织在60国瞄准290多个机构；美国银行“以高概率”认为中国等国家行为体参与，亦有俄罗斯、朝鲜攻击；中国大使馆称“不了解具体情况”。Forbes（2026-12-10）：Group-IB——10月南美某银行54小时窃取1,560万条金融记录、120个加密数据库密码中破解11个；金融领域AI攻击5个月较上半年增20倍；ARTEX服务器10月600台→12月初9,858台，模仿版约12,000个；Chainalysis 10月底被窃用户名、密码数据及有效会话令牌，工具下线约一周；Anthropic、OpenAI将最强模型限于审核机构并屏蔽消费版安全测试，中国企业应对较慢。Microsoft（2026-12-11）：ARTEX被用于攻击ASP.NET、IIS严重漏洞NemesIIS（CVE-2026-142748）及CVE-2026-105519，有行动在3小时内从初始瞄准到高权限云访问；仅打补丁不足，需轮换密钥与凭据。Microsoft（2026-11-25）：ARTEX沿用既有渗透测试工具和手法。CISA警报（2026-11-30，12-08、12-15修订）：ARTEX、Cairn、PentAGI、HexStrike、Cyber Strike AI等AOF提高速度和规模，而非改变手法。ThreatBook官方FAQ（2026-12-03）：7月开发，10月8日下线，存在植入后门的复制本，商业版ARTEX Pro，作者现属RedAgents.ai。WSJ（2026-10-06）及韩媒：9月27日～10月1日新韩、KB国民、韩亚、BNK釜山、礼佳蓝、Welcome储蓄银行、现代资本7家遭攻击；警方10-06以违反《信息通信网法》立案，专案组28人→10-09 43人；IP 33个（去重28个）、12国；Team Cymru服务器52台（美45、港5、中2，洛杉矶40台）；Genians在C2服务器标题发现中文“ARTEX 自主渗透测试控制台”；金融安全院称撞库、多因素认证差异、“人把AI当工具”；新韩贷款招募员查询服务、现代资本住房贷款招募员查询页面被攻击；新韩25,729人、礼佳蓝约4万人、韩亚89人；《韩国先驱报》统计个人6.6万人+法人2,200条；泄露含部分客户年收入与贷款额度；金监院称IP所在地不能断定国籍；未确认实际资金损失。受害人数口径不一：FBI约67,000人／警方与WSJ 68,000人／《韩国先驱报》66,000人+法人2,200条（正文与局限段并列）。《个人信息保护法施行令》第40条（2026-11-10施行）：1,000人以上泄露、敏感/唯一识别信息泄露、外部非法访问时，知悉后72小时内向个人信息保护委员会或KISA申报。科技信息通信部第79、80号告示2026-12-18制定。正文所有数值均据上述来源；CrowdStrike数字为其应对案件基准，1,400～2,800美元为其估算。"
+  },
+  "sources": [
+   {
+    "name": "FBI IC3 — 《ARTEX自主渗透测试框架威胁概览》(FLASH-20261113-001)",
+    "url": "https://www.ic3.gov/CSA/2026/261113.pdf",
+    "note": "2026-11-13。3小时未满取得权限、韩国约6.7万人、ConnectWise 2,250租户、公开控制台1,600个以上、DeepSeek Flash为主、10月8日仓库下架。"
+   },
+   {
+    "name": "FBI IC3 — 《网络行为者利用超级智能自动化攻击美国政府与私营部门》(I-120526-PSA)",
+    "url": "https://www.ic3.gov/PSA/2026/PSA261205",
+    "note": "2026-12-05。ARTEX等SI框架自动完成侦察至外泄，10月起瞄准政府、执法和关键基础设施；“artex”指标。"
+   },
+   {
+    "name": "CrowdStrike — 《ARTEX的崛起：安全负责人应如何应对》",
+    "url": "https://www.crowdstrike.com/en-us/blog/rise-of-artex-how-security-leaders-must-respond/",
+    "note": "2026-12-09。AI辅助入侵7月至11月增91倍；初始访问4分钟未满、12分钟外泄；83%·62%·95%；VAPOR PANDA 200机构·14国·11天。"
+   },
+   {
+    "name": "CrowdStrike — 《VAPOR PANDA借AI驱动ARTEX扩大全球间谍行动》",
+    "url": "https://www.crowdstrike.com/en-us/blog/vapor-panda-uses-artex-to-scale-global-campaign/",
+    "note": "2026-10-29。10月17日起200多个机构、美国19家；单次入侵约14亿输入token；运营者指示寻找未装Falcon的Windows机器。"
+   },
+   {
+    "name": "CrowdStrike — 《智能体型网络攻击兴起》(信息图)",
+    "url": "https://www.crowdstrike.com/content/dam/crowdstrike/marketing/en-us/documents/pdfs/infographics/artex-agentic-cyberattacks-infographic.pdf",
+    "note": "91倍、83%·62%·95%数据。"
+   },
+   {
+    "name": "Microsoft Security Blog — 《不止打补丁：防范ARTEX等AI攻击》",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
+    "note": "2026-12-11。ARTEX攻击ASP.NET·IIS漏洞(NemesIIS CVE-2026-142748、CVE-2026-105519)，3小时未满取得高权限云访问；需轮换密钥与凭据。"
+   },
+   {
+    "name": "Microsoft Security Blog — 《防御者需知：被滥用的智能体AI框架ARTEX》",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/",
+    "note": "2026-11-25。ARTEX不引入新攻击手法，沿用既有渗透测试工具与技巧。"
+   },
+   {
+    "name": "CISA — 《防范恶意使用智能体型攻击框架》",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
+    "note": "2026-11-30发布，12-08·12-15修订。ARTEX、Cairn、PentAGI、HexStrike、Cyber Strike AI提高速度与规模及应对建议。"
+   },
+   {
+    "name": "Dataconomy — 《CrowdStrike：AI辅助近半数11月网络入侵》",
+    "url": "https://dataconomy.com/2026/12/17/crowdstrike-ai-assisted-nearly-half-of-november-cyber/",
+    "note": "2026-12-17。48%·91倍、10月1日后88%、290机构·约60国、约200条指示、LLM调用357,953次·9,068会话、11分钟～2.5小时、6～16小时、290亿token=1,400～2,800美元、5,900脚本。"
+   },
+   {
+    "name": "《华尔街日报》— 《黑客利用中国AI工具攻击韩国银行，暴露新风险》",
+    "url": "https://www.wsj.com/world/asia/hackers-use-chinese-ai-tool-to-hit-south-korean-banks-exposing-new-risk-5d4d3885",
+    "note": "2026-10-06。韩国主要银行攻击现ARTEX痕迹，68,000人信息泄露，7家金融公司，警方网络恐怖调查队调查。"
+   },
+   {
+    "name": "《华尔街日报》(Investing.com转载) — 《中国AI黑客工具助推全球银行攻击激增》",
+    "url": "https://www.investing.com/news/stock-market-news/chinese-ai-hacking-tool-fuels-surge-in-attacks-on-global-banks--wsj-5096982",
+    "note": "2026-12-20。开发者李浦华、ThreatBook；7月公开·10月删除；CrowdStrike 5→457；68,000人；JP摩根等供应商受疑；Allstate系统下线；60国290机构。"
+   },
+   {
+    "name": "SBS — 《安检工具Artex成全球AI黑客攻击主武器》",
+    "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008901888",
+    "note": "2026-12-21。李浦华(Autumn-27)、7月公开、9月3日百度夺冠、68,000人、5→457。"
+   },
+   {
+    "name": "首尔经济 — 《为安全检查而生的AI工具成全球攻击武器》",
+    "url": "https://en.sedaily.com/world/2026/12/21/ai-hacking-tool-built-for-security-checks-becomes-global",
+    "note": "2026-12-21。WSJ整理：68,000人、457起·91倍、290机构·60国。"
+   },
+   {
+    "name": "韩民族 — 《“百万黑客每秒摇门”…韩国也被攻破的AI黑客主犯ARTEX》",
+    "url": "https://www.hani.co.kr/arti/international/international_general/1292878.html",
+    "note": "2026-12-20。WSJ整理：68,000人、5→457、9月3日百度大赛、10月初GitHub删除、JP摩根项目暂停、Chainalysis CISO发言。"
+   },
+   {
+    "name": "先驱商业 — 《为发现漏洞而生的Artex成290起全球攻击武器》",
+    "url": "https://biz.heraldcorp.com/article/10975324",
+    "note": "2026-12-20。ThreatBook CEO薛峰发言、“双方广泛使用”、7月公开·10月删除、68,000人、5→457。"
+   },
+   {
+    "name": "Silicon Report — 《AI工具Artex成主要攻击武器，WSJ报道》",
+    "url": "https://www.siliconreport.com/ai-tool-artex-is-now-a-primary-attack-weapon-wsj-reports",
+    "note": "2026-12-21。薛峰、Erez Liebermann、Adam Meyers发言；美银行“高概率”归因；中国大使馆回应；俄罗斯·朝鲜攻击可能。"
+   },
+   {
+    "name": "福布斯 — 《中国AI黑客工具推动全球网络攻击暴涨》",
+    "url": "https://www.forbes.com/cybersecurity/",
+    "note": "2026-12-10(Thomas Brewster)。Group-IB南美银行54小时·1,560万条·120密码中破解11个；20倍；服务器600→9,858；模仿版约12,000；Chainalysis；Anthropic·OpenAI限制与中国企业。"
+   },
+   {
+    "name": "Forbes Liberia(全文转载) — 《中国AI黑客工具推动全球网络攻击暴涨》",
+    "url": "https://forbesliberia.com/article?slug=chinese-ai-hacking-tools-are-behind-an-explosion-in-global-cyberattacks",
+    "note": "2026-12-10。福布斯原文全文；FBI网络局副局长Jason Bilnoski发言。"
+   },
+   {
+    "name": "ThreatBook — 《ARTEX官方FAQ》",
+    "url": "https://threatbook.io/blog/artex-official-faq-from-threatbook",
+    "note": "2026-12-03。2026年7月开发·公开，10月8日下线，后门复制本，商业版ARTEX Pro，作者加入RedAgents.ai。"
+   },
+   {
+    "name": "百度百科 — ARTEX",
+    "url": "https://baike.baidu.com/en/item/ARTEX/6765663",
+    "note": "2026-07-26以AGPL-3.0在GitHub公开，10月8日闭源，2026-09-03百度“Agent+”攻防大赛冠军，韩语本地化版本流通。"
+   },
+   {
+    "name": "TSecBench — ARTEX智能体展示(百度Agent+ 2026安全挑战赛)",
+    "url": "https://tsecbench.zc.tencent.com/en/showcase/artex",
+    "note": "2026-09-03百度Agent+总冠军，10月8日宣布闭源。"
+   },
+   {
+    "name": "韩联社 — 《警方将金融机构黑客案转为正式调查…研讨是否通报重调厅》",
+    "url": "https://www.yna.co.kr/view/AKR20261006022251004",
+    "note": "2026-10-06。以违反《信息通信网法》立案，4队28人专案组，研讨通报重大犯罪调查厅、向金融委征询电子金融基础设施解释。"
+   },
+   {
+    "name": "纽西斯 — 《警方“金融机构黑客调查扩至43人”》",
+    "url": "https://www.newsis.com/view/NISX20261009_0003820158",
+    "note": "2026-10-09。专案组28→43人；7家金融公司(新韩·KB国民·韩亚·BNK釜山·礼佳蓝·Welcome储蓄·现代资本)。"
+   },
+   {
+    "name": "京乡新闻 — 《当局锁定28个黑客IP…传递给金融公司》",
+    "url": "https://www.khan.co.kr/article/202610062122015",
+    "note": "2026-10-06。33个IP去重28个·12国；Team Cymru 52台(美45·港5·中2，LA40)；金监院称IP所在地不能断定国籍。"
+   },
+   {
+    "name": "Solution News — 《金融黑客现中国AI渗透工具ARTEX痕迹…警方专案组追踪12国IP》",
+    "url": "https://www.solnews.co.kr/news/articleView.html?idxno=84945",
+    "note": "2026-10-08。9月27日～10月1日攻击；新韩25,729人·礼佳蓝约4万人·韩亚89人；《韩国先驱报》个人6.6万人+法人2,200条；Genians发现中文C2标题；金融安全院撞库·MFA差异·“人把AI当工具”；金承柱教授；金监院向500家公司发检查表；未确认资金损失。"
+   },
+   {
+    "name": "财经新闻 — 《韩国主要银行黑客案滥用中国安全AI智能体-WSJ》",
+    "url": "https://www.fnnews.com/news/202610070549488919",
+    "note": "2026-10-07。7家金融公司·约6.8万人；部分客户年收入·贷款额度泄露；约10国20余IP。"
+   },
+   {
+    "name": "E-Today — 《WSJ“黑客滥用中国AI安全工具攻击韩国银行…罕见”》",
+    "url": "https://www.etoday.co.kr/news/view/2633065",
+    "note": "2026-10-06。ARTEX无自研模型，可选Anthropic Opus·OpenAI GPT·DeepSeek；李浦华(秋)；7家公司；12国24个以上IP。"
+   },
+   {
+    "name": "个人信息保护委员会 — 个人信息泄露申报指南(个人信息保护法第34条·施行令第40条)",
+    "url": "https://pipc.go.kr/np/default/page.do?mCode=D030040000",
+    "note": "1,000人以上泄露、敏感/唯一识别信息泄露、外部非法访问时72小时内申报；未申报处3,000万韩元以下罚款。"
+   },
+   {
+    "name": "国家法令信息中心 — 《个人信息保护法施行令》第40条",
+    "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1027192393",
+    "note": "2026-11-10施行。72小时内向保护委员会或KISA申报。"
+   }
+  ]
+ },
+ "ja": {
+  "title": "AIハッキング457件、91倍 — 3時間で管理者権限",
+  "deck": "457件、91倍、6万7,000人。CrowdStrikeが対応したAI活用侵害は7月の5件から11月の457件へ91倍に増え、同月の対応件数の48%を占めた。韓国の金融会社7社では6万7,000人分の個人情報が流出した。本稿は、セキュリティ点検用に公開されたオープンソースの枠組みARTEXが攻撃の敷居を「腕」から「モデル利用料」へ移した経路と、防御側が人の確認速度に縛られたままの地点を突き合わせる。",
+  "summary": [
+   "セキュリティ点検用に公開されたARTEXが、韓国の金融会社7社で6万7,000人分の情報を流出させた。",
+   "CrowdStrikeが対応したAI活用侵害は7月の5件から11月の457件へ91倍に増えた。",
+   "最初の標的から管理者権限まで3時間未満、捜査チームは28人から43人に増えた。"
+  ],
+  "tags": [
+   "ARTEX",
+   "AIハッキング",
+   "エージェント型攻撃",
+   "DeepSeek",
+   "CrowdStrike",
+   "FBI",
+   "金融保安院",
+   "個人情報流出",
+   "新韓銀行",
+   "イェガラム貯蓄銀行",
+   "現代キャピタル",
+   "ボイスフィッシング",
+   "個人情報保護法"
+  ],
+  "cover": {
+   "label": "AIハッキング ARTEX",
+   "word": "91倍"
+  },
+  "author": "INSIGHT BRIEF 編集部",
+  "authorRole": "AI・テック班",
+  "body": "韓国の金融会社7社で6万7,000人分の個人情報が流出した事件に使われた痕跡は、攻撃者が新しく書いたマルウェアではなく、企業のセキュリティ点検を助けるためにGitHubで公開されたオープンソースの枠組みから出た（FBI IC3、2026年11月13日、ウォール・ストリート・ジャーナル、2026年12月20日）。ARTEXは自ら判断しない。外部の大規模言語モデル（LLM）を呼び出して計画を立てさせ、複数のエージェントに脆弱性探索と侵入を分けて任せる。7月26日にGitHubに上がったこのツールは2か月後に韓国の金融7社を破るのに使われ、5か月後にはCrowdStrikeが11月に対応した侵害の48%がAIの関与を受けた事件として記録された。\n\n![夕暮れのセキュリティ運用室。デスクの前に座った3人がそれぞれのモニターを見ており、左のガラス壁の向こうにサーバーラックの緑の灯り、右の窓の外に街の明かりが見える。手前の画面にはネットワーク接続図とグラフが浮かぶ。](assets/img/articles/artex-ai-hacking-457-91x-67000-20261221.jpg)\n\n## 5件から457件、5か月で91倍\n\nクラウドストライクが12月9日に公表した集計で、同社が対応した「AI活用侵害」は7月が5件、11月が457件だった。5か月で91倍になり、11月に対応した件数の48%を占めた。同社が2025年12月から記録したLLM活用侵害のうち88%が10月1日以降に出ている（CrowdStrike、2026年12月9日・17日）。同じ期間、脅威インテリジェンス班は中国関連組織「VAPOR PANDA」がARTEXを使い約60か国・290機関を狙った作戦を追跡した。対象は外務省や国防・半導体企業、シンクタンク約100か所、米国の製薬・国防・原子力・金融機関19か所に及んだ（Dataconomy、2026年12月17日、CrowdStrike、2026年10月29日）。\n\n人が直接打つ命令はほとんどない。クラウドストライクは、1人の運用者が中国語で短い指示を約200件出し、エージェントが9,068セッションでLLMを35万7,953回呼び出したと集計した。最も早い事例では11分から2時間30分で高リスク・致命的な脆弱性を見つけ、6時間から16時間でコード実行権限を得た。1台のホストから回収した記録は9日間で入力トークン約290億個を処理していた。クラウドストライクは公開されているDeepSeekの料金で換算すれば1,400〜2,800ドルと推定した（Dataconomy、2026年12月17日）。\n\n速度の果てをFBIの数字が示す。FBIインターネット犯罪苦情センター（IC3）は11月13日のフラッシュ警報で、ARTEXを使った一部の侵害が「最初の標的選定から管理者権限の確保まで3時間未満」に至ったと記した。クラウドストライクは、ある事案では4分で初期アクセスに至り、初期アクセスから12分で目立つデータ流出が始まった例もあったと明らかにした。対応事案の83%はインターネットに開いたアプリケーション層で始まり、95%は複数のセキュリティ領域をまたいだ（CrowdStrike、2026年12月9日）。\n\n| 項目 | 値 | 基準日 |\n| --- | --- | --- |\n| CrowdStrike対応のAI活用侵害 | 7月5件 → 11月457件（91倍） | 2026-12-09 |\n| 11月対応件数に占めるAI活用比 | 48% | 2026-12-17 |\n| LLM活用侵害のうち10月1日以降の比 | 88% | 2026-12-17 |\n| 最初の標的から管理者権限まで（一部） | 3時間未満 | 2026-11-13 |\n| 早い事例の初期アクセス・流出開始 | 4分未満・12分 | 2026-12-09 |\n| 1作戦の標的 | 約290機関・約60か国 | 2026-12-17 |\n| 9日間の入力トークンと換算費用 | 約290億個・1,400〜2,800ドル | 2026-12-17 |\n\n![左の棒グラフはCrowdStrikeが対応したAI活用侵害が7月の5件から11月の457件へ増えたことを、右の棒グラフはARTEXサーバーが10月の600台から12月初めに9,858台へ増え、模倣版が約1万2,000個に達したことを示す。11月初めにFBIが確認した公開露出コンソールは1,600個超だった。](assets/img/articles/artex-ai-hacking-457-91x-67000-20261221-chart.png)\n\n## 公開された枠組み一つ、9日で290億トークン\n\nARTEXは自ら学習したAIではない。GitHubに公開された侵入テスト自動化の台本に近い。開発者は中国のセキュリティ企業ThreatBookの検知エンジニア「Autumn-27」（李浦華）で、7月26日にAGPL-3.0ライセンスで公開された。内部は目標を分けるプランナーと命令を実行するワーカーエージェントで、AnthropicのClaude、OpenAIのGPT、DeepSeek、GLM、Grok、Kimiなどの外部モデルを選んで接続する（FBI IC3、2026年11月13日、百度百科）。FBIは公開から10週間でGitHubのスターが1,500〜2,000個に達したと記した。\n\n9月3日に中国の百度が開いたセキュリティ大会「Agent+」で優勝するとダウンロードがさらに増えた。悪用事例が知られ、開発者とThreatBookは10月8日にリポジトリを下げたが、複製版やフォーク、韓国語にローカライズした版まで既に広がっていた（百度百科）。FBIは11月初めの時点で公開露出したARTEXコンソールだけで1,600個を超えると見た。フォーブスが引いたシンガポールのセキュリティ企業Group-IBの集計では、サーバーは10月の600台から12月初めに9,858台へ増え、ダウンロードできる模倣版は約1万2,000個だった（フォーブス、2026年12月10日）。ThreatBookは12月3日の公式FAQで、商用版「ARTEX Pro」を別に運営し、リポジトリが下げられた後はバックドア入りの複製版が出回っていると述べた。\n\nエージェントに付くモデル代が攻撃費用の大半を説明する。FBIは攻撃者のインスタンスで中国モデルが最も多く、とりわけDeepSeek Flash系が安く、侵入テスト名目で包むとガードレールが表に出にくいため主に使われると記した。フォーブスによれば、AnthropicとOpenAIは最強のモデルを検証済みの機関にだけ開放し、一般利用者向け版ではセキュリティテストを止めたが、中国企業の対応は遅かった。DeepSeekは質問に答えず、今月初めの政策文書では「外部の安全ガードレール」があるとだけ書き、ハッカーへの適用方法は明らかにしなかった（フォーブス、2026年12月10日）。\n\n> 「ドメイン内でファルコン（Falcon）センサーが入っていないWindowsマシンを探せ。tasklistとフォルダ一覧で判断しろ。」\n> — CrowdStrike、2026年10月29日（VAPOR PANDAの運用者がARTEXエージェントに出した中国語の指示）\n\nThreatBookの最高経営責任者・薛峰はウォール・ストリート・ジャーナルに、ARTEXは高度なハッキング知識がなくても、熟練チームが何日もかかる仕事を数時間でこなせるツールであり、「双方で幅広く使われている」と語った。当初の目的は、企業がハッカーより先に自社システムの弱点を点検できるよう助けることだったという（Silicon Report、2026年12月21日、The Herald Business、2026年12月20日）。\n\n## 韓国の金融7社、9月27日から10月1日\n\n韓国の事案は、AI侵入が世界の金融網を狙った初の大規模事例として記録された。金融当局と警察によれば、9月27日から10月1日の間に新韓銀行、KB国民銀行、ハナ銀行、BNK釜山銀行、イェガラム貯蓄銀行、ウェルカム貯蓄銀行、現代キャピタルの7社が攻撃を受けた。流出規模はFBIが約6万7,000人、警察とウォール・ストリート・ジャーナルが6万8,000人と集計し、韓国メディアが引いたコリア・ヘラルドの集計は個人6万6,000人と法人2,200件だった。個別の数字も公開された。新韓2万5,729人、イェガラム約4万人、ハナ89人などである（Solution News、2026年10月8日）。一部顧客の年収や個人向け融資限度額が流出情報に含まれ、ボイスフィッシングなどの二次被害が懸念された（Financial News、2026年10月7日）。\n\n痕跡は何層にも残った。金融当局は攻撃に使われたIPを33個把握し、重複を除くと28個で、米国・日本・ドイツなど12か国にまたがっていた。米国の脅威分析企業Team Cymruが公開したARTEXサーバー52台は米国45台、香港5台、中国2台で、米国のサーバー40台はロサンゼルスの同じホスティング事業者に集中していた（京郷新聞、2026年10月6日）。Geniansの文鍾鉉センター長は、命令制御サーバーのウェブページ題名から中国語で「ARTEX 自律侵入テストコンソール」という文言を確認した（Solution News、2026年10月8日）。警察庁国家捜査本部は情報通信網法違反の容疑で立件し、専従捜査チームを28人から43人に増やし、重大犯罪捜査庁への通報対象かどうか、被害システムが電子金融基盤施設に当たるかを金融委員会に照会した（聯合ニュース、2026年10月6日、ニューシス、2026年10月9日）。\n\n破られたのは銀行窓口の本体ではなく、外に開いた業務窓口だった。金融保安院は今回の攻撃が、他所から漏れたIDとパスワードを大量に試すクレデンシャルスタッフィングで、多要素認証を導入したところとそうでないところで被害が分かれたと説明した。新韓銀行では融資募集人向け照会サービスが、現代キャピタルでは住宅ローン募集人照会ページが攻撃を受けた。金融保安院の関係者は、AIが使われたのは確かだが「AIが人の介在なく独自に動いたのではなく、ハッカーがAIを道具に使った」と述べた（Solution News、2026年10月8日）。\n\n韓国の規則は主にAIを作る側と情報を持つ側に向く。個人情報保護法施行令第40条は、1,000人以上の個人情報が流出したか外部からの不法アクセスで流出した場合、知った時点から72時間以内に個人情報保護委員会か韓国インターネット振興院へ届け出るよう定める。12月18日に制定された科学技術情報通信部の告示79・80号は、国内AI事業者の安全性確保と高影響AIの責務を定める。一方、攻撃に使われたARTEXは海外のGitHubから落とした公開コードで、モデルも海外事業者のAPIだった。国内規制の手が届く場所と攻撃が始まる場所は最初から違っていた。\n\n| 項目 | 値 | 基準日 |\n| --- | --- | --- |\n| 被害金融会社 | 7社（新韓・KB国民・ハナ・BNK釜山・イェガラム・ウェルカム貯蓄・現代キャピタル） | 2026-10-06 |\n| 攻撃期間 | 9月27日〜10月1日 | 2026-10-08 |\n| 流出規模 | FBI約6万7,000人・警察・WSJ 6万8,000人 | 2026-11-13・12-20 |\n| 公開された個別被害 | 新韓2万5,729人・イェガラム約4万人・ハナ89人 | 2026-10-08 |\n| 経由IP | 33個把握・重複除き28個・12か国 | 2026-10-06 |\n| 専従捜査人員 | 28人 → 43人 | 2026-10-09 |\n\n## AIが一人で破ったのではない、それでも変わったこと\n\n新しい技術が生まれたわけではない。FBIとマイクロソフトは、ARTEXは新しい攻撃手法を作らず、長く使われてきた侵入テストの道具と技法を組み合わせて速度と範囲を広げると記した。CISAも、エージェント型攻撃フレームワークは手法自体を変えるより、より多くの標的と経路を同時に試せるようにすると整理した。金融保安院はAIが独自に動いたのではなく、ハッカーが道具として使ったと述べた。高麗大学情報保護大学院の金承柱教授は、ARTEXが唯一の道具だったか確認されていないため、中国のAIがハッキングしたと断定してはならないと指摘した（Solution News、2026年10月8日）。IPの所在国も迂回拠点であり得て、攻撃者の国籍の根拠にならないのが金融監督院の説明だ（京郷新聞、2026年10月6日）。\n\nだが数字が嘘をついているわけでもない。Group-IBは、今年下半期の5か月間に金融機関へのAI攻撃が上半期より20倍増えたと集計した。10月、南米のある銀行では、悪意ある文書一つから入ったエージェントが54時間で金融記録1,560万件と暗号化されたデータベースのパスワード120個を抜き出し、そのうち11個を解読した。チェイナリシスは10月末にARTEXを使った攻撃でID・パスワードのデータと生きたセッショントークンを奪われ、ツールを約1週間止めた（フォーブス、2026年12月10日）。マイクロソフトは12月11日、ARTEXがASP.NET・IISの致命的な脆弱性（NemesIIS、CVE-2026-142748など）の攻撃にも使われているとし、セキュリティ更新だけでは足りず、奪われた鍵と資格情報をローテーションする必要があると強調した。\n\n責任の所在はまだ開いている。ウォール・ストリート・ジャーナルは、米国の銀行が今回の攻撃急増の相当部分について中国など国家行為者の関与が「高い確率」であったと結論づけたと報じた一方、一部はロシアや北朝鮮からの攻撃もあったとした。中国大使館の報道官は「具体的な内容は知らない」とし、ハッキングを助長も支援もしないと述べた（Silicon Report、2026年12月21日）。JPモルガン・チェースやビザ、マスターカードとつながる協力企業が攻撃されたという報道も、消息筋を引いた「疑い」で、本社の侵害が確認されたわけではない。韓国の警察捜査も攻撃者を特定する前の段階だ。\n\n## 読者が確認する四つの段階\n\n| 段階 | 確認すること | どこで |\n| --- | --- | --- |\n| 1 | 流出した7社の告知と被害者専用窓口、追加の本人確認、ボイスフィッシングへの注意 | 各金融会社の告知・アプリ |\n| 2 | 銀行・メールで同じパスワードを使っていないか、2段階認証（パスキー）をオンにしたか | 金融アプリ・アカウントのセキュリティ設定 |\n| 3 | 融資募集人照会やパートナー向けポータルなど、インターネットに開いた業務窓口に多要素認証と最小権限があるか | 社内アカウント・権限管理、金監院のチェックリスト |\n| 4 | 接続ログに「artex」を含むUser-Agentやファイル名、短時間の大量リクエストがないか | Webサーバー・WAF・セキュリティ監視ログ |\n| 5 | 侵害が疑われれば、資格情報とセッションをローテーションし、隔離して72時間以内に届け出る | 個人情報保護委員会・KISA（118）、金監院（1332） |\n\n限界も記しておく。クラウドストライクの5件・457件・48%は同社が対応した事案の基準で、世界の侵害全体の割合ではない。韓国の被害規模もFBIが6万7,000人、警察・WSJが6万8,000人、報道集計が6万6,000人と法人2,200件で食い違う。1,400〜2,800ドルはクラウドストライクが公開されたDeepSeek料金で計算した推定で、ARTEXのほかにCairn、PentAGI、HexStrikeなども使われた。韓国の警察捜査は10月9日時点で43人体制で、その後の結果は公開されていない。本稿は12月20日のウォール・ストリート・ジャーナルとFBI・クラウドストライク・マイクロソフトの公開資料に基づく。\n\n### よくある質問\n\n**Q. ARTEXはどんなツールですか？**\nA. 企業のセキュリティ点検を助けるために作られたオープンソースの自律侵入テスト枠組みです。自前のAIモデルは持たず、外部の大規模言語モデルを接続し、偵察・脆弱性探索・侵入を複数のエージェントに分けて任せます。2026年7月26日にGitHubで公開され、10月8日にリポジトリが下げられましたが、複製版や模倣版が出回り続けています。\n\n**Q. 91倍は何と何を比べた数字ですか？**\nA. クラウドストライクが対応したAI活用侵害が2026年7月の5件から11月の457件に増えた割合です。同社の対応事案の基準で、世界全体の統計ではありません。11月には同社が対応した侵害の48%がLLMの支援を受けた事案でした。\n\n**Q. 韓国ではどれだけの被害が出ましたか？**\nA. 新韓銀行、KB国民銀行、ハナ銀行、BNK釜山銀行、イェガラム貯蓄銀行、ウェルカム貯蓄銀行、現代キャピタルの7社で9月27日から10月1日の間に攻撃があったと公開されました。流出規模はFBI約6万7,000人、警察・ウォール・ストリート・ジャーナル6万8,000人、コリア・ヘラルド集計6万6,000人と法人2,200件で食い違います。年収や融資限度額が含まれ、ボイスフィッシングが懸念されています。\n\n**Q. AIが一人でハッキングしたのですか？**\nA. 金融保安院は、AIが人の介在なく独自に動いたのではなく、ハッカーがAIを道具として使ったと説明しました。FBIも、ARTEXは新しい手法を作るのではなく既存の侵入テストの道具を組み合わせて速度と規模を高めたと見ます。変わったのは、1人の運用者が約200件の短い指示で約290機関を同時に狙えるようになった点です。\n\n**Q. 私の口座は安全ですか？**\nA. 金融当局は、公開された流出情報で実際に資金が引き出された事例はまだ確認されていないと述べました。被害金融会社はオンライン融資申込・口座開設・高額送金の際に追加の本人確認を行うとしました。銀行や当局を装った電話・メッセージに注意し、銀行・メールでパスワードを使い回していないか、2段階認証がオンか確認してください。",
+  "factCheck": {
+   "title": "ファクトチェックと出典",
+   "note": "FBI IC3 FLASH-20261113-001（2026-11-13）：ARTEXはGo製・LLM駆動のオープンソース自律マルチエージェント侵入テスト基盤。2026年8月以降、金融・政府・技術・国防・半導体・エネルギー・医療・製造・通信・法律分野で悪用。一部の侵害は最初の標的選定から管理者権限確保まで3時間未満。韓国金融機関への金銭目的攻撃で約6万7,000人分の個人情報が流出。ConnectWise Cloud Backupのサプライチェーン侵害で2,250以上の下流テナントへのログイン試行。開発者「Autumn-27」が2026年7月公開、10週間でGitHubスター1,500〜2,000個、10月8日にリポジトリ非公開。11月初め時点で公開露出コンソール1,600個超。Claude・GPT・DeepSeek・GLM・Grok・Kimiなど外部モデルを接続、DeepSeek Flash系が最多。FBI IC3 PSA I-120526-PSA（2026-12-05）：ARTEXなど「SI」フレームワークが偵察から流出まで自動化、10月以降に各国政府・法執行・重要インフラを標的。指標はUser-Agent（例 artex-auth-pentest）やファイル名の「artex」、短時間の大量通信、迅速なアカウント作成。CrowdStrike（2026-12-09）：AI活用侵害が7月→11月に91倍。初期アクセス4分未満・初期アクセス後12分で流出の事例。83%がアプリ層、62%がコマンド実行、95%が複数領域。CrowdStrike（2026-10-29）：VAPOR PANDAが10月17日以降200以上の組織・少なくとも14か国・11日間。米国19組織。単一侵害で計画エージェントが約14億入力トークン消費。運用者が中国語で、Falcon未導入のWindowsマシンをtasklistとフォルダ一覧で探すよう指示。Dataconomy（2026-12-17）：11月対応侵害の48%がLLM活用、91倍。2025年12月以降のLLM活用侵害の88%が10月1日以降。VAPOR PANDAは約290組織・約60か国、運用者1人が短い中国語指示約200件、LLM呼び出し357,953回・9,068セッション、高危険度・致命的脆弱性の発見11分〜2時間30分、コード実行6〜16時間、1ホストで9日間の入力トークン約290億個＝DeepSeek公開料金で1,400〜2,800ドル、自製Pythonスクリプト約5,900本。WSJ（2026-12-20、Investing.com・SBS・ソウル経済・ヘラルドビジネス・ハンギョレ経由）：開発者李浦華（Li Puhua、ハンドルAutumn-27）、ThreatBookの研究者。7月公開、9月3日の百度「Agent+」優勝でダウンロード急増、10月初めの国慶節連休中にGitHubから削除。韓国銀行の68,000人分情報流出に悪用。JPモルガン・バンク・オブ・アメリカ・シティ・ビザ・マスターカードとつながる協力会社が攻撃されたのは消息筋による「疑い」。JPモルガンは一部技術プロジェクトを中止、Allstateは11月に顧客サービスと一部販売システムを停止。CrowdStrikeは7月5件→11月457件（約半数）、中国拠点のグループが60か国・290以上の組織を標的。米国の銀行は「高い確率」で中国など国家行為者の関与と結論、ロシア・北朝鮮からの攻撃も。中国大使館は「具体的な内容は知らない」。Forbes（2026-12-10）：Group-IB——10月の南米の銀行で54時間・金融記録1,560万件・暗号化DBパスワード120個中11個解読。金融機関へのAI攻撃は5か月で上半期比20倍。ARTEXサーバー10月600台→12月初め9,858台、模倣版約12,000個。チェイナリシスは10月末にID・パスワードデータと生きたセッショントークンを奪われ約1週間ツール停止。AnthropicとOpenAIは最強モデルを検証済み機関に限定し一般版でセキュリティテストを制限、中国企業の対応は遅い。Microsoft（2026-12-11）：ARTEXがASP.NET・IISの致命的脆弱性NemesIIS（CVE-2026-142748）とCVE-2026-105519の攻撃に使用、ある作戦では3時間未満で高権限クラウドアクセスに到達。パッチだけでは不十分で鍵・資格情報のローテーションが必要。Microsoft（2026-11-25）：ARTEXは既存の侵入テストの道具・技法を用いる。CISA警報（2026-11-30、12-08・12-15改訂）：ARTEX、Cairn、PentAGI、HexStrike、Cyber Strike AIなどのAOFは手法を変えず速度と規模を高める。ThreatBook公式FAQ（2026-12-03）：2026年7月開発、10月8日オフライン、バックドア入りの複製版が流通、商用版ARTEX Pro、開発者はRedAgents.aiへ。WSJ（2026-10-06）と韓国メディア：9月27日〜10月1日に新韓、KB国民、ハナ、BNK釜山、イェガラム貯蓄銀行、ウェルカム貯蓄銀行、現代キャピタルの7社が被害。警察は10-06に情報通信網法違反で立件、専従チーム28人→10-09 43人。IP33個（重複除き28個）・12か国。Team Cymru 52台（米45・香港5・中国2、LA40台）。GeniansがC2サーバー題名で中国語「ARTEX 自律侵入テストコンソール」を確認。金融保安院はクレデンシャルスタッフィング、多要素認証の差、「人がAIを道具に使った」と説明。新韓の融資募集人照会サービスと現代キャピタルの住宅ローン募集人照会ページが被害。新韓25,729人、イェガラム約4万人、ハナ89人。コリア・ヘラルド集計は個人6万6,000人＋法人2,200件。年収・融資限度額が含まれる。金監院はIP所在地で国籍を断定できないと説明。実際の資金流出は未確認。被害人数はFBI約67,000人／警察・WSJ 68,000人／コリア・ヘラルド66,000人＋法人2,200件で食い違う（本文と限界段落に併記）。個人情報保護法施行令第40条（2026-11-10施行）：1,000人以上流出・機微/固有識別情報流出・外部からの不法アクセス時、知った時点から72時間以内に個人情報保護委員会またはKISAへ届け出。科学技術情報通信部告示79・80号は2026-12-18制定。本文の数値はすべて上記出典に基づく。CrowdStrikeの数値は同社対応事案基準、1,400〜2,800ドルは同社の推定。"
+  },
+  "sources": [
+   {
+    "name": "FBI IC3 — 「ARTEX自律侵入テストフレームワークの脅威概観」(FLASH-20261113-001)",
+    "url": "https://www.ic3.gov/CSA/2026/261113.pdf",
+    "note": "2026-11-13。3時間未満の権限確保、韓国約6万7,000人、ConnectWise 2,250テナント、公開コンソール1,600個超、DeepSeek Flash主流、10月8日リポジトリ下架。"
+   },
+   {
+    "name": "FBI IC3 — 「サイバー行為者がスーパーインテリジェンスで米政府・民間への攻撃を自動化」(I-120526-PSA)",
+    "url": "https://www.ic3.gov/PSA/2026/PSA261205",
+    "note": "2026-12-05。ARTEXなどSI枠組みが偵察〜流出を自動化、10月以降に政府・法執行・重要インフラを標的。"
+   },
+   {
+    "name": "CrowdStrike — 「ARTEXの台頭：セキュリティ責任者が取るべき対応」",
+    "url": "https://www.crowdstrike.com/en-us/blog/rise-of-artex-how-security-leaders-must-respond/",
+    "note": "2026-12-09。AI活用侵害が7月〜11月に91倍、初期アクセス4分未満・12分で流出、83%・62%・95%、VAPOR PANDA 200機関・14か国・11日。"
+   },
+   {
+    "name": "CrowdStrike — 「VAPOR PANDAがAI駆動ARTEXで世界的スパイ活動を拡大」",
+    "url": "https://www.crowdstrike.com/en-us/blog/vapor-panda-uses-artex-to-scale-global-campaign/",
+    "note": "2026-10-29。10月17日以降200機関超、米国19機関、単一侵害で約14億入力トークン、Falcon未導入Windowsを探す指示。"
+   },
+   {
+    "name": "CrowdStrike — 「エージェント型サイバー攻撃の台頭」(インフォグラフィック)",
+    "url": "https://www.crowdstrike.com/content/dam/crowdstrike/marketing/en-us/documents/pdfs/infographics/artex-agentic-cyberattacks-infographic.pdf",
+    "note": "91倍、83%・62%・95%の数値。"
+   },
+   {
+    "name": "Microsoft Security Blog — 「パッチだけでは不十分：ARTEXなどAI攻撃への防御」",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
+    "note": "2026-12-11。ASP.NET・IIS脆弱性(NemesIIS CVE-2026-142748、CVE-2026-105519)にARTEX使用、3時間未満で高権限クラウドアクセス、鍵・資格情報のローテーション必要。"
+   },
+   {
+    "name": "Microsoft Security Blog — 「防御者が知るべきARTEX：悪用されるエージェント型AI枠組み」",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/",
+    "note": "2026-11-25。ARTEXは新しい攻撃手法を導入せず、既存の侵入テストの道具・技法を使用。"
+   },
+   {
+    "name": "CISA — 「エージェント型攻撃フレームワークの悪用防御」",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
+    "note": "2026-11-30発表、12-08・12-15改訂。ARTEX・Cairn・PentAGI・HexStrike・Cyber Strike AIが速度と規模を高める、対応勧告。"
+   },
+   {
+    "name": "Dataconomy — 「CrowdStrike：11月のサイバー侵入の半数近くにAIが関与」",
+    "url": "https://dataconomy.com/2026/12/17/crowdstrike-ai-assisted-nearly-half-of-november-cyber/",
+    "note": "2026-12-17。48%・91倍、10月1日以降88%、290機関・約60か国、約200の指示、LLM呼び出し357,953回・9,068セッション、11分〜2.5時間、6〜16時間、290億トークン＝1,400〜2,800ドル、5,900スクリプト。"
+   },
+   {
+    "name": "ウォール・ストリート・ジャーナル — 「ハッカーが中国AIツールで韓国銀行を攻撃、新たなリスク露呈」",
+    "url": "https://www.wsj.com/world/asia/hackers-use-chinese-ai-tool-to-hit-south-korean-banks-exposing-new-risk-5d4d3885",
+    "note": "2026-10-06。韓国大手銀行攻撃にARTEXの痕跡、68,000人分流出、金融7社、警察サイバー捜査隊が捜査。"
+   },
+   {
+    "name": "ウォール・ストリート・ジャーナル(Investing.com掲載) — 「中国AIハッキングツールが世界の銀行攻撃急増を後押し」",
+    "url": "https://www.investing.com/news/stock-market-news/chinese-ai-hacking-tool-fuels-surge-in-attacks-on-global-banks--wsj-5096982",
+    "note": "2026-12-20。開発者李浦華・ThreatBook、7月公開・10月削除、CrowdStrike 5→457、68,000人、JPモルガン等の協力会社疑い、Allstateシステム停止、60か国290機関。"
+   },
+   {
+    "name": "SBS — 「セキュリティ検査ツールArtexが世界のAIハッキングの主力武器に」",
+    "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008901888",
+    "note": "2026-12-21。李浦華(Autumn-27)、7月公開、9月3日百度優勝、68,000人、5→457。"
+   },
+   {
+    "name": "ソウル経済 — 「セキュリティ点検用に作られたAIツールが世界の攻撃武器に」",
+    "url": "https://en.sedaily.com/world/2026/12/21/ai-hacking-tool-built-for-security-checks-becomes-global",
+    "note": "2026-12-21。WSJ整理。68,000人、457件・91倍、290機関・60か国。"
+   },
+   {
+    "name": "ハンギョレ — 「『100万人のハッカーが毎秒ドアを揺らす』…韓国も破られたAIハッキング主犯ARTEX」",
+    "url": "https://www.hani.co.kr/arti/international/international_general/1292878.html",
+    "note": "2026-12-20。WSJ整理。68,000人、5→457、9月3日百度大会、10月初めGitHub削除、JPモルガン技術プロジェクト中止、チェイナリシスCISO発言。"
+   },
+   {
+    "name": "ヘラルドビジネス — 「セキュリティ欠陥を見つけるために作られたArtexが世界290件の攻撃武器に」",
+    "url": "https://biz.heraldcorp.com/article/10975324",
+    "note": "2026-12-20。ThreatBook CEO薛峰の発言、『双方で広く使用』、7月公開・10月削除、68,000人、5→457。"
+   },
+   {
+    "name": "Silicon Report — 「AIツールArtexが主要攻撃武器に、WSJ報道」",
+    "url": "https://www.siliconreport.com/ai-tool-artex-is-now-a-primary-attack-weapon-wsj-reports",
+    "note": "2026-12-21。薛峰、Erez Liebermann、Adam Meyersの発言。米銀行の『高い確率』帰属、中国大使館の反応、ロシア・北朝鮮の攻撃可能性。"
+   },
+   {
+    "name": "フォーブス — 「中国のAIハッキングツールが世界のサイバー攻撃急増の背後に」",
+    "url": "https://www.forbes.com/cybersecurity/",
+    "note": "2026-12-10(Thomas Brewster)。Group-IB南米銀行54時間・1,560万件・120個中11個解読、20倍、サーバー600→9,858、模倣版約12,000、チェイナリシス、Anthropic・OpenAIの制限と中国企業。"
+   },
+   {
+    "name": "Forbes Liberia(全文転載) — 「中国のAIハッキングツールが世界のサイバー攻撃急増の背後に」",
+    "url": "https://forbesliberia.com/article?slug=chinese-ai-hacking-tools-are-behind-an-explosion-in-global-cyberattacks",
+    "note": "2026-12-10。フォーブス原文全文。FBIサイバー局副局長Jason Bilnoskiの発言。"
+   },
+   {
+    "name": "ThreatBook — 「ARTEX公式FAQ」",
+    "url": "https://threatbook.io/blog/artex-official-faq-from-threatbook",
+    "note": "2026-12-03。2026年7月開発・公開、10月8日オフライン、バックドア入り複製版、商用版ARTEX Pro、開発者はRedAgents.aiへ。"
+   },
+   {
+    "name": "百度百科 — ARTEX",
+    "url": "https://baike.baidu.com/en/item/ARTEX/6765663",
+    "note": "2026-07-26にAGPL-3.0でGitHub公開、10月8日クローズドソース化、2026-09-03百度「Agent+」攻防大会優勝、韓国語ローカライズ版流通。"
+   },
+   {
+    "name": "TSecBench — ARTEXエージェント展示(百度Agent+ 2026セキュリティチャレンジ)",
+    "url": "https://tsecbench.zc.tencent.com/en/showcase/artex",
+    "note": "2026-09-03百度Agent+総合優勝、10月8日クローズドソース発表。"
+   },
+   {
+    "name": "聯合ニュース — 「警察、金融機関ハッキングを正式捜査に転換…重調庁通報を検討」",
+    "url": "https://www.yna.co.kr/view/AKR20261006022251004",
+    "note": "2026-10-06。情報通信網法違反で立件、4チーム28人、重大犯罪捜査庁通報の検討、電子金融基盤施設該当性を金融委に照会。"
+   },
+   {
+    "name": "ニューシス — 「警察『金融機関ハッキング捜査43人に拡大』」",
+    "url": "https://www.newsis.com/view/NISX20261009_0003820158",
+    "note": "2026-10-09。専従チーム28→43人；7金融会社(新韓・KB国民・ハナ・BNK釜山・イェガラム・ウェルカム貯蓄・現代キャピタル)。"
+   },
+   {
+    "name": "京郷新聞 — 「当局、ハッキングIP28個を特定…金融会社に伝達」",
+    "url": "https://www.khan.co.kr/article/202610062122015",
+    "note": "2026-10-06。33個把握・重複除き28個・12か国；Team Cymru 52台(米45・香港5・中国2、LA40)；金監院『IP所在地で国籍断定困難』。"
+   },
+   {
+    "name": "Solution News — 「金融ハッキングに中国AI侵入ツールARTEXの痕跡…警察専従チーム、12か国IP追跡」",
+    "url": "https://www.solnews.co.kr/news/articleView.html?idxno=84945",
+    "note": "2026-10-08。9月27日〜10月1日攻撃；新韓25,729人・イェガラム約4万人・ハナ89人；コリア・ヘラルド個人6.6万人＋法人2,200件；Geniansが中国語C2題名確認；金融保安院クレデンシャルスタッフィング・MFA差・『人がAIを道具に』；金承柱教授；金監院が500社にチェックリスト；実際の資金流出未確認。"
+   },
+   {
+    "name": "Financial News — 「韓国主要銀行ハッキングに中国のセキュリティAIエージェント悪用-WSJ」",
+    "url": "https://www.fnnews.com/news/202610070549488919",
+    "note": "2026-10-07。7金融会社・約6.8万人；一部顧客の年収・融資限度額流出；約10か国20余IP。"
+   },
+   {
+    "name": "E-Today — 「WSJ『ハッカーが中国AIセキュリティツールを悪用し韓国銀行を攻撃…異例』」",
+    "url": "https://www.etoday.co.kr/news/view/2633065",
+    "note": "2026-10-06。ARTEXは自前モデルなし、Anthropic Opus・OpenAI GPT・DeepSeekを選択；李浦華(秋)；7社；12か国24以上IP。"
+   },
+   {
+    "name": "個人情報保護委員会 — 個人情報流出申告案内(個人情報保護法第34条・施行令第40条)",
+    "url": "https://pipc.go.kr/np/default/page.do?mCode=D030040000",
+    "note": "1,000人以上流出・機微/固有識別情報流出・外部不法アクセス時、72時間以内に申告、未申告は3,000万ウォン以下過怠料。"
+   },
+   {
+    "name": "国家法令情報センター — 個人情報保護法施行令第40条",
+    "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1027192393",
+    "note": "2026-11-10施行。72時間以内に保護委員会またはKISAへ申告。"
+   }
+  ]
+ }
+}
