@@ -130,11 +130,11 @@
       hiBasisWork: 'Salary only · gross pay up to {v}', loBasisWork: 'Salary only · gross pay above {v}',
       hiBasisOther: 'Total income up to {v}', loBasisOther: 'Total income above {v}',
       rateNoteHi: 'Rate: {basis} → 15% (16.5% with local tax).', rateNoteLo: 'Rate: {basis} → 12% (13.2% with local tax).',
-      stLimitOk: 'Within cap', stLimitCut: '₩{v} over cap', stLimitD: '₩6m pension · ₩9m combined · ISA +{isa}',
+      stLimitOk: 'Within cap', stLimitCut: 'Over cap {v}', stLimitD: '₩6m pension · ₩9m combined · ISA +{isa}',
       stRateHi: '15% · 16.5%', stRateLo: '12% · 13.2%', stRateHiD: 'Gross pay ₩55m or less', stRateLoD: 'Gross pay above ₩55m',
       stIsaOn: '+{v}', stIsaOnD: '10% of the transfer (max ₩3m)', stIsaOff: 'None', stIsaOffD: 'Up to ₩3m if transferred within 60 days of ISA maturity',
       stTaxNoCap: 'No cap', stTaxNoCapD: 'Assumes enough tax to offset', stTaxOk: 'Fully applied', stTaxOkD: 'Within remaining tax {tax}',
-      stTaxCut: '₩{v} cut', stTaxCutD: 'Above remaining tax {tax} (last in line)', stTaxZero: '₩0', stTaxZeroD: 'No remaining tax',
+      stTaxCut: '{v} cut', stTaxCutD: 'Above remaining tax {tax} (last in line)', stTaxZero: '₩0', stTaxZeroD: 'No remaining tax',
       stDday: 'D-{n}', stDdayToday: 'Due today', stDdayPass: 'Past deadline', stDdayD: 'Contributions deposited by Thu, Dec 31, 2026',
       vZero: 'No contributions yet, so the credit is ₩0. Filling ₩6m in pension savings + ₩3m in IRP by December 31 saves <b>₩1,485,000</b> (incl. local tax) in the 16.5% band.',
       vOk: 'Qualifying {q} × {r}% = tax credit <b>{c}</b>, or <b>{s}</b> with local income tax. Adding <b>{left}</b> by December 31 saves <b>{add}</b> more.',
@@ -363,7 +363,7 @@
       if (dd) dd.textContent = d;
     }
     setStep('pc-st-limit', cutTotal > 0 ? 'is-fail' : 'is-pass',
-      cutTotal > 0 ? tpl(L.stLimitCut, { v: fmtNum(cutTotal) }) : L.stLimitOk,
+      cutTotal > 0 ? tpl(L.stLimitCut, { v: fmtWon(cutTotal) }) : L.stLimitOk,
       tpl(L.stLimitD, { isa: fmtNum(isaAddCap) }));
     setStep('pc-st-rate', hi ? 'is-pass' : '',
       hi ? L.stRateHi : L.stRateLo, hi ? L.stRateHiD : L.stRateLoD);
@@ -371,7 +371,7 @@
       isaAddCap > 0 ? tpl(L.stIsaOn, { v: fmtNum(isaAddCap) }) : L.stIsaOff,
       isaAddCap > 0 ? L.stIsaOnD : L.stIsaOffD);
     if (taxCap > 0) {
-      if (taxCut > 0) setStep('pc-st-tax', 'is-fail', tpl(L.stTaxCut, { v: fmtNum(taxCut) }), tpl(L.stTaxCutD, { tax: fmtNum(taxCap) }));
+      if (taxCut > 0) setStep('pc-st-tax', 'is-fail', tpl(L.stTaxCut, { v: fmtWon(taxCut) }), tpl(L.stTaxCutD, { tax: fmtNum(taxCap) }));
       else setStep('pc-st-tax', 'is-pass', L.stTaxOk, tpl(L.stTaxOkD, { tax: fmtNum(taxCap) }));
     } else {
       setStep('pc-st-tax', 'is-check', L.stTaxNoCap, L.stTaxNoCapD);
