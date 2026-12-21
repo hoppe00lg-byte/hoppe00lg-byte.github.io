@@ -320,6 +320,7 @@
           <a href="health-continuation.html" data-nav-key="healthcont">Health cover after leaving a job</a>
           <a href="card-deduction.html" data-nav-key="carddeduct">Card income deduction (Dec)</a>
           <a href="rent-credit.html" data-nav-key="rentcredit" class="is-active" aria-current="page">Monthly rent tax credit</a>
+          <a href="pension-credit.html" data-nav-key="pensioncredit">Pension &amp; IRP tax credit</a>
           <a href="insurance.html" data-nav-key="insurance">Indemnity &amp; car insurance</a>
           <a href="law.html" data-nav-key="law">Contracts &amp; demand letters</a>
           <a href="forms.html" data-nav-key="forms">Forms &amp; e-signature (138)</a>
@@ -367,7 +368,7 @@
     <div class="vw-banner">
       <span class="b-k">Monthly Rent Tax Credit 2026</span>
       <p>This page provides information on how non-homeowners, household members, and spouses can receive refunds at year-end tax settlement.
-Calculates <b>rent tax credit</b>. The basis is Article 95-2 of the Restriction of Special Taxation Act (currently enforced on September 18, 2026, Law No. 21467), Article 95 of the Enforcement Decree of the same law (effective on December 3, 2026, Presidential Decree No. 36902), and the National Tax Service’s year-end tax settlement guide. We also compare the amendment bill (passed at the plenary session of the National Assembly on December 2, 2026, Bill 2223419, before promulgation) to raise the limit to 14 million won for payments made after January 1, 2027.</p>
+Calculates <b>rent tax credit</b>. The basis is Article 95-2 of the Restriction of Special Taxation Act (currently enforced on September 18, 2026, Law No. 21467), Article 95 of the Enforcement Decree of the same law (effective on December 3, 2026, Presidential Decree No. 36902), and the NTS’s year-end tax settlement guide. We also compare the amendment bill (passed at the plenary session of the National Assembly on December 2, 2026, Bill 2223419, before promulgation) to raise the limit to 14 million won for payments made after January 1, 2027.</p>
     </div>
 
     <div class="vw-head">
@@ -425,7 +426,7 @@ Calculates <b>rent tax credit</b>. The basis is Article 95-2 of the Restriction 
           <h3 class="vw-grp-h">① Income and credit rate <span>Tax year 2026 · gross salary up to ₩80m</span></h3>
           <div class="ad-grid">
             <div class="ad-f">
-              <label for="rc-gross">Gross salary (annual, excluding tax-exempt pay · KRW)</label>
+              <label for="rc-gross">Gross salary (annual, excl. non-taxable · KRW)</label>
               <input id="rc-gross" type="number" inputmode="numeric" min="0" step="100000" value="50000000">
             </div>
             <div class="ad-f">
@@ -518,7 +519,7 @@ Calculated as</b>. This calculator calculates the pro rata as monthly rent × 12
         </div>
 
         <div class="vw-grp">
-          <h3 class="vw-grp-h">④ Result <span>Tax year 2026 · cap ₩10,000,000 · credit rate 17% / 15%</span></h3>
+          <h3 class="vw-grp-h">④ Results <span>Tax year 2026 · cap ₩10,000,000 · credit rate 17% / 15%</span></h3>
 
           <div class="vw-kpis">
             <div class="vw-kpi is-key">
@@ -529,10 +530,10 @@ Calculated as</b>. This calculator calculates the pro rata as monthly rent × 12
             <div class="vw-kpi">
               <span class="k">Tax credit (income tax)</span>
               <b id="rc-k-credit">—</b>
-              <i>Credited against income tax</i>
+              <i>Credited against computed income tax</i>
             </div>
             <div class="vw-kpi">
-              <span class="k">Tax saved</span>
+              <span class="k">Total tax saved</span>
               <b id="rc-k-save">—</b>
               <i>Including 10% local income tax</i>
             </div>
@@ -552,7 +553,7 @@ Calculated as</b>. This calculator calculates the pro rata as monthly rent × 12
           </div>
 
           <div class="vw-verdict" id="rc-verdict">
-            <span class="v-h">Eligibility result</span>
+            <span class="v-h">Result</span>
             <p>—</p>
           </div>
 
@@ -669,7 +670,7 @@ Calculated as</b>. This calculator calculates the pro rata as monthly rent × 12
 
     <!-- ============================ 06 2027 ============================ -->
     <section class="ad-card" id="rc-2027" aria-labelledby="rc-2027-h">
-      <h2 id="rc-2027-h"><span class="ad-n">06</span>2026 vs 2027 amendment <small>Passed by the National Assembly Dec 2, 2026 · not yet promulgated</small></h2>
+      <h2 id="rc-2027-h"><span class="ad-n">06</span>2026 vs 2027 amendment <small>Passed by the National Assembly Dec 2, 2026 · pending promulgation</small></h2>
       <div class="ad-body vw-prose">
         <p>On December 2, 2026, the plenary session of the National Assembly passed the original bill for partial revision of the Restriction of Special Taxation Act (alternative, bill 2223419). Details related to monthly rent tax credit are as follows.</p>
         <ul>
@@ -695,7 +696,7 @@ Calculated as</b>. This calculator calculates the pro rata as monthly rent × 12
         <ul>
           <li><b>Excluding management fees and utility fees</b> — Even if you transfer the monthly rent and management fee together, only the pure monthly rent is eligible for deduction. The contract must separate monthly rent and management fees.</li>
           <li><b>Missing move-in report</b> — If the contract address and resident registration address are different, deduction is not possible. If your move-in report is late, only the monthly rent from the date of move-in will be recognized.</li>
-          <li><b>It is not automatically uploaded to the simplified data.</b> — Monthly rent is not automatically captured in the National Tax Service's year-end tax settlement simplification service, so documents must be submitted directly to the company.</li>
+          <li><b>It is not automatically uploaded to the simplified data.</b> — Monthly rent is not automatically captured in the NTS's year-end tax settlement simplification service, so documents must be submitted directly to the company.</li>
           <li><b>Landlord consent is not required</b> — You can prepare the certified copy, contract, and transfer details yourself.</li>
           <li><b>Choose between standard tax credit of 130,000 won</b> — Unless you receive other special tax credits such as pension accounts, insurance premiums, medical expenses, and education expenses, a standard tax credit of 130,000 won is applied. If you receive a monthly rent tax credit, you cannot receive the standard tax credit, so if the deduction amount is less than 130,000 won, the standard tax credit may be better (Article 59-4, Paragraph 9 of the Income Tax Act).</li>
           <li><b>You will not be deducted more than the amount of tax you owe</b> — Tax credit cannot exceed the calculated tax amount (Article 61 of the Income Tax Act).</li>
@@ -706,7 +707,7 @@ Calculated as</b>. This calculator calculates the pro rata as monthly rent × 12
 
     <!-- ============================ 08 출처 ============================ -->
     <section class="ad-card" id="rc-sources" aria-labelledby="rc-sources-h">
-      <h2 id="rc-sources-h"><span class="ad-n">08</span>Official sources <small>Statute · National Tax Service guide · National Assembly bill</small></h2>
+      <h2 id="rc-sources-h"><span class="ad-n">08</span>Official sources <small>Statutes · NTS guidance · National Assembly bill</small></h2>
       <div class="ad-body">
         <div class="vw-official">
           <a href="https://www.law.go.kr/법령/조세특례제한법" target="_blank" rel="noopener noreferrer">
@@ -720,17 +721,17 @@ Calculated as</b>. This calculator calculates the pro rata as monthly rent × 12
             <span class="d">Range of household, housing requirements (national housing size/standard market price of 400 million won), pro rata calculation of monthly rent (paragraph 3), and spouse address requirements (paragraph 5).</span>
           </a>
           <a href="https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=239025&amp;mi=2304" target="_blank" rel="noopener noreferrer">
-            <b>National Tax Service — Comprehensive information on year-end tax settlement (tax credit for monthly rent)</b>
-            <span class="u">nts.go.kr — National Tax Service year-end tax settlement guide</span>
+            <b>NTS — Comprehensive information on year-end tax settlement (tax credit for monthly rent)</b>
+            <span class="u">nts.go.kr — NTS year-end tax settlement guide</span>
             <span class="d">Information on people eligible for deductions, housing eligible for deductions, tax credit benefits, and required documents.</span>
           </a>
           <a href="https://www.hometax.go.kr" target="_blank" rel="noopener noreferrer">
-            <b>National Tax Service Hometax — Preview and simplification of year-end tax settlement</b>
+            <b>NTS Hometax — Preview and simplification of year-end tax settlement</b>
             <span class="u">hometax.go.kr</span>
             <span class="d">Preview of year-end tax settlement, simplified earned income data, comprehensive income tax return/rectification request.</span>
           </a>
           <a href="https://mofe.go.kr/2026/taxlaw.do" target="_blank" rel="noopener noreferrer">
-            <b>Ministry of Finance and Economy — 2026 Tax Reform Plan</b>
+            <b>Ministry of Finance — 2026 tax revision plan</b>
             <span class="u">mofe.go.kr</span>
             <span class="d">Expansion of monthly rent tax credit (limit to 17% for young workers) and details passed at the plenary session of the National Assembly on December 2, 2026.</span>
           </a>
@@ -745,7 +746,7 @@ Calculated as</b>. This calculator calculates the pro rata as monthly rent × 12
             <span class="d">Definition of national housing size (85㎡ or less), lease contract deed and fixed date regulations.</span>
           </a>
         </div>
-        <p class="vw-note">The final standards for calculation and judgment are the National Tax Service's year-end tax settlement guidance and the company's (withholding agent) settlement results. This page is a reference tool and does not replace the decisions of the National Tax Service or the courts.</p>
+        <p class="vw-note">The final standards for calculation and judgment are the NTS's year-end tax settlement guidance and the company's (withholding agent) settlement results. This page is a reference tool and does not replace the decisions of the NTS or the courts.</p>
       </div>
     </section>
 
@@ -806,7 +807,7 @@ Calculated as</b>. This calculator calculates the pro rata as monthly rent × 12
 
     <div class="vw-disclaim">
       <h2>Basis and limits</h2>
-      <p>As of December 20, 2026, this calculator follows Article 95-2 of the Restriction of Special Taxation Act (Enforcement on September 18, 2026, Law No. 21467), Article 95 of the Enforcement Decree of the same Act (Enforcement on December 3, 2026, Presidential Decree No. 36902), and the National Tax Service’s comprehensive guidance on year-end tax settlement. The comparison of payments in 2027 is based on the amendment passed at the plenary session of the National Assembly on December 2, 2026 (Bill 2223419, scheduled to take effect on January 1, 2027, before promulgation). The daily rate of monthly rent is calculated as monthly rent It does not reflect local governments with different local income tax rates from honest businesses (Article 122-3 of the Restriction of Special Taxation Act).</p>
+      <p>As of December 20, 2026, this calculator follows Article 95-2 of the Restriction of Special Taxation Act (Enforcement on September 18, 2026, Law No. 21467), Article 95 of the Enforcement Decree of the same Act (Enforcement on December 3, 2026, Presidential Decree No. 36902), and the NTS’s comprehensive guidance on year-end tax settlement. The comparison of payments in 2027 is based on the amendment passed at the plenary session of the National Assembly on December 2, 2026 (Bill 2223419, scheduled to take effect on January 1, 2027, before promulgation). The daily rate of monthly rent is calculated as monthly rent It does not reflect local governments with different local income tax rates from honest businesses (Article 122-3 of the Restriction of Special Taxation Act).</p>
       <span class="asof">Standard 2026-12-20 · Article 95-2 of the Restriction of Special Taxation Act [Enforcement 2026.9.18, Law No. 21467] · Enforcement Decree Article 95 [Enforcement 2026.12.3, Presidential Decree No. 36902] · 2027 Amendment: Passed by the plenary session on December 2, 2026 (before promulgation)</span>
     </div>
 
@@ -854,6 +855,7 @@ Calculated as</b>. This calculator calculates the pro rata as monthly rent × 12
           <li><a href="jeonse-guarantee.html">Free tool · Jeonse deposit guarantee premium &amp; limit</a></li>
           <li><a href="health-continuation.html">Free tool · Health insurance voluntary continued subscription premium calculator (36 months after retirement)</a></li>
           <li><a href="rent-credit.html">Free tool · Monthly rent tax credit calculator (move-in pro-rating, 2027 cap)</a></li>
+          <li><a href="pension-credit.html">Free tools · Pension savings · IRP tax credit calculator (closes December 31, ISA conversion)</a></li>
           <li><a href="sourcing.html">Free Tools · Global Sourcing · Destination Cost Calculator</a></li>
           <li><a href="freight.html">Free tool · freight &amp; landing cost</a></li>
           <li><a href="biz.html">Free tool · 9 tools for solo business owners</a></li>
