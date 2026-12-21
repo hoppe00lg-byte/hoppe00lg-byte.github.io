@@ -146,7 +146,7 @@ def yahoo_daily(sym):
         rows.append({"date": d.date().isoformat(), "close": float(c), "local": d, "tz": tz})
     if not rows:
         raise RuntimeError("종가가 비어 있습니다: %s" % sym)
-    return rows
+    return rows, (r.get("meta") or {})
 
 
 def yahoo_live(sym):
@@ -164,15 +164,24 @@ def yahoo_live(sym):
             "changePct": float(pct) if pct is not None else None}
 
 
-def last_complete_close(rows):
+def last_complete_close(rows, meta=None):
     """마지막으로 확정된 종가만 씁니다.
 
-    거래소 현지 시각이 오늘 장 종료(18시) 전이면 오늘 봉은 장중 값이므로 건너뜁니다.
+    ① 거래소가 지금 정규 거래 중(meta.currentTradingPeriod.regular 안)이고 마지막 봉이
+       그 세션의 봉이면, 그 봉은 장중 값이므로 건너뜁니다 — 일요일 저녁 전자거래가
+       막 시작된 NYMEX 선물(12/20 봉)이 18시 이후라며 종가로 잡히던 문제를 막습니다.
+    ② 거래소 현지 시각이 오늘 장 종료(18시) 전이면 오늘 봉은 장중 값이므로 건너뜁니다.
     (한국·일본·중국·유럽 거래소가 조회 시점에 열려 있는 경우)
     """
     now_local = datetime.datetime.now(rows[-1]["tz"])
     out = list(rows)
-    if out[-1]["date"] == now_local.date().isoformat() and now_local.hour < 18:
+    reg = ((meta or {}).get("currentTradingPeriod") or {}).get("regular") or {}
+    s, e = reg.get("start"), reg.get("end")
+    if s and e and s <= time.time() < e:
+        sess_date = datetime.datetime.fromtimestamp(s, out[-1]["tz"]).date().isoformat()
+        if out[-1]["date"] == sess_date:
+            out = out[:-1]
+    if out and out[-1]["date"] == now_local.date().isoformat() and now_local.hour < 18:
         out = out[:-1]
     if not out:
         raise RuntimeError("확정 종가가 없습니다")
@@ -232,7 +241,8 @@ def main():
     # 1) 지수
     for code, sym, name, name_en, unit, dec, note in INDICES:
         try:
-            rows = last_complete_close(yahoo_daily(sym))
+            rows, meta = yahoo_daily(sym)
+            rows = last_complete_close(rows, meta)
             last, prev = rows[-1], (rows[-2] if len(rows) > 1 else None)
             chg = round(last["close"] - prev["close"], 4) if prev else None
             pct = round((last["close"] / prev["close"] - 1) * 100, 2) if prev and prev["close"] else None
@@ -255,7 +265,8 @@ def main():
     # 2) 선물
     for code, sym, name, name_en, group, unit, dec, note in FUTURES:
         try:
-            rows = last_complete_close(yahoo_daily(sym))
+            rows, meta = yahoo_daily(sym)
+            rows = last_complete_close(rows, meta)
             last, prev = rows[-1], (rows[-2] if len(rows) > 1 else None)
             chg = round(last["close"] - prev["close"], 4) if prev else None
             pct = round((last["close"] / prev["close"] - 1) * 100, 2) if prev and prev["close"] else None

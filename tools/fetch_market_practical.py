@@ -232,8 +232,11 @@ def update_industry(data):
     overlaps = [ov_seen[n] for n in sorted(ov_seen, key=lambda n: (ov_seen[n]["sector"], n))]
     if not overlaps:  # 오늘 표에 겹치는 품목이 하나도 없으면 이전 값을 유지합니다.
         overlaps = [prev_ov[n] for n in sorted(prev_ov, key=lambda n: (prev_ov[n].get("sector", ""), n))]
+    # 기준일은 산업별 일일 등락률 표(大宗榜)의 날짜를 우선합니다. /ppi/ 첫 화면의 날짜는
+    # 7일 등락 목록이 주말에도 갱신돼 일일 표와 어긋날 수 있습니다(2026-12-21 확인: 12-20).
+    day_dates = [i.get("date") or "" for i in out]
     data["chinaIndustry"] = {
-        "asOf": index_date or max([i.get("date") or "" for i in out] or [""]) or None,
+        "asOf": (max(day_dates) if any(day_dates) else None) or index_date or None,
         "sourceUrl": PPI_INDEX,
         "excluded": sorted(EXCLUDED),
         "industries": out,
