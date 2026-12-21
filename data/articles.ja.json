@@ -1,5 +1,262 @@
 [
  {
+  "id": "physical-intelligence-pi1-7min-206b-20261221",
+  "category": "ai",
+  "title": "7分、39秒、206億ドル — ロボットの「頭脳」に集まるお金",
+  "deck": "7分、39秒、206億ドル。Physical Intelligence は12月16日、ロボット基盤モデル π1 を公開し、「物理タスク地平」が8カ月前のモデルの39秒から6分53秒に伸びたと発表したうえ、同じ週に15億ドルを企業価値206億ドルで調達した。本稿はその「時計」が何を測っているのか、なぜお金がロボットの体ではなく頭脳に集まるのかを確かめた。",
+  "date": "2026-12-21",
+  "sample": false,
+  "author": "INSIGHT BRIEF 編集部",
+  "authorRole": "AI・テック班",
+  "publishedAt": "2026-12-21T10:45:00+09:00",
+  "readMinutes": 8,
+  "tags": [
+   "Physical Intelligence",
+   "π1",
+   "ロボット基盤モデル",
+   "物理タスク地平",
+   "行動ネイティブ多モーダル事前学習",
+   "Dexmate",
+   "Vega-1P",
+   "FANUC",
+   "CRX-30iA",
+   "LG CNS"
+  ],
+  "views": 0,
+  "featured": false,
+  "cover": {
+   "label": "Physical Intelligence π1",
+   "word": "6分53秒"
+  },
+  "coverImage": "/assets/img/articles/physical-intelligence-pi1-7min-206b-20261221.jpg",
+  "summary": [
+   "Physical Intelligence がロボット基盤モデル π1 を公開し、企業価値206億ドルで15億ドルを調達した。",
+   "π1 の物理タスク地平は6分53秒で、8カ月前の π0.7 の39秒の約10倍。",
+   "基準は「進捗50%」で、重みも外部再現もない。中国は体を、韓国はデータを追う。"
+  ],
+  "body": "Physical Intelligence が12月16日に公開したロボット基盤モデル π1 は、専門の遠隔操作者が行う基準で6分53秒のタスクまでこなすというモデルだが、同社が出したのは成功率でも独立した再現でもなく、タスク進捗50%地点の自社評価曲線であり、重みもコードも公開されていない（Physical Intelligence、2026年12月16日）。同じ週、同社は15億ドルを企業価値206億ドルで調達した（Forbes、2026年12月19日）。\n\n![テストキッチンのステンレスカウンターで、車輪付き両腕ロボットが茶色い紙袋から野菜を取り出している。奥の棚にはかごや鍋が並び、男性が腕組みをして見ている。](/assets/img/articles/physical-intelligence-pi1-7min-206b-20261221.jpg)\n\n## 6分53秒は成功率ではなく、進捗50%の地点\n\nPhysical Intelligence は π1 の能力を「物理タスク地平」（physical task horizon）で測る。タスク時間はロボットが動いた時間ではなく、専門の遠隔操作者が同じロボットでそのタスクを終えるまでの時間であり、モデルのタスク進捗（完了した工程の割合）曲線が50%に達する地点のタスク長を時計として読む。METR のソフトウェアタスク時間研究を参考にした（Physical Intelligence、2026年12月16日）。\n\n評価は学習にない雑然とした家庭・商業環境8カ所で、新しく買った物体と手続き的に生成した300本以上の指示で行った。試験は1万エピソード、600時間を超えた。π1 の時計は6分53秒で、8カ月前の π0.7 の39秒、π0.5 の8秒より長い。1時間あたりの成功タスクは30.6件で、π0.7 の9.9件だった（Securities.io、2026年12月16日）。\n\n| 項目 | 値 | 基準日 |\n| --- | --- | --- |\n| π1 物理タスク地平 | 6分53秒（進捗50%地点） | 2026-12-16 |\n| π0.7（8カ月前） | 39秒 | 2026-12-16 |\n| π0.5 | 8秒 | 2026-12-16 |\n| 1時間あたり成功タスク | π1 30.6件、π0.7 9.9件 | 2026-12-16 |\n| 評価規模 | 指示300本以上、エピソード1万以上、600時間以上 | 2026-12-16 |\n| 今回のラウンド | 15億ドル、企業価値206億ドル | 2026-12-16 |\n| 直前の企業価値 | 115億ドル | 2026年初 |\n\n![左：物理タスク地平（秒、対数目盛）：π0.5 8秒 → π0.7 39秒 → π1 6分53秒。右：学習にないロボットでのタスク進捗（%）：シミュレーション平均 π0.7 5 → π1 60（推論あり70）、Dexmate Vega-1P 42 → 94、FANUC CRX-30iA 20 → 96。](/assets/img/articles/physical-intelligence-pi1-7min-206b-20261221-chart.png)\n\n分母を開くと条件が付く。タスクを長さで四つに分けると、最も短い区分（8~30秒）は49%が学習データに意味の似た指示があったが、最も長い区分（2.5~32分）の75タスクは一つもなかった。長いタスクの新しさを示す一方、短いタスクの半分近くは学習で見た類型という意味でもある（Agientry、2026年12月17日）。\n\n## ロボットの動作を最初から一等の材料にした事前学習\n\nπ1 の変化は学習の順序から来た。従来の π0 系は学習済みの視覚・言語モデルにロボット制御を載せたが、π1 は画像・動画・言語と並べてロボット動作を最初から同じ重みの材料にする「行動ネイティブ多モーダル事前学習」を用いた。タスク水準の推論と動作水準の推論を異なる周期で回し、動作生成と動画予測を併せて学習し、価値関数から計算したアドバンテージを条件に動作を選ばせる（Physical Intelligence、2026年12月16日；Securities.io）。\n\n> 「π1 は、これまでの最良モデルより10倍多くの人間の作業を要するタスクを完了できる。」\n> — Physical Intelligence、2026年12月16日\n\n規模は80億パラメータとされる。言語側は Qwen3 を土台にし、視覚エンコーダーは別途ゼロから学習し、テキスト・画像・動画・遠隔操作データでゼロから学習した（Forbes、2026年12月19日；Securities.io）。学習データの構成、計算資源、ロボット台数は公開されていない（Agientry、2026年12月17日）。\n\nデモは部品キットの詰め合わせと秤での個数確認、針金を測って切って指定のコネクタにはんだ付け、初見のキッチンでレシピ通りに野菜を焼くことだった。キット詰めの流れは中断なく約5時間続き、家庭内デモには最長30分のタスクがあった。ただしエスプレッソ・ワイヤーハーネス・キット詰めのデモはタスク別・タスク群データで微調整したうえ、学習で見た環境で評価しており、5時間作業も特化した流れを繰り返した結果だ（Unite.AI；Securities.io、2026年12月16日）。\n\n## 初めて見るロボット2台：Dexmate と FANUC\n\n同社が別に打ち出したのは、ロボットを選ばないゼロショット転移だった。追加学習なしでシミュレーションの初見ロボット8種に当てた平均タスク進捗は、π0.7 の5%から π1 の60%、推論を入れると70%になった（Physical Intelligence、2026年12月16日）。\n\n実世界では学習にないロボット2台を試した。Dexmate の移動マニピュレーター「Vega-1P」は進捗が42%から94%へ、FANUC の協働ロボットアーム CRX-30iA は20%から96%へ跳ねた。Dexmate は中国人創業陣が2024年に立ち上げた米カリフォルニア州サンタクララの企業、FANUC は日本企業だ。CRX-30iA は可搬重量30kg、リーチ1,756mm、重量135kg（FANUC America）。試験は1台あたりタスク2件・条件あたり10回の比較的単純な操作で、実世界の数値は推論を入れた条件のみ公開されている（Agientry、2026年12月17日）。\n\n韓国はこの試験台の隣にいる。LG CNS は3月10日、LGテクノロジーベンチャーズを通じて Dexmate に戦略投資し、昨年6月に出資した米 Skild AI とともに、ハード・ロボット基盤モデル・運用学習プラットフォームを束ねる「フルスタック RX」を物流・製造・造船の10カ所以上で概念検証している（LG CNS；The Korea Herald、2026年3月10日）。\n\n## 体は中国、頭脳の値段はアメリカ\n\nPhysical Intelligence はロボットを作らない。今回のラウンドは既存投資家の Avenir と Lux Capital が共同で主導した。2024年に Google DeepMind とスタンフォード大学・UCバークレーの研究者が創業し、これまでに約20億ドルを調達、企業価値は今年初の115億ドルから206億ドルへ1.79倍になり、累計調達額は35億ドルを超える（Forbes、2026年12月19日；TNW、2026年12月17日）。PitchBook はロボット・フィジカルAI企業が2026年1~9月に504億ドルを集めたと集計した（Forbes）。\n\n体を量産する側は中国だ。MITテクノロジーレビュー韓国版によると、Unitree は2025年にヒューマノイド5,511台と四足歩行2万3,037台を売り、売上約16億9,900万元を計上、AgiBot は2026年上半期に約9,700台を出荷し世界1位（43%以上）だった。Counterpoint は2026年上半期の世界ヒューマノイド出荷が2万2,000台を超え、上位5社はすべて中国企業（86%）と集計した（2026年11月9日）。ところが12月20日のサウスチャイナ・モーニング・ポストは、中国ロボット業界が米国の汎用モデルを「ロボットの Android」になりかねないと懸念していると報じた。Artificial Analysis のロボット制御評価で GPT-6.3 Astra が96点、Claude Fable 5.2 が75点（従来46.3点）だった一方、DeepSeek V4.1 Flash は示せず、Unitree も GPT-6 をロボットに試験適用した（Global Economic、2026年12月21日）。\n\n韓国政府の2027年フィジカルAI予算は3兆1,000億ウォンで、今年の9,000億ウォンの3倍を超える。科学技術情報通信部は基盤モデルの2コンソーシアムを、中小ベンチャー企業部は中小製造実証に1,728億ウォンを新たに付けた（DVC；welaunch、2026年12月18日）。鄭東万（チョン・ドンマン）議員の移動ロボット特別法案（議案2222624、11月10日）と韓炳道（ハン・ビョンド）議員案（2221063、9月3日）は国土交通委員会に係属中で、同委員会は11月18日に関連法案を交通法案審査小委へ送り、現行の知能型ロボット法との適用関係を明確にせよという検討意見を出した。\n\n国際ロボット連盟（IFR）「ワールドロボティクス2026」では、韓国は製造業従事者1万人あたりロボット1,066台で、日本452台、米国323台、中国193台より多い（2026年11月12日）。会社資料では π1 の長タスク平均進捗は78.7%だ（welaunch、2026年12月18日）。\n\n## 読者が確かめる5段階\n\n| 段階 | 確かめること | どこで・基準 |\n| --- | --- | --- |\n| 1 | 6分53秒の基準 | 専門遠隔操作の時間と進捗50%地点か、完走・成功率ではないか（π1 報告） |\n| 2 | 未学習ロボットの試験条件 | 実機2種・タスク2件・条件あたり10回、推論ありの結果のみか（π1 報告） |\n| 3 | デモの追加学習 | エスプレッソ・配線・キット詰めがタスク別微調整後の結果か（π1 報告・Unite.AI） |\n| 4 | 重み・価格・API | 重み未公開か、API ベータ申込・価格公開の時期（会社案内） |\n| 5 | 国内予算・立法 | 2027年フィジカルAI予算3.1兆ウォン、移動ロボット特別法国土委審査（政府・国会） |\n\n限界も記しておく。π1 の数値はすべて Physical Intelligence の自社評価で、独立検証や第三者ベンチマークは確認されていない。学習データの構成・計算資源・ロボット台数・価格は非公開で、重みも推論コードもない。6分53秒は進捗50%の地点であり、完走や現場での安定性を意味せず、会社自身も「複雑で長いタスクでの初見ロボットへの一貫したゼロショット転移は依然として難しい課題」と書いている。中国のロボット制御の点数はメディアがサウスチャイナ・モーニング・ポストを引用した値で、韓国の予算・法案は2026年12月18日までの公開資料に基づく。\n\n### よくある質問\n\n**Q. 「6分53秒」はロボットが7分間ひとりで働くという意味ですか？**\nA. いいえ。専門の遠隔操作者が同じロボットで終えるまでの時間を基準に、モデルのタスク進捗が50%に達するタスク長を曲線から読んだ値です。完走確率や工場での連続稼働時間ではありません。\n\n**Q. π1 はどんなロボットで試験しましたか？**\nA. 学習にない実機2台、Dexmate Vega-1P（進捗94%）と FANUC CRX-30iA（96%）でゼロショット試験しました。比較的単純な操作タスクを1台あたり2件、条件あたり10回評価し、実世界の数値は推論を入れた条件だけ公開されています。\n\n**Q. 重みは公開されますか？**\nA. 公開されていません。会社は10月13日に開いたパートナー向け API ベータ（順番待ち）でのみ提供しています。openpi リポジトリには以前の π0・π0-FAST・π0.5 しかありません。\n\n**Q. 206億ドルの企業価値はどう決まりましたか？**\nA. 今回のラウンドで15億ドルを調達した際の値で、Avenir と Lux Capital が共同主導しました。今年初の115億ドルの1.79倍で、累計調達額は35億ドルを超えます。\n\n**Q. 韓国とはどう関係しますか？**\nA. LG CNS が3月に Dexmate へ出資し、政府の2027年フィジカルAI予算は3兆1,000億ウォンに増えました。移動ロボット特別法2件は国土委に係属中で、2027年の国土部の移動ロボット商用化支援予算は123億ウォンです。\n",
+  "factCheck": {
+   "title": "ファクトチェックと出典",
+   "note": "Physical Intelligence 公式ブログ「π1: Expanding the Horizon of Physical Autonomy」（2026-12-16）で確認：物理タスク地平 π1 6分53秒（進捗50%地点）、π0.7 39秒、π0.5 8秒、「10倍の人間の作業」、指示300本以上・初見の雑然とした環境8カ所・1万エピソード以上・600時間以上、区分別の意味的重複49/21/3/0%（最長75件）、初見シミュ8種平均5→60→70%、UFactory Lite 6 63→57%、学習で見た両腕プラットフォーム77→96→94%、実機 Dexmate Vega-1P 42→94%、FANUC CRX-30iA 20→96%、実機平均31→95%、METR の2025-03-19 時間地平研究を参考、タスク時間は専門遠隔操作者基準、会社自身の限界の一文。Securities.io・Unite.AI（2026-12-16）：1時間あたり成功30.6対9.9、80億パラメータの Qwen3 言語基盤と自訓視覚エンコーダー、アドバンテージ条件付き強化学習、デモ前のタスク別微調整、約5時間のキット詰め、家庭デモ最長30分、API ベータ2026-10-13公開（順番待ち）。Agientry（2026-12-17）：実機1台あたり2タスク・条件あたり10回、実世界は π1+推論のみ、条件あたり5~21回で信頼区間なし、学習データ・計算資源・ロボット台数は非公開、openpi に π1 コードなし。Forbes（Anna Tong、2026-12-19）：15億ドル調達・企業価値206億ドル（Avenir・Lux Capital 共同主導、関係者）、これまで約20億ドル（ベゾス、Thrive、CapitalG）、今年初115億ドル、2024年に Google DeepMind・スタンフォード・UCバークレーの研究者が創業、80億パラメータをゼロから学習、「最長30分」、PitchBook 2026年1~9月504億ドル、Skild AI 14億ドル・140億ドル超（1月）、Bedrock Robotics 6億ドル・41億ドル（10月）、Genesis AI 5億ドル・35億ドル（11月）。Reuters via CNA（2026-12-16）：15億ドル超調達、企業価値206億ドル、これまでの累計20億ドル超、指示300本以上・1万回以上試験、API ベータ。TNW（2026-12-17）：累計35億ドル超。Humanoids Daily（2026-12-16）：6分53秒、重み未公開、API 順番待ち、openpi は π0・π0-FAST・π0.5 のみ。FANUC America CRX-30iA：最大可搬30kg（25kgモードで1,889mm）、リーチ1,756mm、重量135kg、6軸。Dexmate：米カリフォルニア州サンタクララ、2024年設立（Tao Chen、Yuzhe Qin、Chongyang Wang、MIT・UCSD・CMU 博士——Aju Press 2026-03-10）、Vega 1 Pro 車輪型両腕ロボット（各腕7自由度・5kg、20時間、NVIDIA Jetson AGX Thor）。LG CNS・The Korea Herald（2026-03-10）：LGテクノロジーベンチャーズによる Dexmate への戦略投資、昨年6月に Skild AI へ出資、物流・製造・造船10カ所以上で PoC。NEC（2026-08-25）：NEC Orchestrating Future Fund が Dexmate へ出資。MIT Technology Review Korea（2026-11-09）：Unitree 2025年ヒューマノイド5,511台・四足2万3,037台・売上約16億9,900万元、AgiBot 2026年上半期約9,700台・43%以上、Counterpoint 2026年上半期世界出荷2万2,000台以上・上位5社すべて中国企業（86%）。Global Economic（2026-12-21、SCMP 12-20引用）：Artificial Analysis ロボット制御評価 GPT-6.3 Astra 96点、Claude Fable 5.2 75点（従来46.3）、DeepSeek V4.1 Flash 示せず、Unitree が GPT-6 を試験、「ロボットの Android」懸念。welaunch（2026-12-18、DVC 集計）：2027年政府フィジカルAI予算3兆1,000億ウォン（今年9,000億ウォンの3倍以上）、科学技術情報通信部の基盤モデル2コンソーシアム、中小ベンチャー企業部1,728億ウォン実証、長タスク平均進捗78.7%。国会議案情報・国土委会議録（2026-11-18）：議案2222624（11-10）と2221063（9-3）、11-18に交通分野44件を小委へ、専門委員の検討意見は知能型ロボット法との適用関係の明確化を要求、国土部2027年「移動ロボット商用化支援」123億ウォンを増額報告。IFR World Robotics 2026（2026-11-12）：韓国1,066台、日本452台、米国323台、中国193台、世界平均152台。未確認：独立再現・第三者ベンチマークなし、学習データ・計算資源・台数・価格・重みは非公開、ラウンドと企業価値は関係者・未監査の報道、「最長30分」はタスク別微調整後のデモ、中国のロボット制御点数はメディアの引用、韓国の予算・法案は2026-12-18までの公開資料に基づく。",
+   "confirmed": [],
+   "unconfirmed": [],
+   "sources": [
+    {
+     "name": "Physical Intelligence — π1: Expanding the Horizon of Physical Autonomy",
+     "url": "https://www.pi.website/blog/pi1",
+     "note": "2026-12-16。物理タスク地平 π1 6分53秒、π0.7 39秒、π0.5 8秒；指示300本以上、初見環境8カ所、1万エピソード以上、600時間以上；区分別の意味的重複49/21/3/0%；初見ロボットのシミュ平均5→60→70%；実機 Dexmate Vega-1P 42→94%、FANUC CRX-30iA 20→96%。"
+    },
+    {
+     "name": "Forbes — Robot Startup Physical Intelligence Raises $1.5 Billion At $20.6 Billion Valuation (Anna Tong)",
+     "url": "https://www.forbesmiddleeast.com/innovation/startups/robot-startup-physical-intelligence-raises-%2415-billion-at-%24206-billion-valuation",
+     "note": "2026-12-19。15億ドル調達・企業価値206億ドル（Avenir・Lux Capital 共同主導）、これまで約20億ドル、今年初115億ドル、2024年創業、80億パラメータをゼロから学習、最長30分タスクと主張、PitchBook 2026年1~9月504億ドル。"
+    },
+    {
+     "name": "Reuters via CNA — Physical Intelligence launches new model after raising $1.5 billion in new round",
+     "url": "https://www.channelnewsasia.com/business/physical-intelligence-launches-new-model-after-raising-15-billion-in-new-round-source-says-6721376",
+     "note": "2026-12-16。15億ドル超調達、企業価値206億ドル、これまでの累計20億ドル超、指示300本以上・1万回以上試験、地平は約7分対8カ月前39秒、API ベータ。"
+    },
+    {
+     "name": "The Next Web — Physical Intelligence reportedly raises $1.5bn at $20.6bn as it launches π1",
+     "url": "https://thenextweb.com/news/physical-intelligence-1-5bn-20-6bn-valuation-pi1",
+     "note": "2026-12-17。累計調達35億ドル超、80億パラメータの核心理解モジュール、6分53秒。"
+    },
+    {
+     "name": "Securities.io — Physical Intelligence introduces π1",
+     "url": "https://www.securities.io/ko/physical-intelligence-introduces-pi-1-for-longer-autonomous-robot-tasks/",
+     "note": "2026-12-16。80億パラメータ Qwen3 言語モデルが土台、自社視覚エンコーダーをゼロから学習、1時間あたり成功30.6対9.9、デモはタスク別微調整後、5時間のキット詰め、API ベータ2026-10-13公開、これまで20億ドル超調達。"
+    },
+    {
+     "name": "Unite.AI — π1 Puts Robot Actions At The Center Of Foundation Model Training",
+     "url": "https://www.unite.ai/pi-1-puts-robot-actions-at-the-center-of-foundation-model-training/",
+     "note": "2026-12-16。50%進捗基準の定義（専門遠隔操作時間、完了工程の割合）、6分53秒、8~30秒区分49%重複・最長75件類似例なし、タスク別・タスク群微調整、キット詰め約5時間、家庭デモ最長30分。"
+    },
+    {
+     "name": "Agientry — Action-native pre-training for long-horizon (π1 technical analysis)",
+     "url": "https://agientry.com/en/papers/pi1-2026",
+     "note": "2026-12-17。評価環境8カ所、実機は1台あたり2タスク・条件あたり10回、実世界は π1+推論のみ、条件あたり5~21回で信頼区間なし、学習データ・計算資源・ロボット台数は非公開、openpi に π1 コードなし。"
+    },
+    {
+     "name": "Humanoids Daily — Physical Intelligence's π1 Stretches Robot Task Horizon to Nearly 7 Minutes",
+     "url": "https://www.humanoidsdaily.com/news/physical-intelligence-pi1-physical-task-horizon",
+     "note": "2026-12-16。6分53秒、10倍、初見シミュ8種5→60→70%、実機94%・96%対42%・20%、重み未公開、API ベータ順番待ち、openpi は π0・π0-FAST・π0.5 のみ。"
+    },
+    {
+     "name": "FANUC America — CRX-30iA specifications",
+     "url": "https://crx.fanucamerica.com/crx-30ia",
+     "note": "CRX-30iA：最大可搬30kg、25kgモードでリーチ1,889mm（標準1,756mm）、6軸、重量135kg。"
+    },
+    {
+     "name": "LG CNS プレスリリース — 米ロボット企業への戦略投資",
+     "url": "https://www.lg.co.kr/media/release/29930",
+     "note": "2026-03-10。LGテクノロジーベンチャーズによる Dexmate への戦略投資、車輪型ヒューマノイド（36自由度以上、両腕15kg、20時間）、昨年6月に Skild AI へ投資、フルスタック RX、物流・製造・造船の PoC。"
+    },
+    {
+     "name": "The Korea Herald — LG CNS takes stake in Silicon Valley robot startup Dexmate",
+     "url": "https://www.koreaherald.com/article/10690973",
+     "note": "2026-03-10。Dexmate はサンタクララ拠点、物流・製造向け移動ヒューマノイド、全方向車輪ベース、10カ所以上で PoC。"
+    },
+    {
+     "name": "NEC — NEC Orchestrating Future Fund Invests in U.S.-based Dexmate",
+     "url": "https://www.nec.com/en/press/202608/global_20260825_01.html",
+     "note": "2026-08-25。NEC Orchestrating Future Fund が Dexmate に出資、2024年設立、VEGA と Physical AI 開発プラットフォーム。"
+    },
+    {
+     "name": "Aju Press — LG CNS invests in U.S. robotics firm Dexmate",
+     "url": "https://www.ajupress.com/view/20260310100035439",
+     "note": "2026-03-10。創業者は MIT・UCSD・CMU の博士出身、車輪ベース、36自由度、両腕15kg、20時間以上。"
+    },
+    {
+     "name": "MIT Technology Review Korea — 中国のフィジカルAI 50",
+     "url": "https://www.technologyreview.kr/%EC%A4%91%EA%B5%AD-%ED%94%BC%EC%A7%80%EC%BB%AC-ai-50-%EB%A1%9C%EB%B4%87-%EA%B0%95%EA%B5%AD%EC%9D%98-%EA%B2%BD%EC%9F%81%EB%A0%A5%EC%9D%84-%EB%A7%8C%EB%93%9C%EB%8A%94-%EA%B8%B0%EC%97%85%EA%B3%BC/",
+     "note": "2026-11-09。Unitree 2025年ヒューマノイド5,511台・四足2万3,037台・売上約16億9,900万元、AgiBot 2026年上半期約9,700台・43%以上、Counterpoint 2026年上半期世界出荷2万2,000台以上・上位5社すべて中国企業（86%）。"
+    },
+    {
+     "name": "Global Economic — ロボット1位の中国に米国が迫る",
+     "url": "https://www.g-enews.com/article/World/2026/12/2026122016324863160c8c1c064d_1",
+     "note": "2026-12-21（SCMP 12-20引用）。Artificial Analysis ロボット制御評価 GPT-6.3 Astra 96点、Claude Fable 5.2 75点（従来46.3点）、DeepSeek V4.1 Flash は示せず、Unitree が GPT-6 を試験、「ロボットの Android」懸念。"
+    },
+    {
+     "name": "welaunch — フィジカルAIに2兆ウォン BET",
+     "url": "https://welaunch.kr/post/welaunch/dFwG50lhbIPRvquzBrmt",
+     "note": "2026-12-18。2027年政府フィジカルAI予算3兆1,000億ウォン（今年9,000億ウォンの3倍以上）、科学技術情報通信部の基盤モデル2コンソーシアム、中小ベンチャー企業部1,728億ウォン実証、長タスク平均進捗78.7%、15億ドル約2兆ウォン（1,344.4ウォン）。"
+    },
+    {
+     "name": "国会議案情報 — 2222624（鄭東万議員ほか11人）",
+     "url": "https://pal.assembly.go.kr/napal/lgsltpa/lgsltpaOngoing/view.do?lgsltPaId=PRC_9E240512AEA8484C80ACAF61F154B5",
+     "note": "2026-11-10 発議、11-11 国土交通委員会へ回付、36条、基本計画、政策委員会、振興地区、規制特例、運用基準、安全基準、責任保険、事故調査委員会。"
+    },
+    {
+     "name": "国会議案情報 — 2221063（韓炳道議員ほか25人）",
+     "url": "https://pal.assembly.go.kr/napal/search/lgsltpaSearch/view.do?lgsltPaId=PRC_Y2F6G0E8E2D6E1C7C1T2R2R4P8R0P0",
+     "note": "2026-09-03 発議、09-04 国土交通委員会へ回付、振興地区、実証特例、臨時許可、責任保険、事故調査委員会、運営者の届出。"
+    },
+    {
+     "name": "国会国土交通委員会会議録 — 第439回定例会 第8回（2026-11-18）",
+     "url": "https://record.assembly.go.kr/assembly/viewer/minutes/xml.do?id=57794&type=view",
+     "note": "2026-11-18。交通分野44件を小委へ（韓炳道案2221063含む）、専門委員は現行の知能型ロボット法との適用関係の明確化・役割分担の意見収集が必要と指摘、国土部2027年「移動ロボット商用化支援」123億ウォンを増額内訳として報告。"
+    },
+    {
+     "name": "IFR — Robot Density Highest in South Korea, Singapore and Germany (World Robotics 2026)",
+     "url": "https://ifr.org/ifr-press-releases/news/world-robotics-2026-report",
+     "note": "2026-11-12。韓国1,066台、シンガポール873台、ドイツ469台、日本452台、米国323台、中国193台、世界平均152台（製造業従事者1万人あたり）。"
+    },
+    {
+     "name": "Dexmate — Vega 1 Pro 製品仕様",
+     "url": "https://www.dexmate.com/ko/product/vega-1-pro",
+     "note": "車輪型両腕ロボット：各腕7自由度・可搬5kg、胴体3自由度、ステレオRGBヘッド、LiDAR 2、ベースRGBカメラ4、連続20時間、NVIDIA Jetson AGX Thor、自律機能なし。"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "Physical Intelligence — π1: Expanding the Horizon of Physical Autonomy",
+    "url": "https://www.pi.website/blog/pi1",
+    "note": "2026-12-16。物理タスク地平 π1 6分53秒、π0.7 39秒、π0.5 8秒；指示300本以上、初見環境8カ所、1万エピソード以上、600時間以上；区分別の意味的重複49/21/3/0%；初見ロボットのシミュ平均5→60→70%；実機 Dexmate Vega-1P 42→94%、FANUC CRX-30iA 20→96%。"
+   },
+   {
+    "name": "Forbes — Robot Startup Physical Intelligence Raises $1.5 Billion At $20.6 Billion Valuation (Anna Tong)",
+    "url": "https://www.forbesmiddleeast.com/innovation/startups/robot-startup-physical-intelligence-raises-%2415-billion-at-%24206-billion-valuation",
+    "note": "2026-12-19。15億ドル調達・企業価値206億ドル（Avenir・Lux Capital 共同主導）、これまで約20億ドル、今年初115億ドル、2024年創業、80億パラメータをゼロから学習、最長30分タスクと主張、PitchBook 2026年1~9月504億ドル。"
+   },
+   {
+    "name": "Reuters via CNA — Physical Intelligence launches new model after raising $1.5 billion in new round",
+    "url": "https://www.channelnewsasia.com/business/physical-intelligence-launches-new-model-after-raising-15-billion-in-new-round-source-says-6721376",
+    "note": "2026-12-16。15億ドル超調達、企業価値206億ドル、これまでの累計20億ドル超、指示300本以上・1万回以上試験、地平は約7分対8カ月前39秒、API ベータ。"
+   },
+   {
+    "name": "The Next Web — Physical Intelligence reportedly raises $1.5bn at $20.6bn as it launches π1",
+    "url": "https://thenextweb.com/news/physical-intelligence-1-5bn-20-6bn-valuation-pi1",
+    "note": "2026-12-17。累計調達35億ドル超、80億パラメータの核心理解モジュール、6分53秒。"
+   },
+   {
+    "name": "Securities.io — Physical Intelligence introduces π1",
+    "url": "https://www.securities.io/ko/physical-intelligence-introduces-pi-1-for-longer-autonomous-robot-tasks/",
+    "note": "2026-12-16。80億パラメータ Qwen3 言語モデルが土台、自社視覚エンコーダーをゼロから学習、1時間あたり成功30.6対9.9、デモはタスク別微調整後、5時間のキット詰め、API ベータ2026-10-13公開、これまで20億ドル超調達。"
+   },
+   {
+    "name": "Unite.AI — π1 Puts Robot Actions At The Center Of Foundation Model Training",
+    "url": "https://www.unite.ai/pi-1-puts-robot-actions-at-the-center-of-foundation-model-training/",
+    "note": "2026-12-16。50%進捗基準の定義（専門遠隔操作時間、完了工程の割合）、6分53秒、8~30秒区分49%重複・最長75件類似例なし、タスク別・タスク群微調整、キット詰め約5時間、家庭デモ最長30分。"
+   },
+   {
+    "name": "Agientry — Action-native pre-training for long-horizon (π1 technical analysis)",
+    "url": "https://agientry.com/en/papers/pi1-2026",
+    "note": "2026-12-17。評価環境8カ所、実機は1台あたり2タスク・条件あたり10回、実世界は π1+推論のみ、条件あたり5~21回で信頼区間なし、学習データ・計算資源・ロボット台数は非公開、openpi に π1 コードなし。"
+   },
+   {
+    "name": "Humanoids Daily — Physical Intelligence's π1 Stretches Robot Task Horizon to Nearly 7 Minutes",
+    "url": "https://www.humanoidsdaily.com/news/physical-intelligence-pi1-physical-task-horizon",
+    "note": "2026-12-16。6分53秒、10倍、初見シミュ8種5→60→70%、実機94%・96%対42%・20%、重み未公開、API ベータ順番待ち、openpi は π0・π0-FAST・π0.5 のみ。"
+   },
+   {
+    "name": "FANUC America — CRX-30iA specifications",
+    "url": "https://crx.fanucamerica.com/crx-30ia",
+    "note": "CRX-30iA：最大可搬30kg、25kgモードでリーチ1,889mm（標準1,756mm）、6軸、重量135kg。"
+   },
+   {
+    "name": "LG CNS プレスリリース — 米ロボット企業への戦略投資",
+    "url": "https://www.lg.co.kr/media/release/29930",
+    "note": "2026-03-10。LGテクノロジーベンチャーズによる Dexmate への戦略投資、車輪型ヒューマノイド（36自由度以上、両腕15kg、20時間）、昨年6月に Skild AI へ投資、フルスタック RX、物流・製造・造船の PoC。"
+   },
+   {
+    "name": "The Korea Herald — LG CNS takes stake in Silicon Valley robot startup Dexmate",
+    "url": "https://www.koreaherald.com/article/10690973",
+    "note": "2026-03-10。Dexmate はサンタクララ拠点、物流・製造向け移動ヒューマノイド、全方向車輪ベース、10カ所以上で PoC。"
+   },
+   {
+    "name": "NEC — NEC Orchestrating Future Fund Invests in U.S.-based Dexmate",
+    "url": "https://www.nec.com/en/press/202608/global_20260825_01.html",
+    "note": "2026-08-25。NEC Orchestrating Future Fund が Dexmate に出資、2024年設立、VEGA と Physical AI 開発プラットフォーム。"
+   },
+   {
+    "name": "Aju Press — LG CNS invests in U.S. robotics firm Dexmate",
+    "url": "https://www.ajupress.com/view/20260310100035439",
+    "note": "2026-03-10。創業者は MIT・UCSD・CMU の博士出身、車輪ベース、36自由度、両腕15kg、20時間以上。"
+   },
+   {
+    "name": "MIT Technology Review Korea — 中国のフィジカルAI 50",
+    "url": "https://www.technologyreview.kr/%EC%A4%91%EA%B5%AD-%ED%94%BC%EC%A7%80%EC%BB%AC-ai-50-%EB%A1%9C%EB%B4%87-%EA%B0%95%EA%B5%AD%EC%9D%98-%EA%B2%BD%EC%9F%81%EB%A0%A5%EC%9D%84-%EB%A7%8C%EB%93%9C%EB%8A%94-%EA%B8%B0%EC%97%85%EA%B3%BC/",
+    "note": "2026-11-09。Unitree 2025年ヒューマノイド5,511台・四足2万3,037台・売上約16億9,900万元、AgiBot 2026年上半期約9,700台・43%以上、Counterpoint 2026年上半期世界出荷2万2,000台以上・上位5社すべて中国企業（86%）。"
+   },
+   {
+    "name": "Global Economic — ロボット1位の中国に米国が迫る",
+    "url": "https://www.g-enews.com/article/World/2026/12/2026122016324863160c8c1c064d_1",
+    "note": "2026-12-21（SCMP 12-20引用）。Artificial Analysis ロボット制御評価 GPT-6.3 Astra 96点、Claude Fable 5.2 75点（従来46.3点）、DeepSeek V4.1 Flash は示せず、Unitree が GPT-6 を試験、「ロボットの Android」懸念。"
+   },
+   {
+    "name": "welaunch — フィジカルAIに2兆ウォン BET",
+    "url": "https://welaunch.kr/post/welaunch/dFwG50lhbIPRvquzBrmt",
+    "note": "2026-12-18。2027年政府フィジカルAI予算3兆1,000億ウォン（今年9,000億ウォンの3倍以上）、科学技術情報通信部の基盤モデル2コンソーシアム、中小ベンチャー企業部1,728億ウォン実証、長タスク平均進捗78.7%、15億ドル約2兆ウォン（1,344.4ウォン）。"
+   },
+   {
+    "name": "国会議案情報 — 2222624（鄭東万議員ほか11人）",
+    "url": "https://pal.assembly.go.kr/napal/lgsltpa/lgsltpaOngoing/view.do?lgsltPaId=PRC_9E240512AEA8484C80ACAF61F154B5",
+    "note": "2026-11-10 発議、11-11 国土交通委員会へ回付、36条、基本計画、政策委員会、振興地区、規制特例、運用基準、安全基準、責任保険、事故調査委員会。"
+   },
+   {
+    "name": "国会議案情報 — 2221063（韓炳道議員ほか25人）",
+    "url": "https://pal.assembly.go.kr/napal/search/lgsltpaSearch/view.do?lgsltPaId=PRC_Y2F6G0E8E2D6E1C7C1T2R2R4P8R0P0",
+    "note": "2026-09-03 発議、09-04 国土交通委員会へ回付、振興地区、実証特例、臨時許可、責任保険、事故調査委員会、運営者の届出。"
+   },
+   {
+    "name": "国会国土交通委員会会議録 — 第439回定例会 第8回（2026-11-18）",
+    "url": "https://record.assembly.go.kr/assembly/viewer/minutes/xml.do?id=57794&type=view",
+    "note": "2026-11-18。交通分野44件を小委へ（韓炳道案2221063含む）、専門委員は現行の知能型ロボット法との適用関係の明確化・役割分担の意見収集が必要と指摘、国土部2027年「移動ロボット商用化支援」123億ウォンを増額内訳として報告。"
+   },
+   {
+    "name": "IFR — Robot Density Highest in South Korea, Singapore and Germany (World Robotics 2026)",
+    "url": "https://ifr.org/ifr-press-releases/news/world-robotics-2026-report",
+    "note": "2026-11-12。韓国1,066台、シンガポール873台、ドイツ469台、日本452台、米国323台、中国193台、世界平均152台（製造業従事者1万人あたり）。"
+   },
+   {
+    "name": "Dexmate — Vega 1 Pro 製品仕様",
+    "url": "https://www.dexmate.com/ko/product/vega-1-pro",
+    "note": "車輪型両腕ロボット：各腕7自由度・可搬5kg、胴体3自由度、ステレオRGBヘッド、LiDAR 2、ベースRGBカメラ4、連続20時間、NVIDIA Jetson AGX Thor、自律機能なし。"
+   }
+  ]
+ },
+ {
   "id": "eu-steel-quota-207-239707-20261221",
   "category": "trade",
   "title": "EU鉄鋼クォータ — 207万トンはそのまま、24万トンは移った",

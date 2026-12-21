@@ -1,5 +1,262 @@
 [
  {
+  "id": "physical-intelligence-pi1-7min-206b-20261221",
+  "category": "ai",
+  "title": "7 minutes, 39 seconds, $20.6 billion — the money piling into robot brains",
+  "deck": "7 minutes, 39 seconds, $20.6 billion. Physical Intelligence published its robot foundation model π1 on Dec 16, saying its 'physical task horizon' stretched from 39 seconds for the model eight months ago to 6 minutes 53 seconds, and the same week it raised $1.5 billion at a $20.6 billion valuation. This article checks what that clock measures, and why the money is going to the robot's brain rather than its body.",
+  "date": "2026-12-21",
+  "sample": false,
+  "author": "INSIGHT BRIEF Editorial Desk",
+  "authorRole": "AI & Tech Desk",
+  "publishedAt": "2026-12-21T10:45:00+09:00",
+  "readMinutes": 8,
+  "tags": [
+   "Physical Intelligence",
+   "π1",
+   "robot foundation model",
+   "physical task horizon",
+   "action-native multimodal pretraining",
+   "Dexmate",
+   "Vega-1P",
+   "FANUC",
+   "CRX-30iA",
+   "LG CNS"
+  ],
+  "views": 0,
+  "featured": false,
+  "cover": {
+   "label": "Physical Intelligence π1",
+   "word": "6 min 53 s"
+  },
+  "coverImage": "/assets/img/articles/physical-intelligence-pi1-7min-206b-20261221.jpg",
+  "summary": [
+   "Physical Intelligence unveiled the robot foundation model π1 and raised $1.5 billion at a $20.6 billion valuation.",
+   "π1's physical task horizon is 6 minutes 53 seconds, about 10 times the 39 seconds of π0.7 eight months ago.",
+   "The threshold is '50% progress'; weights and independent replication are absent; China chases bodies, Korea data."
+  ],
+  "body": "Physical Intelligence's robot foundation model π1, published on Dec 16, is a model the company says can handle tasks lasting 6 minutes 53 seconds by an expert teleoperator's clock, but what it released alongside is not a success rate or an independent replication, only its own evaluation curve at the 50% task-progress point, and no weights or code (Physical Intelligence, Dec 16, 2026). The same week, the company raised $1.5 billion at a $20.6 billion valuation (Forbes, Dec 19, 2026).\n\n![In a test kitchen, a wheeled two-armed robot reaches into a brown paper bag for produce on a stainless-steel counter; behind it are shelves of baskets and pots, and a man watches with his arms crossed.](/assets/img/articles/physical-intelligence-pi1-7min-206b-20261221.jpg)\n\n## What 6 min 53 s measures is the 50% progress point\n\nPhysical Intelligence measures π1's capability with a \"physical task horizon\". Task duration is not how long the robot moved but how long an expert teleoperator takes to finish the task with the same robot; the clock is the task length at which the model's task-progress curve (the share of completed steps) crosses 50%. The company borrowed the approach from METR's software task-horizon study (Physical Intelligence, Dec 16, 2026).\n\nThe evaluation used 300+ procedurally generated instructions across eight cluttered home and commercial environments never seen in training, with newly bought objects. It ran over 10,000 episodes and 600 hours. π1's clock is 6 min 53 s, longer than π0.7's 39 seconds eight months earlier and π0.5's 8 seconds. Throughput was 30.6 successful tasks per hour against π0.7's 9.9 (Securities.io, Dec 16, 2026).\n\n| Item | Value | As of |\n| --- | --- | --- |\n| π1 physical task horizon | 6 min 53 s (50% progress point) | 2026-12-16 |\n| π0.7 (eight months earlier) | 39 seconds | 2026-12-16 |\n| π0.5 | 8 seconds | 2026-12-16 |\n| Successful tasks per hour | π1 30.6, π0.7 9.9 | 2026-12-16 |\n| Evaluation | 300+ instructions, 10,000+ episodes, 600+ hours | 2026-12-16 |\n| This round | $1.5 billion, $20.6 billion valuation | 2026-12-16 |\n| Previous valuation | $11.5 billion | early 2026 |\n\n![Left: physical task horizon in seconds, log scale: π0.5 8 s → π0.7 39 s → π1 6 min 53 s. Right: task progress (%) on robots never seen in training: simulation average π0.7 5 → π1 60 (70 with reasoning), Dexmate Vega-1P 42 → 94, FANUC CRX-30iA 20 → 96.](/assets/img/articles/physical-intelligence-pi1-7min-206b-20261221-chart.png)\n\nThe denominator comes with conditions. Of the four task-length quartiles, 49% of the shortest (8–30 s) had semantically similar instructions in the training data, while none of the 75 tasks in the longest quartile (2.5–32 min) did. That shows the long tasks are new, but it also means nearly half of the short tasks follow a type seen in training (Agientry, Dec 17, 2026).\n\n## Pretraining that treated robot actions as a first-class input\n\nπ1's change came from the order of learning. The π0 line layered robot control on an already-trained vision-language model; π1 used \"action-native multimodal pretraining\", putting robot actions on the same footing as images, video and language from the start. Task-level reasoning and motion-level reasoning run at different frequencies, action generation is trained jointly with video prediction, and actions are conditioned on an advantage label from a value function (Physical Intelligence, Dec 16, 2026; Securities.io).\n\n> \"π1 can complete tasks requiring 10 times as much human work as our previous best model.\"\n> — Physical Intelligence, Dec 16, 2026\n\nThe model is 8 billion parameters. The language side builds on Qwen3, the vision encoder was trained separately from scratch, and it was trained from scratch on text, images, video and teleoperation data (Forbes, Dec 19, 2026; Securities.io). The training data mix, compute and robot fleet were not disclosed (Agientry, Dec 17, 2026).\n\nDemonstrations covered kitting hardware parts and checking counts on a scale, measuring and cutting wire and soldering it to a specified connector, and cooking roasted vegetables to a recipe in an unfamiliar kitchen. A kitting workflow ran about five hours without interruption, and home demos included tasks up to 30 minutes long. But the espresso, cable-assembly and kitting demos were fine-tuned on task-specific or task-family data and evaluated in environments seen in training, and the five-hour run repeated a specialised workflow (Unite.AI; Securities.io, Dec 16, 2026).\n\n## Two robots never seen before: Dexmate and FANUC\n\nWhat the company highlighted separately was zero-shot transfer across robots. Without additional training, average task progress on eight unseen simulated robots rose from 5% for π0.7 to 60% for π1 and 70% with reasoning on (Physical Intelligence, Dec 16, 2026).\n\nIn the real world, it tested two robots absent from training. Task progress on Dexmate's mobile manipulator Vega-1P rose from 42% to 94%, and on FANUC's collaborative arm CRX-30iA from 20% to 96%. Dexmate is a Santa Clara, California company founded in 2024 by Chinese founders; FANUC is Japanese. The CRX-30iA has a 30 kg payload, a 1,756 mm reach and a 135 kg weight (FANUC America). The test was two relatively simple manipulation tasks per robot with 10 trials per condition, and the real-world figures were published only for the reasoning-on condition (Agientry, Dec 17, 2026).\n\nKorea sits next to this test bench. On Mar 10, LG CNS made a strategic investment in Dexmate through LG Technology Ventures, and with Skild AI (invested in June last year) it is running proof-of-concept work for a \"full-stack RX\" combining hardware, a robot foundation model and an operations and training platform at 10-plus logistics, manufacturing and shipbuilding sites (LG CNS; The Korea Herald, Mar 10, 2026).\n\n## China builds the body, America prices the brain\n\nPhysical Intelligence does not build robots. The round was co-led by existing investors Avenir and Lux Capital. Founded in 2024 by researchers from Google DeepMind, Stanford and UC Berkeley, it had raised about $2 billion before; its valuation rose 1.79 times from $11.5 billion earlier this year to $20.6 billion, with more than $3.5 billion raised cumulatively (Forbes, Dec 19, 2026; TNW, Dec 17, 2026). PitchBook counts $50.4 billion raised by robotics and physical-AI startups in Jan–Sep 2026 (Forbes).\n\nChina is the side mass-producing the bodies. MIT Technology Review Korea reports that Unitree sold 5,511 humanoids and 23,037 quadruped robots in 2025 for about 1.699 billion yuan in revenue, and AgiBot shipped about 9,700 units in H1 2026, ranked No. 1 worldwide with more than 43% share. Counterpoint counted more than 22,000 global humanoid shipments in H1 2026, with all top five companies Chinese (86%) (Nov 9, 2026). Yet on Dec 20, the South China Morning Post reported Chinese robotics executives worrying that US general-purpose models could become \"the Android of robotics\". On Artificial Analysis's robot-control benchmark, GPT-6.3 Astra scored 96, Claude Fable 5.2 scored 75 (up from 46.3), while DeepSeek V4.1 Flash could not demonstrate it, and Unitree tried GPT-6 on its robots (Global Economic, Dec 21, 2026).\n\nKorea's 2027 physical-AI budget is 3.1 trillion won, more than triple this year's 900 billion won. The science ministry will back two consortia for a physical-AI foundation model, and the SMEs ministry added 172.8 billion won for SME manufacturing demonstration projects (DVC; welaunch, Dec 18, 2026). The mobile-robot special acts of Rep. Jeong Dong-man (bill 2222624, Nov 10) and Rep. Han Byeong-do (2221063, Sep 3) are pending in the Land, Infrastructure and Transport Committee, which referred the relevant bills to its transport subcommittee on Nov 18 and called for clarifying their relationship with the existing Intelligent Robots Act in its review opinion.\n\nUnder IFR World Robotics 2026, Korea has 1,066 robots per 10,000 manufacturing workers, more than Japan's 452, the US's 323 and China's 193 (Nov 12, 2026). Company data put π1's average task progress on long tasks at 78.7% (welaunch, Dec 18, 2026).\n\n## Five steps for readers to check\n\n| Step | What to check | Where / basis |\n| --- | --- | --- |\n| 1 | What 6 min 53 s measures | Expert teleoperator time and the 50% progress point, not completion or a success rate (π1 report) |\n| 2 | Unseen-robot test conditions | Two real robots, two tasks each, 10 trials per condition; reasoning-on only (π1 report) |\n| 3 | Extra training behind demos | Whether espresso, wire and kitting results followed task-specific fine-tuning (π1 report; Unite.AI) |\n| 4 | Weights, price, API | Whether weights are released, and when API beta access and pricing open (company) |\n| 5 | Korean budget and bills | 3.1 trillion won 2027 physical-AI budget; mobile-robot bills in the Land Committee (government; National Assembly) |\n\nLimits: every π1 figure is Physical Intelligence's own evaluation; no independent replication or third-party benchmark was found. The training data mix, compute budget, robot fleet and pricing were not disclosed, and there are no weights or inference code. 6 min 53 s is a 50% progress point, not completion or production reliability, and the company itself writes that \"consistent zero-shot performance for complex tasks remains a difficult problem.\" The Chinese robot-control scores are figures cited from the South China Morning Post, and Korean budget and bill figures are based on public records through Dec 18, 2026.\n\n### Frequently asked questions\n\n**Q. Does 6 min 53 s mean a robot works alone for seven minutes?**\nA. No. It is the task length at which the model's task-progress curve crosses 50%, using the time an expert teleoperator needs with the same robot. It is not a completion probability or continuous runtime in a factory.\n\n**Q. Which robots was π1 tested on?**\nA. Two real robots never seen in training, Dexmate Vega-1P (94% progress) and FANUC CRX-30iA (96%), zero-shot. Relatively simple manipulation tasks, two per robot and 10 trials per condition; real-world figures were published only for the reasoning-on condition.\n\n**Q. Are the weights released?**\nA. No. The company offers the model only through a partner API beta opened on Oct 13 by waitlist. The openpi repository has only the earlier π0, π0-FAST and π0.5.\n\n**Q. How was the $20.6 billion valuation set?**\nA. It came with a $1.5 billion round co-led by Avenir and Lux Capital, 1.79 times the $11.5 billion of early this year, with more than $3.5 billion raised cumulatively.\n\n**Q. What does this have to do with Korea?**\nA. LG CNS invested in Dexmate in March, and the government's 2027 physical-AI budget rises to 3.1 trillion won. Two mobile-robot special bills are pending in the Land Committee, and the 2027 transport ministry budget for mobile-robot commercialisation is 12.3 billion won.\n",
+  "factCheck": {
+   "title": "Fact check & sources",
+   "note": "Verified from Physical Intelligence's official blog 'π1: Expanding the Horizon of Physical Autonomy' (Dec 16, 2026): physical task horizon π1 6 min 53 s (50% progress point), π0.7 39 s, π0.5 8 s, '10 times as much human work', 300+ instructions, 8 unseen cluttered environments, 10,000+ episodes, 600+ hours, quartile semantic overlap 49/21/3/0% (75 tasks in the longest), unseen simulation 8 platforms 5→60→70%, UFactory Lite 6 63→57%, seen bimanual platform 77→96→94%, real Dexmate Vega-1P 42→94%, FANUC CRX-30iA 20→96%, real average 31→95%, borrowed from METR's Mar 19, 2025 time-horizon study, task duration is expert teleoperator time, and the company's own limitation sentence. Securities.io and Unite.AI (Dec 16, 2026): 30.6 vs 9.9 successes per hour, 8B parameters on a Qwen3 language backbone with a from-scratch vision encoder, advantage-conditioned RL, fine-tuning before demos, about 5 hours of kitting, home demos up to 30 minutes, API beta opened Oct 13, 2026 (waitlist). Agientry (Dec 17, 2026): two tasks per real robot and 10 trials per condition, real world only π1 with reasoning, 5-21 trials per condition without confidence intervals, training data, compute and fleet undisclosed, no π1 code in openpi. Forbes (Anna Tong, Dec 19, 2026): $1.5B round at $20.6B valuation co-led by Avenir and Lux Capital, about $2B raised before (Bezos, Thrive, CapitalG), $11.5B earlier this year, founded in 2024 by Google DeepMind, Stanford and UC Berkeley researchers, 8B parameters trained from scratch, 'up to 30 minutes', PitchBook $50.4B in Jan-Sep 2026, Skild AI $1.4B at over $14B (January), Bedrock Robotics $600M at $4.1B (October), Genesis AI $500M at $3.5B (November). Reuters via CNA (Dec 16, 2026): over $1.5B raised, $20.6B valuation, over $2B raised before, 300+ instructions, 10,000+ trials, API beta. TNW (Dec 17, 2026): over $3.5B cumulatively. Humanoids Daily (Dec 16, 2026): 6 min 53 s, weights not released, API beta waitlist, openpi only π0, π0-FAST, π0.5. FANUC America CRX-30iA: 30 kg max payload (1,889 mm reach in 25 kg mode), 1,756 mm reach, 135 kg, 6 axes. Dexmate: Santa Clara, California, founded 2024 (Tao Chen, Yuzhe Qin, Chongyang Wang; MIT, UCSD, CMU PhDs per Aju Press, Mar 10, 2026); Vega 1 Pro wheeled dual-arm robot (7 DoF per arm, 5 kg payload, 20 hours, NVIDIA Jetson AGX Thor). LG CNS and The Korea Herald (Mar 10, 2026): strategic investment in Dexmate via LG Technology Ventures, Skild AI investment in June last year, PoCs at 10-plus logistics, manufacturing and shipbuilding sites. NEC (Aug 25, 2026): NEC Orchestrating Future Fund investment in Dexmate. MIT Technology Review Korea (Nov 9, 2026): Unitree 2025 5,511 humanoids, 23,037 quadrupeds, revenue about 1.699 billion yuan; AgiBot H1 2026 about 9,700 units, 43%+; Counterpoint H1 2026 global shipments over 22,000, all top five Chinese (86%). Global Economic (Dec 21, 2026, citing SCMP Dec 20): Artificial Analysis robot-control benchmark GPT-6.3 Astra 96, Claude Fable 5.2 75 (from 46.3), DeepSeek V4.1 Flash could not demonstrate, Unitree tried GPT-6, 'Android of robotics' concern. welaunch (Dec 18, 2026, DVC tally): 2027 government physical-AI budget 3.1 trillion won (more than triple this year's 900 billion won), science ministry two foundation-model consortia, SME ministry 172.8 billion won demonstration projects, long-task average progress 78.7%. National Assembly bill information and Land Committee minutes (Nov 18, 2026): bill 2222624 (Nov 10) and 2221063 (Sep 3), 44 transport bills referred to subcommittee on Nov 18, expert review opinion on the relationship with the Intelligent Robots Act, transport ministry 2027 'mobile robot commercialisation support' 12.3 billion won reported as an increase. IFR World Robotics 2026 (Nov 12, 2026): Korea 1,066, Japan 452, US 323, China 193, world average 152 per 10,000 manufacturing workers. Unverified: no independent replication or third-party benchmark; training data, compute, fleet, price and weights not disclosed; round and valuation from sources and unaudited reports; 'up to 30 minutes' applies to demos after task-specific fine-tuning; Chinese robot-control scores cited by media; Korean budget and bills based on public records through Dec 18, 2026.",
+   "confirmed": [],
+   "unconfirmed": [],
+   "sources": [
+    {
+     "name": "Physical Intelligence — π1: Expanding the Horizon of Physical Autonomy",
+     "url": "https://www.pi.website/blog/pi1",
+     "note": "Dec 16, 2026. Physical task horizon π1 6 min 53 s, π0.7 39 s, π0.5 8 s; 300+ instructions, 8 unseen environments, 10,000+ episodes, 600+ hours; quartile semantic overlap 49/21/3/0%; unseen-robot simulation average 5→60→70%; real Dexmate Vega-1P 42→94%, FANUC CRX-30iA 20→96%."
+    },
+    {
+     "name": "Forbes — Robot Startup Physical Intelligence Raises $1.5 Billion At $20.6 Billion Valuation (Anna Tong)",
+     "url": "https://www.forbesmiddleeast.com/innovation/startups/robot-startup-physical-intelligence-raises-%2415-billion-at-%24206-billion-valuation",
+     "note": "Dec 19, 2026. $1.5B round at a $20.6B valuation co-led by Avenir and Lux Capital, ~$2B raised before, $11.5B earlier this year, founded 2024, 8B parameters trained from scratch, tasks up to 30 minutes claimed, PitchBook $50.4B in Jan-Sep 2026, Skild AI, Bedrock Robotics and Genesis AI rounds."
+    },
+    {
+     "name": "Reuters via CNA — Physical Intelligence launches new model after raising $1.5 billion in new round",
+     "url": "https://www.channelnewsasia.com/business/physical-intelligence-launches-new-model-after-raising-15-billion-in-new-round-source-says-6721376",
+     "note": "Dec 16, 2026. Over $1.5B raised, $20.6B valuation, over $2B raised before, 300+ instructions, 10,000+ trials, horizon nearly 7 minutes vs 39 seconds eight months earlier, API beta."
+    },
+    {
+     "name": "The Next Web — Physical Intelligence reportedly raises $1.5bn at $20.6bn as it launches π1",
+     "url": "https://thenextweb.com/news/physical-intelligence-1-5bn-20-6bn-valuation-pi1",
+     "note": "Dec 17, 2026. More than $3.5B raised cumulatively, 8B-parameter core understanding component, 7 minutes."
+    },
+    {
+     "name": "Securities.io — Physical Intelligence introduces π1 for longer autonomous robot tasks",
+     "url": "https://www.securities.io/ko/physical-intelligence-introduces-pi-1-for-longer-autonomous-robot-tasks/",
+     "note": "Dec 16, 2026. 8B-parameter Qwen3 language model backbone, separate vision encoder trained from scratch, 30.6 vs 9.9 successes per hour, demos after task-specific fine-tuning, 5-hour kitting, API beta opened Oct 13, over $2B raised before."
+    },
+    {
+     "name": "Unite.AI — π1 Puts Robot Actions At The Center Of Foundation Model Training",
+     "url": "https://www.unite.ai/pi-1-puts-robot-actions-at-the-center-of-foundation-model-training/",
+     "note": "Dec 16, 2026. Definition of the 50% progress threshold (expert teleoperator time, share of steps), 6 min 53 s, 8-30 s quartile 49% overlap, longest 75 tasks none, task-specific/task-family fine-tuning, kitting about 5 hours, home demos up to 30 minutes."
+    },
+    {
+     "name": "Agientry — Action-native pre-training for long-horizon (π1 technical analysis)",
+     "url": "https://agientry.com/en/papers/pi1-2026",
+     "note": "Dec 17, 2026. Eight evaluation environments, real-world test two tasks per robot and 10 trials per condition, real-world only π1 with reasoning, 5-21 trials per condition with no confidence intervals, training data, compute and fleet not disclosed, no π1 code in openpi."
+    },
+    {
+     "name": "Humanoids Daily — Physical Intelligence's π1 Stretches Robot Task Horizon to Nearly 7 Minutes",
+     "url": "https://www.humanoidsdaily.com/news/physical-intelligence-pi1-physical-task-horizon",
+     "note": "Dec 16, 2026. 6 min 53 s, 10x, unseen simulation 8 platforms 5→60→70%, real 94% and 96% vs 42% and 20%, weights not released, API beta waitlist, openpi has only π0, π0-FAST and π0.5."
+    },
+    {
+     "name": "FANUC America — CRX-30iA specifications",
+     "url": "https://crx.fanucamerica.com/crx-30ia",
+     "note": "CRX-30iA: 30 kg max payload, 1,889 mm reach in 25 kg mode (1,756 mm standard), 6 axes, 135 kg weight."
+    },
+    {
+     "name": "LG CNS press release — strategic investment in a US robot company",
+     "url": "https://www.lg.co.kr/media/release/29930",
+     "note": "Mar 10, 2026. LG Technology Ventures' strategic investment in Dexmate, wheeled humanoid (36+ DoF, 15 kg dual-arm payload, 20 hours), Skild AI investment in June last year, full-stack RX service, logistics, manufacturing and shipbuilding PoCs."
+    },
+    {
+     "name": "The Korea Herald — LG CNS takes stake in Silicon Valley robot startup Dexmate",
+     "url": "https://www.koreaherald.com/article/10690973",
+     "note": "Mar 10, 2026. Dexmate based in Santa Clara, mobile humanoids for logistics and manufacturing, omnidirectional wheeled base, proof-of-concept projects at more than 10 sites."
+    },
+    {
+     "name": "NEC — NEC Orchestrating Future Fund Invests in U.S.-based Dexmate",
+     "url": "https://www.nec.com/en/press/202608/global_20260825_01.html",
+     "note": "Aug 25, 2026. NEC Orchestrating Future Fund invested in Dexmate; founded 2024; VEGA and a Physical AI development platform."
+    },
+    {
+     "name": "Aju Press — LG CNS invests in U.S. robotics firm Dexmate",
+     "url": "https://www.ajupress.com/view/20260310100035439",
+     "note": "Mar 10, 2026. Founders with PhDs from MIT, UCSD and CMU; wheeled base; 36 DoF; 15 kg dual-arm payload; over 20 hours."
+    },
+    {
+     "name": "MIT Technology Review Korea — China's Physical AI 50",
+     "url": "https://www.technologyreview.kr/%EC%A4%91%EA%B5%AD-%ED%94%BC%EC%A7%80%EC%BB%AC-ai-50-%EB%A1%9C%EB%B4%87-%EA%B0%95%EA%B5%AD%EC%9D%98-%EA%B2%BD%EC%9F%81%EB%A0%A5%EC%9D%84-%EB%A7%8C%EB%93%9C%EB%8A%94-%EA%B8%B0%EC%97%85%EA%B3%BC/",
+     "note": "Nov 9, 2026. Unitree 2025: 5,511 humanoids, 23,037 quadrupeds, revenue about 1.699 billion yuan; AgiBot H1 2026 about 9,700 units, 43%+ share; Counterpoint H1 2026 global shipments over 22,000, top five all Chinese (86%)."
+    },
+    {
+     "name": "Global Economic — 'No. 1 in robots' China challenged by the US",
+     "url": "https://www.g-enews.com/article/World/2026/12/2026122016324863160c8c1c064d_1",
+     "note": "Dec 21, 2026 (citing SCMP, Dec 20). Artificial Analysis robot-control benchmark: GPT-6.3 Astra 96, Claude Fable 5.2 75 (up from 46.3), DeepSeek V4.1 Flash could not demonstrate, Unitree tried GPT-6, 'Android of robotics' concern."
+    },
+    {
+     "name": "welaunch — A 2 trillion won bet on physical AI",
+     "url": "https://welaunch.kr/post/welaunch/dFwG50lhbIPRvquzBrmt",
+     "note": "Dec 18, 2026. 2027 government physical-AI budget 3.1 trillion won (vs 900 billion this year), science ministry two foundation-model consortia, SME ministry 172.8 billion won demonstration, long-task average progress 78.7%, $1.5B about 2 trillion won at 1,344.4 won."
+    },
+    {
+     "name": "National Assembly bill information — bill 2222624 (Rep. Jeong Dong-man et al.)",
+     "url": "https://pal.assembly.go.kr/napal/lgsltpa/lgsltpaOngoing/view.do?lgsltPaId=PRC_9E240512AEA8484C80ACAF61F154B5",
+     "note": "Proposed Nov 10, 2026, referred to the Land, Infrastructure and Transport Committee Nov 11; 36 articles; master plan, policy committee, promotion districts, regulatory exceptions, operating standards, safety standards, liability insurance, accident investigation committee."
+    },
+    {
+     "name": "National Assembly bill information — bill 2221063 (Rep. Han Byeong-do et al.)",
+     "url": "https://pal.assembly.go.kr/napal/search/lgsltpaSearch/view.do?lgsltPaId=PRC_Y2F6G0E8E2D6E1C7C1T2R2R4P8R0P0",
+     "note": "Proposed Sep 3, 2026, referred to the Land, Infrastructure and Transport Committee Sep 4; promotion districts, demonstration exceptions, temporary permits, liability insurance, accident investigation committee, operator reporting."
+    },
+    {
+     "name": "National Assembly Land Committee minutes — 439th session, 8th meeting (Nov 18, 2026)",
+     "url": "https://record.assembly.go.kr/assembly/viewer/minutes/xml.do?id=57794&type=view",
+     "note": "Nov 18, 2026. 44 transport bills referred to subcommittees (including Han's bill 2221063); expert review opinion calls for clarifying the relationship with the existing Intelligent Robots Act and collecting views from related ministries; transport ministry 2027 'mobile robot commercialisation support' 12.3 billion won reported as an increase."
+    },
+    {
+     "name": "IFR — Robot Density Highest in South Korea, Singapore and Germany (World Robotics 2026)",
+     "url": "https://ifr.org/ifr-press-releases/news/world-robotics-2026-report",
+     "note": "Nov 12, 2026. Korea 1,066, Singapore 873, Germany 469, Japan 452, US 323, China 193, world average 152 robots per 10,000 manufacturing workers."
+    },
+    {
+     "name": "Dexmate — Vega 1 Pro product specifications",
+     "url": "https://www.dexmate.com/ko/product/vega-1-pro",
+     "note": "Wheeled dual-arm robot: 7 DoF per arm, 5 kg payload per arm, 3 DoF torso, stereo RGB head, 2 LiDAR, 4 base RGB cameras, 20 hours continuous, NVIDIA Jetson AGX Thor, no autonomy included."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "Physical Intelligence — π1: Expanding the Horizon of Physical Autonomy",
+    "url": "https://www.pi.website/blog/pi1",
+    "note": "Dec 16, 2026. Physical task horizon π1 6 min 53 s, π0.7 39 s, π0.5 8 s; 300+ instructions, 8 unseen environments, 10,000+ episodes, 600+ hours; quartile semantic overlap 49/21/3/0%; unseen-robot simulation average 5→60→70%; real Dexmate Vega-1P 42→94%, FANUC CRX-30iA 20→96%."
+   },
+   {
+    "name": "Forbes — Robot Startup Physical Intelligence Raises $1.5 Billion At $20.6 Billion Valuation (Anna Tong)",
+    "url": "https://www.forbesmiddleeast.com/innovation/startups/robot-startup-physical-intelligence-raises-%2415-billion-at-%24206-billion-valuation",
+    "note": "Dec 19, 2026. $1.5B round at a $20.6B valuation co-led by Avenir and Lux Capital, ~$2B raised before, $11.5B earlier this year, founded 2024, 8B parameters trained from scratch, tasks up to 30 minutes claimed, PitchBook $50.4B in Jan-Sep 2026, Skild AI, Bedrock Robotics and Genesis AI rounds."
+   },
+   {
+    "name": "Reuters via CNA — Physical Intelligence launches new model after raising $1.5 billion in new round",
+    "url": "https://www.channelnewsasia.com/business/physical-intelligence-launches-new-model-after-raising-15-billion-in-new-round-source-says-6721376",
+    "note": "Dec 16, 2026. Over $1.5B raised, $20.6B valuation, over $2B raised before, 300+ instructions, 10,000+ trials, horizon nearly 7 minutes vs 39 seconds eight months earlier, API beta."
+   },
+   {
+    "name": "The Next Web — Physical Intelligence reportedly raises $1.5bn at $20.6bn as it launches π1",
+    "url": "https://thenextweb.com/news/physical-intelligence-1-5bn-20-6bn-valuation-pi1",
+    "note": "Dec 17, 2026. More than $3.5B raised cumulatively, 8B-parameter core understanding component, 7 minutes."
+   },
+   {
+    "name": "Securities.io — Physical Intelligence introduces π1 for longer autonomous robot tasks",
+    "url": "https://www.securities.io/ko/physical-intelligence-introduces-pi-1-for-longer-autonomous-robot-tasks/",
+    "note": "Dec 16, 2026. 8B-parameter Qwen3 language model backbone, separate vision encoder trained from scratch, 30.6 vs 9.9 successes per hour, demos after task-specific fine-tuning, 5-hour kitting, API beta opened Oct 13, over $2B raised before."
+   },
+   {
+    "name": "Unite.AI — π1 Puts Robot Actions At The Center Of Foundation Model Training",
+    "url": "https://www.unite.ai/pi-1-puts-robot-actions-at-the-center-of-foundation-model-training/",
+    "note": "Dec 16, 2026. Definition of the 50% progress threshold (expert teleoperator time, share of steps), 6 min 53 s, 8-30 s quartile 49% overlap, longest 75 tasks none, task-specific/task-family fine-tuning, kitting about 5 hours, home demos up to 30 minutes."
+   },
+   {
+    "name": "Agientry — Action-native pre-training for long-horizon (π1 technical analysis)",
+    "url": "https://agientry.com/en/papers/pi1-2026",
+    "note": "Dec 17, 2026. Eight evaluation environments, real-world test two tasks per robot and 10 trials per condition, real-world only π1 with reasoning, 5-21 trials per condition with no confidence intervals, training data, compute and fleet not disclosed, no π1 code in openpi."
+   },
+   {
+    "name": "Humanoids Daily — Physical Intelligence's π1 Stretches Robot Task Horizon to Nearly 7 Minutes",
+    "url": "https://www.humanoidsdaily.com/news/physical-intelligence-pi1-physical-task-horizon",
+    "note": "Dec 16, 2026. 6 min 53 s, 10x, unseen simulation 8 platforms 5→60→70%, real 94% and 96% vs 42% and 20%, weights not released, API beta waitlist, openpi has only π0, π0-FAST and π0.5."
+   },
+   {
+    "name": "FANUC America — CRX-30iA specifications",
+    "url": "https://crx.fanucamerica.com/crx-30ia",
+    "note": "CRX-30iA: 30 kg max payload, 1,889 mm reach in 25 kg mode (1,756 mm standard), 6 axes, 135 kg weight."
+   },
+   {
+    "name": "LG CNS press release — strategic investment in a US robot company",
+    "url": "https://www.lg.co.kr/media/release/29930",
+    "note": "Mar 10, 2026. LG Technology Ventures' strategic investment in Dexmate, wheeled humanoid (36+ DoF, 15 kg dual-arm payload, 20 hours), Skild AI investment in June last year, full-stack RX service, logistics, manufacturing and shipbuilding PoCs."
+   },
+   {
+    "name": "The Korea Herald — LG CNS takes stake in Silicon Valley robot startup Dexmate",
+    "url": "https://www.koreaherald.com/article/10690973",
+    "note": "Mar 10, 2026. Dexmate based in Santa Clara, mobile humanoids for logistics and manufacturing, omnidirectional wheeled base, proof-of-concept projects at more than 10 sites."
+   },
+   {
+    "name": "NEC — NEC Orchestrating Future Fund Invests in U.S.-based Dexmate",
+    "url": "https://www.nec.com/en/press/202608/global_20260825_01.html",
+    "note": "Aug 25, 2026. NEC Orchestrating Future Fund invested in Dexmate; founded 2024; VEGA and a Physical AI development platform."
+   },
+   {
+    "name": "Aju Press — LG CNS invests in U.S. robotics firm Dexmate",
+    "url": "https://www.ajupress.com/view/20260310100035439",
+    "note": "Mar 10, 2026. Founders with PhDs from MIT, UCSD and CMU; wheeled base; 36 DoF; 15 kg dual-arm payload; over 20 hours."
+   },
+   {
+    "name": "MIT Technology Review Korea — China's Physical AI 50",
+    "url": "https://www.technologyreview.kr/%EC%A4%91%EA%B5%AD-%ED%94%BC%EC%A7%80%EC%BB%AC-ai-50-%EB%A1%9C%EB%B4%87-%EA%B0%95%EA%B5%AD%EC%9D%98-%EA%B2%BD%EC%9F%81%EB%A0%A5%EC%9D%84-%EB%A7%8C%EB%93%9C%EB%8A%94-%EA%B8%B0%EC%97%85%EA%B3%BC/",
+    "note": "Nov 9, 2026. Unitree 2025: 5,511 humanoids, 23,037 quadrupeds, revenue about 1.699 billion yuan; AgiBot H1 2026 about 9,700 units, 43%+ share; Counterpoint H1 2026 global shipments over 22,000, top five all Chinese (86%)."
+   },
+   {
+    "name": "Global Economic — 'No. 1 in robots' China challenged by the US",
+    "url": "https://www.g-enews.com/article/World/2026/12/2026122016324863160c8c1c064d_1",
+    "note": "Dec 21, 2026 (citing SCMP, Dec 20). Artificial Analysis robot-control benchmark: GPT-6.3 Astra 96, Claude Fable 5.2 75 (up from 46.3), DeepSeek V4.1 Flash could not demonstrate, Unitree tried GPT-6, 'Android of robotics' concern."
+   },
+   {
+    "name": "welaunch — A 2 trillion won bet on physical AI",
+    "url": "https://welaunch.kr/post/welaunch/dFwG50lhbIPRvquzBrmt",
+    "note": "Dec 18, 2026. 2027 government physical-AI budget 3.1 trillion won (vs 900 billion this year), science ministry two foundation-model consortia, SME ministry 172.8 billion won demonstration, long-task average progress 78.7%, $1.5B about 2 trillion won at 1,344.4 won."
+   },
+   {
+    "name": "National Assembly bill information — bill 2222624 (Rep. Jeong Dong-man et al.)",
+    "url": "https://pal.assembly.go.kr/napal/lgsltpa/lgsltpaOngoing/view.do?lgsltPaId=PRC_9E240512AEA8484C80ACAF61F154B5",
+    "note": "Proposed Nov 10, 2026, referred to the Land, Infrastructure and Transport Committee Nov 11; 36 articles; master plan, policy committee, promotion districts, regulatory exceptions, operating standards, safety standards, liability insurance, accident investigation committee."
+   },
+   {
+    "name": "National Assembly bill information — bill 2221063 (Rep. Han Byeong-do et al.)",
+    "url": "https://pal.assembly.go.kr/napal/search/lgsltpaSearch/view.do?lgsltPaId=PRC_Y2F6G0E8E2D6E1C7C1T2R2R4P8R0P0",
+    "note": "Proposed Sep 3, 2026, referred to the Land, Infrastructure and Transport Committee Sep 4; promotion districts, demonstration exceptions, temporary permits, liability insurance, accident investigation committee, operator reporting."
+   },
+   {
+    "name": "National Assembly Land Committee minutes — 439th session, 8th meeting (Nov 18, 2026)",
+    "url": "https://record.assembly.go.kr/assembly/viewer/minutes/xml.do?id=57794&type=view",
+    "note": "Nov 18, 2026. 44 transport bills referred to subcommittees (including Han's bill 2221063); expert review opinion calls for clarifying the relationship with the existing Intelligent Robots Act and collecting views from related ministries; transport ministry 2027 'mobile robot commercialisation support' 12.3 billion won reported as an increase."
+   },
+   {
+    "name": "IFR — Robot Density Highest in South Korea, Singapore and Germany (World Robotics 2026)",
+    "url": "https://ifr.org/ifr-press-releases/news/world-robotics-2026-report",
+    "note": "Nov 12, 2026. Korea 1,066, Singapore 873, Germany 469, Japan 452, US 323, China 193, world average 152 robots per 10,000 manufacturing workers."
+   },
+   {
+    "name": "Dexmate — Vega 1 Pro product specifications",
+    "url": "https://www.dexmate.com/ko/product/vega-1-pro",
+    "note": "Wheeled dual-arm robot: 7 DoF per arm, 5 kg payload per arm, 3 DoF torso, stereo RGB head, 2 LiDAR, 4 base RGB cameras, 20 hours continuous, NVIDIA Jetson AGX Thor, no autonomy included."
+   }
+  ]
+ },
+ {
   "id": "eu-steel-quota-207-239707-20261221",
   "category": "trade",
   "title": "EU steel quota: Korea's 2.07 million tonnes stay, 239,707 move",
