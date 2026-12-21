@@ -102,6 +102,10 @@
 <link rel="stylesheet" href="assets/css/widgets.css?v=20261126a">
 <link rel="stylesheet" href="assets/css/chat.css?v=20261217c">
 <!-- /IB:VENDORS -->
+
+<!-- IB:TG-BANNER-CSS -->
+<link rel="stylesheet" href="assets/css/tg-banner.css?v=20261221a">
+<!-- /IB:TG-BANNER-CSS -->
 </head>
 <body data-page="tool" data-tool="geo">
 <a class="skip" href="#main">본문 바로가기</a>
@@ -265,6 +269,21 @@
     <input type="search" name="q" placeholder="키워드로 검색" aria-label="기사 검색" autocomplete="off">
   </form>
 </div>
+
+<!-- IB:TG-BANNER-TOP -->
+<div class="ib-tgbus ib-tgbus--top" role="complementary" aria-label="텔레그램 브리프방 채널 안내">
+  <div class="container">
+    <div class="ib-tgbus__in">
+      <span class="ib-tgbus__ico" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M21.6 4.1 2.9 11.3c-1 .4-1 1.8.1 2.2l4.4 1.5 1.6 4.7c.3.9 1.5 1.1 2.1.4l2.4-2.6 4.4 3.2c.8.6 1.9.1 2.1-.8l3.2-14.3c.2-1-.7-1.8-1.6-1.5ZM8.2 14.6l9.2-6.9-6.8 7.8-.2 3.5-1.5-4.2a1.2 1.2 0 0 0-.7-.2Z"/></svg></span>
+      <div class="ib-tgbus__copy">
+        <span class="ib-tgbus__kick">TELEGRAM · INSIGHT BRIEF</span>
+        <p class="ib-tgbus__title">실시간 시황·주간 39쪽 브리핑 PDF 무료 받기</p>
+      </div>
+      <a class="ib-tgbus__btn" href="https://t.me/blockbrief_kr" target="_blank" rel="noopener noreferrer">텔레그램 채널 <span aria-hidden="true">→</span></a>
+    </div>
+  </div>
+</div>
+<!-- /IB:TG-BANNER-TOP -->
 <main id="main" class="iv-main">
 <div class="container iv-wrap">
 <nav class="iv-crumb" aria-label="Breadcrumb"><a href="./">인사이트 브리프</a><i aria-hidden="true">/</i><span>무역·조달·시황</span><i aria-hidden="true">/</i><span>AI 검색·GEO 진단기</span></nav><div class="iv-head"><span class="iv-kicker">BRIEF GEO LAB</span><h1>AI 검색(GEO·AEO) 진단기<br><em>ChatGPT에 우리 회사가 안 나오는 이유</em></h1><p class="iv-dek">업체명과 보유 채널을 넣으면 AI 검색(ChatGPT·Gemini·네이버 AI 브리핑·구글 AI 개요)이 회사를 인용할 근거를 100점으로 채점합니다. 항목별 감점 사유와 처리 순서를 보여 주고, 같은 입력으로 AI가 인용하기 좋은 보도자료·기사 초안, 질문형 FAQ 5쌍, FAQPage·Organization·Article JSON-LD 코드를 만들어 바로 복사할 수 있습니다. 점수 계산과 원고 생성은 브라우저 안에서만 이루어지며 어떤 입력값도 서버로 전송하지 않습니다.</p><div class="iv-badges"><span>무료</span><span>회원가입 없음</span><span>입력값 서버 전송 없음</span><span>4개국어</span><span>A4 PDF 리포트</span></div></div><div class="iv-card"><h2><span class="iv-n">01</span>업체 정보 <small>진단과 원고 생성에 같이 쓰입니다. 예시 값은 가상입니다</small></h2><div class="iv-grid iv-g2"><div class="iv-f"><label for="geo-brand">업체·브랜드명</label><div class="iv-inw"><input id="geo-brand" type="text" value="한빛테크" autocomplete="off"></div></div><div class="iv-f"><label for="geo-cat">업종·한 줄 소개</label><div class="iv-inw"><input id="geo-cat" type="text" value="소규모 사무실 IT 유지보수" autocomplete="off"></div></div><div class="iv-f"><label for="geo-product">핵심 상품·서비스</label><div class="iv-inw"><input id="geo-product" type="text" value="사무실 IT 유지보수 월정액" autocomplete="off"></div></div><div class="iv-f"><label for="geo-audience">주 고객</label><div class="iv-inw"><input id="geo-audience" type="text" value="직원 20명 이하 사무실" autocomplete="off"></div></div><div class="iv-f"><label for="geo-url">공식 사이트 주소</label><div class="iv-inw"><input id="geo-url" type="text" value="https://example.com" autocomplete="off"></div><span class="iv-hint">홈페이지가 없으면 비워 두세요. 진단에서 감점됩니다</span></div><div class="iv-f"><label for="geo-contact">문의 연락처</label><div class="iv-inw"><input id="geo-contact" type="text" value="02-000-0000 (가상 예시)" autocomplete="off"></div><span class="iv-hint">전화·이메일·채널 중 하나. 원고의 ‘확인 방법’ 문장에 들어갑니다</span></div></div><div class="iv-f iv-f-w"><label for="geo-strengths">대표 강점</label><div class="iv-inw"><textarea class="geo-ta" id="geo-strengths" rows="3" autocomplete="off">평균 출동 2시간 이내

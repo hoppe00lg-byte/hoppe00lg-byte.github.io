@@ -102,6 +102,10 @@
 <link rel="stylesheet" href="../assets/css/widgets.css?v=20261126a">
 <link rel="stylesheet" href="../assets/css/chat.css?v=20261217c">
 <!-- /IB:VENDORS -->
+
+<!-- IB:TG-BANNER-CSS -->
+<link rel="stylesheet" href="../assets/css/tg-banner.css?v=20261221a">
+<!-- /IB:TG-BANNER-CSS -->
 </head>
 <body data-page="tool" data-tool="geo">
 <a class="skip" href="#main">本文へ</a>
@@ -265,6 +269,21 @@
     <input type="search" name="q" placeholder="キーワードで検索" aria-label="記事を検索" autocomplete="off">
   </form>
 </div>
+
+<!-- IB:TG-BANNER-TOP -->
+<div class="ib-tgbus ib-tgbus--top" role="complementary" aria-label="Telegramチャンネルのご案内">
+  <div class="container">
+    <div class="ib-tgbus__in">
+      <span class="ib-tgbus__ico" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M21.6 4.1 2.9 11.3c-1 .4-1 1.8.1 2.2l4.4 1.5 1.6 4.7c.3.9 1.5 1.1 2.1.4l2.4-2.6 4.4 3.2c.8.6 1.9.1 2.1-.8l3.2-14.3c.2-1-.7-1.8-1.6-1.5ZM8.2 14.6l9.2-6.9-6.8 7.8-.2 3.5-1.5-4.2a1.2 1.2 0 0 0-.7-.2Z"/></svg></span>
+      <div class="ib-tgbus__copy">
+        <span class="ib-tgbus__kick">TELEGRAM · INSIGHT BRIEF</span>
+        <p class="ib-tgbus__title">リアルタイム市況・週間39ページのブリーフィングPDFを無料配信</p>
+      </div>
+      <a class="ib-tgbus__btn" href="https://t.me/blockbrief_kr" target="_blank" rel="noopener noreferrer">Telegramチャンネル <span aria-hidden="true">→</span></a>
+    </div>
+  </div>
+</div>
+<!-- /IB:TG-BANNER-TOP -->
 <main id="main" class="iv-main">
 <div class="container iv-wrap">
 <nav class="iv-crumb" aria-label="Breadcrumb"><a href="./">インサイトブリーフ</a><i aria-hidden="true">/</i><span>貿易・調達・市況</span><i aria-hidden="true">/</i><span>AI検索・GEO診断ツール</span></nav><div class="iv-head"><span class="iv-kicker">BRIEF GEO LAB</span><h1>AI検索（GEO・AEO）診断ツール<br><em>ChatGPTが自社を出さない理由</em></h1><p class="iv-dek">企業名と保有チャネルを入れると、AI検索（ChatGPT・Gemini・Naver AIブリーフィング・Google AI概要）がその会社を引用できる根拠を100点満点で採点します。減点理由と着手順を示し、同じ入力からAIが引用しやすいプレスリリース原稿、質問形式のFAQ5組、FAQPage・Organization・ArticleのJSON-LDを生成してコピーできます。採点と生成はブラウザ内だけで行われ、入力はサーバーに送信しません。</p><div class="iv-badges"><span>無料</span><span>登録不要</span><span>入力はサーバーに送信しません</span><span>4言語</span><span>A4 PDFレポート</span></div></div><div class="iv-card"><h2><span class="iv-n">01</span>企業情報 <small>診断と原稿生成で共用します。例示値は架空です</small></h2><div class="iv-grid iv-g2"><div class="iv-f"><label for="geo-brand">企業・ブランド名</label><div class="iv-inw"><input id="geo-brand" type="text" value="ノースラインIT" autocomplete="off"></div></div><div class="iv-f"><label for="geo-cat">業種・ひとこと紹介</label><div class="iv-inw"><input id="geo-cat" type="text" value="小規模オフィスのIT保守" autocomplete="off"></div></div><div class="iv-f"><label for="geo-product">主要な商品・サービス</label><div class="iv-inw"><input id="geo-product" type="text" value="オフィスIT保守の月額サービス" autocomplete="off"></div></div><div class="iv-f"><label for="geo-audience">主な顧客</label><div class="iv-inw"><input id="geo-audience" type="text" value="従業員20人以下のオフィス" autocomplete="off"></div></div><div class="iv-f"><label for="geo-url">公式サイトURL</label><div class="iv-inw"><input id="geo-url" type="text" value="https://example.com" autocomplete="off"></div><span class="iv-hint">サイトがなければ空欄に。診断で減点されます</span></div><div class="iv-f"><label for="geo-contact">問い合わせ先</label><div class="iv-inw"><input id="geo-contact" type="text" value="02-000-0000（架空）" autocomplete="off"></div><span class="iv-hint">電話・メール・チャネルのいずれか。「確認方法」の一文に入ります</span></div></div><div class="iv-f iv-f-w"><label for="geo-strengths">代表的な強み</label><div class="iv-inw"><textarea class="geo-ta" id="geo-strengths" rows="3" autocomplete="off">平均2時間以内の訪問対応

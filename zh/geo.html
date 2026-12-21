@@ -102,6 +102,10 @@
 <link rel="stylesheet" href="../assets/css/widgets.css?v=20261126a">
 <link rel="stylesheet" href="../assets/css/chat.css?v=20261217c">
 <!-- /IB:VENDORS -->
+
+<!-- IB:TG-BANNER-CSS -->
+<link rel="stylesheet" href="../assets/css/tg-banner.css?v=20261221a">
+<!-- /IB:TG-BANNER-CSS -->
 </head>
 <body data-page="tool" data-tool="geo">
 <a class="skip" href="#main">跳到正文</a>
@@ -265,6 +269,21 @@
     <input type="search" name="q" placeholder="输入关键词搜索" aria-label="搜索文章" autocomplete="off">
   </form>
 </div>
+
+<!-- IB:TG-BANNER-TOP -->
+<div class="ib-tgbus ib-tgbus--top" role="complementary" aria-label="Telegram 频道">
+  <div class="container">
+    <div class="ib-tgbus__in">
+      <span class="ib-tgbus__ico" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M21.6 4.1 2.9 11.3c-1 .4-1 1.8.1 2.2l4.4 1.5 1.6 4.7c.3.9 1.5 1.1 2.1.4l2.4-2.6 4.4 3.2c.8.6 1.9.1 2.1-.8l3.2-14.3c.2-1-.7-1.8-1.6-1.5ZM8.2 14.6l9.2-6.9-6.8 7.8-.2 3.5-1.5-4.2a1.2 1.2 0 0 0-.7-.2Z"/></svg></span>
+      <div class="ib-tgbus__copy">
+        <span class="ib-tgbus__kick">TELEGRAM · INSIGHT BRIEF</span>
+        <p class="ib-tgbus__title">实时行情·39页周报 PDF，Telegram 免费领取</p>
+      </div>
+      <a class="ib-tgbus__btn" href="https://t.me/blockbrief_kr" target="_blank" rel="noopener noreferrer">打开 Telegram <span aria-hidden="true">→</span></a>
+    </div>
+  </div>
+</div>
+<!-- /IB:TG-BANNER-TOP -->
 <main id="main" class="iv-main">
 <div class="container iv-wrap">
 <nav class="iv-crumb" aria-label="Breadcrumb"><a href="./">洞察简报</a><i aria-hidden="true">/</i><span>贸易·采购·行情</span><i aria-hidden="true">/</i><span>AI 搜索·GEO 诊断器</span></nav><div class="iv-head"><span class="iv-kicker">BRIEF GEO LAB</span><h1>AI 搜索（GEO·AEO）诊断器<br><em>ChatGPT 为何不提到你的公司</em></h1><p class="iv-dek">输入企业名称与现有渠道，工具会以 100 分制评估 AI 搜索（ChatGPT、Gemini、Naver AI 简报、Google AI 概览）有多少依据可以引用该公司。页面给出每处扣分的原因和处理顺序，并用同一份输入生成便于 AI 引用的新闻稿草稿、5 组问答式 FAQ，以及 FAQPage、Organization、Article JSON-LD。评分与生成全部在浏览器内完成，任何输入都不会发送到服务器。</p><div class="iv-badges"><span>免费</span><span>免注册</span><span>输入不上传服务器</span><span>四种语言</span><span>A4 PDF 报告</span></div></div><div class="iv-card"><h2><span class="iv-n">01</span>企业信息 <small>诊断与生成共用这份输入。示例值为虚构</small></h2><div class="iv-grid iv-g2"><div class="iv-f"><label for="geo-brand">企业·品牌名称</label><div class="iv-inw"><input id="geo-brand" type="text" value="北辰科技" autocomplete="off"></div></div><div class="iv-f"><label for="geo-cat">行业·一句话介绍</label><div class="iv-inw"><input id="geo-cat" type="text" value="小型办公室 IT 运维" autocomplete="off"></div></div><div class="iv-f"><label for="geo-product">核心产品·服务</label><div class="iv-inw"><input id="geo-product" type="text" value="办公室 IT 运维包月服务" autocomplete="off"></div></div><div class="iv-f"><label for="geo-audience">主要客户</label><div class="iv-inw"><input id="geo-audience" type="text" value="20 人以下的办公室" autocomplete="off"></div></div><div class="iv-f"><label for="geo-url">官网地址</label><div class="iv-inw"><input id="geo-url" type="text" value="https://example.com" autocomplete="off"></div><span class="iv-hint">没有官网就留空，会在诊断中扣分</span></div><div class="iv-f"><label for="geo-contact">联系方式</label><div class="iv-inw"><input id="geo-contact" type="text" value="+82-2-000-0000（虚构）" autocomplete="off"></div><span class="iv-hint">电话、邮箱或频道之一。会写入“如何确认”一句</span></div></div><div class="iv-f iv-f-w"><label for="geo-strengths">代表优势</label><div class="iv-inw"><textarea class="geo-ta" id="geo-strengths" rows="3" autocomplete="off">平均 2 小时内到场

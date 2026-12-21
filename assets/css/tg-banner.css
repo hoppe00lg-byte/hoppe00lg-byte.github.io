@@ -1,0 +1,225 @@
+/* =========================================================
+   INSIGHT BRIEF — Telegram channel CTA banner (ko/en/zh/ja)
+   · tools/add_tg_banner.py 가 전 페이지 상단과 기사 하단에 넣습니다.
+   · t.me/blockbrief_kr 로 바로 가는 정적 링크 배너(JS 없이도 표시)
+   ========================================================= */
+
+.ib-tgbus {
+  background: var(--navy, #16202f);
+  color: #fff;
+  font-family: var(--sans, "Pretendard Variable", Pretendard, system-ui, sans-serif);
+}
+
+.ib-tgbus--top {
+  border-top: 3px solid var(--accent, #b3261e);
+  border-bottom: 1px solid rgba(255, 255, 255, .08);
+}
+
+.ib-tgbus .ib-tgbus__in {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-width: 0;
+  padding: 12px 0;
+}
+
+.ib-tgbus__ico {
+  flex: 0 0 auto;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #229ed9;
+  color: #fff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ib-tgbus__ico svg {
+  width: 20px;
+  height: 20px;
+  display: block;
+}
+
+.ib-tgbus__copy {
+  flex: 1 1 220px;
+  min-width: 0;
+}
+
+.ib-tgbus__kick {
+  display: block;
+  font-family: var(--mono, ui-monospace, Menlo, monospace);
+  font-size: 9.5px;
+  line-height: 1.2;
+  font-weight: 700;
+  letter-spacing: .16em;
+  color: rgba(255, 255, 255, .55);
+  text-transform: uppercase;
+  margin-bottom: 3px;
+}
+
+.ib-tgbus__title {
+  margin: 0;
+  font-size: 14.5px;
+  line-height: 1.4;
+  font-weight: 700;
+  letter-spacing: -.015em;
+  color: #fff;
+  overflow-wrap: anywhere;
+}
+
+.ib-tgbus__sub {
+  margin: 4px 0 0;
+  font-size: 12.5px;
+  line-height: 1.55;
+  color: rgba(255, 255, 255, .68);
+  overflow-wrap: anywhere;
+}
+
+.ib-tgbus__btn {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding: 10px 16px;
+  border: 1px solid var(--accent, #b3261e);
+  border-radius: 999px;
+  background: var(--accent, #b3261e);
+  color: #fff;
+  font-size: 12.5px;
+  line-height: 1.2;
+  font-weight: 700;
+  letter-spacing: -.01em;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background .18s, border-color .18s, color .18s, transform .18s;
+}
+
+.ib-tgbus__btn:hover,
+.ib-tgbus__btn:focus-visible {
+  background: #fff;
+  border-color: #fff;
+  color: var(--navy, #16202f);
+  transform: translateY(-1px);
+}
+
+.ib-tgbus__btn:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 2px;
+}
+
+/* 기사 하단 — 본문 컨테이너 안에 놓이는 카드형 */
+.ib-tgbus--article {
+  margin: 34px 0 8px;
+  border-left: 4px solid var(--accent, #b3261e);
+  border-radius: 2px;
+  box-shadow: 0 18px 38px -30px rgba(17, 19, 23, .55);
+}
+
+.ib-tgbus--article .ib-tgbus__in {
+  padding: 20px 22px;
+  gap: 16px;
+}
+
+.ib-tgbus--article .ib-tgbus__ico {
+  width: 44px;
+  height: 44px;
+}
+
+.ib-tgbus--article .ib-tgbus__ico svg {
+  width: 24px;
+  height: 24px;
+}
+
+.ib-tgbus--article .ib-tgbus__title {
+  font-family: var(--serif, "Noto Serif KR", serif);
+  font-size: 19px;
+  line-height: 1.4;
+  font-weight: 800;
+  letter-spacing: -.025em;
+}
+
+.ib-tgbus--article .ib-tgbus__btn {
+  padding: 11px 18px;
+  font-size: 13px;
+}
+
+@media (max-width: 768px) {
+  .ib-tgbus--top .ib-tgbus__in {
+    gap: 10px;
+    padding: 11px 0;
+  }
+
+  .ib-tgbus__ico {
+    width: 30px;
+    height: 30px;
+  }
+
+  .ib-tgbus__ico svg {
+    width: 17px;
+    height: 17px;
+  }
+
+  .ib-tgbus__kick {
+    font-size: 8.5px;
+    margin-bottom: 2px;
+  }
+
+  .ib-tgbus__title {
+    font-size: 13px;
+    line-height: 1.38;
+  }
+
+  .ib-tgbus__btn {
+    padding: 8px 12px;
+    font-size: 11.5px;
+  }
+
+  .ib-tgbus--article {
+    margin-top: 26px;
+  }
+
+  .ib-tgbus--article .ib-tgbus__in {
+    padding: 16px;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+
+  .ib-tgbus--article .ib-tgbus__ico {
+    width: 36px;
+    height: 36px;
+  }
+
+  .ib-tgbus--article .ib-tgbus__ico svg {
+    width: 20px;
+    height: 20px;
+  }
+
+  .ib-tgbus--article .ib-tgbus__title {
+    font-size: 16px;
+  }
+
+  .ib-tgbus--article .ib-tgbus__btn {
+    flex: 1 1 100%;
+    width: 100%;
+    padding: 10px 14px;
+    font-size: 12.5px;
+  }
+}
+
+@media (max-width: 480px) {
+  .ib-tgbus--top .ib-tgbus__in {
+    flex-wrap: wrap;
+    row-gap: 9px;
+  }
+
+  .ib-tgbus--top .ib-tgbus__copy {
+    flex: 1 1 180px;
+  }
+
+  .ib-tgbus--top .ib-tgbus__btn {
+    flex: 1 1 100%;
+    width: 100%;
+  }
+}

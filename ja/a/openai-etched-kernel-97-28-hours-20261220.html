@@ -71,6 +71,10 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","mainEntityOfPage":{"@type":"WebPage","@id":"https://insightbriefnews.com/ja/a/openai-etched-kernel-97-28-hours-20261220.html"},"url":"https://insightbriefnews.com/ja/a/openai-etched-kernel-97-28-hours-20261220.html","headline":"97%、28時間、116% — OpenAIが未知のチップに書いたカーネル","description":"97%、28時間、116%。OpenAIは12月18日、自社モデルが学習データにないEtchedの推論チップのプログラミング資料だけを受け取り、Kimi-K3のアテンションカーネルを28時間でrooflineの97%まで最適化し、人がすでに調整したDeepSeek-V3.1のデコードも並列リクエスト256で116%速くなったと発表した。本記事はこの四つの数字が何を分母に測ったのか、なぜその分母を外部から計算し直せないのかを突き合わせた。","image":["https://insightbriefnews.com/assets/img/articles/openai-etched-kernel-97-28-hours-20261220.jpg"],"datePublished":"2026-12-20T22:15:00+09:00","dateModified":"2026-12-20T22:15:00+09:00","inLanguage":"ja","author":{"@type":"Person","name":"INSIGHT BRIEF 編集部"},"publisher":{"@type":"NewsMediaOrganization","name":"INSIGHT BRIEF","url":"https://insightbriefnews.com/","logo":{"@type":"ImageObject","url":"https://insightbriefnews.com/assets/img/logo-masthead.png","width":1344,"height":756}},"articleSection":"AI・テック","keywords":"OpenAI, Etched, Sohu, roofline, 推論カーネル, Kimi-K3, DeepSeek-V3.1, HBM3E, SKハイニックス, NPU","isAccessibleForFree":true,"abstract":"OpenAIのモデルが学習データにないEtchedチップ用のKimi-K3カーネルを28時間でrooflineの97%まで最適化した。 四つの結果のうち三つは人が最適化済みのコードが出発点で、モデル名・チップ名・絶対スループットは非公開だ。 97%の分母となるSohuのピーク演算性能とメモリ帯域は非公開で、外部から計算し直せない。"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","@id":"https://insightbriefnews.com/ja/a/openai-etched-kernel-97-28-hours-20261220.html#faq","url":"https://insightbriefnews.com/ja/a/openai-etched-kernel-97-28-hours-20261220.html","inLanguage":"ja","mainEntity":[{"@type":"Question","name":"97%は何の97%ですか？","acceptedAnswer":{"@type":"Answer","text":"Etchedの推論チップでKimi-K3 Gated MLAアテンションカーネルが出した性能が、OpenAIとEtchedが定めたroofline（ピーク演算性能とメモリ帯域で計算した性能の天井）の97%に達したという意味です。チップ全体のスループットが97%という話ではなく、天井を作った二つの数値も公開されていません。"}},{"@type":"Question","name":"どのOpenAIモデルが使われたのですか？","acceptedAnswer":{"@type":"Answer","text":"発表文にはどのモデルが作業したか書かれていません。対象チップの世代や1秒あたりトークン数、試行回数、計算予算も非公開です。"}},{"@type":"Question","name":"では結果は信じにくいのですか？","acceptedAnswer":{"@type":"Answer","text":"数値はOpenAIとEtchedが自ら測ったもので、独立した再現はまだ確認されていません。ただ、28時間で資料だけから動くカーネルを書き、rooflineに近づけたという結果は、両社が示した数値精度（コサイン類似度0.999超）とともに提示されています。"}},{"@type":"Question","name":"なぜ韓国と関係があるのですか？","acceptedAnswer":{"@type":"Answer","text":"EtchedのシリーズCにSKハイニックスが参加し、EtchedはHBM3Eを載せる推論チップを作ります。韓国NPU企業もCUDAの転換費用とモデルカバレッジという同じソフトウェアの律速を抱えています。"}},{"@type":"Question","name":"次に何を見ればよいですか？","acceptedAnswer":{"@type":"Answer","text":"EtchedがSohuのピークFLOPSとメモリ帯域を公開するか、OpenAIが1秒あたりトークンのような絶対値を出すか、第三者が同じカーネルを再現するかが次の確認点です。"}}]}</script>
 <!-- /IB:JSONLD -->
+
+<!-- IB:TG-BANNER-CSS -->
+<link rel="stylesheet" href="../../assets/css/tg-banner.css?v=20261221a">
+<!-- /IB:TG-BANNER-CSS -->
 </head>
 <body data-page="article">
 <a class="skip" href="#main">本文へ</a>
@@ -235,6 +239,21 @@
   </form>
 </div>
 
+
+<!-- IB:TG-BANNER-TOP -->
+<div class="ib-tgbus ib-tgbus--top" role="complementary" aria-label="Telegramチャンネルのご案内">
+  <div class="container">
+    <div class="ib-tgbus__in">
+      <span class="ib-tgbus__ico" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M21.6 4.1 2.9 11.3c-1 .4-1 1.8.1 2.2l4.4 1.5 1.6 4.7c.3.9 1.5 1.1 2.1.4l2.4-2.6 4.4 3.2c.8.6 1.9.1 2.1-.8l3.2-14.3c.2-1-.7-1.8-1.6-1.5ZM8.2 14.6l9.2-6.9-6.8 7.8-.2 3.5-1.5-4.2a1.2 1.2 0 0 0-.7-.2Z"/></svg></span>
+      <div class="ib-tgbus__copy">
+        <span class="ib-tgbus__kick">TELEGRAM · INSIGHT BRIEF</span>
+        <p class="ib-tgbus__title">リアルタイム市況・週間39ページのブリーフィングPDFを無料配信</p>
+      </div>
+      <a class="ib-tgbus__btn" href="https://t.me/blockbrief_kr" target="_blank" rel="noopener noreferrer">Telegramチャンネル <span aria-hidden="true">→</span></a>
+    </div>
+  </div>
+</div>
+<!-- /IB:TG-BANNER-TOP -->
 <main id="main">
   <div id="article-root">
 <header class="article-head"><div class="container"><div class="inner"><span class="kicker">AI・テック · TECH</span><h1 class="article-title">97%、28時間、116% — OpenAIが未知のチップに書いたカーネル</h1><p class="article-deck">97%、28時間、116%。OpenAIは12月18日、自社モデルが学習データにないEtchedの推論チップのプログラミング資料だけを受け取り、Kimi-K3のアテンションカーネルを28時間でrooflineの97%まで最適化し、人がすでに調整したDeepSeek-V3.1のデコードも並列リクエスト256で116%速くなったと発表した。本記事はこの四つの数字が何を分母に測ったのか、なぜその分母を外部から計算し直せないのかを突き合わせた。</p><div class="article-byline"><span class="who">INSIGHT BRIEF 編集部</span><span class="sep"></span><span>AI・テックチーム</span><span class="sep"></span><span>2026年12月20日</span><span class="sep"></span><span>8分で読めます</span></div></div></div></header><figure class="article-cover"><div class="cover cover--photo" data-theme="ai"><img class="cover-img" src="/assets/img/articles/openai-etched-kernel-97-28-hours-20261220.jpg" alt="97%、28時間、116% — OpenAIが未知のチップに書いたカーネル アイキャッチ" loading="eager" fetchpriority="high" decoding="async" width="1600" height="900"></div><figcaption class="caption"><span>OpenAI・Etched カーネル — AI・テック レポート</span></figcaption></figure><div class="article-layout"><div class="article-main"><div class="summary"><h2>要点まとめ</h2><ol><li>OpenAIのモデルが学習データにないEtchedチップ用のKimi-K3カーネルを28時間でrooflineの97%まで最適化した。</li><li>四つの結果のうち三つは人が最適化済みのコードが出発点で、モデル名・チップ名・絶対スループットは非公開だ。</li><li>97%の分母となるSohuのピーク演算性能とメモリ帯域は非公開で、外部から計算し直せない。</li></ol></div><div class="article-body" id="article-body"><p>OpenAIが12月18日に公開したEtchedとの協業結果は、AIモデルが学習データになかった推論チップ向けソフトウェアを数日で書けることを示した事例だ（OpenAI、2026年12月18日）。ところが発表文には、カーネルを書いたOpenAIモデルの名前も、対象チップの世代も、1秒あたりトークンのような絶対値もない。四つの結果のうち三つはエンジニアとAIエージェントがすでに最適化したコードが出発点で、残る一つの「97%」は、Etchedがピーク演算性能とメモリ帯域を公開したことのないチップの上に引いた天井に対する比率だ。</p>
@@ -271,6 +290,22 @@
 <!-- /IB:NEXT-PATH --><section class="related-inline" aria-label="関連記事" style="margin-top:34px"><div class="section-head"><h2>関連記事</h2><div class="sh-right">同じテーマの他のレポート</div></div><div class="grid grid-3"><article class="card"><div class="kicker">AI・テック</div><h3><a href="physical-intelligence-pi1-7min-206b-20261221.html">7分、39秒、206億ドル — ロボットの「頭脳」に集まるお金</a></h3><p class="deck">7分、39秒、206億ドル。Physical Intelligence は12月16日、ロボット基盤モデル π1 を公開し、「物理タスク地平」が8カ月前のモデルの39秒から6分53秒に伸びたと発表したうえ、同じ週に15億ドルを企業価値206億ドルで調達した。本稿はその「時計」が何を測っているのか、なぜお金がロボットの体ではなく頭脳に集まるのかを確かめた。</p><div class="meta"><span>INSIGHT BRIEF 編集部</span><span class="dot"></span><span>2026年12月21日</span></div></article><article class="card"><div class="kicker">AI・テック</div><h3><a href="sk-hynix-miyagi-backend-june16-20261220.html">SKハイニックス宮城後工程 — 3度目の「未確定」、6月16日</a></h3><p class="deck">3度目の未確定、数千億円、40億円。日経が12月15日にSKハイニックスの宮城県での後工程工場を報じた後、会社が12月17日に取引所へ出した3度目の答えは「確定した事項はない」で、次の期限は2027年6月16日だ。投資規模は数千億円だが日本政府の補助金が前提で、宮城県独自の支援上限は40億円。この記事は取引所・宮城県・日本の予算という三つの時計と、数千億円の出どころを突き合わせた。</p><div class="meta"><span>INSIGHT BRIEF 編集部</span><span class="dot"></span><span>2026年12月20日</span></div></article><article class="card"><div class="kicker">AI・テック</div><h3><a href="anthropic-pretraining-block-8th-6weeks-14days-20261219.html">Anthropicが事前学習を遮断 — 8分の1、6週間、14日</a></h3><p class="deck">8分の1、6週間、14日。Anthropicは12月18日、次のOpusモデルから大規模言語モデル（LLM）の事前学習研究を遮断すると発表した。訓練演算を半分にするアルゴリズムが3つ重なればチップは8分の1になり、Anthropicは次の大規模事前学習を少なくとも6週間遅らせ、新しい最先端モデルを後継モデル開発に使う前に14日待つ案を試している。本記事はAnthropicの「演算倍率」の防衛線が何を遮断し何を空けておくのか、その空白が韓国の研究・開発現場のどこに届くかを照合した。</p><div class="meta"><span>INSIGHT BRIEF 編集部</span><span class="dot"></span><span>2026年12月19日</span></div></article></div></section></div><aside class="article-side"><nav class="toc" id="toc" aria-label="記事の目次"></nav></aside></div>
   </div>
   
+
+<!-- IB:TG-BANNER-BOTTOM -->
+<div class="container">
+  <aside class="ib-tgbus ib-tgbus--article" aria-label="Telegramチャンネルのご案内">
+    <div class="ib-tgbus__in">
+      <span class="ib-tgbus__ico" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M21.6 4.1 2.9 11.3c-1 .4-1 1.8.1 2.2l4.4 1.5 1.6 4.7c.3.9 1.5 1.1 2.1.4l2.4-2.6 4.4 3.2c.8.6 1.9.1 2.1-.8l3.2-14.3c.2-1-.7-1.8-1.6-1.5ZM8.2 14.6l9.2-6.9-6.8 7.8-.2 3.5-1.5-4.2a1.2 1.2 0 0 0-.7-.2Z"/></svg></span>
+      <div class="ib-tgbus__copy">
+        <span class="ib-tgbus__kick">TELEGRAM · INSIGHT BRIEF</span>
+        <p class="ib-tgbus__title">リアルタイム市況・週間39ページのブリーフィングPDFを無料配信</p>
+        <p class="ib-tgbus__sub">毎日の市況と週間PDFをTelegramチャンネルでいち早く受け取れます。</p>
+      </div>
+      <a class="ib-tgbus__btn" href="https://t.me/blockbrief_kr" target="_blank" rel="noopener noreferrer">Telegramで受け取る <span aria-hidden="true">→</span></a>
+    </div>
+  </aside>
+</div>
+<!-- /IB:TG-BANNER-BOTTOM -->
 <!-- IB:SEA-RECO -->
 <div class="container">
 <aside class="sea-reco" aria-label="SEA">

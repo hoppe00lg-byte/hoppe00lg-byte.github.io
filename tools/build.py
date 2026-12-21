@@ -1410,6 +1410,15 @@ def main():
     except Exception as e:
         warnings.append(f"상단 오늘 날짜를 맞추지 못했습니다: {e}")
 
+    # 텔레그램 브리프방 CTA 배너 — 전 페이지 상단·기사 하단에 4개국어로 넣습니다(멱등).
+    # 다른 빌드 단계가 페이지를 다시 쓴 뒤 맨 마지막에 적용합니다.
+    try:
+        sys.path.insert(0, os.path.join(ROOT, "tools"))
+        import add_tg_banner
+        add_tg_banner.main()
+    except Exception as e:
+        warnings.append(f"텔레그램 배너를 넣지 못했습니다: {e}")
+
     # --ping : 빌드 직후 새 URL 을 IndexNow(Bing·야후·DuckDuckGo·네이버)로 바로 알립니다.
     if "--ping" in sys.argv:
         try:
