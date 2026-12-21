@@ -14,7 +14,7 @@ from __future__ import annotations
 import os
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-TELEGRAM = "https://t.me/blockbrief_kr"
+TELEGRAM = "https://t.me/insightbrief_kr"
 
 TOP = {
     "ko": dict(

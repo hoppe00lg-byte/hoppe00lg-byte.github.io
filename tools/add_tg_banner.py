@@ -16,7 +16,7 @@ import re
 import sys
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
-VER = "20261221a"
+VER = "20261222a"
 TOP_MARK = "<!-- IB:TG-BANNER-TOP -->"
 TOP_END = "<!-- /IB:TG-BANNER-TOP -->"
 BOT_MARK = "<!-- IB:TG-BANNER-BOTTOM -->"
@@ -125,7 +125,7 @@ def top_block(path, lang):
         <span class="ib-tgbus__kick">{t['kick']}</span>
         <p class="ib-tgbus__title">{t['title']}</p>
       </div>
-      <a class="ib-tgbus__btn" href="https://t.me/blockbrief_kr" target="_blank" rel="noopener noreferrer">{t['btn']} <span aria-hidden="true">→</span></a>
+      <a class="ib-tgbus__btn" href="https://t.me/insightbrief_kr" target="_blank" rel="noopener noreferrer">{t['btn']} <span aria-hidden="true">→</span></a>
     </div>
   </div>
 </div>
@@ -146,7 +146,7 @@ def bottom_block(path, lang):
         <p class="ib-tgbus__title">{t['title']}</p>
         <p class="ib-tgbus__sub">{t['sub']}</p>
       </div>
-      <a class="ib-tgbus__btn" href="https://t.me/blockbrief_kr" target="_blank" rel="noopener noreferrer">{t['abtn']} <span aria-hidden="true">→</span></a>
+      <a class="ib-tgbus__btn" href="https://t.me/insightbrief_kr" target="_blank" rel="noopener noreferrer">{t['abtn']} <span aria-hidden="true">→</span></a>
     </div>
   </aside>
 </div>

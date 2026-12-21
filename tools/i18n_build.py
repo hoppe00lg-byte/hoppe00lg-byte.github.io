@@ -42,6 +42,16 @@ def run(langs=None, no_mt=False, korean=True, quiet=False):
         report["errors"].append(f"다국어 페이지 생성 실패: {e}")
         if not quiet:
             traceback.print_exc()
+    # 텔레그램 CTA 배너 — i18n_pages 가 한국어 원본에서 언어 페이지를 다시 만들면
+    # 배너 문구가 사전에 없어 한국어로 남을 수 있으므로, 빌드 직후 언어별 문안으로
+    # 다시 넣습니다(tools/build.py 의 같은 단계와 중복되어도 멱등).
+    try:
+        import add_tg_banner
+        add_tg_banner.main()
+    except Exception as e:
+        report["errors"].append(f"텔레그램 배너 갱신 실패: {e}")
+        if not quiet:
+            traceback.print_exc()
     # 만든 언어 페이지에 화면에 보이는 한국어가 남았는지 검사합니다.
     # (사전에 없는 새 문구가 생기면 여기서 드러납니다. 빌드는 막지 않습니다.)
     try:

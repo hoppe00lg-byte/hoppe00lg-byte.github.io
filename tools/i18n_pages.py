@@ -59,7 +59,7 @@ CH_END = "<!-- /IB:CHANNELS -->"
 # 사용자가 확정한 채널 링크(2026-11-24, chat-float.js 와 같은 값).
 CHANNELS = {
     "kakao": "https://open.kakao.com/o/prc7jqYi",
-    "telegram": "https://t.me/blockbrief_kr",
+    "telegram": "https://t.me/insightbrief_kr",
     "whatsapp": "https://open.kakao.com/o/prc7jqYi",
     "line": "https://line.me/ti/p/2Fl3Lc-4us",
     "wechat": "https://u.wechat.com/kG4FQ5o4KkB2BCJD7k6tZh4?s=2",
