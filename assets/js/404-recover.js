@@ -22,14 +22,15 @@
     location.replace(url + search + hash);
   }
 
-  /* 2026-12-20 GA4 404 정리 — 공유·인용 과정에서 주소 끝에 붙은 문자 제거.
-     .html) · .html/ · .html. 처럼 끝나면 GA4가 404로 세기 전에 즉시 정상 주소로 보냅니다.
+  /* 2026-12-20 · 2026-12-23 GA4 404 정리 — 공유·인용 과정에서 주소 끝에 붙은 문자 제거.
+     .html) · .html/ · .html. · .html)、 · .html%29 처럼 끝나면 GA4가 404로 세기 전에
+     즉시 정상 주소로 보냅니다. %29 처럼 퍼센트 인코딩된 ) 는 decodeURIComponent 로 먼저 풀고,
+     꼬리 구두점( ) · ] · } · , · ; · ' · " · ” · ’ · 、 · 。 · ） )과 / 를 모두 떼어 냅니다.
      주소 중간 공백(/en/a/scfi-e europe-…)은 하이픈으로 바꿉니다. */
   var decodedEarly = path;
   try { decodedEarly = decodeURIComponent(path); } catch (e) { decodedEarly = path; }
-  var cleaned = decodedEarly
-    .replace(/\.html[)\]}.,;:'"”’]+$/i, '.html')
-    .replace(/\.html\/+$/i, '.html')
+  var trimmedEarly = decodedEarly.replace(/[)\]}.,;:'"”’、。）\/]+$/i, '');
+  var cleaned = (trimmedEarly || decodedEarly)
     .replace(/%20/g, '-')
     .replace(/ /g, '-');
   if (cleaned !== decodedEarly && /\.html$/i.test(cleaned)) {
@@ -106,7 +107,28 @@
     '/a/samsung-20261217.html': '/index.html?cat=economy',
     '/a/spacex-20261217.html': '/index.html?cat=world',
     '/kceleb-site': '/',
-    '/zh/margin-jp.html': '/zh/margin-kr.html'
+    '/zh/margin-jp.html': '/zh/margin-kr.html',
+    /* 2026-12-23 GA4 7일 404 — SNS·메신저에서 [제목](URL) 원문이 복사되며 끝에 붙은
+       ) · / · )、 이 붙은 주소 14개 (꼬리를 떼면 실재하는 정상 기사) */
+    '/en/a/scfi-3812-ccfi-1889-us-turn-20261218.html)': '/en/a/scfi-3812-ccfi-1889-us-turn-20261218.html',
+    '/en/a/scfi-3812-ccfi-1889-us-turn-20261218.html)、': '/en/a/scfi-3812-ccfi-1889-us-turn-20261218.html',
+    '/en/a/industry-daily-12-20261219.html)': '/en/a/industry-daily-12-20261219.html',
+    '/en/a/industry-daily-12-20261219.html/': '/en/a/industry-daily-12-20261219.html',
+    '/en/a/meta-muse-korea-launch-invite-20261210.html)': '/en/a/meta-muse-korea-launch-invite-20261210.html',
+    '/en/a/vietnam-pet-ad26-china-304226-20261219.html)': '/en/a/vietnam-pet-ad26-china-304226-20261219.html',
+    '/ja/a/hbm-8hi-stack-supply-math-20261217.html)': '/ja/a/hbm-8hi-stack-supply-math-20261217.html',
+    '/en/a/anthropic-pretraining-block-8th-6weeks-14days-20261219.html)': '/en/a/anthropic-pretraining-block-8th-6weeks-14days-20261219.html',
+    '/en/a/copper-tc-2027-no-benchmark-20261215.html)': '/en/a/copper-tc-2027-no-benchmark-20261215.html',
+    '/en/a/cpa-junior-293-370-4570-20261219.html)': '/en/a/cpa-junior-293-370-4570-20261219.html',
+    '/en/a/ieepa-refunds-166-130-94-70000-20261212.html)': '/en/a/ieepa-refunds-166-130-94-70000-20261212.html',
+    '/en/a/land-permit-zone-6m-97weeks-20261218.html)': '/en/a/land-permit-zone-6m-97weeks-20261218.html',
+    '/en/a/lutnick-chip-kill-switch-127000-2810-20261219.html/': '/en/a/lutnick-chip-kill-switch-127000-2810-20261219.html',
+    '/ja/a/scfi-3812-ccfi-1889-us-turn-20261218.html)': '/ja/a/scfi-3812-ccfi-1889-us-turn-20261218.html',
+    /* 2026-12-23 기타 404 — 축약한 기사 주소, 언어판에 없는 advertise */
+    '/a/chip-killswitch-127k-38-2810-20261219.html': '/a/lutnick-chip-kill-switch-127000-2810-20261219.html',
+    '/zh/advertise.html': '/zh/ad.html',
+    '/en/advertise.html': '/en/ad.html',
+    '/ja/advertise.html': '/ja/ad.html'
   };
 
   function goExact(url) {
