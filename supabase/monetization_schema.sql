@@ -21,8 +21,10 @@ create table if not exists public.app_secrets (
 alter table public.app_secrets enable row level security;
 revoke all on table public.app_secrets from anon, authenticated;
 
+-- NOTE(2026-12-22): 토큰 값은 공개 저장소에 두지 않는다. Supabase SQL Editor에서 새 값으로 설정:
+--   update public.app_secrets set token = '<새 무작위 토큰 24자 이상>' where name = 'monetize_read';
 insert into public.app_secrets (name, token)
-values ('monetize_read', 'kcZfrcGJyqDc3hHSia0Hdxb3HfBsE28W')
+values ('monetize_read', '<ROTATED_TOKEN_SET_IN_SUPABASE_DASHBOARD>')
 on conflict (name) do nothing;
 
 -- ---------------------------------------------------------
