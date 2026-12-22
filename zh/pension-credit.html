@@ -47,7 +47,7 @@
       "applicationCategory": "FinanceApplication",
       "operatingSystem": "Any",
       "inLanguage": "ko",
-      "description": "计算2026年养老金储蓄和IRP（退休养老金帐户）税额扣除。养老金储蓄600万韩元，总计900万韩元限额，综合收入金额4500万韩元（总工资5500万韩元），15％以下和12％以上，16.5％，13.2％包括地方所得税，ISA到期转换追加限额（转换金额的10％，最多300万韩元），剩余限额截至12月31日，剩余所得税限额（最后优先，所得税法第61条第3款）反映了2027年青年退休金15%的修正案。",
+      "description": "计算2026年养老金储蓄和IRP（退休养老金帐户）税额扣除。养老金储蓄600万韩元，总计900万韩元限额，综合收入金额4500万韩元（总年薪5500万韩元），15％以下和12％以上，16.5％，13.2％包括地方所得税，ISA到期转换追加限额（转换金额的10％，最多300万韩元），剩余限额截至12月31日，剩余所得税限额（最后优先，所得税法第61条第3款）反映了2027年青年退休金15%的修正案。",
       "offers": {
         "@type": "Offer",
         "price": "0",
@@ -180,6 +180,10 @@
     }
   ]
 }</script>
+
+<!-- IB:TG-BANNER-CSS -->
+<link rel="stylesheet" href="../assets/css/tg-banner.css?v=20261222a">
+<!-- /IB:TG-BANNER-CSS -->
 <!-- IB:I18N-HEAD -->
 <link rel="alternate" hreflang="ko" href="https://insightbriefnews.com/pension-credit.html">
 <link rel="alternate" hreflang="en" href="https://insightbriefnews.com/en/pension-credit.html">
@@ -198,10 +202,6 @@
 <link rel="stylesheet" href="../assets/css/widgets.css?v=20261126a">
 <link rel="stylesheet" href="../assets/css/chat.css?v=20261217c">
 <!-- /IB:VENDORS -->
-
-<!-- IB:TG-BANNER-CSS -->
-<link rel="stylesheet" href="../assets/css/tg-banner.css?v=20261222a">
-<!-- /IB:TG-BANNER-CSS -->
 </head>
 <body data-page="tool">
 <a class="skip" href="#main">跳到正文</a>
@@ -325,6 +325,7 @@
           <a href="card-deduction.html" data-nav-key="carddeduct">信用卡所得扣除</a>
           <a href="rent-credit.html" data-nav-key="rentcredit">月租税额扣除</a>
           <a href="pension-credit.html" data-nav-key="pensioncredit" class="is-active" aria-current="page">养老储蓄·IRP税额扣除</a>
+          <a href="donation-credit.html" data-nav-key="donationcredit">捐赠税额扣除</a>
           <a href="insurance.html" data-nav-key="insurance">实损·车险计算器</a>
           <a href="law.html" data-nav-key="law">法律·合同·催告书</a>
           <a href="forms.html" data-nav-key="forms">表单·电子签名 138种</a>
@@ -376,7 +377,7 @@
         <span class="ib-tgbus__kick">TELEGRAM · INSIGHT BRIEF</span>
         <p class="ib-tgbus__title">实时行情·39页周报 PDF，Telegram 免费领取</p>
       </div>
-      <a class="ib-tgbus__btn" href="https://t.me/insightbrief_kr" target="_blank" rel="noopener noreferrer">打开 Telegram <span aria-hidden="true">→</span></a>
+      <a class="ib-tgbus__btn" href="https://t.me/insightbrief_kr" target="_blank" rel="noopener noreferrer">Telegram 频道 <span aria-hidden="true">→</span></a>
     </div>
   </div>
 </div>
@@ -395,7 +396,7 @@
       <h1>养老储蓄·IRP税额扣除计算器 — 12月31日截止，剩余限额与ISA到期转换</h1>
       <p class="vw-dek">2026年，存入养老金储蓄账户的资金每年最多可享受600万韩元的税额扣除，如果与退职年金账户（IRP·DC）合并，每年最多可享受900万韩元的税额扣除。工资总额5500万韩元以下（综合收入4500万韩元以下）为15%，超过12%，加上地方所得税则为16.5%和13.2%。如果输入今年已缴纳的金额和 ISA 到期转换金额，则可在一个屏幕上计算截至 12 月 31 日的剩余限额、进一步减免的税款以及从剩余所得税中扣除的金额（确定的税额）。输入值仅在浏览器内计算，不会发送到服务器。</p>
       <div class="vw-badges">
-        <span>免费·无需注册</span><span>不向服务器发送</span><span>2026年归属 · 12月31日截止</span><span>养老储蓄600万·合计900万</span><span>ISA到期转换 +300万</span><span>2027年青年IRP 15%修订案</span>
+        <span>免费 · 无需注册</span><span>不上传服务器</span><span>2026年归属 · 12月31日截止</span><span>养老储蓄600万·合计900万</span><span>ISA到期转换 +300万</span><span>2027年青年IRP 15%修订案</span>
       </div>
       <nav class="vw-jump" aria-label="本页内容">
         <a href="#pc-calc"><span>01</span>限额·节税额计算</a>
@@ -603,7 +604,7 @@
         <p>计算相关纳税期间的综合所得税税基时， <b>综合收入金额在4500万韩元以下</b>（如果您只有赚取收入， <b>工资总额低于5500万韩元</b>）居民按15%扣除，其他按12%从综合所得税额中扣除。地方所得税额扣除所得税扣除额10%，有效储蓄率分别为16.5%和13.2%。</p>
         <div class="vw-tbl-wrap">
           <table class="vw-tbl">
-            <thead><tr><th>项目</th><th>收入标准</th><th>扣除率</th><th>包括地方所得税</th><th>如果填900万韩元</th></tr></thead>
+            <thead><tr><th>区分</th><th>收入标准</th><th>扣除率</th><th>包括地方所得税</th><th>如果填900万韩元</th></tr></thead>
             <tbody>
               <tr><td><b>优惠扣除率</b></td><td>综合收入金额4500万韩元以下<br>（仅工资所得时总年薪5,500万韩元以下）</td><td class="num">15%</td><td class="num">16.5%</td><td class="num">1,485,000 韩元</td></tr>
               <tr><td><b>基本扣除率</b></td><td>超出上述标准</td><td class="num">12%</td><td class="num">13.2%</td><td class="num">1,188,000 韩元</td></tr>
@@ -728,7 +729,7 @@
         <ul>
           <li><b>截止日期</b> — 从 ISA 合同期满之日起 <b>60 天内</b>必须存入养老金帐户才能被确认为转换金额（施行令第118条之2第3项）。</li>
           <li><b>当被视为成熟时</b> — 如果您在初始合同日期三年后将余额转入养老金账户，则 ISA 合同期限被视为已到期（《特别税收限制法》第 91-18 条）。</li>
-          <li><b>限制</b> — 转换金额仅限于 ISA 合同期到期日的余额。如果您在上一纳税期和相应纳税期缴纳税款，则金额最多为已缴纳金额减去上一年度已缴纳金额。</li>
+          <li><b>限额</b> — 转换金额仅限于 ISA 合同期到期日的余额。如果您在上一纳税期和相应纳税期缴纳税款，则金额最多为已缴纳金额减去上一年度已缴纳金额。</li>
           <li><b>追加限额仅适用于当年。</b> — 转换金额 10% 的追加限额仅适用于转换当年，不会延续到后续年份。</li>
           <li><b>与付款限额分开</b> — 兑换金额可以与年度支付限额 1800 万韩元分开支付（施行令第 40 条之 2 第 2 款第 1 项 B 项）。</li>
           <li><b>兑换后提现</b> ——未获得税额扣除的本金（不含税额）先提取，不征税。然而，一些 IRP 的提取在没有法律原因的情况下受到限制。</li>
@@ -756,7 +757,7 @@
         <h3>中途解约·年金外领取时的税</h3>
         <div class="vw-tbl-wrap">
           <table class="vw-tbl is-wide">
-            <thead><tr><th>项目</th><th>税率（含地方所得税）</th><th>对象</th></tr></thead>
+            <thead><tr><th>区分</th><th>税率（含地方所得税）</th><th>对象</th></tr></thead>
             <tbody>
               <tr><td><b>养老金以外的收据</b> （55岁之前取消/提前支取、支取超过退休金限额）</td><td class="num">其他所得税 16.5%</td><td>免税付款及其营业利润。未扣除的本金不征税。</td></tr>
               <tr><td><b>养老金收据</b> （加入5年后，55岁以后，养老金领取限额内）</td><td class="num">养老金所得税5.5%（70岁以下）<br>4.4%（70-80岁）<br>3.3%（80 岁或以上）</td><td>免税付款和营业收入。每年金额超过1500万韩元时，可选择综合课税或16.5%单独课税。</td></tr>
@@ -788,7 +789,7 @@
 扣除</b>（修正第五十九条之三第一项、附则、第十条第一项）。何时申请 <b>自2027年1月1日后缴入退职年金账户的金额起计算</b>。</p>
         <div class="vw-tbl-wrap">
           <table class="vw-tbl is-wide">
-            <thead><tr><th>项目</th><th>2026 年归因（当前）</th><th>对于 2027 年 1 月 1 日之后付款</th></tr></thead>
+            <thead><tr><th>区分</th><th>2026 年归因（当前）</th><th>对于 2027 年 1 月 1 日之后付款</th></tr></thead>
             <tbody>
               <tr><td><b>工资总额超过5500万韩元的青年/退职年金账户</b></td><td>12%（13.2%，包括地方税）</td><td><b>15%（16.5% 包括地方税）</b></td></tr>
               <tr><td>工资总额5500万韩元以下的青年和退职年金账户</td><td>15%</td><td>15%（无变化）</td></tr>
@@ -930,7 +931,7 @@
       <span class="asof">标准2026-12-21·所得税法第59-3条[2026年7月1日施行第21221号法]·施行令第118-2条、第118-3条、第40-2条[2026年12月3日施行总统令第36878号]· 2027年修订：2026年12月2日全体会议通过（公布前）</span>
     </div>
 
-    <p class="vw-xlink">相关工具 <a href="card-deduction.html">信用卡等所得扣除计算器</a> · <a href="medical-credit.html">医疗费用税额扣除计算器</a> · <a href="rent-credit.html">月租税扣除计算器</a> · <a href="health-dependent.html">健康保险被抚养人资格计算器</a> · <a href="health-continuation.html">健康保险自愿继续参保保费计算器
+    <p class="vw-xlink">相关工具 <a href="card-deduction.html">信用卡等所得扣除计算器</a> · <a href="medical-credit.html">医疗费用税额扣除计算器</a> · <a href="rent-credit.html">月租税额扣除计算器</a> · <a href="health-dependent.html">健康保险被抚养人资格计算器</a> · <a href="health-continuation.html">健康保险自愿继续参保保费计算器
 另请检查</a> · <a href="tax.html">税、工资、健康保险计算器</a></p>
 
   </div>
@@ -976,6 +977,7 @@
           <li><a href="health-continuation.html">免费工具·健康保险自愿继续参保保险费计算器（退休后36个月）</a></li>
           <li><a href="rent-credit.html">免费工具·月租税额扣除计算器（迁入日折算·2027上限）</a></li>
           <li><a href="pension-credit.html">免费工具 · 养老金储蓄 · IRP 税收扣除计算器（12 月 31 日截止，ISA 转换）</a></li>
+          <li><a href="donation-credit.html">免费工具·捐赠扣税计算器（截止日期：12月31日，故乡爱心40%，结转10年）</a></li>
           <li><a href="sourcing.html">免费工具·全球采购·目的地成本计算器</a></li>
           <li><a href="freight.html">免费工具 · 海运运价与物流成本</a></li>
           <li><a href="biz.html">免费工具 · 个体经营者工具 9 种</a></li>

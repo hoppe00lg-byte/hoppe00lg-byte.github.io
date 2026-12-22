@@ -101,7 +101,7 @@
           "name": "総給与5,500万ウォンの基準はどう見ますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "勤労所得さえあれば総給与額が5,500万ウォン以下のときは15%、超えれば12%です。事業・その他・利子・配当等勤労外所得があれば合算する総合所得金額が4,500万ウォン以下のとき15%、超えれば12%と判定します(所得税法第59条の3第1項)。地方所得税10％を加えると16.5％・13.2％です。"
+            "text": "勤労所得さえあれば総給与が5,500万ウォン以下のときは15%、超えれば12%です。事業・その他・利子・配当等勤労外所得があれば合算する総合所得金額が4,500万ウォン以下のとき15%、超えれば12%と判定します(所得税法第59条の3第1項)。地方所得税10％を加えると16.5％・13.2％です。"
           }
         },
         {
@@ -180,6 +180,10 @@
     }
   ]
 }</script>
+
+<!-- IB:TG-BANNER-CSS -->
+<link rel="stylesheet" href="../assets/css/tg-banner.css?v=20261222a">
+<!-- /IB:TG-BANNER-CSS -->
 <!-- IB:I18N-HEAD -->
 <link rel="alternate" hreflang="ko" href="https://insightbriefnews.com/pension-credit.html">
 <link rel="alternate" hreflang="en" href="https://insightbriefnews.com/en/pension-credit.html">
@@ -198,10 +202,6 @@
 <link rel="stylesheet" href="../assets/css/widgets.css?v=20261126a">
 <link rel="stylesheet" href="../assets/css/chat.css?v=20261217c">
 <!-- /IB:VENDORS -->
-
-<!-- IB:TG-BANNER-CSS -->
-<link rel="stylesheet" href="../assets/css/tg-banner.css?v=20261222a">
-<!-- /IB:TG-BANNER-CSS -->
 </head>
 <body data-page="tool">
 <a class="skip" href="#main">本文へ</a>
@@ -325,6 +325,7 @@
           <a href="card-deduction.html" data-nav-key="carddeduct">カード所得控除</a>
           <a href="rent-credit.html" data-nav-key="rentcredit">家賃税額控除</a>
           <a href="pension-credit.html" data-nav-key="pensioncredit" class="is-active" aria-current="page">年金貯蓄・IRP税額控除</a>
+          <a href="donation-credit.html" data-nav-key="donationcredit">寄付金税額控除</a>
           <a href="insurance.html" data-nav-key="insurance">実損・自動車保険計算</a>
           <a href="law.html" data-nav-key="law">法律・契約書・内容証明</a>
           <a href="forms.html" data-nav-key="forms">書式・電子署名 138種</a>
@@ -376,7 +377,7 @@
         <span class="ib-tgbus__kick">TELEGRAM · INSIGHT BRIEF</span>
         <p class="ib-tgbus__title">リアルタイム市況・週間39ページのブリーフィングPDFを無料配信</p>
       </div>
-      <a class="ib-tgbus__btn" href="https://t.me/insightbrief_kr" target="_blank" rel="noopener noreferrer">Telegramチャンネル <span aria-hidden="true">→</span></a>
+      <a class="ib-tgbus__btn" href="https://t.me/insightbrief_kr" target="_blank" rel="noopener noreferrer">Telegram チャンネル <span aria-hidden="true">→</span></a>
     </div>
   </div>
 </div>
@@ -394,7 +395,7 @@
       <h1>年金貯蓄・IRP税額控除計算機 — 12月31日締切、残り限度とISA満期転換まで</h1>
       <p class="vw-dek">2026年に年金貯蓄口座に入れたお金は年600万ウォン、退職年金口座(IRP・DC)と合わせれば年900万ウォンまで税額控除の対象です。総給与5,500万ウォン以下（総合所得金額4,500万ウォン以下）は15％、超過は12％で、地方所得税を加えると16.5％・13.2％です。今年既に入れた金額とISA満期転換金額を入れると、12月31日までに残った限度とさらに減る税金、残りの所得税（決定税額）に詰まって切り捨てられる金額まで一画面で計算します。入力値はブラウザ内でのみ計算され、サーバーに送信されません。</p>
       <div class="vw-badges">
-        <span>登録不要・無料</span><span>サーバー送信なし</span><span>2026年分・12月31日締切</span><span>年金貯蓄600万・合算900万</span><span>ISA満期転換 +300万</span><span>2027年 青年IRP 15%改正案</span>
+        <span>無料・登録不要</span><span>サーバー送信なし</span><span>2026年分・12月31日締切</span><span>年金貯蓄600万・合算900万</span><span>ISA満期転換 +300万</span><span>2027年 青年IRP 15%改正案</span>
       </div>
       <nav class="vw-jump" aria-label="このページの内容">
         <a href="#pc-calc"><span>01</span>限度・節税額の計算</a>
@@ -452,7 +453,7 @@
               </select>
             </div>
             <div class="ad-f">
-              <label for="pc-income" id="pc-income-label">総給与額（年、非課税を除く・ウォン）</label>
+              <label for="pc-income" id="pc-income-label">総給与（年、非課税を除く・ウォン）</label>
               <input id="pc-income" type="number" inputmode="numeric" min="0" step="100000" value="50000000">
             </div>
           </div>
@@ -597,7 +598,7 @@
         </div>
 
         <h3>② 控除率 — 15%または12%、地方税込みで16.5%・13.2%</h3>
-        <p>該当する課税期間総合所得課税標準を計算するときに合計 <b>総合所得金額が4,500万ウォン以下</b>（勤労所得のみの場合 <b>総給与額5,500万ウォン以下</b>)の居住者は15%、その他は12%を総合所得産出税額から控除します。地方所得税は所得税控除額の10％だけ一緒に減り、実効節減率は16.5％・13.2％です。</p>
+        <p>該当する課税期間総合所得課税標準を計算するときに合計 <b>総合所得金額が4,500万ウォン以下</b>（勤労所得のみの場合 <b>総給与5,500万ウォン以下</b>)の居住者は15%、その他は12%を総合所得産出税額から控除します。地方所得税は所得税控除額の10％だけ一緒に減り、実効節減率は16.5％・13.2％です。</p>
         <div class="vw-tbl-wrap">
           <table class="vw-tbl">
             <thead><tr><th>区分</th><th>所得基準</th><th>控除率</th><th>地方所得税を含む</th><th>900万ウォン満たされたら</th></tr></thead>
@@ -720,7 +721,7 @@
         <ul>
           <li><b>期限</b> — ISA契約期間が満了した日から <b>60日以内</b>に年金口座に納入しなければ転換金額として認められます（施行令第118条の2第3項）。</li>
           <li><b>満期で見る場合</b> — 最初の契約日から3年が経過してから残高を年金口座に移すと、そのISAの契約期間が満了したとみなされます（租税特例制限法第91条の18）。</li>
-          <li><b>制限</b> - コンバージョン金額は、ISA契約期間の有効期限基準残高が制限です。直前課税期間と当該課税期間にわたって納入すると直前年に納入した金額を差し引いた金額までです。</li>
+          <li><b>限度</b> - コンバージョン金額は、ISA契約期間の有効期限基準残高が制限です。直前課税期間と当該課税期間にわたって納入すると直前年に納入した金額を差し引いた金額までです。</li>
           <li><b>追加限度はその年だけです</b> - コンバージョン金額の10％の追加限度は、転換した年にのみ適用され、次の年に繰り越されません。</li>
           <li><b>納入限度とは別に</b> — 転換金額は、年1,800万ウォンの納入限度とは別に納入することができます（施行令第40条の2第2項第1号目次）。</li>
           <li><b>コンバージョン後の引き出し</b> — 税額控除を受けていない元金（課税除外金額）は先に引き落とされ、税金が付いていません。ただし、IRPは法定事由なく一部の引き出しが制限されます。</li>
@@ -870,7 +871,7 @@
         </details>
         <details>
           <summary>総給与5,500万ウォンの基準はどう見ますか？</summary>
-          <p>勤労所得さえあれば総給与額が5,500万ウォン以下のときは15%、超えれば12%です。事業・その他・利子・配当等勤労外所得があれば合算する総合所得金額が4,500万ウォン以下のとき15%、超えれば12%と判定します(所得税法第59条の3第1項)。地方所得税10％を加えると16.5％・13.2％です。</p>
+          <p>勤労所得さえあれば総給与が5,500万ウォン以下のときは15%、超えれば12%です。事業・その他・利子・配当等勤労外所得があれば合算する総合所得金額が4,500万ウォン以下のとき15%、超えれば12%と判定します(所得税法第59条の3第1項)。地方所得税10％を加えると16.5％・13.2％です。</p>
         </details>
         <details>
           <summary>900万ウォンを満額入れるといくら戻りますか？</summary>
@@ -962,6 +963,7 @@
           <li><a href="health-continuation.html">無料ツール・健康保険任意継続加入保険料計算機（退職後36ヶ月）</a></li>
           <li><a href="rent-credit.html">無料ツール・家賃税額控除計算機（転入日日割り・2027上限）</a></li>
           <li><a href="pension-credit.html">無料ツール・年金貯蓄・IRP税額控除計算機（12月31日締め切り・ISA転換）</a></li>
+          <li><a href="donation-credit.html">無料ツール・寄附金税額控除計算機（12月31日締め切り・故郷愛40％・10年繰り越し）</a></li>
           <li><a href="sourcing.html">無料ツール・グローバルソーシング・到着原価計算機</a></li>
           <li><a href="freight.html">無料ツール · 海上運賃・物流コスト</a></li>
           <li><a href="biz.html">無料ツール · 個人事業主ツール 9 種</a></li>

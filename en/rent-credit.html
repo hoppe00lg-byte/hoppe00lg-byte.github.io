@@ -47,7 +47,7 @@
       "applicationCategory": "FinanceApplication",
       "operatingSystem": "Any",
       "inLanguage": "ko",
-      "description": "Calculate the monthly rent tax credit for the head of the household, household member, or spouse of the householder who does not own a home. Total salary of 80 million won (comprehensive income amount of 70 million won) or less, deduction rate of 15%, 17%, attribution limit of 10 million won in 2026. Calculate the number of rental days on a pro rata basis based on the move-in report date and contract period, and compare the weekend couple spouse deduction (source: Article 95, Paragraph 5 of the Enforcement Decree) with the 2027 payment revision (limit 14 million won, 17% for young people).",
+      "description": "Calculate the monthly rent tax credit for the head of the household, household member, or spouse of the householder who does not own a home. Gross salary of 80 million won (comprehensive income amount of 70 million won) or less, credit rate of 15%, 17%, attribution limit of 10 million won in 2026. Calculate the number of rental days on a pro rata basis based on the move-in report date and contract period, and compare the weekend couple spouse deduction (source: Article 95, Paragraph 5 of the Enforcement Decree) with the 2027 payment revision (limit 14 million won, 17% for young people).",
       "offers": {
         "@type": "Offer",
         "price": "0",
@@ -141,7 +141,7 @@
           "name": "Is anyone with gross salary above ₩80m always excluded?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "If the total salary exceeds 80 million won, it is excluded from the deduction. Even if the total salary is 80 million won or less, if the combined comprehensive income amount when calculating the comprehensive income tax base exceeds 70 million won (preferential deduction rate is 55 million won total salary and 45 million won comprehensive income amount), it is excluded. If you have business, interest, or dividend income other than earned income, it is also determined as comprehensive income."
+            "text": "If the gross salary exceeds 80 million won, it is excluded from the deduction. Even if the gross salary is 80 million won or less, if the combined comprehensive income amount when calculating the comprehensive income tax base exceeds 70 million won (preferential credit rate is 55 million won gross salary and 45 million won comprehensive income amount), it is excluded. If you have business, interest, or dividend income other than earned income, it is also determined as comprehensive income."
           }
         },
         {
@@ -149,7 +149,7 @@
           "name": "How do the 17% and 15% credit rates split?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "17% of workers have a total salary of 55 million won or less and a combined comprehensive income of 45 million won or less, and 15% of workers have a total salary of 80 million won or a comprehensive income of 70 million won or less. An amendment was passed in the National Assembly that applies 17% of monthly rent paid from January 1, 2027 to December 31, 2029, regardless of the income range for young people specified by Presidential Decree."
+            "text": "17% of workers have a gross salary of 55 million won or less and a combined comprehensive income of 45 million won or less, and 15% of workers have a gross salary of 80 million won or a comprehensive income of 70 million won or less. An amendment was passed in the National Assembly that applies 17% of monthly rent paid from January 1, 2027 to December 31, 2029, regardless of the income range for young people specified by Presidential Decree."
           }
         },
         {
@@ -180,6 +180,10 @@
     }
   ]
 }</script>
+
+<!-- IB:TG-BANNER-CSS -->
+<link rel="stylesheet" href="../assets/css/tg-banner.css?v=20261222a">
+<!-- /IB:TG-BANNER-CSS -->
 <!-- IB:I18N-HEAD -->
 <link rel="alternate" hreflang="ko" href="https://insightbriefnews.com/rent-credit.html">
 <link rel="alternate" hreflang="en" href="https://insightbriefnews.com/en/rent-credit.html">
@@ -198,10 +202,6 @@
 <link rel="stylesheet" href="../assets/css/widgets.css?v=20261126a">
 <link rel="stylesheet" href="../assets/css/chat.css?v=20261217c">
 <!-- /IB:VENDORS -->
-
-<!-- IB:TG-BANNER-CSS -->
-<link rel="stylesheet" href="../assets/css/tg-banner.css?v=20261222a">
-<!-- /IB:TG-BANNER-CSS -->
 </head>
 <body data-page="tool">
 <a class="skip" href="#main">Skip to content</a>
@@ -325,6 +325,7 @@
           <a href="card-deduction.html" data-nav-key="carddeduct">Card income deduction (Dec)</a>
           <a href="rent-credit.html" data-nav-key="rentcredit" class="is-active" aria-current="page">Monthly rent tax credit</a>
           <a href="pension-credit.html" data-nav-key="pensioncredit">Pension &amp; IRP tax credit</a>
+          <a href="donation-credit.html" data-nav-key="donationcredit">Donation tax credit</a>
           <a href="insurance.html" data-nav-key="insurance">Indemnity &amp; car insurance</a>
           <a href="law.html" data-nav-key="law">Contracts &amp; demand letters</a>
           <a href="forms.html" data-nav-key="forms">Forms &amp; e-signature (138)</a>
@@ -374,9 +375,9 @@
       <span class="ib-tgbus__ico" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M21.6 4.1 2.9 11.3c-1 .4-1 1.8.1 2.2l4.4 1.5 1.6 4.7c.3.9 1.5 1.1 2.1.4l2.4-2.6 4.4 3.2c.8.6 1.9.1 2.1-.8l3.2-14.3c.2-1-.7-1.8-1.6-1.5ZM8.2 14.6l9.2-6.9-6.8 7.8-.2 3.5-1.5-4.2a1.2 1.2 0 0 0-.7-.2Z"/></svg></span>
       <div class="ib-tgbus__copy">
         <span class="ib-tgbus__kick">TELEGRAM · INSIGHT BRIEF</span>
-        <p class="ib-tgbus__title">Live market data & the 39-page weekly briefing PDF — free on Telegram</p>
+        <p class="ib-tgbus__title">Live market data &amp; the 39-page weekly briefing PDF — free on Telegram</p>
       </div>
-      <a class="ib-tgbus__btn" href="https://t.me/insightbrief_kr" target="_blank" rel="noopener noreferrer">Open Telegram <span aria-hidden="true">→</span></a>
+      <a class="ib-tgbus__btn" href="https://t.me/insightbrief_kr" target="_blank" rel="noopener noreferrer">Telegram channel <span aria-hidden="true">→</span></a>
     </div>
   </div>
 </div>
@@ -395,7 +396,7 @@ Calculates <b>rent tax credit</b>. The basis is Article 95-2 of the Restriction 
       <h1>Monthly rent tax credit calculator — pro-rated from your move-in date, up to the ₩14m cap in 2027</h1>
       <p class="vw-dek">If a household head who owns no home pays monthly rent for a home of national housing size (85㎡ or less) or with an official value of ₩400m or less, 15% of the rent (17% where gross salary is ₩55m or less and total income ₩45m or less) is credited in the year-end settlement. The 2026 cap is ₩10m a year. The calculator pro-rates 2026 rental days from the move-in registration date and lease term, and compares the spouse credit for weekend couples, the 2027 amendment (₩14m cap) and the 17% rate for young workers. Inputs are calculated only in your browser and never sent to a server.</p>
       <div class="vw-badges">
-        <span>Free, no sign-up</span><span>Nothing sent to a server</span><span>2026 cap ₩10,000,000</span><span>2027 amendment ₩14,000,000</span><span>Pro-rated from move-in date</span>
+        <span>Free · no sign-up</span><span>No data sent to a server</span><span>2026 cap ₩10,000,000</span><span>2027 amendment ₩14,000,000</span><span>Pro-rated from move-in date</span>
       </div>
       <nav class="vw-jump" aria-label="Contents of this page">
         <a href="#rc-calc"><span>01</span>Credit calculator</a>
@@ -453,7 +454,7 @@ Calculates <b>rent tax credit</b>. The basis is Article 95-2 of the Restriction 
               <input id="rc-other" type="number" inputmode="numeric" min="0" step="100000" value="0">
             </div>
           </div>
-          <p class="ad-hint">Gross salary is the gross salary column (excluding non-taxable income) on the withholding tax receipt. <b>Good conditions include total salary of 55 million won or less and comprehensive income of 45 million won or less (17%).</b>, Others have a total salary of 80 million won or less and a comprehensive income of 70 million won or less (15%). The comprehensive income amount is calculated as the amount of earned income (total salary minus earned income deduction) plus other income such as business, other, interest, and dividends.</p>
+          <p class="ad-hint">Gross salary is the gross salary column (excluding non-taxable income) on the withholding tax receipt. <b>Good conditions include gross salary of 55 million won or less and comprehensive income of 45 million won or less (17%).</b>, Others have a gross salary of 80 million won or less and a comprehensive income of 70 million won or less (15%). The comprehensive income amount is calculated as the amount of earned income (gross salary minus earned income deduction) plus other income such as business, other, interest, and dividends.</p>
           <p class="rc-mini" id="rc-loan-note" aria-live="polite"></p>
         </div>
 
@@ -596,14 +597,14 @@ Calculated as</b>. This calculator calculates the pro rata as monthly rent × 12
     <section class="ad-card" id="rc-qualify" aria-labelledby="rc-qualify-h">
       <h2 id="rc-qualify-h"><span class="ad-n">02</span>Five eligibility tests <small>Income · household · home · address · contract name</small></h2>
       <div class="ad-body vw-prose">
-        <p>Monthly rent tax credit is available to persons specified in Article 95-2, Paragraph 1 of the Restriction of Special Taxation Act, that is, <b>Head of household who does not own a house as of the end of the tax period</b>, workers with a total salary of 80 million won or less can receive it by renting a house that meets the requirements and paying monthly rent. If the head of the household does not receive this deduction or a housing-related deduction, household members also receive it, and the spouse of the head of the household who meets the requirements receives an additional deduction separately.</p>
+        <p>Monthly rent tax credit is available to persons specified in Article 95-2, Paragraph 1 of the Restriction of Special Taxation Act, that is, <b>Head of household who does not own a house as of the end of the tax period</b>, workers with a gross salary of 80 million won or less can receive it by renting a house that meets the requirements and paying monthly rent. If the head of the household does not receive this deduction or a housing-related deduction, household members also receive it, and the spouse of the head of the household who meets the requirements receives an additional deduction separately.</p>
         <div class="vw-tbl-wrap">
           <table class="vw-tbl is-wide">
             <thead>
               <tr><th>Requirement</th><th>Rule</th><th>Legal basis / where to check</th></tr>
             </thead>
             <tbody>
-              <tr><td><b>① Income</b></td><td>Total salary of 80 million won or less (employees with earned income), comprehensive income of 70 million won or less. If the total salary is less than 55 million won and the comprehensive income is less than 45 million won, the deduction rate is 17%, otherwise it is 15%.</td><td>Article 95-2, Paragraph 1 of the Restriction of Special Taxation Act. Gross salary section of withholding tax receipt.</td></tr>
+              <tr><td><b>① Income</b></td><td>Gross salary of 80 million won or less (employees with earned income), comprehensive income of 70 million won or less. If the gross salary is less than 55 million won and the comprehensive income is less than 45 million won, the credit rate is 17%, otherwise it is 15%.</td><td>Article 95-2, Paragraph 1 of the Restriction of Special Taxation Act. Gross salary section of withholding tax receipt.</td></tr>
               <tr><td><b>② Household/No house</b></td><td>Head of household without a home as of the end of the tax period (December 31). If the head of the household does not receive this deduction, housing subscription income deduction, or housing funds deduction, household members can also apply. Residents and their spouses are considered to be from the same generation, even if their livelihoods are different.</td><td>Paragraph 1 of Article 95-2 of the same Act, Paragraph 1 of Article 95 of the Enforcement Decree. Copy of resident registration card and building register.</td></tr>
               <tr><td><b>③ Housing</b></td><td>National housing size (85㎡ or less exclusively, 100㎡ or less in towns and villages other than the metropolitan area and urban areas) or standard market price of 400 million won or less. If there are three or more children or grandchildren, less than 100㎡. Multi-family housing, including officetels and gosiwons, has an exclusive area per household.</td><td>Article 95, Paragraph 2, No. 1 of the Enforcement Decree. Article 2, Paragraph 6 of the Housing Act. Certificate of all registered details and publicly announced price.</td></tr>
               <tr><td><b>④ Address/Name</b></td><td>The address on the lease agreement and the address on the resident registration certificate must be the same (report of moving in). The contract is concluded by the relevant resident or person eligible for basic deduction.</td><td>Article 95, Paragraph 2, Items 3 and 4 of the Enforcement Decree.</td></tr>
@@ -620,7 +621,7 @@ Calculated as</b>. This calculator calculates the pro rata as monthly rent × 12
       <h2 id="rc-prorate-h"><span class="ad-n">03</span>Pro-rating by move-in date and lease term <small>Enforcement Decree Art. 95(3) · amended Feb 27, 2026</small></h2>
       <div class="ad-body vw-prose">
         <p>Article 95, Paragraph 3 of the Enforcement Decree, revised on February 27, 2026, stipulates the monthly rent amount. <b>“It is calculated by dividing the total amount of monthly rent to be paid during the housing rental period according to the rental contract certificate by the number of days corresponding to the housing rental contract period and multiplying it by the number of rental days in the relevant taxable period.”</b>Fixed. Even if you do not complete the year due to moving in the middle of the year or filing a late move-in report, <b>Number of days actually rented</b>The monthly rent is deducted on a pro rata basis.</p>
-        <p>For example, if the monthly rent is 700,000 won and you move in on July 1, 2026, the number of rental days in 2026 is 184 days from July 1 to December 31. Divide the annualized monthly rent of 8.4 million won by 365 days and multiply by 184 days. <b>4,234,521 won</b>This is the monthly rent subject to deduction (within the limit of 10 million won). If you multiply this by the 17% deduction rate, the tax credit is 719,868 won, and including local income tax, it is 791,854 won.</p>
+        <p>For example, if the monthly rent is 700,000 won and you move in on July 1, 2026, the number of rental days in 2026 is 184 days from July 1 to December 31. Divide the annualized monthly rent of 8.4 million won by 365 days and multiply by 184 days. <b>4,234,521 won</b>This is the monthly rent subject to deduction (within the limit of 10 million won). If you multiply this by the 17% credit rate, the tax credit is 719,868 won, and including local income tax, it is 791,854 won.</p>
         <div class="vw-tbl-wrap">
           <table class="vw-tbl">
             <thead><tr><th>Move-in date (2026)</th><th>Rental days</th><th>Pro-rated rent (₩700,000/month)</th><th>Credit at 17%</th><th>Credit at 15%</th></tr></thead>
@@ -678,7 +679,7 @@ Calculated as</b>. This calculator calculates the pro rata as monthly rent × 12
       <div class="ad-body vw-prose">
         <p>Article 95-2, Paragraph 2 of the Restriction of Special Taxation Act, as amended on December 23, 2025, provides for cases where the head of household receives a monthly rent tax credit. <b>The spouse of the head of household who meets the requirements can also receive a separate deduction.</b> I did. This applies to monthly rent paid after January 1, 2026. The main target group is so-called ‘weekend couples’, where couples live in different areas for work or school and each pay rent.</p>
         <ul>
-          <li><b>Requirement 1</b> — The spouse must also meet all of the deduction requirements in paragraph 1. The spouse's total salary must be 80 million won or less (comprehensive income 70 million won or less), live in a house that meets the requirements, and the contract address and resident registration address must be the same.</li>
+          <li><b>Requirement 1</b> — The spouse must also meet all of the deduction requirements in paragraph 1. The spouse's gross salary must be 80 million won or less (comprehensive income 70 million won or less), live in a house that meets the requirements, and the contract address and resident registration address must be the same.</li>
           <li><b>Requirement 2</b> — The city/county/autonomous district where the head of household's address is located and the city/county/autonomous district where the spouse's address is located. <b>They must be different</b> (Enforcement Decree Article 95, Paragraph 5, No. 1).</li>
           <li><b>Requirement 3</b> — If you have a lineal ascendant or sibling with the same address as your spouse, that person is eligible as of the end of the tax period. <b>Must not own a home</b> (paragraph 2 of the same paragraph).</li>
         </ul>
@@ -697,7 +698,7 @@ Calculated as</b>. This calculator calculates the pro rata as monthly rent × 12
           <li><b>Youth 17%</b> — 17% is applied to monthly rent paid by young workers prescribed by Presidential Decree from January 1, 2027 to December 31, 2029, regardless of income bracket. The scope of youth is determined by enforcement ordinance, and the government plan explains that it is 15 to 34 years old.</li>
           <li><b>Honest business operators, etc.</b> — The monthly rent tax credit for bona fide business owners under Article 122-3 of the Restriction of Special Taxation Act is also applied in the same way, with a limit of 14 million won and 17% for young people, and the application deadline is extended until December 31, 2029.</li>
         </ul>
-        <p class="vw-note">As of December 20, 2026, this amendment has not been promulgated. The amount may vary if the age and income range of the young person are determined in the promulgated laws and enforcement ordinances. The 2026 attribution calculation on this page (limit 10 million won, deduction rate 15%/17%) follows the current provisions and enforcement decree.</p>
+        <p class="vw-note">As of December 20, 2026, this amendment has not been promulgated. The amount may vary if the age and income range of the young person are determined in the promulgated laws and enforcement ordinances. The 2026 attribution calculation on this page (limit 10 million won, credit rate 15%/17%) follows the current provisions and enforcement decree.</p>
       </div>
     </section>
 
@@ -732,7 +733,7 @@ Calculated as</b>. This calculator calculates the pro rata as monthly rent × 12
           <a href="https://www.law.go.kr/법령/조세특례제한법" target="_blank" rel="noopener noreferrer">
             <b>Article 95-2 of the Restriction of Special Taxation Act</b>
             <span class="u">law.go.kr — Restriction of Special Taxation Act</span>
-            <span class="d">Tax credit for monthly rent: Total salary 80 million won, comprehensive income 70 million won or less, deduction rate 15%/17%, monthly rent limit 10 million won, additional deduction for spouse (paragraph 2).</span>
+            <span class="d">Tax credit for monthly rent: Gross salary 80 million won, comprehensive income 70 million won or less, credit rate 15%/17%, monthly rent limit 10 million won, additional deduction for spouse (paragraph 2).</span>
           </a>
           <a href="https://www.law.go.kr/LSW/lsLinkProc.do?efYd=20261210&amp;joNo=009500&amp;lsNm=%EC%A1%B0%EC%84%B8%ED%8A%B9%EB%A1%80%EC%A0%9C%ED%95%9C%EB%B2%95+%EC%8B%9C%ED%96%89%EB%A0%B9&amp;mode=11" target="_blank" rel="noopener noreferrer">
             <b>Article 95 of the Enforcement Decree of the Restriction of Special Taxation Act</b>
@@ -757,7 +758,7 @@ Calculated as</b>. This calculator calculates the pro rata as monthly rent × 12
           <a href="https://www.nabo.go.kr/ko/notice/releasesView.do?idx=9605&amp;pageIndex=1" target="_blank" rel="noopener noreferrer">
             <b>National Assembly Budget Office — Results of deliberation on the 2026 revised tax law</b>
             <span class="u">nabo.go.kr</span>
-            <span class="d">Monthly rent tax credit limit 10 million won → 14 million won, youth deduction rate 17% (2027-2029 payment).</span>
+            <span class="d">Monthly rent tax credit limit 10 million won → 14 million won, youth credit rate 17% (2027-2029 payment).</span>
           </a>
           <a href="https://www.law.go.kr/법령/주택법" target="_blank" rel="noopener noreferrer">
             <b>Article 2, Paragraph 6 of the Housing Act, Article 3-2 of the Housing Lease Protection Act</b>
@@ -803,11 +804,11 @@ Calculated as</b>. This calculator calculates the pro rata as monthly rent × 12
         </details>
         <details>
           <summary>Is anyone with gross salary above ₩80m always excluded?</summary>
-          <p>If the total salary exceeds 80 million won, it is excluded from the deduction. Even if the total salary is 80 million won or less, if the combined comprehensive income amount when calculating the comprehensive income tax base exceeds 70 million won (preferential deduction rate is 55 million won total salary and 45 million won comprehensive income amount), it is excluded. If you have business, interest, or dividend income other than earned income, it is also determined as comprehensive income.</p>
+          <p>If the gross salary exceeds 80 million won, it is excluded from the deduction. Even if the gross salary is 80 million won or less, if the combined comprehensive income amount when calculating the comprehensive income tax base exceeds 70 million won (preferential credit rate is 55 million won gross salary and 45 million won comprehensive income amount), it is excluded. If you have business, interest, or dividend income other than earned income, it is also determined as comprehensive income.</p>
         </details>
         <details>
           <summary>How do the 17% and 15% credit rates split?</summary>
-          <p>17% of workers have a total salary of 55 million won or less and a combined comprehensive income of 45 million won or less, and 15% of workers have a total salary of 80 million won or a comprehensive income of 70 million won or less. An amendment was passed in the National Assembly that applies 17% of monthly rent paid from January 1, 2027 to December 31, 2029, regardless of the income range for young people specified by Presidential Decree.</p>
+          <p>17% of workers have a gross salary of 55 million won or less and a combined comprehensive income of 45 million won or less, and 15% of workers have a gross salary of 80 million won or a comprehensive income of 70 million won or less. An amendment was passed in the National Assembly that applies 17% of monthly rent paid from January 1, 2027 to December 31, 2029, regardless of the income range for young people specified by Presidential Decree.</p>
         </details>
         <details>
           <summary>Does claiming the rent credit bar me from the ₩130,000 standard tax credit?</summary>
@@ -875,6 +876,7 @@ Calculated as</b>. This calculator calculates the pro rata as monthly rent × 12
           <li><a href="health-continuation.html">Free tool · Health insurance voluntary continued subscription premium calculator (36 months after retirement)</a></li>
           <li><a href="rent-credit.html">Free tool · Monthly rent tax credit calculator (move-in pro-rating, 2027 cap)</a></li>
           <li><a href="pension-credit.html">Free tools · Pension savings · IRP tax credit calculator (closes December 31, ISA conversion)</a></li>
+          <li><a href="donation-credit.html">Free tools · Donation tax credit calculator (Deadline: December 31, hometown love 40%, carried forward for 10 years)</a></li>
           <li><a href="sourcing.html">Free Tools · Global Sourcing · Destination Cost Calculator</a></li>
           <li><a href="freight.html">Free tool · freight &amp; landing cost</a></li>
           <li><a href="biz.html">Free tool · 9 tools for solo business owners</a></li>

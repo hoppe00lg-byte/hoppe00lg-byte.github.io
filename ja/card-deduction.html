@@ -85,7 +85,7 @@
           "name": "最低使用金額（しきい値）とは何ですか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "一年クレジットカード・デビットカード・現金領収書使用額合計が総給与額の25％を超えてこそ所得控除が始まるという意味です（条特法第126条の2第1項）。総給与5,000万ウォンであれば1,250万ウォンまではどのような手段で決済しても控除が0ウォンであり、渡した金額から15～40％がつきます。国外使用分はこの合計から抜けます。"
+            "text": "一年クレジットカード・デビットカード・現金領収書使用額合計が総給与の25％を超えてこそ所得控除が始まるという意味です（条特法第126条の2第1項）。総給与5,000万ウォンであれば1,250万ウォンまではどのような手段で決済しても控除が0ウォンであり、渡した金額から15～40％がつきます。国外使用分はこの合計から抜けます。"
           }
         },
         {
@@ -180,6 +180,10 @@
     }
   ]
 }</script>
+
+<!-- IB:TG-BANNER-CSS -->
+<link rel="stylesheet" href="../assets/css/tg-banner.css?v=20261222a">
+<!-- /IB:TG-BANNER-CSS -->
 <!-- IB:I18N-HEAD -->
 <link rel="alternate" hreflang="ko" href="https://insightbriefnews.com/card-deduction.html">
 <link rel="alternate" hreflang="en" href="https://insightbriefnews.com/en/card-deduction.html">
@@ -198,10 +202,6 @@
 <link rel="stylesheet" href="../assets/css/widgets.css?v=20261126a">
 <link rel="stylesheet" href="../assets/css/chat.css?v=20261217c">
 <!-- /IB:VENDORS -->
-
-<!-- IB:TG-BANNER-CSS -->
-<link rel="stylesheet" href="../assets/css/tg-banner.css?v=20261222a">
-<!-- /IB:TG-BANNER-CSS -->
 </head>
 <body data-page="tool">
 <a class="skip" href="#main">本文へ</a>
@@ -325,6 +325,7 @@
           <a href="card-deduction.html" data-nav-key="carddeduct" class="is-active" aria-current="page">カード所得控除</a>
           <a href="rent-credit.html" data-nav-key="rentcredit">家賃税額控除</a>
           <a href="pension-credit.html" data-nav-key="pensioncredit">年金貯蓄・IRP税額控除</a>
+          <a href="donation-credit.html" data-nav-key="donationcredit">寄付金税額控除</a>
           <a href="insurance.html" data-nav-key="insurance">実損・自動車保険計算</a>
           <a href="law.html" data-nav-key="law">法律・契約書・内容証明</a>
           <a href="forms.html" data-nav-key="forms">書式・電子署名 138種</a>
@@ -376,7 +377,7 @@
         <span class="ib-tgbus__kick">TELEGRAM · INSIGHT BRIEF</span>
         <p class="ib-tgbus__title">リアルタイム市況・週間39ページのブリーフィングPDFを無料配信</p>
       </div>
-      <a class="ib-tgbus__btn" href="https://t.me/insightbrief_kr" target="_blank" rel="noopener noreferrer">Telegramチャンネル <span aria-hidden="true">→</span></a>
+      <a class="ib-tgbus__btn" href="https://t.me/insightbrief_kr" target="_blank" rel="noopener noreferrer">Telegram チャンネル <span aria-hidden="true">→</span></a>
     </div>
   </div>
 </div>
@@ -394,7 +395,7 @@
       <h1>クレジットカード等 所得控除計算機 — 2026年使用分のしきい値・限度・12月のカード戦略</h1>
       <p class="vw-dek">控除は使った金額のすべてに付くわけではありません。総給与の25%（最低使用金額）を超えた部分に、支払手段・利用先別の15〜40%を掛け、基本限度（300万ウォン、扶養する子等がいれば最大400万ウォン）と追加限度（伝統市場・公共交通・文化体育）で頭打ちにしたうえで控除額が決まります。総給与と年末調整の簡易資料の項目別金額を入れると、しきい値を超えたか、控除額はいくらか、限度がいくら残っているか、12月の残りで何にいくら使えば控除が増えるかを1画面で計算します。入力値はブラウザ内だけで計算し、サーバーには送りません。</p>
       <div class="vw-badges">
-        <span>登録不要・無料</span><span>サーバー送信なし</span><span>租特法第126条の2</span><span>2026年分基準</span><span>韓・英・中・日</span>
+        <span>無料・登録不要</span><span>サーバー送信なし</span><span>租特法第126条の2</span><span>2026年分基準</span><span>韓・英・中・日</span>
       </div>
       <nav class="vw-jump" aria-label="このページの内容">
         <a href="#cd-calc"><span>01</span>計算機</a>
@@ -619,7 +620,7 @@
         <div class="vw-prose">
           <h3>計算の順序（租特法第126条の2）</h3>
           <ul>
-            <li><b>しきい値</b> — クレジットカード等使用金額 年間合計（国外使用分を除く）が総給与額の100分の25を超えてこそ控除が始まります（第1項）。</li>
+            <li><b>しきい値</b> — クレジットカード等使用金額 年間合計（国外使用分を除く）が総給与の100分の25を超えてこそ控除が始まります（第1項）。</li>
             <li><b>合計</b> — 伝統市場40% +公共交通40% +文化体育30%(総給与7千万ウォン以下) +デビット・現金領収書30% +クレジットカード15%(第2項第1～5号)。</li>
             <li><b>控除</b> — しきい値は控除率の低い順序で埋められます。クレジットカード→デビット・現金領収書・文化体育→伝統市場・公共交通順です（第2項第6号加～多木）。</li>
             <li><b>基本制限</b> — 300万ウォン(7千万ウォン超過250万ウォン)、子供など1人350万・275万ウォン、2人以上400万・300万ウォン(第10項)。</li>
@@ -650,7 +651,7 @@
         <div class="vw-faq">
           <details>
             <summary>最低使用金額（しきい値）とは何ですか？</summary>
-            <p>一年クレジットカード・デビットカード・現金領収書使用額合計が総給与額の25％を超えてこそ所得控除が始まるという意味です（条特法第126条の2第1項）。総給与5,000万ウォンであれば1,250万ウォンまではどのような手段で決済しても控除が0ウォンであり、渡した金額から15～40％がつきます。国外使用分はこの合計から抜けます。</p>
+            <p>一年クレジットカード・デビットカード・現金領収書使用額合計が総給与の25％を超えてこそ所得控除が始まるという意味です（条特法第126条の2第1項）。総給与5,000万ウォンであれば1,250万ウォンまではどのような手段で決済しても控除が0ウォンであり、渡した金額から15～40％がつきます。国外使用分はこの合計から抜けます。</p>
           </details>
           <details>
             <summary>12月にカードをチェックカードに変更すると、どのくらい有利ですか？</summary>
@@ -747,6 +748,7 @@
           <li><a href="car-tax.html">無料ツール・自動車税計算機（12月第2期・年納）</a></li>
           <li><a href="rent-credit.html">無料ツール・家賃税額控除計算機（転入日日割り・2027上限）</a></li>
           <li><a href="pension-credit.html">無料ツール・年金貯蓄・IRP税額控除計算機（12月31日締め切り・ISA転換）</a></li>
+          <li><a href="donation-credit.html">無料ツール・寄附金税額控除計算機（12月31日締め切り・故郷愛40％・10年繰り越し）</a></li>
           <li><a href="card-deduction.html">無料ツール・クレジットカード所得控除計算機（12月カード戦略）</a></li>
           <li><a href="medical-credit.html">無料ツール・医療費税額控除計算機（実損控除）</a></li>
           <li><a href="health-dependent.html">無料ツール · 健康保険 被扶養者資格計算機</a></li>

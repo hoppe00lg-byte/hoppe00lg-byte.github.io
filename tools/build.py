@@ -295,7 +295,7 @@ NAV_REQUIRED = ("market.html", "salary.html", "tax.html", "biz.html",
                 "sourcing.html", "realestate.html", "mfg-cost.html", "resell.html", "review-reply.html", "exhibitions.html", "trade-directory.html", "trade-sites-36.html",
                 "seller-seo.html", "seller-margin.html", "seller-thumb.html",
                 "insurance.html", "sitemap.html", "about.html", "ad.html", "contact.html",
-                "saju.html", "lotto.html", "music.html", "creator.html", "adsense.html", "margin-kr.html", "travel-duty.html", "customs-duty.html", "jeonse-guarantee.html", "cbam-calculator.html", "car-tax.html", "health-dependent.html", "card-deduction.html", "rent-credit.html", "pension-credit.html", "itlg.html", "visa-work.html", "style.html", "links.html")
+                "saju.html", "lotto.html", "music.html", "creator.html", "adsense.html", "margin-kr.html", "travel-duty.html", "customs-duty.html", "jeonse-guarantee.html", "cbam-calculator.html", "car-tax.html", "health-dependent.html", "card-deduction.html", "rent-credit.html", "pension-credit.html", "donation-credit.html", "itlg.html", "visa-work.html", "style.html", "links.html")
 
 
 def validate_nav():
@@ -618,6 +618,7 @@ LLMS_TOOLS = (
     ("health-continuation.html", "건강보험 임의계속가입 보험료 계산기 — 퇴직 후 36개월·50% 경감·지역보험료 비교"),
     ("rent-credit.html", "월세 세액공제 계산기 — 전입일 일할·주말부부 배우자·2027년 1,400만 원 한도"),
     ("pension-credit.html", "연금저축·IRP 세액공제 계산기 — 12월 31일 마감·남은 한도·ISA 만기 전환·결정세액 한도"),
+    ("donation-credit.html", "기부금 세액공제 계산기 — 12월 31일 마감·고향사랑 40%·10년 이월공제"),
     ("itlg.html", "ITLG 가짜 토큰 판별기 — Base·Solana 사칭 주소 확인·보유 수량 시나리오·P2P 5단계 체크리스트"),
     ("seller.html", "셀러 무료툴 — 썸네일·상세페이지 860·SEO 분석·QR/UTM"),
     ("seller-seo.html", "상품명 SEO·상세 카피 생성기 — 상품명 5종·헤드라인·FAQ·태그"),
@@ -724,6 +725,7 @@ def write_sitemap(site, articles):
         ("health-continuation.html", "0.9"),
         ("rent-credit.html", "0.9"),
         ("pension-credit.html", "0.9"),
+        ("donation-credit.html", "0.9"),
         ("itlg.html", "0.9"),
         ("visa-work.html", "0.9"),
         ("style.html", "0.8"),

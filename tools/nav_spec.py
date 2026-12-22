@@ -229,6 +229,10 @@ GROUPS = [
             {"key": "pensioncredit", "href": "pension-credit.html",
              "label": {"ko": "연금저축·IRP 세액공제", "en": "Pension & IRP tax credit",
                        "zh": "养老储蓄·IRP税额扣除", "ja": "年金貯蓄・IRP税額控除"}},
+            # 2026-12-22: 기부금 세액공제 계산기 — 12월 31일 마감·고향사랑 40%·10년 이월공제.
+            {"key": "donationcredit", "href": "donation-credit.html",
+             "label": {"ko": "기부금 세액공제", "en": "Donation tax credit",
+                       "zh": "捐赠税额扣除", "ja": "寄付金税額控除"}},
             {"key": "insurance", "href": "insurance.html",
              "label": {"ko": "실손·자동차보험 계산기", "en": "Indemnity & car insurance",
                        "zh": "实损·车险计算器", "ja": "実損・自動車保険計算"}},
@@ -315,6 +319,7 @@ FILE_ACTIVE = {
     "card-deduction.html": ("life", "carddeduct"),
     "rent-credit.html": ("life", "rentcredit"),
     "pension-credit.html": ("life", "pensioncredit"),
+    "donation-credit.html": ("life", "donationcredit"),
     "seller.html": ("trade", "seller"),
     "margin-kr.html": ("trade", "margin"),
     "seller-seo.html": ("trade", "seller-seo"),

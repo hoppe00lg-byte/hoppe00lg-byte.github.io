@@ -141,7 +141,7 @@
           "name": "総給与が8,000万ウォンを超えると必ず対象外ですか。",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "総給与額が8,000万ウォンを超えると、控除対象から除外されます。総給与が8,000万ウォン以下であっても総合所得課税標準を計算する際に合算する総合所得金額が7,000万ウォンを超えると（優遇控除率は総給与5,500万ウォン・総合所得金額4,500万ウォン）対象から抜けます。勤労所得以外事業・利子・配当所得があれば総合所得金額でも判定します。"
+            "text": "総給与が8,000万ウォンを超えると、控除対象から除外されます。総給与が8,000万ウォン以下であっても総合所得課税標準を計算する際に合算する総合所得金額が7,000万ウォンを超えると（優遇控除率は総給与5,500万ウォン・総合所得金額4,500万ウォン）対象から抜けます。勤労所得以外事業・利子・配当所得があれば総合所得金額でも判定します。"
           }
         },
         {
@@ -149,7 +149,7 @@
           "name": "控除率17%と15%はどう分かれますか。",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "総給与額が5,500万ウォン以下であり、合算する総合所得金額が4,500万ウォン以下の労働者は17％、その他総給与8,000万ウォン・総合所得金額7,000万ウォン以下の労働者は15％です。 2027年1月1日から2029年12月31日まで支給する家賃は、大統領令で定める青年であれば所得区間に関係なく17％を適用する改正案が国会を通過しました。"
+            "text": "総給与が5,500万ウォン以下であり、合算する総合所得金額が4,500万ウォン以下の労働者は17％、その他総給与8,000万ウォン・総合所得金額7,000万ウォン以下の労働者は15％です。 2027年1月1日から2029年12月31日まで支給する家賃は、大統領令で定める青年であれば所得区間に関係なく17％を適用する改正案が国会を通過しました。"
           }
         },
         {
@@ -180,6 +180,10 @@
     }
   ]
 }</script>
+
+<!-- IB:TG-BANNER-CSS -->
+<link rel="stylesheet" href="../assets/css/tg-banner.css?v=20261222a">
+<!-- /IB:TG-BANNER-CSS -->
 <!-- IB:I18N-HEAD -->
 <link rel="alternate" hreflang="ko" href="https://insightbriefnews.com/rent-credit.html">
 <link rel="alternate" hreflang="en" href="https://insightbriefnews.com/en/rent-credit.html">
@@ -198,10 +202,6 @@
 <link rel="stylesheet" href="../assets/css/widgets.css?v=20261126a">
 <link rel="stylesheet" href="../assets/css/chat.css?v=20261217c">
 <!-- /IB:VENDORS -->
-
-<!-- IB:TG-BANNER-CSS -->
-<link rel="stylesheet" href="../assets/css/tg-banner.css?v=20261222a">
-<!-- /IB:TG-BANNER-CSS -->
 </head>
 <body data-page="tool">
 <a class="skip" href="#main">本文へ</a>
@@ -325,6 +325,7 @@
           <a href="card-deduction.html" data-nav-key="carddeduct">カード所得控除</a>
           <a href="rent-credit.html" data-nav-key="rentcredit" class="is-active" aria-current="page">家賃税額控除</a>
           <a href="pension-credit.html" data-nav-key="pensioncredit">年金貯蓄・IRP税額控除</a>
+          <a href="donation-credit.html" data-nav-key="donationcredit">寄付金税額控除</a>
           <a href="insurance.html" data-nav-key="insurance">実損・自動車保険計算</a>
           <a href="law.html" data-nav-key="law">法律・契約書・内容証明</a>
           <a href="forms.html" data-nav-key="forms">書式・電子署名 138種</a>
@@ -376,7 +377,7 @@
         <span class="ib-tgbus__kick">TELEGRAM · INSIGHT BRIEF</span>
         <p class="ib-tgbus__title">リアルタイム市況・週間39ページのブリーフィングPDFを無料配信</p>
       </div>
-      <a class="ib-tgbus__btn" href="https://t.me/insightbrief_kr" target="_blank" rel="noopener noreferrer">Telegramチャンネル <span aria-hidden="true">→</span></a>
+      <a class="ib-tgbus__btn" href="https://t.me/insightbrief_kr" target="_blank" rel="noopener noreferrer">Telegram チャンネル <span aria-hidden="true">→</span></a>
     </div>
   </div>
 </div>
@@ -394,7 +395,7 @@
       <h1>家賃税額控除計算機 — 転入届日からの日割り計算、2027年1,400万ウォン上限まで</h1>
       <p class="vw-dek">無住宅の世帯主が国民住宅規模（専用85㎡以下）または基準時価格4億ウォン以下の住宅に家賃を払うと、家賃の15%（総給与5,500万ウォン以下かつ総合所得4,500万ウォン以下は17%）が年末調整で控除されます。2026年分の上限は年1,000万ウォンです。転入届日と契約期間から2026年の賃借日数を日割りし、週末夫婦の配偶者控除、2027年支給分改正案（1,400万ウォン）、青年17%までを一画面で比較します。入力値はブラウザ内のみで計算し、サーバーへ送信しません。</p>
       <div class="vw-badges">
-        <span>登録不要・無料</span><span>サーバー送信なし</span><span>2026年 上限1,000万ウォン</span><span>2027年 改正案1,400万ウォン</span><span>転入日からの日割り計算</span>
+        <span>無料・登録不要</span><span>サーバー送信なし</span><span>2026年 上限1,000万ウォン</span><span>2027年 改正案1,400万ウォン</span><span>転入日からの日割り計算</span>
       </div>
       <nav class="vw-jump" aria-label="このページの内容">
         <a href="#rc-calc"><span>01</span>控除額の計算</a>
@@ -444,7 +445,7 @@
           <h3 class="vw-grp-h">① 所得と控除率 <span>2026年分・総給与8,000万ウォン以下</span></h3>
           <div class="ad-grid">
             <div class="ad-f">
-              <label for="rc-gross">総給与額（年、非課税を除く・ウォン）</label>
+              <label for="rc-gross">総給与（年、非課税を除く・ウォン）</label>
               <input id="rc-gross" type="number" inputmode="numeric" min="0" step="100000" value="50000000">
             </div>
             <div class="ad-f">
@@ -593,7 +594,7 @@
     <section class="ad-card" id="rc-qualify" aria-labelledby="rc-qualify-h">
       <h2 id="rc-qualify-h"><span class="ad-n">02</span>資格5要件 <small>所得・世帯・住宅・住所・名義</small></h2>
       <div class="ad-body vw-prose">
-        <p>家賃税額控除は、租税特例制限法第95条の2第1項が定める者、 <b>課税期間終了日現在住宅を所有していない世帯の世帯主</b>として、総給与額8,000万ウォン以下の労働者が要件を備えた住宅を借りて家賃を払えば受け取ることができます。世帯主がこの控除や住宅関連控除を受けない場合、世帯員も受け取り、要件を備えた世帯主の配偶者は別に追加控除を受けます。</p>
+        <p>家賃税額控除は、租税特例制限法第95条の2第1項が定める者、 <b>課税期間終了日現在住宅を所有していない世帯の世帯主</b>として、総給与8,000万ウォン以下の労働者が要件を備えた住宅を借りて家賃を払えば受け取ることができます。世帯主がこの控除や住宅関連控除を受けない場合、世帯員も受け取り、要件を備えた世帯主の配偶者は別に追加控除を受けます。</p>
         <div class="vw-tbl-wrap">
           <table class="vw-tbl is-wide">
             <thead>
@@ -800,11 +801,11 @@
         </details>
         <details>
           <summary>総給与が8,000万ウォンを超えると必ず対象外ですか。</summary>
-          <p>総給与額が8,000万ウォンを超えると、控除対象から除外されます。総給与が8,000万ウォン以下であっても総合所得課税標準を計算する際に合算する総合所得金額が7,000万ウォンを超えると（優遇控除率は総給与5,500万ウォン・総合所得金額4,500万ウォン）対象から抜けます。勤労所得以外事業・利子・配当所得があれば総合所得金額でも判定します。</p>
+          <p>総給与が8,000万ウォンを超えると、控除対象から除外されます。総給与が8,000万ウォン以下であっても総合所得課税標準を計算する際に合算する総合所得金額が7,000万ウォンを超えると（優遇控除率は総給与5,500万ウォン・総合所得金額4,500万ウォン）対象から抜けます。勤労所得以外事業・利子・配当所得があれば総合所得金額でも判定します。</p>
         </details>
         <details>
           <summary>控除率17%と15%はどう分かれますか。</summary>
-          <p>総給与額が5,500万ウォン以下であり、合算する総合所得金額が4,500万ウォン以下の労働者は17％、その他総給与8,000万ウォン・総合所得金額7,000万ウォン以下の労働者は15％です。 2027年1月1日から2029年12月31日まで支給する家賃は、大統領令で定める青年であれば所得区間に関係なく17％を適用する改正案が国会を通過しました。</p>
+          <p>総給与が5,500万ウォン以下であり、合算する総合所得金額が4,500万ウォン以下の労働者は17％、その他総給与8,000万ウォン・総合所得金額7,000万ウォン以下の労働者は15％です。 2027年1月1日から2029年12月31日まで支給する家賃は、大統領令で定める青年であれば所得区間に関係なく17％を適用する改正案が国会を通過しました。</p>
         </details>
         <details>
           <summary>家賃税額控除を受けると、標準税額控除13万ウォンは受けられませんか。</summary>
@@ -872,6 +873,7 @@
           <li><a href="health-continuation.html">無料ツール・健康保険任意継続加入保険料計算機（退職後36ヶ月）</a></li>
           <li><a href="rent-credit.html">無料ツール・家賃税額控除計算機（転入日日割り・2027上限）</a></li>
           <li><a href="pension-credit.html">無料ツール・年金貯蓄・IRP税額控除計算機（12月31日締め切り・ISA転換）</a></li>
+          <li><a href="donation-credit.html">無料ツール・寄附金税額控除計算機（12月31日締め切り・故郷愛40％・10年繰り越し）</a></li>
           <li><a href="sourcing.html">無料ツール・グローバルソーシング・到着原価計算機</a></li>
           <li><a href="freight.html">無料ツール · 海上運賃・物流コスト</a></li>
           <li><a href="biz.html">無料ツール · 個人事業主ツール 9 種</a></li>

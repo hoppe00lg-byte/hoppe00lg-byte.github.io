@@ -101,7 +101,7 @@
           "name": "How is the ₩55m gross pay threshold applied?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "If you only have earned income, it is 15% if your total salary is less than 55 million won, and 12% if it is more than 55 million won. If there is non-employment income such as business, other, interest, dividends, etc., the combined comprehensive income amount is determined to be 15% if it is less than 45 million won, and 12% if it is more than 45 million won (Article 59-3, Paragraph 1 of the Income Tax Act). Adding 10% local income tax, it becomes 16.5% and 13.2%."
+            "text": "If you only have earned income, it is 15% if your gross salary is less than 55 million won, and 12% if it is more than 55 million won. If there is non-employment income such as business, other, interest, dividends, etc., the combined comprehensive income amount is determined to be 15% if it is less than 45 million won, and 12% if it is more than 45 million won (Article 59-3, Paragraph 1 of the Income Tax Act). Adding 10% local income tax, it becomes 16.5% and 13.2%."
           }
         },
         {
@@ -109,7 +109,7 @@
           "name": "How much do I get back if I contribute the full ₩9m?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "For a total salary of 55 million won or less (comprehensive income amount of 45 million won or less), the 15% deduction is 1,350,000 won, and including local income tax is 1,485,000 won. The section above that is 1,080,000 won with a 12% deduction and 1,188,000 won including local income tax. However, if the tax to be paid (calculated tax amount) is less than this, it will be reduced only by that amount."
+            "text": "For a gross salary of 55 million won or less (comprehensive income amount of 45 million won or less), the 15% deduction is 1,350,000 won, and including local income tax is 1,485,000 won. The section above that is 1,080,000 won with a 12% deduction and 1,188,000 won including local income tax. However, if the tax to be paid (calculated tax amount) is less than this, it will be reduced only by that amount."
           }
         },
         {
@@ -117,7 +117,7 @@
           "name": "What if my final tax due is small?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "If the total tax credit exceeds the calculated tax amount, it is considered that there is no excess, and no pension account tax credit has been received up to the limit of the excess (Article 61, Paragraphs 2 and 3 of the Income Tax Act). The pension account tax credit is the applied last, so other deductions are reflected first, and if the remaining tax is small, only that much is deducted. If you pay only up to the amount of remaining income tax divided by the deduction rate (e.g. remaining income tax 300,000 won ÷ 15% = 2 million won), you will run out of taxes."
+            "text": "If the total tax credit exceeds the calculated tax amount, it is considered that there is no excess, and no pension account tax credit has been received up to the limit of the excess (Article 61, Paragraphs 2 and 3 of the Income Tax Act). The pension account tax credit is the applied last, so other deductions are reflected first, and if the remaining tax is small, only that much is deducted. If you pay only up to the amount of remaining income tax divided by the credit rate (e.g. remaining income tax 300,000 won ÷ 15% = 2 million won), you will run out of taxes."
           }
         },
         {
@@ -180,6 +180,10 @@
     }
   ]
 }</script>
+
+<!-- IB:TG-BANNER-CSS -->
+<link rel="stylesheet" href="../assets/css/tg-banner.css?v=20261222a">
+<!-- /IB:TG-BANNER-CSS -->
 <!-- IB:I18N-HEAD -->
 <link rel="alternate" hreflang="ko" href="https://insightbriefnews.com/pension-credit.html">
 <link rel="alternate" hreflang="en" href="https://insightbriefnews.com/en/pension-credit.html">
@@ -198,10 +202,6 @@
 <link rel="stylesheet" href="../assets/css/widgets.css?v=20261126a">
 <link rel="stylesheet" href="../assets/css/chat.css?v=20261217c">
 <!-- /IB:VENDORS -->
-
-<!-- IB:TG-BANNER-CSS -->
-<link rel="stylesheet" href="../assets/css/tg-banner.css?v=20261222a">
-<!-- /IB:TG-BANNER-CSS -->
 </head>
 <body data-page="tool">
 <a class="skip" href="#main">Skip to content</a>
@@ -325,6 +325,7 @@
           <a href="card-deduction.html" data-nav-key="carddeduct">Card income deduction (Dec)</a>
           <a href="rent-credit.html" data-nav-key="rentcredit">Monthly rent tax credit</a>
           <a href="pension-credit.html" data-nav-key="pensioncredit" class="is-active" aria-current="page">Pension &amp; IRP tax credit</a>
+          <a href="donation-credit.html" data-nav-key="donationcredit">Donation tax credit</a>
           <a href="insurance.html" data-nav-key="insurance">Indemnity &amp; car insurance</a>
           <a href="law.html" data-nav-key="law">Contracts &amp; demand letters</a>
           <a href="forms.html" data-nav-key="forms">Forms &amp; e-signature (138)</a>
@@ -374,9 +375,9 @@
       <span class="ib-tgbus__ico" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M21.6 4.1 2.9 11.3c-1 .4-1 1.8.1 2.2l4.4 1.5 1.6 4.7c.3.9 1.5 1.1 2.1.4l2.4-2.6 4.4 3.2c.8.6 1.9.1 2.1-.8l3.2-14.3c.2-1-.7-1.8-1.6-1.5ZM8.2 14.6l9.2-6.9-6.8 7.8-.2 3.5-1.5-4.2a1.2 1.2 0 0 0-.7-.2Z"/></svg></span>
       <div class="ib-tgbus__copy">
         <span class="ib-tgbus__kick">TELEGRAM · INSIGHT BRIEF</span>
-        <p class="ib-tgbus__title">Live market data & the 39-page weekly briefing PDF — free on Telegram</p>
+        <p class="ib-tgbus__title">Live market data &amp; the 39-page weekly briefing PDF — free on Telegram</p>
       </div>
-      <a class="ib-tgbus__btn" href="https://t.me/insightbrief_kr" target="_blank" rel="noopener noreferrer">Open Telegram <span aria-hidden="true">→</span></a>
+      <a class="ib-tgbus__btn" href="https://t.me/insightbrief_kr" target="_blank" rel="noopener noreferrer">Telegram channel <span aria-hidden="true">→</span></a>
     </div>
   </div>
 </div>
@@ -393,9 +394,9 @@ Calculates</b>. The basis is Article 59-3 of the Income Tax Act (Enforcement on 
     <div class="vw-head">
       <span class="vw-kicker">FREE TOOL · KOREA PENSION ACCOUNT TAX CREDIT 2026</span>
       <h1>Pension savings &amp; IRP tax credit calculator — December 31 deadline, remaining room and ISA maturity transfer</h1>
-      <p class="vw-dek">In 2026, the money put into a pension savings account is subject to a tax credit of up to 6 million won per year, and when combined with a retirement pension account (IRP·DC), up to 9 million won per year. Total salary of 55 million won or less (comprehensive income of 45 million won or less) is 15%, exceeding 12%, and when local income tax is added, it is 16.5% and 13.2%. If you enter the amount already paid this year and the ISA maturity transfer amount, the remaining room until December 31, the further reduced tax, and the amount cut off from the remaining income tax (determined tax amount) are calculated on one screen. Input values ​​are calculated only within the browser and are not sent to the server.</p>
+      <p class="vw-dek">In 2026, the money put into a pension savings account is subject to a tax credit of up to 6 million won per year, and when combined with a retirement pension account (IRP·DC), up to 9 million won per year. Gross salary of 55 million won or less (comprehensive income of 45 million won or less) is 15%, exceeding 12%, and when local income tax is added, it is 16.5% and 13.2%. If you enter the amount already paid this year and the ISA maturity transfer amount, the remaining room until December 31, the further reduced tax, and the amount cut off from the remaining income tax (determined tax amount) are calculated on one screen. Input values ​​are calculated only within the browser and are not sent to the server.</p>
       <div class="vw-badges">
-        <span>Free, no sign-up</span><span>Nothing sent to a server</span><span>2026 tax year · December 31 deadline</span><span>Pension savings ₩6m · combined ₩9m</span><span>ISA maturity transfer +₩3m</span><span>2027 youth IRP 15% amendment</span>
+        <span>Free · no sign-up</span><span>No data sent to a server</span><span>2026 tax year · Dec 31 deadline</span><span>Pension savings ₩6m · combined ₩9m</span><span>ISA maturity transfer +₩3m</span><span>2027 youth IRP 15% amendment</span>
       </div>
       <nav class="vw-jump" aria-label="Contents of this page">
         <a href="#pc-calc"><span>01</span>Credit &amp; room calculator</a>
@@ -457,7 +458,7 @@ Calculates</b>. The basis is Article 59-3 of the Income Tax Act (Enforcement on 
               <input id="pc-income" type="number" inputmode="numeric" min="0" step="100000" value="50000000">
             </div>
           </div>
-          <p class="ad-hint">The deduction rate is <b>15% if the comprehensive income amount is 45 million won or less (if only earned income is used, total salary is 55 million won or less)</b>, if it exceeds it, it is 12% (Article 59-3, Paragraph 1 of the Income Tax Act). If you add 10% local income tax here, it becomes 16.5% and 13.2%. If you have income from business, other, interest, or dividends other than work, it is determined as comprehensive income (earned income + other income), so change the income type and enter it.</p>
+          <p class="ad-hint">The credit rate is <b>15% if the comprehensive income amount is 45 million won or less (if only earned income is used, gross salary is 55 million won or less)</b>, if it exceeds it, it is 12% (Article 59-3, Paragraph 1 of the Income Tax Act). If you add 10% local income tax here, it becomes 16.5% and 13.2%. If you have income from business, other, interest, or dividends other than work, it is determined as comprehensive income (earned income + other income), so change the income type and enter it.</p>
           <p class="pc-mini" id="pc-rate-note" aria-live="polite"></p>
         </div>
 
@@ -599,13 +600,13 @@ It is eligible for tax credit only up to</b>. It is also possible to fill 9 mill
         </div>
 
         <h3>② Credit rate — 15% or 12%, 16.5%·13.2% with local tax</h3>
-        <p>When calculating the comprehensive income tax base for the relevant tax period, <b>Comprehensive income amount is 45 million won or less</b>(If you only have earned income, <b>Total salary less than 55 million won</b>) residents are deducted 15%, and for others, 12% is deducted from the comprehensive income tax amount. Local income tax is reduced by 10% of the income tax credit, resulting in an effective savings rate of 16.5% and 13.2%.</p>
+        <p>When calculating the comprehensive income tax base for the relevant tax period, <b>Comprehensive income amount is 45 million won or less</b>(If you only have earned income, <b>Gross salary less than 55 million won</b>) residents are deducted 15%, and for others, 12% is deducted from the comprehensive income tax amount. Local income tax is reduced by 10% of the income tax credit, resulting in an effective savings rate of 16.5% and 13.2%.</p>
         <div class="vw-tbl-wrap">
           <table class="vw-tbl">
-            <thead><tr><th>Item</th><th>Income criteria</th><th>Deduction rate</th><th>Including local income tax</th><th>If you fill 9 million won</th></tr></thead>
+            <thead><tr><th>Item</th><th>Income criteria</th><th>Credit rate</th><th>Including local income tax</th><th>If you fill 9 million won</th></tr></thead>
             <tbody>
-              <tr><td><b>Preferential deduction rate</b></td><td>Comprehensive income amount of 45 million won or less<br>(gross pay up to ₩55m where salary income only)</td><td class="num">15%</td><td class="num">16.5%</td><td class="num">1,485,000 won</td></tr>
-              <tr><td><b>Basic deduction rate</b></td><td>Exceeds the above standards</td><td class="num">12%</td><td class="num">13.2%</td><td class="num">1,188,000 won</td></tr>
+              <tr><td><b>Preferential credit rate</b></td><td>Comprehensive income amount of 45 million won or less<br>(gross pay up to ₩55m where salary income only)</td><td class="num">15%</td><td class="num">16.5%</td><td class="num">1,485,000 won</td></tr>
+              <tr><td><b>Basic credit rate</b></td><td>Exceeds the above standards</td><td class="num">12%</td><td class="num">13.2%</td><td class="num">1,188,000 won</td></tr>
             </tbody>
           </table>
         </div>
@@ -659,7 +660,7 @@ Payment can be made up to</b>(Enforcement Decree Article 40-2, Paragraph 2, Item
             </tbody>
           </table>
         </div>
-        <p class="vw-note">This is the income tax credit amount obtained by multiplying the qualifying contribution amount by the deduction rate (15%, 12%), plus 10% local income tax. If the tax to be paid (calculated tax amount) is less than this, it will be reduced only by that much.</p>
+        <p class="vw-note">This is the income tax credit amount obtained by multiplying the qualifying contribution amount by the credit rate (15%, 12%), plus 10% local income tax. If the tax to be paid (calculated tax amount) is less than this, it will be reduced only by that much.</p>
 
         <h3>The same ₩9m behaves differently depending on where it goes</h3>
         <div class="vw-tbl-wrap">
@@ -765,10 +766,10 @@ You can apply for</b>and change it to the pension insurance premium paid that ye
         <h3>Early withdrawal gain or loss by credit band (on principal)</h3>
         <div class="vw-tbl-wrap">
           <table class="vw-tbl">
-            <thead><tr><th>Deduction rate range</th><th>Tax deducted by putting in 9 million won</th><th>Other income tax on early termination (KRW 9 million)</th><th>Differences</th></tr></thead>
+            <thead><tr><th>Credit rate range</th><th>Tax deducted by putting in 9 million won</th><th>Other income tax on early termination (KRW 9 million)</th><th>Differences</th></tr></thead>
             <tbody>
-              <tr><td>16.5% section (total salary 55 million won or less)</td><td class="num">1,485,000 won</td><td class="num">1,485,000 won</td><td class="num"><b>Main shrine</b> (Operating profits tax excluded)</td></tr>
-              <tr class="is-now"><td>13.2% section (total salary exceeding 55 million won)</td><td class="num">1,188,000 won</td><td class="num">1,485,000 won</td><td class="num"><b>297,000 won loss</b></td></tr>
+              <tr><td>16.5% section (gross salary 55 million won or less)</td><td class="num">1,485,000 won</td><td class="num">1,485,000 won</td><td class="num"><b>Main shrine</b> (Operating profits tax excluded)</td></tr>
+              <tr class="is-now"><td>13.2% section (gross salary exceeding 55 million won)</td><td class="num">1,188,000 won</td><td class="num">1,485,000 won</td><td class="num"><b>297,000 won loss</b></td></tr>
             </tbody>
           </table>
         </div>
@@ -786,8 +787,8 @@ The amount paid to</b>is <b>15% regardless of income level</b>is deducted (Amend
           <table class="vw-tbl is-wide">
             <thead><tr><th>Item</th><th>Attribution in 2026 (current)</th><th>For payments made after January 1, 2027</th></tr></thead>
             <tbody>
-              <tr><td><b>Youth/retirement pension account with total salary exceeding 55 million won</b></td><td>12% (13.2% including local tax)</td><td><b>15% (16.5% including local tax)</b></td></tr>
-              <tr><td>Youth and retirement pension account with total salary of 55 million won or less</td><td>15%</td><td>15% (no change)</td></tr>
+              <tr><td><b>Youth/retirement pension account with gross salary exceeding 55 million won</b></td><td>12% (13.2% including local tax)</td><td><b>15% (16.5% including local tax)</b></td></tr>
+              <tr><td>Youth and retirement pension account with gross salary of 55 million won or less</td><td>15%</td><td>15% (no change)</td></tr>
               <tr><td>Youth · Pension Savings Account</td><td>15% / 12%</td><td>15% / 12% (no change)</td></tr>
               <tr><td>Non-young people</td><td>15% / 12%</td><td>15% / 12% (no change)</td></tr>
               <tr><td>Deduction Limit</td><td>Pension savings 6 million, total 9 million won</td><td>Same (no change)</td></tr>
@@ -799,7 +800,7 @@ Described in</b>.</p>
         <h3>Contribute in December 2026 or wait for January 2027?</h3>
         <div class="vw-tbl-wrap">
           <table class="vw-tbl">
-            <thead><tr><th>If a young person with a total salary exceeding 55 million won puts 3 million won into the IRP,</th><th>Year of attribution</th><th>Deduction rate</th><th>Savings including local taxes</th></tr></thead>
+            <thead><tr><th>If a young person with a gross salary exceeding 55 million won puts 3 million won into the IRP,</th><th>Year of attribution</th><th>Credit rate</th><th>Savings including local taxes</th></tr></thead>
             <tbody>
               <tr><td>Until December 31, 2026</td><td>2026</td><td class="num">12%</td><td class="num">396,000 won</td></tr>
               <tr class="is-now"><td>After January 1, 2027</td><td>2027</td><td class="num">15%</td><td class="num"><b>495,000 won</b></td></tr>
@@ -818,7 +819,7 @@ Described in</b>.</p>
           <a href="https://www.law.go.kr/법령/소득세법" target="_blank" rel="noopener noreferrer">
             <b>Income Tax Act Art. 59-3 (pension account tax credit)</b>
             <span class="u">law.go.kr — Income Tax Act [Enforcement 2026.7.1, Law No. 21221]</span>
-            <span class="d">Deduction rate of 12%, 15%, pension savings of 6 million won, total limit of 9 million won, 10% of ISA maturity transfer amount, extra allowance of 3 million won (paragraphs 3 and 4).</span>
+            <span class="d">Credit rate of 12%, 15%, pension savings of 6 million won, total limit of 9 million won, 10% of ISA maturity transfer amount, extra allowance of 3 million won (paragraphs 3 and 4).</span>
           </a>
           <a href="https://www.law.go.kr/법령/소득세법" target="_blank" rel="noopener noreferrer">
             <b>Income Tax Act Art. 61 (credits exceeding computed tax)</b>
@@ -838,7 +839,7 @@ Described in</b>.</p>
           <a href="https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7875&amp;mi=6449" target="_blank" rel="noopener noreferrer">
             <b>NTS — Pension income (pension account tax credit)</b>
             <span class="u">nts.go.kr — NTS Information</span>
-            <span class="d">Deduction limit/deduction rate by total salary, ISA maturity transfer 10%/3 million won limit, pension receipt requirements.</span>
+            <span class="d">Deduction limit/credit rate by gross salary, ISA maturity transfer 10%/3 million won limit, pension receipt requirements.</span>
           </a>
           <a href="https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7885&amp;mi=2312" target="_blank" rel="noopener noreferrer">
             <b>NTS — Tax rates (pension income tax · other income tax)</b>
@@ -879,15 +880,15 @@ Described in</b>.</p>
         </details>
         <details>
           <summary>How is the ₩55m gross pay threshold applied?</summary>
-          <p>If you only have earned income, it is 15% if your total salary is less than 55 million won, and 12% if it is more than 55 million won. If there is non-employment income such as business, other, interest, dividends, etc., the combined comprehensive income amount is determined to be 15% if it is less than 45 million won, and 12% if it is more than 45 million won (Article 59-3, Paragraph 1 of the Income Tax Act). Adding 10% local income tax, it becomes 16.5% and 13.2%.</p>
+          <p>If you only have earned income, it is 15% if your gross salary is less than 55 million won, and 12% if it is more than 55 million won. If there is non-employment income such as business, other, interest, dividends, etc., the combined comprehensive income amount is determined to be 15% if it is less than 45 million won, and 12% if it is more than 45 million won (Article 59-3, Paragraph 1 of the Income Tax Act). Adding 10% local income tax, it becomes 16.5% and 13.2%.</p>
         </details>
         <details>
           <summary>How much do I get back if I contribute the full ₩9m?</summary>
-          <p>For a total salary of 55 million won or less (comprehensive income amount of 45 million won or less), the 15% deduction is 1,350,000 won, and including local income tax is 1,485,000 won. The section above that is 1,080,000 won with a 12% deduction and 1,188,000 won including local income tax. However, if the tax to be paid (calculated tax amount) is less than this, it will be reduced only by that amount.</p>
+          <p>For a gross salary of 55 million won or less (comprehensive income amount of 45 million won or less), the 15% deduction is 1,350,000 won, and including local income tax is 1,485,000 won. The section above that is 1,080,000 won with a 12% deduction and 1,188,000 won including local income tax. However, if the tax to be paid (calculated tax amount) is less than this, it will be reduced only by that amount.</p>
         </details>
         <details>
           <summary>What if my final tax due is small?</summary>
-          <p>If the total tax credit exceeds the calculated tax amount, it is considered that there is no excess, and no pension account tax credit has been received up to the limit of the excess (Article 61, Paragraphs 2 and 3 of the Income Tax Act). The pension account tax credit is the applied last, so other deductions are reflected first, and if the remaining tax is small, only that much is deducted. If you pay only up to the amount of remaining income tax divided by the deduction rate (e.g. remaining income tax 300,000 won ÷ 15% = 2 million won), you will run out of taxes.</p>
+          <p>If the total tax credit exceeds the calculated tax amount, it is considered that there is no excess, and no pension account tax credit has been received up to the limit of the excess (Article 61, Paragraphs 2 and 3 of the Income Tax Act). The pension account tax credit is the applied last, so other deductions are reflected first, and if the remaining tax is small, only that much is deducted. If you pay only up to the amount of remaining income tax divided by the credit rate (e.g. remaining income tax 300,000 won ÷ 15% = 2 million won), you will run out of taxes.</p>
         </details>
         <details>
           <summary>Does transferring matured ISA money increase the cap?</summary>
@@ -971,6 +972,7 @@ Described in</b>.</p>
           <li><a href="health-continuation.html">Free tool · Health insurance voluntary continued subscription premium calculator (36 months after retirement)</a></li>
           <li><a href="rent-credit.html">Free tool · Monthly rent tax credit calculator (move-in pro-rating, 2027 cap)</a></li>
           <li><a href="pension-credit.html">Free tools · Pension savings · IRP tax credit calculator (closes December 31, ISA conversion)</a></li>
+          <li><a href="donation-credit.html">Free tools · Donation tax credit calculator (Deadline: December 31, hometown love 40%, carried forward for 10 years)</a></li>
           <li><a href="sourcing.html">Free Tools · Global Sourcing · Destination Cost Calculator</a></li>
           <li><a href="freight.html">Free tool · freight &amp; landing cost</a></li>
           <li><a href="biz.html">Free tool · 9 tools for solo business owners</a></li>
