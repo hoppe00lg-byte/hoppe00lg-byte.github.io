@@ -91,6 +91,10 @@ window.__SITE__ = {
  ],
  "ticker": [
   {
+   "text": "산업 데일리 12선 — 코스피 -2.21%·삼전 3.6%↓, 2027 성장률 3.9%·50조",
+   "articleId": "industry-daily-12-20261223"
+  },
+  {
    "text": "산업 데일리 12선 — 반도체 237% 수출·5,290, 美 하원 수출통제 331-0",
    "articleId": "industry-daily-12-20261222"
   },
@@ -101,10 +105,6 @@ window.__SITE__ = {
   {
    "text": "산업 데일리 12선 — 21일 수출·LPR·앤트로픽 나스닥100 편입",
    "articleId": "industry-daily-12-20261221"
-  },
-  {
-   "text": "산업 데일리 12선 — 5,150 지킨 한 주, 21일 日銀 1.5%와 LPR",
-   "articleId": "industry-daily-12-20261220"
   }
  ],
  "editorNote": {
