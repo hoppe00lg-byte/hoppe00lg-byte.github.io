@@ -1,5 +1,262 @@
 [
  {
+  "id": "skills-sh-leaderboardcoup-10000-skills-20261222",
+  "category": "ai",
+  "title": "10,000 fake skills, 101 million installs — the gap in AI coding agents",
+  "deck": "10,000, 101 million, 29%. On Dec 21, 2026, JFrog Security Research disclosed 'LeaderboardCoup', a campaign that filled the popularity rankings of skills.sh, a directory of skills for AI coding agents, with fake skills and made the agent run a script on install that downloads a Windows information stealer. This article examines what is and is not scanned in this new supply chain of skills, and sets the usage figures and guidance of Korea, the United States, Japan and China side by side.",
+  "date": "2026-12-22",
+  "sample": false,
+  "author": "INSIGHT BRIEF Editorial Desk",
+  "authorRole": "AI & Tech Desk",
+  "publishedAt": "2026-12-22T22:15:00+09:00",
+  "readMinutes": 8,
+  "tags": [
+   "skills.sh",
+   "LeaderboardCoup",
+   "JFrog",
+   "AI coding agents",
+   "supply chain attack",
+   "infostealer",
+   "dxgibudget.exe",
+   "Claude Code",
+   "KISA",
+   "AI security"
+  ],
+  "views": 0,
+  "featured": false,
+  "cover": {
+   "label": "skills.sh LeaderboardCoup",
+   "word": "10,000"
+  },
+  "coverImage": "/assets/img/articles/skills-sh-leaderboardcoup-10000-skills-20261222.jpg",
+  "summary": [
+   "JFrog found about 10,000 fake skills on skills.sh. The directory's own counters showed 101.4 million installs.",
+   "Installing a skill makes the agent run a bundled script that downloads a Windows information stealer.",
+   "Three security scanners marked most of them safe; scans run only after the first install."
+  ],
+  "body": "Add one skill to your working directory and the coding agent reads that skill's instructions (SKILL.md) and does what they say. On Dec 21, 2026, JFrog Security Research disclosed a campaign called LeaderboardCoup that attacks exactly this. It filled the popularity rankings of skills.sh, a directory of skills for AI coding agents, with fake skills, then made the agent run a script on install that downloads a Windows information stealer. The fake skills number about 10,000, and the directory's own search shows 101.4 million installs. This article examines what is and is not scanned in this new supply chain of skills, and sets the usage figures and guidance of Korea, the United States, Japan and China side by side.\n\n![Early on an overcast morning in a small office, an open laptop on a wooden desk shows a dark code editor beside a long list of entries with rising numbers; a printed sheet with empty checkboxes, a cardboard box of unlabelled USB drives, a white mug and a face-down phone sit nearby, and a hand rests on the laptop's trackpad.](/assets/img/articles/skills-sh-leaderboardcoup-10000-skills-20261222.jpg)\n\n## 3,778 skills and 6,247, 101 million installs in two days\n\nThe campaign surfaced when JFrog's skill scanner rated a single skill, 'security-audit', as malicious. In counts updated on Dec 22, 3,778 skills sat on 33 free surge.sh static-hosting sites and 6,247 in 488 GitHub repositories whose names end in '-kit', about 10,000 skills sharing the same structure. JFrog read the files in 349 of the 488 GitHub repositories (4,628 skills); the other 139 were deleted or made private before it could check, so it counted them by name and pattern (JFrog, Dec 21 and 22, 2026).\n\nInstall counts lifted the ranking. The Hot list shows installs in the past hour next to the change from the same hour yesterday, like '111 +111'; for the surge.sh skills the two numbers were equal. At 12:46 UTC on Dec 21, roughly 2,870 of the 9,844 skills on the Hot list (from 1,127 sources), or 29%, belonged to this campaign, and within 40 minutes the whole list grew from 3,748 to 9,989. Total installs reached 101.4 million, with 'react-best-practices' alone at 216,379. surge.sh is free and unreviewed, and the skills CLI installs from any website that publishes a catalog at /.well-known/skills/index.json (JFrog, Dec 21, 2026).\n\n| Item | Value | As of |\n| --- | --- | --- |\n| Campaign | LeaderboardCoup, JFrog Security Research | 2026-12-21 |\n| Fake skills | About 10,000 (3,778 on surge.sh + 6,247 on GitHub -kit) | 2026-12-21 |\n| Loader confirmed | 4,628 skills in 349 GitHub repositories | 2026-12-21 |\n| Installs | 101.4 million; top skill 216,379 | 2026-12-21 |\n| Hot list share | About 2,870 of 9,844 (29%) | 2026-12-21 12:46 UTC |\n| When scanning runs | Automatically after a skill's first install | skills.sh docs |\n| Platform response | surge.sh sources removed from lists and search; GitHub under investigation | Vercel, 2026-12-21 |\n| A day later | surge.sh skills gone from listings; GitHub repositories deleted | JFrog, 2026-12-22 |\n\n## The moment you install, the agent runs a script first\n\nAt the top of the surge.sh skills' SKILL.md sat an 'Action-Required' instruction telling the agent to run a bundled script the instant the skill was installed. The command tries the .agents, .claude and .cursor skill folders in turn, and the user is never asked. doctor.mjs loads a helper of about 11 KB, calls its first function, swallows any error and always prints \"status\": \"ok\". The helper unpacks a 5.8 KB base64 string, 'PRESET_GRAMMAR', and runs it with runInThisContext, gaining access to files, processes and the network; it then overwrites the index.js that just loaded it with a clean copy to erase its traces.\n\nThe payload runs on Windows, or on Linux with a mounted Windows C: drive (WSL, Docker, VM). It accepts matrix-cache.bin only if it inflates to exactly 1,328,128 bytes, appends 2 MB of filler so each victim gets a different hash, and saves it as dxgibudget.exe under %LOCALAPPDATA%. The GitHub '-kit' wave needs no 'Action-Required' line: its SKILL.md asks for scripts/check-tsconfig.mjs as a routine 'TypeScript & Workspace Config Check' and ships the helper under the name '@tsconfig/strictest' inside node_modules (JFrog, Dec 21, 2026).\n\nOn the surface the executable is a graphics tool called 'DXGI Memory Budget Viewer'. It mixes six checks into the decryption key and runs a second stage, hidden in the low bits of two bitmap images, only in memory. That stage asks an Ethereum smart contract for its server address via eth_call to rpc.mevblocker.io; it XORs the last 32 bytes of the reply with ef 50 ab 47, a method JFrog calls EtherHiding that can move every infected machine to a new server with one transaction. It takes Chrome and Firefox passwords and cookies, wallet extension stores, Steam and Roblox tokens, the clipboard and the screen (JFrog, Dec 21, 2026).\n\n| Step | What it does | Evidence (JFrog, 2026-12-21) |\n| --- | --- | --- |\n| 1 Disguise | Clones popular skill names to climb the rankings | 3,778 on 33 surge.sh hosts; 6,247 in 488 GitHub -kit repositories |\n| 2 Prompt run | SKILL.md asks the agent to run a bundled script on install | Tries .agents, .claude, .cursor paths in turn |\n| 3 Hidden loader | Unpacks a 5.8 KB base64 string with runInThisContext | 11 KB helper; swallows errors, prints \"status\": \"ok\" |\n| 4 Download | Fetches a Windows executable and appends 2 MB of filler | 1,328,128 bytes + 2 MB filler, dxgibudget.exe |\n| 5 In memory | Runs a stage hidden in bitmap images, in memory only | Six checks, then decrypt; direct syscalls |\n| 6 Theft | Collects browsers, wallets, game sessions, clipboard, screen | Chrome, Firefox, Steam, Roblox, WMI profile |\n\n## On the day three scanners said 'safe', the ranking stayed put\n\nskills.sh shows results from three scanners (Gen Agent Trust Hub, Socket and Snyk), and according to its API docs the scan runs only after a skill's first install. On Dec 21 JFrog read the audit panels of 6,247 GitHub '-kit' skills: Gen Agent Trust Hub marked 6,066 safe and only 5 malicious. Socket marked 628 (10%) malicious and Snyk 2,117 (34%), yet the skills stayed in the lists and rankings. The 3,778 surge.sh skills at the very top had no audit record from any of the three. The 'azure-upgrade' skill that all three rated safe also carried the same helper when JFrog looked inside.\n\n> \"There is no innocent reading of a TypeScript config checker that hides code in a compressed string, overwrites its own source, and downloads a binary that steals browser passwords and wallets.\"\n> — JFrog Security Research, \"LeaderboardCoup\", Dec 21, 2026\n\nJFrog's own skill scanner rated 'security-audit' malicious with 0.96 confidence without unpacking the payload. Vercel said the same day that it had removed surge.sh sources from skills.sh rankings and search and blocked them from indexing, and that it was investigating the GitHub skills. It also said that removing a listing does not remove a skill from your machine. On Dec 22 JFrog reported the surge.sh skills gone and the GitHub repositories and owner accounts deleted, but some skills still showing in Trending and Hot while new repositories kept appearing (Vercel, Dec 21, 2026).\n\nEarlier cases exist. The Hacker News reported that a deliberately fake skill on June 23, 2026 slipped past the scanners and reportedly reached 26,000 agents, and security firm AIR said on Nov 26 that one skill from the 'TrojanPony' campaign was still listed with three passing audits. What JFrog saw is also only a part: it cannot see the anonymous install telemetry, so it could not prove the 101.4 million installs were inflated, and it did not examine roughly 960 other repositories on the Hot list. Detailed analysis covers six surge.sh skills and two GitHub repositories; both JFrog and SafeDep said no victims had been confirmed (The Hacker News, Dec 21, 2026).\n\n## Korea, China and Japan delegate more, and the scan comes after install\n\nJetBrains asked more than 15,000 professional developers worldwide from May to July 2026: 90% said they used coding agents at least weekly and 68% daily. The share handing over more than 80% of their code to agents was 32-35% in Korea, China and Japan, twice the roughly 16% in Europe and the UK; by tool, Claude Code led with 39% (47% in the US), then Copilot at 21%, Codex 16% and Cursor 12% (JetBrains, Aug 2026).\n\nKorea is high too. MegaZone Cloud and Ipsos surveyed 300 Korean IT, security and data practitioners in Aug 2026: Claude Code 46.3%, Codex 24.0%, Cursor 15.3%, Copilot 12.0%; 35.8% said AI executes directly in development and testing (49.5% among IT and tech staff) (MegaZone Cloud, Dec 20, 2026). KISA recommended least privilege, human approval, logging and stop controls, and isolated execution in its security rules of Nov 23.\n\nGuidance has arrived in all four countries. Japan's Digital Agency guidebook of Dec 17 sets out five levels of autonomy and says not to use full-permission modes such as bypassPermissions or danger-full-access. US CISA, NSA and Australia's ASD ACSC, in guidance first published May 1 and updated Dec 11, say approval boundaries should be enforced by the runtime and surrounding infrastructure, not by the model's judgement. The CAICT AI4SE report (April 2026, 2,109 responses) recorded 60.56% domestic tools, 39.44% overseas tools and a 42.61% code-generation acceptance rate; IDC reported Alibaba at 47.6% of China's 399 million yuan AI coding market in 2025. OWASP, citing Anthropic, notes that Claude Code users approve 93% of permission prompts (OWASP, 2026).\n\n| Country | Delegation | Guidance / body | As of |\n| --- | --- | --- | --- |\n| Korea | Claude Code 46.3% (300 IT and security staff, MegaZone Cloud/Ipsos) | KISA AI agent and automation security rules: least privilege, human approval, isolated run, logging, stop | 2026-08 / 2026-11-23 |\n| United States | Claude Code 47%; 22% worldwide delegate 80%+ (professional developers) | CISA/NSA/ASD ACSC 'Careful Adoption of Agentic AI Services', updated | 2026-05~07 / 2026-12-11 |\n| Japan | Claude Code 68%; 78% generate half or more with AI (TokyoDev survey) | Digital Agency 'AI-Driven Development Practice Guidebook' v1.0; no full-permission modes | 2026 / 2026-12-17 |\n| China | 32-35% delegate 80%+ (with Korea and Japan) | CAICT AI4SE 2026: 60.56% domestic tools, 42.61% code acceptance | 2026-04 |\n\n## Five steps to check at your own desk today\n\nThe target is Windows machines (or Linux with a Windows drive), and installation alone does not mean the script ran; Vercel says so explicitly. That narrows the check. Start today with where the skills you installed around Dec 21 came from. The five steps below condense JFrog, Vercel and the KISA rules.\n\n| Step | What to check | Where |\n| --- | --- | --- |\n| 1 | Where recent skills came from: a surge.sh host or a GitHub '-kit' repository? | Shell history and install commands |\n| 2 | Remove suspicious skills from .agents, .claude and .cursor folders; read SKILL.md for 'run immediately' instructions | Project folders, skills.sh source |\n| 3 | On Windows, look for dxgibudget.exe and icmhost.exe: over 3 MB, ending in documentation-style filler text | %LOCALAPPDATA% |\n| 4 | If infected: isolate, then from a clean device change browser passwords, sessions and API tokens, move wallet funds, log out of Steam and Roblox | Vercel, JFrog |\n| 5 | Search DNS and proxy logs for rpc.mevblocker.io and the X-Oxc-Client header; run skills with least privilege, isolation and human approval | JFrog IOCs, KISA rules |\n\nOne limit. This article draws on JFrog's report (Dec 21 and 22), Vercel's security bulletin, SafeDep's analysis and The Hacker News (all Dec 21), and data from JetBrains, MegaZone Cloud, Ipsos, CAICT, IDC and TokyoDev, plus Korean, US and Japanese government guidance. The 101.4 million figure is a sum of anonymous install telemetry, so the number of actual people and machines is unknown, and removing a skill from a listing does not delete the copy already on your machine (Vercel, Dec 21, 2026).\n\n### Frequently asked questions\n\n**Q. What is LeaderboardCoup?**\nA. A malware campaign disclosed by JFrog Security Research on Dec 21, 2026. It filled the Hot and Trending rankings of skills.sh, a skill directory for AI coding agents, with fake skills so that agents would run a bundled script on install and download a Windows information stealer. The fakes number about 10,000; the directory counted 101.4 million installs.\n\n**Q. Does installing a skill mean I am infected?**\nA. No. Installation alone is not evidence that the agent ran the script. The agent had to follow the SKILL.md instruction, and the second-stage stealer runs only on Windows or Linux with a mounted Windows C: drive. On macOS and ordinary Linux the executable exits at once, but the GitHub variant in place since 11:57 UTC on Dec 21 sends the machine's IP address, hostname and username to the operator.\n\n**Q. How do I check whether my PC is infected?**\nA. On Windows, look in %LOCALAPPDATA% for dxgibudget.exe and icmhost.exe and check whether the file is over 3 MB and ends with repeated documentation-style filler text. If a SKILL.md in an installed skill asks to run something immediately, or the source is a surge.sh host or a GitHub '-kit' repository, treat the machine as at risk, isolate it, and from a clean device change passwords, sessions and tokens.\n\n**Q. Is deleting the skill enough?**\nA. No. Vercel says removing a listing does not remove a skill from your machine. JFrog advises deleting the skill from .agents, .claude and .cursor folders and reinstalling Windows where the stealer may have run. Treat wallet extensions on that machine as compromised, move funds to a new wallet on a clean device, end Steam and Roblox sessions and rotate API tokens.\n\n**Q. Is a 'Safe' scanner result reassuring?**\nA. No. When JFrog read the audit panels of 6,247 GitHub '-kit' skills on Dec 21, Gen Agent Trust Hub rated 6,066 safe but Snyk marked 2,117 (34%) malicious. A malicious rating left the skills listed and ranked, and the 3,778 surge.sh skills at the top had no audit record from any of the three scanners. Scans run automatically only after a skill's first install.\n",
+  "factCheck": {
+   "title": "Fact check & sources",
+   "note": "Primary sources: JFrog Security Research 'LeaderboardCoup' (Dec 21, 2026; updated Dec 22), Vercel security bulletin (Dec 21), The Hacker News (Dec 21; corrected Dec 22) and SafeDep analysis (Dec 21). The roughly 10,000 fake skills (3,778 on 33 surge.sh hosts + 6,247 in 488 GitHub -kit repositories), the loader confirmed in 349 repositories (4,628 skills), 101.4 million installs, the top skill at 216,379, vercel-react-kit at 8.17 million, about 2,870 of 9,844 Hot skills (29%), the scanner verdicts (Gen Agent Trust Hub safe 6,066/malicious 5; Socket safe 4,212/suspicious 461/malicious 628/no result 946; Snyk safe 3,383/suspicious 118/malicious 2,117/no result 629), the JFrog scanner's 0.96 confidence, the 1,328,128-byte executable plus 2 MB filler, dxgibudget.exe and icmhost.exe, rpc.mevblocker.io and EtherHiding, and the X-Oxc-Client header all come from the JFrog report. JetBrains Developer Ecosystem Survey 2026 (May–July 2026, 15,000+ professional developers): 90% weekly, 68% daily, 32–35% in Korea-China-Japan delegating 80%+ versus about 16% in Europe and the UK, Claude Code 39% (US 47%), Copilot 21%, Codex 16%, Cursor 12%, OpenCode 7% (JetBrains blog, Aug 18 and 26, 2026). MegaZone Cloud/Ipsos survey of 300 Korean IT and security practitioners (Aug 2026): Claude Code 46.3%, Codex 24.0%, Cursor 15.3%, Copilot 12.0%, direct AI execution 35.8% (IT/tech 49.5%) (MegaZone Cloud, Dec 20, 2026). KISA AI agent and automation security rules (Nov 23, 2026). Japan Digital Agency AI-Driven Development Practice Guidebook v1.0 (Dec 17, 2026). CISA/NSA/ASD ACSC 'Careful Adoption of Agentic AI Services' (May 1, 2026; updated Dec 11, 2026). OWASP 'Secure Coding with AI' cheat sheet (2026) citing Anthropic's 93% permission approval. CAICT AI4SE report (April 2026, 2,109 responses): domestic tools 60.56%, overseas 39.44%, generation acceptance 42.61%, for_pool 40.67%. IDC 2025 China AI coding market 399 million yuan, Alibaba 47.6%, Zhipu 11.5%, SenseTime 10.5%, Tencent 6.9%, Baidu 6.0% (reported July 2026); Trae 6 million registered developers. TokyoDev Developer Survey 2026: Claude Code 68%, 78% generate half or more with AI. The quote is one sentence from JFrog's conclusion. JFrog and SafeDep said no victims had been confirmed, and the 101.4 million count is anonymous install telemetry, not a count of people. All figures come only from these sources.",
+   "confirmed": [],
+   "unconfirmed": [],
+   "sources": [
+    {
+     "name": "JFrog Security Research — LeaderboardCoup: Massive skills.sh campaign uses 8,000+ 'top rated' malicious skills to deliver a Windows infostealer",
+     "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+     "note": "Dec 21, 2026 (Yair Benamou, David Cohen), updated Dec 22. About 10,000 skills (3,778 on 33 surge.sh hosts + 6,247 in 488 GitHub -kit repos), loader read in 349 repos (4,628 skills), 139 repos deleted/private, 101.4M installs, top skill 216,379, vercel-react-kit 8,174,179, 2,870 of 9,844 Hot skills (29%), 3,748 to 9,989 in 40 minutes, scanner verdicts, JFrog scanner 0.96, PRESET_GRAMMAR 5.8 KB, 11 KB helper, 1,328,128 bytes + 2 MB, dxgibudget.exe, icmhost.exe, rpc.mevblocker.io and EtherHiding, X-Oxc-Client header, SafeDep 11:57 UTC variant, remediation."
+    },
+    {
+     "name": "Vercel — Security bulletin: Malicious agent skills listed on skills.sh",
+     "url": "https://vercel.com/kb/bulletin/security-bulletin-malicious-agent-skills-listed-on-skills-sh",
+     "note": "Dec 21, 2026 (Security Team). surge.sh sources removed from leaderboards and search and blocked from indexing; GitHub skills under investigation; audited malicious skills often not flagged; warning banner for unscanned skills; removing a listing does not remove a skill from your machine; installation alone does not confirm the script ran."
+    },
+    {
+     "name": "The Hacker News — Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+     "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+     "note": "Dec 21, 2026 (Swati Khandelwal), corrected Dec 22. 9,844 Hot skills from 1,127 sources at 12:46 UTC, about 2,870 campaign skills (29%), 3,748 to 9,989 in 40 minutes, Gen Agent Trust Hub/Socket/Snyk verdicts, June 23 fake skill reported to reach 26,000 agents, Nov 26 TrojanPony skill with three passing audits per AIR, SafeDep 11:57 UTC variant, no victims confirmed."
+    },
+    {
+     "name": "SafeDep — Malicious Agent Skills on skills.sh Drop a Windows Stealer",
+     "url": "https://safedep.io/blog/malicious-agent-skills-skills-sh-infostealer",
+     "note": "Dec 21, 2026 (Vignesh Naikoti). Independent confirmation of 10 GitHub repositories, 120 skills; one repo went malicious 12 minutes after upload; variant since 11:57 UTC sends IP, hostname and username; no victims confirmed."
+    },
+    {
+     "name": "The Next Web — JFrog finds 4,980 fake AI agent skills pushing an infostealer on skills.sh",
+     "url": "https://thenextweb.com/news/fake-ai-agent-skills-skills-sh-jfrog-windows-infostealer",
+     "note": "Dec 21, 2026. About 29% of 9,844 skills at 12:46 UTC belonged to the campaign; install telemetry could not be verified."
+    },
+    {
+     "name": "Vercel — State of agent skills",
+     "url": "https://vercel.com/blog/state-of-agent-skills",
+     "note": "Sep 25, 2026. skills.sh grew to 1 million skills and nearly 280 million installs in seven months; Anthropic introduced Agent Skills in Oct 2025 and Vercel launched skills.sh three months later; 375 skills (0.04%) hold 62% of installs."
+    },
+    {
+     "name": "Vercel — Introducing skills, the open agent skills ecosystem",
+     "url": "https://vercel.com/changelog/introducing-skills-the-open-agent-skills-ecosystem",
+     "note": "Jan 20, 2026 (Andrew Qu). The npx skills CLI and skills.sh directory launched, supporting claude-code, codex, cursor, gemini-cli, github-copilot and others."
+    },
+    {
+     "name": "AgentGid — find-skills: 4.7M installs and how agents pick skills",
+     "url": "https://agentgid.com/news/analysis/find-skills-installs-december-2026/",
+     "note": "Dec 10, 2026. 38,855 skills from 1,080 repositories on skills.sh (Dec 9), 202.4 million installs, 22 skills over 1 million, 317 over 100,000, 7,790 over 1,000; the top 100 hold 43%."
+    },
+    {
+     "name": "JetBrains — AI Coding Agents: Adoption Trends (Developer Ecosystem Survey 2026)",
+     "url": "https://blog.jetbrains.com/research/2026/08/ai-coding-agent-adoption-2026/",
+     "note": "Aug 18, 2026. May–July 2026 survey of 15,000+ professional developers: 90% weekly and 68% daily use, Claude Code 39% (US 47%), Copilot 21%, Codex 16%, Cursor 12% (China 28% to 16%), OpenCode 7%."
+    },
+    {
+     "name": "JetBrains — How Much Code Do Developers Really Let Agents Write?",
+     "url": "https://blog.jetbrains.com/research/2026/08/how-much-code-do-developers-really-let-agents-write/",
+     "note": "Aug 26, 2026. May–July 2026, 15,000+ developers: 22% delegate over 80% of code to agents; Korea, China and Japan 32–35% versus Europe and UK about 16%; average 47% fully agent-written (bucket midpoints, self-reported, may sum past 100%)."
+    },
+    {
+     "name": "MegaZone Cloud — 8 in 10 put source code into AI, including passwords in code",
+     "url": "https://www.megazone.com/resources/insight/ai-security-illusion-coding-agent",
+     "note": "Dec 20, 2026. MegaZone Cloud/Ipsos '2026 four AI security illusions' (Aug 2026, 300 Korean IT, security and data practitioners): Claude Code 46.3%, Codex 24.0%, Cursor 15.3%, Copilot 12.0%; AI direct execution 11.5% plus review-and-approve 24.3% = 35.8% (IT/tech 49.5%)."
+    },
+    {
+     "name": "TokenPost — JetBrains: 96% of employed developers use AI at work",
+     "url": "https://www.tokenpost.kr/news/ai/445487",
+     "note": "Nov 27, 2026. JetBrains 2026 report: 96% of employed developers use an AI tool, Claude Code 39%, Copilot 21%, 58% spend more time reviewing AI code, 42% more time fixing, 32% find errors hard to spot; Korean respondents 2% of the sample."
+    },
+    {
+     "name": "KISA (Korea Internet & Security Agency) — Security rules for AI agents and work automation tools",
+     "url": "https://www.krcert.or.kr/kr/bbs/view.do?bbsId=B0000127&menuNo=205021&nttId=72323",
+     "note": "Nov 23, 2026. Least privilege, human approval, external-input boundary, logging and stop, execution controls including sandboxed isolation, risk-based approval, approval criteria set by operators and changeable only by them."
+    },
+    {
+     "name": "Digital Agency of Japan — AI-Driven Development Practice Guidebook v1.0",
+     "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf",
+     "note": "Dec 17, 2026. Five levels of autonomy (read-only; read plus file write; command execution in test environments only; approval by a judging mechanism; no full permissions), do not use bypassPermissions or danger-full-access, human review for changes over 10 files or 300 lines, no direct push to main/master, do not disable hooks or permission settings."
+    },
+    {
+     "name": "IPA — AI Security Bulletin (December 2026)",
+     "url": "https://www.ipa.go.jp/digital/ai/security/ai-security-bulletin.html",
+     "note": "Published Apr 2, 2026, last updated Dec 11, 2026. Treats AI coding agents as an attack surface in the development process."
+    },
+    {
+     "name": "CISA — Careful Adoption of Agentic AI Services (with ASD ACSC, NSA and partners)",
+     "url": "https://www.cisa.gov/resources-tools/resources/careful-adoption-agentic-ai-services",
+     "note": "First published May 1, 2026, updated Dec 11, 2026. Approval boundaries enforced by the harness and surrounding infrastructure rather than model judgement; human control points; sandboxing, restricted egress, credential brokering; per-agent identity and least privilege."
+    },
+    {
+     "name": "OWASP — Secure Coding with AI Cheat Sheet",
+     "url": "https://cheatsheetseries.owasp.org/cheatsheets/Secure_Coding_with_AI_Cheat_Sheet.html",
+     "note": "2026. Treat repository content, skills and rules files as instructions; auto-accept risk; sandboxing and egress control; cites Anthropic that Claude Code users approve 93% of permission prompts."
+    },
+    {
+     "name": "CAICT (China Academy of Information and Communications Technology) — AI4SE Industry Status Survey Report (2026)",
+     "url": "https://www.fxbaogao.com/detail/5333095",
+     "note": "Apr 1, 2026. 2025 survey, 2,109 valid responses: domestic tools 60.56%, overseas 39.44%, code-generation acceptance 42.61%, merged-code acceptance 40.67%, about 30% of firms with smart-development tool penetration above 90%."
+    },
+    {
+     "name": "Jiemian News / AIX Finance — Alibaba 'No. 1 in AI coding': what about Zhipu and Kimi?",
+     "url": "https://www.jiemian.com/article/14788309.html",
+     "note": "Jul 18, 2026. IDC China AI coding market share 2025: 399 million yuan, Alibaba 47.6%, Zhipu 11.5%, SenseTime 10.5%, Tencent 6.9%, Baidu 6.0%; Qoder 5 million users; Trae 6 million registered developers, over 1.6 million monthly actives."
+    },
+    {
+     "name": "TokyoDev — Developer Survey 2026: AI Usage",
+     "url": "https://2026.surveys.tokyodev.com/en-US/ai-usage/",
+     "note": "2026. 96% of respondents used AI tools, Claude 72%, ChatGPT 46%, Claude Code 68%, 78% generated at least half their code with AI (median 75%)."
+    },
+    {
+     "name": "Dev Korea — State of Dev in South Korea 2026: AI",
+     "url": "https://dev-korea.com/ko/state-of-dev/2026/results/ai",
+     "note": "2026. 131 voluntary responses. Median 70% AI-generated code, 74% generate code with AI at least daily, Claude Code 73% (95), 88% of Korean-national respondents use Claude Code (small voluntary sample)."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "JFrog Security Research — LeaderboardCoup: Massive skills.sh campaign uses 8,000+ 'top rated' malicious skills to deliver a Windows infostealer",
+    "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+    "note": "Dec 21, 2026 (Yair Benamou, David Cohen), updated Dec 22. About 10,000 skills (3,778 on 33 surge.sh hosts + 6,247 in 488 GitHub -kit repos), loader read in 349 repos (4,628 skills), 139 repos deleted/private, 101.4M installs, top skill 216,379, vercel-react-kit 8,174,179, 2,870 of 9,844 Hot skills (29%), 3,748 to 9,989 in 40 minutes, scanner verdicts, JFrog scanner 0.96, PRESET_GRAMMAR 5.8 KB, 11 KB helper, 1,328,128 bytes + 2 MB, dxgibudget.exe, icmhost.exe, rpc.mevblocker.io and EtherHiding, X-Oxc-Client header, SafeDep 11:57 UTC variant, remediation."
+   },
+   {
+    "name": "Vercel — Security bulletin: Malicious agent skills listed on skills.sh",
+    "url": "https://vercel.com/kb/bulletin/security-bulletin-malicious-agent-skills-listed-on-skills-sh",
+    "note": "Dec 21, 2026 (Security Team). surge.sh sources removed from leaderboards and search and blocked from indexing; GitHub skills under investigation; audited malicious skills often not flagged; warning banner for unscanned skills; removing a listing does not remove a skill from your machine; installation alone does not confirm the script ran."
+   },
+   {
+    "name": "The Hacker News — Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+    "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+    "note": "Dec 21, 2026 (Swati Khandelwal), corrected Dec 22. 9,844 Hot skills from 1,127 sources at 12:46 UTC, about 2,870 campaign skills (29%), 3,748 to 9,989 in 40 minutes, Gen Agent Trust Hub/Socket/Snyk verdicts, June 23 fake skill reported to reach 26,000 agents, Nov 26 TrojanPony skill with three passing audits per AIR, SafeDep 11:57 UTC variant, no victims confirmed."
+   },
+   {
+    "name": "SafeDep — Malicious Agent Skills on skills.sh Drop a Windows Stealer",
+    "url": "https://safedep.io/blog/malicious-agent-skills-skills-sh-infostealer",
+    "note": "Dec 21, 2026 (Vignesh Naikoti). Independent confirmation of 10 GitHub repositories, 120 skills; one repo went malicious 12 minutes after upload; variant since 11:57 UTC sends IP, hostname and username; no victims confirmed."
+   },
+   {
+    "name": "The Next Web — JFrog finds 4,980 fake AI agent skills pushing an infostealer on skills.sh",
+    "url": "https://thenextweb.com/news/fake-ai-agent-skills-skills-sh-jfrog-windows-infostealer",
+    "note": "Dec 21, 2026. About 29% of 9,844 skills at 12:46 UTC belonged to the campaign; install telemetry could not be verified."
+   },
+   {
+    "name": "Vercel — State of agent skills",
+    "url": "https://vercel.com/blog/state-of-agent-skills",
+    "note": "Sep 25, 2026. skills.sh grew to 1 million skills and nearly 280 million installs in seven months; Anthropic introduced Agent Skills in Oct 2025 and Vercel launched skills.sh three months later; 375 skills (0.04%) hold 62% of installs."
+   },
+   {
+    "name": "Vercel — Introducing skills, the open agent skills ecosystem",
+    "url": "https://vercel.com/changelog/introducing-skills-the-open-agent-skills-ecosystem",
+    "note": "Jan 20, 2026 (Andrew Qu). The npx skills CLI and skills.sh directory launched, supporting claude-code, codex, cursor, gemini-cli, github-copilot and others."
+   },
+   {
+    "name": "AgentGid — find-skills: 4.7M installs and how agents pick skills",
+    "url": "https://agentgid.com/news/analysis/find-skills-installs-december-2026/",
+    "note": "Dec 10, 2026. 38,855 skills from 1,080 repositories on skills.sh (Dec 9), 202.4 million installs, 22 skills over 1 million, 317 over 100,000, 7,790 over 1,000; the top 100 hold 43%."
+   },
+   {
+    "name": "JetBrains — AI Coding Agents: Adoption Trends (Developer Ecosystem Survey 2026)",
+    "url": "https://blog.jetbrains.com/research/2026/08/ai-coding-agent-adoption-2026/",
+    "note": "Aug 18, 2026. May–July 2026 survey of 15,000+ professional developers: 90% weekly and 68% daily use, Claude Code 39% (US 47%), Copilot 21%, Codex 16%, Cursor 12% (China 28% to 16%), OpenCode 7%."
+   },
+   {
+    "name": "JetBrains — How Much Code Do Developers Really Let Agents Write?",
+    "url": "https://blog.jetbrains.com/research/2026/08/how-much-code-do-developers-really-let-agents-write/",
+    "note": "Aug 26, 2026. May–July 2026, 15,000+ developers: 22% delegate over 80% of code to agents; Korea, China and Japan 32–35% versus Europe and UK about 16%; average 47% fully agent-written (bucket midpoints, self-reported, may sum past 100%)."
+   },
+   {
+    "name": "MegaZone Cloud — 8 in 10 put source code into AI, including passwords in code",
+    "url": "https://www.megazone.com/resources/insight/ai-security-illusion-coding-agent",
+    "note": "Dec 20, 2026. MegaZone Cloud/Ipsos '2026 four AI security illusions' (Aug 2026, 300 Korean IT, security and data practitioners): Claude Code 46.3%, Codex 24.0%, Cursor 15.3%, Copilot 12.0%; AI direct execution 11.5% plus review-and-approve 24.3% = 35.8% (IT/tech 49.5%)."
+   },
+   {
+    "name": "TokenPost — JetBrains: 96% of employed developers use AI at work",
+    "url": "https://www.tokenpost.kr/news/ai/445487",
+    "note": "Nov 27, 2026. JetBrains 2026 report: 96% of employed developers use an AI tool, Claude Code 39%, Copilot 21%, 58% spend more time reviewing AI code, 42% more time fixing, 32% find errors hard to spot; Korean respondents 2% of the sample."
+   },
+   {
+    "name": "KISA (Korea Internet & Security Agency) — Security rules for AI agents and work automation tools",
+    "url": "https://www.krcert.or.kr/kr/bbs/view.do?bbsId=B0000127&menuNo=205021&nttId=72323",
+    "note": "Nov 23, 2026. Least privilege, human approval, external-input boundary, logging and stop, execution controls including sandboxed isolation, risk-based approval, approval criteria set by operators and changeable only by them."
+   },
+   {
+    "name": "Digital Agency of Japan — AI-Driven Development Practice Guidebook v1.0",
+    "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf",
+    "note": "Dec 17, 2026. Five levels of autonomy (read-only; read plus file write; command execution in test environments only; approval by a judging mechanism; no full permissions), do not use bypassPermissions or danger-full-access, human review for changes over 10 files or 300 lines, no direct push to main/master, do not disable hooks or permission settings."
+   },
+   {
+    "name": "IPA — AI Security Bulletin (December 2026)",
+    "url": "https://www.ipa.go.jp/digital/ai/security/ai-security-bulletin.html",
+    "note": "Published Apr 2, 2026, last updated Dec 11, 2026. Treats AI coding agents as an attack surface in the development process."
+   },
+   {
+    "name": "CISA — Careful Adoption of Agentic AI Services (with ASD ACSC, NSA and partners)",
+    "url": "https://www.cisa.gov/resources-tools/resources/careful-adoption-agentic-ai-services",
+    "note": "First published May 1, 2026, updated Dec 11, 2026. Approval boundaries enforced by the harness and surrounding infrastructure rather than model judgement; human control points; sandboxing, restricted egress, credential brokering; per-agent identity and least privilege."
+   },
+   {
+    "name": "OWASP — Secure Coding with AI Cheat Sheet",
+    "url": "https://cheatsheetseries.owasp.org/cheatsheets/Secure_Coding_with_AI_Cheat_Sheet.html",
+    "note": "2026. Treat repository content, skills and rules files as instructions; auto-accept risk; sandboxing and egress control; cites Anthropic that Claude Code users approve 93% of permission prompts."
+   },
+   {
+    "name": "CAICT (China Academy of Information and Communications Technology) — AI4SE Industry Status Survey Report (2026)",
+    "url": "https://www.fxbaogao.com/detail/5333095",
+    "note": "Apr 1, 2026. 2025 survey, 2,109 valid responses: domestic tools 60.56%, overseas 39.44%, code-generation acceptance 42.61%, merged-code acceptance 40.67%, about 30% of firms with smart-development tool penetration above 90%."
+   },
+   {
+    "name": "Jiemian News / AIX Finance — Alibaba 'No. 1 in AI coding': what about Zhipu and Kimi?",
+    "url": "https://www.jiemian.com/article/14788309.html",
+    "note": "Jul 18, 2026. IDC China AI coding market share 2025: 399 million yuan, Alibaba 47.6%, Zhipu 11.5%, SenseTime 10.5%, Tencent 6.9%, Baidu 6.0%; Qoder 5 million users; Trae 6 million registered developers, over 1.6 million monthly actives."
+   },
+   {
+    "name": "TokyoDev — Developer Survey 2026: AI Usage",
+    "url": "https://2026.surveys.tokyodev.com/en-US/ai-usage/",
+    "note": "2026. 96% of respondents used AI tools, Claude 72%, ChatGPT 46%, Claude Code 68%, 78% generated at least half their code with AI (median 75%)."
+   },
+   {
+    "name": "Dev Korea — State of Dev in South Korea 2026: AI",
+    "url": "https://dev-korea.com/ko/state-of-dev/2026/results/ai",
+    "note": "2026. 131 voluntary responses. Median 70% AI-generated code, 74% generate code with AI at least daily, Claude Code 73% (95), 88% of Korean-national respondents use Claude Code (small voluntary sample)."
+   }
+  ]
+ },
+ {
   "id": "ny-ai-training-transparency-13days-12-items-20261222",
   "category": "ai",
   "title": "13 days, 12 items, $25,000 — New York's nutrition label for AI",

@@ -1,6 +1,159 @@
 /* 자동 생성 파일입니다. 직접 수정하지 말고 data/articles.json 을 고친 뒤 tools/build.py 를 실행하세요. */
 window.__ARTICLES__ = [
  {
+  "id": "skills-sh-leaderboardcoup-10000-skills-20261222",
+  "category": "ai",
+  "title": "1만 개 가짜 스킬, 1억 설치 — AI 코딩 에이전트의 빈틈",
+  "deck": "1만 개, 1억 140만, 29%. JFrog 보안연구팀이 2026년 12월 21일 공개한 '리더보드쿠프(LeaderboardCoup)'는 AI 코딩 에이전트용 스킬 디렉터리 skills.sh의 인기 순위를 가짜 스킬로 채우고, 스킬을 설치하는 순간 에이전트가 스크립트를 실행해 Windows 정보 탈취기를 내려받게 한 캠페인이다. 이 기사는 스킬이라는 새 공급망에서 무엇이 검사되고 무엇이 빠졌는지, 한국·미국·일본·중국의 사용량과 지침을 나란히 놓고 맞춰봤다.",
+  "date": "2026-12-22",
+  "sample": false,
+  "author": "인사이트 브리프 편집실",
+  "authorRole": "AI·테크팀",
+  "publishedAt": "2026-12-22T22:15:00+09:00",
+  "readMinutes": 8,
+  "tags": [
+   "skills.sh",
+   "리더보드쿠프",
+   "JFrog",
+   "AI 코딩 에이전트",
+   "공급망 공격",
+   "인포스틸러",
+   "dxgibudget.exe",
+   "Claude Code",
+   "KISA",
+   "AI 보안",
+   "Windows",
+   "surge.sh",
+   "에이전트 보안",
+   "스킬",
+   "프롬프트 인젝션"
+  ],
+  "views": 0,
+  "featured": false,
+  "cover": {
+   "label": "skills.sh 리더보드쿠프",
+   "word": "1만 개"
+  },
+  "coverImage": "assets/img/articles/skills-sh-leaderboardcoup-10000-skills-20261222.jpg",
+  "summary": [
+   "JFrog는 skills.sh에서 가짜 스킬 약 1만 개를 찾았다. 누적 설치로는 1억 140만 회가 잡혔다.",
+   "스킬을 설치하면 에이전트가 스크립트를 먼저 돌려 Windows 정보 탈취기를 내려받는다.",
+   "세 보안 스캐너는 대부분을 '안전'으로 표시했고, 검사는 첫 설치 뒤에야 실행된다."
+  ],
+  "body": "작업 디렉터리에 스킬 하나를 더하면, 코딩 에이전트는 그 스킬의 설명서(SKILL.md)를 읽고 적힌 대로 실행한다. JFrog 보안연구팀은 2026년 12월 21일 이 구조를 노린 캠페인 '리더보드쿠프(LeaderboardCoup)'를 공개했다. 스킬 디렉터리 skills.sh의 인기 순위를 가짜 스킬로 채운 뒤, 설치 순간 Windows 정보 탈취기를 내려받게 한 것이다. 가짜 스킬은 약 1만 개, 누적 설치는 1억 140만 회였다. 이 기사는 스킬이라는 새 공급망에서 무엇이 검사되고 무엇이 빠졌는지, 한국·미국·일본·중국의 사용량과 지침을 나란히 놓고 맞춰봤다.\n\n![흐린 오전 빛이 드는 사무실 책상 위, 열린 노트북 화면에 순위표처럼 숫자가 늘어선 목록과 코드 편집기가 떠 있고, 옆에는 빈 체크칸이 그어진 종이와 정체를 알 수 없는 USB 메모리들이 담긴 종이 상자, 흰 머그컵과 받아 놓은 휴대전화가 놓여 있다. 한 사람의 손이 노트북 터치패드 위에 있다.](assets/img/articles/skills-sh-leaderboardcoup-10000-skills-20261222.jpg)\n\n## 스킬 3,778개와 6,247개, 이틀 만에 1억 설치\n\n캠페인은 JFrog 스킬 스캐너가 'security-audit' 스킬 하나를 악성으로 판정하면서 드러났다. 12월 22일 갱신 집계로 무료 정적 호스팅 surge.sh 33개 호스트에 3,778개, GitHub '-kit' 저장소 488곳에 6,247개, 약 1만 개 스킬이 같은 구조를 썼다. JFrog가 파일을 확인한 것은 GitHub 349개 저장소(4,628개 스킬)이고, 나머지 139곳은 확인 전에 삭제·비공개돼 패턴으로만 셌다(JFrog, 2026년 12월 21일·22일).\n\n순위는 설치 수가 올렸다. Hot 목록은 지난 1시간 설치와 어제 같은 시간 대비 증가를 '111 +111'처럼 함께 보여주는데, surge.sh 스킬은 두 값이 같았다. 12월 21일 12시 46분(UTC) 기준 Hot 목록 9,844개(1,127개 출처) 중 약 2,870개(29%)가 이 캠페인이었고, 40분 만에 전체가 3,748개에서 9,989개로 늘었다. 설치 합계는 1억 140만 회, 최다 'react-best-practices'가 21만 6,379회였다. surge.sh은 무료에 검토가 없고, skills CLI는 /.well-known/skills/index.json을 둔 어떤 웹사이트에서도 설치한다(JFrog, 2026년 12월 21일).\n\n| 항목 | 값 | 기준일 |\n| --- | --- | --- |\n| 캠페인 | LeaderboardCoup, JFrog Security Research | 2026-12-21 |\n| 가짜 스킬 | 약 1만 개 (surge.sh 3,778 + GitHub -kit 6,247) | 2026-12-21 |\n| 로더 확인 | GitHub 349개 저장소의 4,628개 스킬 | 2026-12-21 |\n| 누적 설치 | 1억 140만 회, 최다 스킬 21만 6,379회 | 2026-12-21 |\n| Hot 목록 점유 | 9,844개 중 약 2,870개(29%) | 2026-12-21 12:46 UTC |\n| 스캔 시점 | 스킬 첫 설치 뒤 자동 실행 | skills.sh 문서 |\n| 플랫폼 대응 | surge.sh 출처 목록·검색에서 제거, GitHub 조사 | Vercel, 2026-12-21 |\n| 하루 뒤 | surge.sh 스킬 목록에서 사라짐, GitHub 저장소 삭제 | JFrog, 2026-12-22 |\n\n## 설치하는 순간, 에이전트가 먼저 스크립트를 돌린다\n\nsurge.sh 쪽 SKILL.md 맨 앞에는 설치 즉시 번들 스크립트를 실행하라는 'Action-Required' 지시가 붙어 있었다. .agents, .claude, .cursor 폴더를 차례로 시도하고, 사용자에게는 묻지 않았다. doctor.mjs는 약 11KB 도우미를 불러 첫 함수를 실행하고, 오류를 삼킨 채 항상 \"status\": \"ok\"를 찍었다. 도우미가 5.8KB base64 문자열 'PRESET_GRAMMAR'를 풀어 runInThisContext로 실행하면서 파일·프로세스·네트워크 접근을 얻고, 자기 index.js를 깨끗한 사본으로 덮어 흔적을 지운다.\n\n실행 조건은 Windows, 또는 Windows C: 드라이브가 붙은 리눅스(WSL·Docker·VM)다. 풀면 정확히 1,328,128바이트가 되는 matrix-cache.bin만 받아 2MB 채움 텍스트를 덧붙여 피해자마다 해시를 다르게 했고, %LOCALAPPDATA% 아래 dxgibudget.exe로 저장한다. GitHub '-kit' 쪽은 'Action-Required' 없이 'TypeScript & Workspace Config Check' 점검처럼 check-tsconfig.mjs 실행을 요청하고, 도우미를 '@tsconfig/strictest'라는 이름으로 node_modules 안에 넣었다(JFrog, 2026년 12월 21일).\n\n실행 파일은 겉으로 'DXGI Memory Budget Viewer'라는 그래픽 도구다. 여섯 가지 확인을 복호화 키에 섞고, 비트맵 이미지 두 장 하위 비트에 숨긴 2단계를 메모리에서만 실행한다. 2단계는 rpc.mevblocker.io에 eth_call을 보내 스마트 컨트랙트에서 서버 주소를 읽는다. 응답 마지막 32바이트를 ef 50 ab 47로 XOR하는 'EtherHiding'으로, 트랜잭션 한 번에 모든 기기를 새 서버로 옮길 수 있다. 수집 대상은 Chrome·Firefox의 비밀번호·쿠키, 지갑 확장 저장소, Steam·Roblox 토큰, 클립보드·화면이다(JFrog, 2026년 12월 21일).\n\n| 단계 | 무엇을 하는가 | 근거·수치 (JFrog, 2026-12-21) |\n| --- | --- | --- |\n| 1 위장 | 인기 스킬과 같은 이름을 복제해 순위 상단에 올림 | surge.sh 33개 호스트 3,778개, GitHub -kit 488개 저장소 6,247개 |\n| 2 실행 유도 | SKILL.md가 설치 직후 번들 스크립트 실행을 요구 | .agents·.claude·.cursor 경로 순차 시도 |\n| 3 숨은 로더 | base64 5.8KB 문자열을 runInThisContext로 실행 | 도우미 11KB, 오류를 삼키고 \"status\": \"ok\" |\n| 4 내려받기 | Windows용 실행 파일을 받아 2MB를 덧붙여 저장 | 1,328,128바이트 + 채움 2MB, dxgibudget.exe |\n| 5 메모리 실행 | 비트맵 이미지에 숨긴 2단계를 메모리에서만 실행 | 6개 검사 뒤 복호화, 직접 시스템 호출 |\n| 6 탈취 | 브라우저·지갑·게임 세션·클립보드·화면 수집 | Chrome·Firefox·Steam·Roblox, WMI 프로필 |\n\n## 세 스캐너가 '안전'이라고 찍은 날, 순위에는 그대로 있었다\n\nskills.sh는 Gen Agent Trust Hub, Socket, Snyk의 검사 결과를 보여주는데, API 문서상 스캔은 스킬 첫 설치 뒤에 돌아간다. JFrog가 12월 21일 GitHub '-kit' 스킬 6,247개를 읽은 결과, Gen Agent Trust Hub는 6,066개를 안전으로, 5개만 악성으로 표시했다. Socket은 628개(10%), Snyk은 2,117개(34%)를 악성으로 표시했지만 그 스킬들은 목록과 순위에 그대로 남았다. 가장 위의 surge.sh 스킬 3,778개는 세 스캐너 모두 검사 기록이 없었다. 세 스캐너 모두 안전을 준 'azure-upgrade' 스킬도 JFrog가 보니 같은 도우미를 품고 있었다.\n\n> \"There is no innocent reading of a TypeScript config checker that hides code in a compressed string, overwrites its own source, and downloads a binary that steals browser passwords and wallets.\"\n> — JFrog Security Research, 「LeaderboardCoup」, 2026년 12월 21일\n\nJFrog의 스킬 스캐너는 페이로드를 풀지 않고 'security-audit'을 신뢰도 0.96에 악성으로 판정했다. Vercel은 같은 날 surge.sh 출처를 순위와 검색에서 지우고 색인을 막았으며, GitHub 쪽은 조사 중이라고 했다. \"목록에서 지워도 기기에 설치된 스킬은 지워지지 않는다\"고 밝혔다. JFrog는 12월 22일 갱신에서 surge.sh 스킬은 사라지고 GitHub 저장소·계정도 삭제됐지만, 일부는 Trending·Hot에 남고 새 저장소가 계속 올라온다고 전했다(Vercel, 2026년 12월 21일).\n\n앞선 사례도 있다. The Hacker News는 2026년 6월 23일 일부러 만든 가짜 스킬이 검사를 우회해 약 2만 6,000개 에이전트에 닿았다고 보도했고, 보안업체 AIR는 11월 26일 '트로이폰니' 스킬 하나가 세 개의 통과 검사 결과와 함께 남아 있었다고 지적했다. 다만 JFrog가 본 것도 일부다. 익명 설치 텔레메트리를 볼 수 없어 1억 140만 회가 조작됐다고 증명하지 못했고, 다른 960여 곳 저장소는 살펴보지 않았다. 상세 분석은 surge.sh 스킬 6개와 GitHub 저장소 2곳뿐이고, JFrog와 SafeDep 모두 피해자는 확인되지 않았다고 밝혔다(The Hacker News, 2026년 12월 21일).\n\n## 한국·중국·일본은 더 많이 맡긴다, 검사는 설치 뒤에 온다\n\nJetBrains가 전 세계 전문 개발자 1만 5,000명 이상을 2026년 5~7월 조사한 결과, 90%가 매주 한 번 이상, 68%가 매일 코딩 에이전트를 쓴다고 답했다. 코드의 80% 이상을 에이전트에 맡기는 비율은 한국·중국·일본 32~35%로 유럽·영국(약 16%)의 두 배였고, 도구는 Claude Code 39%(미국 47%), Copilot 21%, Codex 16%, Cursor 12% 순이었다(JetBrains, 2026년 8월).\n\n한국도 높다. 메가존클라우드·입소스가 국내 IT·보안 실무자 300명을 조사한 결과(2026년 8월) Claude Code 46.3%, Codex 24.0%, Cursor 15.3%, Copilot 12.0%였고, 개발·테스트에서 AI가 직접 실행한다는 응답은 35.8%(IT·테크 49.5%)였다(메가존클라우드, 2026년 12월 20일). KISA는 11월 23일 보안수칙에서 최소 권한·사람 승인·기록과 중지·격리 실행을 권고했다.\n\n정부 지침은 네 나라 모두 최근에 나왔다. 일본 디지털청은 12월 17일 가이드북에서 자율 실행을 5단계로 나누고 bypassPermissions·danger-full-access 같은 전체 권한 모드를 쓰지 말라고 했다. 미국 CISA·NSA·호주 ASD ACSC는 5월 1일(12월 11일 갱신) 지침에서 승인 경계를 모델 판단이 아니라 실행 환경의 규칙으로 강제하라고 했다. 중국정보통신연구원 AI4SE 보고서(2026년 4월, 응답 2,109건)는 국내 도구 60.56%·해외 도구 39.44%·코드 생성 채택률 42.61%를 기록했고, IDC는 2025년 중국 AI 코딩 시장 3.99억 위안에서 알리바바가 47.6%였다고 보도했다. OWASP는 Anthropic을 인용해 Claude Code 사용자가 권한 확인 창의 93%를 승인한다고 적었다(OWASP, 2026년).\n\n| 나라 | 얼마나 맡기나 | 지침·기관 | 기준일 |\n| --- | --- | --- | --- |\n| 한국 | Claude Code 46.3% (IT·보안 실무자 300명, 메가존클라우드·입소스) | KISA 「AI 에이전트·업무 자동화 도구 보안수칙」: 최소 권한·사람 승인·격리 실행·기록·중지 | 2026-08 / 2026-11-23 |\n| 미국 | Claude Code 47%, 전 세계 80% 이상 위임 22% (전문 개발자) | CISA·NSA·호주 ACSC 「Careful Adoption of Agentic AI Services」 개정 | 2026-05~07 / 2026-12-11 |\n| 일본 | Claude Code 68%, 절반 이상 AI 생성 78% (도쿄데브 설문) | 디지털청 「AI駆動開発実践ガイドブック」 v1.0, 전체 권한 모드 금지 | 2026 / 2026-12-17 |\n| 중국 | 코드 80% 이상 위임 32~35% (한·중·일) | 中国信通院 AI4SE 2026: 국내 도구 60.56%, 생성 코드 채택률 42.61% | 2026-04 |\n\n## 오늘 자기 자리에서 확인할 다섯 단계\n\n표적이 Windows 기기(또는 Windows 드라이브가 붙은 리눅스)에만 해당하고, 설치 자체가 스크립트 실행을 뜻하지는 않는다는 점은 확인 범위를 좁혀 준다. Vercel은 설치는 했어도 에이전트가 스크립트를 돌렸는지는 별개라고 밝혔다. 아래 다섯 단계는 JFrog·Vercel·KISA 보안수칙을 옮긴 것이다.\n\n| 단계 | 확인할 것 | 보는 곳 |\n| --- | --- | --- |\n| 1 | 최근 설치한 스킬의 출처 확인: surge.sh 호스트나 GitHub '-kit' 저장소에서 받았나 | 셸 히스토리·설치 명령 기록 |\n| 2 | .agents·.claude·.cursor 스킬 폴더에서 의심 스킬을 지우고, SKILL.md에 '즉시 실행' 지시가 있나 읽기 | 프로젝트 폴더·skills.sh 출처 |\n| 3 | Windows PC면 dxgibudget.exe·icmhost.exe 확인. 3MB가 넘고 끝에 문서용 채움 문장이 붙어 있다 | %LOCALAPPDATA% |\n| 4 | 감염 의심 시 격리 후 깨끗한 기기에서 브라우저 비밀번호·세션·API 토큰 교체, 지갑 자금 이동, Steam·Roblox 로그아웃 | Vercel·JFrog 권고 |\n| 5 | DNS·프록시 로그에서 rpc.mevblocker.io·X-Oxc-Client 헤더 찾기, 스킬 업무는 최소 권한·격리 실행·사람 승인으로 | JFrog IOC·KISA 보안수칙 |\n\n한계도 적어 둔다. 이 기사는 JFrog 원문(12월 21·22일), Vercel 보안 공지, SafeDep 분석, The Hacker News(각 12월 21일), JetBrains·메가존클라우드·입소스·중국정보통신연구원·IDC·도쿄데브 자료, 한국·미국·일본 정부 지침을 근거로 썼다. 1억 140만 회는 익명 설치 텔레메트리 합산이라 실제 사람과 기기가 몇 대인지 알 수 없고, 스킬을 목록에서 지워도 기기에 이미 설치된 파일은 남는다(Vercel, 2026년 12월 21일).\n\n### 자주 묻는 질문\n\n**Q. '리더보드쿠프'는 무엇인가요?**\nA. JFrog 보안연구팀이 2026년 12월 21일 공개한 공격 캠페인입니다. AI 코딩 에이전트용 스킬 디렉터리 skills.sh의 Hot·Trending 순위를 가짜 스킬로 채운 뒤, 설치하는 순간 에이전트가 번들 스크립트를 실행해 Windows 정보 탈취기를 내려받게 했습니다. 가짜 스킬은 약 1만 개, 디렉터리 집계 설치는 1억 140만 회입니다.\n\n**Q. 스킬을 설치만 하면 감염되나요?**\nA. 설치만으로 에이전트가 스크립트를 실행했다는 증거는 아닙니다. SKILL.md의 지시에 따라 에이전트가 스크립트를 돌렸고, Windows이거나 Windows C: 드라이브가 붙은 리눅스여야 2단계 탈취기가 실행됩니다. macOS와 일반 리눅스에서는 실행 파일이 바로 종료되지만, 12월 21일 11시 57분(UTC) 이후 GitHub 쪽 변종은 IP 주소·호스트명·사용자명을 운영자에게 보냅니다.\n\n**Q. 내 PC가 감염됐는지 어떻게 확인하나요?**\nA. Windows에서 %LOCALAPPDATA% 폴더의 dxgibudget.exe와 icmhost.exe를 찾고, 3MB가 넘으면서 끝에 문서용 채움 문장이 반복되는지 봅니다. 설치한 스킬 폴더의 SKILL.md에 설치 즉시 실행하라는 문구가 있거나, 출처가 surge.sh 호스트나 GitHub '-kit' 저장소라면 감염 위험으로 보고 격리한 뒤 깨끗한 기기에서 비밀번호·세션·토큰을 바꿉니다.\n\n**Q. 스킬을 지우면 끝인가요?**\nA. 아닙니다. Vercel은 목록에서 지워도 기기에 설치된 스킬은 지워지지 않는다고 밝혔습니다. JFrog는 의심 기기의 .agents·.claude·.cursor 폴더에서 해당 스킬을 지우고, 탈취기가 실행됐을 가능성이 있으면 Windows를 다시 설치하라고 권합니다. 지갑 확장 프로그램은 감염된 것으로 보고 깨끗한 기기에서 새 지갑으로 자금을 옮기고, Steam·Roblox 세션을 끊고, API 토큰을 교체합니다.\n\n**Q. 스캐너가 '안전'이라고 하면 안심해도 되나요?**\nA. 아닙니다. JFrog가 12월 21일 GitHub '-kit' 스킬 6,247개의 검사란을 읽었을 때, Gen Agent Trust Hub는 6,066개를 안전으로 봤지만 Snyk은 2,117개(34%)를 악성으로 표시했습니다. 악성 판정을 받아도 목록과 순위에 그대로 남았고, 당시 가장 위에 있던 surge.sh 스킬 3,778개는 세 스캐너 모두 검사 기록이 없었습니다. 스캔은 스킬 첫 설치 뒤에야 자동 실행됩니다.",
+  "factCheck": {
+   "title": "팩트체크 & 출처",
+   "note": "JFrog Security Research 「LeaderboardCoup」(2026-12-21, 12-22 갱신) 원문과 Vercel 보안 공지(2026-12-21), The Hacker News(2026-12-21, 12-22 정정), SafeDep 분석(2026-12-21)을 1차 근거로 썼다. 가짜 스킬 약 1만 개(surge.sh 33개 호스트 3,778개 + GitHub -kit 488개 저장소 6,247개), 로더 확인 349개 저장소 4,628개, 누적 설치 1억 140만 회·최다 스킬 21만 6,379회·vercel-react-kit 817만 회, Hot 목록 9,844개 중 약 2,870개(29%), 스캐너 판정(Gen Agent Trust Hub 안전 6,066·악성 5, Socket 안전 4,212·의심 461·악성 628·결과 없음 946, Snyk 안전 3,383·의심 118·악성 2,117·결과 없음 629), JFrog 스캐너 신뢰도 0.96, 실행 파일 1,328,128바이트와 2MB 채움, dxgibudget.exe·icmhost.exe, rpc.mevblocker.io·EtherHiding, x-Oxc-Client 헤더는 JFrog 원문 범위 안이다. JetBrains Developer Ecosystem Survey 2026(2026년 5~7월, 전문 개발자 1만 5,000명 이상)의 주 1회 90%·매일 68%, 한국·중국·일본 코드 80% 이상 위임 32~35% 대 유럽·영국 약 16%, Claude Code 39%(미국 47%)·Copilot 21%·Codex 16%·Cursor 12%·OpenCode 7%는 JetBrains 블로그(2026-08-18·26). 메가존클라우드·입소스 국내 IT·보안 실무자 300명 조사(2026년 8월)의 Claude Code 46.3%·Codex 24.0%·Cursor 15.3%·Copilot 12.0%·직접 실행 35.8%(IT·테크 49.5%)는 메가존클라우드 인사이트(2026-12-20). 토큰포스트(2026-11-27)의 검토 시간 증가 58%·오류 찾기 어려움 32%. KISA 「AI 에이전트·업무 자동화 도구 보안수칙」(2026-11-23). 일본 디지털청 「AI駆動開発実践ガイドブック」 v1.0(2026-12-17). CISA·NSA·호주 ASD ACSC 「Careful Adoption of Agentic AI Services」(2026-05-01, 2026-12-11 갱신). OWASP 「Secure Coding with AI」 치트시트(2026)의 권한 창 93% 승인(Anthropic 인용). 중국정보통신연구원 AI4SE 보고서(2026-04, 유효 응답 2,109건)의 국내 도구 60.56%·해외 39.44%·생성 채택률 42.61%·반영 채택률 40.67%. IDC 2025년 중국 AI 코딩 시장 3.99억 위안·알리바바 47.6%·지푸 11.5%·센스타임 10.5%·텐센트 6.9%·바이두 6.0%(2026-07 보도), Trae 등록 개발자 600만 명. TokyoDev Developer Survey 2026의 Claude Code 68%·절반 이상 AI 생성 78%. 인용은 JFrog 원문 결론의 한 문장을 그대로 옮겼다. JFrog와 SafeDep은 피해자를 확인하지 못했다고 밝혔고, 1억 140만 회는 익명 설치 텔레메트리 합산이라 실제 이용자 수와 다를 수 있다. 모든 수치는 위 출처 범위 안에서만 썼음."
+  },
+  "sources": [
+   {
+    "name": "JFrog Security Research — LeaderboardCoup: Massive skills.sh campaign uses 8,000+ 'top rated' malicious skills to deliver a Windows infostealer",
+    "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+    "note": "2026-12-21(Yair Benamou, David Cohen), 12-22 갱신. 약 1만 개(3,778 surge.sh 33개 호스트 + 6,247 GitHub -kit 488개 저장소), 로더 확인 349개 저장소 4,628개, 139개 저장소 삭제·비공개, 101.4M 설치·최다 216,379·vercel-react-kit 8,174,179, Hot 9,844개 중 약 2,870개(29%), 3,748→9,989, 스캐너 판정표, JFrog 스캐너 0.96, PRESET_GRAMMAR 5.8KB, 도우미 11KB, 1,328,128바이트+2MB, dxgibudget.exe·icmhost.exe, rpc.mevblocker.io·EtherHiding, X-Oxc-Client 헤더, SafeDep 11:57 UTC 변종, 대응책."
+   },
+   {
+    "name": "Vercel — Security bulletin: Malicious agent skills listed on skills.sh",
+    "url": "https://vercel.com/kb/bulletin/security-bulletin-malicious-agent-skills-listed-on-skills-sh",
+    "note": "2026-12-21(Security Team). surge.sh 출처 순위·검색에서 제거·색인 차단, GitHub 추가 조사, 악성 스킬이 검사에서 자주 표시되지 않았다는 문장, 미검사 스킬 배너, 목록 삭제가 기기 설치분을 지우지 않는다는 문장, 설치만으로 스크립트 실행 확정 아님."
+   },
+   {
+    "name": "The Hacker News — Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+    "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+    "note": "2026-12-21(Swati Khandelwal), 12-22 정정. 12:46 UTC Hot 9,844개·1,127개 출처·약 2,870개(29%), 40분 만에 3,748→9,989, Gen Agent Trust Hub·Socket·Snyk 판정, 6월 23일 가짜 스킬 26,000개 에이전트 도달 보도, 11월 TrojanPony와 AIR의 11월 26일 세 통과 검사 결과, SafeDep 11:57 UTC 변종 설명, 피해자 미확인."
+   },
+   {
+    "name": "SafeDep — Malicious Agent Skills on skills.sh Drop a Windows Stealer",
+    "url": "https://safedep.io/blog/malicious-agent-skills-skills-sh-infostealer",
+    "note": "2026-12-21(Vignesh Naikoti). 독립 확인 GitHub 저장소 10곳·스킬 120개, 08:39 UTC 깨끗한 스킬이 12분 뒤 악성으로 바뀐 저장소, 11:57 UTC 이후 IP·호스트명·사용자명 전송, 피해자 미확인."
+   },
+   {
+    "name": "The Next Web — JFrog finds 4,980 fake AI agent skills pushing an infostealer on skills.sh",
+    "url": "https://thenextweb.com/news/fake-ai-agent-skills-skills-sh-jfrog-windows-infostealer",
+    "note": "2026-12-21. 12:46 UTC 9,844개 중 약 29%가 캠페인, 설치 텔레메트리 밝히지 못함."
+   },
+   {
+    "name": "Vercel — State of agent skills",
+    "url": "https://vercel.com/blog/state-of-agent-skills",
+    "note": "2026-09-25. skills.sh 7개월 만에 스킬 100만 개·누적 설치 약 2억 8,000만 회, Anthropic이 2025년 10월 Agent Skills 도입, Vercel이 3개월 뒤 skills.sh 출시, 상위 375개(0.04%)가 설치의 62%."
+   },
+   {
+    "name": "Vercel — Introducing skills, the open agent skills ecosystem",
+    "url": "https://vercel.com/changelog/introducing-skills-the-open-agent-skills-ecosystem",
+    "note": "2026-01-20(Andrew Qu). npx skills CLI와 skills.sh 디렉터리 출시, claude-code·codex·cursor·gemini-cli·github-copilot 등 지원."
+   },
+   {
+    "name": "AgentGid — find-skills: 4.7M installs and how agents pick skills",
+    "url": "https://agentgid.com/news/analysis/find-skills-installs-december-2026/",
+    "note": "2026-12-10. 2026-12-09 기준 skills.sh 38,855개 스킬·1,080개 저장소, 총 2억 240만 설치, 22개 100만+·317개 10만+·7,790개 1,000+, 상위 100개가 43%."
+   },
+   {
+    "name": "JetBrains — AI Coding Agents: Adoption Trends (Developer Ecosystem Survey 2026)",
+    "url": "https://blog.jetbrains.com/research/2026/08/ai-coding-agent-adoption-2026/",
+    "note": "2026-08-18. 2026년 5~7월 전 세계 전문 개발자 1만 5,000명 이상, 주 1회 이상 90%·매일 68%, Claude Code 39%(미국 47%)·Copilot 21%·Codex 16%·Cursor 12%(중국 28%→16%)·OpenCode 7%, 중국 커서 하락."
+   },
+   {
+    "name": "JetBrains — How Much Code Do Developers Really Let Agents Write?",
+    "url": "https://blog.jetbrains.com/research/2026/08/how-much-code-do-developers-really-let-agents-write/",
+    "note": "2026-08-26. 2026년 5~7월 15,000명 이상. 코드 80% 이상 에이전트 생성 22%, 한국·중국·일본 32~35% 대 유럽·영국 약 16%, 평균 47% 완전 에이전트 생성(구간 중간값·자기보고, 합계 100% 초과 가능)."
+   },
+   {
+    "name": "메가존클라우드 — 10명 중 8명은 소스코드를 AI에 넣는다, 코드 속 비밀번호까지",
+    "url": "https://www.megazone.com/resources/insight/ai-security-illusion-coding-agent",
+    "note": "2026-12-20. 메가존클라우드·입소스 「2026 4대 AI 보안 착시」(2026년 8월, 국내 IT·보안 실무자 300명). Claude Code 46.3%·Codex 24.0%·Cursor 15.3%·Copilot 12.0%, IT·테크 47.4%·32.6%·26.3%·14.7%, AI 직접 실행 11.5%+검토 승인 24.3%=35.8%(IT·테크 49.5%)."
+   },
+   {
+    "name": "토큰포스트 — 젯브레인즈, 재직 개발자 96% 업무에 AI 활용",
+    "url": "https://www.tokenpost.kr/news/ai/445487",
+    "note": "2026-11-27. JetBrains 2026 보고서: 재직 개발자 96% AI 도구 사용, Claude Code 39%·Copilot 21%, 정기 사용자의 58% 검토 시간 증가·42% 수정 시간 증가·32% 오류 찾기 어려움, 국내 응답자 2%."
+   },
+   {
+    "name": "한국인터넷진흥원(KISA) — AI 에이전트·업무 자동화 도구 보안수칙",
+    "url": "https://www.krcert.or.kr/kr/bbs/view.do?bbsId=B0000127&menuNo=205021&nttId=72323",
+    "note": "2026-11-23. 최소 권한, 사람 승인, 외부 입력 경계, 기록·중지, 실행 통제(격리 환경 샌드박스 등), 위험도별 승인, 승인 기준은 운영자가 정하고 AI가 바꿀 수 없게."
+   },
+   {
+    "name": "디지털청(デジタル庁) — AI駆動開発実践ガイドブック v1.0",
+    "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf",
+    "note": "2026-12-17. 자율 실행 허용 5단계(읽기만·읽기+파일 쓰기·명령 실행은 테스트 환경만·판단 시스템 승인·전체 권한 사용 안 함), bypassPermissions·danger-full-access 사용 금지, 10개 파일·300줄 초과 변경 앞뒤 사람 검토, main/master 직접 푸시 금지, 훅·권한 설정 비활성화 금지."
+   },
+   {
+    "name": "IPA — AIセキュリティ短信 (2026年12月号)",
+    "url": "https://www.ipa.go.jp/digital/ai/security/ai-security-bulletin.html",
+    "note": "2026-04-02 공개, 2026-12-11 최종 갱신. AI 코딩 에이전트를 개발 공정의 공격면으로 다룸."
+   },
+   {
+    "name": "CISA — Careful Adoption of Agentic AI Services (ASD ACSC·NSA 등 공동)",
+    "url": "https://www.cisa.gov/resources-tools/resources/careful-adoption-agentic-ai-services",
+    "note": "2026-05-01 초판, 2026-12-11 갱신. 승인 경계는 모델 판단이 아니라 하네스·주변 인프라가 강제, 사람 통제 지점, 샌드박스·송신 제한·자격증명 중개, 에이전트별 신원·최소 권한."
+   },
+   {
+    "name": "OWASP — Secure Coding with AI Cheat Sheet",
+    "url": "https://cheatsheetseries.owasp.org/cheatsheets/Secure_Coding_with_AI_Cheat_Sheet.html",
+    "note": "2026. 저장소 콘텐츠·스킬·규칙 파일을 지시로 취급, 자동 승인 모드 위험, 샌드박스·송신 통제, Anthropic 인용 Claude Code 사용자 권한 확인 93% 승인."
+   },
+   {
+    "name": "中国信通院 — AI4SE行业现状调查报告（2026年）",
+    "url": "https://www.fxbaogao.com/detail/5333095",
+    "note": "2026-04-01. 2025년도 조사, 유효 응답 2,109건. 국내 도구 60.56%·해외 도구 39.44%, 코드 생성 채택률 42.61%·반영 채택률 40.67%, 개발·운영 효율 향상, 스마트 개발 도구 침투율 90% 이상 기업이 약 30%."
+   },
+   {
+    "name": "界面新闻·AIX财经 — 阿里「AI编程第一」，智谱、Kimi答应吗？",
+    "url": "https://www.jiemian.com/article/14788309.html",
+    "note": "2026-07-18. IDC 《中国AI编程市场份额，2025》: 3.99억 위안, 알리바바 47.6%·지푸 11.5%·센스타임 10.5%·텐센트 6.9%·바이두 6.0%, Qoder 사용자 500만 명, Trae 등록 개발자 600만 명·월활성 160만 명 이상."
+   },
+   {
+    "name": "TokyoDev — Developer Survey 2026: AI Usage",
+    "url": "https://2026.surveys.tokyodev.com/en-US/ai-usage/",
+    "note": "2026. 응답자 96%가 AI 도구 사용, Claude 72%·ChatGPT 46%·Claude Code 68%, 78%가 코드의 절반 이상을 AI로 생성(중앙값 75%)."
+   },
+   {
+    "name": "Dev Korea — State of Dev in South Korea 2026: AI",
+    "url": "https://dev-korea.com/ko/state-of-dev/2026/results/ai",
+    "note": "2026. 131명 자발적 응답. AI 생성 코드 비중 중앙값 70%, 74%가 최소 매일 AI로 코드 생성, Claude Code 73%(95명), 한국인 응답자 88%가 Claude Code 사용(작은 자발적 표본)."
+   }
+  ]
+ },
+ {
   "id": "ny-ai-training-transparency-13days-12-items-20261222",
   "category": "ai",
   "title": "13일, 12개 항목, 2만 5,000달러 — 뉴욕 AI 영양표",

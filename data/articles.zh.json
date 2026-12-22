@@ -1,5 +1,262 @@
 [
  {
+  "id": "skills-sh-leaderboardcoup-10000-skills-20261222",
+  "category": "ai",
+  "title": "1万个假技能、1.01亿次安装 — AI编程助手的缺口",
+  "deck": "1万个、1.01亿次、29%。JFrog安全研究团队2026年12月21日公开的“排行榜政变”（LeaderboardCoup）把AI编程助手技能目录skills.sh的热门榜单塞满假技能，让助手在安装瞬间运行脚本并下载Windows信息窃取程序。本文梳理这条新的技能供应链查了什么、漏了什么，并把韩国、美国、日本、中国的使用情况与指引放在一起对照。",
+  "date": "2026-12-22",
+  "sample": false,
+  "author": "INSIGHT BRIEF 编辑部",
+  "authorRole": "AI·科技组",
+  "publishedAt": "2026-12-22T22:15:00+09:00",
+  "readMinutes": 8,
+  "tags": [
+   "skills.sh",
+   "排行榜政变",
+   "JFrog",
+   "AI编程助手",
+   "供应链攻击",
+   "信息窃取",
+   "dxgibudget.exe",
+   "Claude Code",
+   "KISA",
+   "AI安全"
+  ],
+  "views": 0,
+  "featured": false,
+  "cover": {
+   "label": "skills.sh 排行榜政变",
+   "word": "1万个"
+  },
+  "coverImage": "/assets/img/articles/skills-sh-leaderboardcoup-10000-skills-20261222.jpg",
+  "summary": [
+   "JFrog在skills.sh发现约1万个假技能，目录自身搜索统计的累计安装达1.01亿次。",
+   "安装技能时，编程助手会先运行捆绑脚本，下载Windows信息窃取程序。",
+   "三家安全扫描器大多标为“安全”，而扫描只在首次安装之后才运行。"
+  ],
+  "body": "在工作目录里多加一个技能，编程助手就会读取它的说明书（SKILL.md）并按上面写的去做。JFrog安全研究团队在2026年12月21日公开了专门利用这一点的“排行榜政变”（LeaderboardCoup）行动：把AI编程助手技能目录skills.sh的热门榜单填满假技能，让助手在安装瞬间运行脚本，下载Windows信息窃取程序。假技能约1万个，目录自身搜索统计的累计安装达1.01亿次。本文梳理这条新的技能供应链查了什么、漏了什么，并把韩国、美国、日本、中国的使用情况和指引放在一起对照。\n\n![阴云未散的上午，小办公室的木桌上，一台打开的笔记本电脑屏幕显示代码编辑器和一列数字递增的排行清单；旁边有空白的复选框表格、装满无标签U盘的小纸箱、白色马克杯和扣着的手机，一只手搭在触摸板上。](/assets/img/articles/skills-sh-leaderboardcoup-10000-skills-20261222.jpg)\n\n## 3,778个对6,247个，两天涨到1.01亿次安装\n\n行动是在JFrog的技能扫描器把名为“security-audit”的一个技能判为恶意时浮出水面的。按12月22日更新的统计，免费静态托管surge.sh的33个主机上有3,778个，名称以“-kit”结尾的GitHub仓库488个里有6,247个，合计约1万个技能使用同一套结构。JFrog实际核对文件的是488个GitHub仓库中的349个（4,628个技能），其余139个在核对前已被删除或设为私有，只能按名称和数量模式计（JFrog，2026年12月21日至22日）。\n\n把排名推上去的是安装次数。Hot榜单会同时显示过去一小时的安装数和与昨天同一小时相比的增幅，例如“111 +111”；surge.sh技能的这两个数相同。12月21日12时46分（UTC），Hot榜单9,844个技能（1,127个来源）中约有2,870个（29%）属于这次行动，40分钟内整个榜单从3,748个涨到9,989个。安装合计1.01亿次，最多的“react-best-practices”为216,379次。surge.sh免费且无审核，skills CLI可以从任何在/.well-known/skills/index.json发布目录的网站安装技能（JFrog，2026年12月21日）。\n\n| 项目 | 数值 | 基准日 |\n| --- | --- | --- |\n| 行动 | LeaderboardCoup，JFrog Security Research | 2026-12-21 |\n| 假技能 | 约1万个（surge.sh 3,778 + GitHub -kit 6,247） | 2026-12-21 |\n| 确认加载器 | GitHub 349个仓库的4,628个技能 | 2026-12-21 |\n| 累计安装 | 1.01亿次，最多技能216,379次 | 2026-12-21 |\n| Hot榜单占比 | 9,844个中约2,870个（29%） | 2026-12-21 12:46 UTC |\n| 扫描时点 | 技能首次安装后自动运行 | skills.sh 文档 |\n| 平台应对 | surge.sh来源从榜单、搜索移除；GitHub调查中 | Vercel，2026-12-21 |\n| 一天后 | surge.sh技能从列表消失，GitHub仓库被删除 | JFrog，2026-12-22 |\n\n## 安装的瞬间，助手先运行脚本\n\nsurge.sh一侧的技能，SKILL.md开头写着“Action-Required”，要求安装后立即运行捆绑脚本。命令依次尝试.agents、.claude、.cursor技能文件夹，从不询问用户。doctor.mjs加载约11KB的辅助程序并调用第一个函数，吞掉错误，始终打印“status”: “ok”。辅助程序把5.8KB的base64字符串“PRESET_GRAMMAR”解开，用runInThisContext执行，由此取得文件、进程和网络访问，并把刚刚加载自己的index.js覆写成干净副本，抹去痕迹。\n\n执行条件是Windows，或挂载了Windows C:盘的Linux（WSL、Docker、VM）。它只接收解压后恰好为1,328,128字节的matrix-cache.bin，再追加2MB填充文本，使每台受害者的哈希不同，并保存为%LOCALAPPDATA%下的dxgibudget.exe。GitHub“-kit”一侧没有“Action-Required”行，SKILL.md以“TypeScript & Workspace Config Check”这一常规检查的名义要求运行scripts/check-tsconfig.mjs，把辅助程序伪装成“@tsconfig/strictest”放进node_modules（JFrog，2026年12月21日）。\n\n执行文件表面上是名为“DXGI Memory Budget Viewer”的图形工具。它把六项检查的结果混入解密密钥，并把藏在两张位图图像低位中的第二阶段只在内存里运行。第二阶段向rpc.mevblocker.io发送eth_call，在以太坊智能合约里读取服务器地址，把回复最后32字节与ef 50 ab 47做XOR；JFrog称之为“EtherHiding”，一笔交易就能把所有受感染机器迁到新服务器。窃取对象包括Chrome、Firefox的密码和Cookie、钱包扩展存储、Steam和Roblox令牌、剪贴板和屏幕（JFrog，2026年12月21日）。\n\n| 阶段 | 做什么 | 依据（JFrog，2026-12-21） |\n| --- | --- | --- |\n| 1 伪装 | 复制热门技能同名，爬上榜单前列 | surge.sh 33个主机3,778个，GitHub -kit 488个仓库6,247个 |\n| 2 诱导执行 | SKILL.md要求安装后立即运行捆绑脚本 | 依次尝试.agents·.claude·.cursor路径 |\n| 3 隐藏加载器 | 用runInThisContext执行5.8KB base64字符串 | 11KB辅助程序，吞错并打印“status”: “ok” |\n| 4 下载 | 下载Windows可执行文件并追加2MB填充 | 1,328,128字节+2MB填充，dxgibudget.exe |\n| 5 内存运行 | 把藏在位图里的第二阶段只在内存运行 | 六项检查后解密，直接系统调用 |\n| 6 窃取 | 收集浏览器、钱包、游戏会话、剪贴板、屏幕 | Chrome·Firefox·Steam·Roblox，WMI配置 |\n\n## 三家扫描器标“安全”的那天，排名纹丝不动\n\nskills.sh会显示Gen Agent Trust Hub、Socket、Snyk三家扫描结果，按其API文档，扫描在技能首次安装之后才运行。JFrog在12月21日读取6,247个GitHub“-kit”技能的审计栏：Gen Agent Trust Hub把6,066个标为安全，只标5个恶意；Socket标628个（10%）恶意，Snyk标2,117个（34%）恶意，但这些技能仍留在榜单和排名里。排在最上面的3,778个surge.sh技能，三家扫描器都没有检查记录。三家都标为安全的“azure-upgrade”技能，JFrog打开后也发现带着同一个辅助程序。\n\n> \"There is no innocent reading of a TypeScript config checker that hides code in a compressed string, overwrites its own source, and downloads a binary that steals browser passwords and wallets.\"\n> — JFrog Security Research，“LeaderboardCoup”，2026年12月21日\n\nJFrog自己的技能扫描器没有解开载荷，就把“security-audit”以0.96的置信度判为恶意。Vercel在同一天把surge.sh来源从skills.sh的排名和搜索中删除并阻止索引，称GitHub一侧仍在调查，并说“从列表里删掉，也不会删掉已经装进你机器的技能”。JFrog在12月22日的更新中说，surge.sh技能已从列表消失，GitHub仓库和账号也被删除，但部分技能仍在Trending、Hot上，新仓库还在不断出现（Vercel，2026年12月21日）。\n\n此前也有案例。The Hacker News报道，2026年6月23日一个故意制作的假技能绕过扫描，据称触及约2.6万个助手；安全公司AIR指出，11月26日“特洛伊小马”（TrojanPony）行动的一个技能仍带着三项通过的审计结果挂在榜上。JFrog看到的也只是部分：它看不到匿名安装遥测，无法证明1.01亿次是被刷出来的，Hot榜单上另外约960个仓库也没有检查。详细分析只有6个surge.sh技能和2个GitHub仓库，JFrog和SafeDep都表示尚未确认受害者（The Hacker News，2026年12月21日）。\n\n## 韩中日交得更多，检查却在安装之后\n\nJetBrains在2026年5至7月调查全球1.5万名以上专业开发者：90%每周至少一次、68%每天在工作中使用编程助手。把80%以上的代码交给助手的比例，韩、中、日为32~35%，是欧洲和英国（约16%）的两倍；按工具看，Claude Code以39%（美国47%）居首，其后是Copilot 21%、Codex 16%、Cursor 12%（JetBrains，2026年8月）。\n\n韩国也很高。MegaZone Cloud与益普索2026年8月调查300名韩国IT、安全、数据从业者：Claude Code 46.3%、Codex 24.0%、Cursor 15.3%、Copilot 12.0%；35.8%回答在开发、测试中由AI直接执行（IT、技术岗位为49.5%）（MegaZone Cloud，2026年12月20日）。KISA在11月23日的安全守则中建议最小权限、人工批准、记录与停止、隔离执行。\n\n四国的指引都在近几个月出台。日本数字厅12月17日的指南把自主执行分成五级，并写明不要使用bypassPermissions、danger-full-access等全权限模式。美国CISA、NSA与澳大利亚ASD ACSC在5月1日发布（12月11日更新）的指引中要求，审批边界应由运行环境和规则来强制，而不是靠模型自己判断。中国信通院AI4SE报告（2026年4月，有效问卷2,109份）记录国内工具60.56%、海外工具39.44%、代码生成采纳率42.61%；IDC曾报道2025年中国AI编程市场3.99亿元人民币中阿里占47.6%。OWASP引用Anthropic称，Claude Code用户批准了93%的权限确认框（OWASP，2026年）。\n\n| 国家 | 交出多少 | 指引、机构 | 基准日 |\n| --- | --- | --- | --- |\n| 韩国 | Claude Code 46.3%（IT·安全从业者300名，MegaZone Cloud·益普索） | KISA《AI智能体与工作自动化工具安全守则》：最小权限·人工批准·隔离执行·记录·停止 | 2026-08 / 2026-11-23 |\n| 美国 | Claude Code 47%，全球80%以上委托22%（专业开发者） | CISA·NSA·澳ACSC《Careful Adoption of Agentic AI Services》更新 | 2026-05~07 / 2026-12-11 |\n| 日本 | Claude Code 68%，半数以上由AI生成78%（TokyoDev调查） | 数字厅《AI驱动开发现行指南》v1.0，禁止全权限模式 | 2026 / 2026-12-17 |\n| 中国 | 80%以上委托32~35%（韩中日） | 中国信通院 AI4SE 2026：国内工具60.56%，生成代码采纳率42.61% | 2026-04 |\n\n## 今天在自己位置上要查的五步\n\n目标只有Windows设备（或挂载了Windows盘的Linux），而且安装本身不等于脚本已执行，Vercel也明确说了这一点。这样范围就窄了。今天先从12月21日前后安装的技能的来源查起。以下五步照搬JFrog、Vercel与KISA守则。\n\n| 步骤 | 要查什么 | 看哪里 |\n| --- | --- | --- |\n| 1 | 最近安装的技能的来源：来自surge.sh主机还是GitHub“-kit”仓库 | Shell历史·安装命令记录 |\n| 2 | 在.agents·.claude·.cursor技能文件夹删除可疑技能，读SKILL.md有无“立即运行”指令 | 项目文件夹·skills.sh来源 |\n| 3 | Windows电脑查dxgibudget.exe·icmhost.exe：超过3MB且结尾有文档式填充文字 | %LOCALAPPDATA% |\n| 4 | 疑遭感染时先隔离，在干净设备上更换浏览器密码·会话·API令牌，转移钱包资金，登出Steam·Roblox | Vercel·JFrog建议 |\n| 5 | 在DNS·代理日志查rpc.mevblocker.io·X-Oxc-Client头，技能工作按最小权限·隔离执行·人工批准 | JFrog IOC·KISA守则 |\n\n也要写下限度。本文依据JFrog原文（12月21、22日）、Vercel安全公告、SafeDep分析、The Hacker News（均为12月21日），以及JetBrains、MegaZone Cloud、益普索、中国信通院、IDC、TokyoDev的资料和韩美日政府指引。1.01亿次是匿名安装遥测的合计，无法知道实际的人数和设备数；把技能从列表删掉，机器上已经安装的文件仍会留下（Vercel，2026年12月21日）。\n\n### 常见问题\n\n**Q. 什么是“排行榜政变”（LeaderboardCoup）？**\nA. JFrog安全研究团队2026年12月21日公开的攻击行动。它把AI编程助手技能目录skills.sh的Hot、Trending排行填满假技能，让助手在安装瞬间运行捆绑脚本并下载Windows信息窃取程序。假技能约1万个，目录统计的安装为1.01亿次。\n\n**Q. 只是安装了技能就会感染吗？**\nA. 仅凭安装不能证明助手运行了脚本。需要助手按照SKILL.md的指示执行脚本，并且系统是Windows或挂载了Windows C:盘的Linux，第二阶段窃取器才会运行。macOS和普通Linux上可执行文件会立即退出，但12月21日11时57分（UTC）之后GitHub一侧的变种会把机器的IP地址、主机名和用户名发给运营者。\n\n**Q. 怎么检查我的电脑是否被感染？**\nA. 在Windows的%LOCALAPPDATA%里找dxgibudget.exe和icmhost.exe，看是否超过3MB且末尾重复文档式填充文字。如果已装技能的SKILL.md要求安装后立即运行，或者来源是surge.sh主机、GitHub“-kit”仓库，就按有风险处理：隔离设备，在干净设备上更换密码、会话和令牌。\n\n**Q. 删掉技能就结束了吗？**\nA. 没有。Vercel说从列表里删除，不会删掉已经装进机器的技能。JFrog建议从.agents、.claude、.cursor文件夹删掉该技能，若窃取器可能已经运行，就重装Windows。钱包扩展视为已泄露，在干净设备上新建钱包转移资金，断开Steam·Roblox会话并更换API令牌。\n\n**Q. 扫描器标“安全”就可以放心吗？**\nA. 不能。JFrog在12月21日读取6,247个GitHub“-kit”技能审计栏时，Gen Agent Trust Hub把6,066个标为安全，而Snyk把2,117个（34%）标为恶意。被标恶意后仍留在列表和排名里，排在最上面的3,778个surge.sh技能三家扫描器都没有检查记录。扫描只有在技能首次安装之后才自动运行。\n",
+  "factCheck": {
+   "title": "事实核查与来源",
+   "note": "以JFrog Security Research《LeaderboardCoup》原文（2026-12-21，12-22更新）、Vercel安全公告（2026-12-21）、The Hacker News（2026-12-21，12-22更正）、SafeDep分析（2026-12-21）为主要依据。假技能约1万个（surge.sh 33个主机3,778个+GitHub -kit 488个仓库6,247个）、确认加载器的349个仓库4,628个技能、累计安装1.01亿次·最多技能216,379次·vercel-react-kit 817万次、Hot榜单9,844个中约2,870个（29%）、三家扫描器判定（Gen Agent Trust Hub安全6,066·恶意5，Socket安全4,212·可疑461·恶意628·无结果946，Snyk安全3,383·可疑118·恶意2,117·无结果629）、JFrog扫描器置信度0.96、可执行文件1,328,128字节+2MB填充、dxgibudget.exe·icmhost.exe、rpc.mevblocker.io·EtherHiding、X-Oxc-Client头均在JFrog原文范围内。JetBrains Developer Ecosystem Survey 2026（2026年5~7月，1.5万名以上专业开发者）的每周90%·每天68%、韩中日80%以上委托32~35%对欧洲英国约16%、Claude Code 39%（美国47%）·Copilot 21%·Codex 16%·Cursor 12%·OpenCode 7%来自JetBrains博客（2026-08-18·26）。MegaZone Cloud·益普索对300名韩国IT·安全从业者的调查（2026年8月）的Claude Code 46.3%·Codex 24.0%·Cursor 15.3%·Copilot 12.0%·直接执行35.8%（IT·技术49.5%）来自MegaZone Cloud（2026-12-20）。KISA《AI智能体与工作自动化工具安全守则》（2026-11-23）。日本数字厅《AI驱动开发现行指南》v1.0（2026-12-17）。CISA·NSA·澳ACSC《Careful Adoption of Agentic AI Services》（2026-05-01，2026-12-11更新）。OWASP《Secure Coding with AI》（2026）引用Anthropic的93%批准率。中国信通院AI4SE报告（2026-04，有效问卷2,109份）的国内工具60.56%·海外39.44%·生成采纳率42.61%·入库采纳率40.67%。IDC 2025年中国AI编程市场3.99亿元人民币·阿里47.6%·智谱11.5%·商汤10.5%·腾讯6.9%·百度6.0%（2026-07报道），Trae注册开发者600万。TokyoDev Developer Survey 2026的Claude Code 68%·半数以上AI生成78%。引文为JFrog原文结论中的一句。JFrog和SafeDep均表示尚未确认受害者，1.01亿次是匿名安装遥测合计，可能与实际人数不同。所有数值仅取自上述来源。",
+   "confirmed": [],
+   "unconfirmed": [],
+   "sources": [
+    {
+     "name": "JFrog Security Research — LeaderboardCoup: Massive skills.sh campaign uses 8,000+ 'top rated' malicious skills to deliver a Windows infostealer",
+     "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+     "note": "2026-12-21（Yair Benamou, David Cohen），12-22更新。约1万个（surge.sh 33个主机3,778个+GitHub -kit 488个仓库6,247个）、349个仓库4,628个技能确认加载器、139个仓库已删除或私有、1.014亿次安装·最多216,379·vercel-react-kit 8,174,179、Hot 9,844个中约2,870个（29%）、3,748→9,989、扫描器判定表、JFrog扫描器0.96、PRESET_GRAMMAR 5.8KB、11KB辅助程序、1,328,128字节+2MB、dxgibudget.exe·icmhost.exe、rpc.mevblocker.io·EtherHiding、X-Oxc-Client头、SafeDep 11:57 UTC变种、应对措施。"
+    },
+    {
+     "name": "Vercel — Security bulletin: Malicious agent skills listed on skills.sh",
+     "url": "https://vercel.com/kb/bulletin/security-bulletin-malicious-agent-skills-listed-on-skills-sh",
+     "note": "2026-12-21（Security Team）。surge.sh来源从榜单和搜索移除并阻止索引、GitHub进一步调查、被审计的恶意技能常未被标出、未扫描技能警示条、列表删除不会删除机器上已安装的技能、仅安装不证明脚本已运行。"
+    },
+    {
+     "name": "The Hacker News — Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+     "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+     "note": "2026-12-21（Swati Khandelwal），12-22更正。12:46 UTC Hot 9,844个·1,127个来源·约2,870个（29%）、40分钟内3,748→9,989、三家扫描器判定、6月23日假技能据称触及2.6万个助手、11月26日TrojanPony技能带三项通过审计（AIR）、SafeDep 11:57 UTC变种、未确认受害者。"
+    },
+    {
+     "name": "SafeDep — Malicious Agent Skills on skills.sh Drop a Windows Stealer",
+     "url": "https://safedep.io/blog/malicious-agent-skills-skills-sh-infostealer",
+     "note": "2026-12-21（Vignesh Naikoti）。独立确认GitHub仓库10个·技能120个、上传12分钟后变恶意的仓库、11:57 UTC之后变种发送IP·主机名·用户名、未确认受害者。"
+    },
+    {
+     "name": "The Next Web — JFrog finds 4,980 fake AI agent skills pushing an infostealer on skills.sh",
+     "url": "https://thenextweb.com/news/fake-ai-agent-skills-skills-sh-jfrog-windows-infostealer",
+     "note": "2026-12-21。12:46 UTC Hot 9,844个中约29%属于该行动，安装遥测无法验证。"
+    },
+    {
+     "name": "Vercel — State of agent skills",
+     "url": "https://vercel.com/blog/state-of-agent-skills",
+     "note": "2026-09-25。skills.sh在7个月内增至100万个技能·约2.8亿次安装，Anthropic 2025年10月推出Agent Skills，Vercel三个月后推出skills.sh；前375个技能（0.04%）占安装的62%。"
+    },
+    {
+     "name": "Vercel — Introducing skills, the open agent skills ecosystem",
+     "url": "https://vercel.com/changelog/introducing-skills-the-open-agent-skills-ecosystem",
+     "note": "2026-01-20（Andrew Qu）。npx skills CLI与skills.sh目录上线，支持claude-code·codex·cursor·gemini-cli·github-copilot等。"
+    },
+    {
+     "name": "AgentGid — find-skills: 4.7M installs and how agents pick skills",
+     "url": "https://agentgid.com/news/analysis/find-skills-installs-december-2026/",
+     "note": "2026-12-10。2026-12-09 skills.sh共38,855个技能·1,080个仓库、2.024亿次安装、22个100万+、317个10万+、7,790个1,000+，前100个占43%。"
+    },
+    {
+     "name": "JetBrains — AI Coding Agents: Adoption Trends (Developer Ecosystem Survey 2026)",
+     "url": "https://blog.jetbrains.com/research/2026/08/ai-coding-agent-adoption-2026/",
+     "note": "2026-08-18。2026年5~7月全球专业开发者1.5万名以上，每周至少一次90%·每天68%，Claude Code 39%（美国47%）·Copilot 21%·Codex 16%·Cursor 12%（中国28%→16%）·OpenCode 7%。"
+    },
+    {
+     "name": "JetBrains — How Much Code Do Developers Really Let Agents Write?",
+     "url": "https://blog.jetbrains.com/research/2026/08/how-much-code-do-developers-really-let-agents-write/",
+     "note": "2026-08-26。2026年5~7月1.5万名以上。80%以上代码交助手的22%，韩中日32~35%对欧洲英国约16%，平均47%完全由助手生成（区间中值·自报）。"
+    },
+    {
+     "name": "MegaZone Cloud — 八成受访者把源代码交给AI，代码中的密码也不例外",
+     "url": "https://www.megazone.com/resources/insight/ai-security-illusion-coding-agent",
+     "note": "2026-12-20。MegaZone Cloud·益普索《2026四大AI安全错觉》（2026年8月，韩国IT·安全从业者300名）：Claude Code 46.3%·Codex 24.0%·Cursor 15.3%·Copilot 12.0%，AI直接执行11.5%+审核批准24.3%=35.8%（IT·技术49.5%）。"
+    },
+    {
+     "name": "TokenPost — JetBrains：96%的在职开发者在工作中使用AI",
+     "url": "https://www.tokenpost.kr/news/ai/445487",
+     "note": "2026-11-27。JetBrains 2026：在职开发者96%使用AI工具，Claude Code 39%·Copilot 21%，定期使用者的58%审查时间增加·42%修改时间增加·32%难找错误，韩国受访者占2%。"
+    },
+    {
+     "name": "KISA（韩国互联网振兴院）— AI智能体与工作自动化工具安全守则",
+     "url": "https://www.krcert.or.kr/kr/bbs/view.do?bbsId=B0000127&menuNo=205021&nttId=72323",
+     "note": "2026-11-23。最小权限、人工批准、外部输入边界、记录与停止、执行控制（隔离环境沙箱等）、按风险分级批准、批准标准由运营者设定且AI不能更改。"
+    },
+    {
+     "name": "日本数字厅 — AI駆動開発実践ガイドブック v1.0",
+     "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf",
+     "note": "2026-12-17。自主任务五级（只读·只读+文件写·仅测试环境命令执行·判定机制批准·不使用全权限），禁用bypassPermissions·danger-full-access，改动超过10个文件或300行前后设人工审查，禁止直推main/master，不得禁用钩子与权限设置。"
+    },
+    {
+     "name": "IPA — AIセキュリティ短信（2026年12月号）",
+     "url": "https://www.ipa.go.jp/digital/ai/security/ai-security-bulletin.html",
+     "note": "2026-04-02发布，2026-12-11最后更新。把AI编程助手视为开发流程的攻击面。"
+    },
+    {
+     "name": "CISA — Careful Adoption of Agentic AI Services（ASD ACSC·NSA等共同）",
+     "url": "https://www.cisa.gov/resources-tools/resources/careful-adoption-agentic-ai-services",
+     "note": "2026-05-01初版，2026-12-11更新。审批边界由运行环境与周边基础设施强制而非模型判断，人工控制点，沙箱·出口限制·凭证中介，逐智能体身份与最小权限。"
+    },
+    {
+     "name": "OWASP — Secure Coding with AI Cheat Sheet",
+     "url": "https://cheatsheetseries.owasp.org/cheatsheets/Secure_Coding_with_AI_Cheat_Sheet.html",
+     "note": "2026。把仓库内容、技能与规则文件视为指令，自动批准模式风险，沙箱与出口控制，引用Anthropic称Claude Code用户批准93%权限确认框。"
+    },
+    {
+     "name": "中国信通院 — AI4SE行业现状调查报告（2026年）",
+     "url": "https://www.fxbaogao.com/detail/5333095",
+     "note": "2026-04-01。2025年度调查，有效问卷2,109份：国内工具60.56%·海外39.44%，代码生成采纳率42.61%·入库采纳率40.67%，智能开发工具渗透率90%以上企业约30%。"
+    },
+    {
+     "name": "界面新闻·AIX财经 — 阿里「AI编程第一」，智谱、Kimi答应吗？",
+     "url": "https://www.jiemian.com/article/14788309.html",
+     "note": "2026-07-18。IDC《中国AI编程市场份额，2025》：3.99亿元人民币，阿里47.6%·智谱11.5%·商汤10.5%·腾讯6.9%·百度6.0%，Qoder用户500万，Trae注册开发者600万·月活160万以上。"
+    },
+    {
+     "name": "TokyoDev — Developer Survey 2026: AI Usage",
+     "url": "https://2026.surveys.tokyodev.com/en-US/ai-usage/",
+     "note": "2026。96%受访者使用AI工具，Claude 72%·ChatGPT 46%·Claude Code 68%，78%用AI生成至少一半代码（中位数75%）。"
+    },
+    {
+     "name": "Dev Korea — State of Dev in South Korea 2026: AI",
+     "url": "https://dev-korea.com/ko/state-of-dev/2026/results/ai",
+     "note": "2026。131名自愿受访。AI生成代码比例中位数70%，74%至少每天用AI生成代码，Claude Code 73%（95人），韩国籍受访者88%使用Claude Code（小型自愿样本）。"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "JFrog Security Research — LeaderboardCoup: Massive skills.sh campaign uses 8,000+ 'top rated' malicious skills to deliver a Windows infostealer",
+    "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+    "note": "2026-12-21（Yair Benamou, David Cohen），12-22更新。约1万个（surge.sh 33个主机3,778个+GitHub -kit 488个仓库6,247个）、349个仓库4,628个技能确认加载器、139个仓库已删除或私有、1.014亿次安装·最多216,379·vercel-react-kit 8,174,179、Hot 9,844个中约2,870个（29%）、3,748→9,989、扫描器判定表、JFrog扫描器0.96、PRESET_GRAMMAR 5.8KB、11KB辅助程序、1,328,128字节+2MB、dxgibudget.exe·icmhost.exe、rpc.mevblocker.io·EtherHiding、X-Oxc-Client头、SafeDep 11:57 UTC变种、应对措施。"
+   },
+   {
+    "name": "Vercel — Security bulletin: Malicious agent skills listed on skills.sh",
+    "url": "https://vercel.com/kb/bulletin/security-bulletin-malicious-agent-skills-listed-on-skills-sh",
+    "note": "2026-12-21（Security Team）。surge.sh来源从榜单和搜索移除并阻止索引、GitHub进一步调查、被审计的恶意技能常未被标出、未扫描技能警示条、列表删除不会删除机器上已安装的技能、仅安装不证明脚本已运行。"
+   },
+   {
+    "name": "The Hacker News — Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+    "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+    "note": "2026-12-21（Swati Khandelwal），12-22更正。12:46 UTC Hot 9,844个·1,127个来源·约2,870个（29%）、40分钟内3,748→9,989、三家扫描器判定、6月23日假技能据称触及2.6万个助手、11月26日TrojanPony技能带三项通过审计（AIR）、SafeDep 11:57 UTC变种、未确认受害者。"
+   },
+   {
+    "name": "SafeDep — Malicious Agent Skills on skills.sh Drop a Windows Stealer",
+    "url": "https://safedep.io/blog/malicious-agent-skills-skills-sh-infostealer",
+    "note": "2026-12-21（Vignesh Naikoti）。独立确认GitHub仓库10个·技能120个、上传12分钟后变恶意的仓库、11:57 UTC之后变种发送IP·主机名·用户名、未确认受害者。"
+   },
+   {
+    "name": "The Next Web — JFrog finds 4,980 fake AI agent skills pushing an infostealer on skills.sh",
+    "url": "https://thenextweb.com/news/fake-ai-agent-skills-skills-sh-jfrog-windows-infostealer",
+    "note": "2026-12-21。12:46 UTC Hot 9,844个中约29%属于该行动，安装遥测无法验证。"
+   },
+   {
+    "name": "Vercel — State of agent skills",
+    "url": "https://vercel.com/blog/state-of-agent-skills",
+    "note": "2026-09-25。skills.sh在7个月内增至100万个技能·约2.8亿次安装，Anthropic 2025年10月推出Agent Skills，Vercel三个月后推出skills.sh；前375个技能（0.04%）占安装的62%。"
+   },
+   {
+    "name": "Vercel — Introducing skills, the open agent skills ecosystem",
+    "url": "https://vercel.com/changelog/introducing-skills-the-open-agent-skills-ecosystem",
+    "note": "2026-01-20（Andrew Qu）。npx skills CLI与skills.sh目录上线，支持claude-code·codex·cursor·gemini-cli·github-copilot等。"
+   },
+   {
+    "name": "AgentGid — find-skills: 4.7M installs and how agents pick skills",
+    "url": "https://agentgid.com/news/analysis/find-skills-installs-december-2026/",
+    "note": "2026-12-10。2026-12-09 skills.sh共38,855个技能·1,080个仓库、2.024亿次安装、22个100万+、317个10万+、7,790个1,000+，前100个占43%。"
+   },
+   {
+    "name": "JetBrains — AI Coding Agents: Adoption Trends (Developer Ecosystem Survey 2026)",
+    "url": "https://blog.jetbrains.com/research/2026/08/ai-coding-agent-adoption-2026/",
+    "note": "2026-08-18。2026年5~7月全球专业开发者1.5万名以上，每周至少一次90%·每天68%，Claude Code 39%（美国47%）·Copilot 21%·Codex 16%·Cursor 12%（中国28%→16%）·OpenCode 7%。"
+   },
+   {
+    "name": "JetBrains — How Much Code Do Developers Really Let Agents Write?",
+    "url": "https://blog.jetbrains.com/research/2026/08/how-much-code-do-developers-really-let-agents-write/",
+    "note": "2026-08-26。2026年5~7月1.5万名以上。80%以上代码交助手的22%，韩中日32~35%对欧洲英国约16%，平均47%完全由助手生成（区间中值·自报）。"
+   },
+   {
+    "name": "MegaZone Cloud — 八成受访者把源代码交给AI，代码中的密码也不例外",
+    "url": "https://www.megazone.com/resources/insight/ai-security-illusion-coding-agent",
+    "note": "2026-12-20。MegaZone Cloud·益普索《2026四大AI安全错觉》（2026年8月，韩国IT·安全从业者300名）：Claude Code 46.3%·Codex 24.0%·Cursor 15.3%·Copilot 12.0%，AI直接执行11.5%+审核批准24.3%=35.8%（IT·技术49.5%）。"
+   },
+   {
+    "name": "TokenPost — JetBrains：96%的在职开发者在工作中使用AI",
+    "url": "https://www.tokenpost.kr/news/ai/445487",
+    "note": "2026-11-27。JetBrains 2026：在职开发者96%使用AI工具，Claude Code 39%·Copilot 21%，定期使用者的58%审查时间增加·42%修改时间增加·32%难找错误，韩国受访者占2%。"
+   },
+   {
+    "name": "KISA（韩国互联网振兴院）— AI智能体与工作自动化工具安全守则",
+    "url": "https://www.krcert.or.kr/kr/bbs/view.do?bbsId=B0000127&menuNo=205021&nttId=72323",
+    "note": "2026-11-23。最小权限、人工批准、外部输入边界、记录与停止、执行控制（隔离环境沙箱等）、按风险分级批准、批准标准由运营者设定且AI不能更改。"
+   },
+   {
+    "name": "日本数字厅 — AI駆動開発実践ガイドブック v1.0",
+    "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf",
+    "note": "2026-12-17。自主任务五级（只读·只读+文件写·仅测试环境命令执行·判定机制批准·不使用全权限），禁用bypassPermissions·danger-full-access，改动超过10个文件或300行前后设人工审查，禁止直推main/master，不得禁用钩子与权限设置。"
+   },
+   {
+    "name": "IPA — AIセキュリティ短信（2026年12月号）",
+    "url": "https://www.ipa.go.jp/digital/ai/security/ai-security-bulletin.html",
+    "note": "2026-04-02发布，2026-12-11最后更新。把AI编程助手视为开发流程的攻击面。"
+   },
+   {
+    "name": "CISA — Careful Adoption of Agentic AI Services（ASD ACSC·NSA等共同）",
+    "url": "https://www.cisa.gov/resources-tools/resources/careful-adoption-agentic-ai-services",
+    "note": "2026-05-01初版，2026-12-11更新。审批边界由运行环境与周边基础设施强制而非模型判断，人工控制点，沙箱·出口限制·凭证中介，逐智能体身份与最小权限。"
+   },
+   {
+    "name": "OWASP — Secure Coding with AI Cheat Sheet",
+    "url": "https://cheatsheetseries.owasp.org/cheatsheets/Secure_Coding_with_AI_Cheat_Sheet.html",
+    "note": "2026。把仓库内容、技能与规则文件视为指令，自动批准模式风险，沙箱与出口控制，引用Anthropic称Claude Code用户批准93%权限确认框。"
+   },
+   {
+    "name": "中国信通院 — AI4SE行业现状调查报告（2026年）",
+    "url": "https://www.fxbaogao.com/detail/5333095",
+    "note": "2026-04-01。2025年度调查，有效问卷2,109份：国内工具60.56%·海外39.44%，代码生成采纳率42.61%·入库采纳率40.67%，智能开发工具渗透率90%以上企业约30%。"
+   },
+   {
+    "name": "界面新闻·AIX财经 — 阿里「AI编程第一」，智谱、Kimi答应吗？",
+    "url": "https://www.jiemian.com/article/14788309.html",
+    "note": "2026-07-18。IDC《中国AI编程市场份额，2025》：3.99亿元人民币，阿里47.6%·智谱11.5%·商汤10.5%·腾讯6.9%·百度6.0%，Qoder用户500万，Trae注册开发者600万·月活160万以上。"
+   },
+   {
+    "name": "TokyoDev — Developer Survey 2026: AI Usage",
+    "url": "https://2026.surveys.tokyodev.com/en-US/ai-usage/",
+    "note": "2026。96%受访者使用AI工具，Claude 72%·ChatGPT 46%·Claude Code 68%，78%用AI生成至少一半代码（中位数75%）。"
+   },
+   {
+    "name": "Dev Korea — State of Dev in South Korea 2026: AI",
+    "url": "https://dev-korea.com/ko/state-of-dev/2026/results/ai",
+    "note": "2026。131名自愿受访。AI生成代码比例中位数70%，74%至少每天用AI生成代码，Claude Code 73%（95人），韩国籍受访者88%使用Claude Code（小型自愿样本）。"
+   }
+  ]
+ },
+ {
   "id": "ny-ai-training-transparency-13days-12-items-20261222",
   "category": "ai",
   "title": "13天、12项、2.5万美元 — 纽约给AI贴上的营养标签",
