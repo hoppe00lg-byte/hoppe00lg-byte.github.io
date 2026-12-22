@@ -1,6 +1,189 @@
 /* 자동 생성 파일입니다. 직접 수정하지 말고 data/articles.json 을 고친 뒤 tools/build.py 를 실행하세요. */
 window.__ARTICLES__ = [
  {
+  "id": "core-thailand-circumvention-831-119-20261222",
+  "category": "trade",
+  "title": "태국 도금강판 우회 판정 — 8.31%와 1.19%, 4월 2일 소급",
+  "deck": "8.31%, 1.19%, 4월 2일. 미국 상무부가 12월 18일 연방관보에 게시한 예비판정에서 한국산 냉연강판(CRS)을 원료로 태국에서 완성한 내식성 강판(CORE)이 한국산 CORE에 대한 반덤핑·상계관세 명령을 국가 단위로 우회한 것으로 판정됐다. 이 기사는 세 태국 공장의 이름, 4월 2일로 거슬러 올라가는 관세 청산정지, 2027년 1월 13일 인증서라는 숫자가 한국산 냉연의 태국 경유 대미 수출을 어떻게 닫는지 맞춰봤다.",
+  "date": "2026-12-22",
+  "sample": false,
+  "author": "인사이트 브리프 편집실",
+  "authorRole": "무역·원자재팀",
+  "publishedAt": "2026-12-22T09:45:00+09:00",
+  "readMinutes": 7,
+  "tags": [
+   "미국 상무부",
+   "우회수출",
+   "CORE",
+   "내식성 철강",
+   "냉연강판",
+   "태국",
+   "포스코 TCS",
+   "KG스틸",
+   "신스틸",
+   "반덤핑",
+   "상계관세",
+   "무역·원자재"
+  ],
+  "views": 0,
+  "featured": false,
+  "cover": {
+   "label": "CORE THAILAND",
+   "word": "9.50%"
+  },
+  "coverImage": "assets/img/articles/core-thailand-circumvention-831-119-20261222.jpg",
+  "summary": [
+   "미국 상무부, 태국서 완성한 한국산 냉연 도금강판에 우회수출 예비판정. 4월 2일 이후 반입분부터 청산정지.",
+   "개별 세율 없으면 반덤핑 8.31%·상계관세 1.19% 합계 9.50% 현금예치. 의무조사는 포스코·신스틸·KG스틸 태국법인.",
+   "한국 HS 7210 대미 수출은 11월 1억 1,450만 달러(+199%). 반입분 인증서 기한은 2027년 1월 13일."
+  ],
+  "body": "미국 상무부가 12월 18일(현지시간) 연방관보(91 FR 83795, 문서번호 2026-25746)에 게시한 예비판정에서 한국산 냉연강판(CRS)을 원료로 태국에서 완성한 내식성 강판(CORE·도금강판)이 한국산 CORE에 대한 반덤핑(AD)·상계관세(CVD) 명령을 국가 단위로 우회한다고 판단했다. 개별 세율이 없는 업체에는 반덤핑 8.31%와 상계관세 1.19%, 합계 9.50%의 현금예치금이 2026년 4월 2일 이후 반입된 미청산 물량까지 거슬러 부과된다(미국 상무부, 12월 18일).\n\n![흐린 겨울날 태국 도금강판 공장 안, 은회색 냉연강판 코일이 연속 용융아연도금 설비를 타고 흐르고, 주황색 안전조끼와 흰 안전모를 쓴 작업자 두 명이 도금 코일을 확인하고 있다. 왼쪽 팔레트 위에는 도금 강판 더미가 쌓여 있고, 열린 공장 문 너머로 항만 갠트리크레인이 보인다.](assets/img/articles/core-thailand-circumvention-831-119-20261222.jpg)\n\n## 세 회사가 표적이 된 국가 단위 조사\n\n미국 상무부는 2026년 3월 30일 한국산 CORE 명령의 우회 여부를 묻는 국가 단위 조사를 시작해 4월 2일 연방관보에 개시 사실을 실었다(91 FR 16641). 계기는 뉴코어(Nucor)와 스틸다이내믹스(Steel Dynamics)가 2월 26일 낸 청원이었다(미국 상무부, 4월 2일).\n\n상무부는 4월 29일 포스코 태국법인 POSCO Coated Steel (Thailand)(POSCO TCS)과 신스틸(태국)을, 8월 25일 KG스틸(태국)을 의무응답자로 골랐다. 예비판정 시한은 8월 24일 11월 30일로, 11월 30일 다시 12월 14일로 두 차례 미뤄졌다(미국 상무부, 12월 18일).\n\n> \"Commerce preliminarily determines that imports of certain corrosion-resistant steel (CORE) completed in the Kingdom of Thailand (Thailand) using cold-rolled steel (CRS) manufactured in the Republic of Korea (Korea), is circumventing the antidumping duty (AD) and countervailing duty (CVD) orders on CORE from Korea.\"\n> — 미국 상무부, 연방관보 91 FR 83795, 2026년 12월 18일\n\n판정문 서명일은 12월 14일, 연방관보 게재일은 12월 18일, 효력 기준일은 12월 17일이다. 2016년 7월 25일 한국산 CORE 명령이 가리키는 품목은 아연·알루미늄 등 방식성 금속으로 도금·피복한 평판 압연 강재다(81 FR 48390). 국가 단위 판정이라 의무응답자 세 회사뿐 아니라 같은 방식으로 만든 태국산 CORE 전반이 대상이고, 자동통관환경(ACE)에는 새 사건번호 A-549-878과 C-549-879가 붙었다(미국 상무부, 12월 18일).\n\n## 4월 2일로 거슬러 올라가는 9.50%\n\n청산정지와 현금예치는 조사 개시가 연방관보에 실린 2026년 4월 2일 이후 미국에 반입되거나 보세창고에서 나온 미청산 물량에까지 미친다. 회사별 세율이 있으면 그 세율, 없으면 반덤핑 \"기타 업체\" 세율 8.31%와 상계관세 1.19%다. 합계 9.50%로, 토요경제는 수입 신고가격 1,000만 달러당 95만 달러가 관세 확정 전부터 묶인다고 계산했다(토요경제, 12월 18일).\n\n| 항목 | 값 | 기준일 |\n| --- | --- | --- |\n| 예비판정 문서 | 연방관보 91 FR 83795 · 문서번호 2026-25746 | 2026-12-18 |\n| 서명·게재·효력 기준일 | 12-14 서명 · 12-18 게재 · 12-17 적용 | 2026-12 |\n| 사건 번호 | A-580-878 · C-580-879 (새 제3국 번호 A-549-878 · C-549-879) | 2026-12-18 |\n| 우회수출 조사 개시 | 2026-04-02 연방관보 게재 (91 FR 16641) | 2026-04-02 |\n| 청원 | 뉴코어·스틸다이내믹스, 2월 26일 제출 | 2026-02-26 |\n| 의무응답자 3사 | POSCO TCS · 신스틸 태국 (4-29) · KG스틸 태국 (8-25) | 2026-12-18 |\n| 청산정지·현금예치 소급 | 2026-04-02 이후 반입·미청산 물량 | 2026-04-02 |\n| 반덤핑 현금예치(기타 업체) | 8.31% (2018년 개정 기타 업체 세율) | 2026-12-18 |\n| 상계관세 현금예치 | 1.19% | 2026-12-18 |\n| 두 세율 합계 | 9.50% (1,000만 달러당 95만 달러) | 2026-12-18 |\n| 과거 반입분 인증서 기한 | 2027-01-13 (본문 표기 2026은 부록과 불일치) | 2026-12-18 |\n| 의견서·반박·청문 신청 | 게재 후 14일 · 반박 7일 · 청문 30일 | 2026-12-18 |\n| 한국 HS 7210 대미 수출 | 11억 4,500만 달러 · 10만 1,447톤 (전년 +199.0%) | 2026-11 |\n| 태국 HS 7210 대미 수출 | 4만 612톤 · 3,988만 달러 | 2025 |\n\n![미국 상무부의 태국산 CORE 우회수출 예비판정. 왼쪽은 한국의 대미 HS 7210 수출 월별 추이(2025년 11월 3,830만 달러에서 2026년 11월 1억 1,450만 달러), 가운데는 8.31%+1.19%=9.50%와 1,000만 달러당 95만 달러, 오른쪽은 태국산 HS 7210의 대미 수출(2021년 1만 3,408톤 → 2025년 4만 612톤)을 담았다. 아래는 4월 2일·2027년 1월 13일·8.31%·1.19%.](assets/img/articles/core-thailand-circumvention-831-119-20261222-chart.png)\n\n8.31%는 2016년 명령의 \"기타 업체\" 세율이 바뀐 결과다. 2016년 당시 기타 업체 덤핑마진은 28.28%, 동국제강·유니온스틸 8.75%, 현대제철 47.80%였다(81 FR 48390). 2018년 법원 판결 뒤 현대제철 마진이 7.89%로 바뀌며 기타 업체 마진은 8.32%로 재계산됐고, 수출보조금 0.01%를 뺀 현금예치율이 8.31%가 됐다(83 FR 39054, 2018년 8월 8일). 상계관세 명령의 기타 업체 세율은 1.19%다(81 FR 48387, 2016년 7월 25일).\n\n4월 2일~12월 18일 사이 일반 통관(유형 01)으로 신고된 미청산 물량은 수입자가 사후정정(PSC)으로 유형 03으로 바꿔 새 사건번호로 다시 신고하고 예치금을 내야 한다(미국 상무부, 12월 18일). 회사별 세율은 행정재심마다 달라진다. 2024년 7월~2025년 6월 기간 10월 8일 예비재심은 KG동부제강 23.40%, 동국씨엠·아주스틸 19.43%, 미선정 업체 20.58%였고(91 FR 64342), 2023년 7월~2024년 6월 기간 5월 14일 최종재심은 동국·현대제철 모두 0.00%였다(문서번호 2026-09691).\n\n## 인증서가 면제하는 것, 하지 못하는 것\n\n한국산 냉연강판을 쓰지 않거나 냉연강판이 아닌 원재료로 태국에서 만든 CORE는 수입자와 수출자가 각각 인증서를 내면 청산정지와 현금예치에서 빠진다. 수입자는 입항신고 요약 때 인증서·상업송장·원산지(또는 원재료) 증빙을 자동통관환경(ACE) 문서전송시스템(DIS)에 올리고, 수출자는 선적 시점까지 서명해 사본과 발주서·생산기록을 갖춰야 한다(미국 상무부, 12월 18일).\n\n2026년 4월 2일~12월 18일 반입된 미청산 물량은 늦어도 2027년 1월 13일까지, 이후 반입분은 입항신고 요약 접수 시점까지 인증서를 내야 한다. 판정문 본문은 이 날짜를 \"January 13, 2026\"으로 적었지만 부록 III 인증서 문구와 국내 보도(뉴스센터·글로벌이코노믹)는 2027년 1월 13일이다. 증빙은 마지막 반입일부터 5년 또는 소송 종결 후 3년 중 늦은 날까지 보관해야 하고, 허위 기재는 형사처벌(18 U.S.C. 1001) 대상이다.\n\n반대 방향의 규정도 있다. 상무부는 인증 요건을 못 채우거나 검증을 거부한 물량 전체가 한국산 CORE 명령 범위에 들어간 것으로 처리할 수 있다고 밝혔다(미국 상무부, 12월 18일). 태국에서 같은 도금강판을 만들어도 원료 냉연강판의 국적에 따라 미국 수입자의 현금 부담이 갈리는 구조다.\n\n## 막은 길 옆의 기록적인 숫자\n\n판정이 나온 12월 18일, 한국산 강판의 직접 대미 수출은 다른 방향을 가리켰다. 한국 관세청 통계를 정리한 KoreaTradeData에서 2026년 11월 HS 7210(도금·피복 평판강재) 대미 수출은 1억 1,450만 달러·10만 1,447톤으로 한 달 전보다 52.8%, 1년 전보다 199.0% 늘었다. 2025년 11월 3,830만 달러에서 2026년 7월 7,050만 달러, 11월 1억 1,450만 달러로 올랐다. 최근 12개월은 7억 8,490만 달러(+46.6%)로 한국 HS 7210 수출의 13.5%, 1위 시장이며(1년 전 4위), 킬로그램당 평균 단가는 1.05달러로 14.1% 내렸다.\n\n태국으로 가는 냉연강판(HS 7209)도 줄지 않았다. 최근 12개월 수출은 2억 9,330만 달러(+2.5%)로 한국 HS 7209 수출의 13.9%, 일본(3억 3,690만 달러·16.0%)에 이어 2위 시장이다. 11월은 3만 5,527톤·2,030만 달러로 1년 전보다 11.0% 줄었지만 7월에는 4만 8,055톤·5,280만 달러(+114.0%)로 튀었다. HS 7210의 대태국 수출은 최근 12개월 2억 1,360만 달러(−6.1%), 11월 1년 전보다 39.7% 줄었다(KoreaTradeData).\n\n유엔 상품무역통계(UN Comtrade)에서 태국의 대미 HS 7210 수출은 2024년 1만 2,388톤·1,810만 달러에서 2025년 4만 612톤·3,988만 달러로 3.3배 늘었다. 한국의 대미 HS 7210 수출은 같은 기간 44만 3,508톤(5억 8,820만 달러)에서 46만 7,439톤(5억 6,230만 달러)으로 늘었다. 중국산 부품의 태국 우회 조사는 7월 6일 시작돼 12월 22일 현재까지 판정이 없고, 중국산·베트남산 냉연을 인도네시아에서 마무리한 CORE는 11월 24일 \"우회 아님\" 예비판정이 나왔다(91 FR 75824·75830).\n\n## 계약서에서 확인할 네 가지\n\n반대쪽 무게도 적어 둔다. 이번 문서는 예비판정이고, 게재일부터 14일 안에 의견서, 7일 안에 반박서, 30일 안에 청문 신청을 받는다. 미국 국제무역위원회(ITC)가 산업피해를 제기하면 60일 안에 의견을 낸다(미국 상무부, 12월 18일). 8.31%와 1.19%는 회사별 세율이 없는 업체에 적용되는 세율이다. 포스코는 태국 라용주 아마타시티 공단 포스코TCS에서 자동차·가전용 용융아연도금강판을 연산 45만 톤 규모로 생산하지만(글로벌이코노믹·POSCO-TCS, 12월 19일), 한국산 냉연강판 투입 비중은 공개되지 않았다. 판정 대상도 태국산 CORE 전체가 아니라 한국산 냉연강판으로 완성한 CORE다.\n\n### 4단계 체크리스트\n\n| 단계 | 확인할 것 | 기준·출처 |\n| --- | --- | --- |\n| 1 | 원료 국적 확인 | 태국 완성품의 원재료가 한국산 냉연강판(CRS)인지, 냉연강판이 아닌 다른 원재료인지부터 확인한다. 한국산이면 4월 2일 이후 반입분부터 예치 대상 |\n| 2 | 세율 고르기 | 회사별 세율이 있으면 그 세율, 없으면 반덤핑 8.31%+상계관세 1.19%=9.50%. 2024~2025년 재심 예비 세율은 KG동부제강 23.40%·동국씨엠 19.43%·미선정 20.58% |\n| 3 | 인증서와 기한 | 수입자·수출자 인증서와 상업송장·원산지 증빙을 ACE DIS에 올린다. 2026년 4월 2일~12월 18일 반입분은 2027년 1월 13일까지, 이후 반입분은 입항신고 요약 시점까지 |\n| 4 | 기존 신고 정정·일정 | 4월 2일 이후 유형 01로 신고한 미청산 물량은 사후정정(PSC)으로 유형 03 전환, 새 사건번호 A-549-878·C-549-879로 재신고·예치금 납부. 의견서 14일(2027년 1월 1일께)·반박 7일·청문 30일 |\n\n한계도 적어 둔다. 확인한 것은 연방관보 게시문이고, 예비판정 근거를 담은 예비결정 메모는 ACCESS 회원용이라 열람하지 못했다. 한국 기업별 회사 세율, 태국 공장별 한국산 냉연강판 투입 비중, 2026년 태국의 대미 수출 월별 숫자는 확인하지 못했다. HS 7210·7209 네 자리 코드는 명령의 품목(HTSUS 10자리)과 범위가 달라 참고값으로만 읽어야 한다. 청산정지와 현금예치는 상무부가 별도 통지를 낼 때까지 유지된다(미국 상무부, 12월 18일).\n\n### 자주 묻는 질문\n\n**Q. 이번 예비판정으로 어떤 물량이 관세 대상이 되나요?**\nA. 한국산 냉연강판(CRS)을 원료로 태국에서 완성해 미국으로 보내는 내식성 강판(CORE)입니다. 2026년 4월 2일 이후 미국에 반입되거나 보세창고에서 나온 미청산 물량부터 청산이 정지되고 현금예치금이 부과됩니다.\n\n**Q. 세율은 얼마인가요?**\nA. 회사별 세율이 이미 있는 업체는 그 세율을 적용받고, 없으면 반덤핑 \"기타 업체\" 세율 8.31%와 상계관세 1.19%를 합쳐 9.50%를 현금예치합니다. 토요경제는 수입 신고가격 1,000만 달러당 95만 달러가 묶이는 것으로 계산했습니다.\n\n**Q. 한국산 냉연강판을 쓰지 않은 태국 제품은 어떻게 하나요?**\nA. 수입자와 수출자가 각각 인증서를 작성하고 상업송장·원산지 증빙·생산기록을 갖춰 ACE DIS에 제출하면 청산정지와 현금예치에서 빠집니다. 2026년 4월 2일~12월 18일 반입분은 2027년 1월 13일까지, 이후 반입분은 입항신고 요약 접수 시점까지 마쳐야 합니다.\n\n**Q. 이미 확정된 판정인가요?**\nA. 아닙니다. 12월 18일 게시된 예비판정입니다. 게재일부터 14일 안에 의견서, 7일 안에 반박서를 낼 수 있고 30일 안에 청문을 신청할 수 있습니다. 청산정지와 현금예치 요구는 상무부가 별도 통지를 낼 때까지 유지됩니다.\n\n**Q. 태국산 도금강판 전체가 미국에서 막히나요?**\nA. 아닙니다. 판정은 국가 단위로 이뤄졌지만 대상은 한국산 냉연강판으로 태국에서 완성한 CORE입니다. 한국산이 아닌 냉연강판을 쓴 제품은 인증 요건을 갖추면 청산정지와 예치금에서 제외됩니다. 다만 인증 요건을 못 채우거나 검증을 거부하면 해당 물량 전체가 명령 범위에 들어간 것으로 처리될 수 있습니다.",
+  "factCheck": {
+   "title": "팩트체크 & 출처",
+   "note": "1차 자료 대조로 확인한 것: 연방관보 91 FR 83795(문서번호 2026-25746, 2026-12-18 게재, 2026-12-14 서명, 2026-12-17 적용) — 태국에서 한국산 냉연강판(CRS)으로 완성한 CORE가 한국산 CORE 반덤핑·상계관세 명령을 국가 단위로 우회한다는 예비 긍정판정. 조사 개시 2026-03-30, 연방관보 91 FR 16641(2026-04-02), 청원은 뉴코어·스틸다이내믹스 2026-02-26. 의무응답자: POSCO Coated Steel (Thailand)와 Shin Steel (Thailand) 2026-04-29 선정, KG Steel (Thailand) 2026-08-25 추가. 시한 연장 2026-08-24(→11-30), 2026-11-30(→12-14). 청산정지·현금예치: 2026-04-02 이후 반입·보세창고 반출 미청산 물량. 회사별 세율이 없으면 반덤핑 기타 업체 세율 8.31%·상계관세 1.19%, 합계 9.50%(편집실 계산). ACE 제3국 사건번호 A-549-878·C-549-879. 2026-04-02~게재일 사이 유형 01로 신고된 미청산 물량은 사후정정(PSC)으로 유형 03 전환 후 새 사건번호로 신고·예치. 인증: 수입자는 입항신고 요약 시점, 수출자는 선적 시점까지 인증서를 작성, 인증서·상업송장·원산지(또는 원재료) 증빙을 ACE DIS에 제출해야 청산정지·현금예치 제외. 보관은 마지막 반입일부터 5년 또는 관련 소송 종결 후 3년 중 늦은 날까지, 허위 기재는 18 U.S.C. 1001 대상. 기한: 게재문 본문 두 곳에 'January 13, 2026'으로 인쇄돼 있으나 같은 문서 부록 III 인증서 문구는 'January 13, 2027'이며, 글로벌이코노믹·뉴스센터·토요경제도 2027-01-13으로 보도 → 2027-01-13 채택. 의견서 게재 후 14일(2026-12-18+14일=2027-01-01께), 반박 7일, 청문 신청 30일, ITC 통보 후 60일 의견. 청산정지·현금예치 요구는 별도 통지까지 유지. 2016-07-25 명령: 반덤핑 81 FR 48390 — 동국제강·유니온스틸 8.75%, 현대제철 47.80%, 기타 업체 28.28%. 상계관세 81 FR 48387 — 유니온스틸·동국제강 0.72%(de minimis 제외), 동부제강·기타 업체 1.19%. 2018-08-08 수정(83 FR 39054): 현대제철 마진 7.89%(현금예치 7.88%), 기타 업체 마진 8.32%, 수출보조금 0.01% 차감 후 기타 업체 현금예치율 8.31%(2018-07-02 발효). 재심: 2024-2025 예비(91 FR 64342, 2026-10-08) KG동부제강 23.40%·동국씨엠·아주스틸 19.43%·미선정 20.58%; 2023-2024 최종(2026-09691, 2026-05-14) 동국·현대제철 0.00%; 2023 상계관세 최종(2026-14026, 2026-07-13) 현대제철 1.28%·KG동부제강 5.34%·POSCO 등 2.88%. 비교 사례: 중국산 부품의 태국 우회 조사 2026-07-06 개시(91 FR 40969) — 2026-12-22 현재 연방관보 예비판정 없음. 중국산·베트남산 냉연의 인도네시아 우회 조사(91 FR 14533·14530, 2026-03-25 개시)는 2026-11-24 예비 부정판정(91 FR 75824·75830). 무역통계: KoreaTradeData(한국 관세청 data.go.kr 정리, 2026-12-22 조회) — 2026-11 대미 HS 7210 1억 1,450만 달러·101,447톤(전월 +52.8%, 전년 +199.0%), 12개월 7억 8,490만 달러(+46.6%)·13.5%·1위(1년 전 4위), 12개월 평균 kg당 1.05달러(전년 1.22달러, −14.1%); 대태국 HS 7209 12개월 2억 9,330만 달러(+2.5%)·13.9%·2위(일본 3억 3,690만·16.0%), 11월 35,527톤·2,030만 달러(−11.0% YoY), 7월 48,055톤·5,280만 달러(+114.0% YoY); 대태국 HS 7210 12개월 2억 1,360만 달러(−6.1%), 11월 −39.7% YoY. UN Comtrade(공개 미리보기 API, 2026-12-22 조회): 태국→미국 HS 7210 2024년 12,388톤·1,810만 달러 → 2025년 40,612톤·3,988만 달러(3.3배, 편집실 계산); 한국→미국 HS 7210 2024년 443,508톤·5억 8,820만 달러 → 2025년 467,439톤·5억 6,230만 달러. 한국→태국 HS 7209 470,020톤·2억 8,420만 달러(2025), HS 7210 227,263톤·2억 3,340만 달러(2025). POSCO-TCS: 글로벌이코노믹 사진 설명·POSCO-TCS 자료로 태국 라용주 아마타시티 산업공단, 자동차·가전용 용융아연도금강판 연산 45만 톤. 편집실 계산: 8.31+1.19=9.50%, 1,000만 달러×9.50%=95만 달러, 40,612÷12,388=3.28배, 2026-12-18+14일=2027-01-01. 표기 차이·확인 못 한 것: ① 연방관보 본문의 'January 13, 2026'은 부록 III('January 13, 2027')와 다른 인쇄 오류로 판단해 2027-01-13으로 적고 본문·표에 병기했다. ② 8.31%는 현금예치율이며 2018년 개정 기타 업체 덤핑마진은 8.32%다(수출보조금 0.01% 차감). ③ 토요경제가 계산한 1,000만 달러당 95만 달러는 예시이며 실제 과세 기준·회사별 세율에 따라 달라진다. ④ 예비결정 메모(Preliminary Decision Memorandum)는 ACCESS 회원용이라 열람하지 못해 우회 판단의 세부 근거(5개 요건별 분석)는 확인하지 못했다. ⑤ 한국 기업별 회사 세율, 태국 공장별 한국산 냉연강판 투입 비중, 한국산 CORE의 대미 수출 중 태국 경유 비중, 2026년 태국의 대미 월별 수출은 확인하지 못했다. ⑥ HS 7210 네 자리에는 명령 제외 품목(주석·납도금 등)이 일부 포함되고, HS 7209는 냉연강판 전체라 명령의 HTSUS 10자리 범위와 같지 않다. ⑦ 한국신용신문의 '10월 연례재심 20% 안팎'은 연방관보 2026-20698의 예비 결과(KG동부제강 23.40%·동국씨엠 19.43%·미선정 20.58%)로 확인된다. ⑧ 최종판정, 실제 정산·환급 결과는 아직 없다. 한계: 2026-12-22 기준 연방관보 게시문과 공개 무역통계로 작성했다. 대표 사진은 images 명령으로 만든 실사 포토저널리즘 이미지(태국 도금강판 공장의 냉연 코일·연속 용융아연도금 설비·안전조끼 작업자 2명·항만 크레인)이고 특정 현장·인물 사진이 아니다. 도표는 연방관보 수치와 KoreaTradeData·UN Comtrade 통계로 Pillow로 직접 작성했다(1600×900)."
+  },
+  "sources": [
+   {
+    "name": "미국 상무부(연방관보) — Certain Corrosion-Resistant Steel Products From the Republic of Korea: Preliminary Affirmative Determination of Circumvention of the Antidumping Duty and Countervailing Duty Orders (91 FR 83795, 문서번호 2026-25746)",
+    "date": "2026-12-18",
+    "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25746/certain-corrosion-resistant-steel-products-from-the-republic-of-korea-preliminary-affirmative",
+    "note": "태국에서 한국산 냉연강판(CRS)으로 완성한 내식성 강판(CORE)이 한국산 CORE 반덤핑·상계관세 명령을 국가 단위로 우회한다는 예비 긍정판정. 서명 12-14, 게재 12-18, 효력 기준일 12-17. 조사 개시 2026-03-30(연방관보 2026-04-02, 91 FR 16641). 의무응답자: POSCO Coated Steel (Thailand)·Shin Steel (Thailand)(2026-04-29 선정), KG Steel (Thailand)(2026-08-25 추가). 시한 연장 8-24→11-30, 11-30→12-14. 청산정지·현금예치: 2026-04-02 이후 반입·미청산 물량. 회사별 세율이 없으면 반덤핑 기타 업체 세율 8.31%, 상계관세 1.19%. ACE 제3국 사건번호 A-549-878·C-549-879. 4-02~게재일 사이 유형 01 신고 미청산 물량은 사후정정(PSC)으로 유형 03 전환 후 새 사건번호로 신고·예치. 수입자·수출자 인증서(한국산 CRS 미사용 증명) 제출 시 제외, 인증서·증빙 5년 또는 소송 종결 후 3년 보관, 허위 기재 18 U.S.C. 1001. 4-02~12-18 반입분 인증 기한은 본문 두 곳에 'January 13, 2026'으로 적혔으나 같은 문서 부록 III 인증서 문구는 'January 13, 2027'. 의견서 게재 후 14일, 반박 7일, 청문 신청 30일, ITC 통보 후 60일 의견. 청산정지 요구는 별도 통지까지 유지."
+   },
+   {
+    "name": "미국 상무부(연방관보) — Certain Corrosion-Resistant Steel Products from the Republic of Korea: Initiation of Circumvention Inquiry on the Antidumping and Countervailing Duty Orders (91 FR 16641, 문서번호 2026-06449)",
+    "date": "2026-04-02",
+    "url": "https://www.federalregister.gov/documents/2026/04/02/2026-06449/certain-corrosion-resistant-steel-products-from-the-republic-of-korea-initiation-of-circumvention",
+    "note": "뉴코어(Nucor)·스틸다이내믹스(Steel Dynamics)의 2026-02-26 청원으로 2026-03-30 국가 단위 우회수출 조사 개시, 4-02 연방관보 게재. 조사 대상: 태국에서 한국산 부품으로 완성해 미국으로 보내는 CORE."
+   },
+   {
+    "name": "미국 상무부(연방관보) — Certain Corrosion-Resistant Steel Products From India, Italy, the People's Republic of China, the Republic of Korea and Taiwan: Amended Final Affirmative Antidumping Determination for India and Taiwan, and Antidumping Duty Orders (81 FR 48390, 문서번호 2016-17557)",
+    "date": "2016-07-25",
+    "url": "https://www.federalregister.gov/documents/2016/07/25/2016-17557/certain-corrosion-resistant-steel-products-from-india-italy-the-peoples-republic-of-china-the",
+    "note": "한국산 CORE 반덤핑 명령(2016-07-25). 한국 덤핑마진: 동국제강·유니온스틸 8.75%, 현대제철 47.80%, 기타 업체 28.28%. 품목 범위: 아연·알루미늄·아연-알루미늄·니켈·철계 합금 등 방식성 금속으로 도금·피복한 평판 압연 강재(코일 폭 12.7mm 이상 등), HTSUS 7210.30~7212.60 등."
+   },
+   {
+    "name": "미국 상무부(연방관보) — Certain Corrosion-Resistant Steel Products From India, Italy, Republic of Korea and the People's Republic of China: Countervailing Duty Order (81 FR 48387, 문서번호 2016-17563)",
+    "date": "2016-07-25",
+    "url": "https://www.federalregister.gov/documents/2016/07/25/2016-17563/certain-corrosion-resistant-steel-products-from-india-italy-republic-of-korea-and-the-peoples",
+    "note": "한국산 CORE 상계관세 명령. 한국 세율: 유니온스틸·동국제강 0.72%(de minimis 제외), 동부제강 1.19%, 기타 업체 1.19%."
+   },
+   {
+    "name": "미국 상무부(연방관보) — Certain Corrosion-Resistant Steel Products From the Republic of Korea: Notice of Court Decision Not in Harmony With Final Determination of Investigation and Notice of Amended Final Results (83 FR 39054, 문서번호 2018-16898)",
+    "date": "2018-08-08",
+    "url": "https://www.federalregister.gov/documents/2018/08/08/2018-16898/certain-corrosion-resistant-steel-products-from-the-republic-of-korea-notice-of-court-decision-not",
+    "note": "2018-06-22 CIT 판결 뒤 현대제철 덤핑마진 7.89%(현금예치 7.88%), 기타 업체 마진 8.32%로 개정. 수출보조금 0.01%를 뺀 기타 업체 현금예치율은 8.31%(2018-07-02 발효)."
+   },
+   {
+    "name": "미국 상무부(연방관보) — Certain Corrosion-Resistant Steel Products From the Republic of Korea: Preliminary Results and Rescission, in Part, of Antidumping Duty Administrative Review; 2024-2025 (91 FR 64342, 문서번호 2026-20698)",
+    "date": "2026-10-08",
+    "url": "https://www.federalregister.gov/documents/2026/10/08/2026-20698/certain-corrosion-resistant-steel-products-from-the-republic-of-korea-preliminary-results-and",
+    "note": "검토기간 2024-07-01~2025-06-30. 예비 결과: KG Dongbu Steel 23.40%, Dongkuk Coated Metal·Aju Steel 19.43%, 미선정 업체 20.58%."
+   },
+   {
+    "name": "미국 상무부(연방관보) — Certain Corrosion-Resistant Steel Products From the Republic of Korea: Final Results and Rescission, in Part, of Antidumping Duty Administrative Review; 2023-2024 (91 FR 27252, 문서번호 2026-09691)",
+    "date": "2026-05-14",
+    "url": "https://www.federalregister.gov/documents/2026/05/14/2026-09691/certain-corrosion-resistant-steel-products-from-the-republic-of-korea-final-results-and-rescission",
+    "note": "최종 결과: 동국·현대제철 모두 0.00%, 미선정 업체 0.00%. 수취인 불명 유사 거래의 미청산 물량에는 조사 단계 기타 업체 세율 8.31% 적용."
+   },
+   {
+    "name": "미국 상무부(연방관보) — Certain Corrosion-Resistant Steel Products From the Republic of Korea: Final Results of Countervailing Duty Administrative Review; 2023 (91 FR 42930, 문서번호 2026-14026)",
+    "date": "2026-07-13",
+    "url": "https://www.federalregister.gov/documents/2026/07/13/2026-14026/certain-corrosion-resistant-steel-products-from-the-republic-of-korea-final-results-of",
+    "note": "2023년 상계관세 재심 최종: 현대제철 1.28%, KG동부제강·KG스틸 5.34%, 미선정(POSCO·POSCO Coated & Color Steel·POSCO International·POSCO Steeleon·SeAH Coated Metal·SeAH Steel) 2.88%."
+   },
+   {
+    "name": "미국 상무부(연방관보) — Certain Corrosion-Resistant Steel Products From the People's Republic of China: Initiation of Circumvention Inquiry on the Antidumping and Countervailing Duty Orders (91 FR 40969, 문서번호 2026-13607)",
+    "date": "2026-07-06",
+    "url": "https://www.federalregister.gov/documents/2026/07/06/2026-13607/certain-corrosion-resistant-steel-products-from-the-peoples-republic-of-china-initiation-of",
+    "note": "중국산 부품을 써서 태국에서 완성한 CORE의 우회수출 조사(2026-07-06 개시, 뉴코어·스틸다이내믹스 청원). 2026-12-22 현재 연방관보에 예비판정 게재 없음."
+   },
+   {
+    "name": "미국 상무부(연방관보) — Certain Corrosion-Resistant Steel Products From the People's Republic of China: Preliminary Negative Determination of Circumvention of the Antidumping Duty and Countervailing Duty Orders (91 FR 75824, 문서번호 2026-23942)",
+    "date": "2026-11-24",
+    "url": "https://www.federalregister.gov/documents/2026/11/24/2026-23942/certain-corrosion-resistant-steel-products-from-the-peoples-republic-of-china-preliminary-negative",
+    "note": "중국산 열연·냉연강판(HRS·CRS)을 써서 인도네시아에서 완성한 CORE는 우회가 아니라는 국가 단위 예비 부정판정. 조사기간 2021-01-01~2025-12-31."
+   },
+   {
+    "name": "미국 상무부(연방관보) — Certain Corrosion-Resistant Steel Products From the Socialist Republic of Vietnam: Preliminary Negative Determination of Circumvention of the Antidumping Duty and Countervailing Duty Orders (91 FR 75830, 문서번호 2026-23944)",
+    "date": "2026-11-24",
+    "url": "https://www.federalregister.gov/documents/2026/11/24/2026-23944/certain-corrosion-resistant-steel-products-from-the-socialist-republic-of-vietnam-preliminary",
+    "note": "베트남산 냉연강판(CRS)을 써서 인도네시아에서 완성한 CORE는 우회가 아니라는 예비 부정판정. 조사기간 2025-01-01~2025-12-31."
+   },
+   {
+    "name": "KoreaTradeData — South Korea exports of flat-rolled iron or non-alloy steel, coated or plated (HS 7210) to the United States (한국 관세청 data.go.kr 정리)",
+    "date": "2026-12-22",
+    "url": "https://koreatradedata.com/trade/7210-us/",
+    "note": "2026년 11월 대미 HS 7210 수출 1억 1,450만 달러(전월 +52.8%, 전년 +199.0%), 101,447톤, kg당 1.13달러. 12개월 7억 8,490만 달러(전년 5억 3,560만 달러 대비 +46.6%), 한국 HS 7210 수출의 13.5%로 1위 시장(1년 전 4위), 12개월 평균 kg당 1.05달러(전년 1.22달러 대비 −14.1%). 월별(달러): 2025-11 3,830만, 2026-01 5,480만, 02 4,250만, 03 6,040만, 04 6,410만, 05 4,370만, 06 6,000만, 07 7,050만, 08 6,760만, 09 7,710만, 10 7,490만, 11 1억 1,450만. 월별 물량(톤): 2025-11 33,796, 2026-01 51,697, 02 39,228, 03 57,853, 04 59,398, 05 45,776, 06 62,119, 07 72,948, 08 66,087, 09 71,623, 10 68,238, 11 101,447. 페이지 표기 최신월 2026-11."
+   },
+   {
+    "name": "KoreaTradeData — South Korea exports of flat-rolled iron or non-alloy steel, coated or plated (HS 7210) to Thailand",
+    "date": "2026-12-22",
+    "url": "https://koreatradedata.com/trade/7210-th/",
+    "note": "2026년 11월 대태국 HS 7210 수출 1,150만 달러(전월 −7.6%, 전년 −39.7%), 11,550톤, kg당 1.00달러. 12개월 2억 1,360만 달러(전년 2억 2,740만 달러 대비 −6.1%), 3.7%, 7위 시장."
+   },
+   {
+    "name": "KoreaTradeData — South Korea exports of flat-rolled iron or non-alloy steel, cold-rolled (HS 7209) to Thailand",
+    "date": "2026-12-22",
+    "url": "https://koreatradedata.com/trade/7209-th/",
+    "note": "2026년 11월 대태국 HS 7209 수출 2,030만 달러(전월 +2.2%, 전년 −11.0%), 35,527톤, kg당 0.57달러. 12개월 2억 9,330만 달러(전년 2억 8,620만 달러 대비 +2.5%), 13.9%, 48개국 중 2위(일본 3억 3,690만 달러·16.0%에 이어). 2026년 7월 5,280만 달러·48,055톤(전년 +114.0%, kg당 1.10달러), 8월 4만 702톤·2,490만, 9월 39,488톤·2,310만, 10월 34,359톤·1,990만, 11월 35,527톤·2,030만."
+   },
+   {
+    "name": "KoreaTradeData — South Korea exports of flat-rolled iron or non-alloy steel, cold-rolled (HS 7209) to the United States",
+    "date": "2026-12-22",
+    "url": "https://koreatradedata.com/trade/7209-us/",
+    "note": "2026년 11월 대미 HS 7209 1,930만 달러(+44.7% MoM, +155.5% YoY), 25,751톤. 12개월 1억 2,280만 달러(+75.1%)."
+   },
+   {
+    "name": "UN Comtrade — Thailand exports of HS 7210 to the United States, 2021-2025 (공개 미리보기 API)",
+    "date": "2026-12-22",
+    "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=764&period=2025&partnerCode=842&cmdCode=7210&flowCode=X",
+    "note": "태국→미국 HS 7210 수출: 2021년 13,408톤·2,290만 달러, 2022년 12,363톤·2,660만 달러, 2023년 8,814톤·1,400만 달러, 2024년 12,388톤·1,810만 달러, 2025년 40,612톤·3,988만 달러(2024년 대비 3.3배). 2026년 월별 자료는 미리보기 API에서 조회되지 않음."
+   },
+   {
+    "name": "UN Comtrade — Korea exports of HS 7210 to the United States and HS 7209 to Thailand, 2024-2025 (공개 미리보기 API)",
+    "date": "2026-12-22",
+    "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=410&period=2025&partnerCode=842&cmdCode=7210&flowCode=X",
+    "note": "한국→미국 HS 7210: 2024년 443,508톤·5억 8,820만 달러, 2025년 467,439톤·5억 6,230만 달러. 한국→태국 HS 7209: 2024년 373,557톤·2억 5,700만 달러, 2025년 470,020톤·2억 8,420만 달러. 한국→태국 HS 7210: 2024년 211,182톤·2억 2,900만 달러, 2025년 227,263톤·2억 3,340만 달러. 중국→태국 HS 7209: 2025년 50,019톤·2,890만 달러."
+   },
+   {
+    "name": "글로벌이코노믹 — 미국 상무부, 한국산 냉연강판 사용 태국산 내식성 철강 우회수출 예비판정 (2026-12-19 19:32)",
+    "date": "2026-12-19",
+    "url": "https://www.g-enews.com/article/World/2026/12/2026121919164455842bd56fbc3c_1",
+    "note": "상무부 3개 태국법인 의무조사 지정, 8.31%+1.19%=9.50%, 과거 반입분 인증서 기한 2027년 1월 13일, 의견서 14일·반박 7일·청문 30일·ITC 60일. 사진 설명에 POSCO-TCS가 태국 라용주 아마타시티 산업공단에서 자동차·가전용 용융아연도금강판을 연산 45만 톤 규모로 생산한다고 적음."
+   },
+   {
+    "name": "토요경제 — 美, 한국산 냉연 쓴 태국 도금강판 우회수출 예비판정…포스코·KG스틸 영향권 (2026-12-18 00:34)",
+    "date": "2026-12-18",
+    "url": "https://sateconomy.co.kr/news/view/1065540874685621",
+    "note": "연방관보 사전 공개 문서 분석. 의무응답자 3사, 4-02 이후 미청산 물량 청산정지, 개별 세율 없으면 8.31%+1.19%=9.50%, 수입 신고가격 1,000만 달러당 95만 달러가 묶인다고 계산. 한국산 냉연강판을 쓰지 않은 태국산도 원산지 증빙·인증서 제출."
+   },
+   {
+    "name": "뉴스센터 — 포스코·KG스틸 태국 법인, 美 상무부 '도금강판 우회수출' 예비 긍정판정…2026년 4월 2일 이후 반입분 관세 청산 정지 (2026-12-18 11:43)",
+    "date": "2026-12-18",
+    "url": "https://www.newscenterkorea.com/news/articleView.html?idxno=3431",
+    "note": "문서번호 2026-25746·사건번호 A-580-878·C-580-879. 2026-12-18까지 반입분 인증 기한 2027-01-13. 개별 세율 없으면 반덤핑 8.31%·상계관세 1.19% 현금예치, ACE 새 사건번호 A-549-878·C-549-879. 의견서 14일·반박 7일·청문 30일·ITC 60일."
+   },
+   {
+    "name": "한국신용신문 — \"태국 우회수출 맞다\" 美, 포스코·KG스틸 '통관보류' 철퇴 (2026-12-18 09:07)",
+    "date": "2026-12-18",
+    "url": "https://www.creditnews.kr/news/articleView.html?idxno=33949",
+    "note": "미국 상무부 예비 긍정판정 보도. 뉴코어·스틸다이내믹스가 우회수출 의혹을 제기해 조사를 요청했다고 전함. 지난 10월 연례재심 예비판정에서 주요 한국 철강사에 20% 안팎의 덤핑마진이 산정됐다고 언급(연방관보 2026-20698에서 KG동부제강 23.40%·동국씨엠 19.43%·미선정 20.58% 확인)."
+   },
+   {
+    "name": "Steel Market Update — US says CORE from Thailand is evading import duties (2026-12-18)",
+    "date": "2026-12-18",
+    "url": "https://www.steelmarketupdate.com/2026/12/18/us-says-core-from-thailand-is-evading-import-duties/",
+    "note": "상무부가 태국에서 한국산 냉연강판으로 완성한 CORE가 한국산 CORE 반덤핑·상계관세 명령을 우회한다고 예비 판정. 회사별 세율이 없는 업체는 기타 업체 세율 반덤핑 8.31%·상계관세 1.19%."
+   },
+   {
+    "name": "Sandler, Travis & Rosenberg, P.A. (STR Trade Report) — AD/CVD News: Corrosion-Resistant Steel, Printing Plates, Steel Cylinders, Steel Racks, Pipe (2026-12-18)",
+    "date": "2026-12-18",
+    "url": "https://www.strtrade.com/trade-news-resources/str-trade-report/december/ad-cvd-news-corrosion-resistant-steel-printing-plates-steel-cylinders-steel-racks-pipe",
+    "note": "상무부 예비판정: 태국에서 한국산 냉연강판으로 완성한 CORE가 한국산 CORE 반덤핑·상계관세 명령을 우회, 2026-04-02 이후 반입·보세창고 반출 물량에 새 현금예치 요건."
+   }
+  ]
+ },
+ {
   "id": "ppi-129-27-nov-20261222",
   "category": "economy",
   "title": "생산자물가 129.27 — 0.4% 하락, 49.1%와 274.1%",
