@@ -7,6 +7,11 @@
 (function () {
   'use strict';
 
+  /* [2026-12-23] 사용자 요청: 전 페이지 하단 SEA 미니 플레이어 숨김(비활성화).
+     원본 로직·곡 목록은 그대로 보존합니다. 다시 켜려면 아래 값을 true 로 바꾸세요. */
+  var SEA_PLAYER_ENABLED = false;
+  if (!SEA_PLAYER_ENABLED) return;
+
   var path = location.pathname;
   var seaPage = /(^|\/)(sea|sea-photobook|sea-stickers|sea-worldtour)\.html$/.test(path) || /\/sea(\/|$)/.test(path);
   /* SEA 페이지로 다시 들으러 오면 닫아 둔 미니 플레이어를 살립니다 */

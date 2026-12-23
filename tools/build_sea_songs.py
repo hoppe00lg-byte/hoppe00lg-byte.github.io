@@ -252,10 +252,6 @@ def footer(lang):
   </div>
 </footer>
 <script src="{p}assets/js/sea-song.js?v={VER}" defer></script>
-<!-- IB:SEA-PLAYER -->
-<link rel="stylesheet" href="{p}assets/css/sea-player.css?v={VER}">
-<script src="{p}assets/js/sea-player.js?v={VER}" defer></script>
-<!-- /IB:SEA-PLAYER -->
 </body>
 </html>
 """

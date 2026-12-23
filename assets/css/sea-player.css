@@ -173,3 +173,11 @@
   .sea-reco__cv{max-width:none}
   .sea-reco__go{flex-direction:row;flex-wrap:wrap;margin:4px 0 0}
 }
+
+/* [2026-12-23] 사용자 요청: 전 페이지 하단 SEA 미니 플레이어 숨김.
+   JS(sea-player.js)에서도 생성하지 않지만, 캐시된 구버전 JS가 돌더라도 보이지 않도록 CSS로도 막습니다. */
+section.sp{
+  display:none !important;
+  visibility:hidden !important;
+  pointer-events:none !important;
+}

@@ -11,6 +11,9 @@
 import os, re, sys
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+# [2026-12-23] 사용자 요청: 전 페이지 SEA 미니 플레이어 숨김 — 자동 삽입 중단.
+# 다시 켜려면 이 값을 True 로 바꾸세요(원본 코드·곡 목록은 그대로 보존).
+SEA_PLAYER_INJECTION_ENABLED = False
 VER = "20261217d"
 MARK = "<!-- IB:SEA-PLAYER -->"
 END = "<!-- /IB:SEA-PLAYER -->"
@@ -32,6 +35,9 @@ def snippet(path):
 
 
 def main():
+    if not SEA_PLAYER_INJECTION_ENABLED:
+        print("SEA 미니 플레이어 삽입 비활성화됨 (2026-12-23) — 건너뜁니다.")
+        return
     check = "--check" in sys.argv
     changed = skipped = 0
     for dirpath, dirnames, filenames in os.walk(ROOT):
