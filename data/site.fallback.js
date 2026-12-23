@@ -91,6 +91,10 @@ window.__SITE__ = {
  ],
  "ticker": [
   {
+   "text": "청구서 — CCSI 102.0, 집값 기대 12p 급락과 8개월 최저",
+   "articleId": "korea-consumer-sentiment-house-price-dec-2026-20261224"
+  },
+  {
    "text": "산업 데일리 12선 — 근원 PCE 3.4%·1월 인상 85%, 미중 휴전 7/10 연장, 코스피 +0.97%",
    "articleId": "industry-daily-12-20261224"
   },
@@ -101,10 +105,6 @@ window.__SITE__ = {
   {
    "text": "산업 데일리 12선 — 반도체 237% 수출·5,290, 美 하원 수출통제 331-0",
    "articleId": "industry-daily-12-20261222"
-  },
-  {
-   "text": "주간 원자재 — 유가 +6%인데 나프타 −4.8%, 중국 PP는 +5.9%",
-   "articleId": "weekly-commodities-2026-12-21"
   }
  ],
  "editorNote": {

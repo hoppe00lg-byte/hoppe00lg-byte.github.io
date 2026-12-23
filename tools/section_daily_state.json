@@ -1,35 +1,27 @@
 {
  "note": "섹션별 매일 발행 기록 — 워크플로(tools/section_daily.py)가 커밋한다. 러너가 사라져도 남는다. sections=오늘 섹션별 기사 ID · budget=UTC 날짜별 모델 토큰 사용량(Groq 무료 한도 200,000/모델) · dead=그날 소진된 모델 · used=같은 사건을 다시 쓰지 않도록 기록한 근거 URL.",
  "sections": {
-  "2026-12-18": {
-   "economy": "cpi-basket-ai-mala-2026-20261218"
-  },
   "2026-12-19": {
    "economy": "cpi-revision-ai-subscription-2026-20261219"
+  },
+  "2026-12-24": {
+   "economy": "korea-consumer-sentiment-house-price-dec-2026-20261224"
   }
  },
  "budget": {
-  "2026-12-18": {
-   "openai/gpt-oss-120b": 11813,
-   "openai/gpt-oss-20b": 6567,
-   "qwen/qwen3.8-27b": 40704
-  },
   "2026-12-19": {
    "openai/gpt-oss-120b": 4463,
    "openai/gpt-oss-20b": 5688,
    "qwen/qwen3.8-27b": 36184
+  },
+  "2026-12-23": {
+   "openai/gpt-oss-120b": 18260,
+   "openai/gpt-oss-20b": 16806,
+   "qwen/qwen3.8-27b": 32764
   }
  },
  "dead": {},
  "used": {
-  "2026-12-18": {
-   "economy": [
-    "https://www.hani.co.kr/arti/economy/economy_general/1292635.html",
-    "https://www.yna.co.kr/view/AKR20261218058051002",
-    "https://www.yna.co.kr/view/AKR20261218063000002",
-    "https://www.mk.co.kr/news/stock/12237724"
-   ]
-  },
   "2026-12-19": {
    "economy": [
     "https://www.hani.co.kr/arti/economy/economy_general/1292635.html",
@@ -37,8 +29,16 @@
     "https://www.theguardian.com/us-news/2026/dec/18/lina-khan-blue-wave-consumer-protections",
     "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm"
    ]
+  },
+  "2026-12-24": {
+   "economy": [
+    "https://www.mk.co.kr/news/economy/12241894",
+    "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+    "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+    "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm"
+   ]
   }
  },
  "runs": [],
- "last_run": "2026-12-19T14:52:04+09:00"
+ "last_run": "2026-12-24T08:05:51+09:00"
 }
