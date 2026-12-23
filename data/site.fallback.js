@@ -91,6 +91,10 @@ window.__SITE__ = {
  ],
  "ticker": [
   {
+   "text": "산업 데일리 12선 — 근원 PCE 3.4%·1월 인상 85%, 미중 휴전 7/10 연장, 코스피 +0.97%",
+   "articleId": "industry-daily-12-20261224"
+  },
+  {
    "text": "산업 데일리 12선 — 코스피 -2.21%·삼전 3.6%↓, 2027 성장률 3.9%·50조",
    "articleId": "industry-daily-12-20261223"
   },
@@ -101,10 +105,6 @@ window.__SITE__ = {
   {
    "text": "주간 원자재 — 유가 +6%인데 나프타 −4.8%, 중국 PP는 +5.9%",
    "articleId": "weekly-commodities-2026-12-21"
-  },
-  {
-   "text": "산업 데일리 12선 — 21일 수출·LPR·앤트로픽 나스닥100 편입",
-   "articleId": "industry-daily-12-20261221"
   }
  ],
  "editorNote": {
