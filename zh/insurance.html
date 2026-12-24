@@ -245,6 +245,7 @@
           <a href="rent-credit.html" data-nav-key="rentcredit">月租税额扣除</a>
           <a href="pension-credit.html" data-nav-key="pensioncredit">养老储蓄·IRP税额扣除</a>
           <a href="donation-credit.html" data-nav-key="donationcredit">捐赠税额扣除</a>
+          <a href="education-credit.html" data-nav-key="educationcredit">教育费税额扣除</a>
           <a href="insurance.html" data-nav-key="insurance" class="is-active" aria-current="page">实损·车险计算器</a>
           <a href="law.html" data-nav-key="law">法律·合同·催告书</a>
           <a href="forms.html" data-nav-key="forms">表单·电子签名 138种</a>
@@ -465,57 +466,57 @@
             <div class="in-kpis in-kpis--3">
               <div class="in-kpi">
                 <span class="k">维持</span>
-                <span class="v" id="sil-kpi-keep">0 韩元</span>
+                <span class="v" id="sil-kpi-keep">0韩元</span>
                 <span class="d" id="sil-kpi-keep-d">保险费+免赔额</span>
               </div>
               <div class="in-kpi">
                 <span class="k">第四代 <em id="sil-kpi-g4-badge">注意</em></span>
-                <span class="v" id="sil-kpi-g4">0 韩元</span>
+                <span class="v" id="sil-kpi-g4">0韩元</span>
                 <span class="d" id="sil-kpi-g4-d">保险费+免赔额</span>
               </div>
               <div class="in-kpi in-kpi--hi">
                 <span class="k">转投第五代<em id="sil-kpi-g5-badge" hidden>−50% · 3年</em></span>
-                <span class="v" id="sil-kpi-g5">0 韩元</span>
+                <span class="v" id="sil-kpi-g5">0韩元</span>
                 <span class="d" id="sil-kpi-g5-d">保险费+免赔额</span>
               </div>
             </div>
 
             <div class="in-chart" aria-hidden="true">
               <div class="in-bar">
-                <div class="in-bar-head"><span id="sil-bar-keep-label">维持</span><b id="sil-bar-keep-total">0 韩元</b></div>
+                <div class="in-bar-head"><span id="sil-bar-keep-label">维持</span><b id="sil-bar-keep-total">0韩元</b></div>
                 <div class="in-bar-track">
                   <i class="seg seg-prem" id="sil-bar-keep-prem"></i>
                   <i class="seg seg-self" id="sil-bar-keep-self"></i>
                 </div>
                 <div class="in-bar-legend">
-                  <span><i class="dot dot-prem"></i>保险费 <b id="sil-bar-keep-prem-v">0 韩元</b></span>
-                  <span><i class="dot dot-self"></i>自付额 <b id="sil-bar-keep-self-v">0 韩元</b></span>
+                  <span><i class="dot dot-prem"></i>保险费 <b id="sil-bar-keep-prem-v">0韩元</b></span>
+                  <span><i class="dot dot-self"></i>自付额 <b id="sil-bar-keep-self-v">0韩元</b></span>
                 </div>
               </div>
               <div class="in-bar">
-                <div class="in-bar-head"><span>第四代</span><b id="sil-bar-g4-total">0 韩元</b></div>
+                <div class="in-bar-head"><span>第四代</span><b id="sil-bar-g4-total">0韩元</b></div>
                 <div class="in-bar-track">
                   <i class="seg seg-prem" id="sil-bar-g4-prem"></i>
                   <i class="seg seg-self" id="sil-bar-g4-self"></i>
                   <i class="seg seg-sur" id="sil-bar-g4-sur"></i>
                 </div>
                 <div class="in-bar-legend">
-                  <span><i class="dot dot-prem"></i>保险费 <b id="sil-bar-g4-prem-v">0 韩元</b></span>
-                  <span><i class="dot dot-self"></i>自付额 <b id="sil-bar-g4-self-v">0 韩元</b></span>
-                  <span><i class="dot dot-sur"></i>非福利附加费 <b id="sil-bar-g4-sur-v">0 韩元</b></span>
+                  <span><i class="dot dot-prem"></i>保险费 <b id="sil-bar-g4-prem-v">0韩元</b></span>
+                  <span><i class="dot dot-self"></i>自付额 <b id="sil-bar-g4-self-v">0韩元</b></span>
+                  <span><i class="dot dot-sur"></i>非福利附加费 <b id="sil-bar-g4-sur-v">0韩元</b></span>
                 </div>
               </div>
               <div class="in-bar">
-                <div class="in-bar-head"><span>第五代</span><b id="sil-bar-g5-total">0 韩元</b></div>
+                <div class="in-bar-head"><span>第五代</span><b id="sil-bar-g5-total">0韩元</b></div>
                 <div class="in-bar-track">
                   <i class="seg seg-prem" id="sil-bar-g5-prem"></i>
                   <i class="seg seg-self" id="sil-bar-g5-self"></i>
                   <i class="seg seg-sur" id="sil-bar-g5-sur"></i>
                 </div>
                 <div class="in-bar-legend">
-                  <span><i class="dot dot-prem"></i>保险费 <b id="sil-bar-g5-prem-v">0 韩元</b></span>
-                  <span><i class="dot dot-self"></i>自付额 <b id="sil-bar-g5-self-v">0 韩元</b></span>
-                  <span><i class="dot dot-sur"></i>非福利附加费 <b id="sil-bar-g5-sur-v">0 韩元</b></span>
+                  <span><i class="dot dot-prem"></i>保险费 <b id="sil-bar-g5-prem-v">0韩元</b></span>
+                  <span><i class="dot dot-self"></i>自付额 <b id="sil-bar-g5-self-v">0韩元</b></span>
+                  <span><i class="dot dot-sur"></i>非福利附加费 <b id="sil-bar-g5-sur-v">0韩元</b></span>
                 </div>
               </div>
             </div>
@@ -799,40 +800,40 @@
             <div class="in-kpis">
               <div class="in-kpi">
                 <span class="k">Disposal of own car · Money I pay</span>
-                <span class="v" id="car-kpi-own">0 韩元</span>
+                <span class="v" id="car-kpi-own">0韩元</span>
                 <span class="d" id="car-kpi-own-d">免赔额+3年附加保险费</span>
               </div>
               <div class="in-kpi">
                 <span class="k">慈悲处理·钱我付</span>
-                <span class="v" id="car-kpi-cash">0 韩元</span>
+                <span class="v" id="car-kpi-cash">0韩元</span>
                 <span class="d" id="car-kpi-cash-d">全额维修费用</span>
               </div>
               <div class="in-kpi in-kpi--diff">
                 <span class="k">差额</span>
-                <span class="v" id="car-kpi-diff">0 韩元</span>
+                <span class="v" id="car-kpi-diff">0韩元</span>
                 <span class="d" id="car-kpi-diff-d">—</span>
               </div>
             </div>
 
             <div class="in-chart" aria-hidden="true">
               <div class="in-bar">
-                <div class="in-bar-head"><span>自车险处理</span><b id="car-bar-own-total">0 韩元</b></div>
+                <div class="in-bar-head"><span>自车险处理</span><b id="car-bar-own-total">0韩元</b></div>
                 <div class="in-bar-track">
                   <i class="seg seg-prem" id="car-bar-own-prem"></i>
                   <i class="seg seg-self" id="car-bar-own-self"></i>
                 </div>
                 <div class="in-bar-legend">
-                  <span><i class="dot dot-prem"></i>三年追加保费 <b id="car-bar-own-prem-v">0 韩元</b></span>
-                  <span><i class="dot dot-self"></i>自付额 <b id="car-bar-own-self-v">0 韩元</b></span>
+                  <span><i class="dot dot-prem"></i>三年追加保费 <b id="car-bar-own-prem-v">0韩元</b></span>
+                  <span><i class="dot dot-self"></i>自付额 <b id="car-bar-own-self-v">0韩元</b></span>
                 </div>
               </div>
               <div class="in-bar">
-                <div class="in-bar-head"><span>自费处理</span><b id="car-bar-cash-total">0 韩元</b></div>
+                <div class="in-bar-head"><span>自费处理</span><b id="car-bar-cash-total">0韩元</b></div>
                 <div class="in-bar-track">
                   <i class="seg seg-self" id="car-bar-cash-self"></i>
                 </div>
                 <div class="in-bar-legend">
-                  <span><i class="dot dot-self"></i>维修费用 <b id="car-bar-cash-self-v">0 韩元</b></span>
+                  <span><i class="dot dot-self"></i>维修费用 <b id="car-bar-cash-self-v">0韩元</b></span>
                 </div>
               </div>
             </div>
@@ -929,6 +930,7 @@
           <li><a href="rent-credit.html">免费工具·月租税额扣除计算器（迁入日折算·2027上限）</a></li>
           <li><a href="pension-credit.html">免费工具 · 养老金储蓄 · IRP 税收扣除计算器（12 月 31 日截止，ISA 转换）</a></li>
           <li><a href="donation-credit.html">免费工具·捐赠扣税计算器（截止日期：12月31日，故乡爱心40%，结转10年）</a></li>
+          <li><a href="education-credit.html">免费工具 · 教育费税额扣除计算器（子女300万·900万·助学贷款）</a></li>
           <li><a href="biz.html">免费工具 · 个体经营者工具 9 种</a></li>
           <li><a href="seller.html">免费工具 · 卖家·营销工具 4 种</a></li>
           <li><a href="sea.html">官方后援艺人 · SEA</a></li>
