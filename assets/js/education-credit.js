@@ -341,6 +341,21 @@
     box.innerHTML = students.map(studentRow).join('');
   }
 
+  function syncStudents() {
+    var box = $('ec-stu-list');
+    if (!box) return;
+    var rows = box.querySelectorAll('.ec-stu');
+    for (var i = 0; i < rows.length && i < students.length; i++) {
+      var r = rows[i];
+      var t = r.querySelector('.ec-type');
+      if (t && TYPES[t.value]) students[i].type = t.value;
+      students[i].base = numEl(r.querySelector('.ec-amt'));
+      students[i].art = numEl(r.querySelector('.ec-art'));
+      students[i].uni = numEl(r.querySelector('.ec-uni'));
+      students[i].trip = numEl(r.querySelector('.ec-trip'));
+    }
+  }
+
   function readStudents() {
     var box = $('ec-stu-list');
     var out = [];
@@ -607,6 +622,7 @@
         var row = btn.closest('.ec-stu');
         var idx = row ? parseInt(row.getAttribute('data-i'), 10) : -1;
         if (idx >= 0 && idx < students.length) {
+          syncStudents();
           students.splice(idx, 1);
           renderStudents();
           calc();
@@ -615,6 +631,7 @@
     }
     var add = $('ec-add');
     if (add) add.addEventListener('click', function () {
+      syncStudents();
       students.push({ type: 'elem', base: 0, art: 0, uni: 0, trip: 0 });
       renderStudents();
       calc();
