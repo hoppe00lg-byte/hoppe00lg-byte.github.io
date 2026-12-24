@@ -61,6 +61,8 @@ CARDS_OUT = "cards-picks.json"
 GLOBAL_CAT_FILL = {
     "lux": "apparel",
     "electronics": "tech",
+    "camera": "tech",
+    "golf": "sports",
     "camping": "sports",
     "household": "custom",
     "lego": "sports",
