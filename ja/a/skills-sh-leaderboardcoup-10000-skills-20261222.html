@@ -57,10 +57,6 @@
 <link rel="alternate" hreflang="x-default" href="https://insightbriefnews.com/a/skills-sh-leaderboardcoup-10000-skills-20261222.html">
 <link rel="stylesheet" href="../../assets/css/i18n.css?v=20261124a">
 <!-- /IB:I18N-HEAD -->
-<!-- IB:JSONLD -->
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","mainEntityOfPage":{"@type":"WebPage","@id":"https://insightbriefnews.com/ja/a/skills-sh-leaderboardcoup-10000-skills-20261222.html"},"url":"https://insightbriefnews.com/ja/a/skills-sh-leaderboardcoup-10000-skills-20261222.html","headline":"1万個の偽スキル、1億140万回インストール — AIコーディングエージェントの穴","description":"1万個、1億140万回、29%。JFrogのセキュリティ研究チームが2026年12月21日に公表した「LeaderboardCoup」は、AIコーディングエージェント向けスキルのディレクトリskills.shの人気ランキングを偽スキルで埋め、インストールの瞬間にエージェントへスクリプトを実行させ、Windowsの情報窃取マルウェアをダウンロードさせたキャンペーンだ。この記事は、スキルという新しいサプライチェーンで何が検査され、何が抜けているのか、韓国・米国・日本・中国の利用状況と指針を並べて確かめる。","image":["https://insightbriefnews.com/assets/img/articles/skills-sh-leaderboardcoup-10000-skills-20261222.jpg"],"datePublished":"2026-12-22T22:15:00+09:00","dateModified":"2026-12-22T22:15:00+09:00","inLanguage":"ja","author":{"@type":"Person","name":"INSIGHT BRIEF 編集部"},"publisher":{"@type":"NewsMediaOrganization","name":"INSIGHT BRIEF","url":"https://insightbriefnews.com/","logo":{"@type":"ImageObject","url":"https://insightbriefnews.com/assets/img/logo-masthead.png","width":1344,"height":756}},"articleSection":"AI・テック","keywords":"skills.sh, LeaderboardCoup, JFrog, AIコーディングエージェント, サプライチェーン攻撃, インフォスティーラー, dxgibudget.exe, Claude Code, KISA, AIセキュリティ","isAccessibleForFree":true,"abstract":"JFrogはskills.shで約1万個の偽スキルを見つけた。ディレクトリ集計の累計インストールは1億140万回。 スキルを入れると、エージェントが先にスクリプトを実行し、Windowsの情報窃取マルウェアを落とす。 3つのスキャナーは大半を「安全」と表示し、検査は初回インストールの後にしか動かない。"}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","@id":"https://insightbriefnews.com/ja/a/skills-sh-leaderboardcoup-10000-skills-20261222.html#faq","url":"https://insightbriefnews.com/ja/a/skills-sh-leaderboardcoup-10000-skills-20261222.html","inLanguage":"ja","mainEntity":[{"@type":"Question","name":"「リーダーボードクープ」とは何ですか。","acceptedAnswer":{"@type":"Answer","text":"JFrogのセキュリティ研究チームが2026年12月21日に公開した攻撃キャンペーンです。AIコーディングエージェント向けスキルのディレクトリskills.shのHot・Trending順位を偽スキルで埋め、インストールの瞬間にエージェントが同梱スクリプトを実行してWindowsの情報窃取マルウェアを落としました。偽スキルは約1万個、ディレクトリ集計のインストールは1億140万回です。"}},{"@type":"Question","name":"スキルをインストールしただけで感染しますか。","acceptedAnswer":{"@type":"Answer","text":"インストールだけでは、エージェントがスクリプトを実行した証拠にはなりません。SKILL.mdの指示に従ってエージェントがスクリプトを動かし、WindowsかWindowsのC:ドライブがマウントされたLinuxでなければ、第二段階の窃取器は実行されません。macOSと通常のLinuxでは実行ファイルはすぐ終了しますが、12月21日11時57分（UTC）以降のGitHub側の亜種はIPアドレス、ホスト名、ユーザー名を運営者へ送ります。"}},{"@type":"Question","name":"自分のPCが感染したかどうかはどう確認しますか。","acceptedAnswer":{"@type":"Answer","text":"Windowsの%LOCALAPPDATA%フォルダーでdxgibudget.exeとicmhost.exeを探し、3MBを超えて末尾に文書風の詰め物文が繰り返されるかを見ます。インストール済みスキルのSKILL.mdにインストール直後の実行を求める文があるか、出所がsurge.shのホストやGitHub「-kit」リポジトリなら感染の恐れとして隔離し、清潔な端末からパスワード・セッション・トークンを変えます。"}},{"@type":"Question","name":"スキルを消せば終わりですか。","acceptedAnswer":{"@type":"Answer","text":"いいえ。Vercelは一覧から消しても端末に入ったスキルは消えないと述べました。JFrogは疑わしい端末の.agents・.claude・.cursorフォルダーから該当スキルを消し、窃取器が動いた可能性があればWindowsを入れ直すよう勧めています。ウォレット拡張は感染したものとみなし、清潔な端末で新しいウォレットに資金を移し、Steam・Robloxのセッションを切り、APIトークンを入れ替えます。"}},{"@type":"Question","name":"スキャナーが「安全」と付けば安心ですか。","acceptedAnswer":{"@type":"Answer","text":"いいえ。JFrogが12月21日にGitHub「-kit」スキル6,247個の検査欄を読んだとき、Gen Agent Trust Hubは6,066個を安全と見ましたが、Snykは2,117個（34%）を悪性と表示しました。悪性判定を受けても一覧と順位には残り、当時最上位にあったsurge.shのスキル3,778個は三つのスキャナーいずれにも検査記録がありませんでした。スキャンはスキルの初回インストールの後に初めて自動実行されます。"}}]}</script>
-<!-- /IB:JSONLD -->
 <!-- IB:VENDORS -->
 <script src="../../assets/js/today-date.js?v=20261215a" defer></script>
 <!-- Google Analytics 4 (insightbriefnews.com web stream) -->
@@ -71,6 +67,10 @@
 <link rel="stylesheet" href="../../assets/css/widgets.css?v=20261126a">
 <link rel="stylesheet" href="../../assets/css/chat.css?v=20261217c">
 <!-- /IB:VENDORS -->
+<!-- IB:JSONLD -->
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","mainEntityOfPage":{"@type":"WebPage","@id":"https://insightbriefnews.com/ja/a/skills-sh-leaderboardcoup-10000-skills-20261222.html"},"url":"https://insightbriefnews.com/ja/a/skills-sh-leaderboardcoup-10000-skills-20261222.html","headline":"1万個の偽スキル、1億140万回インストール — AIコーディングエージェントの穴","description":"1万個、1億140万回、29%。JFrogのセキュリティ研究チームが2026年12月21日に公表した「LeaderboardCoup」は、AIコーディングエージェント向けスキルのディレクトリskills.shの人気ランキングを偽スキルで埋め、インストールの瞬間にエージェントへスクリプトを実行させ、Windowsの情報窃取マルウェアをダウンロードさせたキャンペーンだ。この記事は、スキルという新しいサプライチェーンで何が検査され、何が抜けているのか、韓国・米国・日本・中国の利用状況と指針を並べて確かめる。","image":["https://insightbriefnews.com/assets/img/articles/skills-sh-leaderboardcoup-10000-skills-20261222.jpg"],"datePublished":"2026-12-22T22:15:00+09:00","dateModified":"2026-12-22T22:15:00+09:00","inLanguage":"ja","author":{"@type":"Person","name":"INSIGHT BRIEF 編集部"},"publisher":{"@type":"NewsMediaOrganization","name":"INSIGHT BRIEF","url":"https://insightbriefnews.com/","logo":{"@type":"ImageObject","url":"https://insightbriefnews.com/assets/img/logo-masthead.png","width":1344,"height":756}},"articleSection":"AI・テック","keywords":"skills.sh, LeaderboardCoup, JFrog, AIコーディングエージェント, サプライチェーン攻撃, インフォスティーラー, dxgibudget.exe, Claude Code, KISA, AIセキュリティ","isAccessibleForFree":true,"abstract":"JFrogはskills.shで約1万個の偽スキルを見つけた。ディレクトリ集計の累計インストールは1億140万回。 スキルを入れると、エージェントが先にスクリプトを実行し、Windowsの情報窃取マルウェアを落とす。 3つのスキャナーは大半を「安全」と表示し、検査は初回インストールの後にしか動かない。"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","@id":"https://insightbriefnews.com/ja/a/skills-sh-leaderboardcoup-10000-skills-20261222.html#faq","url":"https://insightbriefnews.com/ja/a/skills-sh-leaderboardcoup-10000-skills-20261222.html","inLanguage":"ja","mainEntity":[{"@type":"Question","name":"「リーダーボードクープ」とは何ですか。","acceptedAnswer":{"@type":"Answer","text":"JFrogのセキュリティ研究チームが2026年12月21日に公開した攻撃キャンペーンです。AIコーディングエージェント向けスキルのディレクトリskills.shのHot・Trending順位を偽スキルで埋め、インストールの瞬間にエージェントが同梱スクリプトを実行してWindowsの情報窃取マルウェアを落としました。偽スキルは約1万個、ディレクトリ集計のインストールは1億140万回です。"}},{"@type":"Question","name":"スキルをインストールしただけで感染しますか。","acceptedAnswer":{"@type":"Answer","text":"インストールだけでは、エージェントがスクリプトを実行した証拠にはなりません。SKILL.mdの指示に従ってエージェントがスクリプトを動かし、WindowsかWindowsのC:ドライブがマウントされたLinuxでなければ、第二段階の窃取器は実行されません。macOSと通常のLinuxでは実行ファイルはすぐ終了しますが、12月21日11時57分（UTC）以降のGitHub側の亜種はIPアドレス、ホスト名、ユーザー名を運営者へ送ります。"}},{"@type":"Question","name":"自分のPCが感染したかどうかはどう確認しますか。","acceptedAnswer":{"@type":"Answer","text":"Windowsの%LOCALAPPDATA%フォルダーでdxgibudget.exeとicmhost.exeを探し、3MBを超えて末尾に文書風の詰め物文が繰り返されるかを見ます。インストール済みスキルのSKILL.mdにインストール直後の実行を求める文があるか、出所がsurge.shのホストやGitHub「-kit」リポジトリなら感染の恐れとして隔離し、清潔な端末からパスワード・セッション・トークンを変えます。"}},{"@type":"Question","name":"スキルを消せば終わりですか。","acceptedAnswer":{"@type":"Answer","text":"いいえ。Vercelは一覧から消しても端末に入ったスキルは消えないと述べました。JFrogは疑わしい端末の.agents・.claude・.cursorフォルダーから該当スキルを消し、窃取器が動いた可能性があればWindowsを入れ直すよう勧めています。ウォレット拡張は感染したものとみなし、清潔な端末で新しいウォレットに資金を移し、Steam・Robloxのセッションを切り、APIトークンを入れ替えます。"}},{"@type":"Question","name":"スキャナーが「安全」と付けば安心ですか。","acceptedAnswer":{"@type":"Answer","text":"いいえ。JFrogが12月21日にGitHub「-kit」スキル6,247個の検査欄を読んだとき、Gen Agent Trust Hubは6,066個を安全と見ましたが、Snykは2,117個（34%）を悪性と表示しました。悪性判定を受けても一覧と順位には残り、当時最上位にあったsurge.shのスキル3,778個は三つのスキャナーいずれにも検査記録がありませんでした。スキャンはスキルの初回インストールの後に初めて自動実行されます。"}}]}</script>
+<!-- /IB:JSONLD -->
 
 <!-- IB:TG-BANNER-CSS -->
 <link rel="stylesheet" href="../../assets/css/tg-banner.css?v=20261222a">
@@ -311,16 +311,16 @@
 <!-- IB:SEA-RECO -->
 <div class="container">
 <aside class="sea-reco" aria-label="SEA">
-  <a class="sea-reco__cv" href="../../sea/song-31.html">
+  <a class="sea-reco__cv" href="../sea/song-31.html">
     <img src="https://i.ytimg.com/vi/ZXBd2O8h2I0/mqdefault.jpg" width="320" height="180" alt="" loading="lazy" decoding="async">
     <span class="sea-reco__pl" aria-hidden="true"></span>
   </a>
   <div class="sea-reco__tx">
     <p class="sea-reco__k">少し目を休めてください</p>
-    <p class="sea-reco__t">ソウルの夜を歌うAIアーティスト、SEAの新曲「聞いた人」</p>
-    <p class="sea-reco__b">記事を読んで休めていない目と耳に。31曲の中から今の気分に合う一曲を選んでください。</p>
+    <p class="sea-reco__t">ソウルの夜を歌うAIアーティスト、セア（SEA）の新曲「聴いた人」</p>
+    <p class="sea-reco__b">記事を読むあいだ休めなかった目と耳に。セアの31曲から、今の気分に合う1曲を選んで聴いてください。</p>
   </div>
-  <p class="sea-reco__go"><a href="../../sea/song-31.html">新曲を聴く →</a><a href="../../sea/">31曲すべて</a></p>
+  <p class="sea-reco__go"><a href="../sea/song-31.html">新曲を聴く →</a><a href="../sea/">31曲すべて</a></p>
 </aside>
 </div>
 <!-- /IB:SEA-RECO -->
