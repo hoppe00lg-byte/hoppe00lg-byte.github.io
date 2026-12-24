@@ -1,5 +1,232 @@
 [
  {
+  "id": "hallucinated-citations-128193-nature-20261224",
+  "category": "ai",
+  "title": "AI编造的参考文献12万8193条 — 同行评审漏掉一半",
+  "deck": "12万8,193条、77.7%、46.3%。《自然》2026年12月23日公开的康奈尔大学与加州大学伯克利分校研究团队分析，比对了2020~2025年论文550万篇的参考文献，估算AI编造引用的规模。本文梳理这个数字何时开始上升、审查漏在哪里、谁在写、谁在拿引用分，以及韩国的首次撤稿走到了哪一步。",
+  "date": "2026-12-24",
+  "sample": false,
+  "author": "洞察简报编辑部",
+  "authorRole": "AI与科技组",
+  "publishedAt": "2026-12-24T22:15:00+09:00",
+  "readMinutes": 9,
+  "tags": [
+   "幻觉引用",
+   "自然",
+   "AI论文",
+   "参考文献",
+   "研究伦理",
+   "同行评审",
+   "arXiv",
+   "SSRN",
+   "KCI",
+   "论文撤稿"
+  ],
+  "views": 0,
+  "featured": false,
+  "cover": {
+   "label": "AI编造的参考文献",
+   "word": "12万8,193条"
+  },
+  "coverImage": "/assets/img/articles/hallucinated-citations-128193-nature-20261224.jpg",
+  "summary": [
+   "《自然》研究团队估算2025年arXiv、bioRxiv、SSRN、PMC中AI编造的参考文献为12万8,193条。",
+   "arXiv预审放过了77.7%的幻觉引用，期刊同行评审放过了46.3%。",
+   "韩国KCI论文因17条假参考文献被撤稿并被禁投3年，另有优秀收录期刊撤稿和假处分申请。"
+  ],
+  "body": "2026年12月23日，英国《自然》杂志发表了康奈尔大学信息科学系、加州大学伯克利分校哈斯商学院和UCLA研究团队的论文《Large language model use distorts the scientific record with hallucinated citations》。团队从arXiv、bioRxiv、SSRN和PubMed Central（PMC）四个数据库2020至2025年的550万篇论文中抽取参考文献，统计了不存在的论文标题进入学术记录的数量。仅2025年一年的估计值就是12万8,193条。这意味着，在穿过学术界设下的多重审查之后，文献列表里一年仍有超过12万个凭空捏造的标题。本文梳理这个数字何时开始上升、审查漏在哪里、谁在写、谁在拿引用分，以及韩国的首次撤稿走到了哪一步。\n\n![阴沉的冬日午后，大学图书馆阅览室。在靠窗的隔断书桌前，一名研究者低头看着笔记本电脑；旁边堆着两摞打印的论文、一本翻开的参考书和带有荧光笔痕迹的纸张。](/assets/img/articles/hallucinated-citations-128193-nature-20261224.jpg)\n\n## ChatGPT之后18个月，曲线在2024年中期变陡\n\n研究团队从每篇论文的参考文献中提取标题，在Semantic Scholar和OpenAlex中查找，未匹配的标题再到Google Scholar核对一次。在ChatGPT问世之前的2022年11月以前，这种“无法匹配的引用”比例一直很低且稳定，属于拼写错误和格式问题带来的背景噪声。团队把这一水平作为基线，将此后高出基线的部分统计为AI幻觉引用。他们并未逐条判定某条参考文献是假的，而是计算了统计上的超额部分（《自然》，2026年12月23日）。\n\n上升出现在ChatGPT公开之后，并在约18个月后的2024年中期最为陡峭。作者把这一时点与大型语言模型进化为能从实时网络文献自动生成引用的搜索和智能体式研究工具联系起来。2025年全年的幻觉引用估计为12万8,193条。5月公开的预印本（arXiv:2605.07723）写的是146,932条，其中9至12月是按趋势补上的数值；审稿人要求给出观测数据后，团队用实际数据重算了整个2025年，估计值下降了13%（《自然》审稿文件）。\n\n要理解规模，得看样本。团队直接比对的是约250万篇论文和1亿1,100万条参考文献。其中PMC从388万篇中抽出10%的随机样本（38万5,783篇）估算比例，再扩展到全体；论文摘要按这一口径将对象写作550万篇。以2025年下半年为准，幻觉引用占参考文献的比例在arXiv为0.39%，bioRxiv为0.16%，SSRN为1.71%，PMC为0.30%。比例虽小，但错误以每篇一两条的方式稀疏散布，因此至少含一条幻觉引用的论文比例升至arXiv 3.7%、bioRxiv 2.1%、SSRN 11.9%、PMC 3.0%（《自然》论文及审稿文件）。\n\n| 项目 | 数值 | 基准日 |\n| --- | --- | --- |\n| 2025年幻觉引用估计 | 12万8,193条（预印本146,932条） | 2026-12-23 |\n| 直接比对样本 | 论文250万篇、参考文献1亿1,100万条 | 2020~2025 |\n| 摘要公布的扩展对象 | 论文550万篇（PMC 10%样本扩展） | 2020~2025 |\n| 幻觉引用占比（按参考文献） | SSRN 1.71%、arXiv 0.39%、PMC 0.30%、bioRxiv 0.16% | 2025年下半年 |\n| 含幻觉引用的论文占比 | SSRN 11.9%、arXiv 3.7%、PMC 3.0%、bioRxiv 2.1% | 2025年下半年 |\n| 通过arXiv预审的幻觉引用 | 77.7%（43,721条中33,956条） | 2022~2025 |\n| 从bioRxiv留存到期刊的比例 | 46.3%（95%置信区间38.0~54.7%） | 2025~2026 |\n| ICLR 2026因幻觉引用退稿 | 648篇（平均评审分3.99对4.52） | 2026 |\n\n其他大型调查也指向同一方向。2026年5月公开的《柳叶刀》对250万篇生物医学论文的审计发现，在带有PubMed标识号的参考文献中，2,810篇论文存在4,046条伪造引用。哥伦比亚大学团队2026年10月在PNAS发表的50万篇科学、工程与计算论文调查显示，含伪造参考文献的论文从2023年的每1,600篇1篇，升至2025年的每650篇1篇，2026年第一季度为每435篇1篇。该研究并未断言这与AI使用存在因果关系（Topaz等，PNAS，2026年10月26日）。\n\n## 每篇一两条，不是几个“坏苹果”\n\n幻觉引用并未集中在少数劣质论文里。研究团队写道，错误稀疏散布在数万篇看似正常的论文中，每篇一两条。与基线相比，含至少一条幻觉引用的论文比例按数据库上升了2至12个百分点：arXiv和bioRxiv约2至4个百分点，PMC 3个百分点，SSRN 12个百分点。在AI写作普及较快的社会科学和计算机科学中比例更高；把arXiv的148个子领域分开看，AI辅助写作痕迹越强的领域，幻觉引用越多（康奈尔大学，2026年12月23日）。\n\n> “我们的理解是，如果论文里有一个看得见的‘bug’，背后可能还有10条看不见的、由LLM推荐的引用。”\n> — Yian Yin，康奈尔大学信息科学系助理教授，《康奈尔纪事报》，2026年12月23日\n\n他补充说，人们过度依赖LLM时，论文还会出现其他类型的质量问题。团队比较了arXiv 2025年第三季度的预印本：至少有一条无法追踪参考文献的论文中，57.1%存在实质性技术错误；没有这类参考文献的论文为35.6%。这是校正论文长度后的数字，而在ChatGPT之前的2022年，两者没有差别（23.1%对34.4%）。研究团队的解读是，幻觉引用是更大范围可信度风险的一个可见标记。不过他们强调，并非所有含幻觉引用的论文都是差论文。\n\n![左侧：2025年下半年四个数据库中至少含一条幻觉引用的论文占比（柱）及参考文献口径的占比（旁注数字）。右侧：本研究与学会措施的关键数字：12万8,193条、77.7%、46.3%、648篇、100篇以上、一年禁令。](/assets/img/articles/hallucinated-citations-128193-nature-20261224-chart.png)\n\n## arXiv放过77.7%，期刊放过46.3%\n\n审查在哪里漏水，可以用两个比例概括。在估计的幻觉引用中，77.7%（43,721条中的33,956条）留在通过arXiv预审的稿件里。团队另外拿到了arXiv在2022年1月至2025年12月间拒收的38,155篇投稿作比较，被拒稿件中的幻觉引用比例是在线稿件6.2倍（康奈尔大学）。arXiv的预审并不是核对参考文献列表的程序。\n\n期刊同行评审比arXiv多筛掉了一些。团队追踪了240,674篇bioRxiv论文中9,698篇含无法追踪参考文献的预印本，比对了2025年上线、六个月内正式发表于PMC的2,601对预印本与期刊版。人工核对300条无法追踪的参考文献，确认134条为幻觉，其中62条也留在了期刊版里。留存率为46.3%，95%置信区间为38.0~54.7%。这比5月预印本用另一种样本得出的85.3%对期刊更有利（《自然》补充材料）。\n\n随机抽查的局限也能用数字说明。按观测比例，编辑若随机抽参考文献核验，要查几百条才可能找到一条伪造。期刊逐条核对参考文献的动力很小（《自然》审稿文件）。于是学会先动了手。ICLR 2026在评审结束后拒绝了被确认含至少一条幻觉引用的648篇投稿；它们的平均评审分为3.99，比其余13,811篇已作最终决定的投稿的4.52低0.48个标准差。ACL 2026在定稿检查中发现100多篇已被录用却引用了不存在文献的论文，予以直接退稿，并要求走正常重新投稿程序（ACL 2026声明）。arXiv在2026年5月宣布，若出现作者未核对LLM输出的明确证据（幻觉引用、LLM的元评论等），将禁止投稿一年，此后投稿须先获同行评审期刊录用（TechCrunch，2026年5月16日）。\n\n## 早期研究者写，知名男性拿功劳\n\n制造幻觉引用的人和为错误署名的人并不相同。团队报告，幻觉引用更常见于过去发表成果较少的早期职业研究者，以及独作或小团队论文。加州大学伯克利分校哈斯商学院指出，含虚假引用的论文最后一位作者，此前的发表论文数量比同类作者少24%至55%。\n\n反过来，当虚假参考文献落到真实学者头上时，已成名学者、尤其是名字被判定为男性的学者被过度代表。审稿文件显示，在幻觉引用中被署名的学者里，女性占比从真实引用的14.6%降至9.5%。指向截至2022年底被引不足100次学者的引用减少了38.6%。英国《泰晤士高等教育》报道，幻觉引用更常引用带男性编码的名字，多出3.8个百分点。发表记录少的年轻研究者承担风险，已经出名的人多拿引用分，这就是其中的不对称（康奈尔大学、加州大学伯克利分校，2026年12月23日）。\n\n假论文还会被再次引用。研究团队找到的案例中，以教育学学者本·威廉姆森（Ben Williamson）和奈莉·皮亚托耶娃（Nelli Piattoeva）之名登记的、并不存在的论文《Education governance and datafication》，自2023年以来已被引用近200次。有些假标题甚至作为条目出现在Google Scholar上，并被后续论文引用。研究团队写道，错误一旦沉淀进文献计量系统，就会获得引用次数和索引记录，具备真文献的特征，并把核实成本转给后来检索的人（《自然》）。\n\n## 韩国已经进入撤稿阶段 — 17条、3年、假处分\n\n在韩国，假参考文献已不再是假设。2026年10月2日，YTN报道称，一篇在韩国研究财团等资助下发表于KCI收录期刊、研究中国太空产业生态的论文，因40多条参考文献中有17条存在错误而被撤稿。资助金额约8亿8,000万韩元，作者被处以3年内不得向该刊投稿的处分。论文于2025年3月发表，在一年多的时间里保有收录资格并被其他论文引用。作者解释说，AI工具只用于参考文献检索等辅助用途，错误是编辑过程中的非故意失误。这是研究财团资助的KCI论文首次因AI使用问题被撤稿（韩联社，2026年11月16日）。\n\n两个月后，顶级收录期刊也出现撤稿。据《韩民族日报》2026年12月22日报道，韩国英语英文学会以违反研究伦理为由，于11月13日撤销了学会期刊《英语英文学》（KCI优秀收录、Scopus收录）2025年9月刊登的一位研究教授的论文，并给予警告处分。该论文把从未出版过的论文、著作等3件文献列为参考文献，还对已有文献的引用存在多处错误。作者在申辩过程中承认使用了生成式AI并存在引用错误，但声称没有故意、且规定被追溯适用，已于本月初向法院申请停止撤稿效力的假处分，12月21日开庭。学会自2026年9月起施行规定：使用生成式AI撰写参考文献时，确认原文是否存在是研究者的责任。同月，韩联社报道，江原大学和世宗大学研究者在国际期刊《Scientific Reports》发表的论文因错误引用和非标准词汇被撤稿。\n\n韩国也有了基准。2026年6月，韩国研究财团与教育部、大学研究伦理协议会共同发布《大学研究者生成式AI研究伦理指南》。指南要求不要把AI给出的参考文献直接拿来用，要在Google Scholar、Scopus、Web of Science或PubMed中确认其真实存在，核对DOI并阅读原文；还附有10条准则，包括AI不能成为作者、最终责任由研究者承担。大学研究伦理协议会12月8日分发的案例集中，有一名硕士生把AI给出的“生产率提高12%”原句照搬进学位论文，而原文第47页的12%是出口额增长率，不是生产率（教学用重构案例）。\n\n> “AI读过而作者没有读过的论文，就不应该引用。”\n> — 权锡俊，成均馆大学教授，韩国科学技术媒体中心（SMCK），韩联社，2026年12月24日\n\n每个数字都有局限。比例只占参考文献的0.16~1.71%，含幻觉引用的论文大多也只有一两条。46.3%的留存率意味着期刊筛掉了过半，而且排名靠前的期刊比例明显更低。这项研究只统计了标题不存在的情况，抓不到把真实论文当作不在其支持范围内论断的依据，或作者、年份写错等错误；因此研究团队把12万8,193条称为下限。Yian Yin也提到有报告显示最新模型检索真实引用的能力在提高，但他表示，即使幻觉减少，如果人们不在细节上更谨慎，问题仍可能以更隐蔽的形式存在。PNAS调查明确说，其时间序列变化可能与LLM之外的多种原因交织。\n\n本文依据《自然》论文及审稿文件、补充材料，康奈尔大学与加州大学伯克利分校的新闻稿，ACL 2026声明，TechCrunch，PNAS与《柳叶刀》调查，韩联社、YTN、《韩民族日报》的报道以及韩国研究财团指南撰写。\n\n| 步骤 | 今天要核对的事 | 在哪里 |\n| --- | --- | --- |\n| 1 | 把AI给出的参考文献标题原样复制，确认能否搜到 | Google Scholar、Semantic Scholar、OpenAlex |\n| 2 | 点击DOI，确认原文能打开，作者、年份、期刊一致 | DOI解析页、Crossref |\n| 3 | 打开原文，确认要引用的句子和数字就在那一页 | 原文PDF、页码核对 |\n| 4 | 确认期刊或机构的生成式AI规定，并在论文中披露使用情况 | 期刊投稿规定、韩国研究财团指南 |\n| 5 | 从文献管理工具导出前，再用自动检查工具过一遍 | Zotero、EndNote、文献检查工具 |\n\n### 常见问题\n\n**Q. 幻觉引用具体指什么？**\nA. 指大型语言模型凭空编造出不存在的论文标题、作者和期刊，作为参考文献给出。这项《自然》研究不是逐条判定参考文献，而是把ChatGPT公开前错误基线以上增加的“无法匹配的引用”统计性地估算为幻觉引用。\n\n**Q. 12万8,193条是准确数字吗？**\nA. 是下限。研究团队只统计了标题不存在的情况，抓不到把真实论文当作错误论断依据或写错作者、年份的错误。5月预印本的146,932条把9至12月按趋势补齐，换成2025年全部实际数据后下降了13%。\n\n**Q. 已经通过同行评审的论文为什么还会被退稿？**\nA. ACL 2026在定稿检查中发现100多篇引用不存在文献的已录用论文，予以直接退稿，并要求走正常重新投稿程序。ICLR 2026也拒绝了评审结束后被确认含幻觉引用的648篇投稿。\n\n**Q. 韩国也有撤稿案例吗？**\nA. 有。2026年10月，一篇受韩国研究财团资助的KCI期刊论文因40多条参考文献中17条有误被撤稿，作者被处以3年禁止投稿。12月22日，韩国英语英文学会撤销了一篇引用3件不存在文献的论文，作者申请了假处分。\n\n**Q. 是不是完全不能用AI？**\nA. 不是。韩国研究财团指南（2026年6月）允许把AI作为文献检索、翻译、校对等辅助工具，但要求作者用原文和DOI核对AI给出的参考文献，并披露使用情况。arXiv也不禁止AI，条件是作者对内容承担全部责任。",
+  "factCheck": {
+   "title": "事实核查与来源",
+   "note": "主要依据为《自然》论文《Large language model use distorts the scientific record with hallucinated citations》（2026-12-23，DOI 10.1038/s41586-026-11457-9）及同日公开的审稿文件与补充材料。12万8,193条是用2025年全年实际数据重算后的观测估计（5月预印本arXiv:2605.07723的146,932条中9至12月为趋势值），作者称仅统计标题不存在的引用，因此为下限。直接比对样本为论文约250万篇、参考文献1亿1,100万条；PMC取10%随机样本（3,877,120篇中的385,783篇）扩展到全体，摘要据此写550万篇。各库比例（参考文献0.39/0.16/1.71/0.30%，论文3.7/2.1/11.9/3.0%）为2025年下半年数据，作者提醒不要当作数据库排名。77.7%含arXiv拒收的38,155篇一并计算（43,721条中33,956条）；46.3%是bioRxiv预印本抽样300条中人工确认的134条幻觉里，62条在PMC期刊版中仍存在的比例（95%置信区间38.0~54.7%）。ICLR 648篇与平均分3.99对4.52出自审稿文件，ACL退掉100多篇已录用论文出自ACL 2026声明，arXiv一年禁令出自TechCrunch（2026-05-16）。女性占比14.6%→9.5%、低被引学者引用减少38.6%、男性编码名字多3.8个百分点出自审稿文件与Times Higher Education。韩国案例出自YTN（2026-10-02）、韩联社（2026-11-16、12-24）、韩民族日报（2026-12-22）、韩国研究财团指南（2026-06）及大学研究伦理协议会案例集（2026-12-08，教学用重构案例）。Yian Yin与权锡俊的发言译自报道引文；《柳叶刀》与PNAS数字与论文及CASRAI整理核对。",
+   "confirmed": [],
+   "unconfirmed": [],
+   "sources": [
+    {
+     "name": "Nature — Large language model use distorts the scientific record with hallucinated citations",
+     "url": "https://www.nature.com/articles/s41586-026-11457-9",
+     "note": "2026-12-23。赵振月、王艺禾（共同第一作者），Mathijs de Vaan、Toby Stuart、Paul Ginsparg、Yian Yin（通讯作者）。arXiv、bioRxiv、SSRN、PMC 2020~2025年；2025年幻觉引用128,193条；各库比例；摘要称550万篇。"
+    },
+    {
+     "name": "Nature — Peer Review File",
+     "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11457-9/MediaObjects/41586_2026_11457_MOESM2_ESM.pdf",
+     "note": "2026-12-23。全年观测值128,193（取代146,932）、摘要550万篇表述、arXiv拒收38,155篇、77.7%（33,956/43,721）、14.6%→9.5%、38.6%、57.1%对35.6%、ICLR 648篇（3.99对4.52，13,811篇）、“一个可见bug背后10条看不见的引用”。"
+    },
+    {
+     "name": "Nature — Supplementary Information",
+     "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11457-9/MediaObjects/41586_2026_11457_MOESM1_ESM.pdf",
+     "note": "2026-12-23。bioRxiv 240,674篇、9,698篇含无法匹配参考文献、4,535篇已发表、2,601对、抽样300条确认134条、62条留存、46.3%（95%置信区间38.0~54.7%）、PMC 3,877,120篇中10%样本385,783篇。"
+    },
+    {
+     "name": "arXiv — LLM hallucinations in the wild: Large-scale evidence from non-existent citations (2605.07723)",
+     "url": "https://arxiv.org/abs/2605.07723",
+     "note": "2026-05-08预印本。论文250万篇、参考文献1亿1,100万条；2025年估计146,932条（9~12月趋势值）；通过arXiv预审78.8%；留存85.3%（不同样本）。"
+    },
+    {
+     "name": "Cornell Chronicle — AI sometimes gives credit where it's not due in research citations",
+     "url": "https://news.cornell.edu/stories/2026/12/ai-sometimes-gives-credit-where-its-not-due-research-citations",
+     "note": "2026-12-23。论文250万篇、引用1亿1,100万条、128,193条、被拒稿件比例为6.2倍、arXiv通过约78%、134条中约46%留存、顶级期刊更低、Yian Yin专访。"
+    },
+    {
+     "name": "UC Berkeley Haas News — Fake citations are spreading through academic research, and peer review misses nearly half of them",
+     "url": "https://newsroom.haas.berkeley.edu/fake-citations-are-spreading-through-academic-research-and-peer-review-misses-nearly-half-of-them/",
+     "note": "2026-12-23。2025年128,193条、各库比例、论文比例升2~12个百分点、独作与小团队、最后作者此前发表少24~55%、最新模型检索改善。"
+    },
+    {
+     "name": "CASRAI — Nature study estimates more than 100,000 hallucinated citations entered research papers in 2025",
+     "url": "https://casrai.org/news/hallucinated-citations-2025-papers-nature-study-2026",
+     "note": "2026-12-23。各库表（参考文献0.39/0.16/1.71/0.30%，论文3.7/2.1/11.9/3.0%）、134条中62条（46.3%，95%置信区间38.0~54.7%）、33,956/43,721、随机抽查需数百条、ACL·ICLR措施、《柳叶刀》4,046条、2,810篇。"
+    },
+    {
+     "name": "ACL 2026 — Statement on Desk Rejecting Papers with Hallucinated References",
+     "url": "https://2026.aclweb.org/acl_statement/",
+     "note": "2026。定稿检查发现100多篇已录用论文引用不存在文献并直接退稿，受影响论文走正常重投程序。"
+    },
+    {
+     "name": "TechCrunch — Research repository ArXiv will ban authors for a year if they let AI do all the work",
+     "url": "https://techcrunch.com/2026/05/16/research-repository-arxiv-will-ban-authors-for-a-year-if-they-let-ai-do-all-the-work/",
+     "note": "2026-05-16。arXiv计算机科学分区主席Thomas Dietterich：幻觉引用与LLM元评论属未核对输出的证据，禁投一年并须先获同行评审期刊录用。"
+    },
+    {
+     "name": "PNAS — Evaluation of possibly fabricated references in 500,000 science, engineering, and computing papers",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13732075/",
+     "note": "2026-10-26（Topaz等，DOI 10.1073/pnas.2623869123）。50万篇、619篇中1,135条、2023年1,600篇1篇→2025年650篇1篇→2026年一季度435篇1篇；不断言LLM因果。"
+    },
+    {
+     "name": "The Lancet — Fabricated citations: an audit across 2·5 million biomedical papers",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42107362/",
+     "note": "2026。仅核验带PubMed标识号的参考文献，2,810篇中4,046条伪造引用（CASRAI整理）。"
+    },
+    {
+     "name": "Yonhap News — [Sci-Tech+] Fake papers made by AI are widely cited in real science papers",
+     "url": "https://www.yna.co.kr/view/AKR20261223084500009",
+     "note": "2026-12-24。550万篇、约2亿4,000万条、128,193条、77.7%、46.3%，成均馆大学教授权锡俊（SMCK）发言。"
+    },
+    {
+     "name": "Yonhap News — Retractions over AI-invented references spread at home and abroad",
+     "url": "https://www.yna.co.kr/view/AKR20261116169200017",
+     "note": "2026-11-16。江原大学·世宗大学Scientific Reports撤稿、KCI论文40余条中17条错误·3年处分、PNAS 1,600→435篇。"
+    },
+    {
+     "name": "YTN — [Exclusive] '900 million won' paper with 'AI fake sources' ... first KCI retraction",
+     "url": "https://www.ytn.co.kr/_ln/0101_202610030836313961",
+     "note": "2026-10-02。8亿8,000万韩元资助、40余条参考文献中17条错误、2025年3月发表、一年多保持收录、3年禁投、作者解释。"
+    },
+    {
+     "name": "Hankyoreh — [Exclusive] Professor's paper with AI 'fake references' ... legal action after society's retraction",
+     "url": "https://www.hani.co.kr/arti/society/schooling/1293186.html",
+     "note": "2026-12-22。韩国英语英文学会、《英语英文学》（KCI优秀收录·Scopus）、2025年9月发表、3件不存在文献、11月13日职权撤回与警告、假处分与12月21日审问、9月修订规定。"
+    },
+    {
+     "name": "National Research Foundation of Korea — Generative AI Research Ethics Guide for University Researchers",
+     "url": "https://cre.nrf.re.kr/bbs/BoardDetail.do?bbsId=BBSMSTR_000000000169&nttId=15355",
+     "note": "2026-06-30。与教育部、大学研究伦理协议会共同发布。学术数据库、DOI、原文确认；AI不能成为作者；最终责任在研究者；十项准则。"
+    },
+    {
+     "name": "University Research Ethics Council — Cases of inappropriate generative AI use in research",
+     "url": "https://ich.jnu.ac.kr/bbs/sanhak/1180/861980/download.do",
+     "note": "2026-12-08。教学用重构案例：硕士生照搬AI所称“生产率提高12%”，原文第47页的12%是出口额增长率。"
+    },
+    {
+     "name": "Times Higher Education — Hallucinated references 'reinforcing inequities in science'",
+     "url": "https://www.timeshighereducation.com/news/hallucinated-references-reinforcing-inequities-science",
+     "note": "2026-12-23。男性编码名字多出3.8个百分点；女性作者相对减少。"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "Nature — Large language model use distorts the scientific record with hallucinated citations",
+    "url": "https://www.nature.com/articles/s41586-026-11457-9",
+    "note": "2026-12-23。赵振月、王艺禾（共同第一作者），Mathijs de Vaan、Toby Stuart、Paul Ginsparg、Yian Yin（通讯作者）。arXiv、bioRxiv、SSRN、PMC 2020~2025年；2025年幻觉引用128,193条；各库比例；摘要称550万篇。"
+   },
+   {
+    "name": "Nature — Peer Review File",
+    "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11457-9/MediaObjects/41586_2026_11457_MOESM2_ESM.pdf",
+    "note": "2026-12-23。全年观测值128,193（取代146,932）、摘要550万篇表述、arXiv拒收38,155篇、77.7%（33,956/43,721）、14.6%→9.5%、38.6%、57.1%对35.6%、ICLR 648篇（3.99对4.52，13,811篇）、“一个可见bug背后10条看不见的引用”。"
+   },
+   {
+    "name": "Nature — Supplementary Information",
+    "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11457-9/MediaObjects/41586_2026_11457_MOESM1_ESM.pdf",
+    "note": "2026-12-23。bioRxiv 240,674篇、9,698篇含无法匹配参考文献、4,535篇已发表、2,601对、抽样300条确认134条、62条留存、46.3%（95%置信区间38.0~54.7%）、PMC 3,877,120篇中10%样本385,783篇。"
+   },
+   {
+    "name": "arXiv — LLM hallucinations in the wild: Large-scale evidence from non-existent citations (2605.07723)",
+    "url": "https://arxiv.org/abs/2605.07723",
+    "note": "2026-05-08预印本。论文250万篇、参考文献1亿1,100万条；2025年估计146,932条（9~12月趋势值）；通过arXiv预审78.8%；留存85.3%（不同样本）。"
+   },
+   {
+    "name": "Cornell Chronicle — AI sometimes gives credit where it's not due in research citations",
+    "url": "https://news.cornell.edu/stories/2026/12/ai-sometimes-gives-credit-where-its-not-due-research-citations",
+    "note": "2026-12-23。论文250万篇、引用1亿1,100万条、128,193条、被拒稿件比例为6.2倍、arXiv通过约78%、134条中约46%留存、顶级期刊更低、Yian Yin专访。"
+   },
+   {
+    "name": "UC Berkeley Haas News — Fake citations are spreading through academic research, and peer review misses nearly half of them",
+    "url": "https://newsroom.haas.berkeley.edu/fake-citations-are-spreading-through-academic-research-and-peer-review-misses-nearly-half-of-them/",
+    "note": "2026-12-23。2025年128,193条、各库比例、论文比例升2~12个百分点、独作与小团队、最后作者此前发表少24~55%、最新模型检索改善。"
+   },
+   {
+    "name": "CASRAI — Nature study estimates more than 100,000 hallucinated citations entered research papers in 2025",
+    "url": "https://casrai.org/news/hallucinated-citations-2025-papers-nature-study-2026",
+    "note": "2026-12-23。各库表（参考文献0.39/0.16/1.71/0.30%，论文3.7/2.1/11.9/3.0%）、134条中62条（46.3%，95%置信区间38.0~54.7%）、33,956/43,721、随机抽查需数百条、ACL·ICLR措施、《柳叶刀》4,046条、2,810篇。"
+   },
+   {
+    "name": "ACL 2026 — Statement on Desk Rejecting Papers with Hallucinated References",
+    "url": "https://2026.aclweb.org/acl_statement/",
+    "note": "2026。定稿检查发现100多篇已录用论文引用不存在文献并直接退稿，受影响论文走正常重投程序。"
+   },
+   {
+    "name": "TechCrunch — Research repository ArXiv will ban authors for a year if they let AI do all the work",
+    "url": "https://techcrunch.com/2026/05/16/research-repository-arxiv-will-ban-authors-for-a-year-if-they-let-ai-do-all-the-work/",
+    "note": "2026-05-16。arXiv计算机科学分区主席Thomas Dietterich：幻觉引用与LLM元评论属未核对输出的证据，禁投一年并须先获同行评审期刊录用。"
+   },
+   {
+    "name": "PNAS — Evaluation of possibly fabricated references in 500,000 science, engineering, and computing papers",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13732075/",
+    "note": "2026-10-26（Topaz等，DOI 10.1073/pnas.2623869123）。50万篇、619篇中1,135条、2023年1,600篇1篇→2025年650篇1篇→2026年一季度435篇1篇；不断言LLM因果。"
+   },
+   {
+    "name": "The Lancet — Fabricated citations: an audit across 2·5 million biomedical papers",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42107362/",
+    "note": "2026。仅核验带PubMed标识号的参考文献，2,810篇中4,046条伪造引用（CASRAI整理）。"
+   },
+   {
+    "name": "Yonhap News — [Sci-Tech+] Fake papers made by AI are widely cited in real science papers",
+    "url": "https://www.yna.co.kr/view/AKR20261223084500009",
+    "note": "2026-12-24。550万篇、约2亿4,000万条、128,193条、77.7%、46.3%，成均馆大学教授权锡俊（SMCK）发言。"
+   },
+   {
+    "name": "Yonhap News — Retractions over AI-invented references spread at home and abroad",
+    "url": "https://www.yna.co.kr/view/AKR20261116169200017",
+    "note": "2026-11-16。江原大学·世宗大学Scientific Reports撤稿、KCI论文40余条中17条错误·3年处分、PNAS 1,600→435篇。"
+   },
+   {
+    "name": "YTN — [Exclusive] '900 million won' paper with 'AI fake sources' ... first KCI retraction",
+    "url": "https://www.ytn.co.kr/_ln/0101_202610030836313961",
+    "note": "2026-10-02。8亿8,000万韩元资助、40余条参考文献中17条错误、2025年3月发表、一年多保持收录、3年禁投、作者解释。"
+   },
+   {
+    "name": "Hankyoreh — [Exclusive] Professor's paper with AI 'fake references' ... legal action after society's retraction",
+    "url": "https://www.hani.co.kr/arti/society/schooling/1293186.html",
+    "note": "2026-12-22。韩国英语英文学会、《英语英文学》（KCI优秀收录·Scopus）、2025年9月发表、3件不存在文献、11月13日职权撤回与警告、假处分与12月21日审问、9月修订规定。"
+   },
+   {
+    "name": "National Research Foundation of Korea — Generative AI Research Ethics Guide for University Researchers",
+    "url": "https://cre.nrf.re.kr/bbs/BoardDetail.do?bbsId=BBSMSTR_000000000169&nttId=15355",
+    "note": "2026-06-30。与教育部、大学研究伦理协议会共同发布。学术数据库、DOI、原文确认；AI不能成为作者；最终责任在研究者；十项准则。"
+   },
+   {
+    "name": "University Research Ethics Council — Cases of inappropriate generative AI use in research",
+    "url": "https://ich.jnu.ac.kr/bbs/sanhak/1180/861980/download.do",
+    "note": "2026-12-08。教学用重构案例：硕士生照搬AI所称“生产率提高12%”，原文第47页的12%是出口额增长率。"
+   },
+   {
+    "name": "Times Higher Education — Hallucinated references 'reinforcing inequities in science'",
+    "url": "https://www.timeshighereducation.com/news/hallucinated-references-reinforcing-inequities-science",
+    "note": "2026-12-23。男性编码名字多出3.8个百分点；女性作者相对减少。"
+   }
+  ]
+ },
+ {
   "id": "korea-ecuador-seca-4821-24-20261224",
   "category": "trade",
   "title": "韩国·厄瓜多尔FTA生效 — 方便面关税五天内从30%降至24%",

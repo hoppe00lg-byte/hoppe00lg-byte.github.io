@@ -1,5 +1,232 @@
 [
  {
+  "id": "hallucinated-citations-128193-nature-20261224",
+  "category": "ai",
+  "title": "128,193 invented citations — peer review caught only half",
+  "deck": "128,193, 77.7%, 46.3%. A Cornell and UC Berkeley team's analysis, published in Nature on December 23, 2026, matched references from 5.5 million papers published between 2020 and 2025 to measure how much invented citation AI has put into the scientific record. This article tracks when the number bent upward, where review leaks, who writes the errors and who collects the credit, and how far Korea's first retractions have gone.",
+  "date": "2026-12-24",
+  "sample": false,
+  "author": "INSIGHT BRIEF Editorial Desk",
+  "authorRole": "AI & Tech Desk",
+  "publishedAt": "2026-12-24T22:15:00+09:00",
+  "readMinutes": 9,
+  "tags": [
+   "hallucinated citations",
+   "Nature",
+   "AI papers",
+   "references",
+   "research ethics",
+   "peer review",
+   "arXiv",
+   "SSRN",
+   "KCI",
+   "retraction"
+  ],
+  "views": 0,
+  "featured": false,
+  "cover": {
+   "label": "AI's invented citations",
+   "word": "128,193"
+  },
+  "coverImage": "/assets/img/articles/hallucinated-citations-128193-nature-20261224.jpg",
+  "summary": [
+   "A Nature team estimated 128,193 AI-invented references in 2025 across arXiv, bioRxiv, SSRN and PubMed Central.",
+   "arXiv moderation let 77.7% of hallucinated citations through, and journal peer review let 46.3% persist.",
+   "Korea saw a KCI paper retracted over 17 bad references and a three-year ban, then a top-tier retraction and an injunction."
+  ],
+  "body": "On December 23, 2026, Nature published 'Large language model use distorts the scientific record with hallucinated citations' by researchers at Cornell's Department of Information Science, UC Berkeley's Haas School of Business and UCLA. The team pulled references from 5.5 million papers published between 2020 and 2025 in arXiv, bioRxiv, SSRN and PubMed Central (PMC) and measured how many cited titles do not exist. For 2025 alone it estimated 128,193 hallucinated citations. That is more than 128,000 fabricated titles a year sitting in reference lists that had passed through several layers of scientific checking. This article looks at when the number bent upward, where review leaks, who writes the errors and who collects the credit, and how far Korea's first retractions have gone.\n\n![A university library reading room on an overcast winter afternoon. At a carrel, a researcher looks down at a laptop; beside it stand two stacks of printed journal articles, an open reference book and sheets marked with a highlighter.](/assets/img/articles/hallucinated-citations-128193-nature-20261224.jpg)\n\n## Eighteen months after ChatGPT, the curve bent in mid-2024\n\nFrom each paper's reference list the team pulled titles, looked them up in Semantic Scholar and OpenAlex, and checked titles that did not match again in Google Scholar. Until ChatGPT's release in November 2022 the share of such unmatched citations stayed low and stable, the ordinary background noise of typos and formatting errors. The team took that level as a baseline and estimated excess unmatched citations above it as hallucinated by AI. It did not classify individual references as fake; it counted a statistical excess (Nature, December 23, 2026).\n\nThe rise began after ChatGPT's release and was steepest in mid-2024, about 18 months later. The authors tie that timing to large language models evolving into search and agentic research tools that generate citations from live web sources. For 2025 they estimated 128,193 hallucinated citations. The May preprint (arXiv:2605.07723) had put the number at 146,932, a figure that filled September to December with a trend line; when a referee asked for observed numbers, the team rebuilt 2025 with real data and the estimate fell 13% (Nature peer review file).\n\nReading the scale requires the sample. The team directly matched about 2.5 million papers and 111 million references. For PMC it drew a 10% random sample (385,783 of 3,877,120 papers), estimated the rate and extrapolated to the full corpus; the abstract reports the expanded base as 5.5 million papers. In the second half of 2025 hallucinated citations were 0.39% of references in arXiv, 0.16% in bioRxiv, 1.71% in SSRN and 0.30% in PMC. The shares are small, but errors are spread thinly at one or two per paper, so the share of papers with at least one rises to 3.7% in arXiv, 2.1% in bioRxiv, 11.9% in SSRN and 3.0% in PMC (Nature paper and review file).\n\n| Item | Value | As of |\n| --- | --- | --- |\n| Hallucinated citations in 2025 (estimate) | 128,193 (preprint 146,932) | 2026-12-23 |\n| Directly matched sample | 2.5 million papers, 111 million references | 2020-2025 |\n| Expanded base in abstract | 5.5 million papers (PMC 10% sample extrapolated) | 2020-2025 |\n| Share of references hallucinated | SSRN 1.71%, arXiv 0.39%, PMC 0.30%, bioRxiv 0.16% | 2025 H2 |\n| Share of papers with a hallucinated citation | SSRN 11.9%, arXiv 3.7%, PMC 3.0%, bioRxiv 2.1% | 2025 H2 |\n| Hallucinated citations passing arXiv moderation | 77.7% (33,956 of 43,721) | 2022-2025 |\n| Share surviving from bioRxiv to journal | 46.3% (95% CI 38.0-54.7%) | 2025-2026 |\n| ICLR 2026 submissions rejected over hallucinated citations | 648 (mean review score 3.99 vs 4.52) | 2026 |\n\nOther large audits point the same way. A Lancet audit of 2.5 million biomedical papers published in May 2026 found 4,046 fabricated citations in 2,810 papers among references carrying a PubMed identifier. A Columbia University team reported in PNAS in October 2026, on a sample of 500,000 science, engineering and computing papers, that papers with fabricated references rose from 1 in 1,600 in 2023 to 1 in 650 in 2025 and 1 in 435 in the first quarter of 2026. That study does not claim causation with AI use (Topaz et al., PNAS, October 26, 2026).\n\n## One or two per paper, not a few bad apples\n\nHallucinated citations are not concentrated in a few poor manuscripts. The team described errors spread one or two at a time across tens of thousands of otherwise plausible papers. The share of papers with at least one rose 2 to 12 percentage points above baseline depending on the repository: 2-4 points in arXiv and bioRxiv, 3 points in PMC and 12 points in SSRN. Rates were higher in social sciences and computer science, where AI writing took hold quickly, and across 148 arXiv subfields the fields with stronger signs of AI-assisted writing had more hallucinated citations (Cornell, December 23, 2026).\n\n> \"Our interpretation is that once you have one visible 'bug' in the paper, there may be 10 more invisible LLM-suggested citations.\"\n> — Yian Yin, assistant professor of information science, Cornell University, Cornell Chronicle, December 23, 2026\n\nHe added that when people over-rely on LLMs, other kinds of quality problems follow into the papers. In arXiv preprints from the third quarter of 2025, 57.1% of papers with at least one untraceable reference had a substantive technical mistake, against 35.6% of those with none; the figures are length-adjusted, and in 2022, before ChatGPT, there was no gap (23.1% versus 34.4%). Hallucinated citations act as a visible marker of broader reliability risk, the authors say, though they stress that not every affected paper is poor.\n\n![Left: the share of papers with at least one hallucinated citation in four repositories in H2 2025 (bars) and the share of hallucinated references (labels). Right: key figures from the study and conference actions: 128,193, 77.7%, 46.3%, 648, more than 100 papers, one-year ban.](/assets/img/articles/hallucinated-citations-128193-nature-20261224-chart.png)\n\n## arXiv let 77.7% through, journals 46.3%\n\nTwo ratios sum up where review leaks. Of estimated hallucinated citations, 77.7% (33,956 of 43,721) sat in manuscripts that passed arXiv's pre-posting moderation. The team obtained 38,155 arXiv submissions rejected between January 2022 and December 2025 for comparison and found rejected submissions carried hallucinated citations at 6.2 times the rate of posted ones (Cornell). arXiv moderation is not a check of reference lists.\n\nJournal peer review filtered more than arXiv did. The team followed 9,698 bioRxiv preprints with untraceable references, among 240,674 analysed, and matched 2,601 pairs of 2025 preprints and the versions published in PMC within six months. Human checking of 300 untraceable references confirmed 134 as hallucinations; 62 of those also appeared in the journal version. The persistence rate was 46.3% (95% confidence interval 38.0-54.7%). That is kinder to journals than the 85.3% the May preprint reported from a differently built sample (Nature supplementary information).\n\nThe limits of spot checks show up in numbers too. At the observed rates, an editor sampling references at random would have to verify several hundred citations to expect to find one fabrication, a weak incentive for journals to check references one by one (Nature review file). Venues moved first. ICLR 2026 rejected 648 submissions identified after review as containing at least one hallucinated citation; their mean review score was 3.99, 0.48 standard deviations below the 4.52 of 13,811 other submissions with final decisions. ACL 2026 desk-rejected more than 100 papers already accepted after a camera-ready check found citations to non-existent literature and sent them back through the normal resubmission process (ACL 2026 statement). In May 2026 arXiv said that clear evidence authors did not check LLM output, such as hallucinated references or LLM meta-comments, brings a one-year submission ban and a requirement that later submissions first be accepted at a peer-reviewed venue (TechCrunch, May 16, 2026).\n\n## Early-career authors write it, prominent men get the credit\n\nThe people who make hallucinated citations and the people whose names the errors carry are different. The team found hallucinations more often in papers by early-career researchers with fewer prior publications and by solo or small teams. According to UC Berkeley Haas, last authors of papers with fake citations had 24% to 55% fewer prior publications than comparable authors.\n\nWhen a fake reference names a real scholar, already prominent scholars, especially names coded male, were over-represented. In the review file, the share of women among credited scholars falls from 14.6% to 9.5% in hallucinated citations. Citations to scholars with fewer than 100 prior citations by the end of 2022 fall 38.6%. Times Higher Education reported that hallucinated references credit masculine-coded names 3.8 percentage points more often. Early-career researchers carry the risk while established names collect the citation credit (Cornell and UC Berkeley, December 23, 2026).\n\nThe fake paper gets cited again. One non-existent paper attributed to education scholars Ben Williamson and Nelli Piattoeva, 'Education governance and datafication', has been cited nearly 200 times since 2023. Some invented titles have appeared as entries in Google Scholar and been cited by later papers. Once an error settles into bibliographic systems it acquires citation counts and an indexed record, the features of a legitimate work, and passes the cost of verification to whoever searches later (Nature).\n\n## Korea is already in the retraction phase — 17, three years, an injunction\n\nIn Korea, fake references are no longer a hypothetical. On October 2, 2026, YTN reported that a paper on China's space industry ecosystem, published in a KCI-indexed journal with support from the National Research Foundation (NRF) and others, was retracted after errors were found in 17 of about 40 references. The grant was about 880 million won; the author was barred from submitting to the journal for three years. The paper had been published in March 2025 and kept its indexing for more than a year while other papers cited it. The author said AI was used only as an aid for reference search and called the errors unintended editing mistakes. It was the first retraction of an NRF-supported KCI paper over AI use (Yonhap, November 16, 2026).\n\nTwo months later a retraction came from a top-tier journal. On December 22, 2026, Hankyoreh reported that the English Language and Literature Association of Korea revoked a research professor's paper published in September 2025 in its journal, The Journal of English Language and Literature (KCI top-tier, Scopus-indexed), on November 13 for research misconduct and issued a warning. The paper listed three works as references, a paper and books, that were never published, and multiple citation errors were found in existing references. The author admitted to using generative AI and citation errors in the response process but argued there was no intent and that rules were applied retroactively, and filed for an injunction to suspend the retraction earlier this month; a hearing was held on December 21. Since September 2026 the society has enforced a rule that authors who use generative AI for references are responsible for verifying the source exists. The same month Yonhap reported that a paper by Kangwon National University and Sejong University researchers in Scientific Reports was retracted for faulty citations and non-standard vocabulary.\n\nKorea also has a baseline. In June 2026 the NRF, with the Ministry of Education and the University Research Ethics Council, published a Generative AI Research Ethics Guide for University Researchers. The guide says not to use AI-suggested references as-is, to confirm existence in Google Scholar, Scopus, Web of Science or PubMed, match the DOI and read the original, and adds ten principles, including that AI cannot be an author and final responsibility rests with the researcher. A casebook the council distributed on December 8 included a master's student who copied an AI sentence saying productivity rose 12% into a thesis; on page 47 of the original, the 12% was growth in exports, not productivity (a reconstructed teaching case).\n\n> \"If an AI has read a paper and the author has not, it should not be cited.\"\n> — Seokjun Kwon, professor at Sungkyunkwan University, Korea Science and Technology Media Center (SMCK), via Yonhap, December 24, 2026\n\nEvery number has its limits. The rates are small, 0.16-1.71% of references, and affected papers usually carry one or two. A 46.3% persistence rate means journals removed more than half, and rates were markedly lower in the highest-ranked journals. The study counted only citations to titles that do not exist, so it cannot see real papers cited for claims they do not support or wrong authors and years; the authors call 128,193 a lower bound. Yin notes reports that newer models retrieve real citations better, but says that even if hallucinations fall, the problem can persist in less visible forms if people stay less careful. The PNAS study said its time trend is compatible with multiple causes beyond LLMs.\n\nThis article drew on the Nature paper, its peer review file and supplementary information, Cornell and UC Berkeley statements, the ACL 2026 statement, TechCrunch, the PNAS and Lancet audits, Yonhap, YTN and Hankyoreh reports, and the NRF guide.\n\n| Step | Check today | Where |\n| --- | --- | --- |\n| 1 | Copy an AI-suggested reference title and confirm it is actually searchable | Google Scholar, Semantic Scholar, OpenAlex |\n| 2 | Click the DOI, confirm the original opens and author, year and journal match | DOI resolver, Crossref |\n| 3 | Open the original and confirm the sentence and figure you cite are on that page | Original PDF, page check |\n| 4 | Check the journal's or institution's generative AI rule and disclose use in the paper | Journal submission rules, NRF guide |\n| 5 | Run an automated checker once more before exporting from your reference manager | Zotero, EndNote, reference checkers |\n\n### Frequently Asked Questions\n\n**Q. What exactly is a hallucinated citation?**\nA. It is a reference a large language model invents with a plausible title, authors and journal that do not exist. The Nature study did not judge individual references; it statistically estimated the excess unmatched citations above the pre-ChatGPT error baseline as hallucinations.\n\n**Q. Is 128,193 an exact count?**\nA. It is a lower bound. The team counted only titles that do not exist, and cannot catch real papers cited for claims they do not make or wrong authors and years. The May preprint's 146,932 filled September to December with a trend line; after 2025 was rebuilt from observed data, the figure fell 13%.\n\n**Q. Why are already accepted papers rejected after peer review?**\nA. ACL 2026 found more than 100 accepted papers citing non-existent literature in its camera-ready check, desk-rejected them and sent them through the normal resubmission process. ICLR 2026 rejected 648 submissions identified after review as containing hallucinated citations.\n\n**Q. Has a paper been retracted in Korea?**\nA. Yes. In October 2026 an NRF-supported paper in a KCI-indexed journal was retracted after errors in 17 of about 40 references, and the author was banned from the journal for three years. On December 22 the English Language and Literature Association of Korea revoked a paper citing three non-existent works, and the author filed for an injunction.\n\n**Q. Should AI not be used at all?**\nA. No. The NRF guide (June 2026) allows AI as an aid for literature search, translation and proofreading, but requires authors to verify AI-suggested references against the original and the DOI and to disclose use. arXiv does not ban AI; it holds the author fully responsible for the content.",
+  "factCheck": {
+   "title": "Fact check & sources",
+   "note": "Primary evidence is the Nature paper 'Large language model use distorts the scientific record with hallucinated citations' (Dec 23, 2026, DOI 10.1038/s41586-026-11457-9) and its peer review file and supplementary information released the same day. The 128,193 figure is the observed estimate after the full year 2025 was rebuilt from data (the May preprint arXiv:2605.07723 gave 146,932 with September-December fitted), and the authors call it a lower bound because only citations to non-existent titles were counted. The directly matched sample is about 2.5 million papers and 111 million references; PMC was a 10% random sample (385,783 of 3,877,120 papers) extrapolated to the full corpus, which yields the 5.5 million papers in the abstract. Repository shares (references 0.39/0.16/1.71/0.30%, papers 3.7/2.1/11.9/3.0%) are for the second half of 2025 and the authors warn against reading them as a ranking of platforms. The 77.7% is computed including 38,155 arXiv rejections (33,956 of 43,721); the 46.3% is the share of 134 human-confirmed hallucinations among 300 sampled references from bioRxiv preprints that remained in the PMC version (95% CI 38.0-54.7%). ICLR 648 and mean scores 3.99 vs 4.52 come from the peer review file, ACL's rejection of more than 100 accepted papers from the ACL 2026 statement, and arXiv's one-year ban from TechCrunch (May 16, 2026). The 14.6% to 9.5% share of women, the 38.6% fall for low-citation scholars and the 3.8 percentage-point tilt to masculine-coded names come from the review file and Times Higher Education. Korean cases come from YTN (Oct 2, 2026), Yonhap (Nov 16 and Dec 24, 2026) and Hankyoreh (Dec 22, 2026), the NRF guide (June 2026) and the University Research Ethics Council casebook (Dec 8, 2026, a reconstructed teaching case). Quotes from Yian Yin and Seokjun Kwon are translated from report excerpts; the Lancet and PNAS figures were checked against the papers and CASRAI's summary.",
+   "confirmed": [],
+   "unconfirmed": [],
+   "sources": [
+    {
+     "name": "Nature — Large language model use distorts the scientific record with hallucinated citations",
+     "url": "https://www.nature.com/articles/s41586-026-11457-9",
+     "note": "Dec 23, 2026. Zhenyue Zhao and Yihe Wang (co-first authors), Mathijs de Vaan, Toby Stuart, Paul Ginsparg, Yian Yin (corresponding). arXiv, bioRxiv, SSRN and PMC 2020-2025; 128,193 hallucinated citations in 2025; shares by repository; 5.5 million papers in the abstract."
+    },
+    {
+     "name": "Nature — Peer Review File",
+     "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11457-9/MediaObjects/41586_2026_11457_MOESM2_ESM.pdf",
+     "note": "Dec 23, 2026. Full-year observed 128,193 (replacing 146,932), 5.5 million papers wording, 38,155 arXiv rejections, 77.7% (33,956 of 43,721), 14.6% to 9.5%, 38.6%, 57.1% vs 35.6%, ICLR 648 (3.99 vs 4.52, 13,811 submissions), one visible bug and 10 invisible citations."
+    },
+    {
+     "name": "Nature — Supplementary Information",
+     "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11457-9/MediaObjects/41586_2026_11457_MOESM1_ESM.pdf",
+     "note": "Dec 23, 2026. 240,674 bioRxiv preprints, 9,698 with unmatched references, 4,535 published, 2,601 pairs, 300 sampled and 134 confirmed, 62 persisted, 46.3% (95% CI 38.0-54.7%), PMC 3,877,120 papers and a 10% sample of 385,783."
+    },
+    {
+     "name": "arXiv — LLM hallucinations in the wild: Large-scale evidence from non-existent citations (2605.07723)",
+     "url": "https://arxiv.org/abs/2605.07723",
+     "note": "May 8, 2026 preprint. 2.5 million papers and 111 million references; 146,932 estimated for 2025 (Sep-Dec fitted); 78.8% passing arXiv moderation; 85.3% persistence (different sample)."
+    },
+    {
+     "name": "Cornell Chronicle — AI sometimes gives credit where it's not due in research citations",
+     "url": "https://news.cornell.edu/stories/2026/12/ai-sometimes-gives-credit-where-its-not-due-research-citations",
+     "note": "Dec 23, 2026. 2.5 million papers and 111 million citations, 128,193, rejected submissions 6.2 times the rate, about 78% through arXiv, about 46% of 134 confirmed surviving, lower rates in top journals, Yian Yin interview."
+    },
+    {
+     "name": "UC Berkeley Haas News — Fake citations are spreading through academic research, and peer review misses nearly half of them",
+     "url": "https://newsroom.haas.berkeley.edu/fake-citations-are-spreading-through-academic-research-and-peer-review-misses-nearly-half-of-them/",
+     "note": "Dec 23, 2026. 128,193 in 2025, rates by repository, paper share up 2 to 12 points, solo and small teams, last authors 24-55% fewer prior publications, newer models improving retrieval."
+    },
+    {
+     "name": "CASRAI — Nature study estimates more than 100,000 hallucinated citations entered research papers in 2025",
+     "url": "https://casrai.org/news/hallucinated-citations-2025-papers-nature-study-2026",
+     "note": "Dec 23, 2026. Repository table (references 0.39/0.16/1.71/0.30%, papers 3.7/2.1/11.9/3.0%), 62 of 134 (46.3%, 95% CI 38.0-54.7%), 33,956 of 43,721, spot checks need hundreds, ACL and ICLR actions, Lancet 4,046 in 2,810 papers."
+    },
+    {
+     "name": "ACL 2026 — Statement on Desk Rejecting Papers with Hallucinated References",
+     "url": "https://2026.aclweb.org/acl_statement/",
+     "note": "2026. Over 100 accepted papers citing non-existent literature found at camera-ready and desk-rejected; affected papers go through normal resubmission."
+    },
+    {
+     "name": "TechCrunch — Research repository ArXiv will ban authors for a year if they let AI do all the work",
+     "url": "https://techcrunch.com/2026/05/16/research-repository-arxiv-will-ban-authors-for-a-year-if-they-let-ai-do-all-the-work/",
+     "note": "May 16, 2026. Thomas Dietterich, arXiv cs section chair: hallucinated references and LLM meta-comments are evidence of unchecked output, one-year ban and peer-reviewed acceptance first."
+    },
+    {
+     "name": "PNAS — Evaluation of possibly fabricated references in 500,000 science, engineering, and computing papers",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13732075/",
+     "note": "Oct 26, 2026 (Topaz et al., DOI 10.1073/pnas.2623869123). 500,000 papers, 1,135 references in 619 papers, 1 in 1,600 in 2023 to 1 in 650 in 2025 to 1 in 435 in Q1 2026; does not establish LLM involvement."
+    },
+    {
+     "name": "The Lancet — Fabricated citations: an audit across 2·5 million biomedical papers",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42107362/",
+     "note": "2026. Verified only references with a PubMed identifier; 4,046 fabricated citations in 2,810 papers (CASRAI summary)."
+    },
+    {
+     "name": "Yonhap News — [Sci-Tech+] Fake papers made by AI are widely cited in real science papers",
+     "url": "https://www.yna.co.kr/view/AKR20261223084500009",
+     "note": "Dec 24, 2026. 5.5 million papers and about 240 million citations, 128,193, 77.7%, 46.3%, remark by Seokjun Kwon of Sungkyunkwan University (SMCK)."
+    },
+    {
+     "name": "Yonhap News — Retractions over AI-invented references spread at home and abroad",
+     "url": "https://www.yna.co.kr/view/AKR20261116169200017",
+     "note": "Nov 16, 2026. Kangwon and Sejong Scientific Reports retraction, KCI paper 17 errors in about 40 references and three-year ban, PNAS 1,600 to 435."
+    },
+    {
+     "name": "YTN — [Exclusive] '900 million won' paper with 'AI fake sources' ... first KCI retraction",
+     "url": "https://www.ytn.co.kr/_ln/0101_202610030836313961",
+     "note": "Oct 2, 2026. About 880 million won grant, 17 of about 40 references wrong, published March 2025, indexed for over a year, three-year submission ban, author's explanation."
+    },
+    {
+     "name": "Hankyoreh — [Exclusive] Professor's paper with AI 'fake references' ... legal action after society's retraction",
+     "url": "https://www.hani.co.kr/arti/society/schooling/1293186.html",
+     "note": "Dec 22, 2026. English Language and Literature Association of Korea, The Journal of English Language and Literature (KCI top-tier, Scopus), published September 2025, three non-existent works, Nov 13 retraction and warning, injunction and Dec 21 hearing, September rule revision."
+    },
+    {
+     "name": "National Research Foundation of Korea — Generative AI Research Ethics Guide for University Researchers",
+     "url": "https://cre.nrf.re.kr/bbs/BoardDetail.do?bbsId=BBSMSTR_000000000169&nttId=15355",
+     "note": "June 30, 2026. With the Ministry of Education and the University Research Ethics Council. Check academic databases, DOI and the original; AI cannot be an author; final responsibility on the researcher; ten principles."
+    },
+    {
+     "name": "University Research Ethics Council — Cases of inappropriate generative AI use in research",
+     "url": "https://ich.jnu.ac.kr/bbs/sanhak/1180/861980/download.do",
+     "note": "Dec 8, 2026. Reconstructed teaching case: a master's student copied AI's '12% productivity gain', but page 47 of the original gave 12% as export growth."
+    },
+    {
+     "name": "Times Higher Education — Hallucinated references 'reinforcing inequities in science'",
+     "url": "https://www.timeshighereducation.com/news/hallucinated-references-reinforcing-inequities-science",
+     "note": "Dec 23, 2026. Masculine-coded names 3.8 percentage points more often; relative drop in female authors."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "Nature — Large language model use distorts the scientific record with hallucinated citations",
+    "url": "https://www.nature.com/articles/s41586-026-11457-9",
+    "note": "Dec 23, 2026. Zhenyue Zhao and Yihe Wang (co-first authors), Mathijs de Vaan, Toby Stuart, Paul Ginsparg, Yian Yin (corresponding). arXiv, bioRxiv, SSRN and PMC 2020-2025; 128,193 hallucinated citations in 2025; shares by repository; 5.5 million papers in the abstract."
+   },
+   {
+    "name": "Nature — Peer Review File",
+    "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11457-9/MediaObjects/41586_2026_11457_MOESM2_ESM.pdf",
+    "note": "Dec 23, 2026. Full-year observed 128,193 (replacing 146,932), 5.5 million papers wording, 38,155 arXiv rejections, 77.7% (33,956 of 43,721), 14.6% to 9.5%, 38.6%, 57.1% vs 35.6%, ICLR 648 (3.99 vs 4.52, 13,811 submissions), one visible bug and 10 invisible citations."
+   },
+   {
+    "name": "Nature — Supplementary Information",
+    "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11457-9/MediaObjects/41586_2026_11457_MOESM1_ESM.pdf",
+    "note": "Dec 23, 2026. 240,674 bioRxiv preprints, 9,698 with unmatched references, 4,535 published, 2,601 pairs, 300 sampled and 134 confirmed, 62 persisted, 46.3% (95% CI 38.0-54.7%), PMC 3,877,120 papers and a 10% sample of 385,783."
+   },
+   {
+    "name": "arXiv — LLM hallucinations in the wild: Large-scale evidence from non-existent citations (2605.07723)",
+    "url": "https://arxiv.org/abs/2605.07723",
+    "note": "May 8, 2026 preprint. 2.5 million papers and 111 million references; 146,932 estimated for 2025 (Sep-Dec fitted); 78.8% passing arXiv moderation; 85.3% persistence (different sample)."
+   },
+   {
+    "name": "Cornell Chronicle — AI sometimes gives credit where it's not due in research citations",
+    "url": "https://news.cornell.edu/stories/2026/12/ai-sometimes-gives-credit-where-its-not-due-research-citations",
+    "note": "Dec 23, 2026. 2.5 million papers and 111 million citations, 128,193, rejected submissions 6.2 times the rate, about 78% through arXiv, about 46% of 134 confirmed surviving, lower rates in top journals, Yian Yin interview."
+   },
+   {
+    "name": "UC Berkeley Haas News — Fake citations are spreading through academic research, and peer review misses nearly half of them",
+    "url": "https://newsroom.haas.berkeley.edu/fake-citations-are-spreading-through-academic-research-and-peer-review-misses-nearly-half-of-them/",
+    "note": "Dec 23, 2026. 128,193 in 2025, rates by repository, paper share up 2 to 12 points, solo and small teams, last authors 24-55% fewer prior publications, newer models improving retrieval."
+   },
+   {
+    "name": "CASRAI — Nature study estimates more than 100,000 hallucinated citations entered research papers in 2025",
+    "url": "https://casrai.org/news/hallucinated-citations-2025-papers-nature-study-2026",
+    "note": "Dec 23, 2026. Repository table (references 0.39/0.16/1.71/0.30%, papers 3.7/2.1/11.9/3.0%), 62 of 134 (46.3%, 95% CI 38.0-54.7%), 33,956 of 43,721, spot checks need hundreds, ACL and ICLR actions, Lancet 4,046 in 2,810 papers."
+   },
+   {
+    "name": "ACL 2026 — Statement on Desk Rejecting Papers with Hallucinated References",
+    "url": "https://2026.aclweb.org/acl_statement/",
+    "note": "2026. Over 100 accepted papers citing non-existent literature found at camera-ready and desk-rejected; affected papers go through normal resubmission."
+   },
+   {
+    "name": "TechCrunch — Research repository ArXiv will ban authors for a year if they let AI do all the work",
+    "url": "https://techcrunch.com/2026/05/16/research-repository-arxiv-will-ban-authors-for-a-year-if-they-let-ai-do-all-the-work/",
+    "note": "May 16, 2026. Thomas Dietterich, arXiv cs section chair: hallucinated references and LLM meta-comments are evidence of unchecked output, one-year ban and peer-reviewed acceptance first."
+   },
+   {
+    "name": "PNAS — Evaluation of possibly fabricated references in 500,000 science, engineering, and computing papers",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13732075/",
+    "note": "Oct 26, 2026 (Topaz et al., DOI 10.1073/pnas.2623869123). 500,000 papers, 1,135 references in 619 papers, 1 in 1,600 in 2023 to 1 in 650 in 2025 to 1 in 435 in Q1 2026; does not establish LLM involvement."
+   },
+   {
+    "name": "The Lancet — Fabricated citations: an audit across 2·5 million biomedical papers",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42107362/",
+    "note": "2026. Verified only references with a PubMed identifier; 4,046 fabricated citations in 2,810 papers (CASRAI summary)."
+   },
+   {
+    "name": "Yonhap News — [Sci-Tech+] Fake papers made by AI are widely cited in real science papers",
+    "url": "https://www.yna.co.kr/view/AKR20261223084500009",
+    "note": "Dec 24, 2026. 5.5 million papers and about 240 million citations, 128,193, 77.7%, 46.3%, remark by Seokjun Kwon of Sungkyunkwan University (SMCK)."
+   },
+   {
+    "name": "Yonhap News — Retractions over AI-invented references spread at home and abroad",
+    "url": "https://www.yna.co.kr/view/AKR20261116169200017",
+    "note": "Nov 16, 2026. Kangwon and Sejong Scientific Reports retraction, KCI paper 17 errors in about 40 references and three-year ban, PNAS 1,600 to 435."
+   },
+   {
+    "name": "YTN — [Exclusive] '900 million won' paper with 'AI fake sources' ... first KCI retraction",
+    "url": "https://www.ytn.co.kr/_ln/0101_202610030836313961",
+    "note": "Oct 2, 2026. About 880 million won grant, 17 of about 40 references wrong, published March 2025, indexed for over a year, three-year submission ban, author's explanation."
+   },
+   {
+    "name": "Hankyoreh — [Exclusive] Professor's paper with AI 'fake references' ... legal action after society's retraction",
+    "url": "https://www.hani.co.kr/arti/society/schooling/1293186.html",
+    "note": "Dec 22, 2026. English Language and Literature Association of Korea, The Journal of English Language and Literature (KCI top-tier, Scopus), published September 2025, three non-existent works, Nov 13 retraction and warning, injunction and Dec 21 hearing, September rule revision."
+   },
+   {
+    "name": "National Research Foundation of Korea — Generative AI Research Ethics Guide for University Researchers",
+    "url": "https://cre.nrf.re.kr/bbs/BoardDetail.do?bbsId=BBSMSTR_000000000169&nttId=15355",
+    "note": "June 30, 2026. With the Ministry of Education and the University Research Ethics Council. Check academic databases, DOI and the original; AI cannot be an author; final responsibility on the researcher; ten principles."
+   },
+   {
+    "name": "University Research Ethics Council — Cases of inappropriate generative AI use in research",
+    "url": "https://ich.jnu.ac.kr/bbs/sanhak/1180/861980/download.do",
+    "note": "Dec 8, 2026. Reconstructed teaching case: a master's student copied AI's '12% productivity gain', but page 47 of the original gave 12% as export growth."
+   },
+   {
+    "name": "Times Higher Education — Hallucinated references 'reinforcing inequities in science'",
+    "url": "https://www.timeshighereducation.com/news/hallucinated-references-reinforcing-inequities-science",
+    "note": "Dec 23, 2026. Masculine-coded names 3.8 percentage points more often; relative drop in female authors."
+   }
+  ]
+ },
+ {
   "id": "korea-ecuador-seca-4821-24-20261224",
   "category": "trade",
   "title": "Korea-Ecuador FTA takes effect — ramyeon tariff falls from 30% to 24% in five days",
