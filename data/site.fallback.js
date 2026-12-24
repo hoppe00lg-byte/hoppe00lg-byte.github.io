@@ -91,6 +91,10 @@ window.__SITE__ = {
  ],
  "ticker": [
   {
+   "text": "산업 데일리 12선 — 산타 랠리 첫날 S&P 7,430.93, 트럼프 수출통제법 서명 시사, 코스피 5,246.43",
+   "articleId": "industry-daily-12-20261225"
+  },
+  {
    "text": "청구서 — CCSI 102.0, 집값 기대 12p 급락과 8개월 최저",
    "articleId": "korea-consumer-sentiment-house-price-dec-2026-20261224"
   },
@@ -101,10 +105,6 @@ window.__SITE__ = {
   {
    "text": "산업 데일리 12선 — 코스피 -2.21%·삼전 3.6%↓, 2027 성장률 3.9%·50조",
    "articleId": "industry-daily-12-20261223"
-  },
-  {
-   "text": "산업 데일리 12선 — 반도체 237% 수출·5,290, 美 하원 수출통제 331-0",
-   "articleId": "industry-daily-12-20261222"
   }
  ],
  "editorNote": {
