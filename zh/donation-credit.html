@@ -170,7 +170,7 @@
         },
         {
           "@type": "Question",
-          "name": "计算结果等于实际退税额吗？",
+          "name": "计算结果与实际退税额相同吗？",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "否。此计算器显示捐赠税额扣除金额（包括所得税和地方所得税）作为参考值。实际退税金额将根据其他税款扣除额、计算税额、以前缴纳的税额以及公司年终纳税结算结果而有所不同。具体金额请查看Hometax年终纳税预演及企业开具的预扣税收据。"
@@ -212,7 +212,7 @@
       <div class="tb-left">
         <span class="live"><i></i>INDEPENDENT</span>
         <span class="tb-sep"></span>
-        <span id="today-date">2026年12月24日 星期四</span>
+        <span id="today-date">2026年12月26日 星期六</span>
       </div>
       <div class="tb-right"><!-- IB:I18N-SWITCH --><div class="lang-switch" role="group" aria-label="Language"><a href="../donation-credit.html" hreflang="ko" lang="ko">KO</a><a href="../en/donation-credit.html" hreflang="en" lang="en">EN</a><a href="donation-credit.html" hreflang="zh-Hans" lang="zh-Hans" class="is-on" aria-current="true">CN</a><a href="../ja/donation-credit.html" hreflang="ja" lang="ja">JP</a></div><!-- /IB:I18N-SWITCH -->
         <span class="opt">独立经济·调查报道研究网络杂志</span>
@@ -327,6 +327,7 @@
           <a href="pension-credit.html" data-nav-key="pensioncredit">养老储蓄·IRP税额扣除</a>
           <a href="donation-credit.html" data-nav-key="donationcredit" class="is-active" aria-current="page">捐赠税额扣除</a>
           <a href="education-credit.html" data-nav-key="educationcredit">教育费税额扣除</a>
+          <a href="child-tax-credit.html" data-nav-key="childcredit">子女·生育税额扣除</a>
           <a href="insurance.html" data-nav-key="insurance">实损·车险计算器</a>
           <a href="law.html" data-nav-key="law">法律·合同·催告书</a>
           <a href="forms.html" data-nav-key="forms">表单·电子签名 138种</a>
@@ -413,10 +414,10 @@
     </div>
 
     <section class="vw-scope" aria-labelledby="dc-scope-h">
-      <h2 class="vw-scope-h" id="dc-scope-h">本计算器做与不做的事</h2>
+      <h2 class="vw-scope-h" id="dc-scope-h">本计算器做什么 / 不做什么</h2>
       <div class="vw-scope-grid">
         <div class="vw-scope-cell">
-          <h3>做的事</h3>
+          <h3>做什么</h3>
           <ul>
             <li>使用工资总额计算工资收入金额（工资总额 - 工资收入扣除额）以及每种类型捐赠的扣除限额。</li>
             <li>计算超限六类扣除率和结转金额：政治经费、故乡爱心、特殊规定、员工持股组合、一般捐赠（除宗教团体和宗教团体外）。</li>
@@ -426,7 +427,7 @@
           </ul>
         </div>
         <div class="vw-scope-cell is-no">
-          <h3>不做的事</h3>
+          <h3>不做什么</h3>
           <ul>
             <li>最终退税金额是之前缴纳的所有税款以及其他收入和税收扣除额（养老金账户、子女、医疗费用、月租金等）的总和——实际退税是公司年终纳税结算或5月份最终报告的结果。</li>
             <li>仅具有营业收入的企业必要费用的计算（《所得税法》第 34 条） - 基于工资和薪金收入。</li>
@@ -676,7 +677,7 @@
         <p>100,000韩元 × 100/110 = 90,909韩元 + 100,000韩元 × 40% = 40,000韩元 → <b>130,909 韩元</b>（144,000韩元，包括地方所得税）。故乡爱心捐款首先从计算一般捐款限额的标准金额中扣除，不包含在1000万韩元范围内。</p>
 
         <h3>③工资总额4000万韩元，教会奉献400万韩元</h3>
-        <p>劳动所得扣除额1,125万韩元 → 劳动所得额2,875万韩元。如果您只向宗教团体捐款，则限额为收入的 10% + 0 = <b>2,875,000 韩元</b>。这400万韩元中，只有287.5万韩元符合扣除资格（15%=431,250韩元），其余的 <b>结转 1,125,000 韩元</b>有效。</p>
+        <p>劳动所得扣除额1,125万韩元 → 劳动所得额2,875万韩元。如果您只向宗教团体捐款，则限额为收入的 10% + 0 = <b>2,875,000 韩元</b>。这400万韩元中，只有287.5万韩元符合扣除资格（15%=431,250韩元），其余的 <b>结转 1,125,000 韩元</b>됩니다.</p>
 
         <h3>④ 工资总额5000万韩元，社会福利法人1200万韩元</h3>
         <p>收入金额3,775万韩元 → 一般捐赠限额1,132.5万韩元。 1,000万韩元 × 15% = 150万韩元 + 132.5万韩元 × 30% = 397,500韩元 → <b>1,897,500 韩元</b>（2,087,250韩元，包括地方所得税）。超出限制 <b>结转 675,000 韩元</b>（直到 2036 年归属）。</p>
@@ -858,7 +859,7 @@
           <p>次年1月，通过Hometax年终纳税简化服务追踪的捐款按原样使用，未追踪的捐款（小额捐款、教堂捐款、故乡爱心等）在收到捐款机构的捐款收据后提交给公司。结转的金额还必须在相关纳税期间的捐赠报表上报告。</p>
         </details>
         <details>
-          <summary>计算结果等于实际退税额吗？</summary>
+          <summary>计算结果与实际退税额相同吗？</summary>
           <p>否。此计算器显示捐赠税额扣除金额（包括所得税和地方所得税）作为参考值。实际退税金额将根据其他税款扣除额、计算税额、以前缴纳的税额以及公司年终纳税结算结果而有所不同。具体金额请查看Hometax年终纳税预演及企业开具的预扣税收据。</p>
         </details>
       </div>
@@ -917,6 +918,7 @@
           <li><a href="pension-credit.html">免费工具 · 养老金储蓄 · IRP 税收扣除计算器（12 月 31 日截止，ISA 转换）</a></li>
           <li><a href="donation-credit.html">免费工具·捐赠扣税计算器（截止日期：12月31日，故乡爱心40%，结转10年）</a></li>
           <li><a href="education-credit.html">免费工具 · 教育费税额扣除计算器（子女300万·900万·助学贷款）</a></li>
+          <li><a href="child-tax-credit.html">免费工具 · 子女税额扣除计算器（9岁以上·生育·收养·2017年出生者除外）</a></li>
           <li><a href="sourcing.html">免费工具·全球采购·目的地成本计算器</a></li>
           <li><a href="freight.html">免费工具 · 海运运价与物流成本</a></li>
           <li><a href="biz.html">免费工具 · 个体经营者工具 9 种</a></li>

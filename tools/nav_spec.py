@@ -237,6 +237,10 @@ GROUPS = [
             {"key": "educationcredit", "href": "education-credit.html",
              "label": {"ko": "교육비 세액공제", "en": "Education expense credit",
                        "zh": "教育费税额扣除", "ja": "教育費税額控除"}},
+            # 2026-12-26: 자녀·출산·입양 세액공제 계산기 — 9세 이상·2017년생 제외·출산 30/50/70만·혼인 50만.
+            {"key": "childcredit", "href": "child-tax-credit.html",
+             "label": {"ko": "자녀·출산·입양 세액공제", "en": "Child & birth tax credit",
+                       "zh": "子女·生育税额扣除", "ja": "子・出産 税額控除"}},
             {"key": "insurance", "href": "insurance.html",
              "label": {"ko": "실손·자동차보험 계산기", "en": "Indemnity & car insurance",
                        "zh": "实损·车险计算器", "ja": "実損・自動車保険計算"}},
@@ -325,6 +329,7 @@ FILE_ACTIVE = {
     "pension-credit.html": ("life", "pensioncredit"),
     "donation-credit.html": ("life", "donationcredit"),
     "education-credit.html": ("life", "educationcredit"),
+    "child-tax-credit.html": ("life", "childcredit"),
     "seller.html": ("trade", "seller"),
     "margin-kr.html": ("trade", "margin"),
     "seller-seo.html": ("trade", "seller-seo"),

@@ -48,6 +48,7 @@ PAGES = [
     ("rent-credit.html", "#rc-k-rent", 1.4),
     ("pension-credit.html", "#pc-k-qual", 1.4),
     ("education-credit.html", "#ec-k-credit", 1.4),
+    ("child-tax-credit.html", "#ctc-k-count", 1.4),
     ("card-deduction.html", "#cd-out .vw-kpis", 1.6),
     ("visa-work.html", "#sc-total", 1.2),
     ("music.html", ".mu-head", 0.8),
