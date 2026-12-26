@@ -1,5 +1,352 @@
 [
  {
+  "id": "pqc-2031-4years-ai-20261226",
+  "category": "ai",
+  "title": "From 2035 to 2031 — AI moves up the post-quantum cryptography (PQC) clock",
+  "deck": "2035, 2031, four years. On November 30, 2026, Anthropic published four lattice-cryptography papers found with unreleased models, and within days the U.S. NSA and NIST told organizations to speed up the switch. Korea on November 16, and Japan on December 25, moved the post-quantum cryptography (PQC) deadline for critical information systems from 2035 to 2031. This article traces what AI found in the mathematics behind encryption, how far distant that attack really is, and where the two countries intend to spend the four years.",
+  "date": "2026-12-26",
+  "sample": false,
+  "author": "INSIGHT BRIEF Editorial Desk",
+  "authorRole": "AI & Tech Desk",
+  "publishedAt": "2026-12-26T16:45:00+09:00",
+  "readMinutes": 9,
+  "tags": [
+   "post-quantum cryptography",
+   "PQC",
+   "2031",
+   "2035",
+   "Anthropic",
+   "lattice cryptography",
+   "ML-KEM",
+   "ML-DSA",
+   "NSA",
+   "NIST"
+  ],
+  "views": 0,
+  "featured": false,
+  "cover": {
+   "label": "The post-quantum clock",
+   "word": "2031"
+  },
+  "coverImage": "/assets/img/articles/pqc-2031-4years-ai-20261226.jpg",
+  "summary": [
+   "Anthropic's lattice attack needs 2^840 quantum states, a 'galactic' computation, and cannot break today's ML-KEM or ML-DSA.",
+   "The NSA and NIST urged speed on Dec 2-3; Korea and Japan moved priority systems from 2035 to 2031.",
+   "An ML-DSA-65 signature is 3,309 bytes, about 52 times ECDSA; Japan's next My Number card keeps ECDSA-384."
+  ],
+  "body": "Four years, 2^840 and 52 times. The lattice-cryptography attack Anthropic said on November 30, 2026 that it found with unreleased models needs about 2^840 copies of a quantum state, far more than the roughly 2^266 atoms in the observable universe, yet U.S. agencies told organizations two days later to accelerate the switch \"immediately,\" and Korea on November 16 and Japan on December 25 moved the post-quantum cryptography (PQC) deadline for critical information systems from 2035 to 2031. This article traces what AI found in the mathematics behind encryption, why the new signature is 52 times larger, and where the four years will be billed, on which hardware and in which contracts.\n\n![An engineer inspects cables and equipment in an open rack in a data center late at night. Old beige servers and black network appliances sit side by side, with a laptop glowing on a cart and a clipboard hanging on the rack.](/assets/img/articles/pqc-2031-4years-ai-20261226.jpg)\n\nNo quantum computer has broken a widely used encryption scheme yet. Yet between November 30 and December 5, 2026, four papers from Anthropic (November 30), an advisory from the U.S. National Security Agency (December 2), a statement from the National Institute of Standards and Technology (December 3) and a joint statement from OpenAI and Anthropic (December 5) all told the world to move faster on encryption. What the NSA called a \"significant threat\" to \"some cryptographic systems currently in use\" was not progress in quantum computing but weaknesses that frontier AI models had found in the mathematics that cryptography relies on.\n\n## On November 30, what did AI find in lattices?\n\nAnthropic published four theoretical papers on lattice-based cryptography on November 30, together with a Lean formalization of the results. The main paper is titled 'Galactic quasi-polynomial quantum algorithms for integral and module lattices.' Anthropic said the results came from testing unreleased Claude models and that it shared drafts with outside cryptographers and the U.S. government before publication. The outside group that received the papers first, the Cryptography Incident Review Group (CIRG), published an initial assessment the same day, November 30.\n\nThe central claim is a quantum quasi-polynomial-time algorithm against some module-lattice problems, including some versions of Ring-LWE and Module-LWE. According to CIRG, the algorithm speeds up as the degree n of the ring that forms the lattice grows. Among the three standards NIST set in August 2024, ML-KEM (key exchange) and ML-DSA (signatures) fix the ring degree at 256 and increase security by stacking more blocks (raising the rank k). Because the new algorithm gains only as n grows, at deployed parameters it is slower than previously known attacks.\n\nThe paper says as much itself: \"The algorithms are galactic: the bounds on their running times are asymptotic, and the algorithms are not practical for the parameter sets of ML-KEM and ML-DSA.\" The security firm Tenable cited an example from the paper: a single step of the algorithm on a lattice of rank 1,024 prepares about 2^840 copies of a quantum state. The observable universe has roughly 2^266 atoms. CIRG wrote that \"even (say) 2^1000 quantum operations would be far below its cost for the smallest parameter sets (ML-KEM-512 and ML-DSA-44).\"\n\nSome of the findings cut the other way. Anthropic said it found no improvement for quantum attacks on unstructured lattices, and its other three papers strengthen the theoretical case for such lattice schemes (such as FrodoKEM). The next day, December 1, Cloudflare, IBM Research and Trail of Bits each published technical notes concluding that the standards had not been broken.\n\n> \"While this is significant theoretical work, it does not represent a threat to the standardised and deployed lattice-based post-quantum cryptography algorithms ML-KEM and ML-DSA. The research presents a theoretical quantum attack, but the resources needed to turn this into a practical cryptographic attack are enormous and far beyond the capabilities of any realistic future computer.\"\n> — Ollie Whitehouse, Chief Technology Officer, UK National Cyber Security Centre (NCSC), December 1, 2026\n\n## Why did the NSA say 'now' within days?\n\nOn December 2, the NSA advised owners, operators and vendors of National Security Systems (NSS) to \"immediately accelerate the transition to post-quantum cryptography,\" and issued an advisory, \"Immediate Actions to Push Toward Post-Quantum.\" It said NSS should move first to Commercial National Security Algorithm Suite 2.0 (CNSA 2.0), inventory cryptographic dependencies, and look first at firmware signatures and hardware roots of trust, which are effectively impossible to change after a device is bought. A joint statement the same day from the White House Office of the National Cyber Director (ONCD), the NSA and CISA stepped back: \"recent SI advances do not present an immediate and widespread threat\" to cryptography in use, it said, while adding that it is \"incumbent upon industry and the government to work together to expeditiously upgrade our digital infrastructure.\" Executive Order 14412, \"Securing the Nation Against Advanced Cryptographic Attacks,\" signed by President Donald Trump in June, is the frame; the NSA stressed that \"adversaries are already collecting encrypted information to decrypt once the capabilities become available.\"\n\nOn December 3, NIST kept its confidence in the security of the PQC standards but wrote that \"organizations should aggressively accelerate their planned transition to post quantum cryptography (PQC).\" NIST said it would \"re-evaluate projections about how long quantum-vulnerable encryption algorithms and standards will continue to be adequate\" and \"soon release a revised and more aggressive deprecation timeline that emphasizes PQC deployment.\" In one week came the NSA's \"significant threat\" and the ONCD-CISA line that it was not an \"immediate and widespread threat.\"\n\nThe private sector moved as well. Reuters reported on December 3 that OpenAI, Anthropic, Apple, Google (Alphabet), Oracle and Cloudflare issued near-identical messages urging organizations to \"accelerate the migration as soon as possible.\" Cloudflare CEO Matthew Prince wrote on X: \"Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it's a big deal. No, we can't give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards.\" He later deleted at least one of the most alarming posts and toned it down: \"We're not doomed, the researchers have been responsible and we have time before any potential techniques are released.\"\n\nMarkets moved too. According to Reuters, bitcoin fell to a two-year low; CrowdStrike and Palo Alto Networks rose more than 13%, quantum-computing stock D-Wave rose 13% and IonQ more than 20%. Martin Moloney, deputy secretary general of the Financial Stability Board (FSB), said regulators were struggling to keep pace with cyber and quantum threats. Reuters reported that the Financial Times said OpenAI and Anthropic found the flaws and that they do not affect RSA, and that The New York Times reported the NSA was trying to pump the brakes on cryptography research at the two companies. Neither company confirmed the report.\n\nOn December 5, OpenAI and Anthropic narrowed the claim in a joint statement: \"The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST's post-quantum standards and they aren't an immediate threat to the public.\" They added that \"AI is advancing quickly, and American labs are not the only research labs,\" and said both companies are \"aggressively bringing forward the migration of our own systems from several years out to the first half of 2027.\" They said they would not publish their methods or exact discovery timelines.\n\n## Two countries move 2035 to 2031\n\nOn November 16, Korea's National Intelligence Service (NIS) and the National Security Research Institute published drafts of a cryptographic safety standard and a post-quantum cryptography migration guidebook for state and public institutions on the National Cyber Security Center website, and said the target for critical systems such as state secrets and infrastructure had been moved from 2035 to 2031, four years earlier. The government laid out a national post-quantum cryptography transition master plan in July 2023 and a national quantum-resistant cryptography transition plan in September 2025, and revised the Quantum Technology Industry Act in May this year to create a basis for quantum security systems. Kim Chang-seop, deputy director of the NIS, said that with the Q-Day threat approaching and information collected now potentially decrypted later, it is important to hurry the preparation.\n\nBoth guidelines are drafts. They will be finalized and distributed in the first half of 2027 after comments from agencies, with a cryptographic key management guideline due by the end of this year. According to Boan News, the draft restricts symmetric-key ciphers with a security strength of 112 bits or lower from January 2031. After criticism that Korea was moving more slowly than the United States and others, the NIS said on September 17 at Cyber Summit Korea 2026 that it was consulting ministries on moving the date earlier.\n\nScience and ICT (MSIT) and the Korea Internet & Security Agency (KISA) handle the private sector. On December 9 they published a draft private-sector post-quantum cryptography migration guide and a guide to cipher algorithms and key lengths. KISA ran pilots in energy, medical and administrative fields in 2025 and in five fields, telecom, finance, transport, defense and space, in 2026. The budget was 900 million won per field, 4.5 billion won in all, with one consortium selected in each field. In January 2025 Korea selected four domestic algorithms as standards: NTRU+ and SMAUG-T for key exchange, and HAETAE and AIMer for signatures.\n\nJapan set its direction on December 25 at the eighth Cybersecurity Strategy Headquarters meeting at the Prime Minister's Office. \"Given the recent rapid progress of AI technology, moving to PQC, post-quantum cryptography, is also urgent,\" Prime Minister Sanae Takaichi said. \"Draw up a roadmap for government agencies' PQC migration within this fiscal year and proceed with migration of high-priority information systems by 2031.\" She said systems where early migration matters for security should be considered for an even earlier date, and told ministers to name migration owners, identify high-priority systems and begin surveying how cryptography is used. The target for all government systems stays 2035. The National Cybersecurity Office (NCO) will draw up the roadmap by March 2027.\n\nAt the same meeting the prime minister cited unauthorized-access incidents at the Digital Agency's Government Solution Service and My Number Portal and the transport ministry's email system, and ordered a prompt investigation and recovery. That day the Digital Agency launched a cryptographic security and PQC migration task force. Digital Minister Toshiharu Furukawa attended; four teams under Digital Agency chief Ikuo Misumi cover government information systems, the government cloud and the My Number card. Furukawa asked for \"a first version of a checklist classifying cryptographic equipment within two weeks, and an initial inventory and classification of system assets by the end of next month.\"\n\nOn the same day, the Ministry of Internal Affairs and Communications, the Digital Agency and the Ministry of Economy, Trade and Industry revised the CRYPTREC e-government cipher list, adding the signature schemes ML-DSA and SLH-DSA to the key-exchange algorithm ML-KEM listed in March. It recommends NIST security category 3 or higher, centering on ML-KEM-768 and 1024, ML-DSA-65 and 87, and SLH-DSA-192 and 256, and drops category-1 ML-KEM-512 and SLH-DSA-128 from the list. The revision drew 26 comments between October 27 and November 11.\n\n| Country or body | Target date | Scope | As of |\n| --- | --- | --- | --- |\n| Korea NIS and NSR | 2031 (was 2035) | Critical systems incl. state secrets and infrastructure | 2026-11-16 |\n| Japanese government | Priority systems 2031, all systems 2035 | Cybersecurity Strategy Headquarters; roadmap by March 2027 | 2026-12-25 |\n| UK NCSC | 2031 | High-priority systems and services | 2026-12-01 |\n| U.S. NSA | \"immediately\" | National Security Systems, CNSA 2.0 | 2026-12-02 |\n| U.S. NIST | Revised, more aggressive deprecation timeline soon | PQC migration guidance | 2026-12-03 |\n| OpenAI and Anthropic own systems | First half of 2027 | Their own systems | 2026-12-05 |\n| Japan's next My Number card | 2029 (ECDSA-384) | Individual Number Card | 2026-12-25 |\n\n## When one signature grows 52 times, who pays?\n\nPQC is safer but bigger. Figures KISA gave ZDNet Korea: an RSA-2048 public key is about 256 bytes and an elliptic-curve key (ECC P-256) about 64 bytes, while ML-KEM-768 is 1,184 bytes and ML-DSA-65 is 1,952 bytes. Signatures are worse. An ECDSA (P-256) signature is about 64 bytes, compared with 3,309 bytes for an ML-DSA-65 signature, about 52 times. If certificates, logs and every round of communication carry larger signatures, links, storage and processing must grow with them. KISA lists why migration takes long: cryptography is used in many places, devices live long, supply chains are involved, and linked systems and verification and certification procedures are complex.\n\nThe NSA said to look first where cryptography is baked into hardware. Firmware signatures and hardware roots of trust are hard, or impossible, to change once a device is bought. \"Failing to implement quantum-resistant protections during acquisition could create persistent vulnerabilities and require costly hardware replacement,\" the NSA wrote. It said migration plans should include processing power, memory and cryptographic agility to swap algorithms later.\n\nKorea is still paying at pilot scale: the 2026 pilot budget of 4.5 billion won is small. Japan set its procurement bar higher. CRYPTREC recommends category 3 or above, leaves only ML-DSA-44 on a conditional basis and recommends ML-DSA-65 or 87 for long-lived data. Korea's KISA, too, has been running projects since last year that apply PQC to real corporate and public systems.\n\n| Item | Existing (RSA, ECC) | PQC | Ratio / note | As of |\n| --- | --- | --- | --- | --- |\n| Public key | RSA-2048 about 256 bytes | ML-KEM-768 1,184 bytes | about 4.6x | 2026-12-07 |\n| Public key | ECC (P-256) about 64 bytes | ML-DSA-65 1,952 bytes | about 30.5x | 2026-12-07 |\n| Signature | ECDSA (P-256) about 64 bytes | ML-DSA-65 3,309 bytes | about 52x | 2026-12-07 |\n| Korean pilot budget | 3 fields in 2025 | 4.5 billion won, 5 fields in 2026 | 900 million won per field | 2026-02 |\n| Next My Number card | ECDSA-384, introduced in 2029 | PQC under study | Existing plan kept | 2026-12-25 |\n\n## The other side of the numbers, and five steps\n\nThe facts confirmed so far put this finding far from practical use. CIRG wrote that the new attack demands far more computation than the best previously known attacks, and \"even (say) 2^1000 quantum operations would be far below its cost for the smallest parameter sets.\" NCSC's Whitehouse ruled out a threat while keeping existing advice unchanged. Reuters said the British government and Germany's cyber agency also issued measured messages that this is not an \"immediate and widespread threat.\" The NSA and NIST, while urging speed, both said the PQC standards in use are themselves sound.\n\nThe Japanese government's internal read is the same. Impress Watch reported the Digital Agency's explanation that governments do not currently see an imminent threat: no immediate need to replace cryptography, but a shared view to hurry what is needed. The next-generation My Number card, targeted for 2029, keeps the public-key cipher decided in March 2024, ECDSA-384 with 192-bit security, and SHA-384; the expert panel on adding PQC is due to report by March 2027. If the new card arrives in 2029 on elliptic-curve cryptography, a gap opens between the 2031 government target and the card plan.\n\nStill, the direction is set. The NSA stressed harvest-now, decrypt-later risk, and NIST said it would pull its deprecation timeline forward rather than change standards. Reuters noted that publicly known quantum computers remain too small and fragile to break modern encryption. Whether AI has brought the day of the quantum computer closer is unknown; what governments have decided is to start building the list of ciphers that must change before that day comes.\n\nFive things to check today can be summed up like this.\n\n| Step | What to check today | Where |\n| --- | --- | --- |\n| 1 | Build an inventory of where public-key cryptography (RSA, ECC) is used in your organization | NSA \"Immediate Actions to Push Toward Post-Quantum\" (Dec 2, 2026); NIS PQC migration guidebook draft (Nov 16, 2026) |\n| 2 | Check whether your systems fall under the 2031 target: critical state and public systems in Korea; high-priority government information systems in Japan | NIS draft guidelines (Nov 16, 2026); Japan's Cybersecurity Strategy Headquarters (Dec 25, 2026) |\n| 3 | Check firmware signatures and hardware roots of trust on long-lived devices first | NSA advisory (Dec 2, 2026) |\n| 4 | Put PQC support and cryptographic agility into procurement and contracts. For Japanese procurement, check CRYPTREC category 3 or above (ML-KEM-768/1024, ML-DSA-65/87) | CRYPTREC list (Dec 25, 2026); MSIT and KISA private-sector guide draft (Dec 9, 2026) |\n| 5 | For individuals, check whether the services you use support PQC and manage long-lived secrets separately | NCSC statement (Dec 1, 2026); NIST statement (Dec 3, 2026) |\n\nThere are limits to what this article could confirm. The content of the \"other discoveries\" behind the NSA and NIST statements has not been disclosed. Reuters said the Financial Times reported OpenAI and Anthropic found them, but neither company confirmed the report, and Anthropic did not disclose its methods or exact discovery timeline. Korea's 2031 target rests on draft NIS guidelines and may change before they are finalized in the first half of 2027. Japan's 2031 applies to high-priority information systems; all government systems remain on 2035. The 52-fold figure compares one representative pair of algorithms (ECDSA P-256 and ML-DSA-65), and the real burden depends on how many signatures are attached.\n\nThe first number to check today is the count of RSA and ECC keys in your organization's cryptographic inventory. If it is not zero, that list will determine where your systems sit in this week's roadmaps from Korea, Japan and the United States. This article is based on Anthropic's papers; the CIRG, NCSC, NSA, NIST and ONCD statements; reports by Reuters and the BBC; NIS, MSIT and KISA materials and reports by Yonhap, ZDNet Korea and Boan News; and releases from Japan's Prime Minister's Office, Digital Agency and CRYPTREC and reports by Jiji, Asahi Shimbun, Nikkei and The Japan Times.\n\n### Frequently asked questions\n\n**Q. Has a quantum computer actually broken encryption now?**\nA. No. What Anthropic published on November 30 is a theoretical quantum attack algorithm against the mathematical foundations of lattice cryptography. The paper itself says it is not practical at the parameter sets of ML-KEM and ML-DSA, and publicly known quantum computers are not large enough to break modern ciphers.\n\n**Q. What exactly did the AI models find?**\nA. A quantum quasi-polynomial-time algorithm that solves some module-lattice problems (some versions of Ring-LWE and Module-LWE) faster when the ring degree n becomes very large. ML-KEM and ML-DSA fix the ring degree at 256 and raise security by adding blocks, so at deployed parameters the new attack is slower than earlier ones. The other three papers showed no improvement in attacks on unstructured lattices.\n\n**Q. Then why is the U.S. government telling organizations to switch now?**\nA. The NSA said frontier AI companies responsibly disclosed discoveries that affect some cryptographic systems in use, and that together with existing quantum concerns this presents a \"significant threat.\" NIST said it would re-evaluate how long quantum-vulnerable algorithms will remain adequate and release a more aggressive deprecation timeline. The same day, however, the ONCD and CISA joint statement drew a line: this is not an \"immediate and widespread threat.\"\n\n**Q. What did Korea and Japan change?**\nA. Korea's NIS on November 16 moved the target for critical systems from 2035 to 2031, four years earlier, and published two draft guidelines; MSIT and KISA published a private-sector migration guide draft on December 9. On December 25, Prime Minister Takaichi directed migration of high-priority government systems by 2031, demanded a roadmap within the fiscal year, and the Digital Agency launched its task force while CRYPTREC added ML-DSA and SLH-DSA to its list the same day.\n\n**Q. What should ordinary people do?**\nA. Nothing needs to change today. But long-lived personal, medical and financial records can be targets for harvest-now, decrypt-later, so check whether the apps and services you use support PQC (Apple's iMessage PQ3, Chrome's hybrid ML-KEM) and manage long-term secrets separately. For companies, step 1 is a cryptographic asset inventory.",
+  "factCheck": {
+   "title": "Fact check & sources",
+   "note": "Primary evidence is Anthropic's four lattice-cryptography papers and Lean formalization of Nov 30, 2026, CIRG's initial assessment the same day (drafts shared Nov 16), and technical notes from Tenable, Cloudflare, IBM Research and Trail of Bits on Dec 1. Directly checked: the NSA statement and advisory of Dec 2, the ONCD-NSA-CISA joint statement of Dec 2, the NIST statement of Dec 3, the UK NCSC statement of Dec 1, Reuters of Dec 3 (six-company statement, Prince quotes, market moves, FT and NYT citations) and the Anthropic-OpenAI joint statement of Dec 5. For Korea: the NIS and National Security Research Institute release of Nov 16, Yonhap, ZDNet Korea and Boan News reports, the MSIT release of Dec 9, KISA's private-sector guide draft of Dec 9, the 2026 PQC pilot notice (4.5 billion won in total, 900 million won per field, telecom, finance, transport, defense, space) and the KISA size figures reported by ZDNet Korea on Dec 7 (RSA-2048 about 256 bytes, ECC P-256 about 64 bytes, ML-KEM-768 1,184 bytes, ML-DSA-65 1,952 bytes, ECDSA signature about 64 bytes against 3,309 bytes for ML-DSA-65). For Japan: the prime minister's remarks at the 8th Cybersecurity Strategy Headquarters on Dec 25, Jiji, Asahi Shimbun, The Japan Times and NHK reports, the Digital Agency task force announcement of Dec 25, Nikkei xTECH and Impress Watch reports, and the CRYPTREC list revision of Dec 25 (26 public comments, Dec 22 committee). Ratios are calculated: 1,184/256 = 4.6x, 1,952/64 = 30.5x, 3,309/64 = 51.7x, written as about 4.6x, 30.5x and 52x. The 2^840 quantum-state example and the universe's roughly 2^266 atoms come from Tenable's summary of the paper's example; the 2^1,000 quantum-operations comparison is CIRG's footnote 2. The content of the 'other discoveries' was not disclosed by the two companies and the FT report reached us via Reuters, so it is marked as unconfirmed.",
+   "confirmed": [],
+   "unconfirmed": [],
+   "sources": [
+    {
+     "name": "Anthropic — Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+     "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+     "note": "2026-12-05. Weaknesses in the underlying mathematics and always existed; no effect on NIST PQC standards; not an immediate threat to the public; both companies bringing own migration to first half of 2027; methods and timeline withheld."
+    },
+    {
+     "name": "Cryptography Incident Review Group (CIRG) — Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+     "url": "https://cirg.org/statements/1/",
+     "note": "2026-11-30. Draft shared Nov 16; quantum quasi-polynomial attack on certain module-lattice problems (some Ring-LWE and Module-LWE); no improvement on classical or unstructured-lattice attacks; footnote 2 on 2^1000 quantum operations; continue PQC transition."
+    },
+    {
+     "name": "Tenable — Anthropic lattice cryptography FAQ: what the ML-KEM papers mean for post-quantum security",
+     "url": "https://www.tenable.com/blog/anthropics-lattice-cryptography-papers-what-they-mean-for-post-quantum-security",
+     "note": "2026-12-01. Four papers, Lean formalization, unreleased Claude models, main paper title, 2^840 quantum-state copies for one step on a rank-1,024 lattice, universe has about 2^266 atoms, ring degree fixed at 256 and rank raised for security."
+    },
+    {
+     "name": "Cloudflare Blog — Post-quantum cryptography is still safe",
+     "url": "https://blog.cloudflare.com/pq-is-still-safe/",
+     "note": "2026-12-01. Four papers and Lean formalization published Nov 30; PQC standards remain safe."
+    },
+    {
+     "name": "Trail of Bits — Answering your questions about Anthropic's lattice cryptography results",
+     "url": "https://blog.trailofbits.com/2026/12/01/answering-your-questions-about-anthropics-lattice-cryptography-results/",
+     "note": "2026-12-01. Ring degrees 256, 512, 1024; asymptotic result holds only at very large degree, so deployed parameters are not affected."
+    },
+    {
+     "name": "IBM Research — What Anthropic's new research means for PQC",
+     "url": "https://research.ibm.com/blog/anthropic-pqc-security",
+     "note": "2026-12-01. ML-KEM and ML-DSA design (fixed ring degree 256, higher rank) limits even the theoretical effect."
+    },
+    {
+     "name": "NSA — NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems",
+     "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+     "note": "2026-12-02. Immediate acceleration for NSS owners, operators and vendors; CNSA 2.0; firmware signatures and hardware roots of trust first; adversaries already collecting; advisory 'Immediate Actions to Push Toward Post-Quantum'."
+    },
+    {
+     "name": "ONCD, NSA and CISA — Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities",
+     "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/",
+     "note": "2026-12-02. SI frontier models' math capabilities; current assessment is no immediate and widespread threat; duty to upgrade expeditiously; Executive Order 14412 of June."
+    },
+    {
+     "name": "NIST — NIST Statement on Implications of Recent Research on Cryptographic Security",
+     "url": "https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security",
+     "note": "2026-12-03. Confidence in PQC standards kept; aggressively accelerate transition; re-evaluate projections; revised and more aggressive deprecation timeline soon."
+    },
+    {
+     "name": "UK NCSC — NCSC statement on recent post-quantum cryptography research",
+     "url": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research",
+     "note": "2026-12-01. Ollie Whitehouse statement (quoted); no threat to ML-KEM and ML-DSA; resources far beyond any realistic future computer; 2031 focus for high-priority systems."
+    },
+    {
+     "name": "Reuters — NSA and Big Tech sound alarm over AI threat to encryption",
+     "url": "https://www.reuters.com/5f374b32b07b/business/retail-consumer/us-tech-companies-tell-organizations-migrate-advanced-encryption-as-soon-2026-12-03/",
+     "note": "2026-12-03. Six-company statement; Prince quote and deletion; bitcoin two-year low; CrowdStrike and Palo Alto +13%, D-Wave +13%, IonQ +20%; FSB's Moloney; FT (not RSA) and NYT (NSA brakes) citations; UK and Germany measured."
+    },
+    {
+     "name": "BBC — OpenAI and Anthropic say their discovery prompted US encryption warning",
+     "url": "https://www.bbc.com/news/articles/ckreg03197ygo",
+     "note": "2026-12-05. The two companies separately found weaknesses while testing unreleased models and issued a joint statement."
+    },
+    {
+     "name": "NIS (National Intelligence Service) — NIS presents safe cipher-use standards and guidelines for the quantum era",
+     "url": "https://nis.go.kr/CM/1_4/view.do?seq=433",
+     "note": "2026-11-16. NIS release on the two draft guidelines; critical-system target 2035 to 2031; 2023 master plan, Sept 2025 plan; Kim Chang-seop remarks; finalization first half of 2027."
+    },
+    {
+     "name": "Yonhap News — Fearing quantum codebreaking, government moves transition date four years earlier",
+     "url": "https://www.yna.co.kr/view/AKR20261116067000017",
+     "note": "2026-11-16. Target moved 2035 to 2031; two drafts to be finalized in first half of 2027; NIS deputy director Kim Chang-seop remarks."
+    },
+    {
+     "name": "ZDNet Korea — NIS moves PQC target up four years to completion in 2031",
+     "url": "https://zdnet.co.kr/view/?no=20261116155444",
+     "note": "2026-11-16. July 12, 2023 master plan (target 2035); Sept 2025 plan; Sept 17 CSK 2026 consultation remark; criticism that Korea was slower."
+    },
+    {
+     "name": "Boan News — How public bodies should prepare for the quantum threat: NIS releases cipher-use guidelines",
+     "url": "https://www.boannews.com/news/articleView.html?idxno=147297",
+     "note": "2026-11-16. Symmetric ciphers below 112-bit strength restricted from January 2031; draft guidelines."
+    },
+    {
+     "name": "Ministry of Science and ICT (MSIT) — MSIT lays groundwork for private-sector post-quantum migration",
+     "url": "https://www.msit.go.kr/bbs/view.do?bbsSeqNo=94&mId=307&mPid=208&nttSeqNo=3188067&sCode=user",
+     "note": "2026-12-09. Private-sector PQC migration guide draft and cipher algorithm and key length guide published."
+    },
+    {
+     "name": "KISA — Private-sector post-quantum cryptography migration guide (draft)",
+     "url": "https://seed.kisa.or.kr/kisa/Board/230/detailView.do",
+     "note": "2026-12-09. Why PQC, selecting targets, execution plan, application and verification, appendix."
+    },
+    {
+     "name": "ZDNet Korea — KISA: Prepare for the PQC switch now; guidelines published on Dec 9",
+     "url": "https://zdnet.co.kr/view/?no=20261206191311",
+     "note": "2026-12-07. RSA-2048 about 256 bytes, ECC P-256 about 64 bytes, ML-KEM-768 1,184 bytes, ML-DSA-65 1,952 bytes, ECDSA about 64 bytes against ML-DSA-65 3,309 bytes (about 52x); four domestic standards (NTRU+, SMAUG-T, HAETAE, AIMer) in Jan 2025; 2025 and 2026 pilots; U.S. EO 14412; UK 2028 and Japan roadmap."
+    },
+    {
+     "name": "MSIT and KISA — 2026 post-quantum cryptography pilot migration program notice",
+     "url": "https://www.msit.go.kr/ssm/file/fileDown.do?atchFileNo=52395&fileOrd=11",
+     "note": "2026-02. Total government funding 4.5 billion won, five fields (telecom, finance, transport, defense, space) at up to 900 million won each, one consortium per field, project to Dec 15, 2026."
+    },
+    {
+     "name": "Cabinet Secretariat, Cabinet Public Affairs Office — Cybersecurity Strategy Headquarters (Dec 25, 2026), PM remarks",
+     "url": "https://www.japanpopnews.com/gov/20265105",
+     "note": "2026-12-25. 8th Cybersecurity Strategy Headquarters; PM remarks: roadmap within the fiscal year, migration of high-priority systems by 2031, further acceleration for security-critical systems; unauthorized access at Government Solution Service, My Number Portal and transport ministry email."
+    },
+    {
+     "name": "Prime Minister's Office and Government Online — Cybersecurity Strategy Headquarters, Dec 25, 2026",
+     "url": "https://www.gov-online.go.jp/press_conferences/prime_minister/202612/video-328871.html",
+     "note": "2026-12-25. The 8th meeting held at the Prime Minister's Office on December 25, 2026."
+    },
+    {
+     "name": "The Japan Times — Takaichi instructs government to shift to postquantum cryptography",
+     "url": "https://www.japantimes.co.jp/news/2026/12/26/japan/politics/takaichi-government-postquantum-cryptography/",
+     "note": "2026-12-26. Priority government systems to PQC by 2031; NCO roadmap by end of fiscal year through March; all government systems by 2035; AI advances cited."
+    },
+    {
+     "name": "Jiji Press — PM Takaichi orders shift to post-quantum cryptography for government systems by 2031",
+     "url": "https://www.jiji.com/jc/article?g=pol&k=2026122500601",
+     "note": "2026-12-25. Instruction at the Prime Minister's Office to migrate government systems to PQC by 2031."
+    },
+    {
+     "name": "Asahi Shimbun — Government systems to move to post-quantum cryptography; PM orders roadmap within fiscal year",
+     "url": "https://www.asahi.com/articles/ASVDT2PDNVDTULFA01CM.html",
+     "note": "2026-12-25. PM quote that PQC migration is urgent given AI progress; roadmap within fiscal 2026; Digital Minister at the working group."
+    },
+    {
+     "name": "Nikkei xTECH — Digital Agency sets up task force for post-quantum migration, citing AI advances",
+     "url": "https://xtech.nikkei.com/atcl/nxt/news/24/03522/",
+     "note": "2026-12-25. Digital Agency PQC task force; four teams led by Digital Agency chief; Furukawa asks for checklist in two weeks and initial inventory by next month; My Number study report around March 2027."
+    },
+    {
+     "name": "Impress Watch — Digital Agency pushes PQC migration; next My Number card stays on plan",
+     "url": "https://www.watch.impress.co.jp/docs/news/2168345.html",
+     "note": "2026-12-26. First task force meeting; initial inventory by January 2027; next My Number card keeps ECDSA-384 and SHA-384 (decided March 2024) and 2029 introduction; government view that this is not an imminent threat."
+    },
+    {
+     "name": "CRYPTREC — CRYPTREC cipher list (e-government recommended list), last updated Dec 25, 2026",
+     "url": "https://www.cryptrec.go.jp/list.html",
+     "note": "2026-12-25. Revision adds ML-DSA and SLH-DSA to the PQC list (ML-KEM listed in March); category 3 or higher recommended; category-1 ML-KEM-512 and SLH-DSA-128 omitted; ML-DSA-44 conditional."
+    },
+    {
+     "name": "MIC, Digital Agency and METI — CRYPTREC cipher list revision (PQC) and public comment results",
+     "url": "https://www.soumu.go.jp/menu_news/s-news/01cyber01_02000001_00322.html",
+     "note": "2026-12-25. 26 comments Oct 27-Nov 11 (8 organizations, 18 individuals); Dec 22 Cryptography Technical Review Committee approval; ML-DSA 44/65/87 and SLH-DSA 192/256; FN-DSA, HQC, LMS, XMSS and NTRU for future evaluation."
+    },
+    {
+     "name": "quantumcrypto.dev — Japan orders 2031 priority post-quantum switch, launches Digital Agency task force, revises CRYPTREC",
+     "url": "https://www.quantumcrypto.dev/news/2026-12-25-japan-pqc-2031-task-force-cryptrec-category3/",
+     "note": "2026-12-25. 2031 target four years ahead of 2035; Digital Agency four teams and PQC sandbox; CRYPTREC category 3 or higher; context of the Nov 30-Dec 5 AI company and U.S. agency statements."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "Anthropic — Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+    "note": "2026-12-05. Weaknesses in the underlying mathematics and always existed; no effect on NIST PQC standards; not an immediate threat to the public; both companies bringing own migration to first half of 2027; methods and timeline withheld."
+   },
+   {
+    "name": "Cryptography Incident Review Group (CIRG) — Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+    "url": "https://cirg.org/statements/1/",
+    "note": "2026-11-30. Draft shared Nov 16; quantum quasi-polynomial attack on certain module-lattice problems (some Ring-LWE and Module-LWE); no improvement on classical or unstructured-lattice attacks; footnote 2 on 2^1000 quantum operations; continue PQC transition."
+   },
+   {
+    "name": "Tenable — Anthropic lattice cryptography FAQ: what the ML-KEM papers mean for post-quantum security",
+    "url": "https://www.tenable.com/blog/anthropics-lattice-cryptography-papers-what-they-mean-for-post-quantum-security",
+    "note": "2026-12-01. Four papers, Lean formalization, unreleased Claude models, main paper title, 2^840 quantum-state copies for one step on a rank-1,024 lattice, universe has about 2^266 atoms, ring degree fixed at 256 and rank raised for security."
+   },
+   {
+    "name": "Cloudflare Blog — Post-quantum cryptography is still safe",
+    "url": "https://blog.cloudflare.com/pq-is-still-safe/",
+    "note": "2026-12-01. Four papers and Lean formalization published Nov 30; PQC standards remain safe."
+   },
+   {
+    "name": "Trail of Bits — Answering your questions about Anthropic's lattice cryptography results",
+    "url": "https://blog.trailofbits.com/2026/12/01/answering-your-questions-about-anthropics-lattice-cryptography-results/",
+    "note": "2026-12-01. Ring degrees 256, 512, 1024; asymptotic result holds only at very large degree, so deployed parameters are not affected."
+   },
+   {
+    "name": "IBM Research — What Anthropic's new research means for PQC",
+    "url": "https://research.ibm.com/blog/anthropic-pqc-security",
+    "note": "2026-12-01. ML-KEM and ML-DSA design (fixed ring degree 256, higher rank) limits even the theoretical effect."
+   },
+   {
+    "name": "NSA — NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems",
+    "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+    "note": "2026-12-02. Immediate acceleration for NSS owners, operators and vendors; CNSA 2.0; firmware signatures and hardware roots of trust first; adversaries already collecting; advisory 'Immediate Actions to Push Toward Post-Quantum'."
+   },
+   {
+    "name": "ONCD, NSA and CISA — Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities",
+    "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/",
+    "note": "2026-12-02. SI frontier models' math capabilities; current assessment is no immediate and widespread threat; duty to upgrade expeditiously; Executive Order 14412 of June."
+   },
+   {
+    "name": "NIST — NIST Statement on Implications of Recent Research on Cryptographic Security",
+    "url": "https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security",
+    "note": "2026-12-03. Confidence in PQC standards kept; aggressively accelerate transition; re-evaluate projections; revised and more aggressive deprecation timeline soon."
+   },
+   {
+    "name": "UK NCSC — NCSC statement on recent post-quantum cryptography research",
+    "url": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research",
+    "note": "2026-12-01. Ollie Whitehouse statement (quoted); no threat to ML-KEM and ML-DSA; resources far beyond any realistic future computer; 2031 focus for high-priority systems."
+   },
+   {
+    "name": "Reuters — NSA and Big Tech sound alarm over AI threat to encryption",
+    "url": "https://www.reuters.com/5f374b32b07b/business/retail-consumer/us-tech-companies-tell-organizations-migrate-advanced-encryption-as-soon-2026-12-03/",
+    "note": "2026-12-03. Six-company statement; Prince quote and deletion; bitcoin two-year low; CrowdStrike and Palo Alto +13%, D-Wave +13%, IonQ +20%; FSB's Moloney; FT (not RSA) and NYT (NSA brakes) citations; UK and Germany measured."
+   },
+   {
+    "name": "BBC — OpenAI and Anthropic say their discovery prompted US encryption warning",
+    "url": "https://www.bbc.com/news/articles/ckreg03197ygo",
+    "note": "2026-12-05. The two companies separately found weaknesses while testing unreleased models and issued a joint statement."
+   },
+   {
+    "name": "NIS (National Intelligence Service) — NIS presents safe cipher-use standards and guidelines for the quantum era",
+    "url": "https://nis.go.kr/CM/1_4/view.do?seq=433",
+    "note": "2026-11-16. NIS release on the two draft guidelines; critical-system target 2035 to 2031; 2023 master plan, Sept 2025 plan; Kim Chang-seop remarks; finalization first half of 2027."
+   },
+   {
+    "name": "Yonhap News — Fearing quantum codebreaking, government moves transition date four years earlier",
+    "url": "https://www.yna.co.kr/view/AKR20261116067000017",
+    "note": "2026-11-16. Target moved 2035 to 2031; two drafts to be finalized in first half of 2027; NIS deputy director Kim Chang-seop remarks."
+   },
+   {
+    "name": "ZDNet Korea — NIS moves PQC target up four years to completion in 2031",
+    "url": "https://zdnet.co.kr/view/?no=20261116155444",
+    "note": "2026-11-16. July 12, 2023 master plan (target 2035); Sept 2025 plan; Sept 17 CSK 2026 consultation remark; criticism that Korea was slower."
+   },
+   {
+    "name": "Boan News — How public bodies should prepare for the quantum threat: NIS releases cipher-use guidelines",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147297",
+    "note": "2026-11-16. Symmetric ciphers below 112-bit strength restricted from January 2031; draft guidelines."
+   },
+   {
+    "name": "Ministry of Science and ICT (MSIT) — MSIT lays groundwork for private-sector post-quantum migration",
+    "url": "https://www.msit.go.kr/bbs/view.do?bbsSeqNo=94&mId=307&mPid=208&nttSeqNo=3188067&sCode=user",
+    "note": "2026-12-09. Private-sector PQC migration guide draft and cipher algorithm and key length guide published."
+   },
+   {
+    "name": "KISA — Private-sector post-quantum cryptography migration guide (draft)",
+    "url": "https://seed.kisa.or.kr/kisa/Board/230/detailView.do",
+    "note": "2026-12-09. Why PQC, selecting targets, execution plan, application and verification, appendix."
+   },
+   {
+    "name": "ZDNet Korea — KISA: Prepare for the PQC switch now; guidelines published on Dec 9",
+    "url": "https://zdnet.co.kr/view/?no=20261206191311",
+    "note": "2026-12-07. RSA-2048 about 256 bytes, ECC P-256 about 64 bytes, ML-KEM-768 1,184 bytes, ML-DSA-65 1,952 bytes, ECDSA about 64 bytes against ML-DSA-65 3,309 bytes (about 52x); four domestic standards (NTRU+, SMAUG-T, HAETAE, AIMer) in Jan 2025; 2025 and 2026 pilots; U.S. EO 14412; UK 2028 and Japan roadmap."
+   },
+   {
+    "name": "MSIT and KISA — 2026 post-quantum cryptography pilot migration program notice",
+    "url": "https://www.msit.go.kr/ssm/file/fileDown.do?atchFileNo=52395&fileOrd=11",
+    "note": "2026-02. Total government funding 4.5 billion won, five fields (telecom, finance, transport, defense, space) at up to 900 million won each, one consortium per field, project to Dec 15, 2026."
+   },
+   {
+    "name": "Cabinet Secretariat, Cabinet Public Affairs Office — Cybersecurity Strategy Headquarters (Dec 25, 2026), PM remarks",
+    "url": "https://www.japanpopnews.com/gov/20265105",
+    "note": "2026-12-25. 8th Cybersecurity Strategy Headquarters; PM remarks: roadmap within the fiscal year, migration of high-priority systems by 2031, further acceleration for security-critical systems; unauthorized access at Government Solution Service, My Number Portal and transport ministry email."
+   },
+   {
+    "name": "Prime Minister's Office and Government Online — Cybersecurity Strategy Headquarters, Dec 25, 2026",
+    "url": "https://www.gov-online.go.jp/press_conferences/prime_minister/202612/video-328871.html",
+    "note": "2026-12-25. The 8th meeting held at the Prime Minister's Office on December 25, 2026."
+   },
+   {
+    "name": "The Japan Times — Takaichi instructs government to shift to postquantum cryptography",
+    "url": "https://www.japantimes.co.jp/news/2026/12/26/japan/politics/takaichi-government-postquantum-cryptography/",
+    "note": "2026-12-26. Priority government systems to PQC by 2031; NCO roadmap by end of fiscal year through March; all government systems by 2035; AI advances cited."
+   },
+   {
+    "name": "Jiji Press — PM Takaichi orders shift to post-quantum cryptography for government systems by 2031",
+    "url": "https://www.jiji.com/jc/article?g=pol&k=2026122500601",
+    "note": "2026-12-25. Instruction at the Prime Minister's Office to migrate government systems to PQC by 2031."
+   },
+   {
+    "name": "Asahi Shimbun — Government systems to move to post-quantum cryptography; PM orders roadmap within fiscal year",
+    "url": "https://www.asahi.com/articles/ASVDT2PDNVDTULFA01CM.html",
+    "note": "2026-12-25. PM quote that PQC migration is urgent given AI progress; roadmap within fiscal 2026; Digital Minister at the working group."
+   },
+   {
+    "name": "Nikkei xTECH — Digital Agency sets up task force for post-quantum migration, citing AI advances",
+    "url": "https://xtech.nikkei.com/atcl/nxt/news/24/03522/",
+    "note": "2026-12-25. Digital Agency PQC task force; four teams led by Digital Agency chief; Furukawa asks for checklist in two weeks and initial inventory by next month; My Number study report around March 2027."
+   },
+   {
+    "name": "Impress Watch — Digital Agency pushes PQC migration; next My Number card stays on plan",
+    "url": "https://www.watch.impress.co.jp/docs/news/2168345.html",
+    "note": "2026-12-26. First task force meeting; initial inventory by January 2027; next My Number card keeps ECDSA-384 and SHA-384 (decided March 2024) and 2029 introduction; government view that this is not an imminent threat."
+   },
+   {
+    "name": "CRYPTREC — CRYPTREC cipher list (e-government recommended list), last updated Dec 25, 2026",
+    "url": "https://www.cryptrec.go.jp/list.html",
+    "note": "2026-12-25. Revision adds ML-DSA and SLH-DSA to the PQC list (ML-KEM listed in March); category 3 or higher recommended; category-1 ML-KEM-512 and SLH-DSA-128 omitted; ML-DSA-44 conditional."
+   },
+   {
+    "name": "MIC, Digital Agency and METI — CRYPTREC cipher list revision (PQC) and public comment results",
+    "url": "https://www.soumu.go.jp/menu_news/s-news/01cyber01_02000001_00322.html",
+    "note": "2026-12-25. 26 comments Oct 27-Nov 11 (8 organizations, 18 individuals); Dec 22 Cryptography Technical Review Committee approval; ML-DSA 44/65/87 and SLH-DSA 192/256; FN-DSA, HQC, LMS, XMSS and NTRU for future evaluation."
+   },
+   {
+    "name": "quantumcrypto.dev — Japan orders 2031 priority post-quantum switch, launches Digital Agency task force, revises CRYPTREC",
+    "url": "https://www.quantumcrypto.dev/news/2026-12-25-japan-pqc-2031-task-force-cryptrec-category3/",
+    "note": "2026-12-25. 2031 target four years ahead of 2035; Digital Agency four teams and PQC sandbox; CRYPTREC category 3 or higher; context of the Nov 30-Dec 5 AI company and U.S. agency statements."
+   }
+  ]
+ },
+ {
   "id": "memory-chip-surplus-96-3436-20261226",
   "category": "trade",
   "title": "Korea's $343.6bn trade surplus — without memory chips, a $3.9bn deficit for a 5th year",
