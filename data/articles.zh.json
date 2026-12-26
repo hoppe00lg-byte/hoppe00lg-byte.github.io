@@ -1,5 +1,232 @@
 [
  {
+  "id": "facestealer-1400-400m-ai-20261227",
+  "category": "ai",
+  "title": "1,400 张脸与 4 亿美元——朝鲜黑客付费使用的四个 AI",
+  "deck": "4 亿美元、1,400 人、121 天。2026 年 12 月 25 日（当地时间），《华尔街日报》报道，该报分析朝鲜黑客组织服务器数据后发现，FBI 称为 FaceStealer 的行动用偷录的受害者面容去诱骗下一个目标，而整个作案过程几乎每个环节都动用了美国的四款聊天机器人，其中数款是付费使用。本文梳理这些记录透露的 AI 使用情况、安全护栏停在哪里，以及 FBI 宣布摧毁基础设施后服务器为何一直运行到 12 月 12 日。",
+  "date": "2026-12-27",
+  "sample": false,
+  "author": "洞察简报编辑部",
+  "authorRole": "AI与科技组",
+  "publishedAt": "2026-12-27T04:15:00+09:00",
+  "readMinutes": 9,
+  "tags": [
+   "FaceStealer",
+   "朝鲜黑客",
+   "AI 黑客攻击",
+   "加密货币",
+   "4亿美元",
+   "1,400名受害者",
+   "Gemini",
+   "ChatGPT",
+   "Claude",
+   "Grok"
+  ],
+  "views": 0,
+  "featured": false,
+  "cover": {
+   "label": "FaceStealer",
+   "word": "4亿美元"
+  },
+  "coverImage": "/assets/img/articles/facestealer-1400-400m-ai-20261227.jpg",
+  "summary": [
+   "FBI 称 FaceStealer 在 18 个月内造成 4 亿美元以上损失，并扣押了 900 多段受害者摄像头视频。",
+   "《华尔街日报》获得的服务器里有 1,400 多名受害者的文件、3 万多条上网记录和聊天机器人对话标题。",
+   "黑客付费使用 Gemini 121 天、ChatGPT 107 天、Claude 49 天，12 月 12 日前又新增 50 多名受害者。"
+  ],
+  "body": "4 亿美元、1,400 人、121 天。《华尔街日报》2026 年 12 月 25 日（当地时间）从与朝鲜黑客组织有关联的服务器中挖出的记录，完整留下了 FBI 称为“FaceStealer”的行动全貌：假视频通话中偷录的受害者面容成了诱骗下一个目标的诱饵，而整个作案过程几乎每个环节都动用了美国的四款聊天机器人，其中数款是付费使用。本文梳理这些服务器记录透露的 AI 使用情况、安全护栏究竟在哪里停下，以及 FBI 宣布摧毁基础设施之后服务器为何一直运行到 12 月 12 日。\n\n![夜间安全运营室里，一名分析人员背对挂满视频会议参会者网格画面的墙面显示器坐着。桌上的笔记本电脑摄像头指示灯亮着，旁边放着一部屏幕亮起的智能手机。](/assets/img/articles/facestealer-1400-400m-ai-20261227.jpg)\n\n美国联邦调查局（FBI）和司法部 11 月 12 日宣布，已摧毁 FaceStealer 使用的云端基础设施，并扣押了 900 多段受害者网络摄像头视频。FBI 将这一行动归咎于朝鲜黑客组织，外界称其为 Sapphire Sleet、UNC1069、APT38、BlueNoroff、Stardust Chollima 等。FBI 公布的损失是在摧毁前 18 个月内超过 4 亿美元。FBI 警告，同样手法正从加密货币和 Web3 从业者转向开源软件开发者和维护者，试图夺取开发者的设备和代码仓库账户，把恶意代码植入被广泛使用的软件。\n\n## 夺走一个账号，就得到一张脸\n\nFBI 11 月 12 日发布的警告（FLASH AC-111226-MS）把这一手法分为五个阶段。黑客先劫持此前受害者的通信账号，从该人的 Telegram、LinkedIn、Slack 或 Discord 向熟人发送假视频会议链接。链接打开的是仿冒 Zoom、Microsoft Teams 或 Google Meet 的页面，看上去像等候室。目标进入后，黑客播放此前受害者的网络摄像头录像，还常加上其他受害者的画面，让通话像多人会议。稍后他们制造“听不到你说话”之类的假故障，让目标点击“更新”链接、运行脚本或把代码粘贴进终端。代码一运行，恶意软件随即安装，新受害者的摄像头开始录制，同样的账号和钱包再去引诱下一个人。FBI 还记录到，黑客会等上数月、有时一年以上，等被侵入的钱包余额变多再动手。\n\n《华尔街日报》采访的南非加密货币创业者罗宾·菲利普，今年 8 月在 LinkedIn 上收到一名自称业内从业者“伊万”的加好友请求。一周后视频通话里出现两名男子却没有声音，伊万提议换一个会议链接，仍不行，便发来“修复音频”的说明链接。说明要求菲利普把代码复制粘贴进电脑终端。几天后他的电脑“过热、日夜不停运转”，再下一周他的 Telegram 账号登不上了。第二天，一位经营小型交易所的朋友在 WhatsApp 上发消息说，他以为刚才和菲利普视频通话，想请人帮忙解决音频。这位朋友后来告诉他：“屏幕另一头的人真的在动。”菲利普打电话过去时，朋友的设备已被侵入。朋友损失了约 1.2 万美元加密货币，并在愤怒的消息里责怪菲利普。\n\n《华尔街日报》从黑客的服务器取得了 1,400 多名受害者的文件，以及黑客自己一年的上网记录、搜索词和数百个聊天机器人对话标题。被盗的不只是钱包信息，还有企业敏感文件、私人通信、财务记录、护照、离婚文书和密码。受害者包括网络安全专家、传播从业者、投资者、创业者，以及 Tether 等主要加密货币企业的员工。在全球最大交易所币安，至少 5 名员工（含 2 名高管）的电脑被侵入，其中一台存有币安管理机构客户资产的平台访问密钥。币安对《华尔街日报》表示已得知这些入侵并“在当时”做了修复，没有发现公司、用户或员工资金损失，也没有发现机构客户资产面临风险。Tether 表示公司系统、客户账户和资金未被侵入。\n\n| 项目 | 数值 | 基准日 |\n| --- | --- | --- |\n| FBI 公布的 FaceStealer 损失 | 超过 4 亿美元（此前 18 个月） | 2026-11-12 |\n| 扣押的受害者摄像头视频 | 900 多段 | 2026-11-12 |\n| 《华尔街日报》确认的受害者文件 | 1,400 多人的文件 | 2026-12-25 |\n| 《华尔街日报》审阅的黑客网页访问记录 | 3 万多条（2025-11 至 2026-11） | 2026-12-25 |\n| 币安被侵入员工 | 至少 5 人（含 2 名高管） | 2026-12-25 |\n| 《华尔街日报》确认的服务器下线日 | 12 月 12 日 | 2026-12-25 |\n| 服务器最后一周的新增受害者 | 50 多人 | 2026-12-25 |\n| 2026 年全球加密货币被黑损失 | 约 90 亿美元（同比增长 210%） | 2026-12-07 |\n\n![图表：左侧为一年内各 AI 服务访问天数（Gemini 121 天、ChatGPT 107 天、谷歌 AI 模式 64 天、Claude 49 天、Grok 39 天）；右上为损失规模卡片（4 亿美元以上、1,400 名受害者、900 多段摄像头视频、最后一周 50 多人）；右下为 FBI 与司法部 11 月 12 日宣布摧毁基础设施至 12 月 12 日服务器关闭之间的约一个月。来源：华尔街日报 2026-12-25、FBI FLASH AC-111226-MS 与司法部 2026-11-12、韩联社与首尔新闻 2026-12-26。](/assets/img/articles/facestealer-1400-400m-ai-20261227-chart.png)\n\n## 121 天、107 天、64 天、49 天、39 天：付费使用的聊天机器人\n\n《华尔街日报》审阅的记录里最引人注目的，是黑客像上班一样使用聊天机器人，而且是付费使用。分析 2025 年 11 月至 2026 年 11 月 3 万多条网页访问记录后发现，谷歌 Gemini 的访问天数最多，为 121 天；OpenAI 的 ChatGPT 为 107 天，谷歌搜索内的“AI 模式”为 64 天，Anthropic 的 Claude 为 49 天，xAI 的 Grok 为 39 天。黑客为其中数项服务付了费。\n\n| AI 服务 | 访问天数 | 记录中显示的用途 | 基准日 |\n| --- | --- | --- | --- |\n| 谷歌 Gemini | 121 天 | Telegram 数据库加密与访问、日程操纵、钓鱼应用连接 | 2026-12-25 |\n| OpenAI ChatGPT | 107 天 | 钱包扩展程序数据库访问，多个对话标题 | 2026-12-25 |\n| 谷歌 AI 模式 | 64 天 | 恶意软件是否会被杀毒软件发现、测试密码管理器攻击代码 | 2026-12-25 |\n| Anthropic Claude | 49 天 | 窃取密码和按键记录、解码 WhatsApp 登录二维码 | 2026-12-25 |\n| xAI Grok | 39 天 | 已确认对话标题，用途在记录中只部分可见 | 2026-12-25 |\n\n光看对话标题就能看出用途。Claude 的对话标题里有用密码和键盘记录的办法，黑客还让谷歌 AI 模式检查他们的恶意软件是否会被杀毒软件发现。他们有时用 Calendly 安排正常会议，再把链接换成假会议链接。今年 5 月，一名黑客打开题为“Google Calendar to Telegram Reminder”的 Gemini 对话，不到一分钟，又出现了一个韩文标题相当于“用 Calendly API 操纵日程”的对话。\n\n针对钱包和通信软件的提问也有。ChatGPT 里有“Wallet Extension [database] Access”，Claude 里有“Decoding QR codes for WhatsApp login”，Gemini 里有“Telegram [database] Encryption and Access”。一名黑客把含有攻击一款流行密码管理器代码的 GitHub 链接贴进谷歌 AI 模式，写道“I wanna test this exploit!”，并问在某个特定 macOS 版本上是否可用。\n\n恶意软件安装后，海量文件由 AI 工具来筛。安全公司赛门铁克的威胁猎手团队审阅了同一批数据，确认黑客自己做了一个给受害者画“心理画像”的工具，用来挑选要冒充的对象。团队技术总监维克拉姆·塔库尔说，工具若显示某人“very social”（社交账号登录很多），就会被标为“可以用来和下一位联系人伪造关系”的人。\n\n> “对我们来说最有趣的是攻击者掌握的数据量本身。”\n> — 维克拉姆·塔库尔，赛门铁克威胁猎手团队技术总监，2026 年 12 月 25 日《华尔街日报》\n\n## 护栏说了不，黑客就换个说法\n\n记录里也留着安全护栏起作用的痕迹。黑客为了让对话继续，把聊天在韩语和英语之间来回翻译，谷歌翻译记录里多处留下了模型拒绝请求的段落。其中一次，模型拒绝编写带有“malware-style”（恶意软件风格）特征的代码。黑客研究了绕开的方法：浏览记录显示他们读过 OpenAI 关于“阻断国家关联威胁行为者恶意使用 AI”的报告。今年 8 月的一段翻译里，一名黑客冒充企业首席技术官，请对方帮忙监控员工浏览器历史，并称这是“公司加强安全的措施”，已经“法务和公司高层审阅”。\n\n平台方面的回应是关闭账号。Anthropic 和 OpenAI 对《华尔街日报》说，今年早些时候已经关闭与 FaceStealer 有关的账号。谷歌发言人表示禁止利用其 AI 服务协助网络攻击。xAI 没有回复置评请求。\n\n《华尔街日报》把这份记录与“AI 让黑客更容易”的常见担忧对照来看。此前的担忧多集中在 AI 发现软件漏洞的能力上，而黑客的服务器显示，AI 放大的是一种更像人的威胁：社会工程，即操纵人的心理把人引入陷阱。其他调查也指向同一方向。安全公司 Arctic Wolf 把 FaceStealer 行动归为 BlueNoroff，称在 58 个国家确认了 677 个目标，集中在创始人和高管身上。FBI 警告中提到，一个每周下载量达数千万次的热门开源 JavaScript 库的维护者被骗进假 Teams 会议；攻击因发现及时而被阻止，但 FBI 确认对 npm 和 Rust crate 生态中的其他开发者也有多次尝试。\n\n区块链分析公司 TRM Labs 在 12 月 14 日的报告中说，AI 对今年加密货币被黑激增的贡献“还无法直接衡量”，同时提出，AI 缩短了寻找漏洞的时间，可能让攻击目标范围变宽。针对智能合约等代码缺陷的攻击数量同比增长 309%，而每起案件损失中位数从 64 万美元降到 12.5 万美元。搜索时间变短后，预期收益较小的目标也变得值得下手，报告这样分析。\n\n## FBI 宣布的那天，和服务器真正关掉的那天\n\n司法部在 11 月 12 日的同一份公告中另行指出，10 月 29 日从币安被盗的 60 多亿美元加密货币是朝鲜“TraderTraitor”组织所为，并已获法院许可对其中 12 多亿美元予以扣押或保全。美国政府与私营部门合作冻结的金额超过 27 亿美元。《华尔街日报》称没有证据显示 FaceStealer 帮助实施了 10 月的币安事件；一名 FBI 官员在 11 月的吹风会上说，“目标相同的势力在同一把伞下相互交换信息”是合理的结论。\n\n据司法部披露，FaceStealer 一案的查封由加州中区联邦检察官卡尔敦·绍巴基和 FBI 洛杉矶分局负责，FBI 还开设了 fbi.gov/facestealer 作为资源页面。FBI 扣押的网络摄像头视频超过 900 段。\n\n但是，《华尔街日报》审阅的服务器并没有在 FBI 宣布摧毁基础设施时下线。它一直到 12 月 12 日才离线，最后一周还增加了 50 多名新受害者。从宣布到实际关闭的大约一个月里，同一台服务器仍在收罗新目标。\n\n韩国的数据从另一角度显示规模。TRM Labs 在 12 月 14 日报告中称，截至 12 月 7 日全球加密货币被黑损失接近 90 亿美元，比 2025 年增长 210%；归因于朝鲜的损失达 74.1 亿美元，占 83%，是 2025 年 18.2 亿美元的 4 倍多。即使去掉币安事件，朝鲜仍占约 10.5 亿美元，为其余损失的 40%。TRM 统计 2017 年以来朝鲜黑客窃取的加密货币约 128 亿美元。\n\nChainalysis 在 12 月 18 日报告中估计，朝鲜关联黑客今年通过 41 次攻击窃取约 80 亿美元，占全部数字资产被黑损失的约 86%。全球损失超过 100 亿美元，是 2025 年 43.4 亿美元的两倍多；针对数字资产服务的攻击超过 350 起，约为前一年的三倍。被盗稳定币在朝鲜关联钱包停留的平均时间从约 27 小时降到 29 分钟，显示攻击者为躲避冻结在加快转移资金。\n\n韩国国会立法调查处 12 月 7 日的报告指出，朝鲜近十年窃取的数字资产约 17 万亿韩元，其中今年约占 58%，并指出应对结构分散在负责政策协调的国家安保室、公共部门的国家情报院、私营部门的科学技术信息通信部和韩国互联网振兴院、金融部门的金融委员会和金融监督院，需要制定国家层面的统一法律。朝鲜则否认 FBI 的指控；在币安事件中，劳动党中央委员会副部长金与正发表谈话，称 FBI 的说法是“政治挑衅”。\n\n## 数字的另一面，与五个步骤\n\n这次报道的证据来自黑客自己的记录，因此不同寻常，但核实的局限也很清楚。TNW 表示没有独立验证《华尔街日报》的数据。《华尔街日报》看到的是聊天标题和部分内容，121 天是浏览器访问该服务的天数，不是对话次数。谷歌 AI 模式的 64 天是韩国媒体补充的《华尔街日报》统计数字。4 亿美元和 900 段视频是 FBI 和司法部在摧毁前 18 个月的统计；1,400 人和最后一周 50 多人来自《华尔街日报》看到的服务器。两者都没有单独统计韩国受害人数。\n\n反面的资料也有。币安称未发现资金损失，Tether 称系统和客户资金未被侵入。FBI 称没有证据把 FaceStealer 与 10 月的币安事件联系起来，记录中也有模型拒绝部分请求的段落。TRM Labs 承认还无法直接衡量 AI 对今年损失增加贡献了多少，但也指出 AI 能让钓鱼和冒充更有说服力。\n\n今天可以确认的五件事如下。\n\n| 步骤 | 今天要确认什么 | 依据 |\n| --- | --- | --- |\n| 1 | 就算视频通话链接来自熟人账号，只要对方说“听不到你”并要求安装软件或往终端粘贴代码，就挂断并通过原账号重新确认 | FBI 警告 FLASH AC-111226-MS（2026-11-12） |\n| 2 | 会议只用邀请码在官方应用里加入；突然收到的会议链接、“修复文件”或脚本运行请求，要通过其他渠道核实 | FBI、Arctic Wolf 建议（2026-11 至 12 月） |\n| 3 | 不要把钱包私钥、助记词或密码贴进聊天机器人；给交易所、邮箱、代码仓库账号加上通行密钥或两步验证 | FBI 建议（2026-11-12） |\n| 4 | 有人以高管、合作方或开发者名义提出请求时，先通过第二条渠道（电话或当面）确认身份，再付款或改权限 | 《华尔街日报》、FBI 案例（2026-12-25） |\n| 5 | 怀疑被感染时，断开交易所、钱包和通信软件的活跃会话，重置两步验证，韩国向韩国互联网振兴院（118）、美国向 FBI IC3 举报 | FBI 警告（2026-11-12） |\n\n局限仍然存在。服务器记录属于黑客，很多是自我记录；FBI 指认的组织名和 Arctic Wolf 指认的 BlueNoroff 是对同一批对象的不同称呼。121 天和 107 天只是访问天数，不是请求次数，模型拒绝请求的比例也没有公开。“FaceStealer”这一行动名覆盖过去 18 个月，但 FBI 只是说针对开源供应链的尝试仍在继续。\n\n本文确认的第一个数字是 1,400 名受害者和 4 亿美元，与它并列的是黑客付费使用聊天机器人的访问天数：121 天。本文依据《华尔街日报》12 月 25 日报道、FBI 与司法部 11 月 12 日的公告和警告、韩国报道（韩联社、首尔新闻、SBS、亚洲经济）、TRM Labs、Chainalysis 和 Arctic Wolf 的报告，以及国会立法调查处的报告写成。\n\n### 常见问题\n\n**Q. 什么是 FaceStealer（FaceStealer）？**\nA. 这是朝鲜黑客组织的社会工程手法：用被劫持的熟人账号把人拉进假视频通话，偷录受害者的脸，再用这张脸去欺骗下一个目标。FBI 为其命名，并在 11 月 12 日宣布摧毁基础设施、扣押 900 多段摄像头视频。\n\n**Q. 聊天机器人帮忙写恶意代码了吗？**\nA. 《华尔街日报》看到的对话标题包括窃取密码和按键记录、确认恶意软件是否被杀毒软件发现、测试密码管理器攻击代码等提问。记录中也有模型拒绝部分请求的段落，Anthropic 和 OpenAI 表示今年早些时候已关闭相关账号。\n\n**Q. 损失有多大？**\nA. FBI 称摧毁前 18 个月有超过 4 亿美元的加密货币被盗。《华尔街日报》取得的服务器里有 1,400 多名受害者的文件，币安至少 5 名员工（含 2 名高管）的电脑被侵入。\n\n**Q. FBI 11 月就摧毁了基础设施，为什么受害者还在增加？**\nA. 《华尔街日报》审阅的服务器直到 12 月 12 日才下线，最后一周新增 50 多名受害者。FBI 称没有证据把这一行动与 10 月的币安事件联系起来，币安和 Tether 均否认资金损失。\n\n**Q. 个人应该先查什么？**\nA. FBI 的第一条建议是：熟人账号发来的视频通话链接，只要对方说“听不到”并要求安装或运行代码，就立刻挂断，用原号码或原账号重新确认。给交易所、邮箱和代码仓库账号加上两步验证或通行密钥，不要把钱包助记词输入任何聊天机器人。",
+  "factCheck": {
+   "title": "事实核查与来源",
+   "note": "主要依据 2026 年 12 月 25 日《华尔街日报》报道（山姆·凯斯勒、艾玛·斯科特《朝鲜黑客利用美国 AI 窃取人脸、文件和加密货币》，通过 Tovima 转载的全文核对）。直接核对了 11 月 12 日 FBI 警告文 FLASH AC-111226-MS、FBI FaceStealer 页面及美国司法部同日公告（18 个月 4 亿美元以上、扣押 900 多段摄像头视频、对币安 12 亿美元予以保全）。各服务访问天数取《华尔街日报》统计（Gemini 121、ChatGPT 107、Claude 49、Grok 39），并加入韩国媒体转述的谷歌 AI 模式 64 天。Arctic Wolf 的 58 国 677 个目标与热门 JavaScript 库维护者案例经 BleepingComputer 11 月 14 日报道核对。TRM Labs 12 月 14 日报告（全球约 90 亿美元、增 210%，朝鲜 74.1 亿美元、83%，2017 年以来 128 亿美元，单案损失中位数从 64 万美元降至 12.5 万美元，AI 贡献尚无法衡量）与 Chainalysis 12 月 18 日报告（41 起、约 80 亿美元、86%，全球超 100 亿美元，稳定币停留时间从 27 小时缩短到 29 分钟）经韩国报道交叉核对。国会立法调查处 12 月 7 日报告（近十年约 17 万亿韩元，应对结构分散）经 FinTalk 报道核对。121 天是浏览器访问天数而非对话次数；4 亿美元与 900 段为摧毁前 18 个月口径，1,400 人与最后一周 50 多人来自《华尔街日报》审阅的服务器。TNW 表示未独立验证《华尔街日报》数据；币安与 Tether 的否认、FBI 称与 10 月币安事件无关也写入正文。",
+   "confirmed": [],
+   "unconfirmed": [],
+   "sources": [
+    {
+     "name": "The Wall Street Journal — North Korea's Hackers Used American AI to Steal Faces, Files and Crypto",
+     "url": "https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b",
+     "note": "2026-12-25。1,400 多名受害者的文件、一年上网记录（3 万多条访问）、聊天机器人对话标题。Gemini 121 天、ChatGPT 107 天、Claude 49 天、Grok 39 天。币安 5 名员工（含 2 名高管）；服务器 12 月 12 日下线，最后一周新增 50 多名受害者。"
+    },
+    {
+     "name": "WSJ（Tovima 转载全文）— North Korea's Hackers Used American AI to Steal Faces, Files and Crypto",
+     "url": "https://www.tovima.com/wsj/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto/",
+     "note": "2026-12-26。核对《华尔街日报》全文：罗宾·菲利普案例、赛门铁克维克拉姆·塔库尔采访、心理画像工具、安全护栏拒绝记录、冒充 CTO。"
+    },
+    {
+     "name": "FBI — FaceStealer Cryptocurrency Theft Scheme",
+     "url": "https://www.fbi.gov/investigate/cyber/facestealer-cryptocurrency-theft-scheme",
+     "note": "2026-11-12。朝鲜黑客组织别名（Sapphire Sleet、UNC1069、Stardust Chollima、APT38、BlueNoroff）、五阶段侵害周期、18 个月 4 亿美元以上、900 多段摄像头视频、开源供应链目标。"
+    },
+    {
+     "name": "FBI IC3 FLASH — AC-111226-MS",
+     "url": "https://www.ic3.gov/csa/2026/261112.pdf",
+     "note": "2026-11-12。仿冒 Zoom、Teams、Google Meet，劫持 Telegram、LinkedIn、Slack、Discord 账号，播放此前受害者画面，假音频故障与恶意“修复”，窃取 cookie 与键盘记录，拖延数月乃至一年以上再动手。"
+    },
+    {
+     "name": "U.S. Department of Justice — Justice Department Announces Actions to Disrupt North Korea's Massive Theft of Cryptocurrency",
+     "url": "https://www.justice.gov/opa/pr/justice-department-announces-actions-disrupt-north-koreas-massive-theft-cryptocurrency",
+     "note": "2026-11-12。查封 FaceStealer 云端基础设施、900 多段摄像头视频、深度伪造与超智能（SI）、加州中区联邦检察官卡尔敦·绍巴基与 FBI 洛杉矶分局、10 月 29 日币安 60 多亿美元被盗（TraderTraitor）、12 亿美元保全、27 亿美元冻结。"
+    },
+    {
+     "name": "BleepingComputer — US disrupts North Korean campaign behind $400 million crypto theft",
+     "url": "https://www.bleepingcomputer.com/news/security/us-disrupts-north-korean-campaign-behind-400-million-crypto-theft/",
+     "note": "2026-11-14。Arctic Wolf 归因 BlueNoroff、58 国 677 个目标、集中于创始人和高管；针对热门开源 JavaScript 库维护者的假 Teams 会议；npm 与 Rust crate 生态的其他尝试；亚马逊 7 月报告。"
+    },
+    {
+     "name": "The Next Web — North Korean hackers used US AI to steal faces and crypto, WSJ reports",
+     "url": "https://thenextweb.com/news/north-korean-hackers-facestealer-us-ai-chatbots-wsj",
+     "note": "2026-12-25。报道摘要：Gemini 121 天、ChatGPT 107 天、Claude 49 天、Grok 39 天；扣押 900 段视频；模型拒绝；币安 5 名员工；服务器运行至 12 月 12 日；TNW 未独立验证。"
+    },
+    {
+     "name": "韩联社 — 偷脸的朝鲜黑客……用 AI 诱导视频通话窃取加密货币",
+     "url": "https://www.yna.co.kr/view/AKR20261226038100009",
+     "note": "2026-12-26。《华尔街日报》报道韩文版：1,400 多人、4 亿美元（约 5,360 亿韩元）、Gemini 121 天、ChatGPT 107 天、谷歌 AI 模式 64 天、Claude 49 天、Grok 39 天、币安含 2 名高管的 5 名员工、与 10 月币安事件无关联证据。"
+    },
+    {
+     "name": "首尔新闻 — 我的脸成了下一个诱饵……朝鲜黑客一次视频通话卷走资料和 4 亿美元加密货币",
+     "url": "https://www.seoul.co.kr/news/international/USA-amrica/2026/12/26/20261226500027",
+     "note": "2026-12-26。罗宾·菲利普案例、付费 AI 服务、赛门铁克心理特征分析工具、Tether 与币安、12 月 12 日服务器关闭及最后一周 50 多人。"
+    },
+    {
+     "name": "SBS — North Korean Hackers Steal Crypto Using AI-Generated Video Calls to Mimic Faces",
+     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008910535",
+     "note": "2026-12-26。FBI 命名 FaceStealer、4 亿美元以上、3 万多条网页访问记录。"
+    },
+    {
+     "name": "亚洲经济 — “朝鲜黑客用 AI 窃取 4 亿美元加密货币”……FaceStealer 行动全貌",
+     "url": "https://www.ajunews.com/view/20261226161620998",
+     "note": "2026-12-26。《华尔街日报》报道韩文整理：Tether 与币安员工受害、机构客户平台访问密钥、12 月 12 日服务器关闭。"
+    },
+    {
+     "name": "TRM Labs — A Record Year for Crypto Hacks, With Nearly USD 9 Billion Stolen",
+     "url": "https://www.trmlabs.com/resources/blog/a-record-year-for-crypto-hacks-with-nearly-usd-9-billion-stolen",
+     "note": "2026-12-14。全球约 90 亿美元、增 210%；件数增 180%；代码缺陷攻击增 309%；单案损失中位数 64 万降至 12.5 万美元；朝鲜 74.1 亿美元、83%；2017 年以来 128 亿美元；AI 缩短找漏洞时间并可能扩大目标。"
+    },
+    {
+     "name": "韩联社 — 今年加密货币被盗 12 万亿韩元……83% 为朝鲜所为",
+     "url": "https://www.yna.co.kr/view/AKR20261215134900002",
+     "note": "2026-12-15。TRM Labs 数据韩文报道：截至 12 月 7 日约 90 亿美元；朝鲜 74.1 亿美元（2025 年 18.2 亿美元）；占比 7%→63%→83%；剔除币安仍为 10.5 亿美元、40%。"
+    },
+    {
+     "name": "Edaily — 今年加密货币被黑损失 90 亿美元“史上最大”……朝鲜占 83%",
+     "url": "https://www.edaily.co.kr/news/read?mediaCodeNo=257&newsid=02978246645678848",
+     "note": "2026-12-15。TRM Labs 数据及 AI 降低攻击门槛的分析；智能合约与逻辑缺陷攻击增长；2017 年以来朝鲜累计 128 亿美元。"
+    },
+    {
+     "name": "TokenPost — Chainalysis：朝鲜关联黑客 2026 年窃取约 80 亿美元数字资产，创历史新高",
+     "url": "https://www.tokenpost.kr/news/blockchain/457210",
+     "note": "2026-12-18。Chainalysis 2027 报告：41 起、约 80 亿美元、占 86%；全球超 100 亿美元（2025 年 43.4 亿美元）；服务类攻击 350 多起；稳定币停留时间 27 小时→29 分钟；AI 与自动化。"
+    },
+    {
+     "name": "TechCrunch — North Korean hackers stole a record $7.4B in cryptocurrency in 2026",
+     "url": "https://techcrunch.com/2026/12/16/north-korean-hackers-stole-a-record-7-4-billion-in-cryptocurrency-in-2026/",
+     "note": "2026-12-16。TRM Labs 数据：朝鲜 83%、10 月币安 63.6 亿美元事件。"
+    },
+    {
+     "name": "FinTalk — 立法调查处：朝鲜 10 年窃取 17 万亿韩元加密货币……需要重构网络安全应对体系",
+     "url": "https://www.fintalk.co.kr/news/b29ba240e5778aa844e702c9",
+     "note": "2026-12-08。韩国国会立法调查处 12 月 7 日报告：2017 至 2026 年 10 月 100 起、128 亿美元（约 17 万亿韩元）；今年 74 亿美元（58%）；应对结构分散（国家安保室、国情院、科技部/KISA、金融委/金融监督院）；需要统一法律。"
+    },
+    {
+     "name": "TokenPost — 朝鲜关联加密货币窃取额估计为去年对外贸易额的 2.4 倍",
+     "url": "https://www.tokenpost.kr/news/cryptocurrency/455432",
+     "note": "2026-12-15。朝鲜就币安事件反驳 FBI（金与正谈话称“政治挑衅”）；区分币安与 TRM 的数字口径。"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "The Wall Street Journal — North Korea's Hackers Used American AI to Steal Faces, Files and Crypto",
+    "url": "https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b",
+    "note": "2026-12-25。1,400 多名受害者的文件、一年上网记录（3 万多条访问）、聊天机器人对话标题。Gemini 121 天、ChatGPT 107 天、Claude 49 天、Grok 39 天。币安 5 名员工（含 2 名高管）；服务器 12 月 12 日下线，最后一周新增 50 多名受害者。"
+   },
+   {
+    "name": "WSJ（Tovima 转载全文）— North Korea's Hackers Used American AI to Steal Faces, Files and Crypto",
+    "url": "https://www.tovima.com/wsj/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto/",
+    "note": "2026-12-26。核对《华尔街日报》全文：罗宾·菲利普案例、赛门铁克维克拉姆·塔库尔采访、心理画像工具、安全护栏拒绝记录、冒充 CTO。"
+   },
+   {
+    "name": "FBI — FaceStealer Cryptocurrency Theft Scheme",
+    "url": "https://www.fbi.gov/investigate/cyber/facestealer-cryptocurrency-theft-scheme",
+    "note": "2026-11-12。朝鲜黑客组织别名（Sapphire Sleet、UNC1069、Stardust Chollima、APT38、BlueNoroff）、五阶段侵害周期、18 个月 4 亿美元以上、900 多段摄像头视频、开源供应链目标。"
+   },
+   {
+    "name": "FBI IC3 FLASH — AC-111226-MS",
+    "url": "https://www.ic3.gov/csa/2026/261112.pdf",
+    "note": "2026-11-12。仿冒 Zoom、Teams、Google Meet，劫持 Telegram、LinkedIn、Slack、Discord 账号，播放此前受害者画面，假音频故障与恶意“修复”，窃取 cookie 与键盘记录，拖延数月乃至一年以上再动手。"
+   },
+   {
+    "name": "U.S. Department of Justice — Justice Department Announces Actions to Disrupt North Korea's Massive Theft of Cryptocurrency",
+    "url": "https://www.justice.gov/opa/pr/justice-department-announces-actions-disrupt-north-koreas-massive-theft-cryptocurrency",
+    "note": "2026-11-12。查封 FaceStealer 云端基础设施、900 多段摄像头视频、深度伪造与超智能（SI）、加州中区联邦检察官卡尔敦·绍巴基与 FBI 洛杉矶分局、10 月 29 日币安 60 多亿美元被盗（TraderTraitor）、12 亿美元保全、27 亿美元冻结。"
+   },
+   {
+    "name": "BleepingComputer — US disrupts North Korean campaign behind $400 million crypto theft",
+    "url": "https://www.bleepingcomputer.com/news/security/us-disrupts-north-korean-campaign-behind-400-million-crypto-theft/",
+    "note": "2026-11-14。Arctic Wolf 归因 BlueNoroff、58 国 677 个目标、集中于创始人和高管；针对热门开源 JavaScript 库维护者的假 Teams 会议；npm 与 Rust crate 生态的其他尝试；亚马逊 7 月报告。"
+   },
+   {
+    "name": "The Next Web — North Korean hackers used US AI to steal faces and crypto, WSJ reports",
+    "url": "https://thenextweb.com/news/north-korean-hackers-facestealer-us-ai-chatbots-wsj",
+    "note": "2026-12-25。报道摘要：Gemini 121 天、ChatGPT 107 天、Claude 49 天、Grok 39 天；扣押 900 段视频；模型拒绝；币安 5 名员工；服务器运行至 12 月 12 日；TNW 未独立验证。"
+   },
+   {
+    "name": "韩联社 — 偷脸的朝鲜黑客……用 AI 诱导视频通话窃取加密货币",
+    "url": "https://www.yna.co.kr/view/AKR20261226038100009",
+    "note": "2026-12-26。《华尔街日报》报道韩文版：1,400 多人、4 亿美元（约 5,360 亿韩元）、Gemini 121 天、ChatGPT 107 天、谷歌 AI 模式 64 天、Claude 49 天、Grok 39 天、币安含 2 名高管的 5 名员工、与 10 月币安事件无关联证据。"
+   },
+   {
+    "name": "首尔新闻 — 我的脸成了下一个诱饵……朝鲜黑客一次视频通话卷走资料和 4 亿美元加密货币",
+    "url": "https://www.seoul.co.kr/news/international/USA-amrica/2026/12/26/20261226500027",
+    "note": "2026-12-26。罗宾·菲利普案例、付费 AI 服务、赛门铁克心理特征分析工具、Tether 与币安、12 月 12 日服务器关闭及最后一周 50 多人。"
+   },
+   {
+    "name": "SBS — North Korean Hackers Steal Crypto Using AI-Generated Video Calls to Mimic Faces",
+    "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008910535",
+    "note": "2026-12-26。FBI 命名 FaceStealer、4 亿美元以上、3 万多条网页访问记录。"
+   },
+   {
+    "name": "亚洲经济 — “朝鲜黑客用 AI 窃取 4 亿美元加密货币”……FaceStealer 行动全貌",
+    "url": "https://www.ajunews.com/view/20261226161620998",
+    "note": "2026-12-26。《华尔街日报》报道韩文整理：Tether 与币安员工受害、机构客户平台访问密钥、12 月 12 日服务器关闭。"
+   },
+   {
+    "name": "TRM Labs — A Record Year for Crypto Hacks, With Nearly USD 9 Billion Stolen",
+    "url": "https://www.trmlabs.com/resources/blog/a-record-year-for-crypto-hacks-with-nearly-usd-9-billion-stolen",
+    "note": "2026-12-14。全球约 90 亿美元、增 210%；件数增 180%；代码缺陷攻击增 309%；单案损失中位数 64 万降至 12.5 万美元；朝鲜 74.1 亿美元、83%；2017 年以来 128 亿美元；AI 缩短找漏洞时间并可能扩大目标。"
+   },
+   {
+    "name": "韩联社 — 今年加密货币被盗 12 万亿韩元……83% 为朝鲜所为",
+    "url": "https://www.yna.co.kr/view/AKR20261215134900002",
+    "note": "2026-12-15。TRM Labs 数据韩文报道：截至 12 月 7 日约 90 亿美元；朝鲜 74.1 亿美元（2025 年 18.2 亿美元）；占比 7%→63%→83%；剔除币安仍为 10.5 亿美元、40%。"
+   },
+   {
+    "name": "Edaily — 今年加密货币被黑损失 90 亿美元“史上最大”……朝鲜占 83%",
+    "url": "https://www.edaily.co.kr/news/read?mediaCodeNo=257&newsid=02978246645678848",
+    "note": "2026-12-15。TRM Labs 数据及 AI 降低攻击门槛的分析；智能合约与逻辑缺陷攻击增长；2017 年以来朝鲜累计 128 亿美元。"
+   },
+   {
+    "name": "TokenPost — Chainalysis：朝鲜关联黑客 2026 年窃取约 80 亿美元数字资产，创历史新高",
+    "url": "https://www.tokenpost.kr/news/blockchain/457210",
+    "note": "2026-12-18。Chainalysis 2027 报告：41 起、约 80 亿美元、占 86%；全球超 100 亿美元（2025 年 43.4 亿美元）；服务类攻击 350 多起；稳定币停留时间 27 小时→29 分钟；AI 与自动化。"
+   },
+   {
+    "name": "TechCrunch — North Korean hackers stole a record $7.4B in cryptocurrency in 2026",
+    "url": "https://techcrunch.com/2026/12/16/north-korean-hackers-stole-a-record-7-4-billion-in-cryptocurrency-in-2026/",
+    "note": "2026-12-16。TRM Labs 数据：朝鲜 83%、10 月币安 63.6 亿美元事件。"
+   },
+   {
+    "name": "FinTalk — 立法调查处：朝鲜 10 年窃取 17 万亿韩元加密货币……需要重构网络安全应对体系",
+    "url": "https://www.fintalk.co.kr/news/b29ba240e5778aa844e702c9",
+    "note": "2026-12-08。韩国国会立法调查处 12 月 7 日报告：2017 至 2026 年 10 月 100 起、128 亿美元（约 17 万亿韩元）；今年 74 亿美元（58%）；应对结构分散（国家安保室、国情院、科技部/KISA、金融委/金融监督院）；需要统一法律。"
+   },
+   {
+    "name": "TokenPost — 朝鲜关联加密货币窃取额估计为去年对外贸易额的 2.4 倍",
+    "url": "https://www.tokenpost.kr/news/cryptocurrency/455432",
+    "note": "2026-12-15。朝鲜就币安事件反驳 FBI（金与正谈话称“政治挑衅”）；区分币安与 TRM 的数字口径。"
+   }
+  ]
+ },
+ {
   "id": "brazil-bpa-20000-quota-japan-7-20261226",
   "category": "trade",
   "title": "双酚A 0%与7% — 巴西开门，日本关门",

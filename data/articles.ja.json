@@ -1,5 +1,232 @@
 [
  {
+  "id": "facestealer-1400-400m-ai-20261227",
+  "category": "ai",
+  "title": "1,400 の顔と4億ドル — 北朝鮮ハッカーが課金した4つのAI",
+  "deck": "4億ドル、1,400人、121日。2026年12月25日（現地時間）、ウォール・ストリート・ジャーナルは北朝鮮のハッキング組織に関連するサーバーから得たデータを分析した結果として、FBIが「フェイススティーラー」と呼ぶ作戦が盗んだ顔を次の標的をだます餌に使い、作戦のほぼ全段階で米国のチャットボット4サービスが有料も含めて動員されていたと報じた。本稿は、その記録が示すAIの使われ方と安全装置が止まった地点、FBIが基盤を無力化したと発表した後もサーバーが12月12日まで生きていた1か月を照合する。",
+  "date": "2026-12-27",
+  "sample": false,
+  "author": "インサイトブリーフ編集部",
+  "authorRole": "AI・テック班",
+  "publishedAt": "2026-12-27T04:15:00+09:00",
+  "readMinutes": 9,
+  "tags": [
+   "フェイススティーラー",
+   "FaceStealer",
+   "北朝鮮ハッカー",
+   "AIハッキング",
+   "暗号資産",
+   "4億ドル",
+   "1,400人",
+   "Gemini",
+   "ChatGPT",
+   "Claude"
+  ],
+  "views": 0,
+  "featured": false,
+  "cover": {
+   "label": "FaceStealer",
+   "word": "4億ドル"
+  },
+  "coverImage": "/assets/img/articles/facestealer-1400-400m-ai-20261227.jpg",
+  "summary": [
+   "FBIはフェイススティーラーで18か月間に4億ドル超が流出し、押収した被害者のウェブカメラ映像が900本超だと発表した。",
+   "WSJが得たサーバーには1,400人超の被害者のファイル、1年分の閲覧記録3万件超、チャットボットの会話タイトルが残っていた。",
+   "ハッカーはGemini 121日・ChatGPT 107日・Claude 49日を課金で使い、12月12日までに50人超の被害者が増えた。"
+  ],
+  "body": "4億ドル、1,400人、121日。2026年12月25日（現地時間）、ウォール・ストリート・ジャーナルが北朝鮮のハッキング組織に関連するサーバーから引き出した記録には、FBIが「フェイススティーラー」と呼ぶ作戦の全貌がそのまま残っていた。偽のビデオ通話でこっそり録画した被害者の顔が次の標的をだます餌となり、作戦のほぼ全段階で米国のチャットボット4サービスが有料も含めて動員されていた。本稿は、その記録が示すAIの使われ方と安全装置が実際に止まった地点、そしてFBIが基盤を無力化したと発表した後もサーバーが12月12日まで生きていた1か月を照合する。\n\n![夜のセキュリティ運用室で、分析担当者がビデオ会議の参加者タイルが並ぶ壁面モニターに背を向けて座っている。机の上のノートPCはウェブカメラの表示灯が点き、スマートフォンは画面を点けたまま置かれている。](/assets/img/articles/facestealer-1400-400m-ai-20261227.jpg)\n\n米連邦捜査局（FBI）と司法省は11月12日、フェイススティーラーに使われたクラウド基盤を無力化し、被害者のウェブカメラ動画900本超を押収したと発表した。FBIはこの作戦を、Sapphire Sleet、UNC1069、APT38、BlueNoroff、Stardust Chollimaなどと呼ばれる北朝鮮のハッキング組織の仕業と特定した。FBIが示した被害額は、無力化前の18か月間で4億ドル超に上る。同じ手口が暗号資産・Web3従事者だけでなく、オープンソースソフトウェアの開発者やメンテナーにも移りつつあると警告した。開発者の端末とリポジトリのアカウントを奪い、広く使われるソフトウェアに悪意あるコードを仕込む試みだ。\n\n## アカウントを1つ奪えば、顔が1つ残る\n\nFBIが11月12日に公表した警告文（FLASH AC-111226-MS）は、この手口を5段階に整理する。ハッカーはまず以前の被害者の通信アカウントを乗っ取り、その人のTelegram、LinkedIn、Slack、Discordから知人へ偽のビデオ会議リンクを送る。リンクはZoom、Microsoft Teams、Google Meetを模した画面に開き、待機室のように見せる。相手が入室すると、ハッカーは前の被害者の保存済みウェブカメラ映像を再生し、複数人が参加しているように見せるため他の被害者の映像も重ねる。しばらくして「音声が聞こえない」といった偽の不具合を作り、相手に「アップデート」リンクを押させ、スクリプトを実行させ、ターミナルにコードを貼り付けさせる。実行された瞬間にマルウェアが入り、新しい被害者のウェブカメラが回り、同じアカウントとウォレットが次の人を呼び込む。FBIは、乗っ取った端末で数か月、長ければ1年以上にわたり、ウォレット残高が増えるのを待った事例もあったと記した。\n\nWSJが話を聞いた南アフリカ出身の暗号資産起業家ロビン・フィリップは、8月にLinkedInで業界関係者を名乗る「イヴァン」からつながりの申請を受けた。1週間後のビデオ通話に2人の男が映ったが音が出ず、イヴァンは別の会議リンクを送り、それでもだめだと「音声を直す方法」のリンクを送ってきた。案内はパソコンのターミナルにコードをコピーして入れろというものだった。数日後、パソコンは「過熱して休みなく動き」、翌週にはTelegramのアカウントにログインできなくなった。翌朝、小さな取引所を運営する知人からWhatsAppで「昨日、君とビデオ通話したが音が出ないので助けてほしい」とメッセージが来た。フィリップが電話をかけたとき、その知人の端末はすでに感染していた。知人は後に「画面の向こうで、本当に君らしい人が動いていた」と話した。知人は約1万2,000ドルの暗号資産を失い、フィリップに怒りのメッセージを送った。\n\nWSJはハッカーのサーバーから、1,400人を超える被害者から盗んだファイルと、ハッカー自身の1年分の閲覧履歴・検索語・チャットボットの会話タイトル数百件を入手して分析した。盗まれたのはウォレット情報だけではない。企業の機密文書、私的なやり取り、金融記録、パスポート、離婚書類、パスワードまで集まっていた。被害者にはサイバーセキュリティの専門家、広報担当者、投資家、起業家、そしてTetherなど主要な暗号資産企業の社員が含まれていた。世界最大の取引所Binanceでも、役員2人を含む少なくとも5人の社員のパソコンが突破され、うち1台にはBinanceが機関投資家向け資産を管理する基盤のアクセスキーが入っていた。BinanceはWSJに対し、侵入を認識して「当時」対処したと答え、会社・利用者・社員の資金損失や機関客資産のリスクは確認されなかったと述べた。Tetherは会社のシステム、顧客アカウント、資金は侵害されていないとした。\n\n| 項目 | 値 | 基準日 |\n| --- | --- | --- |\n| FBIが示したフェイススティーラーの被害額 | 4億ドル超（以前の18か月） | 2026-11-12 |\n| 押収された被害者のウェブカメラ映像 | 900本超 | 2026-11-12 |\n| WSJが確認した被害者のファイル | 1,400人超分 | 2026-12-25 |\n| WSJが精査したハッカーのウェブ閲覧記録 | 3万件超（2025-11〜2026-11） | 2026-12-25 |\n| Binanceの社員の侵害 | 少なくとも5人（役員2人を含む） | 2026-12-25 |\n| WSJが確認したサーバー停止日 | 12月12日 | 2026-12-25 |\n| サーバーの最後の1週間の新規被害者 | 50人超 | 2026-12-25 |\n| 2026年の世界の暗号資産ハッキング被害 | 約90億ドル（前年比210%増） | 2026-12-07 |\n\n![図表：左は1年間のAIサービスへのアクセス日数（Gemini 121日、ChatGPT 107日、Google AIモード64日、Claude 49日、Grok 39日）、右上は被害規模のカード（4億ドル超、1,400人、900本超、最後の1週間で50人超）、右下はFBI・司法省が11月12日に基盤の無力化を発表してから12月12日にサーバーが停止するまでの約1か月。出典：WSJ 2026-12-25、FBI FLASH AC-111226-MS・司法省 2026-11-12、聯合ニュース・ソウル新聞 2026-12-26。](/assets/img/articles/facestealer-1400-400m-ai-20261227-chart.png)\n\n## 121日、107日、64日、49日、39日 — 課金したチャットボット\n\nWSJが精査した記録で最も目を引くのは、ハッカーがチャットボットを仕事の道具のように（しかも課金して）使っていた痕跡だ。2025年11月から2026年11月までのウェブ閲覧記録3万件超を分析すると、GoogleのGeminiへのアクセス日数が121日で最も多く、OpenAIのChatGPTが107日、Google検索内の「AIモード」が64日、AnthropicのClaudeが49日、xAIのGrokが39日だった。ハッカーはこのうち複数のサービスを有料で契約していた。\n\n| AIサービス | アクセス日数 | 記録に見えた用途 | 基準日 |\n| --- | --- | --- | --- |\n| Google Gemini | 121日 | Telegramデータベースの暗号化・アクセス、予定の操作、フィッシング用アプリの連携 | 2026-12-25 |\n| OpenAI ChatGPT | 107日 | ウォレット拡張機能のデータベースアクセス、多数の会話タイトル | 2026-12-25 |\n| Google AIモード | 64日 | マルウェアがウイルス対策に検知されるか、パスワード管理ツール攻撃コードの試用 | 2026-12-25 |\n| Anthropic Claude | 49日 | パスワード・キー入力の奪取、WhatsAppログインのQR解読 | 2026-12-25 |\n| xAI Grok | 39日 | 会話タイトルを確認、用途は記録上ごく一部のみ | 2026-12-25 |\n\n会話タイトルだけでも用途は見えてくる。Claudeの会話タイトルにはパスワードやキー入力を盗む方法を尋ねた痕跡があり、ハッカーはマルウェアがウイルス対策に検知されるかどうかをGoogle AIモードに尋ねていた。Calendlyで正規の会議を設定し、リンクを偽の会議リンクに差し替えることもあった。5月、あるハッカーが「Google Calendar to Telegram Reminder」というGeminiの会話を開き、1分も経たずに、韓国語のタイトルで「Calendly APIで予定を操作する」に当たる別の会話が開かれた。\n\nウォレットやメッセンジャーを狙う質問もある。ChatGPTには「Wallet Extension [database] Access」、Claudeには「Decoding QR codes for WhatsApp login」、Geminiには「Telegram [database] Encryption and Access」という会話があった。あるハッカーは人気パスワード管理ツールを攻撃するコードが載ったGitHubのページのリンクをGoogle AIモードに貼り、「I wanna test this exploit!」と書いて、特定のmacOSバージョンで効くか尋ねた。\n\nマルウェアが入った後、流れ込むファイルを選り分けるのもAIの仕事だった。同じデータを精査したシマンテックの脅威ハンター・チームは、ハッカーが被害者の「心理プロファイル」を作り、なりすます対象を選ぶツールまで自作していたと確認した。同チームの技術責任者ヴィクラム・タクールは、ツールが「very social」と表示した人、つまりSNSログインが多い人を「次の連絡先との偽のつながりに使える人物」として印を付けたと説明した。\n\n> 「私たちにとって最も興味深かったのは、攻撃者が手にしているデータの量そのものでした。」\n> — ヴィクラム・タクール、シマンテック脅威ハンター・チーム技術責任者、2026年12月25日、ウォール・ストリート・ジャーナル\n\n## 安全装置は断り、ハッカーは設定を変えた\n\n記録には安全装置が働いた痕跡も残る。ハッカーは会話を続けるために韓国語と英語の間でチャットを翻訳しており、そのGoogle翻訳の記録の随所に、モデルが依頼を断った箇所が残っていた。ある例では、モデルは「マルウェア風の」性質を持つコードの作成を拒否した。ハッカーはそれを回避する方法を調べた。閲覧履歴には、国家関連の脅威アクターによる悪意あるAI利用を妨害するOpenAIの報告書を読んだ形跡があった。8月の翻訳では、あるハッカーが企業の最高技術責任者（CTO）になりすまし、社員のブラウザ履歴を監視する方法を尋ねて、「会社のセキュリティ強化策」であり「法務と経営陣が検討済み」だと述べた。\n\nプラットフォーム側の答えはアカウント停止だった。AnthropicとOpenAIはWSJに、今年初めにフェイススティーラーに関連するアカウントをすでに閉鎖したと述べた。Googleの広報は、サイバー攻撃を助けるためのAIサービス利用を禁止しているとした。xAIは取材に答えなかった。\n\nWSJはこの記録を、「AIがハッキングを容易にする」という従来の警告と対比して読み解いた。これまでの懸念は主にAIがソフトウェアの欠陥を見つける力に集中していたが、ハッカーのサーバーは、AIがより人間らしい脅威、すなわち人の心理を操って罠に導くソーシャルエンジニアリングを増幅させたことを示すという。別の調査も同じ方向を指す。セキュリティ企業Arctic Wolfはフェイススティーラー作戦をBlueNoroffの仕業と特定し、58か国で標的677件を確認、創業者と上級幹部に集中していたと述べた。FBIの警告文には、週に数千万回ダウンロードされる人気のオープンソースJavaScriptライブラリのメンテナーが偽のTeams会議に誘い込まれた事例が載った。攻撃は早期の検知で防がれたが、FBIはnpmとRustクレートの生態系の他の開発者に対しても複数の試みが確認されたとした。\n\nブロックチェーン分析会社TRM Labsは12月14日の報告書で、AIが今年の暗号資産ハッキング急増にどれだけ寄与したかは「まだ直接測定できない」と書きつつ、AIが欠陥を見つける時間を縮めて標的を広げた可能性を示した。スマートコントラクトなどのコード欠陥を狙う攻撃件数は前年比309%増えたが、1件あたりの被害額中央値は64万ドルから12万5,000ドルに減った。探す時間が短くなれば、期待収益の小さい標的も狙う価値が出るという解釈だ。\n\n## FBIが発表した日と、サーバーが消えた日\n\n司法省は11月12日の発表で、フェイススティーラーとは別に、10月29日にBinanceから流出した60億ドル超の暗号資産を北朝鮮のTraderTraitorの仕業と特定し、そのうち12億ドル超を裁判所の許可で押収・保全したと述べた。米政府と民間の協力で凍結された額は27億ドルを超えるとした。WSJは、フェイススティーラーが10月のBinance事件を助けた証拠はないと伝えた。ただFBI関係者は11月の記者説明で「同じ目的を持つ勢力が同じ傘の下で情報を交換するのは妥当な結論だ」と述べた。\n\n司法省によると、フェイススティーラー事件の押収はカリフォルニア中部連邦検察のカルドゥン・ショバキ副検事とFBIロサンゼルス支局が率い、FBIは資源ハブのページ（fbi.gov/facestealer）を開いた。FBIが押収したウェブカメラ映像は900本を超える。\n\nしかし、WSJが精査したサーバーは、FBIが基盤を無力化したと発表した時点では落ちていなかった。オフラインになったのは12月12日で、最後の1週間だけで被害者が50人余り増えた。発表から実際の停止までの約1か月、同じサーバーが新しい標的を集め続けていた。\n\n韓国の指標は規模を別の角度から示す。TRM Labsは12月14日の報告書で、12月7日時点の世界の暗号資産ハッキング被害額が約90億ドルで前年比210%増、北朝鮮の仕業と推定される被害額が74億1,000万ドルで全体の83%を占めるとした。2025年の18億2,000万ドルの4倍超だ。Binance事件を除いても10億5,000万ドルで、残りの被害の40%に当たる。TRMは2017年以降に北朝鮮のハッカーが奪った暗号資産を128億ドルと集計した。\n\nChainalysisは12月18日の報告書で、北朝鮮に関連するハッカーが今年41件のハッキングで約80億ドルを奪い、世界のデジタル資産ハッキング被害の約86%を占めると推定した。世界の被害額は100億ドルを超え、2025年の43億4,000万ドルの2倍以上になった。デジタル資産サービスを狙うハッキングは350件超で前年の約3倍だ。盗まれたステーブルコインが北朝鮮関連のウォレットにとどまる平均時間は約27時間から29分に縮んだ。凍結を避けるため資金移動を速めた形だ。\n\n韓国国会立法調査処は12月7日の報告書で、北朝鮮のデジタル資産奪取が直近10年で約17兆ウォン規模、今年に約58%が集中したと整理し、政策調整を担う国家安保室、公共部門の国家情報院、民間部門の科学技術情報通信部・韓国インターネット振興院、金融部門の金融委員会・金融監督院に対応が分かれている構造を指摘、国家レベルの統合法の制定が必要とした。北朝鮮は10月のBinance事件について、朝鮮労働党中央委員会の金与正副部長の談話でFBIの主張を「政治的挑発」と反論した。\n\n## 数字のもう一つの面と、5つの手順\n\n今回の報道の根拠はハッカー自身が書いた記録という点で異例だが、検証の限界も明らかだ。TNWはWSJが得たデータを独自検証していないと明言した。WSJが見たのはチャットボットの会話の「タイトル」と一部の内容で、121日は会話回数ではなく、そのサービスにブラウザでアクセスした日数だ。「Google AIモード64日」は韓国メディアがWSJの集計に付け加えて伝えた数字である。4億ドルと900本の映像はFBI・司法省が発表した無力化前18か月の基準、1,400人と最後の1週間の50人はWSJが見たサーバーの数字だ。どちらも韓国の被害者数を別に集計していない。\n\n反対側の資料もある。Binanceは資金損失が確認されなかったとし、Tetherはシステムと顧客資金は侵害されていないと述べた。FBIはフェイススティーラーと10月のBinance事件を結ぶ証拠はないとし、記録にはモデルが一部の依頼を断った箇所も残る。TRM LabsはAIが今年の被害増にどれだけ寄与したかまだ直接測定できないと認めた一方、AIがフィッシングやなりすましをより説得力あるものにし得ると記した。\n\n今日確認できることを5段階に整理する。\n\n| 段階 | 今日確認すること | 根拠 |\n| --- | --- | --- |\n| 1 | 知人のアカウントから来たビデオ通話リンクでも、通話中に「音が聞こえない」と言ってソフトのインストールやターミナルへのコード貼り付けを求めてきたら、通話を切り元のアカウントで再確認する | FBI警告FLASH AC-111226-MS（2026-11-12） |\n| 2 | 会議は招待コードで公式アプリからだけ入り、突然の会議リンクや「修正ファイル」、スクリプト実行の依頼は別の経路で確認する | FBI・Arctic Wolfの助言（2026-11〜12月） |\n| 3 | ウォレットの秘密鍵・シードフレーズ・パスワードをチャットボットに入力せず、取引所・リポジトリのアカウントにパスキーや2段階認証を付ける | FBIの助言（2026-11-12） |\n| 4 | 役員・取引先・開発者を名乗る依頼は、支払いや権限変更の前に第2の経路（電話・対面）で本人確認する | WSJ・FBIの事例（2026-12-25） |\n| 5 | 感染が疑われたら取引所・ウォレット・メッセンジャーの有効セッションを切り、2段階認証を再設定し、韓国は韓国インターネット振興院（118）、米国はFBI IC3に届け出る | FBI警告（2026-11-12） |\n\n限界も残る。サーバー記録はハッカーのもので、多くが自己申告だ。FBIが挙げた組織名とArctic Wolfが挙げたBlueNoroffは同じ対象への別の呼び名である。121日と107日はアクセス日数にすぎず、依頼回数ではない。モデルがどの依頼を断ったか、その割合も公開されていない。「フェイススティーラー」という名の作戦は過去18か月の記録だが、FBIはオープンソースのサプライチェーンを狙う試みが続いているとだけ書いた。\n\n本稿が確認した最初の数字は被害者1,400人と4億ドルだ。そしてその隣に残るのは、ハッカーが課金したチャットボットのアクセス日数、121日である。本稿はWSJの12月25日の報道、FBI・米司法省の11月12日の発表と警告、韓国報道（聯合ニュース、ソウル新聞、SBS、アジュ経済）、TRM Labs・Chainalysis・Arctic Wolfの報告書、国会立法調査処の報告書を根拠に書いた。\n\n### よくある質問\n\n**Q. フェイススティーラー（FaceStealer）とは何ですか。**\nA. 北朝鮮のハッキング組織によるソーシャルエンジニアリングの手口です。乗っ取った知人のアカウントで偽のビデオ通話に招き、通話中にこっそり録画した被害者の顔を、次の標的をだます餌に使います。FBIが名付けた作戦で、11月12日に基盤の無力化とウェブカメラ映像900本超の押収を発表しました。\n\n**Q. チャットボットはマルウェア作成を手伝ったのですか。**\nA. WSJが見た会話タイトルには、パスワードやキー入力の奪取、マルウェアがウイルス対策に検知されるかの確認、パスワード管理ツールの攻撃コードの試用といった質問が残っていました。一方でモデルが一部を断った記録もあり、AnthropicとOpenAIは今年初めに関連アカウントを閉鎖したと述べています。\n\n**Q. 被害規模はどれくらいですか。**\nA. FBIは無力化前の18か月間に4億ドル超の暗号資産が流出したとしています。WSJが得たサーバーには1,400人超の被害者のファイルが残り、Binanceの社員少なくとも5人（役員2人を含む）のパソコンが突破されました。\n\n**Q. FBIが11月に基盤を無力化したのに、なぜ被害が続いたのですか。**\nA. WSJが精査したサーバーは12月12日まで落ちず、最後の1週間で被害者が50人余り増えました。FBIは10月のBinance事件とこの作戦を結ぶ証拠はないとし、BinanceとTetherは資金損失を否定しています。\n\n**Q. 個人は何から確認すべきですか。**\nA. FBIの最初の勧告は、知人のアカウントから来たビデオ通話リンクでも「音が聞こえない」と言ってインストールやコード実行を求めてきたら、すぐ切り、元の番号やアカウントで確認し直すことです。取引所・メール・リポジトリのアカウントに2段階認証かパスキーを付け、ウォレットのシードフレーズはどのチャットボットにも入力しないでください。",
+  "factCheck": {
+   "title": "ファクトチェックと出典",
+   "note": "一次根拠は2026年12月25日のウォール・ストリート・ジャーナル報道（サム・ケスラー、エマ・スコット「North Korea's Hackers Used American AI to Steal Faces, Files and Crypto」、Tovima掲載の全文で確認）。11月12日のFBI警告文FLASH AC-111226-MS、FBIのFaceStealerページ、米司法省の同日発表（18か月で4億ドル超、ウェブカメラ映像900本超の押収、Binanceの12億ドルの保全）を直接確認した。サービス別アクセス日数はWSJ集計（Gemini 121、ChatGPT 107、Claude 49、Grok 39）に韓国メディアが伝えたGoogle AIモード64日を加えたもの。Arctic Wolfの58か国677標的と人気JavaScriptライブラリのメンテナー事例はBleepingComputerの11月14日報道で確認した。TRM Labsの12月14日報告（世界約90億ドル・前年比210%増、北朝鮮74億1,000万ドル・83%、2017年以降128億ドル、1件あたり被害額中央値64万→12万5,000ドル、AI寄与は未測定）とChainalysisの12月18日報告（41件・約80億ドル・86%、世界100億ドル超、ステーブルコイン滞留27時間→29分）は韓国報道で照合した。国会立法調査処の12月7日報告（直近10年で約17兆ウォン、対応構造の分散）はFinTalk報道で確認した。121日は会話回数ではなくブラウザでのアクセス日数、4億ドルと900本は無力化前18か月の基準、1,400人と最後の1週間50人超はWSJが見たサーバー基準である。TNWはWSJのデータを独自検証していないと明言しており、Binance・Tetherの否定とFBIの「10月のBinance事件との関連証拠なし」も本文に含めた。",
+   "confirmed": [],
+   "unconfirmed": [],
+   "sources": [
+    {
+     "name": "The Wall Street Journal — North Korea's Hackers Used American AI to Steal Faces, Files and Crypto",
+     "url": "https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b",
+     "note": "2026-12-25。1,400人超の被害者ファイル、1年分の閲覧記録3万件超、チャットボットの会話タイトル。Gemini 121日、ChatGPT 107日、Claude 49日、Grok 39日。Binance社員5人（役員2人を含む）、サーバーは12月12日停止、最後の1週間に50人超。"
+    },
+    {
+     "name": "WSJ（Tovima掲載の全文）— North Korea's Hackers Used American AI to Steal Faces, Files and Crypto",
+     "url": "https://www.tovima.com/wsj/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto/",
+     "note": "2026-12-26。WSJ全文の確認用。ロビン・フィリップ事例、シマンテックのヴィクラム・タクール、心理プロファイル作成ツール、安全装置の拒否記録、CTOなりすまし。"
+    },
+    {
+     "name": "FBI — FaceStealer Cryptocurrency Theft Scheme",
+     "url": "https://www.fbi.gov/investigate/cyber/facestealer-cryptocurrency-theft-scheme",
+     "note": "2026-11-12。北朝鮮ハッキング組織の別名（Sapphire Sleet、UNC1069、Stardust Chollima、APT38、BlueNoroff）、5段階の悪用手順、18か月で4億ドル超、ウェブカメラ映像900本超、オープンソースのサプライチェーン標的化。"
+    },
+    {
+     "name": "FBI IC3 FLASH — AC-111226-MS",
+     "url": "https://www.ic3.gov/csa/2026/261112.pdf",
+     "note": "2026-11-12。偽Zoom・Teams・Google Meet、Telegram・LinkedIn・Slack・Discordのアカウント乗っ取り、過去の被害者映像の再生、偽の音声不具合と悪意ある「修正」、Cookie窃取・キーロガー、数か月から1年以上の待機。"
+    },
+    {
+     "name": "U.S. Department of Justice — Justice Department Announces Actions to Disrupt North Korea's Massive Theft of Cryptocurrency",
+     "url": "https://www.justice.gov/opa/pr/justice-department-announces-actions-disrupt-north-koreas-massive-theft-cryptocurrency",
+     "note": "2026-11-12。フェイススティーラーのクラウド基盤押収、ウェブカメラ映像900本超、ディープフェイクとSI、カリフォルニア中部連邦検察のカルドゥン・ショバキ副検事とFBIロサンゼルス支局、10月29日のBinance 60億ドル超（TraderTraitor）、12億ドル保全、27億ドル凍結。"
+    },
+    {
+     "name": "BleepingComputer — US disrupts North Korean campaign behind $400 million crypto theft",
+     "url": "https://www.bleepingcomputer.com/news/security/us-disrupts-north-korean-campaign-behind-400-million-crypto-theft/",
+     "note": "2026-11-14。Arctic WolfのBlueNoroff帰属と58か国677標的、創業者・上級幹部への集中、人気オープンソースJavaScriptライブラリのメンテナーを狙った偽Teams会議、npm・Rustクレート生態系での試み、Amazonの7月報告。"
+    },
+    {
+     "name": "The Next Web — North Korean hackers used US AI to steal faces and crypto, WSJ reports",
+     "url": "https://thenextweb.com/news/north-korean-hackers-facestealer-us-ai-chatbots-wsj",
+     "note": "2026-12-25。WSJ報道の要約。Gemini 121日、ChatGPT 107日、Claude 49日、Grok 39日、900本の映像押収、モデルの拒否、Binance社員5人、サーバーは12月12日まで稼働、TNWは未検証と明記。"
+    },
+    {
+     "name": "聯合ニュース — 顔を盗む北朝鮮ハッカー、AIでビデオ通話に誘導し暗号資産を奪取",
+     "url": "https://www.yna.co.kr/view/AKR20261226038100009",
+     "note": "2026-12-26。WSJ報道の韓国語版。1,400人超、4億ドル（約5,360億ウォン）、Gemini 121日、ChatGPT 107日、Google AIモード64日、Claude 49日、Grok 39日、Binanceの役員2人を含む5人、10月のBinance事件との関連証拠なし。"
+    },
+    {
+     "name": "ソウル新聞 — 私の顔が次の餌に……北朝鮮ハッカー、ビデオ通話1回で個人情報と4億ドル分のコインを奪う",
+     "url": "https://www.seoul.co.kr/news/international/USA-amrica/2026/12/26/20261226500027",
+     "note": "2026-12-26。ロビン・フィリップ事例、有料のAIサービス、シマンテックの心理特性分析ツール、TetherとBinance、12月12日のサーバー停止と最後の1週間の50人超。"
+    },
+    {
+     "name": "SBS — North Korean Hackers Steal Crypto Using AI-Generated Video Calls to Mimic Faces",
+     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008910535",
+     "note": "2026-12-26。FBIの「フェイススティーラー」命名、4億ドル超、ウェブ訪問記録3万件超。"
+    },
+    {
+     "name": "アジュ経済 — 「北朝鮮ハッカー、AIで4億ドルの暗号資産を奪取」…フェイススティーラー作戦の全貌",
+     "url": "https://www.ajunews.com/view/20261226161620998",
+     "note": "2026-12-26。WSJ報道の韓国語整理。Tether・Binance社員の被害、機関客向けプラットフォームのアクセスキー、12月12日のサーバー停止。"
+    },
+    {
+     "name": "TRM Labs — A Record Year for Crypto Hacks, With Nearly USD 9 Billion Stolen",
+     "url": "https://www.trmlabs.com/resources/blog/a-record-year-for-crypto-hacks-with-nearly-usd-9-billion-stolen",
+     "note": "2026-12-14。世界約90億ドル・210%増、件数180%増、コード欠陥攻撃309%増、1件あたり被害額中央値64万→12万5,000ドル、北朝鮮74億1,000万ドル・83%、2017年以降128億ドル、AIが欠陥探索時間を短縮し標的を拡大の可能性。"
+    },
+    {
+     "name": "聯合ニュース — 今年の暗号資産12兆ウォンが奪われる…83%は北朝鮮の仕業",
+     "url": "https://www.yna.co.kr/view/AKR20261215134900002",
+     "note": "2026-12-15。TRM Labsデータの韓国語報道。12月7日時点で約90億ドル、北朝鮮74億1,000万ドル（2025年18億2,000万ドル）、割合7%→63%→83%、Binanceを除き10億5,000万ドル・40%。"
+    },
+    {
+     "name": "Edaily — 今年の暗号資産ハッキング被害90億ドル「史上最大」…北朝鮮が83%",
+     "url": "https://www.edaily.co.kr/news/read?mediaCodeNo=257&newsid=02978246645678848",
+     "note": "2026-12-15。TRM Labsの数値とAIが攻撃の敷居を下げたとの分析、スマートコントラクト・論理欠陥攻撃の増加、2017年以降の北朝鮮累計128億ドル。"
+    },
+    {
+     "name": "TokenPost — Chainalysis「北朝鮮関連ハッカー、2026年にデジタル資産約80億ドルを奪取…過去最大」",
+     "url": "https://www.tokenpost.kr/news/blockchain/457210",
+     "note": "2026-12-18。Chainalysis 2027報告。41件・約80億ドル・全体の86%、世界100億ドル超（2025年43億4,000万ドル）、サービス対象350件超、ステーブルコイン滞留27時間→29分、AIと自動化。"
+    },
+    {
+     "name": "TechCrunch — North Korean hackers stole a record $7.4B in cryptocurrency in 2026",
+     "url": "https://techcrunch.com/2026/12/16/north-korean-hackers-stole-a-record-7-4-billion-in-cryptocurrency-in-2026/",
+     "note": "2026-12-16。TRM Labsの数値：北朝鮮83%、10月のBinance 63億6,000万ドル事件。"
+    },
+    {
+     "name": "FinTalk — 立法調査処「北、10年でコイン17兆ウォン奪取…サイバー安保対応体系の再構築を」",
+     "url": "https://www.fintalk.co.kr/news/b29ba240e5778aa844e702c9",
+     "note": "2026-12-08。国会立法調査処12月7日報告。2017〜2026年10月に100件・128億ドル（約17兆ウォン）、今年74億ドル（58%）、対応構造の分散（国家安保室、国情院、科技部・KISA、金融委・金融監督院）、統合法の必要性。"
+    },
+    {
+     "name": "TokenPost — 北朝鮮関連の暗号資産奪取推計額、昨年の対外貿易額の2.4倍",
+     "url": "https://www.tokenpost.kr/news/cryptocurrency/455432",
+     "note": "2026-12-15。北朝鮮がBinance事件でFBIの主張を「政治的挑発」と反論（金与正談話）、BinanceとTRMの数値の区別。"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "The Wall Street Journal — North Korea's Hackers Used American AI to Steal Faces, Files and Crypto",
+    "url": "https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b",
+    "note": "2026-12-25。1,400人超の被害者ファイル、1年分の閲覧記録3万件超、チャットボットの会話タイトル。Gemini 121日、ChatGPT 107日、Claude 49日、Grok 39日。Binance社員5人（役員2人を含む）、サーバーは12月12日停止、最後の1週間に50人超。"
+   },
+   {
+    "name": "WSJ（Tovima掲載の全文）— North Korea's Hackers Used American AI to Steal Faces, Files and Crypto",
+    "url": "https://www.tovima.com/wsj/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto/",
+    "note": "2026-12-26。WSJ全文の確認用。ロビン・フィリップ事例、シマンテックのヴィクラム・タクール、心理プロファイル作成ツール、安全装置の拒否記録、CTOなりすまし。"
+   },
+   {
+    "name": "FBI — FaceStealer Cryptocurrency Theft Scheme",
+    "url": "https://www.fbi.gov/investigate/cyber/facestealer-cryptocurrency-theft-scheme",
+    "note": "2026-11-12。北朝鮮ハッキング組織の別名（Sapphire Sleet、UNC1069、Stardust Chollima、APT38、BlueNoroff）、5段階の悪用手順、18か月で4億ドル超、ウェブカメラ映像900本超、オープンソースのサプライチェーン標的化。"
+   },
+   {
+    "name": "FBI IC3 FLASH — AC-111226-MS",
+    "url": "https://www.ic3.gov/csa/2026/261112.pdf",
+    "note": "2026-11-12。偽Zoom・Teams・Google Meet、Telegram・LinkedIn・Slack・Discordのアカウント乗っ取り、過去の被害者映像の再生、偽の音声不具合と悪意ある「修正」、Cookie窃取・キーロガー、数か月から1年以上の待機。"
+   },
+   {
+    "name": "U.S. Department of Justice — Justice Department Announces Actions to Disrupt North Korea's Massive Theft of Cryptocurrency",
+    "url": "https://www.justice.gov/opa/pr/justice-department-announces-actions-disrupt-north-koreas-massive-theft-cryptocurrency",
+    "note": "2026-11-12。フェイススティーラーのクラウド基盤押収、ウェブカメラ映像900本超、ディープフェイクとSI、カリフォルニア中部連邦検察のカルドゥン・ショバキ副検事とFBIロサンゼルス支局、10月29日のBinance 60億ドル超（TraderTraitor）、12億ドル保全、27億ドル凍結。"
+   },
+   {
+    "name": "BleepingComputer — US disrupts North Korean campaign behind $400 million crypto theft",
+    "url": "https://www.bleepingcomputer.com/news/security/us-disrupts-north-korean-campaign-behind-400-million-crypto-theft/",
+    "note": "2026-11-14。Arctic WolfのBlueNoroff帰属と58か国677標的、創業者・上級幹部への集中、人気オープンソースJavaScriptライブラリのメンテナーを狙った偽Teams会議、npm・Rustクレート生態系での試み、Amazonの7月報告。"
+   },
+   {
+    "name": "The Next Web — North Korean hackers used US AI to steal faces and crypto, WSJ reports",
+    "url": "https://thenextweb.com/news/north-korean-hackers-facestealer-us-ai-chatbots-wsj",
+    "note": "2026-12-25。WSJ報道の要約。Gemini 121日、ChatGPT 107日、Claude 49日、Grok 39日、900本の映像押収、モデルの拒否、Binance社員5人、サーバーは12月12日まで稼働、TNWは未検証と明記。"
+   },
+   {
+    "name": "聯合ニュース — 顔を盗む北朝鮮ハッカー、AIでビデオ通話に誘導し暗号資産を奪取",
+    "url": "https://www.yna.co.kr/view/AKR20261226038100009",
+    "note": "2026-12-26。WSJ報道の韓国語版。1,400人超、4億ドル（約5,360億ウォン）、Gemini 121日、ChatGPT 107日、Google AIモード64日、Claude 49日、Grok 39日、Binanceの役員2人を含む5人、10月のBinance事件との関連証拠なし。"
+   },
+   {
+    "name": "ソウル新聞 — 私の顔が次の餌に……北朝鮮ハッカー、ビデオ通話1回で個人情報と4億ドル分のコインを奪う",
+    "url": "https://www.seoul.co.kr/news/international/USA-amrica/2026/12/26/20261226500027",
+    "note": "2026-12-26。ロビン・フィリップ事例、有料のAIサービス、シマンテックの心理特性分析ツール、TetherとBinance、12月12日のサーバー停止と最後の1週間の50人超。"
+   },
+   {
+    "name": "SBS — North Korean Hackers Steal Crypto Using AI-Generated Video Calls to Mimic Faces",
+    "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008910535",
+    "note": "2026-12-26。FBIの「フェイススティーラー」命名、4億ドル超、ウェブ訪問記録3万件超。"
+   },
+   {
+    "name": "アジュ経済 — 「北朝鮮ハッカー、AIで4億ドルの暗号資産を奪取」…フェイススティーラー作戦の全貌",
+    "url": "https://www.ajunews.com/view/20261226161620998",
+    "note": "2026-12-26。WSJ報道の韓国語整理。Tether・Binance社員の被害、機関客向けプラットフォームのアクセスキー、12月12日のサーバー停止。"
+   },
+   {
+    "name": "TRM Labs — A Record Year for Crypto Hacks, With Nearly USD 9 Billion Stolen",
+    "url": "https://www.trmlabs.com/resources/blog/a-record-year-for-crypto-hacks-with-nearly-usd-9-billion-stolen",
+    "note": "2026-12-14。世界約90億ドル・210%増、件数180%増、コード欠陥攻撃309%増、1件あたり被害額中央値64万→12万5,000ドル、北朝鮮74億1,000万ドル・83%、2017年以降128億ドル、AIが欠陥探索時間を短縮し標的を拡大の可能性。"
+   },
+   {
+    "name": "聯合ニュース — 今年の暗号資産12兆ウォンが奪われる…83%は北朝鮮の仕業",
+    "url": "https://www.yna.co.kr/view/AKR20261215134900002",
+    "note": "2026-12-15。TRM Labsデータの韓国語報道。12月7日時点で約90億ドル、北朝鮮74億1,000万ドル（2025年18億2,000万ドル）、割合7%→63%→83%、Binanceを除き10億5,000万ドル・40%。"
+   },
+   {
+    "name": "Edaily — 今年の暗号資産ハッキング被害90億ドル「史上最大」…北朝鮮が83%",
+    "url": "https://www.edaily.co.kr/news/read?mediaCodeNo=257&newsid=02978246645678848",
+    "note": "2026-12-15。TRM Labsの数値とAIが攻撃の敷居を下げたとの分析、スマートコントラクト・論理欠陥攻撃の増加、2017年以降の北朝鮮累計128億ドル。"
+   },
+   {
+    "name": "TokenPost — Chainalysis「北朝鮮関連ハッカー、2026年にデジタル資産約80億ドルを奪取…過去最大」",
+    "url": "https://www.tokenpost.kr/news/blockchain/457210",
+    "note": "2026-12-18。Chainalysis 2027報告。41件・約80億ドル・全体の86%、世界100億ドル超（2025年43億4,000万ドル）、サービス対象350件超、ステーブルコイン滞留27時間→29分、AIと自動化。"
+   },
+   {
+    "name": "TechCrunch — North Korean hackers stole a record $7.4B in cryptocurrency in 2026",
+    "url": "https://techcrunch.com/2026/12/16/north-korean-hackers-stole-a-record-7-4-billion-in-cryptocurrency-in-2026/",
+    "note": "2026-12-16。TRM Labsの数値：北朝鮮83%、10月のBinance 63億6,000万ドル事件。"
+   },
+   {
+    "name": "FinTalk — 立法調査処「北、10年でコイン17兆ウォン奪取…サイバー安保対応体系の再構築を」",
+    "url": "https://www.fintalk.co.kr/news/b29ba240e5778aa844e702c9",
+    "note": "2026-12-08。国会立法調査処12月7日報告。2017〜2026年10月に100件・128億ドル（約17兆ウォン）、今年74億ドル（58%）、対応構造の分散（国家安保室、国情院、科技部・KISA、金融委・金融監督院）、統合法の必要性。"
+   },
+   {
+    "name": "TokenPost — 北朝鮮関連の暗号資産奪取推計額、昨年の対外貿易額の2.4倍",
+    "url": "https://www.tokenpost.kr/news/cryptocurrency/455432",
+    "note": "2026-12-15。北朝鮮がBinance事件でFBIの主張を「政治的挑発」と反論（金与正談話）、BinanceとTRMの数値の区別。"
+   }
+  ]
+ },
+ {
   "id": "brazil-bpa-20000-quota-japan-7-20261226",
   "category": "trade",
   "title": "ビスフェノールA 0%と7% — ブラジルは開き、日本は閉じた",

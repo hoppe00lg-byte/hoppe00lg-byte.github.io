@@ -1,5 +1,232 @@
 [
  {
+  "id": "facestealer-1400-400m-ai-20261227",
+  "category": "ai",
+  "title": "1,400 faces and $400 million — the four AIs a North Korean crew paid for",
+  "deck": "$400 million, 1,400 people, 121 days. On December 25, 2026 (local time), the Wall Street Journal reported, after analyzing data from servers tied to a North Korean hacking crew, that the campaign the FBI calls FaceStealer used stolen faces to lure the next target and that four U.S. chatbots were paid for and used at nearly every stage of the operation. This article traces what those server records show about the AI use, where the guardrails stopped, and the month the server stayed alive until December 12 after the FBI said it had disrupted the infrastructure.",
+  "date": "2026-12-27",
+  "sample": false,
+  "author": "INSIGHT BRIEF Editorial Desk",
+  "authorRole": "AI & Tech Desk",
+  "publishedAt": "2026-12-27T04:15:00+09:00",
+  "readMinutes": 9,
+  "tags": [
+   "FaceStealer",
+   "North Korea hackers",
+   "AI hacking",
+   "crypto",
+   "$400 million",
+   "1,400 victims",
+   "Gemini",
+   "ChatGPT",
+   "Claude",
+   "Grok"
+  ],
+  "views": 0,
+  "featured": false,
+  "cover": {
+   "label": "FaceStealer",
+   "word": "$400M"
+  },
+  "coverImage": "/assets/img/articles/facestealer-1400-400m-ai-20261227.jpg",
+  "summary": [
+   "The FBI says FaceStealer took more than $400 million in 18 months and that over 900 victim webcam videos were seized.",
+   "The seized server held files from over 1,400 victims, 30,000+ web visits and chatbot chat titles, the WSJ says.",
+   "Hackers paid for Gemini (121 days), ChatGPT (107), Claude (49) and Grok (39), and added 50+ victims by December 12."
+  ],
+  "body": "$400 million, 1,400 people, 121 days. In the records the Wall Street Journal pulled on December 25, 2026 (local time) from servers tied to a North Korean hacking crew, the whole campaign the FBI calls \"FaceStealer\" was laid bare: faces secretly recorded on fake video calls became the bait to trick the next target, and at nearly every stage of the operation four U.S. chatbot services were enlisted, several of them paid for. This article traces what those server records show about that AI use, where the guardrails actually stopped, and the month in which the server stayed alive until December 12 even after the FBI announced it had disrupted the infrastructure.\n\n![In a security operations room at night, an analyst sits with his back to a wall monitor filled with a grid of video-call participants. The laptop on the desk has its webcam light on, and a smartphone lies face up, screen lit.](/assets/img/articles/facestealer-1400-400m-ai-20261227.jpg)\n\nThe FBI and the Justice Department said on November 12 that they had disrupted cloud-based infrastructure used in FaceStealer and seized more than 900 webcam videos of victims. The FBI attributed the operation to North Korean hacking groups known as Sapphire Sleet, UNC1069, APT38, BlueNoroff and Stardust Chollima, among other names. The FBI put the losses at more than $400 million in the 18 months before the disruption. It warned that the same technique is shifting from crypto and Web3 workers to open-source software developers and maintainers — attempts to take over a developer's machine and repository account and plant malicious code in widely used software.\n\n## Take one account and you get a face\n\nThe FBI's bulletin of November 12 (FLASH AC-111226-MS) lays the scheme out in five stages. The hackers first hijack a previous victim's messaging accounts and, from that person's Telegram, LinkedIn, Slack or Discord, send acquaintances a link to a fake video meeting. The link opens an imitation of Zoom, Microsoft Teams or Google Meet, built to look like a waiting room. When the target joins, the hackers play stored webcam video of an earlier victim, often adding footage of other victims so the call looks like a group. After a short delay they invent a technical error — the target \"cannot be heard\" — and get the target to click an \"update\" link, run a script, or paste code into a terminal. The moment it runs, malware installs, the new victim's webcam starts recording, and the same accounts and wallets go on to lure the next person. The FBI noted cases in which hackers waited months, sometimes more than a year, for a compromised wallet's balance to grow.\n\nRobin Philip, a South African crypto founder interviewed by the Journal, got a LinkedIn connection request in August from a man named \"Ivan\" who claimed to work in the industry. On a video call a week later, two men appeared but no sound came; Ivan suggested another meeting link, and when that failed, sent a link to instructions for fixing the audio. The instructions told Philip to copy and paste code into his computer's terminal. Days later his computer was \"overheating and working overtime,\" and the following week he was locked out of his Telegram account. The next morning a friend who runs a small exchange messaged him on WhatsApp: he thought he had been on a video call with Philip and needed help with the audio. \"You were on the other side of the screen, literally moving,\" the friend told him later. By the time Philip called, the friend's device was already compromised. The friend lost about $12,000 in crypto and blamed Philip in angry messages.\n\nFrom the hackers' servers, the Journal obtained files stolen from more than 1,400 victims, plus a year of the hackers' own web history, search queries and the titles of hundreds of chatbot conversations. What was taken went far beyond wallet data: sensitive corporate documents, private communications, financial records, passports, divorce papers and passwords. Victims included cybersecurity experts, communications professionals, investors and founders, and staff of major crypto firms including Tether. At Binance, the world's largest exchange, the computers of at least five employees, two of them executives, were compromised; one of those machines held keys to the platform Binance uses to manage crypto for institutional clients. Binance told the Journal it was aware of the intrusions and had remediated them \"at the time,\" and said it found no evidence that funds of the company, its users or its employees were lost, or that institutional client assets were put at risk. Tether said its systems, customer accounts and funds were not compromised.\n\n| Item | Value | As of |\n| --- | --- | --- |\n| FaceStealer losses reported by the FBI | more than $400 million (prior 18 months) | 2026-11-12 |\n| Victim webcam videos seized | more than 900 | 2026-11-12 |\n| Victims' files verified by the WSJ | files from more than 1,400 people | 2026-12-25 |\n| Hackers' web visits reviewed by the WSJ | more than 30,000 (Nov 2025–Nov 2026) | 2026-12-25 |\n| Binance employees compromised | at least 5, including 2 executives | 2026-12-25 |\n| Server shutdown confirmed by the WSJ | December 12 | 2026-12-25 |\n| New victims in the server's final week | more than 50 | 2026-12-25 |\n| Global crypto hack losses in 2026 | about $9 billion (up 210% on 2025) | 2026-12-07 |\n\n![Chart: on the left, days of access to AI services in a year (Gemini 121, ChatGPT 107, Google AI Mode 64, Claude 49, Grok 39); top right, cards for the scale of the losses ($400M+, 1,400 victims, 900+ webcam videos, 50+ in the final week); bottom right, the roughly one month between the FBI and Justice Department's November 12 disruption announcement and the server shutdown on December 12. Source: WSJ 2026-12-25, FBI FLASH AC-111226-MS and DOJ 2026-11-12, Yonhap and Seoul Shinmun 2026-12-26.](/assets/img/articles/facestealer-1400-400m-ai-20261227-chart.png)\n\n## 121 days, 107, 64, 49, 39 — the chatbots they paid for\n\nThe most striking thing in the records the Journal reviewed is how the hackers used chatbots the way an office would — and paid for them. Across more than 30,000 webpage visits between November 2025 and November 2026, Google's Gemini was visited on 121 days, the most. OpenAI's ChatGPT came next at 107 days, Google's \"AI Mode\" inside Search at 64, Anthropic's Claude at 49 and xAI's Grok at 39. The hackers paid for several of the services.\n\n| AI service | Days accessed | Use shown in the records | As of |\n| --- | --- | --- | --- |\n| Google Gemini | 121 days | Telegram database encryption and access, event manipulation, phishing app links | 2026-12-25 |\n| OpenAI ChatGPT | 107 days | Wallet extension database access, many conversation titles | 2026-12-25 |\n| Google AI Mode | 64 days | Whether malware would be flagged by antivirus; testing password-manager exploit code | 2026-12-25 |\n| Anthropic Claude | 49 days | Password and keystroke capture, decoding WhatsApp login QR codes | 2026-12-25 |\n| xAI Grok | 39 days | Conversation titles confirmed; use only partly visible in the records | 2026-12-25 |\n\nThe chat titles alone show the uses. Claude chat titles pointed to efforts to capture passwords and keystrokes, and the hackers asked Google's AI Mode to check whether their malware would be flagged by antivirus. They sometimes set up legitimate meetings through Calendly and swapped in fake links. In May, one operative opened a Gemini chat titled \"Google Calendar to Telegram Reminder\"; less than a minute later, another opened a chat whose Korean title translates to \"manipulating events with the Calendly API.\"\n\nThere are questions aimed at wallets and messengers, too. ChatGPT had a chat titled \"Wallet Extension [database] Access,\" Claude one titled \"Decoding QR codes for WhatsApp login,\" and Gemini one titled \"Telegram [database] Encryption and Access.\" One hacker pasted into Google AI Mode a GitHub link containing code for attacking a popular password manager, wrote \"I wanna test this exploit!\" and asked whether it would work on a specific version of macOS.\n\nOnce malware was installed, AI-built tools sifted the files that poured in. Symantec's Threat Hunter Team, which also reviewed the data, confirmed that the hackers built a tool that drew up \"psychological profiles\" of victims to choose whom to impersonate. Vikram Thakur, the team's technical director, said someone the tool flagged as \"very social,\" with many social-media logins, could be marked as a persona the attackers could use to fake a connection to the next contact.\n\n> \"The most interesting thing for us was the sheer volume of data that the attackers have access to.\"\n> — Vikram Thakur, technical director, Symantec Threat Hunter Team, December 25, 2026, Wall Street Journal\n\n## The guardrails said no; the hackers changed the setting\n\nThe records also hold traces of safety features working. The hackers translated chats between Korean and English to keep the conversation going, and the Google Translate logs repeatedly show models refusing requests — in one case declining to write code with \"malware-style\" attributes. The hackers studied ways around that: their browsing history shows them reading an OpenAI report about \"disrupting malicious uses of AI by state-affiliated threat actors.\" In an August translation, a hacker posed as a company's chief technology officer asking for help monitoring employees' browser histories, calling it a \"company security-strengthening measure\" already \"reviewed by Legal\" and \"senior company executives.\"\n\nThe platforms' answer was to close accounts. Anthropic and OpenAI told the Journal they had shut down accounts tied to FaceStealer earlier this year. A Google spokesman said the company prohibits using its AI services to facilitate cyberattacks. xAI did not respond to a request for comment.\n\nThe Journal read the record against the usual alarm about AI making hacking easier. Much of that alarm has centered on AI's ability to find software flaws; the hackers' servers showed AI supercharging a more human threat — social engineering, in which scammers manipulate people into a trap. Other research points the same way. Arctic Wolf attributed the FaceStealer campaign to BlueNoroff and said it had identified 677 targets in 58 countries, concentrated on founders and senior executives. The FBI bulletin described a maintainer of a popular open-source JavaScript library, downloaded tens of millions of times a week, who was lured into a fake Teams meeting; the attack was thwarted, but the FBI confirmed several other attempts on developers in the npm and Rust crate ecosystems.\n\nTRM Labs wrote in a December 14 report that it \"cannot yet directly measure\" how much AI contributed to this year's surge in crypto hacking, while suggesting that AI may have widened the pool of targets by cutting the time it takes to find a flaw. Code exploits, including smart-contract flaws, rose 309% in number from a year earlier, while the median loss per incident fell from $640,000 to $125,000. When searching takes less time, even targets with small expected returns become worth pursuing, the firm argued.\n\n## Between the FBI's announcement and the day the server went dark\n\nIn the same November 12 announcement, the Justice Department separately attributed the October 29 theft of more than $6 billion in crypto from Binance to North Korea's TraderTraitor unit and said it had obtained court authorization to seize or restrain more than $1.2 billion of it. More than $2.7 billion had been frozen through U.S. government and private-sector cooperation, it said. The Journal found no evidence that FaceStealer helped enable the October Binance heist; an FBI official said at a November briefing that it was reasonable to conclude that \"entities aligned to do the same thing,\" operating \"under the same umbrella,\" would share information.\n\nThe seizure in the FaceStealer case was led by Assistant U.S. Attorney Khaldoun Shobaki of the Central District of California and the FBI's Los Angeles Field Office, and the FBI opened a resource hub at fbi.gov/facestealer. The FBI has seized more than 900 webcam videos.\n\nYet the server the Journal examined did not go offline when the FBI announced the disruption. It went offline on December 12, and in its last week it collected more than 50 new victims. For about a month between the announcement and the actual shutdown, the same server kept gathering new targets.\n\nKorean data show the scale from another angle. TRM Labs said in its December 14 report that global crypto hack losses reached nearly $9 billion through December 7, up 210% from 2025, and that losses attributed to North Korea totaled $7.41 billion — 83% of the total, and more than four times the $1.82 billion attributed to the North in 2025. Excluding the Binance theft, North Korea still accounted for about $1.05 billion, or 40% of the remaining losses. TRM put North Korean crypto theft since 2017 at about $12.8 billion.\n\nChainalysis estimated in a December 18 report that North Korea-linked hackers stole about $8 billion across 41 hacks this year, about 86% of all digital-asset hacking losses. Global losses topped $10 billion, more than double 2025's $4.34 billion, and hacking of digital-asset services came to more than 350 incidents, about three times the previous year. Stolen stablecoins stayed in North Korea-linked wallets an average of 27 hours last year; this year the figure fell to 29 minutes — a sign attackers are moving funds faster to avoid freezes.\n\nA December 7 report by the National Assembly Research Service put North Korea's digital-asset theft over the past decade at about 17 trillion won, with roughly 58% concentrated this year, and pointed to a response structure split among the National Security Office for policy and coordination, the NIS for the public sector, MSIT and KISA for the private sector, and the FSC and FSS for finance. It called for a unified law at the national level. North Korea has rejected FBI attribution; in the Binance case, Kim Yo Jong, a department director of the Workers' Party Central Committee, called the FBI claim a \"political provocation\" in a statement.\n\n## The other side of the numbers, and five steps\n\nThe evidence is unusual in that it comes from the hackers' own records, but the limits of verification are clear. TNW said it had not independently verified the Journal's data. What the Journal saw were chat titles and sometimes contents, and \"121 days\" counts days on which the service was visited in a browser, not the number of conversations. The \"64 days\" for Google AI Mode is a figure Korean outlets added from the Journal's count. The $400 million and 900 videos are FBI and Justice Department figures for the 18 months before the disruption; the 1,400 victims and the 50 in the final week come from the server the Journal examined. Neither counts Korean victims separately.\n\nThere is counter-evidence as well. Binance said no loss of funds was found; Tether said its systems and customer funds were not compromised. The FBI said there is no evidence linking FaceStealer to the October Binance heist, and records show models refusing some requests. TRM Labs acknowledged it cannot yet measure AI's contribution to this year's rise. It added that AI can make phishing and impersonation more convincing.\n\nWhat to check today can be put into five steps.\n\n| Step | What to check today | Where |\n| --- | --- | --- |\n| 1 | Even if a video-call link comes from a friend's account, if the caller says \"you can't be heard\" and asks you to install software or paste code into a terminal, hang up and recheck via the original account | FBI FLASH AC-111226-MS (2026-11-12) |\n| 2 | Join meetings only through official apps with an invite code; verify unexpected meeting links, \"fix files\" or script requests through another channel | FBI, Arctic Wolf guidance (Nov–Dec 2026) |\n| 3 | Never paste wallet private keys, seed phrases or passwords into a chatbot; add passkeys or two-factor authentication to exchange and repository accounts | FBI guidance (2026-11-12) |\n| 4 | For requests that impersonate an executive, partner or developer, confirm identity through a second channel (phone or in person) before any payment or permission change | WSJ, FBI cases (2026-12-25) |\n| 5 | If infection is suspected, cut active sessions on exchanges, wallets and messengers, reset 2FA, and report in Korea to KISA (118) or in the U.S. to the FBI's IC3 | FBI bulletin (2026-11-12) |\n\nLimits remain. The server records are the hackers' own and much of it is self-report; the group names the FBI cites and the BlueNoroff attribution by Arctic Wolf are different labels for overlapping actors. The 121 and 107 days are days accessed, not request counts, and the share of requests models refused has not been published. The \"FaceStealer\" campaign as named covers the past 18 months, but the FBI says only that attempts against the open-source supply chain continue.\n\nThe first number this article confirmed is 1,400 victims and $400 million. And beside it is the access count of the chatbot the hackers paid for: 121 days. This article is based on the Wall Street Journal's December 25 report, the FBI and Justice Department announcements and bulletin of November 12, Korean reports (Yonhap, Seoul Shinmun, SBS, Ajunews), reports from TRM Labs, Chainalysis and Arctic Wolf, and the National Assembly Research Service report.\n\n### Frequently asked questions\n\n**Q. What is FaceStealer?**\nA. It is a North Korean social-engineering scheme: hackers invite a target to a fake video call from a hijacked acquaintance's account, secretly record the victim's webcam, and reuse that face to trick the next target. The FBI named it and announced on November 12 the disruption of its infrastructure and the seizure of more than 900 webcam videos.\n\n**Q. Did chatbots help write malware?**\nA. Chat titles the Journal reviewed show questions about capturing passwords and keystrokes, whether malware would be flagged by antivirus, and testing exploit code for a password manager. Records also show models refusing some requests, and Anthropic and OpenAI said they shut down linked accounts earlier this year.\n\n**Q. How much money was stolen?**\nA. The FBI says more than $400 million in crypto was stolen in the 18 months before the disruption. The server the Journal obtained held files from more than 1,400 victims, and computers of at least five Binance employees, two of them executives, were compromised.\n\n**Q. The FBI disrupted the infrastructure in November; why did victims keep appearing?**\nA. The server the Journal reviewed went offline only on December 12, and in its last week collected more than 50 new victims. The FBI found no evidence linking this operation to the October Binance theft; Binance and Tether denied any loss.\n\n**Q. What should individuals check first?**\nA. The FBI's first advice: if a call from a friend's account says \"we can't hear you\" and asks for an install or code, hang up and recheck through the original number or account. Add 2FA or passkeys to exchange, email and repository accounts, and never type a wallet seed phrase into any chatbot.",
+  "factCheck": {
+   "title": "Fact check & sources",
+   "note": "Primary evidence is the Wall Street Journal report of December 25, 2026 (Sam Kessler and Emma Scott, 'North Korea's Hackers Used American AI to Steal Faces, Files and Crypto', checked in the full text carried by Tovima). Directly checked: the FBI bulletin of November 12, 2026 (FLASH AC-111226-MS), the FBI FaceStealer page and the Justice Department release of the same day (more than $400 million over 18 months, more than 900 webcam videos seized, $1.2 billion Binance restraint). Days of access by service combine the Journal's count (Gemini 121, ChatGPT 107, Claude 49, Grok 39) with the 64 days for Google AI Mode reported by Korean outlets. Arctic Wolf's 677 targets in 58 countries and the JavaScript-library maintainer case were checked through BleepingComputer's November 14 report. TRM Labs' December 14 report ($9 billion global, up 210%; North Korea $7.41 billion, 83%; $12.8 billion since 2017; median loss down from $640,000 to $125,000; AI contribution not yet measurable) and Chainalysis' December 18 report (41 hacks, about $8 billion, 86%, global above $10 billion, stablecoin dwell time 27 hours to 29 minutes) were cross-checked through Korean coverage (TokentPost, Yonhap, Edaily). The National Assembly Research Service report of December 7 (about 17 trillion won over ten years; split response structure) was checked through FinTalk. '121 days' counts days of browser access, not conversations; the $400 million and 900 videos cover the 18 months before the disruption, while 1,400 victims and 50 in the final week come from the server the Journal examined. TNW said it did not independently verify the Journal's data; Binance's and Tether's denials and the FBI's finding of no link to the October Binance heist are included in the article.",
+   "confirmed": [],
+   "unconfirmed": [],
+   "sources": [
+    {
+     "name": "The Wall Street Journal — North Korea's Hackers Used American AI to Steal Faces, Files and Crypto",
+     "url": "https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b",
+     "note": "2026-12-25. Sam Kessler and Emma Scott. Files from over 1,400 victims, a year of web history (30,000+ visits), chatbot chat titles. Gemini 121 days, ChatGPT 107, Claude 49, Grok 39. Five Binance employees including two executives; server offline December 12, 50+ victims in the final week."
+    },
+    {
+     "name": "WSJ (full text carried by Tovima) — North Korea's Hackers Used American AI to Steal Faces, Files and Crypto",
+     "url": "https://www.tovima.com/wsj/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto/",
+     "note": "2026-12-26. Used to check the full Journal text: Robin Philip case, Symantec's Vikram Thakur, the 'psychological profiles' tool, refusals in guardrails, CTO impersonation."
+    },
+    {
+     "name": "FBI — FaceStealer Cryptocurrency Theft Scheme",
+     "url": "https://www.fbi.gov/investigate/cyber/facestealer-cryptocurrency-theft-scheme",
+     "note": "2026-11-12. North Korean aliases (Sapphire Sleet, UNC1069, Stardust Chollima, APT38, BlueNoroff), five-stage exploit lifecycle, $400 million over 18 months, 900+ webcam videos, open-source supply-chain targeting."
+    },
+    {
+     "name": "FBI IC3 FLASH — AC-111226-MS (North Korean Hackers Use Secretly Recorded Webcam Library of 900+ Tech Workers in $400M FaceStealer Crypto Theft Scheme)",
+     "url": "https://www.ic3.gov/csa/2026/261112.pdf",
+     "note": "2026-11-12. Fake Zoom/Teams/Google Meet, hijacked Telegram/LinkedIn/Slack/Discord accounts, playback of prior victims' video, fake audio error and malicious 'fix', cookie harvesters and keyloggers, theft delayed months to over a year."
+    },
+    {
+     "name": "U.S. Department of Justice — Justice Department Announces Actions to Disrupt North Korea's Massive Theft of Cryptocurrency",
+     "url": "https://www.justice.gov/opa/pr/justice-department-announces-actions-disrupt-north-koreas-massive-theft-cryptocurrency",
+     "note": "2026-11-12. FaceStealer cloud infrastructure seized, 900+ webcam videos, deepfakes and SI, AUSA Khaldoun Shobaki (C.D. Cal.) and FBI Los Angeles, October 29 Binance theft of over $6 billion (TraderTraitor), $1.2 billion restrained, $2.7 billion frozen."
+    },
+    {
+     "name": "BleepingComputer — US disrupts North Korean campaign behind $400 million crypto theft",
+     "url": "https://www.bleepingcomputer.com/news/security/us-disrupts-north-korean-campaign-behind-400-million-crypto-theft/",
+     "note": "2026-11-14. Arctic Wolf's BlueNoroff attribution and 677 targets in 58 countries, founders and executives; fake Teams meeting used against a maintainer of a popular open-source JavaScript library; attempts on npm and Rust crate ecosystems; Amazon July report."
+    },
+    {
+     "name": "The Next Web — North Korean hackers used US AI to steal faces and crypto, WSJ reports",
+     "url": "https://thenextweb.com/news/north-korean-hackers-facestealer-us-ai-chatbots-wsj",
+     "note": "2026-12-25. Summary of the Journal report. Gemini 121, ChatGPT 107, Claude 49, Grok 39 days; 900 videos seized; model refusals; five Binance workers; server online until December 12; TNW did not verify independently."
+    },
+    {
+     "name": "Yonhap News — North Korean hackers use AI to lure video calls and steal crypto",
+     "url": "https://www.yna.co.kr/view/AKR20261226038100009",
+     "note": "2026-12-26. Korean report of the Journal story. Over 1,400 victims, $400 million (about 536 billion won), Gemini 121, ChatGPT 107, Google AI Mode 64, Claude 49, Grok 39 days, five Binance employees including two executives, no evidence linking to the October heist."
+    },
+    {
+     "name": "Seoul Shinmun — Your face becomes the next bait: North Korean hackers take data and $400 million in crypto in one video call",
+     "url": "https://www.seoul.co.kr/news/international/USA-amrica/2026/12/26/20261226500027",
+     "note": "2026-12-26. Robin Philip case, paid AI services, Symantec's psychological-profile tool, Tether and Binance, server offline December 12 and 50+ victims in the last week."
+    },
+    {
+     "name": "SBS — North Korean Hackers Steal Crypto Using AI-Generated Video Calls to Mimic Faces",
+     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008910535",
+     "note": "2026-12-26. FBI's 'FaceStealer' label, over $400 million, 30,000+ web visits."
+    },
+    {
+     "name": "Ajunews — North Korean hackers stole $400 million in crypto with AI: the full FaceStealer operation",
+     "url": "https://www.ajunews.com/view/20261226161620998",
+     "note": "2026-12-26. Korean summary of the Journal report. Tether and Binance staff victims, access keys to the institutional client platform, server offline December 12."
+    },
+    {
+     "name": "TRM Labs — A Record Year for Crypto Hacks, With Nearly USD 9 Billion Stolen",
+     "url": "https://www.trmlabs.com/resources/blog/a-record-year-for-crypto-hacks-with-nearly-usd-9-billion-stolen",
+     "note": "2026-12-14. About $9 billion globally, up 210%; incidents up 180%; code exploits up 309%; median loss $640,000 to $125,000; North Korea $7.41 billion, 83%; $12.8 billion since 2017; AI cuts the time to find flaws and may widen targets."
+    },
+    {
+     "name": "Yonhap News — 12 trillion won in crypto hacked this year, 83% attributed to North Korea",
+     "url": "https://www.yna.co.kr/view/AKR20261215134900002",
+     "note": "2026-12-15. Korean report of the TRM Labs data: about $9 billion through December 7; North Korea $7.41 billion against $1.82 billion in 2025; share 7% to 63% to 83%; excluding Binance $1.05 billion, 40%."
+    },
+    {
+     "name": "Edaily — Global crypto hack losses hit a record $9 billion, 83% North Korea",
+     "url": "https://www.edaily.co.kr/news/read?mediaCodeNo=257&newsid=02978246645678848",
+     "note": "2026-12-15. TRM Labs figures with the argument that AI lowers the barrier to attack; smart-contract and logic-flaw exploits; $12.8 billion cumulative North Korean theft since 2017."
+    },
+    {
+     "name": "TokenPost — Chainalysis: North Korea-linked hackers stole about $8 billion in digital assets in 2026, a record",
+     "url": "https://www.tokenpost.kr/news/blockchain/457210",
+     "note": "2026-12-18. Chainalysis 2027 report: 41 hacks, about $8 billion, 86% of the total; global losses above $10 billion (2025: $4.34 billion); 350+ service hacks; stablecoin dwell time 27 hours to 29 minutes; AI and automation."
+    },
+    {
+     "name": "TechCrunch — North Korean hackers stole a record $7.4B in cryptocurrency in 2026",
+     "url": "https://techcrunch.com/2026/12/16/north-korean-hackers-stole-a-record-7-4-billion-in-cryptocurrency-in-2026/",
+     "note": "2026-12-16. TRM Labs figures: North Korea 83%; the $6.36 billion Binance theft in October."
+    },
+    {
+     "name": "FinTalk — National Assembly Research Service: North Korea stole 17 trillion won in crypto over 10 years; a unified cyber security response is needed",
+     "url": "https://www.fintalk.co.kr/news/b29ba240e5778aa844e702c9",
+     "note": "2026-12-08. National Assembly Research Service report of December 7: 100 incidents and $12.8 billion (about 17 trillion won) from 2017 to October 2026; this year $7.4 billion (58%); split response structure (National Security Office, NIS, MSIT/KISA, FSC/FSS); call for a unified law."
+    },
+    {
+     "name": "TokenPost — North Korea-linked crypto theft estimated at 2.4 times last year's external trade",
+     "url": "https://www.tokenpost.kr/news/cryptocurrency/455432",
+     "note": "2026-12-15. North Korea's rejection of the FBI claim in the Binance case (Kim Yo Jong statement calling it a 'political provocation'); distinction between Binance and TRM figures."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "The Wall Street Journal — North Korea's Hackers Used American AI to Steal Faces, Files and Crypto",
+    "url": "https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b",
+    "note": "2026-12-25. Sam Kessler and Emma Scott. Files from over 1,400 victims, a year of web history (30,000+ visits), chatbot chat titles. Gemini 121 days, ChatGPT 107, Claude 49, Grok 39. Five Binance employees including two executives; server offline December 12, 50+ victims in the final week."
+   },
+   {
+    "name": "WSJ (full text carried by Tovima) — North Korea's Hackers Used American AI to Steal Faces, Files and Crypto",
+    "url": "https://www.tovima.com/wsj/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto/",
+    "note": "2026-12-26. Used to check the full Journal text: Robin Philip case, Symantec's Vikram Thakur, the 'psychological profiles' tool, refusals in guardrails, CTO impersonation."
+   },
+   {
+    "name": "FBI — FaceStealer Cryptocurrency Theft Scheme",
+    "url": "https://www.fbi.gov/investigate/cyber/facestealer-cryptocurrency-theft-scheme",
+    "note": "2026-11-12. North Korean aliases (Sapphire Sleet, UNC1069, Stardust Chollima, APT38, BlueNoroff), five-stage exploit lifecycle, $400 million over 18 months, 900+ webcam videos, open-source supply-chain targeting."
+   },
+   {
+    "name": "FBI IC3 FLASH — AC-111226-MS (North Korean Hackers Use Secretly Recorded Webcam Library of 900+ Tech Workers in $400M FaceStealer Crypto Theft Scheme)",
+    "url": "https://www.ic3.gov/csa/2026/261112.pdf",
+    "note": "2026-11-12. Fake Zoom/Teams/Google Meet, hijacked Telegram/LinkedIn/Slack/Discord accounts, playback of prior victims' video, fake audio error and malicious 'fix', cookie harvesters and keyloggers, theft delayed months to over a year."
+   },
+   {
+    "name": "U.S. Department of Justice — Justice Department Announces Actions to Disrupt North Korea's Massive Theft of Cryptocurrency",
+    "url": "https://www.justice.gov/opa/pr/justice-department-announces-actions-disrupt-north-koreas-massive-theft-cryptocurrency",
+    "note": "2026-11-12. FaceStealer cloud infrastructure seized, 900+ webcam videos, deepfakes and SI, AUSA Khaldoun Shobaki (C.D. Cal.) and FBI Los Angeles, October 29 Binance theft of over $6 billion (TraderTraitor), $1.2 billion restrained, $2.7 billion frozen."
+   },
+   {
+    "name": "BleepingComputer — US disrupts North Korean campaign behind $400 million crypto theft",
+    "url": "https://www.bleepingcomputer.com/news/security/us-disrupts-north-korean-campaign-behind-400-million-crypto-theft/",
+    "note": "2026-11-14. Arctic Wolf's BlueNoroff attribution and 677 targets in 58 countries, founders and executives; fake Teams meeting used against a maintainer of a popular open-source JavaScript library; attempts on npm and Rust crate ecosystems; Amazon July report."
+   },
+   {
+    "name": "The Next Web — North Korean hackers used US AI to steal faces and crypto, WSJ reports",
+    "url": "https://thenextweb.com/news/north-korean-hackers-facestealer-us-ai-chatbots-wsj",
+    "note": "2026-12-25. Summary of the Journal report. Gemini 121, ChatGPT 107, Claude 49, Grok 39 days; 900 videos seized; model refusals; five Binance workers; server online until December 12; TNW did not verify independently."
+   },
+   {
+    "name": "Yonhap News — North Korean hackers use AI to lure video calls and steal crypto",
+    "url": "https://www.yna.co.kr/view/AKR20261226038100009",
+    "note": "2026-12-26. Korean report of the Journal story. Over 1,400 victims, $400 million (about 536 billion won), Gemini 121, ChatGPT 107, Google AI Mode 64, Claude 49, Grok 39 days, five Binance employees including two executives, no evidence linking to the October heist."
+   },
+   {
+    "name": "Seoul Shinmun — Your face becomes the next bait: North Korean hackers take data and $400 million in crypto in one video call",
+    "url": "https://www.seoul.co.kr/news/international/USA-amrica/2026/12/26/20261226500027",
+    "note": "2026-12-26. Robin Philip case, paid AI services, Symantec's psychological-profile tool, Tether and Binance, server offline December 12 and 50+ victims in the last week."
+   },
+   {
+    "name": "SBS — North Korean Hackers Steal Crypto Using AI-Generated Video Calls to Mimic Faces",
+    "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008910535",
+    "note": "2026-12-26. FBI's 'FaceStealer' label, over $400 million, 30,000+ web visits."
+   },
+   {
+    "name": "Ajunews — North Korean hackers stole $400 million in crypto with AI: the full FaceStealer operation",
+    "url": "https://www.ajunews.com/view/20261226161620998",
+    "note": "2026-12-26. Korean summary of the Journal report. Tether and Binance staff victims, access keys to the institutional client platform, server offline December 12."
+   },
+   {
+    "name": "TRM Labs — A Record Year for Crypto Hacks, With Nearly USD 9 Billion Stolen",
+    "url": "https://www.trmlabs.com/resources/blog/a-record-year-for-crypto-hacks-with-nearly-usd-9-billion-stolen",
+    "note": "2026-12-14. About $9 billion globally, up 210%; incidents up 180%; code exploits up 309%; median loss $640,000 to $125,000; North Korea $7.41 billion, 83%; $12.8 billion since 2017; AI cuts the time to find flaws and may widen targets."
+   },
+   {
+    "name": "Yonhap News — 12 trillion won in crypto hacked this year, 83% attributed to North Korea",
+    "url": "https://www.yna.co.kr/view/AKR20261215134900002",
+    "note": "2026-12-15. Korean report of the TRM Labs data: about $9 billion through December 7; North Korea $7.41 billion against $1.82 billion in 2025; share 7% to 63% to 83%; excluding Binance $1.05 billion, 40%."
+   },
+   {
+    "name": "Edaily — Global crypto hack losses hit a record $9 billion, 83% North Korea",
+    "url": "https://www.edaily.co.kr/news/read?mediaCodeNo=257&newsid=02978246645678848",
+    "note": "2026-12-15. TRM Labs figures with the argument that AI lowers the barrier to attack; smart-contract and logic-flaw exploits; $12.8 billion cumulative North Korean theft since 2017."
+   },
+   {
+    "name": "TokenPost — Chainalysis: North Korea-linked hackers stole about $8 billion in digital assets in 2026, a record",
+    "url": "https://www.tokenpost.kr/news/blockchain/457210",
+    "note": "2026-12-18. Chainalysis 2027 report: 41 hacks, about $8 billion, 86% of the total; global losses above $10 billion (2025: $4.34 billion); 350+ service hacks; stablecoin dwell time 27 hours to 29 minutes; AI and automation."
+   },
+   {
+    "name": "TechCrunch — North Korean hackers stole a record $7.4B in cryptocurrency in 2026",
+    "url": "https://techcrunch.com/2026/12/16/north-korean-hackers-stole-a-record-7-4-billion-in-cryptocurrency-in-2026/",
+    "note": "2026-12-16. TRM Labs figures: North Korea 83%; the $6.36 billion Binance theft in October."
+   },
+   {
+    "name": "FinTalk — National Assembly Research Service: North Korea stole 17 trillion won in crypto over 10 years; a unified cyber security response is needed",
+    "url": "https://www.fintalk.co.kr/news/b29ba240e5778aa844e702c9",
+    "note": "2026-12-08. National Assembly Research Service report of December 7: 100 incidents and $12.8 billion (about 17 trillion won) from 2017 to October 2026; this year $7.4 billion (58%); split response structure (National Security Office, NIS, MSIT/KISA, FSC/FSS); call for a unified law."
+   },
+   {
+    "name": "TokenPost — North Korea-linked crypto theft estimated at 2.4 times last year's external trade",
+    "url": "https://www.tokenpost.kr/news/cryptocurrency/455432",
+    "note": "2026-12-15. North Korea's rejection of the FBI claim in the Binance case (Kim Yo Jong statement calling it a 'political provocation'); distinction between Binance and TRM figures."
+   }
+  ]
+ },
+ {
   "id": "brazil-bpa-20000-quota-japan-7-20261226",
   "category": "trade",
   "title": "Bisphenol A: 0% and 7% — Brazil opens, Japan closes",
