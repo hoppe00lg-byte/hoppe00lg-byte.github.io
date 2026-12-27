@@ -91,6 +91,10 @@ window.__SITE__ = {
  ],
  "ticker": [
   {
+   "text": "주간 원자재 — LME 알루미늄 현물 −9.2%, 나프타 +4.9%, SOX −4.4%",
+   "articleId": "weekly-commodities-2026-12-28"
+  },
+  {
    "text": "산업 데일리 12선 — 코스피 연초 대비 24.49%·칩법 서명 기한 1월 1일, 중국 공업이익 14.8%",
    "articleId": "industry-daily-12-20261227"
   },
@@ -101,10 +105,6 @@ window.__SITE__ = {
   {
    "text": "산업 데일리 12선 — 산타 랠리 첫날 S&P 7,430.93, 트럼프 수출통제법 서명 시사, 코스피 5,246.43",
    "articleId": "industry-daily-12-20261225"
-  },
-  {
-   "text": "청구서 — CCSI 102.0, 집값 기대 12p 급락과 8개월 최저",
-   "articleId": "korea-consumer-sentiment-house-price-dec-2026-20261224"
   }
  ],
  "editorNote": {
