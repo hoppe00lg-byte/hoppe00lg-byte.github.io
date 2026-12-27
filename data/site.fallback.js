@@ -91,6 +91,10 @@ window.__SITE__ = {
  ],
  "ticker": [
   {
+   "text": "산업 데일리 12선 — 코스피 연초 대비 24.49%·칩법 서명 기한 1월 1일, 중국 공업이익 14.8%",
+   "articleId": "industry-daily-12-20261227"
+  },
+  {
    "text": "산업 데일리 12선 — 기관 3.8조가 지킨 코스피 5,246, 도쿄 CPI 3.1%·151조 엔 예산, S&P 7,430.93",
    "articleId": "industry-daily-12-20261226"
   },
@@ -101,10 +105,6 @@ window.__SITE__ = {
   {
    "text": "청구서 — CCSI 102.0, 집값 기대 12p 급락과 8개월 최저",
    "articleId": "korea-consumer-sentiment-house-price-dec-2026-20261224"
-  },
-  {
-   "text": "산업 데일리 12선 — 근원 PCE 3.4%·1월 인상 85%, 미중 휴전 7/10 연장, 코스피 +0.97%",
-   "articleId": "industry-daily-12-20261224"
   }
  ],
  "editorNote": {
