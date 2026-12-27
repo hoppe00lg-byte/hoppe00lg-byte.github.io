@@ -7,6 +7,8 @@
      · 확장자 없는 기사 주소     /a/{id}               → /a/{id}.html
      · 기사 id 오타·구주소      /a/{id-typo}.html      → 가장 비슷한 기사
      · 언어 표기 주소         /jp/… · /cn/…         → /ja/… · /zh/…
+     · 추적 토큰·중복 경로    /en/ad.html/1/010601a2… → /en/ad.html · /1/010601a2… → /
+                          /zh/zh/sea.html        → /zh/sea.html · /en/a/industry-a/… → /en/a/…
    정말 없는 주소는 그대로 404 안내 화면을 보여 줍니다(리다이렉트하지 않음).
 
    2026-12-02 GA4 유입 404 정리 — 삭제된 기사 6편(4개국어)·오탈자 주소는
@@ -18,7 +20,16 @@
   var search = location.search || '';
   var hash = location.hash || '';
 
+  /* 같은 주소로 되돌리면 404 페이지가 다시 열려 리다이렉트가 끝없이 반복됩니다.
+     대상이 지금 주소(pathname)와 같으면 아무것도 하지 않습니다. */
+  function samePath(url) {
+    if (!url) return true;
+    if (url === path) return true;
+    try { return decodeURIComponent(url) === decodeURIComponent(path); } catch (e) { return false; }
+  }
+
   function go(url) {
+    if (samePath(url)) return;
     location.replace(url + search + hash);
   }
 
@@ -132,10 +143,22 @@
   };
 
   function goExact(url) {
+    if (samePath(url)) return;
     try {
       if (window.gtag) gtag('event', '404_recover', { from_path: path, to_path: url, mode: 'map' });
     } catch (e) { /* 측정 실패는 무시 */ }
     location.replace(url);
+  }
+
+  /* 2026-12-28 GA4 404 정리 — 추적 토큰·중복 경로가 붙은 주소를 되돌립니다.
+     대상이 지금 pathname 과 같으면 이동하지 않아 무한 리다이렉트를 막습니다. */
+  function goRule(url, mode) {
+    if (samePath(url)) return false;
+    try {
+      if (window.gtag) gtag('event', '404_recover', { from_path: path, to_path: url, mode: mode || 'rule' });
+    } catch (e) { /* 측정 실패는 무시 */ }
+    location.replace(url);
+    return true;
   }
 
   var decodedPath = path;
@@ -145,6 +168,24 @@
     goExact(mapped);
     return;
   }
+
+  /* 2026-12-28 GA4 404 정리 — 12/27 404 17뷰 중 12뷰가 메일 추적 토큰이 붙은 두 주소에서 나왔습니다.
+     (1) /en/ad.html/1/010601a2…  → /en/ad.html   (광고 문의 페이지 뒤에 추적 경로가 붙은 형태,
+         /ad.html/… · /zh/ad.html/… · /ja/ad.html/… 도 같은 규칙으로 보냅니다) */
+  var adTail = /^(\/(?:en|zh|ja))?\/ad\.html\/.+$/i.exec(decodedPath);
+  if (adTail && goRule((adTail[1] || '').toLowerCase() + '/ad.html', 'ad_tail')) return;
+
+  /* (2) /1/010601a2…  — 메일 추적 토큰이 루트 경로로 들어온 주소 → / */
+  if (/^\/1\/010601a2/i.test(decodedPath) && goRule('/', 'mail_token')) return;
+
+  /* (3) /zh/zh/sea.html  — 같은 언어 폴더가 두 번 붙은 주소 → /zh/sea.html */
+  var dupLang = /^\/(en|zh|ja)\/\1\/(.+)$/i.exec(decodedPath);
+  if (dupLang && goRule('/' + dupLang[1].toLowerCase() + '/' + dupLang[2], 'dup_lang')) return;
+
+  /* (4) /en/a/industry-a/{id}.html  — 기사 폴더 경로가 한 번 더 붙은 주소 → /en/a/{id}.html
+         (ko · zh · ja 의 /a/industry-a/… 도 같습니다) */
+  var indA = /^\/((?:en|zh|ja)\/)?a\/industry-a\/(.+)$/i.exec(decodedPath);
+  if (indA && goRule('/' + (indA[1] || '').toLowerCase() + 'a/' + indA[2], 'industry_a')) return;
 
   /* 2026-11-29 언어 전환기 표기를 JA→JP, ZH→CN 으로 바꿨습니다.
      폴더와 hreflang 은 ISO 코드(/ja/ · /zh/)를 그대로 두므로, 예전 표기로 들어오는
