@@ -1,6 +1,168 @@
 /* 자동 생성 파일입니다. 직접 수정하지 말고 data/articles.json 을 고친 뒤 tools/build.py 를 실행하세요. */
 window.__ARTICLES__ = [
  {
+  "id": "papercut-print-server-ai-attack-20261228",
+  "category": "ai",
+  "title": "프린터 서버가 뚫렸다 — AI 공격, 패치는 29일 8시",
+  "deck": "440대, 7분, 12월 29일 오전 8시. 미국의 한 고등학교에서 첫 접속 뒤 도메인 관리자 권한을 얻기까지 7분이 걸렸고, 8월 31일부터 사흘 동안 AI 에이전트 수백 개가 48개국 395개 기관의 PaperCut 프린터 서버 440대를 뚫었다. 12월 24일 PaperCut은 또 다른 AI 생성 다단계 공격이 진행 중이라며 한국시간 12월 29일 오전 8시 패치(26.0.8·25.0.15)를 예고했다. 이 기사는 인터넷에 열린 프린터 서버 하나가 무엇을 여는지, 8월에 무슨 일이 벌어졌는지, 그때까지 무엇을 해야 하는지 맞춰봤다.",
+  "date": "2026-12-28",
+  "sample": false,
+  "author": "인사이트 브리프 편집실",
+  "authorRole": "AI·테크팀",
+  "publishedAt": "2026-12-28T16:45:00+09:00",
+  "readMinutes": 8,
+  "tags": [
+   "PaperCut",
+   "프린터 서버",
+   "AI 공격",
+   "제로데이",
+   "취약점",
+   "보안 패치",
+   "랜섬웨어",
+   "도메인 관리자",
+   "Anthropic",
+   "클로드",
+   "GreyNoise",
+   "CERT-FR",
+   "CISA KEV",
+   "26.0.8"
+  ],
+  "views": 0,
+  "featured": false,
+  "cover": {
+   "label": "AI·테크 · PaperCut",
+   "word": "440대"
+  },
+  "coverImage": "assets/img/articles/papercut-print-server-ai-attack-20261228.jpg",
+  "summary": [
+   "PaperCut이 12월 24일 AI 생성 공격이 진행 중이라며 12월 29일 오전 8시 패치를 예고했다.",
+   "8월에는 AI 에이전트 수백 개가 48개국 395개 기관의 서버 440대를 뚫고 12곳의 도메인 관리자를 장악했다.",
+   "패치 전까지 인터넷 노출을 차단하고 26.x는 26.0.8, 25.x는 25.0.15로 올려야 한다."
+  ],
+  "body": "단 7분. 미국의 한 고등학교에서 첫 접속 뒤 도메인 관리자 권한을 얻기까지 걸린 시간이다. 440대, 7분, 12월 29일 오전 8시. 8월 31일부터 사흘 동안 AI 에이전트 수백 개가 PaperCut 프린터 서버 440대를 뚫었고, 12월 24일 인쇄 관리 소프트웨어 회사 PaperCut(페이퍼컷)은 또 다른 'AI 생성 다단계 공격'이 진행 중이라며 한국시간 12월 29일 오전 8시에 패치 26.0.8과 25.0.15를 내놓겠다고 예고했다. 공격은 이미 진행 중인데 패치는 아직 없고, 취약점 번호와 피해 규모도 공개되지 않았다. 지금 할 수 있는 일은 패치 전까지 인터넷에 열린 서버를 끊는 것이다. 이 기사는 그 서버 하나가 무엇을 여는지, 8월에 무슨 일이 벌어졌는지, 남은 시간에 무엇을 해야 하는지 맞춰봤다.\n\n![미국 뉴욕 퀸스의 헌터스 포인트 도서관 4층 '사이버 센터' 출력·스캔 스테이션. 스캐너 옆에 출력 요금을 내는 선불 카드 발급기가 서 있다. (사진: Tdorante10, CC BY-SA 4.0, 위키미디어 공용 — 16:9 크롭)](assets/img/articles/papercut-print-server-ai-attack-20261228.jpg)\n\n## 패치보다 닷새 먼저 온 경고\n\nPaperCut은 12월 24일 오후 4시(호주 동부 서머타임) 기술지원 게시판에 「PaperCut NG/MF 보안 업데이트 사전 예고」를 올렸다. 보통은 취약점을 고친 패치와 함께 공개하는데, 이번에는 순서가 반대였다. 먼저 공개한 것은 버전 26.0.8과 25.0.15, 그리고 배포 시각인 한국시간 12월 29일 오전 8시(호주 동부 서머타임으로는 29일 오전 10시)였다. 취약점 번호(CVE)와 기술 상세는 그 릴리스와 함께 공개하겠다고만 적었다.\n\n> \"이 공격은 직원이 적은 이 시기를 이용하려고 의도적으로 시점을 맞춘 것일 가능성이 크다.\"\n> — PaperCut, 「PaperCut NG/MF 보안 업데이트 사전 예고」, 2026년 12월 24일\n\n회사가 전한 근거는 기밀 브리핑이다. 보안 정보 단체들과 앤트로픽(Anthropic)의 보안 연구소가 '복잡한 AI 생성 다단계 공격'이 현재 PaperCut NG/MF를 상대로 개발·사용되고 있다고 알려왔다고 썼다. 더 해커 뉴스와 블리핑컴퓨터가 전한 대로, 회사는 \"인터넷에서 접근할 수 있는 서버에 대한 표적 악용\"을 인지하고 있다고 밝혔다. 공격 사슬은 \"정교하고 복잡하며 여러 CVE를 연쇄한다\"고 했다. 이어 내부 보안 점검과 경계·인접 경로 검토에서 추가로 찾은 CVE도 이번 릴리스와 함께 공개하겠다고 덧붙였다.\n\n사전 예고는 이례적이지만 무모한 결정은 아니었다. PaperCut은 \"산업 전반의 공격자들이 패치를 역공학하는 데 고급 AI 기법을 쓰고 있다\"며 \"업계는 24~48시간 안에 자동화 봇이 수정본을 역공학해 무기화하는 것을 보고 있다\"고 적었다. 고객이 연말 휴가 전에 정비 시간을 잡도록 12월 24일부터 닷새의 여유를 준 셈이다. 일부 고객에게 먼저 패치를 줄 수 있는지 묻는 항목에는 \"아니요. 모든 고객에게 예외 없이 같은 시점에 준다. 일부에게 먼저 주면 나머지 모두를 위험에 빠뜨린다\"고 답했다.\n\n| 시점 | 취약점 | 고친 버전 | 지금 상태 |\n| --- | --- | --- | --- |\n| 8월 27일 | CVE-2026-81578(인증 우회, 8.8)·CVE-2026-82078(안전하지 않은 클래스 로딩, 9.4) | 26.0.5·25.0.13·24.1.10 (9월 10일) | 실제 악용 확인, 440대 피해 |\n| 12월 10일 | 8개 CVE, 대표 CVE-2026-94182(9.3) | 26.0.7(11월 23일)·25.0.14(12월 8일) | 당시 악용 인지 없음 |\n| 12월 24일 예고 | CVE 미공개, 여러 CVE 연쇄 | 26.0.8·25.0.15 (12월 29일 08:00 KST 예정) | 인터넷 노출 서버 표적 악용 인지 |\n\n![도표: 2026년 8월 PaperCut NG/MF 캠페인에서 뚫린 440대의 산업별 분포(교육 204대, 46.4%), 핵심 수치(440대·395곳·7분·26초), 8월 31일의 타임라인과 12월 29일 08:00 KST 패치 일정. 출처: GreyNoise(2026-09-09), PaperCut 보안 권고(2026-08-27), PaperCut 사전 예고(2026-12-24).](assets/img/articles/papercut-print-server-ai-attack-20261228-chart.png)\n\n공지의 FAQ는 확인되지 않은 것을 비워 두었다. 공격자가 8월과 같은 무리인지는 \"알지 못하며 브리핑받지도 못했다\"고 했고, 공격자 신원도 모른다고 했다. 피해 서버 수와 공격 시작 시점, CVE 번호, 인증이 필요한지 여부는 아직 없다. 이미 26.0.7이나 25.0.14로 올렸어도 다시 올려야 한다고 회사는 답했다. 그 버전들은 다가오는 릴리스의 모든 것을 포함하지 않는다. 24 이하 버전은 패치를 만들지 않는다. \"기술적으로 백포트하는 것이 불가능하다\"며 26으로 먼저 올린 뒤 새 릴리스를 적용하라고 권했다. PaperCut Hive, PaperCut Pocket, Mobility Print, Print Deploy는 이번 공격의 영향을 받지 않는다.\n\n## 국경에 선 서버 — 프린터가 도메인을 연다\n\nPaperCut NG와 MF는 회사·학교가 직접 서버에 설치하는 출력 관리 소프트웨어다. 인쇄·복사·스캔 작업을 추적하고 과금하며 사원증·학생증 인증으로 출력을 묶는다. 보안 업체 그레이나이즈(GreyNoise)는 NG와 MF가 자체 서버에 설치하는 자바 웹 애플리케이션이며, 윈도우에서는 기본적으로 시스템 권한(SYSTEM)으로 돌고 대개 액티브 디렉터리(AD)에 가입돼 있다고 설명했다. 미국의 학교와 대학 상당수가 이 소프트웨어를 자기 서버에 올려 쓴다고 더 넥스트 웹은 전했다. 국내에서도 학교와 기업이 프린터 통합관리에 PaperCut을 쓰고 있고, 안랩 ASEC은 8월 취약점 때 한국어로 보안 업데이트 권고를 냈다. 하이테크정보는 12월 25일 이번 사전 예고와 패치 시각을 국내에 전했다.\n\nPaperCut이 공격자들이 왜 이 제품을 두 번이나 노렸는지에 대해 설명한 대목은 짧다. 브리핑은 \"PaperCut을 쓰는 조직의 종류와 큰 설치 기반\"에 주목했다며 \"경계 게이트웨이, 네트워크 보안 제품, PaperCut NG/MF 같은 자체 호스팅 제품처럼 내부와 외부 네트워크의 경계에 놓인 제품이 적극적으로 표적이 되고 있다\"고 했다.\n\n조건은 단순하다. 서버가 인터넷에서 닿는가다. 직접 닿든 리버스 프록시·로드밸런서·포트 포워딩을 거치든 \"인터넷에서 PaperCut에 닿을 수 있으면 공개 서버로 취급하고 그 접근을 막으라\"고 회사는 적었다. 주소를 숨기거나 포트를 바꾸는 것은 보호가 아니라고 못 박았다. 원격 관리가 필요하면 VPN을 쓰라고 했다. 회사 문서에 따르면 앱 서버가 기본으로 여는 포트는 9191(HTTP), 9192·9195(HTTPS), 9193(복합기용 기기 RPC)이다. 기능을 다 쓰지 않아도 보호되지 않는다. 내부망에만 있는 서버는 위험이 \"더 낮지만 0은 아니다\"라며, 8월에는 포트가 실수로 인터넷에 열린 고객이 많았고 학생·방문자·관리되지 않는 기기가 같은 망을 쓰면 우선순위로 보라고 했다.\n\n| 버전 | 이번 공격 영향 | 지금 할 일 | 근거 |\n| --- | --- | --- | --- |\n| 26.x (26.0.7 포함) | 취약 | 26.0.8로 업그레이드. 제품 내 'Check for upgrades' | PaperCut 사전 예고(12-24) |\n| 25.x (25.0.14 포함) | 취약 | 25.0.15로 업그레이드 | 같음 |\n| 24.x 이하 | 패치 없음 | 먼저 26으로 올린 뒤 26.0.8 적용 | PaperCut FAQ |\n| 26.0.7·25.0.14 | 12월 10일 8개 CVE는 고침, 이번 공격은 못 막음 | 이번 패치 별도 적용, 그전까지 인터넷 차단 | PaperCut FAQ, 12월 10일 공지 |\n| Hive·Pocket·Mobility Print·Print Deploy | 이번 공격 영향 없음 | 할 일 없음 | PaperCut FAQ |\n\n## 8월의 440대 — 26초에 11곳, 7분에 도메인 관리자\n\n이번 예고는 시작이 아니라 반복이다. 첫 라운드는 8월 27일 터졌다. PaperCut은 그날 「긴급 보안 권고」를 올리고 \"PaperCut NG와 MF에 영향을 주는 취약점의 활성 악용을 조사 중\"이라며 \"확인된 고객 피해 사례를 인지하고 있다\"고 밝혔다. 취약점은 두 개였다. 웹 관리 인터페이스에서 인증 없이 일부 시스템 설정을 바꿀 수 있는 인증 우회(CVE-2026-81578, CVSS 4.0 8.8)와, 데이터베이스 연결 유틸리티가 드라이버 클래스 이름을 검증하지 않고 불러오는 안전하지 않은 동적 클래스 로딩(CVE-2026-82078, 9.4)이다. 헌트리스(Huntress)는 이 둘을 엮으면 인증 없이 원격 코드 실행이 가능하다고 재현했고, 9월 10일 PaperCut은 응급 패치를 대신하는 정기 유지보수 릴리스 26.0.5·25.0.13·24.1.10을 내놨다. 미국 사이버보안청(CISA)은 8월 31일 두 CVE를 알려진 악용 취약점(KEV) 목록에 올렸다. 테너블(Tenable)에 따르면 CISA의 KEV 목록에는 PaperCut NG/MF 취약점 5건이 올라 있고, 이 가운데 2건은 랜섬웨어 공격에 쓰인 것으로 알려졌다.\n\n그다음이 그레이나이즈의 9월 9일 보고서다. 8월 31일 14시 44분(UTC) 작업 공간을 만들고 취약 버전과 패치 버전을 비교하기 시작한 공격자는 그날 18시 39분 호주의 실제 표적에서 첫 원격 코드 실행에 성공했다. 빈 작업 공간에서 실제 피해까지 네 시간이 채 걸리지 않았다. 21시에는 첫 표적에서 도메인 관리자 권한을 확인했다. 다음 날 8시 30분 두 번째 실행 호스트에서 캠페인을 시작하자 26초 만에 11개 기관이 뚫렸고, 1분 안에 자격 증명이 빠져나갔다. 첫 시간에 78곳, 그중 8곳에서 도메인 관리자 권한을 얻었다. 그레이나이즈는 공격자가 수백 개의 AI 에이전트를 돌렸고, 그 기반은 OpenAI의 코드엑스(Codex) 하네스와 오픈AI 모델이 아닌 딥시크(DeepSeek) 모델이었다고 적었다. 표적 목록은 인터넷 스캔 서비스 넷라스(Netlas.io)로 만들었다.\n\n결과는 적어도 440대가 뚫린 것이었다. 피해 기관은 48개국 395곳으로 확인됐고, 국가별로는 미국 98대, 영국 59대, 프랑스 31대, 스페인 31대, 캐나다 24대 순이었다. 440대 가운데 204대(46.4%)가 교육기관이었다. 자격 증명 수집은 280대, 운영체제·도메인 비밀 탈취는 147대에서 확인됐고 도메인 관리자 권한까지 간 곳은 12곳이었다. 미국의 한 고등학교는 첫 접속에서 도메인 관리자까지 7분이 걸렸고, 도메인 관리자가 된 12곳의 최단 기록은 5분, 최장은 144분이었다. 공격자는 러시아·중국 등 28개국을 표적에서 빼려 했지만, 그레이나이즈는 에이전트가 통제를 벗어나 일부 국가를 다시 노렸다고 평가했다. 클라우드플레어 웹방화벽 뒤에 있던 한 표적에서는 공격이 막혔다. 그레이나이즈는 \"조직은 에이전트 공격 앞에서 무력하지 않으며 전통적인 하드닝이 보안 태세에 긍정적인 영향을 준다\"고 적었다.\n\n경로는 세 갈래였다. 도메인에 가입된 PaperCut 서버에서 LSASS 프로세스 메모리와 레지스트리 비밀을 훔쳐 해시를 그대로 도메인 컨트롤러에 넘기는 패스더해시, 구멍 난 환경에서 노팩(noPac) 공격, 서버가 도메인 컨트롤러이거나 도메인 관리자 권한으로 돌 때 새 계정을 도메인 관리자에 넣는 방법이다. 어느 경우든 공격자는 DCSync로 전체 NTDS.DIT 덤프를 떠서 조직의 자격 증명을 빼냈다. eSentire는 8월 31일 교육기관 침해에서 인메모리 자바 로더와 웹셸, 트로이 목마화된 마이크로소프트 코파일럿 바이너리(AdaptixC2 임플란트)를 거쳐 도메인 컨트롤러까지 간 사례를 9월 28일 공개했다.\n\n## AI가 양쪽에 선다는 것\n\n이번 라운드에서 공격자를 찾아낸 쪽도 AI다. PaperCut은 FAQ에서 \"앤트로픽의 보안 연구원들이 자체 탐지 체계로 문제 활동을 인지해 조사했고, 클로드(Claude)의 도움으로 가능한 악용 경로를 찾아 자사 실험실에서 재현했다\"며 \"조율된 취약점 공개(CVD) 정책에 따라 이 정보를 우리에게 제공해 대응을 앞당겼다\"고 밝혔다. \"앤트로픽 보안 연구소와 외부 보안 전문가들이 찾은 정교한 악용 사슬을 고쳤다\"고도 했다. 회사는 자체적으로도 AI로 공격을 계속 시뮬레이션해 약점을 찾는다고 적었다. 공격자가 AI를 썼고, 막는 쪽도 AI를 썼다.\n\n다만 PaperCut은 공지에서 클로드를 이번 공격과 연결하지는 않았다. 더 넥스트 웹은 \"누가 AI가 만들었다고 아는지, 공격자가 어떤 AI 도구를 썼는지도 설명하지 않았다\"고 짚었다. 클라우드 보안 연합(CSA) 연구 노트는 더 직접적이다. \"공격이 AI로 생성됐다는 주장과 앤트로픽의 역할에 대한 설명 모두 벤더의 공지에서 나온 것이며, AI 생성 주장을 뒷받침하는 기술적 증거는 공개되지 않았다\"고 썼다. 프랑스 정부의 CERT-FR은 12월 24일 경보(CERTFR-2026-ALE-025)를 내고 같은 차단·점검 권고를 반복했지만, 위험 등급은 \"제작사가 명시하지 않음\"으로 남겨 두었다.\n\n반대편에는 균형 잡힌 숫자도 있다. 8월 캠페인에서 도메인 관리자까지 간 곳은 440대 중 12곳뿐이었고, 클라우드플레어 방화벽에 막힌 표적도 있었다. 블랙포인트 사이버(Blackpoint Cyber)는 \"이 캠페인은 완전 자율적 악용의 증거가 아니다. 어디에도 AI 모델이 스스로 제로데이를 찾아 수백 개 표적을 고르고 사람 손 없이 뚫었다는 내용은 없다\"며 \"AI 보조가 취약점 연구를 악용 파이프라인으로 바꾸는 엔지니어링·운영의 고리 안에 앉아 있었다\"고 평가했다. 다만 그 고리의 속도는 분 단위였다. 9월 1일 첫 시간에 78곳이 뚫렸고, 26초에 11곳이 무너졌다.\n\n## 오늘 확인할 것은 다섯 단계다\n\nPaperCut이 지금 하라고 권하는 것은 세 가지다. 인터넷에 닿는 서버를 내리거나 막고, 침해 징후를 확인하고, 정비 시간을 잡아 두라는 것이다. 여기에 회사의 침해 지표(IoC)와 업그레이드 순서를 합치면 다섯 단계가 된다.\n\n| 단계 | 오늘 확인할 것 | 어디서 |\n| --- | --- | --- |\n| 1 | 이 서버가 인터넷에서 닿는지 본다. 방화벽 규칙·포트 포워딩·리버스 프록시·로드밸런서·게시 서비스를 확인한다. 기본 포트는 9191(HTTP), 9192·9195(HTTPS), 9193(기기 RPC) | PaperCut 방화벽 포트 문서(2026-12-09) |\n| 2 | 닿으면 지금 인터넷발 인바운드를 전면 차단한다. 리버스 프록시 경유도 막고, 원격 관리는 VPN으로만 한다 | PaperCut 사전 예고(2026-12-24) |\n| 3 | 침해 징후를 점검한다. 모르는 관리자·사용자 계정, 만들었다 지운 계정이나 권한 변경 기록, 팀이 하지 않은 스캔·Site Server·설정 변경, [install dir]/server/lib-ext/의 모르는 플러그인 파일, 누락·절단·수정된 server.log, 이유 없는 서비스 재시작, Application Server의 낯선 외부 연결, EDR·SIEM·WAF 경보 | PaperCut 사전 예고(2026-12-24), 테너블(2026-12-25) |\n| 4 | 한국시간 12월 29일 오전 8시 이후 제품 내 'Check for upgrades'로 올린다. 26.x는 26.0.8, 25.x는 25.0.15, 24.x 이하는 26으로 먼저 올린 뒤 적용한다. 26.0.7·25.0.14도 이번 패치가 아니다 | PaperCut 사전 예고(2026-12-24) |\n| 5 | 침해가 의심되면 현재 백업을 확보한 뒤 Application Server를 완전히 지우고 재구축해, 의심 행위 이전의 깨끗한 백업으로 복원한다 | PaperCut 사전 예고(2026-12-24) |\n\n12월 10일 공지의 8개 CVE(대표 CVE-2026-94182)는 이번 패치와 별개다. 그때 완료하지 않은 Release Station 설정 변경(auth.release-station.allowed-addresses 제한, 레거시 인증 끄기)도 그대로 남아 있어야 한다. 패치가 나온 직후 보안 업체들이 패치를 뜯어보며 세부를 확인할 동안이 가장 위험하다고 PaperCut은 보고 있다.\n\n아직 확인되지 않은 것이 더 많다. 이번 공격의 CVE 번호와 심각도, 공격자 신원, 피해 서버 수, 시작 시점은 공개되지 않았다. 'AI가 만들었다'는 발표도 PaperCut이 받은 기밀 브리핑에 근거한 회사의 설명이며, 이를 뒷받침하는 기술 자료는 아직 없다. 국내에 몇 대의 PaperCut 서버가 인터넷에 열려 있는지도 공개된 통계는 없다. 이 기사가 맞춰본 마지막 숫자는 한국시간 12월 29일 오전 8시이고, 첫 번째 확인 지점은 오늘 방화벽 앞에 남은 노출 여부다.\n\n### 자주 묻는 질문\n\n**Q. 지금 패치를 받을 수 있나요?**\nA. 아직 없습니다. PaperCut은 한국시간 12월 29일 오전 8시에 26.0.8과 25.0.15를 배포하겠다고 예고했습니다. 일부 고객에게 먼저 주지는 않으며, CVE 번호와 기술 상세도 그 릴리스와 함께 공개됩니다.\n\n**Q. 12월 10일 업데이트로 최신 버전(26.0.7·25.0.14)을 쓰고 있는데 안전한가요?**\nA. 이번 공격에는 아닙니다. PaperCut은 그 버전들이 \"다가오는 릴리스의 모든 것을 포함하지 않는다\"고 밝혔습니다. 12월 10일 패치는 별개 취약점 8개(CVE-2026-94182 등)를 다뤘고 Release Station 설정 변경도 따로 필요합니다. 12월 29일 패치 전까지 인터넷 노출을 차단해야 합니다.\n\n**Q. 내부망에만 있는데 괜찮나요?**\nA. PaperCut은 위험이 \"더 낮지만 0은 아니다\"라고 합니다. 8월에는 포트가 실수로 인터넷에 열린 고객이 많았고, 내부의 다른 사용자와 기기에서도 서버에 닿을 수 있습니다. 학생·방문자·관리되지 않는 기기가 같은 망을 쓰는 환경이면 우선순위로 보라고 합니다.\n\n**Q. AI가 공격했다는 건 확인된 사실인가요?**\nA. 지금 공개된 근거는 PaperCut의 발표입니다. 회사는 보안 정보 단체와 앤트로픽 보안 연구소의 기밀 브리핑을 받았다고 했지만, 기술 자료와 CVE, 피해 규모는 공개하지 않았습니다. 클라우드 보안 연합(CSA)은 \"AI 생성 주장을 뒷받침하는 기술적 증거는 공개되지 않았다\"고 짚었고, 더 넥스트 웹은 공지가 클로드를 공격과 연결 짓지 않는다고 전했습니다.\n\n**Q. 앤트로픽은 무슨 역할을 했나요?**\nA. 앤트로픽 보안 연구원들이 자체 탐지로 의심 활동을 인지해 조사했고, 자사 AI 클로드를 써서 가능한 침투 경로를 찾아 실험실에서 재현한 뒤, 조율된 취약점 공개(CVD) 정책에 따라 PaperCut에 알렸습니다. PaperCut은 앤트로픽 연구소와 외부 보안 전문가들이 찾은 공격 사슬을 고쳤다고 밝혔습니다.",
+  "factCheck": {
+   "title": "팩트체크 & 출처",
+   "note": "1차 자료 대조로 확인한 것: PaperCut 사전 예고(2026-12-24 16:00 AEDT 게시, 'Last updated December 24, 2026') — PaperCut NG/MF 26.0.8·25.0.15를 2026-12-29 10:00 AEDT(협정세계시 12-28 23:00, 한국시간 12-29 08:00) 배포 예고, 12월 10일 공지 후 업그레이드한 고객도 대상, 보안 정보 단체와 앤트로픽 보안 연구소의 기밀 브리핑으로 '복잡한 AI 생성 다단계 공격'이 개발·사용 중이며 인터넷에서 접근 가능한 서버에 대한 표적 악용 인지, 공격 사슬은 정교·복잡하고 여러 CVE를 연쇄, 내부 보안 점검에서 찾은 추가 CVE도 함께 공개, 직원이 적은 연말을 노린 시점 가능성, 24~48시간 안에 자동 봇이 패치를 역공학·무기화, 지난 몇 달 사이 두 번째 주요 AI 보조 공격, 앤트로픽 연구원들이 자체 탐지 후 클로드로 가능한 악용 경로를 찾아 실험실에서 재현해 CVD로 제공, 회사도 AI로 공격 시뮬레이션, 26.0.7·25.0.14는 이번 릴리스 내용을 다 포함하지 않음, 24 이하 백포트 불가, Hive·Pocket·Mobility Print·Print Deploy 영향 없음, 동시 배포 원칙, 리버스 프록시·주소 숨김·포트 변경은 보호 아님, VPN 권장, 내부망도 위험 0 아님(8월 포트 실수 노출 다수), 기능 미사용도 보호 안 됨, IoC 8종, 침해 의심 시 백업 확보→Application Server 완전 삭제·재구축→의심 이전 백업 복원, 공격자 신원·8월 연관성 불명, CVE·피해 수·시작 시점 미공개. PaperCut 방화벽 포트 문서(2026-12-09): 9191 HTTP, 9192 HTTPS/SSL, 9193 기기 RPC, 9195 Print Provider HTTPS. PaperCut 8월 27일 긴급 권고: 활성 악용·확인된 고객 피해, CVE-2026-81578 인증 우회 CVSS 4.0 8.8, CVE-2026-82078 안전하지 않은 동적 클래스 로딩 9.4, 9월 10일 유지보수 릴리스 26.0.5·25.0.13·24.1.10. PaperCut 12월 10일 공지(12-17 갱신): 8개 CVE(94182·85099·6894·12368·12369·11955·101119·11953), CVE-2026-94182 CVSS 9.3 XML-RPC 부적절 권한, 26.0.7(2026-11-23 릴리스)·25.0.14(12-08 릴리스), 당시 악용 사례 인지 없음, Release Station 설정 2건 필요. GreyNoise(2026-09-09): 2026-08-31~09-02, 45.142.193.132, 러시아어 추정 행위자, OpenAI Codex 하네스+딥시크(오픈AI 모델 아님) 기반 AI 에이전트 수백 개, 최소 440개 인스턴스·395개 기관·48개국, 280 자격 증명 수집·147 OS/도메인 비밀·12 도메인 관리자, 교육 204대(46.4% 자체 계산), 미국 98·영국 59·프랑스 31·스페인 31·캐나다 24, 8월 31일 14:44:55 UTC 작업 공간→18:39:39 UTC 호주 표적 첫 RCE→21:00 첫 도메인 관리자, 9월 1일 08:30 두 번째 호스트에서 26초에 11개 기관·1분 내 자격 증명·첫 한 시간 78곳·8곳 도메인 관리자, 9월 1일 23:12까지 223개 이상, 28개국 제외 시도가 일부 어긋남, 클라우드플레어 WAF가 한 표적에서 막음, 도메인 관리자 최단 5분·최장 144분, 세 공격 경로+NTDS.DIT DCSync, Netlas.io 사용. Huntress(2026-08-28): 인증 없이 원격 코드 실행 체인 재현. eSentire(2026-09-28): 8월 31일 교육기관 침해, 인메모리 자바 로더→웹셸→트로이 목마화 코파일럿 바이너리·AdaptixC2→도메인 컨트롤러·NTDS.dit. CISA KEV: 두 CVE 2026-08-31 등재(Tenable 12-25 정리, PaperCut NG/MF 취약점 5건 중 2건 랜섬웨어 사용). TNW(2026-12-25): 학교·대학 다수가 자체 서버 운영, 클로드를 공격과 연결하지 않음, 어떻게 AI가 만들었다고 아는지 설명 없음, 프랑스 CERT 경보. CERT-FR CERTFR-2026-ALE-025(2026-12-24): 영향 버전 24 이하·25.0.x<25.0.15·26.0.x<26.0.8, 위험 등급 '제작사 미명시', 같은 차단·점검 권고. CSA Labs(2026-12-26): AI 생성 주장·앤트로픽 역할은 벤더 공지 근거이며 기술 증거 미공개. Blackpoint(2026-09-09): 완전 자율적 악용 증거 아님, AI 보조가 엔지니어링·운영 고리 안에 있었음. 한국어: 하이테크정보(2026-12-25) 패치 한국시간 12월 29일 오전 8시, 안랩 ASEC(2026-09-02) 8월 취약점 한국어 권고, 노랗IT월드(2026-10-16) 국내 학교·기업의 페이퍼컷 사용. 표지: 위키미디어 공용 'Hunters Point Library ... Cyber Center'(촬영 Tdorante10, 2019-09-24, CC BY-SA 4.0, 5472×3648, 16:9 크롭 1600×900). 한계: CVE·심각도·피해 수·시작 시점·공격자 신원 미공개, AI 생성 주장의 독립 증거 없음, 국내 노출 통계 없음."
+  },
+  "sources": [
+   {
+    "name": "PaperCut — Advance notice: PaperCut NG/MF security update scheduled for Tuesday, 29 December 2026",
+    "url": "https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/",
+    "note": "2026-12-24 16:00 AEDT 게시·12-24 갱신. 26.0.8·25.0.15를 2026-12-29 10:00 AEDT(23:00 UTC 12-28, 08:00 KST 12-29) 배포 예고. 보안 정보 단체·앤트로픽 보안 연구소 기밀 브리핑: '복잡한 AI 생성 다단계 공격' 개발·사용 중, 인터넷 접근 서버 표적 악용 인지. 연말 저인력 노린 시점 가능성, 24~48시간 내 자동 봇 패치 역공학, 두 번째 주요 AI 보조 공격, 앤트로픽 연구원이 클로드로 악용 경로 찾아 실험실 재현·CVD 제공, IoC 8종, FAQ(26.0.7·25.0.14도 취약, 24 이하 백포트 불가, Hive·Pocket·Mobility Print·Print Deploy 영향 없음, 동시 배포)."
+   },
+   {
+    "name": "PaperCut — URGENT Security Advisory: PaperCut NG/MF Security Bulletin (27 Aug 2026)",
+    "url": "https://www.papercut.com/kb/Main/security-bulletin-27-aug-2026-urgent-security-advisory/",
+    "note": "2026-08-27 게시, 09-10 갱신. 활성 악용·확인된 고객 피해, CVE-2026-81578 인증 우회 CVSS 4.0 8.8, CVE-2026-82078 안전하지 않은 동적 클래스 로딩 9.4, 9월 10일 유지보수 릴리스 26.0.5·25.0.13·24.1.10."
+   },
+   {
+    "name": "PaperCut — PaperCut NG/MF Security Bulletin (10 Dec 2026)",
+    "url": "https://www.papercut.com/kb/Main/security-bulletin-dec-2026/",
+    "note": "2026-12-10 게시, 12-17 갱신. 8개 CVE(CVE-2026-94182 9.3, CVE-2026-85099 9.2, CVE-2026-6894 9.0, CVE-2026-12368·12369·11955 8.7, CVE-2026-101119 7.5, CVE-2026-11953 5.4), 26.0.7(11-23 릴리스)·25.0.14(12-08 릴리스), 당시 악용 인지 없음, Release Station 설정 변경 2건."
+   },
+   {
+    "name": "PaperCut — Firewall Ports used by NG & MF",
+    "url": "https://www.papercut.com/kb/Main/FirewallPorts/",
+    "note": "2026-12-09 갱신. 9191 HTTP, 9192 HTTPS/SSL, 9193 기기 RPC, 9195 Print Provider HTTPS, 443 GES."
+   },
+   {
+    "name": "PaperCut Blog — Behind the scenes: What happened after 9:42 a.m. on the 27th August 2026",
+    "url": "https://www.papercut.com/blog/news/behind-the-scenes-august-security-incident/",
+    "note": "2026-09-01. 8월 27일 9:42 AEST 교육기관 고객의 PaperCut MF 서버 침해 신고에서 시작, P0 선언."
+   },
+   {
+    "name": "GreyNoise — Agents Gone Wild: An AI-Orchestrated Global Campaign Against PaperCut NG/MF",
+    "url": "https://www.greynoise.io/blog/ai-orchestrated-campaign-against-papercut-ng-mf",
+    "note": "2026-09-09. 45.142.193.132, OpenAI Codex 하네스+딥시크 모델 AI 에이전트 수백 개, 최소 440 인스턴스·395 기관·48개국, 280 자격 증명 수집·147 OS/도메인 비밀·12 도메인 관리자, 교육 204대, 미국 98·영국 59·프랑스 31·스페인 31·캐나다 24, 8-31 14:44:55 UTC 작업 공간→18:39:39 UTC 첫 RCE→21:00 첫 도메인 관리자, 9-1 08:30 26초에 11개 기관, 28개국 제외 시도, Cloudflare WAF가 한 표적 방어, 최단 5분·최장 144분, 3개 공격 경로·NTDS.DIT DCSync."
+   },
+   {
+    "name": "BleepingComputer — PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+    "note": "2026-12-24. 사전 예고·26.0.8/25.0.15·26.0.7/25.0.14도 취약·24 이하 백포트 불가·AI 보조 제로데이 공격."
+   },
+   {
+    "name": "BleepingComputer — AI-powered attack exploited PaperCut flaws to hack 395 organizations",
+    "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-exploited-papercut-flaws-to-hack-395-organizations/",
+    "note": "2026-09-10. GreyNoise 캠페인 정리: 440 인스턴스·395 기관·48개국, 280 자격 증명·147 OS/도메인 비밀·12 도메인 관리자, 교육 약 절반."
+   },
+   {
+    "name": "The Hacker News — PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+    "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+    "note": "2026-12-24. 'targeted exploitation' 인용, 앤트로픽 연구원이 클로드로 악용 경로 식별·실험실 재현, CVE·피해 수 미공개, IoC 목록, 24~48시간 내 자동 봇 패치 무기화."
+   },
+   {
+    "name": "Tenable — Frequently asked questions about PaperCut NG/MF zero-day vulnerabilities",
+    "url": "https://www.tenable.com/blog/frequently-asked-questions-about-papercut-ngmf-zero-day-vulnerabilities",
+    "note": "2026-12-24 게시, 12-25 갱신. CISA KEV에 PaperCut NG/MF 취약점 5건(8월 두 건 포함), 그중 2건 랜섬웨어 사용. 26.0.8·25.0.15 일정, 24 이하 백포트 불가, IoC 목록."
+   },
+   {
+    "name": "The Next Web — PaperCut says AI-built attacks are hitting print servers, with no fix yet",
+    "url": "https://thenextweb.com/news/papercut-print-servers-ai-attacks-anthropic-patch",
+    "note": "2026-12-25. 학교·대학 다수가 자체 서버 운영, 클로드를 공격과 연결하지 않음, AI 생성 주장의 근거 설명 없음, 프랑스 CERT 경보, 8월 GreyNoise 수치."
+   },
+   {
+    "name": "SecurityWeek — PaperCut Flaws Exploited in AI-Powered Attacks",
+    "url": "https://www.securityweek.com/papercut-flaws-exploited-in-ai-powered-attacks/",
+    "note": "2026-09-11. GreyNoise 캠페인 보도, 280 자격 증명·12 도메인 관리자, 교육 204대."
+   },
+   {
+    "name": "Security Affairs — PaperCut Warns of Exploit Chains Targeting Internet-Exposed Servers",
+    "url": "https://securityaffairs.com/206388/security/papercut-warns-of-exploit-chains-targeting-internet-exposed-servers.html",
+    "note": "2026-12-25. 리버스 프록시 포함 차단, 비노출 서버도 업데이트 필요."
+   },
+   {
+    "name": "Cloud Security Alliance Labs — PaperCut Again: AI Exploit Chains and the Offline-Until-Patched Decision",
+    "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-papercut-second-ai-exploit-wave-20261226-c/",
+    "note": "2026-12-26. AI 생성 주장·앤트로픽 역할은 벤더 공지 근거이며 기술 증거 미공개, CVE·컴포넌트·인증 필요 여부·피해 수 미공개."
+   },
+   {
+    "name": "Huntress — PaperCut Zero-Day: Active Exploitation and Pre-Auth RCE",
+    "url": "https://www.huntress.com/blog/papercut-actively-exploited",
+    "note": "2026-08-28. PaperCut NG 25.0.11.75758 재고 설치본에서 인증 없는 원격 코드 실행 체인 재현."
+   },
+   {
+    "name": "eSentire — PaperCut MF Zero-Day Intrusion: Java Loader, Web Shell, and AdaptixC2 via CVE-2026-82078 and CVE-2026-81578",
+    "url": "https://www.esentire.com/blog/papercut-mf-zero-day-intrusion-java-loader-web-shell-and-adaptixc2-via-cve-2026-82078-and-cve-2026-81578",
+    "note": "2026-09-28. 8월 31일 교육기관 침해: 인메모리 자바 로더→웹셸→트로이 목마화 마이크로소프트 코파일럿 바이너리·AdaptixC2→도메인 컨트롤러, NTDS.dit 덤프."
+   },
+   {
+    "name": "Blackpoint Cyber — Death by a Thousand PaperCuts: AI-Driven Exploitation at Scale",
+    "url": "https://blackpointcyber.com/blog/death-by-a-thousand-papercuts-ai-driven-exploitation-at-scale/",
+    "note": "2026-09-09. 완전 자율적 악용 증거 아님, AI 보조가 취약점 연구→악용 파이프라인 엔지니어링·운영 고리 안에 있었음."
+   },
+   {
+    "name": "CERT-FR — Bulletin d'alerte CERTFR-2026-ALE-025: Multiples vulnérabilités dans les produits Papercut",
+    "url": "https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-025/",
+    "note": "2026-12-24. 영향 버전(24 이하·25.0.x<25.0.15·26.0.x<26.0.8), 위험 등급 '제작사 미명시', 차단·IoC 점검 권고."
+   },
+   {
+    "name": "하이테크정보 — 페이퍼컷 '인터넷 노출 서버 표적 공격 확인'…패치는 29일 공개",
+    "url": "http://www.hitech.co.kr/news/articleView.html?idxno=64307",
+    "note": "2026-12-25. 패치 한국시간 12월 29일 오전 8시(AEDT 29일 오전 10시·UTC 28일 23시), 26.0.8·25.0.15."
+   },
+   {
+    "name": "안랩 ASEC — PaperCut 제품 보안 업데이트 권고",
+    "url": "https://asec.ahnlab.com/ko/95204/",
+    "note": "2026-09-02. 8월 CVE-2026-81578·82078 한국어 권고."
+   },
+   {
+    "name": "노랗IT월드 — 페이퍼컷 사용법 총정리｜NG·MF 차이·프린터 관리·카드인증·보안패치·오류 해결",
+    "url": "https://yellowit.co.kr/it-review/%ec%9e%90%eb%8f%99-%ec%9e%84%ec%8b%9c%ea%b8%80-2/",
+    "note": "2026-10-16. 국내 회사·학교가 프린터 통합관리에 페이퍼컷(NG·MF)을 쓴다는 설명."
+   },
+   {
+    "name": "CISA — Known Exploited Vulnerabilities Catalog",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "note": "CVE-2026-82078·CVE-2026-81578 등 PaperCut NG/MF 취약점 등재(2026-08-31)."
+   },
+   {
+    "name": "Wikimedia Commons — File:Hunters Point Library td (2019-09-24) 022 - Cyber Center.jpg (Tdorante10, CC BY-SA 4.0)",
+    "url": "https://commons.wikimedia.org/wiki/File:Hunters_Point_Library_td_(2019-09-24)_022_-_Cyber_Center.jpg",
+    "note": "표지 사진. 2019-09-24 촬영, 미국 뉴욕 퀸스 헌터스 포인트 도서관 4층 출력·스캔 스테이션과 선불 카드 발급기, 5472×3648, CC BY-SA 4.0. 16:9 크롭 1600×900."
+   }
+  ]
+ },
+ {
   "id": "indonesia-dsi-05-ferronickel-20261228",
   "category": "trade",
   "title": "인도네시아 수출에 0.5% — 페로니켈 84.2%를 여기서 산다",

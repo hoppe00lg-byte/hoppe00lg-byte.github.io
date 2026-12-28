@@ -1,5 +1,282 @@
 [
  {
+  "id": "papercut-print-server-ai-attack-20261228",
+  "category": "ai",
+  "title": "The print server was breached — AI attacks, patch at 8 a.m. on the 29th",
+  "deck": "440 servers, 7 minutes, 8 a.m. on December 29. At a US high school it took seven minutes from first access to domain administrator rights, and over three days from August 31 hundreds of AI agents broke into 440 PaperCut print servers at 395 organizations in 48 countries. On December 24 PaperCut said another AI-generated multi-stage attack is under way and pre-announced patches 26.0.8 and 25.0.15 for 8 a.m. KST on December 29. This article works out what one internet-facing print server opens up, what happened in August, and what to do before then.",
+  "date": "2026-12-28",
+  "sample": false,
+  "author": "INSIGHT BRIEF Editorial Desk",
+  "authorRole": "AI & Tech Desk",
+  "publishedAt": "2026-12-28T16:45:00+09:00",
+  "readMinutes": 8,
+  "tags": [
+   "PaperCut",
+   "print server",
+   "AI attack",
+   "zero-day",
+   "vulnerability",
+   "security patch",
+   "ransomware",
+   "domain admin",
+   "Anthropic",
+   "Claude"
+  ],
+  "views": 0,
+  "featured": false,
+  "cover": {
+   "label": "AI & Tech · PaperCut",
+   "word": "440"
+  },
+  "coverImage": "/assets/img/articles/papercut-print-server-ai-attack-20261228.jpg",
+  "summary": [
+   "On December 24 PaperCut pre-announced an 8 a.m. December 29 patch, saying AI-generated attacks are under way.",
+   "In August hundreds of AI agents broke into 440 servers at 395 organizations in 48 countries and took domain administrator rights at 12.",
+   "Until the patch, cut off internet exposure and upgrade 26.x to 26.0.8 and 25.x to 25.0.15."
+  ],
+  "body": "Seven minutes. That is how long it took at a US high school from the first connection to domain administrator rights. 440 servers, 7 minutes, 8 a.m. on December 29. Over three days starting August 31, hundreds of AI agents broke into 440 PaperCut print servers, and on December 24 the print management software company PaperCut said another \"AI-generated multi-stage attack\" is under way and pre-announced patches 26.0.8 and 25.0.15 for 8 a.m. KST on December 29. The attack is already running, the patch does not exist yet, and the vulnerability numbers and the number of victims have not been published. What can be done now is to cut off the servers that are open to the internet until the patch arrives. This article works out what that one server opens up, what happened in August, and what has to be done in the time left.\n\n![The print and scan station at the Cyber Center on the fourth floor of the Hunters Point Library in Queens, New York. Next to the scanner stands a prepaid card dispenser for paying print fees. (Photo: Tdorante10, CC BY-SA 4.0, Wikimedia Commons — 16:9 crop)](/assets/img/articles/papercut-print-server-ai-attack-20261228.jpg)\n\n## A warning five days ahead of the patch\n\nPaperCut posted \"Advance notice: PaperCut NG/MF security update scheduled for Tuesday, 29 December 2026\" on its technical support board at 4 p.m. on December 24 (Australian Eastern Daylight Time). Usually the fix is published together with the patch; this time the order was reversed. What came first were the version numbers 26.0.8 and 25.0.15 and the release time, 8 a.m. KST on December 29 (10 a.m. on the 29th in Australian Eastern Daylight Time). The company wrote only that the CVE numbers and technical details would be published with that release.\n\n> \"It is highly likely that this attack has been deliberately timed to take advantage of this period when there are fewer staff.\"\n> — PaperCut, \"Advance notice: PaperCut NG/MF security update\", December 24, 2026\n\nThe basis the company gave is a confidential briefing. It wrote that security intelligence organizations and Anthropic's security research team had told it that a \"sophisticated, AI-generated multi-stage attack\" is currently being developed and used against PaperCut NG/MF. As The Hacker News and BleepingComputer reported, the company said it is aware of \"targeted exploitation of internet-accessible servers.\" The attack chain is \"sophisticated and complex and chains multiple CVEs,\" it said. It added that additional CVEs found in its own internal security review and in a review of perimeter and adjacent paths would be published with this release.\n\nThe advance notice is unusual but was not a reckless decision. PaperCut wrote that \"attackers across the industry are using advanced AI techniques to reverse-engineer patches\" and that \"the industry is seeing automated bots reverse-engineer and weaponise fixes within 24 to 48 hours.\" In effect it gave five days from December 24 so customers could find maintenance time before the year-end holidays. Asked whether some customers could receive the patch earlier, it answered: \"No. We will release to all customers at the same time without exception. Providing it to some first would put all the rest at risk.\"\n\n| Time | Vulnerability | Fixed in | Status now |\n| --- | --- | --- | --- |\n| August 27 | CVE-2026-81578 (authentication bypass, 8.8), CVE-2026-82078 (unsafe class loading, 9.4) | 26.0.5, 25.0.13, 24.1.10 (September 10) | Active exploitation confirmed, 440 servers affected |\n| December 10 | 8 CVEs, led by CVE-2026-94182 (9.3) | 26.0.7 (November 23), 25.0.14 (December 8) | No exploitation known at the time |\n| December 24 notice | CVEs undisclosed, chains multiple CVEs | 26.0.8, 25.0.15 (December 29, 08:00 KST scheduled) | Targeted exploitation of internet-facing servers known |\n\n![Chart: industries of the 440 servers breached in the August 2026 PaperCut NG/MF campaign (education 204 servers, 46.4%), key figures (440 servers, 395 organizations, 7 minutes, 26 seconds), the August 31 timeline and the December 29 08:00 KST patch schedule. Sources: GreyNoise (2026-09-09), PaperCut security advisory (2026-08-27), PaperCut advance notice (2026-12-24).](/assets/img/articles/papercut-print-server-ai-attack-20261228-chart.png)\n\nThe FAQ left the unconfirmed parts blank. Asked whether the attacker was the same group as in August, it said it \"does not know and has not been briefed,\" and it said the attacker's identity is unknown. There is still no number of affected servers, start time, CVE number, or whether authentication is required. The company said customers who have already upgraded to 26.0.7 or 25.0.14 must upgrade again, because those versions do not include everything in the coming release. Versions 24 and below will not get a patch. \"It is technically impossible to backport,\" it said, recommending an upgrade to 26 first and then applying the new release. PaperCut Hive, PaperCut Pocket, Mobility Print and Print Deploy are not affected by this attack.\n\n## A server on the border — a printer opens the domain\n\nPaperCut NG and MF are print management software installed by companies and schools on their own servers. They track and charge for printing, copying and scanning, and tie printing to employee or student card authentication. The security firm GreyNoise described NG and MF as Java web applications installed on a self-hosted server that by default run with SYSTEM privileges on Windows and are usually joined to Active Directory (AD). The Next Web reported that many US schools and universities run the software on their own servers. In Korea too, schools and companies use PaperCut for consolidated print management; AhnLab ASEC issued a Korean security update advisory for the August flaws. Hi-Tech Information reported the advance notice and patch time in Korea on December 25.\n\nPaperCut's explanation of why attackers have targeted the product twice is short. The briefing noted \"the types of organizations that use PaperCut and its large installed base\" and said \"products sitting on the border between internal and external networks, such as perimeter gateways, network security products and self-hosted products like PaperCut NG/MF, are being actively targeted.\"\n\nThe condition is simple: can the server be reached from the internet? Whether directly or through a reverse proxy, load balancer or port forwarding, \"if PaperCut is reachable from the internet, treat it as a public server and block that access,\" the company wrote. Hiding the address or changing the port is not protection, it stated. If remote administration is needed, use a VPN. According to the company's documentation, the app server opens by default 9191 (HTTP), 9192 and 9195 (HTTPS), and 9193 (device RPC for multifunction printers). Not using all the features does not make it safe. Servers on an internal network only face a risk that is \"lower but not zero,\" it said, noting that in August many customers had ports accidentally open to the internet and that environments where students, visitors or unmanaged devices share the network should be treated as a priority.\n\n| Version | Affected by this attack | What to do now | Basis |\n| --- | --- | --- | --- |\n| 26.x (including 26.0.7) | Vulnerable | Upgrade to 26.0.8. Use 'Check for upgrades' in the product | PaperCut advance notice (12-24) |\n| 25.x (including 25.0.14) | Vulnerable | Upgrade to 25.0.15 | Same |\n| 24.x and below | No patch | Upgrade to 26 first, then apply 26.0.8 | PaperCut FAQ |\n| 26.0.7 / 25.0.14 | Fixes the 8 CVEs of December 10, does not stop this attack | Apply this patch separately; block internet access until then | PaperCut FAQ, December 10 bulletin |\n| Hive, Pocket, Mobility Print, Print Deploy | Not affected by this attack | Nothing to do | PaperCut FAQ |\n\n## The 440 in August — 11 organizations in 26 seconds, domain admin in 7 minutes\n\nThis notice is a repetition, not a beginning. The first round broke out on August 27. PaperCut posted an urgent security advisory that day saying it was \"investigating active exploitation of vulnerabilities affecting PaperCut NG and MF\" and was \"aware of confirmed customer impact.\" There were two vulnerabilities: an authentication bypass that let an unauthenticated user change some system settings through the web administration interface (CVE-2026-81578, CVSS 4.0 8.8), and unsafe dynamic class loading in which a database connection utility loads a driver class name without validating it (CVE-2026-82078, 9.4). Huntress reproduced a chain of the two that gives remote code execution without authentication, and on September 10 PaperCut released maintenance releases 26.0.5, 25.0.13 and 24.1.10 in place of an emergency patch. The US Cybersecurity and Infrastructure Security Agency (CISA) added both CVEs to its Known Exploited Vulnerabilities (KEV) catalog on August 31. According to Tenable, CISA's KEV catalog lists five PaperCut NG/MF vulnerabilities, two of which are known to have been used in ransomware attacks.\n\nThen came GreyNoise's report on September 9. The attacker created a workspace at 14:44 UTC on August 31 and began comparing vulnerable and patched versions; at 18:39 that day it achieved its first remote code execution on a real target in Australia. Less than four hours passed from an empty workspace to real damage. By 21:00 it had confirmed domain administrator rights on the first target. When the campaign started from a second execution host at 08:30 the next day, 11 organizations were breached in 26 seconds and credentials were exfiltrated within a minute. In the first hour it hit 78 organizations and obtained domain administrator rights at 8 of them. GreyNoise wrote that the attacker ran hundreds of AI agents based on OpenAI's Codex harness and DeepSeek models, not OpenAI models. The target list was built with the internet scanning service Netlas.io.\n\nThe result was at least 440 servers breached. The affected organizations were confirmed at 395 in 48 countries; by country the largest were the United States with 98, the United Kingdom 59, France 31, Spain 31 and Canada 24. Of the 440, 204 (46.4%) were educational institutions. Credential collection was confirmed on 280 servers, operating system or domain secret theft on 147, and domain administrator rights at 12. At one US high school it took seven minutes from first connection to domain admin; among the 12 where domain admin was reached, the shortest was five minutes and the longest 144 minutes. The attacker tried to exclude 28 countries including Russia and China from its targets, but GreyNoise judged that the agents slipped out of control and went after some countries again. On one target behind a Cloudflare web application firewall the attack was blocked. GreyNoise wrote that \"organizations are not helpless in the face of agent attacks, and traditional hardening has a positive effect on security posture.\"\n\nThere were three paths. Pass-the-hash, stealing LSASS process memory and registry secrets from a domain-joined PaperCut server and passing the hashes to the domain controller; the noPac attack in vulnerable environments; and adding a new account to Domain Admins when the server is itself a domain controller or runs with domain admin rights. In every case the attacker took a full NTDS.DIT dump with DCSync and made off with the organization's credentials. eSentire published on September 28 a case from an August 31 education-sector intrusion that went through an in-memory Java loader, a web shell and a trojanized Microsoft Copilot binary (an AdaptixC2 implant) to the domain controller.\n\n## AI stands on both sides\n\nIn this round the side that found the attacker was also AI. PaperCut said in its FAQ that \"Anthropic's security researchers became aware of problematic activity through their own detection systems and investigated, and with the help of Claude found possible exploitation paths and reproduced them in their lab,\" and that \"under the coordinated vulnerability disclosure (CVD) policy they provided this information to us, allowing us to respond sooner.\" It also said it \"fixed the sophisticated exploit chain found by Anthropic's security research team and external security experts.\" The company wrote that it also continuously simulates attacks with AI itself to find weaknesses. The attacker used AI, and the defenders used AI.\n\nPaperCut did not, however, link Claude to this attack in its notice. The Next Web pointed out that \"it did not explain how it knows AI built this, or what AI tools the attacker used.\" A Cloud Security Alliance (CSA) research note is more direct: \"Both the claim that the attack was AI-generated and the account of Anthropic's role come from the vendor's notice, and no technical evidence supporting the AI-generated claim has been published.\" France's CERT-FR issued an alert (CERTFR-2026-ALE-025) on December 24 and repeated the same block-and-check advice, but left the risk rating as \"not specified by the publisher.\"\n\nOn the other side there are balancing numbers. In the August campaign only 12 of 440 reached domain administrator, and one target was stopped by a Cloudflare firewall. Blackpoint Cyber assessed that \"this campaign is not evidence of fully autonomous exploitation. Nowhere does it say an AI model found zero-days on its own, picked hundreds of targets and broke in without a human hand,\" and that \"AI assistance sat inside the engineering and operations loop that turns vulnerability research into an exploitation pipeline.\" But the speed of that loop was measured in minutes. In the first hour on September 1, 78 organizations were breached, and 11 fell in 26 seconds.\n\n## Five steps to check today\n\nPaperCut recommends three things now: take down or block servers reachable from the internet, check for signs of compromise, and set aside maintenance time. Combine that with the company's indicators of compromise (IoCs) and upgrade order and you get five steps.\n\n| Step | What to check today | Where |\n| --- | --- | --- |\n| 1 | Check whether this server is reachable from the internet. Look at firewall rules, port forwarding, reverse proxy, load balancer and publishing services. Default ports are 9191 (HTTP), 9192 and 9195 (HTTPS), 9193 (device RPC) | PaperCut firewall ports document (2026-12-09) |\n| 2 | If it is reachable, block all inbound from the internet now. Block access through reverse proxies too and use only a VPN for remote administration | PaperCut advance notice (2026-12-24) |\n| 3 | Check for signs of compromise: unknown admin or user accounts; accounts created and deleted or permission changes; scans, Site Server or setting changes your team did not make; unknown plugin files in [install dir]/server/lib-ext/; missing, truncated or modified server.log; unexplained service restarts; unfamiliar external connections from the Application Server; EDR, SIEM or WAF alerts | PaperCut advance notice (2026-12-24), Tenable (2026-12-25) |\n| 4 | After 8 a.m. KST on December 29, upgrade using 'Check for upgrades' in the product. 26.x to 26.0.8, 25.x to 25.0.15, 24.x and below upgrade to 26 first and then apply. 26.0.7 and 25.0.14 are not this patch | PaperCut advance notice (2026-12-24) |\n| 5 | If compromise is suspected, secure a current backup, then completely wipe and rebuild the Application Server and restore from a clean backup from before the suspicious activity | PaperCut advance notice (2026-12-24) |\n\nThe eight CVEs from the December 10 bulletin (led by CVE-2026-94182) are separate from this patch. The Release Station configuration changes not done then (limiting auth.release-station.allowed-addresses, turning off legacy authentication) must still be in place. PaperCut considers the time right after a patch is released, while security firms take it apart to check the details, to be the most dangerous.\n\nThere is more that is still unconfirmed. The CVE numbers and severity of this attack, the attacker's identity, the number of affected servers and the start time have not been published. The statement that \"AI built it\" is also the company's account based on a confidential briefing PaperCut received, and there is not yet technical material to back it. Nor is there any published statistic on how many PaperCut servers in Korea are open to the internet. The last number this article has worked out is 8 a.m. KST on December 29, and the first checkpoint is how much exposure remains in front of the firewall today.\n\n### Frequently asked questions\n\n**Q. Can I get the patch now?**\nA. Not yet. PaperCut has pre-announced that it will release 26.0.8 and 25.0.15 at 8 a.m. KST on December 29. It will not give it to some customers first, and the CVE numbers and technical details will be published with that release.\n\n**Q. I'm on the latest versions from the December 10 update (26.0.7, 25.0.14). Am I safe?**\nA. Not from this attack. PaperCut said those versions \"do not include everything in the coming release.\" The December 10 patch covered eight separate vulnerabilities (CVE-2026-94182 and others) and the Release Station configuration changes are still needed separately. Cut off internet exposure until the December 29 patch.\n\n**Q. My server is only on the internal network. Is that fine?**\nA. PaperCut says the risk is \"lower but not zero.\" In August many customers had ports accidentally open to the internet, and other internal users and devices can reach the server too. It says to treat it as a priority where students, visitors or unmanaged devices share the network.\n\n**Q. Is it confirmed that AI carried out the attack?**\nA. The evidence published so far is PaperCut's statement. The company said it received a confidential briefing from security intelligence organizations and Anthropic's security research team, but did not publish technical material, CVEs or the scale of the damage. The Cloud Security Alliance (CSA) pointed out that \"no technical evidence supporting the AI-generated claim has been published,\" and The Next Web reported that the notice does not link Claude to the attack.\n\n**Q. What role did Anthropic play?**\nA. Anthropic's security researchers noticed suspicious activity through their own detection, investigated, used their AI Claude to find possible intrusion paths and reproduce them in their lab, and then told PaperCut under the coordinated vulnerability disclosure (CVD) policy. PaperCut said it fixed the attack chain found by Anthropic's research team and external security experts.",
+  "factCheck": {
+   "title": "Fact check & sources",
+   "note": "Verified against primary sources: PaperCut advance notice (posted 16:00 AEDT 2026-12-24, 'Last updated December 24, 2026') — pre-announced release of PaperCut NG/MF 26.0.8 and 25.0.15 for 10:00 AEDT 2026-12-29 (23:00 UTC 12-28, 08:00 KST 12-29); customers who upgraded after the December 10 bulletin are also affected; confidential briefing from security intelligence organizations and Anthropic's security research team that a 'sophisticated, AI-generated multi-stage attack' is being developed and used and that targeted exploitation of internet-accessible servers is known; the attack chain is sophisticated and complex and chains multiple CVEs; additional CVEs found in internal review to be published as well; timing possibly aimed at year-end when staff are few; automated bots reverse-engineer and weaponise patches within 24–48 hours; second major AI-assisted attack in recent months; Anthropic researchers noticed via their own detection, used Claude to find possible exploitation paths, reproduced them in the lab and provided them via CVD; the company also simulates attacks with AI; 26.0.7 and 25.0.14 do not include everything in this release; no backport for 24 and below; Hive, Pocket, Mobility Print and Print Deploy not affected; simultaneous release principle; reverse proxy, hiding the address and changing the port are not protection; VPN recommended; internal network risk not zero (many accidental port exposures in August); not using features does not protect; 8 IoCs; if compromise is suspected, secure backup → completely delete and rebuild Application Server → restore backup from before suspicion; attacker identity and link to August unknown; CVE, victim count and start time undisclosed. PaperCut firewall ports document (2026-12-09): 9191 HTTP, 9192 HTTPS/SSL, 9193 device RPC, 9195 Print Provider HTTPS. PaperCut August 27 urgent advisory: active exploitation and confirmed customer impact, CVE-2026-81578 authentication bypass CVSS 4.0 8.8, CVE-2026-82078 unsafe dynamic class loading 9.4, September 10 maintenance releases 26.0.5, 25.0.13, 24.1.10. PaperCut December 10 bulletin (updated 12-17): 8 CVEs (94182, 85099, 6894, 12368, 12369, 11955, 101119, 11953), CVE-2026-94182 CVSS 9.3 improper privilege in XML-RPC, 26.0.7 (released 2026-11-23) and 25.0.14 (released 12-08), no exploitation known at the time, two Release Station configuration changes required. GreyNoise (2026-09-09): 2026-08-31 to 09-02, 45.142.193.132, presumed Russian-speaking actor, hundreds of AI agents on OpenAI Codex harness plus DeepSeek (not OpenAI models), at least 440 instances, 395 organizations, 48 countries; 280 credential collection, 147 OS/domain secrets, 12 domain admin; education 204 (46.4%, own calculation); US 98, UK 59, France 31, Spain 31, Canada 24; August 31 14:44:55 UTC workspace → 18:39:39 UTC first RCE on Australian target → 21:00 first domain admin; September 1 08:30 from second host 11 organizations in 26 seconds, credentials within a minute, first hour 78 organizations and 8 domain admins; more than 223 by 23:12 on September 1; attempt to exclude 28 countries partly failed; Cloudflare WAF stopped one target; domain admin shortest 5 minutes, longest 144 minutes; three attack paths plus NTDS.DIT DCSync; used Netlas.io. Huntress (2026-08-28): reproduced an unauthenticated remote code execution chain. eSentire (2026-09-28): August 31 education intrusion, in-memory Java loader → web shell → trojanized Copilot binary (AdaptixC2) → domain controller, NTDS.dit. CISA KEV: both CVEs listed 2026-08-31 (Tenable summary 12-25: 5 PaperCut NG/MF vulnerabilities, 2 used in ransomware). TNW (2026-12-25): many schools and universities run their own servers; does not link Claude to the attack; does not explain how it knows AI built it; French CERT alert. CERT-FR CERTFR-2026-ALE-025 (2026-12-24): affected versions 24 and below, 25.0.x<25.0.15, 26.0.x<26.0.8; risk rating 'not specified by the publisher'; same block-and-check advice. CSA Labs (2026-12-26): the AI-generated claim and Anthropic's role rest on the vendor notice; no technical evidence published. Blackpoint (2026-09-09): not evidence of fully autonomous exploitation; AI assistance sat within the engineering and operations loop. Korean: Hi-Tech Information (2026-12-25) patch 08:00 KST December 29; AhnLab ASEC (2026-09-02) Korean advisory for the August flaws; Yellow IT World (2026-10-16) Korean schools and companies use PaperCut. Cover: Wikimedia Commons 'Hunters Point Library ... Cyber Center' (photographed by Tdorante10, 2019-09-24, CC BY-SA 4.0, 5472×3648, 16:9 crop 1600×900). Limitations: CVE, severity, victim count, start time and attacker identity undisclosed; no independent evidence for the AI-generated claim; no Korean exposure statistics.",
+   "confirmed": [],
+   "unconfirmed": [],
+   "sources": [
+    {
+     "name": "PaperCut — Advance notice: PaperCut NG/MF security update scheduled for Tuesday, 29 December 2026",
+     "url": "https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/",
+     "note": "Posted 16:00 AEDT 2026-12-24, updated 12-24. Pre-announced release of 26.0.8 and 25.0.15 for 10:00 AEDT 2026-12-29 (23:00 UTC 12-28, 08:00 KST 12-29). Confidential briefing from security intelligence organizations and Anthropic's security research team: a 'sophisticated, AI-generated multi-stage attack' is being developed and used; targeted exploitation of internet-accessible servers is known. Timing possibly aimed at year-end low staffing; automated bots reverse-engineer patches within 24–48 hours; second major AI-assisted attack; Anthropic researchers used Claude to find exploitation paths, reproduced them in their lab and provided them via CVD; 8 IoCs; FAQ (26.0.7 and 25.0.14 also vulnerable, no backport for 24 and below, Hive/Pocket/Mobility Print/Print Deploy not affected, simultaneous release)."
+    },
+    {
+     "name": "PaperCut — URGENT Security Advisory: PaperCut NG/MF Security Bulletin (27 Aug 2026)",
+     "url": "https://www.papercut.com/kb/Main/security-bulletin-27-aug-2026-urgent-security-advisory/",
+     "note": "Posted 2026-08-27, updated 09-10. Active exploitation and confirmed customer impact; CVE-2026-81578 authentication bypass CVSS 4.0 8.8; CVE-2026-82078 unsafe dynamic class loading 9.4; September 10 maintenance releases 26.0.5, 25.0.13, 24.1.10."
+    },
+    {
+     "name": "PaperCut — PaperCut NG/MF Security Bulletin (10 Dec 2026)",
+     "url": "https://www.papercut.com/kb/Main/security-bulletin-dec-2026/",
+     "note": "Posted 2026-12-10, updated 12-17. 8 CVEs (CVE-2026-94182 9.3, CVE-2026-85099 9.2, CVE-2026-6894 9.0, CVE-2026-12368, 12369, 11955 8.7, CVE-2026-101119 7.5, CVE-2026-11953 5.4); 26.0.7 (released 11-23) and 25.0.14 (released 12-08); no exploitation known at the time; two Release Station configuration changes."
+    },
+    {
+     "name": "PaperCut — Firewall Ports used by NG & MF",
+     "url": "https://www.papercut.com/kb/Main/FirewallPorts/",
+     "note": "Updated 2026-12-09. 9191 HTTP, 9192 HTTPS/SSL, 9193 device RPC, 9195 Print Provider HTTPS, 443 GES."
+    },
+    {
+     "name": "PaperCut Blog — Behind the scenes: What happened after 9:42 a.m. on the 27th August 2026",
+     "url": "https://www.papercut.com/blog/news/behind-the-scenes-august-security-incident/",
+     "note": "2026-09-01. Began at 9:42 AEST on August 27 with a report from an education customer of PaperCut MF server compromise; P0 declared."
+    },
+    {
+     "name": "GreyNoise — Agents Gone Wild: An AI-Orchestrated Global Campaign Against PaperCut NG/MF",
+     "url": "https://www.greynoise.io/blog/ai-orchestrated-campaign-against-papercut-ng-mf",
+     "note": "2026-09-09. 45.142.193.132; hundreds of AI agents on OpenAI Codex harness plus DeepSeek models; at least 440 instances, 395 organizations, 48 countries; 280 credential collection, 147 OS/domain secrets, 12 domain admin; education 204; US 98, UK 59, France 31, Spain 31, Canada 24; 8-31 14:44:55 UTC workspace → 18:39:39 UTC first RCE → 21:00 first domain admin; 9-1 08:30 11 organizations in 26 seconds; attempt to exclude 28 countries; Cloudflare WAF stopped one target; shortest 5 minutes, longest 144 minutes; three attack paths and NTDS.DIT DCSync."
+    },
+    {
+     "name": "BleepingComputer — PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+     "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+     "note": "2026-12-24. Advance notice; 26.0.8 / 25.0.15; 26.0.7 / 25.0.14 also vulnerable; no backport for 24 and below; AI-assisted zero-day attack."
+    },
+    {
+     "name": "BleepingComputer — AI-powered attack exploited PaperCut flaws to hack 395 organizations",
+     "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-exploited-papercut-flaws-to-hack-395-organizations/",
+     "note": "2026-09-10. Summary of the GreyNoise campaign: 440 instances, 395 organizations, 48 countries; 280 credentials, 147 OS/domain secrets, 12 domain admin; about half in education."
+    },
+    {
+     "name": "The Hacker News — PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+     "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+     "note": "2026-12-24. Quotes 'targeted exploitation'; Anthropic researchers identified exploitation paths with Claude and reproduced them in the lab; CVE and victim count undisclosed; IoC list; automated bots weaponise patches within 24–48 hours."
+    },
+    {
+     "name": "Tenable — Frequently asked questions about PaperCut NG/MF zero-day vulnerabilities",
+     "url": "https://www.tenable.com/blog/frequently-asked-questions-about-papercut-ngmf-zero-day-vulnerabilities",
+     "note": "Posted 2026-12-24, updated 12-25. CISA KEV lists 5 PaperCut NG/MF vulnerabilities (including the two from August), 2 of them used in ransomware; 26.0.8 / 25.0.15 schedule; no backport for 24 and below; IoC list."
+    },
+    {
+     "name": "The Next Web — PaperCut says AI-built attacks are hitting print servers, with no fix yet",
+     "url": "https://thenextweb.com/news/papercut-print-servers-ai-attacks-anthropic-patch",
+     "note": "2026-12-25. Many schools and universities run their own servers; does not link Claude to the attack; no explanation of how it knows the attack was AI-generated; French CERT alert; August GreyNoise figures."
+    },
+    {
+     "name": "SecurityWeek — PaperCut Flaws Exploited in AI-Powered Attacks",
+     "url": "https://www.securityweek.com/papercut-flaws-exploited-in-ai-powered-attacks/",
+     "note": "2026-09-11. Coverage of the GreyNoise campaign; 280 credentials, 12 domain admins, 204 education servers."
+    },
+    {
+     "name": "Security Affairs — PaperCut Warns of Exploit Chains Targeting Internet-Exposed Servers",
+     "url": "https://securityaffairs.com/206388/security/papercut-warns-of-exploit-chains-targeting-internet-exposed-servers.html",
+     "note": "2026-12-25. Block access including via reverse proxy; servers not exposed still need updating."
+    },
+    {
+     "name": "Cloud Security Alliance Labs — PaperCut Again: AI Exploit Chains and the Offline-Until-Patched Decision",
+     "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-papercut-second-ai-exploit-wave-20261226-c/",
+     "note": "2026-12-26. The AI-generated claim and Anthropic's role rest on the vendor notice; no technical evidence published; CVE, component, whether authentication is required, and victim count undisclosed."
+    },
+    {
+     "name": "Huntress — PaperCut Zero-Day: Active Exploitation and Pre-Auth RCE",
+     "url": "https://www.huntress.com/blog/papercut-actively-exploited",
+     "note": "2026-08-28. Reproduced an unauthenticated remote code execution chain on a stock install of PaperCut NG 25.0.11.75758."
+    },
+    {
+     "name": "eSentire — PaperCut MF Zero-Day Intrusion: Java Loader, Web Shell, and AdaptixC2 via CVE-2026-82078 and CVE-2026-81578",
+     "url": "https://www.esentire.com/blog/papercut-mf-zero-day-intrusion-java-loader-web-shell-and-adaptixc2-via-cve-2026-82078-and-cve-2026-81578",
+     "note": "2026-09-28. August 31 education intrusion: in-memory Java loader → web shell → trojanized Microsoft Copilot binary and AdaptixC2 → domain controller; NTDS.dit dump."
+    },
+    {
+     "name": "Blackpoint Cyber — Death by a Thousand PaperCuts: AI-Driven Exploitation at Scale",
+     "url": "https://blackpointcyber.com/blog/death-by-a-thousand-papercuts-ai-driven-exploitation-at-scale/",
+     "note": "2026-09-09. Not evidence of fully autonomous exploitation; AI assistance sat inside the engineering and operations loop from vulnerability research to exploitation pipeline."
+    },
+    {
+     "name": "CERT-FR — Bulletin d'alerte CERTFR-2026-ALE-025: Multiples vulnérabilités dans les produits Papercut",
+     "url": "https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-025/",
+     "note": "2026-12-24. Affected versions (24 and below, 25.0.x<25.0.15, 26.0.x<26.0.8); risk rating 'not specified by the publisher'; block and IoC check advice."
+    },
+    {
+     "name": "Hi-Tech Information (Korean) — \"PaperCut confirms targeted attack on internet-exposed servers… patch to be released on the 29th\"",
+     "url": "http://www.hitech.co.kr/news/articleView.html?idxno=64307",
+     "note": "2026-12-25. Patch at 08:00 KST December 29 (10:00 AEDT on the 29th, 23:00 UTC on the 28th), 26.0.8 and 25.0.15."
+    },
+    {
+     "name": "AhnLab ASEC (Korean) — Security update advisory for PaperCut products",
+     "url": "https://asec.ahnlab.com/ko/95204/",
+     "note": "2026-09-02. Korean advisory for the August CVE-2026-81578 and 82078."
+    },
+    {
+     "name": "Yellow IT World (Korean) — PaperCut usage guide: NG vs MF, print management, card authentication, security patches, troubleshooting",
+     "url": "https://yellowit.co.kr/it-review/%ec%9e%90%eb%8f%99-%ec%9e%84%ec%8b%9c%ea%b8%80-2/",
+     "note": "2026-10-16. Explains that Korean companies and schools use PaperCut (NG, MF) for consolidated print management."
+    },
+    {
+     "name": "CISA — Known Exploited Vulnerabilities Catalog",
+     "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+     "note": "PaperCut NG/MF vulnerabilities including CVE-2026-82078 and CVE-2026-81578 listed (2026-08-31)."
+    },
+    {
+     "name": "Wikimedia Commons — File:Hunters Point Library td (2019-09-24) 022 - Cyber Center.jpg (Tdorante10, CC BY-SA 4.0)",
+     "url": "https://commons.wikimedia.org/wiki/File:Hunters_Point_Library_td_(2019-09-24)_022_-_Cyber_Center.jpg",
+     "note": "Cover photo. Taken 2019-09-24: the print and scan station and prepaid card dispenser at the Cyber Center on the fourth floor of the Hunters Point Library, Queens, New York; 5472×3648, CC BY-SA 4.0, 16:9 crop 1600×900."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "PaperCut — Advance notice: PaperCut NG/MF security update scheduled for Tuesday, 29 December 2026",
+    "url": "https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/",
+    "note": "Posted 16:00 AEDT 2026-12-24, updated 12-24. Pre-announced release of 26.0.8 and 25.0.15 for 10:00 AEDT 2026-12-29 (23:00 UTC 12-28, 08:00 KST 12-29). Confidential briefing from security intelligence organizations and Anthropic's security research team: a 'sophisticated, AI-generated multi-stage attack' is being developed and used; targeted exploitation of internet-accessible servers is known. Timing possibly aimed at year-end low staffing; automated bots reverse-engineer patches within 24–48 hours; second major AI-assisted attack; Anthropic researchers used Claude to find exploitation paths, reproduced them in their lab and provided them via CVD; 8 IoCs; FAQ (26.0.7 and 25.0.14 also vulnerable, no backport for 24 and below, Hive/Pocket/Mobility Print/Print Deploy not affected, simultaneous release)."
+   },
+   {
+    "name": "PaperCut — URGENT Security Advisory: PaperCut NG/MF Security Bulletin (27 Aug 2026)",
+    "url": "https://www.papercut.com/kb/Main/security-bulletin-27-aug-2026-urgent-security-advisory/",
+    "note": "Posted 2026-08-27, updated 09-10. Active exploitation and confirmed customer impact; CVE-2026-81578 authentication bypass CVSS 4.0 8.8; CVE-2026-82078 unsafe dynamic class loading 9.4; September 10 maintenance releases 26.0.5, 25.0.13, 24.1.10."
+   },
+   {
+    "name": "PaperCut — PaperCut NG/MF Security Bulletin (10 Dec 2026)",
+    "url": "https://www.papercut.com/kb/Main/security-bulletin-dec-2026/",
+    "note": "Posted 2026-12-10, updated 12-17. 8 CVEs (CVE-2026-94182 9.3, CVE-2026-85099 9.2, CVE-2026-6894 9.0, CVE-2026-12368, 12369, 11955 8.7, CVE-2026-101119 7.5, CVE-2026-11953 5.4); 26.0.7 (released 11-23) and 25.0.14 (released 12-08); no exploitation known at the time; two Release Station configuration changes."
+   },
+   {
+    "name": "PaperCut — Firewall Ports used by NG & MF",
+    "url": "https://www.papercut.com/kb/Main/FirewallPorts/",
+    "note": "Updated 2026-12-09. 9191 HTTP, 9192 HTTPS/SSL, 9193 device RPC, 9195 Print Provider HTTPS, 443 GES."
+   },
+   {
+    "name": "PaperCut Blog — Behind the scenes: What happened after 9:42 a.m. on the 27th August 2026",
+    "url": "https://www.papercut.com/blog/news/behind-the-scenes-august-security-incident/",
+    "note": "2026-09-01. Began at 9:42 AEST on August 27 with a report from an education customer of PaperCut MF server compromise; P0 declared."
+   },
+   {
+    "name": "GreyNoise — Agents Gone Wild: An AI-Orchestrated Global Campaign Against PaperCut NG/MF",
+    "url": "https://www.greynoise.io/blog/ai-orchestrated-campaign-against-papercut-ng-mf",
+    "note": "2026-09-09. 45.142.193.132; hundreds of AI agents on OpenAI Codex harness plus DeepSeek models; at least 440 instances, 395 organizations, 48 countries; 280 credential collection, 147 OS/domain secrets, 12 domain admin; education 204; US 98, UK 59, France 31, Spain 31, Canada 24; 8-31 14:44:55 UTC workspace → 18:39:39 UTC first RCE → 21:00 first domain admin; 9-1 08:30 11 organizations in 26 seconds; attempt to exclude 28 countries; Cloudflare WAF stopped one target; shortest 5 minutes, longest 144 minutes; three attack paths and NTDS.DIT DCSync."
+   },
+   {
+    "name": "BleepingComputer — PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+    "note": "2026-12-24. Advance notice; 26.0.8 / 25.0.15; 26.0.7 / 25.0.14 also vulnerable; no backport for 24 and below; AI-assisted zero-day attack."
+   },
+   {
+    "name": "BleepingComputer — AI-powered attack exploited PaperCut flaws to hack 395 organizations",
+    "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-exploited-papercut-flaws-to-hack-395-organizations/",
+    "note": "2026-09-10. Summary of the GreyNoise campaign: 440 instances, 395 organizations, 48 countries; 280 credentials, 147 OS/domain secrets, 12 domain admin; about half in education."
+   },
+   {
+    "name": "The Hacker News — PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+    "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+    "note": "2026-12-24. Quotes 'targeted exploitation'; Anthropic researchers identified exploitation paths with Claude and reproduced them in the lab; CVE and victim count undisclosed; IoC list; automated bots weaponise patches within 24–48 hours."
+   },
+   {
+    "name": "Tenable — Frequently asked questions about PaperCut NG/MF zero-day vulnerabilities",
+    "url": "https://www.tenable.com/blog/frequently-asked-questions-about-papercut-ngmf-zero-day-vulnerabilities",
+    "note": "Posted 2026-12-24, updated 12-25. CISA KEV lists 5 PaperCut NG/MF vulnerabilities (including the two from August), 2 of them used in ransomware; 26.0.8 / 25.0.15 schedule; no backport for 24 and below; IoC list."
+   },
+   {
+    "name": "The Next Web — PaperCut says AI-built attacks are hitting print servers, with no fix yet",
+    "url": "https://thenextweb.com/news/papercut-print-servers-ai-attacks-anthropic-patch",
+    "note": "2026-12-25. Many schools and universities run their own servers; does not link Claude to the attack; no explanation of how it knows the attack was AI-generated; French CERT alert; August GreyNoise figures."
+   },
+   {
+    "name": "SecurityWeek — PaperCut Flaws Exploited in AI-Powered Attacks",
+    "url": "https://www.securityweek.com/papercut-flaws-exploited-in-ai-powered-attacks/",
+    "note": "2026-09-11. Coverage of the GreyNoise campaign; 280 credentials, 12 domain admins, 204 education servers."
+   },
+   {
+    "name": "Security Affairs — PaperCut Warns of Exploit Chains Targeting Internet-Exposed Servers",
+    "url": "https://securityaffairs.com/206388/security/papercut-warns-of-exploit-chains-targeting-internet-exposed-servers.html",
+    "note": "2026-12-25. Block access including via reverse proxy; servers not exposed still need updating."
+   },
+   {
+    "name": "Cloud Security Alliance Labs — PaperCut Again: AI Exploit Chains and the Offline-Until-Patched Decision",
+    "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-papercut-second-ai-exploit-wave-20261226-c/",
+    "note": "2026-12-26. The AI-generated claim and Anthropic's role rest on the vendor notice; no technical evidence published; CVE, component, whether authentication is required, and victim count undisclosed."
+   },
+   {
+    "name": "Huntress — PaperCut Zero-Day: Active Exploitation and Pre-Auth RCE",
+    "url": "https://www.huntress.com/blog/papercut-actively-exploited",
+    "note": "2026-08-28. Reproduced an unauthenticated remote code execution chain on a stock install of PaperCut NG 25.0.11.75758."
+   },
+   {
+    "name": "eSentire — PaperCut MF Zero-Day Intrusion: Java Loader, Web Shell, and AdaptixC2 via CVE-2026-82078 and CVE-2026-81578",
+    "url": "https://www.esentire.com/blog/papercut-mf-zero-day-intrusion-java-loader-web-shell-and-adaptixc2-via-cve-2026-82078-and-cve-2026-81578",
+    "note": "2026-09-28. August 31 education intrusion: in-memory Java loader → web shell → trojanized Microsoft Copilot binary and AdaptixC2 → domain controller; NTDS.dit dump."
+   },
+   {
+    "name": "Blackpoint Cyber — Death by a Thousand PaperCuts: AI-Driven Exploitation at Scale",
+    "url": "https://blackpointcyber.com/blog/death-by-a-thousand-papercuts-ai-driven-exploitation-at-scale/",
+    "note": "2026-09-09. Not evidence of fully autonomous exploitation; AI assistance sat inside the engineering and operations loop from vulnerability research to exploitation pipeline."
+   },
+   {
+    "name": "CERT-FR — Bulletin d'alerte CERTFR-2026-ALE-025: Multiples vulnérabilités dans les produits Papercut",
+    "url": "https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-025/",
+    "note": "2026-12-24. Affected versions (24 and below, 25.0.x<25.0.15, 26.0.x<26.0.8); risk rating 'not specified by the publisher'; block and IoC check advice."
+   },
+   {
+    "name": "Hi-Tech Information (Korean) — \"PaperCut confirms targeted attack on internet-exposed servers… patch to be released on the 29th\"",
+    "url": "http://www.hitech.co.kr/news/articleView.html?idxno=64307",
+    "note": "2026-12-25. Patch at 08:00 KST December 29 (10:00 AEDT on the 29th, 23:00 UTC on the 28th), 26.0.8 and 25.0.15."
+   },
+   {
+    "name": "AhnLab ASEC (Korean) — Security update advisory for PaperCut products",
+    "url": "https://asec.ahnlab.com/ko/95204/",
+    "note": "2026-09-02. Korean advisory for the August CVE-2026-81578 and 82078."
+   },
+   {
+    "name": "Yellow IT World (Korean) — PaperCut usage guide: NG vs MF, print management, card authentication, security patches, troubleshooting",
+    "url": "https://yellowit.co.kr/it-review/%ec%9e%90%eb%8f%99-%ec%9e%84%ec%8b%9c%ea%b8%80-2/",
+    "note": "2026-10-16. Explains that Korean companies and schools use PaperCut (NG, MF) for consolidated print management."
+   },
+   {
+    "name": "CISA — Known Exploited Vulnerabilities Catalog",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "note": "PaperCut NG/MF vulnerabilities including CVE-2026-82078 and CVE-2026-81578 listed (2026-08-31)."
+   },
+   {
+    "name": "Wikimedia Commons — File:Hunters Point Library td (2019-09-24) 022 - Cyber Center.jpg (Tdorante10, CC BY-SA 4.0)",
+    "url": "https://commons.wikimedia.org/wiki/File:Hunters_Point_Library_td_(2019-09-24)_022_-_Cyber_Center.jpg",
+    "note": "Cover photo. Taken 2019-09-24: the print and scan station and prepaid card dispenser at the Cyber Center on the fourth floor of the Hunters Point Library, Queens, New York; 5472×3648, CC BY-SA 4.0, 16:9 crop 1600×900."
+   }
+  ]
+ },
+ {
   "id": "indonesia-dsi-05-ferronickel-20261228",
   "category": "trade",
   "title": "0.5% on Indonesian exports — Korea buys 84.2% of its ferronickel here",
