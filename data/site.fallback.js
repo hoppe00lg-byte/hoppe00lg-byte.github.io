@@ -91,6 +91,10 @@ window.__SITE__ = {
  ],
  "ticker": [
   {
+   "text": "산업 데일리 12선 — 칩법 1월 1일 자동 발효·코스피 5,190 약세, 희토류 상한가·HBM4E 양산",
+   "articleId": "industry-daily-12-20261228"
+  },
+  {
    "text": "주간 원자재 — LME 알루미늄 현물 −9.2%, 나프타 +4.9%, SOX −4.4%",
    "articleId": "weekly-commodities-2026-12-28"
   },
@@ -101,10 +105,6 @@ window.__SITE__ = {
   {
    "text": "산업 데일리 12선 — 기관 3.8조가 지킨 코스피 5,246, 도쿄 CPI 3.1%·151조 엔 예산, S&P 7,430.93",
    "articleId": "industry-daily-12-20261226"
-  },
-  {
-   "text": "산업 데일리 12선 — 산타 랠리 첫날 S&P 7,430.93, 트럼프 수출통제법 서명 시사, 코스피 5,246.43",
-   "articleId": "industry-daily-12-20261225"
   }
  ],
  "editorNote": {
