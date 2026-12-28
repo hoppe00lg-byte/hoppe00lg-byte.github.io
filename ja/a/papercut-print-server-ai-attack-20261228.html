@@ -61,10 +61,6 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","mainEntityOfPage":{"@type":"WebPage","@id":"https://insightbriefnews.com/ja/a/papercut-print-server-ai-attack-20261228.html"},"url":"https://insightbriefnews.com/ja/a/papercut-print-server-ai-attack-20261228.html","headline":"プリントサーバーが破られた——AI攻撃、パッチは29日午前8時","description":"440台、7分、12月29日午前8時。米国のある高校で最初のアクセスからドメイン管理者権限まで7分かかり、8月31日からの3日間で数百個のAIエージェントが48か国395機関のPaperCutプリントサーバー440台を突破した。12月24日、PaperCutは別のAI生成の多段階攻撃が進行中だと述べて、韓国時間12月29日午前8時のパッチ（26.0.8・25.0.15）を事前予告した。本稿は、インターネットに開いた1台のプリントサーバーが何を開くのか、8月に何が起きたのか、それまでに何をすべきかを突き合わせた。","image":["https://insightbriefnews.com/assets/img/articles/papercut-print-server-ai-attack-20261228.jpg"],"datePublished":"2026-12-28T16:45:00+09:00","dateModified":"2026-12-28T16:45:00+09:00","inLanguage":"ja","author":{"@type":"Person","name":"INSIGHT BRIEF 編集部"},"publisher":{"@type":"NewsMediaOrganization","name":"INSIGHT BRIEF","url":"https://insightbriefnews.com/","logo":{"@type":"ImageObject","url":"https://insightbriefnews.com/assets/img/logo-masthead.png","width":1344,"height":756}},"articleSection":"AI・テック","keywords":"PaperCut, プリントサーバー, AI攻撃, ゼロデイ, 脆弱性, セキュリティパッチ, ランサムウェア, ドメイン管理者, Anthropic, Claude","isAccessibleForFree":true,"abstract":"PaperCutは12月24日、AI生成の攻撃が進行中だとして12月29日午前8時のパッチを事前予告した。 8月には数百個のAIエージェントが48か国395機関のサーバー440台を突破し、12機関のドメイン管理者を掌握した。 パッチまではインターネット公開を遮断し、26.xは26.0.8へ、25.xは25.0.15へ上げる必要がある。"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","@id":"https://insightbriefnews.com/ja/a/papercut-print-server-ai-attack-20261228.html#faq","url":"https://insightbriefnews.com/ja/a/papercut-print-server-ai-attack-20261228.html","inLanguage":"ja","mainEntity":[{"@type":"Question","name":"今パッチを受け取れますか？","acceptedAnswer":{"@type":"Answer","text":"まだありません。PaperCutは韓国時間12月29日午前8時に26.0.8と25.0.15を配布すると事前予告しました。一部の顧客に先に渡すことはなく、CVE番号と技術的な詳細もそのリリースとともに公開されます。"}},{"@type":"Question","name":"12月10日の更新で最新版（26.0.7・25.0.14）を使っていますが安全ですか？","acceptedAnswer":{"@type":"Answer","text":"今回の攻撃には安全ではありません。PaperCutはそれらのバージョンが「来たるリリースのすべてを含まない」と明かしました。12月10日のパッチは別の脆弱性8件（CVE-2026-94182など）を扱い、Release Stationの設定変更も別途必要です。12月29日のパッチまでインターネット公開を遮断しなければなりません。"}},{"@type":"Question","name":"内部ネットワークにだけありますが大丈夫ですか？","acceptedAnswer":{"@type":"Answer","text":"PaperCutはリスクが「より低いが0ではない」といいます。8月にはポートが誤ってインターネットに開いていた顧客が多く、内部の他の利用者や端末からもサーバーに届きます。学生・来訪者・管理されない端末が同じ網を使う環境なら優先的に見るよう勧めています。"}},{"@type":"Question","name":"AIが攻撃したというのは確認された事実ですか？","acceptedAnswer":{"@type":"Answer","text":"いま公開されている根拠はPaperCutの発表です。会社はセキュリティ情報機関とアンソロピックのセキュリティ研究チームから機密ブリーフィングを受けたとしましたが、技術資料、CVE、被害規模は公開していません。クラウドセキュリティアライアンス（CSA）は「AI生成という主張を裏付ける技術的証拠は公開されていない」と指摘し、The Next Webは公告がClaudeを攻撃と結びつけていないと伝えました。"}},{"@type":"Question","name":"アンソロピックはどんな役割を果たしましたか？","acceptedAnswer":{"@type":"Answer","text":"アンソロピックのセキュリティ研究者が自社の検知で疑わしい活動を認識して調査し、自社AIのClaudeを使って可能な侵入経路を見つけて実験室で再現したうえで、調整された脆弱性開示（CVD）政策に沿ってPaperCutに知らせました。PaperCutはアンソロピックの研究所と外部のセキュリティ専門家が見つけた攻撃チェーンを修正したと明かしています。"}}]}</script>
 <!-- /IB:JSONLD -->
-
-<!-- IB:TG-BANNER-CSS -->
-<link rel="stylesheet" href="../../assets/css/tg-banner.css?v=20261222a">
-<!-- /IB:TG-BANNER-CSS -->
 <!-- IB:VENDORS -->
 <script src="../../assets/js/today-date.js?v=20261215a" defer></script>
 <!-- Google Analytics 4 (insightbriefnews.com web stream) -->
@@ -75,6 +71,10 @@
 <link rel="stylesheet" href="../../assets/css/widgets.css?v=20261126a">
 <link rel="stylesheet" href="../../assets/css/chat.css?v=20261217c">
 <!-- /IB:VENDORS -->
+
+<!-- IB:TG-BANNER-CSS -->
+<link rel="stylesheet" href="../../assets/css/tg-banner.css?v=20261222a">
+<!-- /IB:TG-BANNER-CSS -->
 </head>
 <body data-page="article">
 <a class="skip" href="#main">本文へ</a>
@@ -317,16 +317,16 @@
 <!-- IB:SEA-RECO -->
 <div class="container">
 <aside class="sea-reco" aria-label="SEA">
-  <a class="sea-reco__cv" href="../sea/song-31.html">
+  <a class="sea-reco__cv" href="../../sea/song-31.html">
     <img src="https://i.ytimg.com/vi/ZXBd2O8h2I0/mqdefault.jpg" width="320" height="180" alt="" loading="lazy" decoding="async">
     <span class="sea-reco__pl" aria-hidden="true"></span>
   </a>
   <div class="sea-reco__tx">
     <p class="sea-reco__k">少し目を休めてください</p>
-    <p class="sea-reco__t">ソウルの夜を歌うAIアーティスト、セア（SEA）の新曲「聴いた人」</p>
-    <p class="sea-reco__b">記事を読むあいだ休めなかった目と耳に。セアの31曲から、今の気分に合う1曲を選んで聴いてください。</p>
+    <p class="sea-reco__t">ソウルの夜を歌うAIアーティスト、SEAの新曲「聞いた人」</p>
+    <p class="sea-reco__b">記事を読んで休めていない目と耳に。31曲の中から今の気分に合う一曲を選んでください。</p>
   </div>
-  <p class="sea-reco__go"><a href="../sea/song-31.html">新曲を聴く →</a><a href="../sea/">31曲すべて</a></p>
+  <p class="sea-reco__go"><a href="../../sea/song-31.html">新曲を聴く →</a><a href="../../sea/">31曲すべて</a></p>
 </aside>
 </div>
 <!-- /IB:SEA-RECO -->

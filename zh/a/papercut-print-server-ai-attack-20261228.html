@@ -61,10 +61,6 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","mainEntityOfPage":{"@type":"WebPage","@id":"https://insightbriefnews.com/zh/a/papercut-print-server-ai-attack-20261228.html"},"url":"https://insightbriefnews.com/zh/a/papercut-print-server-ai-attack-20261228.html","headline":"打印服务器被攻破了——AI攻击，补丁29日上午8点","description":"440台、7分钟、12月29日上午8点。美国一所高中从首次接入到拿到域管理员权限只用了7分钟；8月31日起的三天里，数百个AI代理攻破了48个国家395家机构的440台PaperCut打印服务器。12月24日PaperCut称又一轮AI生成的多阶段攻击正在进行，并预告韩国时间12月29日上午8点发布补丁（26.0.8·25.0.15）。本文梳理了这样一台对公网开放的打印机服务器会打开什么、8月发生了什么、以及在此之前该做什么。","image":["https://insightbriefnews.com/assets/img/articles/papercut-print-server-ai-attack-20261228.jpg"],"datePublished":"2026-12-28T16:45:00+09:00","dateModified":"2026-12-28T16:45:00+09:00","inLanguage":"zh-Hans","author":{"@type":"Person","name":"INSIGHT BRIEF 编辑部"},"publisher":{"@type":"NewsMediaOrganization","name":"INSIGHT BRIEF","url":"https://insightbriefnews.com/","logo":{"@type":"ImageObject","url":"https://insightbriefnews.com/assets/img/logo-masthead.png","width":1344,"height":756}},"articleSection":"AI·科技","keywords":"PaperCut, 打印机服务器, AI攻击, 零日, 漏洞, 安全补丁, 勒索软件, 域管理员, Anthropic, Claude","isAccessibleForFree":true,"abstract":"PaperCut于12月24日表示AI生成的攻击正在进行，预告12月29日上午8点发布补丁。 8月，数百个AI代理攻破了48个国家395家机构的440台服务器，并拿下12家的域管理员权限。 补丁发布前要阻断互联网暴露，26.x升级到26.0.8，25.x升级到25.0.15。"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","@id":"https://insightbriefnews.com/zh/a/papercut-print-server-ai-attack-20261228.html#faq","url":"https://insightbriefnews.com/zh/a/papercut-print-server-ai-attack-20261228.html","inLanguage":"zh-Hans","mainEntity":[{"@type":"Question","name":"现在能拿到补丁吗？","acceptedAnswer":{"@type":"Answer","text":"还不能。PaperCut预告将于韩国时间12月29日上午8点发布26.0.8和25.0.15。不会先给部分客户，CVE编号与技术细节也会随该版本公开。"}},{"@type":"Question","name":"我用12月10日的更新升到了最新版本（26.0.7·25.0.14），安全吗？","acceptedAnswer":{"@type":"Answer","text":"对这次攻击不安全。PaperCut称这些版本“不包含即将发布的全部内容”。12月10日的补丁处理的是另外8个漏洞（CVE-2026-94182等），Release Station设置变更也需另行完成。12月29日补丁之前，必须阻断互联网暴露。"}},{"@type":"Question","name":"只在内部网络，就没事吗？","acceptedAnswer":{"@type":"Answer","text":"PaperCut说风险“较低，但不是零”。8月有许多客户把端口误开到互联网，内部的其他用户和设备也能访问服务器。如果学生、访客、未受管理的设备共用同一网络，公司建议优先处理。"}},{"@type":"Question","name":"“AI发动了攻击”是确认的事实吗？","acceptedAnswer":{"@type":"Answer","text":"目前公开的依据是PaperCut的公告。公司称收到了安全情报机构与Anthropic安全研究团队的机密简报，但没有公开技术资料、CVE和受害规模。云安全联盟（CSA）指出“支持AI生成说法的技术证据并未公开”，The Next Web报道称公告没有把Claude与攻击关联起来。"}},{"@type":"Question","name":"Anthropic起了什么作用？","acceptedAnswer":{"@type":"Answer","text":"Anthropic的安全研究员通过自家检测察觉到可疑活动并展开调查，用其AI Claude找出可能的入侵路径并在实验室复现，随后按照协调漏洞披露（CVD）政策通知了PaperCut。PaperCut表示已修复Anthropic研究所与外部安全专家找到的攻击链。"}}]}</script>
 <!-- /IB:JSONLD -->
-
-<!-- IB:TG-BANNER-CSS -->
-<link rel="stylesheet" href="../../assets/css/tg-banner.css?v=20261222a">
-<!-- /IB:TG-BANNER-CSS -->
 <!-- IB:VENDORS -->
 <script src="../../assets/js/today-date.js?v=20261215a" defer></script>
 <!-- Google Analytics 4 (insightbriefnews.com web stream) -->
@@ -75,6 +71,10 @@
 <link rel="stylesheet" href="../../assets/css/widgets.css?v=20261126a">
 <link rel="stylesheet" href="../../assets/css/chat.css?v=20261217c">
 <!-- /IB:VENDORS -->
+
+<!-- IB:TG-BANNER-CSS -->
+<link rel="stylesheet" href="../../assets/css/tg-banner.css?v=20261222a">
+<!-- /IB:TG-BANNER-CSS -->
 </head>
 <body data-page="article">
 <a class="skip" href="#main">跳到正文</a>
@@ -317,16 +317,16 @@
 <!-- IB:SEA-RECO -->
 <div class="container">
 <aside class="sea-reco" aria-label="SEA">
-  <a class="sea-reco__cv" href="../sea/song-31.html">
+  <a class="sea-reco__cv" href="../../sea/song-31.html">
     <img src="https://i.ytimg.com/vi/ZXBd2O8h2I0/mqdefault.jpg" width="320" height="180" alt="" loading="lazy" decoding="async">
     <span class="sea-reco__pl" aria-hidden="true"></span>
   </a>
   <div class="sea-reco__tx">
     <p class="sea-reco__k">让眼睛休息一下</p>
-    <p class="sea-reco__t">歌唱首尔之夜的AI艺人SEA的新歌《听过的人》</p>
-    <p class="sea-reco__b">献给读文章时没能休息的眼睛和耳朵。从SEA的31首中挑一首适合此刻心情的歌来听。</p>
+    <p class="sea-reco__t">唱首尔之夜的 AI 艺人 SEA 的新歌《听过的人》</p>
+    <p class="sea-reco__b">读文章读到疲倦的眼睛和耳朵。31 首里挑一首符合此刻心情的。</p>
   </div>
-  <p class="sea-reco__go"><a href="../sea/song-31.html">收听新歌 →</a><a href="../sea/">全部 31 首</a></p>
+  <p class="sea-reco__go"><a href="../../sea/song-31.html">听这首新歌 →</a><a href="../../sea/">全部31首</a></p>
 </aside>
 </div>
 <!-- /IB:SEA-RECO -->

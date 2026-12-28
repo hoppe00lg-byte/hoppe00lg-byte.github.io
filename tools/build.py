@@ -622,6 +622,7 @@ LLMS_TOOLS = (
     ("education-credit.html", "교육비 세액공제 계산기 — 자녀 300만·900만 한도·초등 예능학원·학자금대출"),
     ("child-tax-credit.html", "자녀세액공제 계산기 — 9세 이상 25·55·95만·출산·입양 30·50·70만·2017년생 제외"),
     ("mortgage-interest.html", "장기주택저당차입금 이자상환액 소득공제 계산기 — 주담대 이자 600만~2,000만 원 한도·2027 실거주 요건 3년 유예"),
+    ("cheongyak-score.html", "주택청약 가점 계산기 — 무주택기간 32·부양가족 35·청약통장 17점(84점 만점)·2026.11.24 같이 거주 요건"),
     ("itlg.html", "ITLG 가짜 토큰 판별기 — Base·Solana 사칭 주소 확인·보유 수량 시나리오·P2P 5단계 체크리스트"),
     ("seller.html", "셀러 무료툴 — 썸네일·상세페이지 860·SEO 분석·QR/UTM"),
     ("seller-seo.html", "상품명 SEO·상세 카피 생성기 — 상품명 5종·헤드라인·FAQ·태그"),
@@ -732,6 +733,7 @@ def write_sitemap(site, articles):
         ("education-credit.html", "0.9"),
         ("child-tax-credit.html", "0.9"),
         ("mortgage-interest.html", "0.9"),
+        ("cheongyak-score.html", "0.9"),
         ("itlg.html", "0.9"),
         ("visa-work.html", "0.9"),
         ("style.html", "0.8"),
@@ -783,7 +785,7 @@ def write_sitemap(site, articles):
     ]
     # 한국어 단일 페이지 — 4개국어 복제가 없는 페이지는 ko 주소만 넣습니다.
     # (없는 /en·/zh·/ja 주소를 사이트맵에 넣으면 검색엔진이 404 를 받습니다.)
-    KO_ONLY_PAGES = {"db-partners.html", "medical-credit.html", "mortgage-interest.html"}
+    KO_ONLY_PAGES = {"db-partners.html", "medical-credit.html", "mortgage-interest.html", "cheongyak-score.html"}
     groups = [(path, today, prio, (["ko"] if path in KO_ONLY_PAGES else list(LANG_FOLDER)))
               for path, prio in pages]
     # 기사는 그 기사가 실제로 발행된 언어만 사이트맵·hreflang 에 넣습니다.
