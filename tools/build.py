@@ -581,6 +581,7 @@ def robots_txt(base):
     lines += [
         f"# AI 크롤러용 사이트 안내: {base}/llms.txt",
         f"Sitemap: {base}/sitemap.xml",
+        f"Sitemap: {base}/news-sitemap.xml",
         "",
     ]
     return "\n".join(lines)
@@ -1316,6 +1317,13 @@ def main():
     if glossary:
         write_glossary_fallback(glossary)
     write_feed(site, articles)
+    # Google 뉴스 사이트맵(최근 48시간 한국어 기사) — 매 빌드마다 다시 씁니다.
+    try:
+        sys.path.insert(0, os.path.join(ROOT, "tools"))
+        import build_news_sitemap
+        build_news_sitemap.build()
+    except Exception as e:
+        warnings.append(f"news-sitemap.xml: {e}")
     write_sitemap(site, articles)
     write_llms_txt(site, articles)
     # 사이트맵 페이지(4개국어) — 지면 목록과 최신 기사 목록을 기사 발행 때마다 다시 씁니다.
