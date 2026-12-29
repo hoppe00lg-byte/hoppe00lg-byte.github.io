@@ -1,6 +1,207 @@
 /* 자동 생성 파일입니다. 직접 수정하지 말고 data/articles.json 을 고친 뒤 tools/build.py 를 실행하세요. */
 window.__ARTICLES__ = [
  {
+  "id": "tencent-hypa-claude-code-robot-647-20261229",
+  "category": "ai",
+  "title": "텐센트 'Hypa' — 클로드 코드로 로봇 성공률 34.0%→64.7%",
+  "deck": "34.0%에서 64.7%로, 1,403만 토큰에서 476만 토큰으로, 1.28달러에서 0.52달러로. 텐센트 휴원이 클로드 코드·코덱스의 실행 틀을 그대로 로봇에 연결한 연구 프레임워크 'Hypa'로 시뮬레이션 로봇 조작의 성공률과 비용이 어디까지 변하는지, 그 숫자가 무엇을 재고 무엇을 아직 재지 못하는지 맞춰봤다.",
+  "date": "2026-12-29",
+  "sample": false,
+  "author": "인사이트 브리프 편집실",
+  "authorRole": "AI·테크팀",
+  "publishedAt": "2026-12-29T23:45:00+09:00",
+  "readMinutes": 6,
+  "tags": [
+   "텐센트",
+   "휴원",
+   "Hypa",
+   "Hy4-Hypa",
+   "로봇",
+   "코딩 에이전트",
+   "클로드 코드",
+   "코덱스",
+   "RoboDojo",
+   "RoboTwin",
+   "물리 AI",
+   "AI·테크"
+  ],
+  "views": 0,
+  "featured": false,
+  "cover": {
+   "label": "AI·테크 · 텐센트 Hypa",
+   "word": "64.7%"
+  },
+  "coverImage": "assets/img/articles/tencent-hypa-claude-code-robot-647-20261229.jpg",
+  "summary": [
+   "텐센트 휴원이 클로드 코드·코덱스 실행 틀을 그대로 쓰는 로봇 에이전트 프레임워크 'Hypa'를 공개했다.",
+   "시뮬레이션 로봇 조작 성공률은 34.0%에서 64.7%로, 작업당 비용은 1.28달러에서 0.52달러로 개선됐다.",
+   "다만 모든 성적은 시뮬레이션이고 최전선 모델은 여전히 더 높아, 실제 로봇 검증은 다음 단계다."
+  ],
+  "body": "클로드 코드에 로봇을 달면 로봇은 무엇을 할 수 있을까. 텐센트 휴원(Hunyuan)은 12월 27일 연구 글 'Hypa: Scaling Agents to the Physical World'에서 로봇용 에이전트 'Hypa'(Hunyuan Physical Agent)를 공개했다. 클로드 코드와 코덱스 같은 코딩 에이전트의 실행 틀(Harness)은 손대지 않고, 로봇과 주고받는 도구 다섯 개만 붙였다. 이 틀 위에서 Hy4 기반 모델을 더 학습한 Hy4-Hypa는 시뮬레이션 로봇 조작 평가 두 곳의 평균 성공률이 34.0%에서 64.7%로 올랐다고 팀은 적었다. 이 기사는 그 숫자가 무엇을 잰 것인지, 실제 로봇에서 아직 무엇이 확인되지 않았는지를 맞춰봤다.\n\n![연구실 책상 위에 세워진 회색 협동 로봇 팔과 옆에 열린 노트북. 앞에는 나무 블록이 담긴 그릇이 놓여 있고, 뒤쪽 모니터에는 코드가 띄워져 있다.](assets/img/articles/tencent-hypa-claude-code-robot-647-20261229.jpg)\n\n## 로봇에 내민 도구는 다섯 개뿐이다\n\nHypa는 모델, 실행 틀(Harness), 로봇 본체(Embodiment), 물리 장면(Physical Scene)의 네 층으로 나뉜다. 실행 틀의 작동 방식은 그대로 두고 로봇 연결만 도구 계층에 맡겼다. 도구는 /spec, /status, /observe, /act, /finish 다섯 개다.\n\n/spec은 팔의 수와 자유도, 카메라 파라미터, 동작 범위 같은 고정 정보를, /status는 말단 자세와 관절각, 그리퍼 개폐를 돌려준다. /observe는 카메라 이미지와 밀리미터 단위 깊이, 픽셀을 3차원 점으로 되돌리는 변환을 준다. /act는 말단 자세·관절각 목표치를 여러 행씩 실행하고, 오류가 나면 남은 명령을 멈춰 오류를 에이전트에 돌려준다. /finish는 에이전트가 성공·실패·중단을 스스로 선언하는 도구다.\n\n제약은 둘이다. 로봇이 스스로 관측할 수 있는 값은 모두 넘기되, 시뮬레이터만 아는 진짜 물체 위치와 과제 완료 여부는 감춘다. 모델은 카메라로 본 것과 추론만으로 과제가 끝났는지 판단해야 한다. 호출은 도구 호출(Tool Mode)과 코드로 여러 도구를 묶는 방식(Code Mode) 두 가지이고, 평가는 대부분 Code Mode로 했다.\n\n> \"물리 세계는 디지털 세계와 갈라진 새 지능을 따로 필요로 하지 않는다. 범용 디지털 에이전트 능력의 자연스러운 연장이다.\"\n> — 텐센트 휴원 Hypa 팀, 「Hypa: 拓展物理世界智能体」, 2026년 12월 27일(중문 원문을 번역)\n\n## 학습 데이터 40만 건을 코딩 에이전트가 만들었다\n\nHy4-Hypa는 Hy4 Base에서 출발해 일반 에이전트 궤적 30만 건과 로봇 조작 궤적 10만 건을 섞어 학습했다. 테스트 세트와 의미나 장면이 같은 과제는 학습에서 뺐다고 팀은 밝혔다. 로봇 데이터의 상당 부분은 'AutoRoboTask'라는 합성 파이프라인이 만들었다.\n\nAutoRoboTask는 분류 체계로 과제를 정방향으로 만드는 'Taxonomy Synth'와 시연에서 거꾸로 환경을 복원하는 'Any2Sim' 두 갈래다. 코딩 에이전트가 장면을 조립하고 과제 난도를 올리고 채점 코드까지 쓴다. 과제는 '하버(Harbor)' 형식 꾸러미로 묶여 물리적 실행 가능성·목표 부합·채점 신뢰성 세 가지 자동 검사를 통과해야 한다.\n\n평가는 시뮬레이터 두 곳에서 했다. RoboDojo는 과제 54개 × 배치 3종 = 장면 162개, 최대 400턴. RoboTwin 2.0 C2R은 과제 50개 × 시드 2개 = 장면 100개, 최대 300턴이다. 공통 조건은 컨텍스트 512k, 이미지 최대 50장, 한 턴 여러 동작 제출, 장면당 6시간, 성적은 pass@1이다. 최전선 모델 7개도 같은 조건에서 비교했고, GPT-6.3 Astra는 코덱스, 클로드 Fable 5.2는 클로드 코드, Gemini 4 Neon은 AGY를 붙였다.\n\n| 평가 | Hy4 | Hy4-Hypa | 장면 수 | 기준일 |\n| --- | --- | --- | --- | --- |\n| RoboDojo | 24.1% | 62.3% | 162 | 2026-12-27 |\n| RoboTwin 2.0 C2R | 44.0% | 67.0% | 100 | 2026-12-27 |\n| 두 평가 평균 | 34.0% | 64.7% | 262 | 2026-12-27 |\n| RoboCasa365(학습 안 한 이동 단팔) | 23% | 46% | 100 | 2026-12-27 |\n\n## 성공률보다 크게 줄어든 건 토큰과 비용이다\n\n두 평가 평균 성공률은 34.0%에서 64.7%로 30.7%포인트 올랐다. 장면당 평균 토큰은 1,403만에서 476만으로 약 66%, 작업당 평균 비용은 1.28달러에서 0.52달러로 약 59% 줄었다. 실패한 과제가 예산을 다 쓰는 효과를 빼려고, RoboDojo에서 Hy4와 Hy4-Hypa가 모두 코덱스로 성공한 같은 장면 32개를 따로 비교하면 중위 라운드는 66에서 18로, 중위 시간은 23.7분에서 11.9분으로 줄었다.\n\n학습에 없던 로봇으로의 이동도 내놓았다. 고정 양팔 탁상 로봇 궤적으로만 학습한 모델이, 학습 표본이 없는 이동형 단팔 주방 로봇 시뮬레이터 RoboCasa365에서 원자 과제 50개와 복합 과제 50개 전체 성공률을 23%에서 46%로 올렸다고 했다. 텐센트는 X에서 원자 과제가 36%에서 66%로, 복합 과제가 10%에서 26%로 올랐다고 따로 적었다.\n\n| 항목 | Hy4 | Hy4-Hypa | 변화 | 기준일 |\n| --- | --- | --- | --- | --- |\n| 장면당 평균 토큰 | 1,403만 | 476만 | 약 −66% | 2026-12-27 |\n| 작업당 평균 비용 | 1.28달러 | 0.52달러 | 약 −59% | 2026-12-27 |\n| 중위 상호작용 라운드(32개 장면) | 66 | 18 | −48 | 2026-12-27 |\n| 중위 소요 시간(32개 장면) | 23.7분 | 11.9분 | −11.8분 | 2026-12-27 |\n\n![도표: Hy4와 Hy4-Hypa의 시뮬레이션 로봇 조작 성공률(로보도조 24.1→62.3%, 로보트윈 2.0 44.0→67.0%, 평균 34.0→64.7%)과 장면당 토큰 1,403만→476만, 작업당 비용 1.28→0.52달러. 출처: 텐센트 휴원(2026-12-27).](assets/img/articles/tencent-hypa-claude-code-robot-647-20261229-chart.png)\n\n## 그래도 최전선 모델은 더 높다\n\nexplainX가 판독한 텐센트 차트(12월 28일)에서 Hy4-Hypa는 RoboDojo 62.3%, RoboTwin 2.0 67.0%로 중국 모델 가운데 윗줄에 올랐지만, GPT-6.3 Astra는 RoboDojo 90.7%, 클로드 Fable 5.2는 RoboTwin 2.0 94.0%, Gemini 4 Neon은 82.7%와 75.0%로 더 높았다. 평균 64.7%는 최전선 모델과 20%포인트 안팎 차이다. Hy4-Hypa가 Hy4를 앞선 폭은 컸지만, 실행 틀과 후속 학습 중 무엇이 얼마를 냈는지는 분리되지 않는다.\n\n일반 역량도 과목별로 갈렸다. 같은 판독에서 Agents' Last Exam v1.1은 30.42%에서 26.72%로 내려갔고, Terminal-Bench 4.1 CPU는 20.00%에서 21.43%, 내부 E-Bench 2.0은 55.13%에서 74.68%로 올랐다.\n\n조건을 떼면 격차는 더 벌어진다. RoboDojo에서 카메라 캘리브레이션과 깊이 맵을 빼고 코드 실행까지 끄면 Hy4-Hypa는 62.3%에서 34.6%, 27.8%로 떨어졌고, GPT-6.3 Astra는 세 조건 모두 90%를 넘겼지만 평균 시간은 35.0분에서 70.3분으로 늘었다. 카메라 캘리브레이션을 뺐을 때 Kimi, Hy4, Hy4 Flash는 48.1~86.8% 떨어졌다. 팀은 많은 고수준 도구보다 기본 관측과 정확한 카메라 캘리브레이션이 더 중요하다고 적었다.\n\n한계도 분명하다. 동료 검토를 거치지 않은 기술 블로그이고, 모든 성적은 시뮬레이션에서 나왔다. 12월 29일 기준 텐센트 휴원 깃허브 조직에는 Hypa 저장소가 없고, 코드·가중치·라이선스와 실제 로봇 성적도 공개되지 않았다. RoboDojo 공개 저장소는 과제 42개를 설명하는데 텐센트 평가는 54개를 썼다. 학습하지 않은 로봇이 다른 팔 모델인지 다른 그리퍼인지도 글에 없다. 팀은 다음 단계로 실제 로봇 검증과 대규모 강화학습을 꼽았다.\n\n## 한국은 내년 1,400대를 공공구매한다\n\n국내 정책의 무게중심은 로봇 몸체와 데이터에 있다. 산업통상부는 12월 23일 'AI로봇 신속육성 전략'에서 2027년 범부처 로봇 공공구매 1,400대(3,100억 원 규모)에 국산부품 사용을 의무화하겠다고 밝혔다. 데이터 팩토리 2,950억 원(2027~2031년), 핵심부품 연구개발 1,000억 원(2027~2029년)도 들어간다. 같은 자료는 지난해 국내 휴머노이드 생산량 140대, 중국 1만 1,000대, 공공구매 비중 국내 0%, 중국 45%였다고 적었다.\n\n제도는 아직 기준을 기다린다. 전자신문은 12월 28일 국산 휴머노이드 인정 기준이 내년 초에야 나올 전망이라고 보도했다. 업계 일부는 국산화율 60~70%를 본다. 같은 기사는 미국 연방통신위원회(FCC)가 지난 7월 해외 생산 첨단 로봇을 국가안보 위협 장비 목록에 올린 일도 배경으로 짚었다.\n\nHypa가 한국에 주는 단서는 소프트웨어 층에 있다. 새 로봇 하드웨어 없이 이미 쓰는 코딩 에이전트 실행 틀에 도구 다섯 개를 붙여 로봇 조작을 시험하는 길이다. 다만 시뮬레이션 성적이라 내년 공공 현장의 1,400대와는 아직 다른 층의 이야기다.\n\n| 단계 | 오늘 확인할 것 | 어디서 |\n| --- | --- | --- |\n| 1 | 연구 글 원문이 성적을 시뮬레이션 기준이라고 밝히는지 확인 | hunyuan.tencent.com/research/hypa(2026-12-27) |\n| 2 | 깃허브 Tencent-Hunyuan 조직에 Hypa 저장소·가중치·라이선스가 올라왔는지 확인(12-29 검색 0건) | github.com/Tencent-Hunyuan |\n| 3 | RoboDojo 리더보드에 Hy4-Hypa 항목이 등재되는지 확인 | RoboDojo 공개 저장소·리더보드 |\n| 4 | 도입 검토 중인 로봇 공급사에 시뮬레이션이 아닌 실제 로봇 성공률·개입률·복구 시간을 요구 | 공급사 기술 자료 |\n| 5 | 2027년 공공구매 공고에서 국산부품·국산화 기준 확인(기준은 내년 초 확정 예정) | 산업통상부·전자신문(2026-12-28) |\n\n마지막 숫자는 40만 건의 학습 궤적과 평균 64.7%다. 둘 다 텐센트 자체 측정이고 시뮬레이션 기준이다. 로봇 도입 견적서를 받고 있다면 공급사가 내민 성공률이 시뮬레이션인지 실제 현장인지부터 물어야 한다. 첫 확인 지점은 github.com/Tencent-Hunyuan에 Hypa 저장소가 생기는지다.\n\n### 자주 묻는 질문\n\n**Q. Hypa가 실제 로봇을 움직였나요?**\nA. 아닙니다. 텐센트가 공개한 모든 성적은 RoboDojo, RoboTwin 2.0, RoboCasa365 같은 시뮬레이터에서 나왔고, 팀은 다음 단계로 실제 로봇 검증을 꼽았습니다. 실제 로봇 성적은 12월 29일 현재 공개되지 않았습니다.\n\n**Q. 클로드 코드나 코덱스 구독만 있으면 로봇을 조종할 수 있나요?**\nA. 아직 아닙니다. Hypa는 코딩 에이전트의 실행 틀을 재사용하는 연구 프레임워크이고, 12월 29일 기준 텐센트 휴원 깃허브 조직에 Hypa 저장소나 Hy4-Hypa 가중치, 라이선스가 공개되지 않았습니다. 텐센트는 오픈소스 계획을 밝혔을 뿐입니다.\n\n**Q. 34.0%에서 64.7%는 어떤 조건의 숫자인가요?**\nA. Hy4 Base와 Hy4-Hypa를 RoboDojo(장면 162개)와 RoboTwin 2.0 C2R(장면 100개)에서 같은 무특권 Hypa 인터페이스로 평가한 pass@1 성공률의 평균입니다. 컨텍스트 512k, 이미지 최대 50장, 장면당 6시간, 최대 300~400턴 조건이었습니다.\n\n**Q. 학습하지 않은 로봇에서 46%는 무슨 뜻인가요?**\nA. 고정 양팔 탁상 로봇으로만 학습한 Hy4-Hypa가 학습 표본이 없는 이동형 단팔 주방 시뮬레이터 RoboCasa365에서 원자 과제 50개와 복합 과제 50개의 성공률을 23%에서 46%로 올렸다는 뜻입니다. 원자 과제는 36%에서 66%로, 복합 과제는 10%에서 26%로 올랐고 절반 이상은 여전히 실패합니다.\n\n**Q. 텐센트가 최전선 모델을 이겼나요?**\nA. 아닙니다. 텐센트가 공개한 차트를 explainX가 판독한 값에서 GPT-6.3 Astra는 RoboDojo 90.7%, 클로드 Fable 5.2는 RoboTwin 2.0 94.0%, Gemini 4 Neon은 82.7%와 75.0%로 Hy4-Hypa(62.3%, 67.0%)보다 높았습니다.",
+  "factCheck": {
+   "title": "팩트체크 & 출처",
+   "note": "1차 자료 대조로 확인한 것: 텐센트 휴원 「Hypa: 拓展物理世界智能体」(hunyuan.tencent.com/research/hypa, 2026-12-27 게재) — Hypa(Hunyuan Physical Agent, Robot-Use Agent)는 Model·Harness·Embodiment·Physical Scene 4층, 기존 Coding Agent 실행 틀(Claude Code, Codex 등)의 작동 방식은 유지하고 도구 계층만 붙임, 도구 5개(/spec·/status·/observe·/act·/finish), 시뮬레이터의 특권 정보(물체 진짜 위치·과제 완료 여부) 미제공, Tool Mode·Code Mode(Anthropic의 Programmatic Tool Calling 2025-11-24 참고, 평가 대부분 Code Mode), AutoRoboTask(Taxonomy Synth 정방향·Any2Sim 역방향, Harbor 형식, 물리 실행성·목표 정합·채점 신뢰성 3개 자동 검증), Hy4 Base + 일반 궤적 300k(Coding, Working, Computer Use) + RUA 궤적 100k → Hy4-Hypa, 테스트 세트와 의미·장면 같은 과제 제외, RoboDojo 54개 과제×3 배치=162장면·최대 400턴, RoboTwin 2.0 C2R 50개 과제×2 시드=100장면·최대 300턴, 컨텍스트 512k·이미지 최대 50장·턴당 다중 동작·장면당 6시간·pass@1, 최전선 모델 7개 비교(GPT-6.3 Astra=Codex, Claude Fable 5.2=Claude Code, Gemini 4 Neon=AGY), 성적 34.0→64.7%(RoboDojo 24.1→62.3, RoboTwin 44.0→67.0), 장면당 토큰 14.03M→4.76M(−66%), 작업당 비용 $1.28→$0.52(−59%), 둘 다 Codex로 성공한 RoboDojo 32장면 중위 라운드 66→18·중위 시간 23.7→11.9분, RoboCasa365(이동 단팔 주방·학습 표본 0) 원자 50+복합 50 과제 23→46%, 절제 실험(깊이만 제거 시 ≤25% 하락, 캘리브레이션 제거 시 Kimi·Hy4·Hy4 Flash 48.1~86.8% 하락·GPT-6.2 Astra 중위 시간 14.9→30.2분, 기하 도구 −10.4~+7.9%, 손목 카메라 제거 시 GPT-6.2 Astra·Kimi <2% 하락·Hy4 +5.3%, 본체 설명 제거 시 Hy4 계열 약 30% 하락·요청 +30%), 코드 정책 vs 물리 직관(깊이·캘리브레이션 제거 후 코드 실행까지 끄면 Hy4-Hypa의 DeepSeek V4.1 Flash 대비 리드 5.5→16.1%p, 최난도 무도구 설정 31장면 Hy4-Hypa만 성공·5장면 DeepSeek만 성공, GPT-6.3 Astra 세 설정 모두 90% 이상이나 평균 라운드 80.6→107.1→122.6·평균 시간 35.0→56.4→70.3분), 다음 단계 실제 로봇 검증·과제 확대·대규모 RL. X @TencentHunyuan(2026-12-28): 34.0→64.7% on RoboDojo-Sim & RoboTwin 2.0, 23→46% on an unseen robot, coding agent harness + 5 robot tools; 후속 글에서 RoboCasa365 원자 36→66%·복합 10→26%·전체 23→46%, 캘리브레이션·깊이 제거+코드 실행 비활성 시 DeepSeek 대비 리드 5.5→16.1%p. explainX 판독(2026-12-28): 차트에서 GPT-6.3 Astra 90.7/74.0, Claude Fable 5.2 82.7/94.0, Gemini 4 Neon 82.7/75.0, Hy4-Hypa 62.3/67.0, DeepSeek V4.1 Flash 56.8/60.0, Qwen4-Max 24.7/40.0, Kimi K3.1 Pro 40.7/45.0, GLM 5.4 43.2/42.0, Hy4 24.1/44.0; 일반 역량 Terminal-Bench 4.1 CPU 20.00→21.43%, 내부 E-Bench 2.0 55.13→74.68%, Agents' Last Exam v1.1 30.42→26.72%; 절제 차트 Hy4-Hypa 62.3→34.6→27.8%. 보도: Pandaily(12-29)·TechNode(12-29)·superobserver(12-28)·xerj(12-28)·nextfor(12-29)·OrigoTech(12-29, RoboDojo 공개 저장소 42개 시뮬레이션 과제 vs 텐센트 54개, 실제 로봇 성적 없음, 라이선스·가중치 미공개). RoboDojo GitHub README(2026-12-01 갱신): 시뮬레이션 42개·실제 18개 과제, 리더보드 공개. 국내: 산업통상부 보도자료(2026-12-23) — 'AI로봇 신속육성 전략', 2027년 범부처 로봇 공공구매 1,400대·3,100억 원, 국산부품 의무화, 데이터 팩토리 2,950억 원(2027~2031), 핵심부품 R&D 1,000억 원(2027~2029), 지난해 국내 휴머노이드 생산 140대·중국 1만 1,000대, 공공구매 비중 국내 0%·중국 45%, 민간 실증·구매보조 산업부 809억·중기부 500억, 대구·경북 특화단지·1조 2,000억 투자 MOU. 전자신문(2026-12-28): 국산 휴머노이드 인정 기준 내년 초 확정 전망, 업계 일부 국산화율 60~70% 예상, FCC가 7월 해외 생산 휴머노이드 등 첨단 로봇을 국가안보 위협 장비 목록에 추가. 표지: 이 기사용으로 images 명령으로 생성한 실사풍 이미지(로봇 팔·노트북·나무 블록·모니터), 텍스트·워터마크 없음, 1600×900(원본 1344×756을 16:9 유지 리사이즈). 도표: 자체 제작(Pretendard). 한계: 모든 성적은 시뮬레이션·동료 검토 전 기술 블로그, 12-29 기준 GitHub Tencent-Hunyuan 조직에 Hypa 저장소 없음(API 검색 0건), 코드·가중치·라이선스·실제 로봇 성적 미공개, '학습 안 한 로봇'의 기체 정의 미공개, 개별 모델·일반 역량 수치는 explainX의 차트 판독값."
+  },
+  "sources": [
+   {
+    "name": "Tencent Hunyuan — Hypa: 拓展物理世界智能体 (기술 블로그 원문)",
+    "date": "2026-12-27",
+    "url": "https://hunyuan.tencent.com/research/hypa",
+    "note": "원문 게재 2026-12-27, Hypa Team. Hypa(Hunyuan Physical Agent) 4층 구조, Claude Code·Codex 실행 틀 유지, 도구 5개(/spec·/status·/observe·/act·/finish), 특권 정보 미제공, Tool/Code Mode, AutoRoboTask, 300k+100k 궤적, RoboDojo 162장면·RoboTwin 2.0 C2R 100장면, 512k·50장·6시간·pass@1, 34.0→64.7%, 14.03M→4.76M 토큰(−66%), $1.28→$0.52(−59%), 32장면 중위 66→18라운드·23.7→11.9분, RoboCasa365 23→46%, 절제 실험, 다음 단계 실제 로봇 검증."
+   },
+   {
+    "name": "Tencent Hunyuan — Hypa: Scaling Agents to the Physical World (영문판)",
+    "date": "2026-12-27",
+    "url": "https://hunyuan.tencent.com/en/research/hypa",
+    "note": "같은 기술 블로그의 영문판. HTTP 200 확인(2026-12-29)."
+   },
+   {
+    "name": "Tencent Hunyuan (@TencentHunyuan) — X 게시글",
+    "date": "2026-12-28",
+    "url": "https://x.com/TencentHunyuan/status/2137539261385826754",
+    "note": "\"Meet Hypa: scaling digital agents into the physical world. 34.0→64.7% on RoboDojo-Sim & RoboTwin 2.0; 23→46% on an unseen robot. Reuse coding agent harness + 5 robot tools. Let coding agents build simulation environments at scale.\" 후속 글: RoboCasa365 원자 36→66%·복합 10→26%·전체 23→46%, 캘리브레이션·깊이 제거+코드 실행 비활성 시 DeepSeek V4.1 Flash 대비 리드 5.5→16.1%p."
+   },
+   {
+    "name": "Aligned News — Tencent Hunyuan introduces Hypa, lifting robot-task success from 34.0% to 64.7%",
+    "date": "2026-12-28",
+    "url": "https://alignednews.com/stories/pulse-x-2137539261385826754",
+    "note": "X 게시글 원문 인용(2026-12-28 13:20 UTC)."
+   },
+   {
+    "name": "superobserver.ai — Tencent Hunyuan introduces Hypa robot-use agent framework",
+    "date": "2026-12-28",
+    "url": "https://superobserver.ai/story/tencent-hunyuan-hypa-robot-use-agents-coding-agent-harness/",
+    "note": "X 게시글과 블로그 정리: RoboDojo 24.1→62.3%, RoboTwin 44.0→67.0%, 평균 34.0→64.7%, 비용 $1.28→$0.52, 300K+100K, AutoRoboTask, 시뮬레이션 결과·실제 로봇 시험 예정."
+   },
+   {
+    "name": "explainX — Tencent Hypa: A Coding-Agent Harness for Robots, Claimed 34.0 to 64.7%",
+    "date": "2026-12-28",
+    "url": "https://explainx.ai/blog/tencent-hypa-robot-use-agent-robodojo-62-3-claimed-vs-verified-december-2026",
+    "note": "차트 판독: GPT-6.3 Astra 90.7/74.0, Claude Fable 5.2 82.7/94.0, Gemini 4 Neon 82.7/75.0, Hy4-Hypa 62.3/67.0, DeepSeek V4.1 Flash 56.8/60.0, Qwen4-Max 24.7/40.0, Kimi K3.1 Pro 40.7/45.0, GLM 5.4 43.2/42.0, Hy4 24.1/44.0; 일반 역량 Terminal-Bench 4.1 CPU 20.00→21.43%, 내부 E-Bench 2.0 55.13→74.68%, Agents' Last Exam v1.1 30.42→26.72%; 절제 62.3→34.6→27.8%; 저장소·논문 미공개."
+   },
+   {
+    "name": "XERJ — Tencent Hypa: Robot Agent Planner, 5 Tools, 64.7%",
+    "date": "2026-12-28",
+    "url": "https://xerj.org/science/tencent-hypa-robot-agent-five-tools",
+    "note": "도구 5개 역할 표, Tool Mode·Code Mode, RoboDojo 24.1→62.3%, RoboTwin 44.0→67.0%, 평균 34.0→64.7%, RoboCasa365 23→46%, $1.28→$0.52, 32장면 중위 66→18라운드·23.7→11.9분."
+   },
+   {
+    "name": "Pandaily — Tencent Hunyuan Releases Hypa, Letting Coding Agents Control Robots Through Five Interfaces",
+    "date": "2026-12-29",
+    "url": "https://pandaily.com/tencent-hunyuan-hypa-physical-agent-hy4-hypa-robot-control",
+    "note": "도구 5개 세부, AutoRoboTask, 300k+100k, 34.0→64.7%(+30.7%p), 토큰 14.03M→4.76M(−66%), $1.28→$0.52(−59%), RoboCasa365 23→46%, 오픈소스 계획, 실제 로봇 검증 예정."
+   },
+   {
+    "name": "TechNode — Tencent adapts Claude Code and Codex frameworks to control robots",
+    "date": "2026-12-29",
+    "url": "https://technode.com/2026/12/29/tencent-adapts-claude-code-and-codex-frameworks-to-control-robots/",
+    "note": "2026-12-29 06:19 UTC. 도구 5개, 300k 일반+100k 로봇 궤적, 평균 과제 완료율 +30.7%p, 토큰 약 66% 절감."
+   },
+   {
+    "name": "nextfor.ai — Tencent Hunyuan's Hypa points Claude Code and Codex at robots",
+    "date": "2026-12-29",
+    "url": "https://www.nextfor.ai/news/tencent-hunyuan-hypa-physical-agent-framework",
+    "note": "한계 정리: 제3자 재현 없음, 시뮬레이션만, '학습하지 않은 로봇' 정의 없음, 라이선스·가중치 공개 범위 불명."
+   },
+   {
+    "name": "OrigoTech — Tencent Hypa brings coding agents to robots, with 64.7% simulated success",
+    "date": "2026-12-29",
+    "url": "https://origotech.dev/articles/tencent-hypa-coding-agents-robot-simulation/",
+    "note": "RoboDojo 공개 저장소는 42개 시뮬레이션 과제 기술(텐센트 평가는 54개), 32장면 시간 수치는 선택 하위집합, 비용은 토큰만이며 전기·장비·감독 비용 별개, 실제 로봇 성적 없음, 12-29 기준 가중치·코드·라이선스 미공개."
+   },
+   {
+    "name": "RoboDojo — GitHub 리포지토리 (README)",
+    "date": "2026-12-01",
+    "url": "https://github.com/RoboDojo-Benchmark/RoboDojo",
+    "note": "시뮬레이션 과제 42개·실제 과제 18개, 5개 역량 차원, 리더보드. README 2026-12-01 갱신(RoboDojo Verified)."
+   },
+   {
+    "name": "RoboDojo — Leaderboard",
+    "date": "2026-12-29",
+    "url": "https://robodojo-benchmark.com/leaderboard",
+    "note": "공개 리더보드. 2026-12-29 확인 시점에 Hy4-Hypa 항목은 확인하지 못함."
+   },
+   {
+    "name": "RoboTwin — Leaderboard",
+    "date": "2026-12-29",
+    "url": "https://robotwin-platform.github.io/leaderboard.html",
+    "note": "RoboTwin 2.0 리더보드 페이지(HTTP 200 확인)."
+   },
+   {
+    "name": "RoboCasa — 공식 사이트",
+    "date": "2026-12-29",
+    "url": "https://robocasa.ai/",
+    "note": "RoboCasa365 이동 단팔 주방 시뮬레이션 벤치마크 페이지(HTTP 200 확인)."
+   },
+   {
+    "name": "GitHub — Tencent-Hunyuan 조직",
+    "date": "2026-12-29",
+    "url": "https://github.com/Tencent-Hunyuan",
+    "note": "2026-12-29 확인: 조직 저장소 목록에 Hypa 없음. GitHub Search API(q=hypa org:Tencent-Hunyuan) total_count 0."
+   },
+   {
+    "name": "Anthropic — Introducing advanced tool use for Claude (Programmatic Tool Calling)",
+    "date": "2025-11-24",
+    "url": "https://www.anthropic.com/research/advanced-tool-use",
+    "note": "텐센트 휴원 블로그 각주 4가 인용. Hypa의 Code Mode가 참고한 프로그래매틱 도구 호출."
+   },
+   {
+    "name": "Anthropic — Claude plays robotics",
+    "date": "2026-07-09",
+    "url": "https://www.anthropic.com/research/claude-plays-robotics",
+    "note": "텐센트 휴원 블로그 각주 1."
+   },
+   {
+    "name": "OpenAI — GPT-6 Astra: A new generation of intelligence",
+    "date": "2026-09-03",
+    "url": "https://openai.com/index/gpt-6-astra/",
+    "note": "텐센트 휴원 블로그 각주 2. 평가 목록의 GPT-6.3 Astra 계열."
+   },
+   {
+    "name": "RoboProbe — An Unexpected Robot Policy: Early Evaluations of GPT-6 Astra on RoboDojo and Beyond",
+    "date": "2026-09-16",
+    "url": "https://roboprobe.org/blog/gpt-6-astra-eval/",
+    "note": "텐센트 휴원 블로그 각주 3."
+   },
+   {
+    "name": "Tencent Hunyuan — Hyra 2.0",
+    "date": "2026-12-27",
+    "url": "https://hunyuan.tencent.com/research/hyra2",
+    "note": "Hypa 블로그가 도구 계층 설계의 앞선 사례로 언급."
+   },
+   {
+    "name": "산업통상부 — 「5극3특 全권역별 현장행보 ➓」 '로봇산업 핵심축'으로 도약하는 대구 (보도자료)",
+    "date": "2026-12-23",
+    "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172584/view",
+    "note": "2026-12-23. 'AI로봇 신속육성 전략': 2027년 범부처 로봇 공공구매 1,400대·3,100억 원·국산부품 의무화, 데이터 팩토리 2,950억 원(2027~2031), 핵심부품 R&D 1,000억 원(2027~2029), 민간 실증·구매보조 산업부 809억·중기부 500억, 지난해 국내 휴머노이드 생산 140대·중국 1만 1,000대, 공공구매 비중 국내 0%·중국 45%, 대구·경북 특화단지·1조 2,000억 투자 MOU."
+   },
+   {
+    "name": "파이낸셜뉴스 — 정부가 국산 로봇 1400대 직접 산다…대구엔 1.2조 로봇 투자",
+    "date": "2026-12-23",
+    "url": "https://www.fnnews.com/news/202612231058445171",
+    "note": "2026-12-23 14:20. 1,400대·3,100억 원, 140대 vs 1만 1,000대, 0% vs 45%, 데이터 팩토리 2,950억, 핵심부품 1,000억."
+   },
+   {
+    "name": "뉴시스 — 대구 로봇산업에 1.2조 투자협약…정부, 내년 로봇 1400대 공공구매",
+    "date": "2026-12-23",
+    "url": "https://www.newsis.com/view/NISX20261223_0003920576",
+    "note": "2026-12-23 14:20. 같은 보도자료 내용 확인."
+   },
+   {
+    "name": "이투데이 — 대구에 1.2조 로봇 투자…정부, AI로봇 신속육성 가동",
+    "date": "2026-12-23",
+    "url": "https://www.etoday.co.kr/news/view/2664495",
+    "note": "2026-12-23 14:20. 같은 보도자료 내용 확인."
+   },
+   {
+    "name": "전자신문 — 국산 휴머노이드 기준 해 넘겨…업계 \"조속히 마련해야\"",
+    "date": "2026-12-28",
+    "url": "https://www.etnews.com/20261228000290",
+    "note": "2026-12-28 14:23. 국산 휴머노이드 인정 기준 내년 초 확정 전망, 업계 일부 국산화율 60~70% 예상, 산업부 23일 'AI로봇 신속육성 전략' 3,100억·1,400대, FCC가 7월 해외 생산 첨단 로봇을 국가안보 위협 장비 목록에 추가."
+   }
+  ]
+ },
+ {
   "id": "china-korea-tariff-936-88-pe-3-0-20261229",
   "category": "trade",
   "title": "PE 3%는 3,800달러부터 — 중국 936개, 한국 88개 관세표",

@@ -1,5 +1,312 @@
 [
  {
+  "id": "tencent-hypa-claude-code-robot-647-20261229",
+  "category": "ai",
+  "title": "Tencent's 'Hypa' — robot success 34.0%→64.7% with Claude Code",
+  "deck": "From 34.0% to 64.7%, from 14.03 million to 4.76 million tokens, from $1.28 to $0.52. This article checks what Tencent Hunyuan's Hypa, a research framework that plugs the scaffold of Claude Code and Codex into a robot, changes in simulated robot manipulation, and what its numbers do not measure yet.",
+  "date": "2026-12-29",
+  "sample": false,
+  "author": "INSIGHT BRIEF Editorial Desk",
+  "authorRole": "AI & Tech Desk",
+  "publishedAt": "2026-12-29T23:45:00+09:00",
+  "readMinutes": 6,
+  "tags": [
+   "Tencent",
+   "Hunyuan",
+   "Hypa",
+   "Hy4-Hypa",
+   "robot",
+   "coding agent",
+   "Claude Code",
+   "Codex",
+   "RoboDojo",
+   "RoboTwin"
+  ],
+  "views": 0,
+  "featured": false,
+  "cover": {
+   "label": "AI & Tech · Tencent Hypa",
+   "word": "64.7%"
+  },
+  "coverImage": "/assets/img/articles/tencent-hypa-claude-code-robot-647-20261229.jpg",
+  "summary": [
+   "Tencent Hunyuan released Hypa, a robot-agent framework that reuses the Claude Code and Codex scaffold unchanged.",
+   "Simulated robot-manipulation success rose from 34.0% to 64.7% and cost per task fell from $1.28 to $0.52.",
+   "But all results are simulated and frontier models still score higher; real-robot tests are the next step."
+  ],
+  "body": "Can a coding AI agent drive a robot without a separate intelligence stack for the physical world? On December 27, Tencent Hunyuan published a research post, 'Hypa: Scaling Agents to the Physical World', introducing a robot-use agent called Hypa (Hunyuan Physical Agent). It leaves the scaffold of coding agents such as Claude Code and Codex unchanged and adds only five tools for talking to a robot. Hy4-Hypa, a Hy4-based model further trained inside this scaffold, raised average task success from 34.0% to 64.7% on two simulated robot-manipulation benchmarks, the team reports. This article sorts out what those numbers measure and what is not yet confirmed on real robots.\n\n![A grey collaborative robot arm mounted on a lab bench beside an open laptop. A bowl of wooden blocks sits in front, and a monitor in the background shows code.](/assets/img/articles/tencent-hypa-claude-code-robot-647-20261229.jpg)\n\n## Five tools are all the robot gets\n\nHypa is split into four layers: model, scaffold, embodiment (the robot body) and physical scene. The working of the existing coding-agent scaffold stays as it is; only the robot connection goes through a tool layer. There are five tools: /spec, /status, /observe, /act and /finish.\n\n/spec returns fixed information such as the number of arms and degrees of freedom, camera parameters and action ranges; /status returns the end-effector pose, joint angles and gripper state; /observe gives camera images, depth in millimetres and the conversion from pixels to 3D points; /act executes batches of end-effector or joint-angle targets and, on an error, stops the remaining commands and returns the error to the agent; /finish lets the agent declare success, failure or abandonment.\n\nTwo constraints apply. Everything the robot can observe is passed to the model, but the simulator's privileged information, the true object pose and whether the task is complete, is hidden. The model must judge completion from camera views and its own reasoning. Calls can be made as ordinary tool calls (Tool Mode) or as code that bundles several tools (Code Mode); most evaluations used Code Mode.\n\n> \"The physical world does not need a new intelligence cut off from the digital world; it is a natural extension of general-purpose digital-agent capability.\"\n> — Hypa Team, Tencent Hunyuan, \"Hypa: 拓展物理世界智能体\", December 27, 2026 (translated from Chinese)\n\n## Coding agents built the 400,000 training trajectories\n\nHy4-Hypa started from Hy4 Base and was trained on a mix of 300,000 general agent trajectories and 100,000 robot-manipulation trajectories. The team says it excluded tasks that share semantics or scenes with the test sets. Much of the robot data came from a synthesis pipeline called AutoRoboTask.\n\nAutoRoboTask has two branches: Taxonomy Synth, which builds tasks forward from a structured taxonomy, and Any2Sim, which reconstructs simulation environments backward from demonstrations. Coding agents assemble scenes, scale task difficulty and write the scoring code. Tasks are packaged in the Harbor format and must pass three automatic checks, physical feasibility, goal alignment and reliable scoring, before entering the database.\n\nEvaluation used two simulators. RoboDojo: 54 tasks × 3 layouts = 162 scenes, up to 400 turns. RoboTwin 2.0 C2R: 50 tasks × 2 seeds = 100 scenes, up to 300 turns. Shared settings were a 512k context window, up to 50 images, multiple actions per turn, six hours per scene, and pass@1. Seven frontier models were compared under the same conditions; GPT-6.3 Astra used Codex, Claude Fable 5.2 used Claude Code and Gemini 4 Neon used AGY.\n\n| Benchmark | Hy4 | Hy4-Hypa | Scenes | As of |\n| --- | --- | --- | --- | --- |\n| RoboDojo | 24.1% | 62.3% | 162 | 2026-12-27 |\n| RoboTwin 2.0 C2R | 44.0% | 67.0% | 100 | 2026-12-27 |\n| Mean of the two | 34.0% | 64.7% | 262 | 2026-12-27 |\n| RoboCasa365 (unseen mobile single-arm) | 23% | 46% | 100 | 2026-12-27 |\n\n## Tokens and cost fell more than the success rate rose\n\nAcross the two benchmarks, average success rose from 34.0% to 64.7%, a gain of 30.7 percentage points. Tokens per scene fell about 66%, from 14.03 million to 4.76 million, and mean cost per task fell about 59%, from $1.28 to $0.52. To remove the effect of failed tasks burning their budgets, the team compared the 32 RoboDojo scenes where both Hy4 and Hy4-Hypa succeeded with Codex: median turns fell from 66 to 18 and median time from 23.7 to 11.9 minutes.\n\nThe team also reported transfer to an unseen robot. A model trained only on fixed dual-arm tabletop trajectories raised overall success from 23% to 46% on RoboCasa365, a mobile single-arm kitchen simulator with no training samples. On X, Tencent separately listed atomic tasks rising from 36% to 66% and composite tasks from 10% to 26%.\n\n| Metric | Hy4 | Hy4-Hypa | Change | As of |\n| --- | --- | --- | --- | --- |\n| Mean tokens per scene | 14.03M | 4.76M | about −66% | 2026-12-27 |\n| Mean cost per task | $1.28 | $0.52 | about −59% | 2026-12-27 |\n| Median interaction turns (32 scenes) | 66 | 18 | −48 | 2026-12-27 |\n| Median elapsed time (32 scenes) | 23.7 min | 11.9 min | −11.8 min | 2026-12-27 |\n\n![Chart: simulated robot-manipulation success for Hy4 and Hy4-Hypa (RoboDojo 24.1→62.3%, RoboTwin 2.0 44.0→67.0%, mean 34.0→64.7%), tokens per scene 14.03M→4.76M and cost per task $1.28→$0.52. Source: Tencent Hunyuan (2026-12-27).](/assets/img/articles/tencent-hypa-claude-code-robot-647-20261229-chart.png)\n\n## The frontier models are still ahead\n\nIn the values explainX read off Tencent's charts (December 28), Hy4-Hypa took 62.3% on RoboDojo and 67.0% on RoboTwin 2.0, near the top of the Chinese models, but GPT-6.3 Astra scored 90.7% on RoboDojo, Claude Fable 5.2 94.0% on RoboTwin 2.0, and Gemini 4 Neon 82.7% and 75.0%. The 64.7% mean leaves a gap of about 20 percentage points to the frontier. Hy4-Hypa's gain over Hy4 is large, but it does not separate how much came from the scaffold and how much from the post-training.\n\nGeneral capability split by subject. In the same reading, Agents' Last Exam v1.1 fell from 30.42% to 26.72%, while Terminal-Bench 4.1 CPU rose from 20.00% to 21.43% and an internal E-Bench 2.0 from 55.13% to 74.68%.\n\nStrip the aids and the gap widens. On RoboDojo, removing camera calibration and depth maps and then disabling code execution took Hy4-Hypa from 62.3% to 34.6% and 27.8%, while GPT-6.3 Astra stayed above 90% in all three settings though its mean time rose from 35.0 to 70.3 minutes. Removing camera calibration alone cost Kimi, Hy4 and Hy4 Flash 48.1% to 86.8%. The team itself wrote that basic observation and accurate camera calibration matter more than many high-level tools.\n\nThe limits are clear too. This is a technical blog post that has not been peer reviewed, and every result comes from simulation. As of December 29, Tencent Hunyuan's GitHub organization has no Hypa repository; code, weights, licence and real-robot results are not public. RoboDojo's public repository describes 42 simulation tasks while Tencent evaluated 54, and the post does not say whether the 'unseen robot' is a different arm or a different gripper. The team names real-robot validation and large-scale reinforcement learning as next steps.\n\n## Korea will buy 1,400 robots publicly next year\n\nKorean policy weight sits on the robot body and data. On December 23 the Ministry of Trade, Industry and Energy announced an 'AI robot fast-track strategy': 1,400 robots in a cross-ministry public purchase in 2027 (about 310 billion won) with mandatory domestic parts. It adds 295 billion won for a data factory (2027-2031) and 100 billion won for core-part R&D (2027-2029). The same release said last year's domestic humanoid output was 140 units against China's 11,000, and the public-purchase share was 0% in Korea and 45% in China.\n\nThe rules are still waiting for a standard. On December 28, Electronic Times reported that the domestic-humanoid recognition standard will not appear until early next year; some in the industry expect a local-content rate of 60-70%. The same article cites the US FCC's July addition of foreign-made advanced robots, including humanoids, to its national-security threat list as background.\n\nThe hint Hypa offers Korea is on the software layer: a way to test robot manipulation by attaching five tools to a coding-agent scaffold already in use, without building new robot hardware. But the results stay in simulation, a different layer from the performance of the 1,400 robots going into public sites next year.\n\n| Step | Check today | Where |\n| --- | --- | --- |\n| 1 | Confirm the research post states the results are simulation | hunyuan.tencent.com/research/hypa (2026-12-27) |\n| 2 | Check whether the GitHub Tencent-Hunyuan org has a Hypa repo, weights or licence (0 results on Dec 29) | github.com/Tencent-Hunyuan |\n| 3 | Check whether Hy4-Hypa appears on the RoboDojo leaderboard | RoboDojo public repo and leaderboard |\n| 4 | Ask a robot vendor for real-robot success, intervention and recovery figures, not simulation | vendor technical material |\n| 5 | Check domestic-part and localisation rules in the 2027 public-purchase notice (standard due early next year) | MOTIE · Electronic Times (2026-12-28) |\n\nThe last numbers this article checked are 400,000 training trajectories and the 64.7% mean. Both are Tencent's own measurements, in simulation. If you are holding a robot quotation, first ask whether the success rate is from simulation or the field. The first checkpoint is whether a Hypa repository appears at github.com/Tencent-Hunyuan.\n\n### Frequently asked questions\n\n**Q. Did Hypa drive a real robot?**\nA. No. Every result Tencent published comes from simulators such as RoboDojo, RoboTwin 2.0 and RoboCasa365, and the team names real-robot validation as the next step. No real-robot score was public as of December 29.\n\n**Q. Can I drive a robot with just a Claude Code or Codex subscription?**\nA. Not yet. Hypa is a research framework that reuses the coding-agent scaffold, and as of December 29 there is no Hypa repository, Hy4-Hypa weights or licence in Tencent Hunyuan's GitHub organization. Tencent has only stated a plan to open-source it.\n\n**Q. What conditions do the 34.0% and 64.7% figures come from?**\nA. They are mean pass@1 success rates for Hy4 Base and Hy4-Hypa on RoboDojo (162 scenes) and RoboTwin 2.0 C2R (100 scenes) under the same privilege-free Hypa interface: a 512k context, up to 50 images, six hours per scene and up to 300-400 turns.\n\n**Q. What does 46% on an unseen robot mean?**\nA. Hy4-Hypa, trained only on fixed dual-arm tabletop robots, raised success on RoboCasa365, a mobile single-arm kitchen simulator with no training samples, from 23% to 46% across 50 atomic and 50 composite tasks. Atomic tasks rose from 36% to 66% and composite from 10% to 26%; more than half still failed.\n\n**Q. Did Tencent beat the frontier models?**\nA. No. In the values explainX read off Tencent's chart, GPT-6.3 Astra scored 90.7% on RoboDojo, Claude Fable 5.2 94.0% on RoboTwin 2.0, and Gemini 4 Neon 82.7% and 75.0%, higher than Hy4-Hypa (62.3%, 67.0%).",
+  "factCheck": {
+   "title": "Fact check & sources",
+   "note": "Primary source: Tencent Hunyuan research post \"Hypa: 拓展物理世界智能体\" (hunyuan.tencent.com/research/hypa, posted 2026-12-27) — Hypa (Hunyuan Physical Agent, a Robot-Use Agent) has four layers: model, harness, embodiment and physical scene; the existing coding-agent harness (Claude Code, Codex) is kept unchanged and only a tool layer is added; five tools (/spec, /status, /observe, /act, /finish); simulator privilege (true object pose, task-complete flag) is hidden; Tool Mode and Code Mode (borrowing Anthropic's Programmatic Tool Calling, 2025-11-24; most evaluations in Code Mode); AutoRoboTask (Taxonomy Synth forward, Any2Sim reverse; Harbor format; three automatic checks for physical feasibility, goal alignment, reliable scoring); Hy4 Base plus 300k general agent trajectories (Coding, Working, Computer Use) and 100k RUA trajectories -> Hy4-Hypa; tasks sharing semantics or scenes with the test sets excluded; RoboDojo 54 tasks x 3 layouts = 162 scenes, up to 400 turns; RoboTwin 2.0 C2R 50 tasks x 2 seeds = 100 scenes, up to 300 turns; 512k context, up to 50 images, multiple actions per turn, 6 hours per scene, pass@1; seven frontier models compared (GPT-6.3 Astra=Codex, Claude Fable 5.2=Claude Code, Gemini 4 Neon=AGY); 34.0->64.7% (RoboDojo 24.1->62.3, RoboTwin 44.0->67.0); tokens per scene 14.03M->4.76M (-66%), cost per task $1.28->$0.52 (-59%); 32 RoboDojo scenes where both succeeded with Codex: median turns 66->18, median time 23.7->11.9 min; RoboCasa365 (mobile single-arm kitchen, zero training samples) 50 atomic + 50 composite tasks 23->46%; ablations (removing depth only <=25% drop; removing calibration 48.1-86.8% drop for Kimi, Hy4, Hy4 Flash, GPT-6.2 Astra median time 14.9->30.2 min; extra geometry tools -10.4 to +7.9%; removing wrist camera: GPT-6.2 Astra and Kimi <2% drop, Hy4 +5.3%; hiding robot description: Hy4 family about 30% drop; code-as-policy vs physical intuition: Hy4-Hypa's lead over DeepSeek V4.1 Flash grows from 5.5 to 16.1 percentage points; harshest no-tool setting 31 scenes only Hy4-Hypa succeeded, 5 only DeepSeek; GPT-6.3 Astra above 90% in all three settings but mean rounds 80.6->107.1->122.6 and mean time 35.0->56.4->70.3 min); next steps real-robot validation, broader tasks, large-scale RL. X @TencentHunyuan (2026-12-28): 34.0->64.7% on RoboDojo-Sim & RoboTwin 2.0; 23->46% on an unseen robot; coding agent harness + 5 robot tools; follow-ups: RoboCasa365 atomic 36->66%, composite 10->26%, overall 23->46%; with calibration, depth and code execution removed, lead over DeepSeek V4.1 Flash 5.5->16.1pp. explainX chart reading (2026-12-28): GPT-6.3 Astra 90.7/74.0, Claude Fable 5.2 82.7/94.0, Gemini 4 Neon 82.7/75.0, Hy4-Hypa 62.3/67.0, DeepSeek V4.1 Flash 56.8/60.0, Qwen4-Max 24.7/40.0, Kimi K3.1 Pro 40.7/45.0, GLM 5.4 43.2/42.0, Hy4 24.1/44.0; general: Terminal-Bench 4.1 CPU 20.00->21.43%, internal E-Bench 2.0 55.13->74.68%, Agents' Last Exam v1.1 30.42->26.72%; ablation chart 62.3->34.6->27.8%. Reporting: Pandaily (12-29), TechNode (12-29), superobserver (12-28), xerj (12-28), nextfor (12-29), OrigoTech (12-29; RoboDojo public repo lists 42 simulation tasks vs Tencent's 54; no real-robot score; no weights or licence). RoboDojo GitHub README (updated 2026-12-01): 42 simulation tasks and 18 real-world tasks, public leaderboard. Korea: MOTIE press release (2026-12-23) 'AI robot fast-track strategy' — 2027 cross-ministry public purchase of 1,400 robots (310 billion won), mandatory domestic parts, data factory 295 billion won (2027-2031), core-part R&D 100 billion won (2027-2029), last year's domestic humanoid output 140 units vs China's 11,000, public-purchase share 0% vs 45%, private demonstration subsidies 80.9 billion won (MOTIE) and 50 billion won (Ministry of SMEs). Electronic Times (2026-12-28): domestic-humanoid recognition standard expected early next year, some in industry expect 60-70% local content, US FCC added foreign-made advanced robots in July to its national-security threat list. Cover: a photorealistic image generated for this article with the images command (robot arm, laptop, wooden blocks, monitor), no text or watermark, 1600x900 (resized from 1344x756 at 16:9). Chart: made in-house (Pretendard). Limits: all results are simulation from a non-peer-reviewed technical blog; as of 12-29 no Hypa repository in the GitHub Tencent-Hunyuan org (API search 0 results), no code, weights, licence or real-robot results; the 'unseen robot' is not defined; per-model and general-capability figures are explainX chart readings.",
+   "confirmed": [],
+   "unconfirmed": [],
+   "sources": [
+    {
+     "name": "Tencent Hunyuan — Hypa: 拓展物理世界智能体 (research post)",
+     "url": "https://hunyuan.tencent.com/research/hypa",
+     "note": "Posted 2026-12-27, Hypa Team. Hypa (Hunyuan Physical Agent) 4 layers, Claude Code/Codex harness kept, 5 tools (/spec, /status, /observe, /act, /finish), no privileged info, Tool/Code Mode, AutoRoboTask, 300k+100k trajectories, RoboDojo 162 scenes and RoboTwin 2.0 C2R 100 scenes, 512k, 50 images, 6h, pass@1, 34.0->64.7%, 14.03M->4.76M tokens (-66%), $1.28->$0.52 (-59%), 32 scenes median 66->18 rounds and 23.7->11.9 min, RoboCasa365 23->46%, ablations, next: real-robot validation."
+    },
+    {
+     "name": "Tencent Hunyuan — Hypa: Scaling Agents to the Physical World (English version)",
+     "url": "https://hunyuan.tencent.com/en/research/hypa",
+     "note": "English version of the same research post. HTTP 200 confirmed (2026-12-29)."
+    },
+    {
+     "name": "Tencent Hunyuan (@TencentHunyuan) — X post",
+     "url": "https://x.com/TencentHunyuan/status/2137539261385826754",
+     "note": "\"Meet Hypa: scaling digital agents into the physical world. 34.0→64.7% on RoboDojo-Sim & RoboTwin 2.0; 23→46% on an unseen robot. Reuse coding agent harness + 5 robot tools. Let coding agents build simulation environments at scale.\" Follow-ups: RoboCasa365 atomic 36→66%, composite 10→26%, overall 23→46%; lead over DeepSeek V4.1 Flash 5.5→16.1pp with calibration, depth and code execution removed."
+    },
+    {
+     "name": "Aligned News — Tencent Hunyuan introduces Hypa, lifting robot-task success from 34.0% to 64.7%",
+     "url": "https://alignednews.com/stories/pulse-x-2137539261385826754",
+     "note": "Quotes the X post (2026-12-28 13:20 UTC)."
+    },
+    {
+     "name": "superobserver.ai — Tencent Hunyuan introduces Hypa robot-use agent framework",
+     "url": "https://superobserver.ai/story/tencent-hunyuan-hypa-robot-use-agents-coding-agent-harness/",
+     "note": "X post and blog summary: RoboDojo 24.1->62.3%, RoboTwin 44.0->67.0%, mean 34.0->64.7%, cost $1.28->$0.52, 300K+100K, AutoRoboTask, simulation only, real-robot tests next."
+    },
+    {
+     "name": "explainX — Tencent Hypa: A Coding-Agent Harness for Robots, Claimed 34.0 to 64.7%",
+     "url": "https://explainx.ai/blog/tencent-hypa-robot-use-agent-robodojo-62-3-claimed-vs-verified-december-2026",
+     "note": "Chart reading: GPT-6.3 Astra 90.7/74.0, Claude Fable 5.2 82.7/94.0, Gemini 4 Neon 82.7/75.0, Hy4-Hypa 62.3/67.0, DeepSeek V4.1 Flash 56.8/60.0, Qwen4-Max 24.7/40.0, Kimi K3.1 Pro 40.7/45.0, GLM 5.4 43.2/42.0, Hy4 24.1/44.0; general Terminal-Bench 4.1 CPU 20.00->21.43%, internal E-Bench 2.0 55.13->74.68%, Agents' Last Exam v1.1 30.42->26.72%; ablation 62.3->34.6->27.8%; no repo or paper."
+    },
+    {
+     "name": "XERJ — Tencent Hypa: Robot Agent Planner, 5 Tools, 64.7%",
+     "url": "https://xerj.org/science/tencent-hypa-robot-agent-five-tools",
+     "note": "Table of the five tools, Tool Mode and Code Mode, RoboDojo 24.1->62.3%, RoboTwin 44.0->67.0%, mean 34.0->64.7%, RoboCasa365 23->46%, $1.28->$0.52, 32 scenes median 66->18 rounds, 23.7->11.9 min."
+    },
+    {
+     "name": "Pandaily — Tencent Hunyuan Releases Hypa, Letting Coding Agents Control Robots Through Five Interfaces",
+     "url": "https://pandaily.com/tencent-hunyuan-hypa-physical-agent-hy4-hypa-robot-control",
+     "note": "Five tools in detail, AutoRoboTask, 300k+100k, 34.0->64.7% (+30.7pp), tokens 14.03M->4.76M (-66%), $1.28->$0.52 (-59%), RoboCasa365 23->46%, open-source plan, real-robot validation next."
+    },
+    {
+     "name": "TechNode — Tencent adapts Claude Code and Codex frameworks to control robots",
+     "url": "https://technode.com/2026/12/29/tencent-adapts-claude-code-and-codex-frameworks-to-control-robots/",
+     "note": "2026-12-29 06:19 UTC. Five tools, 300k general + 100k robot trajectories, average task completion +30.7pp, tokens about 66% lower."
+    },
+    {
+     "name": "nextfor.ai — Tencent Hunyuan's Hypa points Claude Code and Codex at robots",
+     "url": "https://www.nextfor.ai/news/tencent-hunyuan-hypa-physical-agent-framework",
+     "note": "Limits: no third-party replication, simulation only, 'unseen robot' not defined, licence and weight release unclear."
+    },
+    {
+     "name": "OrigoTech — Tencent Hypa brings coding agents to robots, with 64.7% simulated success",
+     "url": "https://origotech.dev/articles/tencent-hypa-coding-agents-robot-simulation/",
+     "note": "RoboDojo public repo lists 42 simulation tasks (Tencent used 54), the 32-scene timing numbers are a selected subset, cost covers tokens only, no real-robot score, no weights or code or licence as of 12-29."
+    },
+    {
+     "name": "RoboDojo — GitHub repository (README)",
+     "url": "https://github.com/RoboDojo-Benchmark/RoboDojo",
+     "note": "42 simulation tasks and 18 real-world tasks, five capability dimensions, leaderboard. README updated 2026-12-01 (RoboDojo Verified)."
+    },
+    {
+     "name": "RoboDojo — Leaderboard",
+     "url": "https://robodojo-benchmark.com/leaderboard",
+     "note": "Public leaderboard. No Hy4-Hypa entry found on 2026-12-29."
+    },
+    {
+     "name": "RoboTwin — Leaderboard",
+     "url": "https://robotwin-platform.github.io/leaderboard.html",
+     "note": "RoboTwin 2.0 leaderboard page (HTTP 200 confirmed)."
+    },
+    {
+     "name": "RoboCasa — official site",
+     "url": "https://robocasa.ai/",
+     "note": "RoboCasa365 mobile single-arm kitchen simulation benchmark page (HTTP 200 confirmed)."
+    },
+    {
+     "name": "GitHub — Tencent-Hunyuan organization",
+     "url": "https://github.com/Tencent-Hunyuan",
+     "note": "Checked 2026-12-29: no Hypa repository in the org list. GitHub Search API (q=hypa org:Tencent-Hunyuan) total_count 0."
+    },
+    {
+     "name": "Anthropic — Introducing advanced tool use for Claude (Programmatic Tool Calling)",
+     "url": "https://www.anthropic.com/research/advanced-tool-use",
+     "note": "Cited as footnote 4 in the Tencent Hunyuan post; the programmatic tool calling that Hypa's Code Mode draws on."
+    },
+    {
+     "name": "Anthropic — Claude plays robotics",
+     "url": "https://www.anthropic.com/research/claude-plays-robotics",
+     "note": "Footnote 1 in the Tencent Hunyuan post."
+    },
+    {
+     "name": "OpenAI — GPT-6 Astra: A new generation of intelligence",
+     "url": "https://openai.com/index/gpt-6-astra/",
+     "note": "Footnote 2 in the Tencent Hunyuan post; the GPT-6.3 Astra family in the evaluation list."
+    },
+    {
+     "name": "RoboProbe — An Unexpected Robot Policy: Early Evaluations of GPT-6 Astra on RoboDojo and Beyond",
+     "url": "https://roboprobe.org/blog/gpt-6-astra-eval/",
+     "note": "Footnote 3 in the Tencent Hunyuan post."
+    },
+    {
+     "name": "Tencent Hunyuan — Hyra 2.0",
+     "url": "https://hunyuan.tencent.com/research/hyra2",
+     "note": "The Hypa post names it as an earlier example of tool-layer design."
+    },
+    {
+     "name": "MOTIE — 'Daegu, leaping to the core axis of the robot industry' (press release)",
+     "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172584/view",
+     "note": "2026-12-23. 'AI robot fast-track strategy': 2027 cross-ministry robot public purchase of 1,400 units and 310 billion won with mandatory domestic parts; data factory 295 billion won (2027-2031); core-part R&D 100 billion won (2027-2029); private demonstration subsidies 80.9 billion won (MOTIE) and 50 billion won (Ministry of SMEs); last year's domestic humanoid output 140 units vs China's 11,000; public-purchase share 0% vs 45%; Daegu-Gyeongbuk special zone and a 1.2 trillion won investment MOU."
+    },
+    {
+     "name": "Financial News — Government buys 1,400 Korean robots; 1.2 trillion won robot investment in Daegu",
+     "url": "https://www.fnnews.com/news/202612231058445171",
+     "note": "2026-12-23 14:20. 1,400 units and 310 billion won, 140 vs 11,000 units, 0% vs 45%, data factory 295 billion won, core parts 100 billion won."
+    },
+    {
+     "name": "Newsis — 1.2 trillion won robot investment pact in Daegu; government to buy 1,400 robots next year",
+     "url": "https://www.newsis.com/view/NISX20261223_0003920576",
+     "note": "2026-12-23 14:20. Same press release confirmed."
+    },
+    {
+     "name": "Etoday — 1.2 trillion won robot investment in Daegu; government starts AI robot fast-track strategy",
+     "url": "https://www.etoday.co.kr/news/view/2664495",
+     "note": "2026-12-23 14:20. Same press release confirmed."
+    },
+    {
+     "name": "Electronic Times — Domestic humanoid standard slips past the year-end; industry asks for speed",
+     "url": "https://www.etnews.com/20261228000290",
+     "note": "2026-12-28 14:23. Domestic-humanoid recognition standard expected early next year; some in industry expect 60-70% local content; MOTIE's Dec 23 'AI robot fast-track strategy' of 310 billion won and 1,400 units; the US FCC added foreign-made advanced robots in July to its national-security threat list."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "Tencent Hunyuan — Hypa: 拓展物理世界智能体 (research post)",
+    "url": "https://hunyuan.tencent.com/research/hypa",
+    "note": "Posted 2026-12-27, Hypa Team. Hypa (Hunyuan Physical Agent) 4 layers, Claude Code/Codex harness kept, 5 tools (/spec, /status, /observe, /act, /finish), no privileged info, Tool/Code Mode, AutoRoboTask, 300k+100k trajectories, RoboDojo 162 scenes and RoboTwin 2.0 C2R 100 scenes, 512k, 50 images, 6h, pass@1, 34.0->64.7%, 14.03M->4.76M tokens (-66%), $1.28->$0.52 (-59%), 32 scenes median 66->18 rounds and 23.7->11.9 min, RoboCasa365 23->46%, ablations, next: real-robot validation."
+   },
+   {
+    "name": "Tencent Hunyuan — Hypa: Scaling Agents to the Physical World (English version)",
+    "url": "https://hunyuan.tencent.com/en/research/hypa",
+    "note": "English version of the same research post. HTTP 200 confirmed (2026-12-29)."
+   },
+   {
+    "name": "Tencent Hunyuan (@TencentHunyuan) — X post",
+    "url": "https://x.com/TencentHunyuan/status/2137539261385826754",
+    "note": "\"Meet Hypa: scaling digital agents into the physical world. 34.0→64.7% on RoboDojo-Sim & RoboTwin 2.0; 23→46% on an unseen robot. Reuse coding agent harness + 5 robot tools. Let coding agents build simulation environments at scale.\" Follow-ups: RoboCasa365 atomic 36→66%, composite 10→26%, overall 23→46%; lead over DeepSeek V4.1 Flash 5.5→16.1pp with calibration, depth and code execution removed."
+   },
+   {
+    "name": "Aligned News — Tencent Hunyuan introduces Hypa, lifting robot-task success from 34.0% to 64.7%",
+    "url": "https://alignednews.com/stories/pulse-x-2137539261385826754",
+    "note": "Quotes the X post (2026-12-28 13:20 UTC)."
+   },
+   {
+    "name": "superobserver.ai — Tencent Hunyuan introduces Hypa robot-use agent framework",
+    "url": "https://superobserver.ai/story/tencent-hunyuan-hypa-robot-use-agents-coding-agent-harness/",
+    "note": "X post and blog summary: RoboDojo 24.1->62.3%, RoboTwin 44.0->67.0%, mean 34.0->64.7%, cost $1.28->$0.52, 300K+100K, AutoRoboTask, simulation only, real-robot tests next."
+   },
+   {
+    "name": "explainX — Tencent Hypa: A Coding-Agent Harness for Robots, Claimed 34.0 to 64.7%",
+    "url": "https://explainx.ai/blog/tencent-hypa-robot-use-agent-robodojo-62-3-claimed-vs-verified-december-2026",
+    "note": "Chart reading: GPT-6.3 Astra 90.7/74.0, Claude Fable 5.2 82.7/94.0, Gemini 4 Neon 82.7/75.0, Hy4-Hypa 62.3/67.0, DeepSeek V4.1 Flash 56.8/60.0, Qwen4-Max 24.7/40.0, Kimi K3.1 Pro 40.7/45.0, GLM 5.4 43.2/42.0, Hy4 24.1/44.0; general Terminal-Bench 4.1 CPU 20.00->21.43%, internal E-Bench 2.0 55.13->74.68%, Agents' Last Exam v1.1 30.42->26.72%; ablation 62.3->34.6->27.8%; no repo or paper."
+   },
+   {
+    "name": "XERJ — Tencent Hypa: Robot Agent Planner, 5 Tools, 64.7%",
+    "url": "https://xerj.org/science/tencent-hypa-robot-agent-five-tools",
+    "note": "Table of the five tools, Tool Mode and Code Mode, RoboDojo 24.1->62.3%, RoboTwin 44.0->67.0%, mean 34.0->64.7%, RoboCasa365 23->46%, $1.28->$0.52, 32 scenes median 66->18 rounds, 23.7->11.9 min."
+   },
+   {
+    "name": "Pandaily — Tencent Hunyuan Releases Hypa, Letting Coding Agents Control Robots Through Five Interfaces",
+    "url": "https://pandaily.com/tencent-hunyuan-hypa-physical-agent-hy4-hypa-robot-control",
+    "note": "Five tools in detail, AutoRoboTask, 300k+100k, 34.0->64.7% (+30.7pp), tokens 14.03M->4.76M (-66%), $1.28->$0.52 (-59%), RoboCasa365 23->46%, open-source plan, real-robot validation next."
+   },
+   {
+    "name": "TechNode — Tencent adapts Claude Code and Codex frameworks to control robots",
+    "url": "https://technode.com/2026/12/29/tencent-adapts-claude-code-and-codex-frameworks-to-control-robots/",
+    "note": "2026-12-29 06:19 UTC. Five tools, 300k general + 100k robot trajectories, average task completion +30.7pp, tokens about 66% lower."
+   },
+   {
+    "name": "nextfor.ai — Tencent Hunyuan's Hypa points Claude Code and Codex at robots",
+    "url": "https://www.nextfor.ai/news/tencent-hunyuan-hypa-physical-agent-framework",
+    "note": "Limits: no third-party replication, simulation only, 'unseen robot' not defined, licence and weight release unclear."
+   },
+   {
+    "name": "OrigoTech — Tencent Hypa brings coding agents to robots, with 64.7% simulated success",
+    "url": "https://origotech.dev/articles/tencent-hypa-coding-agents-robot-simulation/",
+    "note": "RoboDojo public repo lists 42 simulation tasks (Tencent used 54), the 32-scene timing numbers are a selected subset, cost covers tokens only, no real-robot score, no weights or code or licence as of 12-29."
+   },
+   {
+    "name": "RoboDojo — GitHub repository (README)",
+    "url": "https://github.com/RoboDojo-Benchmark/RoboDojo",
+    "note": "42 simulation tasks and 18 real-world tasks, five capability dimensions, leaderboard. README updated 2026-12-01 (RoboDojo Verified)."
+   },
+   {
+    "name": "RoboDojo — Leaderboard",
+    "url": "https://robodojo-benchmark.com/leaderboard",
+    "note": "Public leaderboard. No Hy4-Hypa entry found on 2026-12-29."
+   },
+   {
+    "name": "RoboTwin — Leaderboard",
+    "url": "https://robotwin-platform.github.io/leaderboard.html",
+    "note": "RoboTwin 2.0 leaderboard page (HTTP 200 confirmed)."
+   },
+   {
+    "name": "RoboCasa — official site",
+    "url": "https://robocasa.ai/",
+    "note": "RoboCasa365 mobile single-arm kitchen simulation benchmark page (HTTP 200 confirmed)."
+   },
+   {
+    "name": "GitHub — Tencent-Hunyuan organization",
+    "url": "https://github.com/Tencent-Hunyuan",
+    "note": "Checked 2026-12-29: no Hypa repository in the org list. GitHub Search API (q=hypa org:Tencent-Hunyuan) total_count 0."
+   },
+   {
+    "name": "Anthropic — Introducing advanced tool use for Claude (Programmatic Tool Calling)",
+    "url": "https://www.anthropic.com/research/advanced-tool-use",
+    "note": "Cited as footnote 4 in the Tencent Hunyuan post; the programmatic tool calling that Hypa's Code Mode draws on."
+   },
+   {
+    "name": "Anthropic — Claude plays robotics",
+    "url": "https://www.anthropic.com/research/claude-plays-robotics",
+    "note": "Footnote 1 in the Tencent Hunyuan post."
+   },
+   {
+    "name": "OpenAI — GPT-6 Astra: A new generation of intelligence",
+    "url": "https://openai.com/index/gpt-6-astra/",
+    "note": "Footnote 2 in the Tencent Hunyuan post; the GPT-6.3 Astra family in the evaluation list."
+   },
+   {
+    "name": "RoboProbe — An Unexpected Robot Policy: Early Evaluations of GPT-6 Astra on RoboDojo and Beyond",
+    "url": "https://roboprobe.org/blog/gpt-6-astra-eval/",
+    "note": "Footnote 3 in the Tencent Hunyuan post."
+   },
+   {
+    "name": "Tencent Hunyuan — Hyra 2.0",
+    "url": "https://hunyuan.tencent.com/research/hyra2",
+    "note": "The Hypa post names it as an earlier example of tool-layer design."
+   },
+   {
+    "name": "MOTIE — 'Daegu, leaping to the core axis of the robot industry' (press release)",
+    "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172584/view",
+    "note": "2026-12-23. 'AI robot fast-track strategy': 2027 cross-ministry robot public purchase of 1,400 units and 310 billion won with mandatory domestic parts; data factory 295 billion won (2027-2031); core-part R&D 100 billion won (2027-2029); private demonstration subsidies 80.9 billion won (MOTIE) and 50 billion won (Ministry of SMEs); last year's domestic humanoid output 140 units vs China's 11,000; public-purchase share 0% vs 45%; Daegu-Gyeongbuk special zone and a 1.2 trillion won investment MOU."
+   },
+   {
+    "name": "Financial News — Government buys 1,400 Korean robots; 1.2 trillion won robot investment in Daegu",
+    "url": "https://www.fnnews.com/news/202612231058445171",
+    "note": "2026-12-23 14:20. 1,400 units and 310 billion won, 140 vs 11,000 units, 0% vs 45%, data factory 295 billion won, core parts 100 billion won."
+   },
+   {
+    "name": "Newsis — 1.2 trillion won robot investment pact in Daegu; government to buy 1,400 robots next year",
+    "url": "https://www.newsis.com/view/NISX20261223_0003920576",
+    "note": "2026-12-23 14:20. Same press release confirmed."
+   },
+   {
+    "name": "Etoday — 1.2 trillion won robot investment in Daegu; government starts AI robot fast-track strategy",
+    "url": "https://www.etoday.co.kr/news/view/2664495",
+    "note": "2026-12-23 14:20. Same press release confirmed."
+   },
+   {
+    "name": "Electronic Times — Domestic humanoid standard slips past the year-end; industry asks for speed",
+    "url": "https://www.etnews.com/20261228000290",
+    "note": "2026-12-28 14:23. Domestic-humanoid recognition standard expected early next year; some in industry expect 60-70% local content; MOTIE's Dec 23 'AI robot fast-track strategy' of 310 billion won and 1,400 units; the US FCC added foreign-made advanced robots in July to its national-security threat list."
+   }
+  ]
+ },
+ {
   "id": "china-korea-tariff-936-88-pe-3-0-20261229",
   "category": "trade",
   "title": "PE's 3% starts at $3,800 — China's 936 lines, Korea's 88",

@@ -1,5 +1,312 @@
 [
  {
+  "id": "tencent-hypa-claude-code-robot-647-20261229",
+  "category": "ai",
+  "title": "腾讯 'Hypa'——用 Claude Code 把机器人成功率提到 34.0%→64.7%",
+  "deck": "从 34.0% 到 64.7%，从 1,403 万 Token 到 476 万 Token，从 1.28 美元到 0.52 美元。本文梳理腾讯混元把 Claude Code、Codex 的运行框架直接接到机器人上的研究框架 Hypa，看模拟机器人操作的成功率与成本变了多少，以及这些数字还没有量到什么。",
+  "date": "2026-12-29",
+  "sample": false,
+  "author": "INSIGHT BRIEF 编辑部",
+  "authorRole": "AI·科技组",
+  "publishedAt": "2026-12-29T23:45:00+09:00",
+  "readMinutes": 6,
+  "tags": [
+   "腾讯",
+   "混元",
+   "Hypa",
+   "Hy4-Hypa",
+   "机器人",
+   "编程智能体",
+   "Claude Code",
+   "Codex",
+   "RoboDojo",
+   "RoboTwin"
+  ],
+  "views": 0,
+  "featured": false,
+  "cover": {
+   "label": "AI·科技 · 腾讯 Hypa",
+   "word": "64.7%"
+  },
+  "coverImage": "/assets/img/articles/tencent-hypa-claude-code-robot-647-20261229.jpg",
+  "summary": [
+   "腾讯混元发布机器人智能体框架 Hypa，原样复用 Claude Code、Codex 的运行框架。",
+   "模拟机器人操作成功率从 34.0% 升到 64.7%，每任务成本从 1.28 美元降到 0.52 美元。",
+   "但所有成绩均来自模拟，前沿模型仍更高，真机验证是下一步。"
+  ],
+  "body": "不重新教机器人，只把写软件用的 AI 智能体运行框架直接接到机器人上，能走多远？腾讯混元 12 月 27 日发布研究文章《Hypa: Scaling Agents to the Physical World》，公开了机器人用智能体 Hypa（Hunyuan Physical Agent）。它不改动 Claude Code、Codex 等编程智能体的运行框架（Harness），只增加五个与机器人交互的工具。在这个框架上进一步训练的 Hy4-Hypa，在两项模拟机器人操作评测中的平均成功率从 34.0% 升到 64.7%，团队这样写道。本文梳理这些数字量的是什么，以及真实机器人上还有什么尚未确认。\n\n![实验台上立着一台灰色协作机械臂，旁边是打开的笔记本电脑；前方放着一碗木块，后方显示器上显示着代码。](/assets/img/articles/tencent-hypa-claude-code-robot-647-20261229.jpg)\n\n## 给机器人的工具只有五个\n\nHypa 分为四层：模型、运行框架（Harness）、机器人本体（Embodiment）与物理场景（Physical Scene）。原有编程智能体运行框架的工作方式不变，只把连接机器人这一段交给工具层。工具一共五个：/spec、/status、/observe、/act、/finish。\n\n/spec 返回机械臂数量与自由度、相机参数、动作范围等固定信息；/status 返回末端位姿、关节角与夹爪开合；/observe 给出相机图像、毫米单位的深度以及像素到三维点的换算；/act 批量执行末端位姿或关节角目标，出错时停止后续命令并把错误返回给智能体；/finish 由智能体自行宣告成功、失败或中止。\n\n约束有两条。机器人自己能观测到的值全部交给模型，但模拟器才知道的真实物体位姿和任务是否完成被隐藏。模型必须仅凭相机画面和推理判断任务是否完成。调用方式有两种：传统工具调用（Tool Mode）与用代码组合多个工具（Code Mode），评测大多采用 Code Mode。\n\n> \"物理世界不需要一套与数字世界割裂的新智能，而是通用数字智能体能力的自然外延。\"\n> — 腾讯混元 Hypa 团队，《Hypa: 拓展物理世界智能体》，2026年12月27日\n\n## 40万条训练轨迹由编程智能体生成\n\nHy4-Hypa 从 Hy4 Base 出发，混合 30 万条通用智能体轨迹与 10 万条机器人操作轨迹训练而成。团队称已排除与测试集语义或场景相同的任务。相当一部分机器人数据来自名为 AutoRoboTask 的合成流水线。\n\nAutoRoboTask 有两条路径：按分类体系正向生成任务的 Taxonomy Synth，以及从演示反向重建模拟环境的 Any2Sim。编程智能体负责搭建场景、提高任务难度并编写评分代码。任务被打包成 Harbor 格式，必须通过物理可行性、目标一致性与评分可靠性三项自动检查。\n\n评测在两个模拟器上进行。RoboDojo：54 项任务 × 3 种布局 = 162 个场景，最多 400 轮。RoboTwin 2.0 C2R：50 项任务 × 2 个随机种子 = 100 个场景，最多 300 轮。共同条件为 512k 上下文、最多 50 张图像、每轮可提交多个动作、每个场景限时 6 小时，成绩为 pass@1。另有 7 个前沿模型在同样条件下比较，GPT-6.3 Astra 用 Codex，Claude Fable 5.2 用 Claude Code，Gemini 4 Neon 用 AGY。\n\n| 评测 | Hy4 | Hy4-Hypa | 场景数 | 基准日 |\n| --- | --- | --- | --- | --- |\n| RoboDojo | 24.1% | 62.3% | 162 | 2026-12-27 |\n| RoboTwin 2.0 C2R | 44.0% | 67.0% | 100 | 2026-12-27 |\n| 两项平均 | 34.0% | 64.7% | 262 | 2026-12-27 |\n| RoboCasa365（未训练的移动单臂） | 23% | 46% | 100 | 2026-12-27 |\n\n## 降得比成功率更狠的是 Token 和成本\n\n两项评测平均，成功率从 34.0% 升到 64.7%，提高 30.7 个百分点。每场景平均 Token 从 1,403 万降到 476 万，减少约 66%；每任务平均成本从 1.28 美元降到 0.52 美元，减少约 59%。为排除失败任务耗尽预算的影响，团队单独比较了 RoboDojo 中 Hy4 与 Hy4-Hypa 都用 Codex 成功的 32 个相同场景：中位交互轮数从 66 降到 18，中位耗时从 23.7 分钟降到 11.9 分钟。\n\n团队还公布了向未见机器人迁移的结果。只用固定双臂桌面机器人轨迹训练的模型，在没有任何训练样本的移动单臂厨房模拟器 RoboCasa365 上，把 50 项原子任务和 50 项复合任务的整体成功率从 23% 提到 46%。腾讯在 X 上另称，原子任务从 36% 升到 66%，复合任务从 10% 升到 26%。\n\n| 指标 | Hy4 | Hy4-Hypa | 变化 | 基准日 |\n| --- | --- | --- | --- | --- |\n| 每场景平均 Token | 1,403万 | 476万 | 约 −66% | 2026-12-27 |\n| 每任务平均成本 | 1.28美元 | 0.52美元 | 约 −59% | 2026-12-27 |\n| 中位交互轮数（32个场景） | 66 | 18 | −48 | 2026-12-27 |\n| 中位耗时（32个场景） | 23.7分 | 11.9分 | −11.8分 | 2026-12-27 |\n\n![图表：Hy4 与 Hy4-Hypa 的模拟机器人操作成功率（RoboDojo 24.1→62.3%、RoboTwin 2.0 44.0→67.0%、平均 34.0→64.7%），每场景 Token 1,403万→476万，每任务成本 1.28→0.52 美元。来源：腾讯混元（2026-12-27）。](/assets/img/articles/tencent-hypa-claude-code-robot-647-20261229-chart.png)\n\n## 前沿模型仍然更高\n\n按 explainX 对腾讯图表的读数（12 月 28 日），Hy4-Hypa 在 RoboDojo 为 62.3%、RoboTwin 2.0 为 67.0%，在中国模型中靠前；但 GPT-6.3 Astra 在 RoboDojo 为 90.7%，Claude Fable 5.2 在 RoboTwin 2.0 为 94.0%，Gemini 4 Neon 为 82.7% 与 75.0%。64.7% 的平均值仍与前沿模型相差约 20 个百分点。Hy4-Hypa 超过 Hy4 的幅度很大，但无法区分运行框架与后续训练各贡献了多少。\n\n通用能力也分科目。同一读数中，Agents' Last Exam v1.1 从 30.42% 降到 26.72%，Terminal-Bench 4.1 CPU 从 20.00% 升到 21.43%，内部 E-Bench 2.0 从 55.13% 升到 74.68%。\n\n拿掉辅助条件，差距拉大。在 RoboDojo 上依次去掉相机标定与深度图、再关闭代码执行，Hy4-Hypa 从 62.3% 降到 34.6%、27.8%；GPT-6.3 Astra 三种条件下都超过 90%，但平均耗时从 35.0 分钟增到 70.3 分钟。仅去掉相机标定时，Kimi、Hy4、Hy4 Flash 下降 48.1% 至 86.8%。团队自己写道，相比大量高层工具，基础观测与准确的相机标定更重要。\n\n局限也很清楚。这是未经同行评审的技术博客，所有成绩都来自模拟。截至 12 月 29 日，腾讯混元 GitHub 组织中没有 Hypa 仓库，代码、权重、许可与真机成绩都未公开。RoboDojo 公开仓库介绍 42 个模拟任务，而腾讯评测用了 54 个；\"未训练的机器人\"是不同机械臂还是不同夹爪，文中也未说明。团队把真机验证和大规模强化学习列为下一步。\n\n## 韩国明年将公共采购 1,400 台\n\n韩国政策的重点在机器人本体和数据。产业通商部 12 月 23 日公布《AI 机器人快速培育战略》：2027 年跨部门公共采购机器人 1,400 台（约 3,100 亿韩元），强制使用国产零部件；数据工厂 2027~2031 年 2,950 亿韩元，核心零部件研发 2027~2029 年 1,000 亿韩元。同一资料称，去年韩国人形机器人产量 140 台、中国 1.1 万台，公共采购占比韩国 0%、中国 45%。\n\n制度还在等标准。电子新闻 12 月 28 日报道，国产人形机器人认定标准预计要到明年初才出台，业界部分人士认为国产化率需达到 60~70%。同一报道提到，美国联邦通信委员会（FCC）7 月把海外生产的先进机器人（含人形机器人）列入国家安全威胁设备清单，也是制定标准的背景。\n\nHypa 给韩国的提示在软件层：不必造新的机器人硬件，只要在已在用的编程智能体运行框架上加五个工具，就能测试机器人操作。不过这项研究仍停留在模拟，与明年进入公共现场的 1,400 台的实际作业性能，还是不同层面的事。\n\n| 步骤 | 今天要确认的 | 在哪看 |\n| --- | --- | --- |\n| 1 | 确认研究原文写明成绩为模拟基准 | hunyuan.tencent.com/research/hypa（2026-12-27） |\n| 2 | 查 GitHub Tencent-Hunyuan 组织是否已上传 Hypa 仓库、权重、许可（12-29 检索 0 条） | github.com/Tencent-Hunyuan |\n| 3 | 查 RoboDojo 排行榜是否出现 Hy4-Hypa 条目 | RoboDojo 公开仓库与排行榜 |\n| 4 | 要求机器人供应商给出真机成功率、干预率、恢复时间，而非模拟数据 | 供应商技术资料 |\n| 5 | 在 2027 年公共采购公告中确认国产零部件与国产化标准（标准预计明年初确定） | 产业通商部、电子新闻（2026-12-28） |\n\n本文核对的最后两个数字是 40 万条训练轨迹（通用 30 万 + 机器人 10 万）与 64.7% 的平均成功率，两者都是腾讯自测、模拟基准。如果你正在看机器人报价单，先问供应商给出的成功率来自模拟还是现场。第一个确认点，是 github.com/Tencent-Hunyuan 上是否出现 Hypa 仓库。\n\n### 常见问题\n\n**Q. Hypa 动过真实的机器人吗？**\nA. 没有。腾讯公布的所有成绩都来自 RoboDojo、RoboTwin 2.0、RoboCasa365 等模拟器，团队把真机验证列为下一步。截至 12 月 29 日，真机成绩未公开。\n\n**Q. 只要有 Claude Code 或 Codex 订阅，就能操控机器人吗？**\nA. 还不能。Hypa 是复用编程智能体运行框架的研究框架，截至 12 月 29 日，腾讯混元 GitHub 组织没有 Hypa 仓库、Hy4-Hypa 权重或许可。腾讯只说明了开源计划。\n\n**Q. 34.0% 到 64.7% 是什么条件下的数字？**\nA. 是在同一无特权 Hypa 接口下，对 Hy4 Base 与 Hy4-Hypa 在 RoboDojo（162 个场景）和 RoboTwin 2.0 C2R（100 个场景）上测得的 pass@1 成功率平均值。条件为 512k 上下文、最多 50 张图像、每场景 6 小时、最多 300~400 轮。\n\n**Q. \"未训练的机器人上 46%\" 是什么意思？**\nA. 只用固定双臂桌面机器人训练的 Hy4-Hypa，在无训练样本的移动单臂厨房模拟器 RoboCasa365 上，把 50 项原子任务与 50 项复合任务的成功率从 23% 提到 46%；原子任务 36%→66%，复合任务 10%→26%，仍有一半以上失败。\n\n**Q. 腾讯超过了前沿模型吗？**\nA. 没有。在 explainX 对腾讯图表的读数中，GPT-6.3 Astra 在 RoboDojo 为 90.7%，Claude Fable 5.2 在 RoboTwin 2.0 为 94.0%，Gemini 4 Neon 为 82.7% 与 75.0%，都高于 Hy4-Hypa（62.3%、67.0%）。",
+  "factCheck": {
+   "title": "事实核查与来源",
+   "note": "一手资料：腾讯混元研究文章《Hypa: 拓展物理世界智能体》（hunyuan.tencent.com/research/hypa，2026-12-27）——Hypa（Hunyuan Physical Agent，Robot-Use Agent）分模型、运行框架、本体、物理场景四层；沿用 Claude Code、Codex 等编程智能体运行框架，只增加工具层；工具5个（/spec、/status、/observe、/act、/finish）；隐藏模拟器特权信息（真实物体位姿、任务是否完成）；Tool Mode 与 Code Mode（参考 Anthropic 的 Programmatic Tool Calling，2025-11-24，评测大多用 Code Mode）；AutoRoboTask（Taxonomy Synth 正向、Any2Sim 反向，Harbor 格式，物理可行性、目标一致、评分可靠三项自动检查）；Hy4 Base + 30万条通用轨迹 + 10万条机器人操作轨迹 → Hy4-Hypa，排除与测试集语义或场景相同的任务；RoboDojo 54项×3布局=162场景、最多400轮，RoboTwin 2.0 C2R 50项×2种子=100场景、最多300轮；512k 上下文、最多50张图像、每轮多动作、每场景6小时、pass@1；比较7个前沿模型（GPT-6.3 Astra=Codex、Claude Fable 5.2=Claude Code、Gemini 4 Neon=AGY）；34.0→64.7%（RoboDojo 24.1→62.3，RoboTwin 44.0→67.0）；每场景 Token 14.03M→4.76M（−66%），每任务成本 $1.28→$0.52（−59%）；两者都用 Codex 成功的32个 RoboDojo 场景中位轮数 66→18、中位时间 23.7→11.9 分钟；RoboCasa365（移动单臂厨房，零训练样本）50原子+50复合任务 23→46%；消融实验（仅去深度 ≤25% 下降；去标定时 Kimi、Hy4、Hy4 Flash 下降48.1~86.8%，GPT-6.2 Astra 中位时间 14.9→30.2 分钟；几何工具 −10.4~+7.9%；去腕部相机 GPT-6.2 Astra、Kimi <2%、Hy4 +5.3%；隐藏本体描述后 Hy4 系列约降30%；去标定、深度、代码执行后 Hy4-Hypa 相对 DeepSeek V4.1 Flash 领先从5.5扩大到16.1个百分点；最严格无工具设置31场景仅 Hy4-Hypa 完成、5场景仅 DeepSeek 完成；GPT-6.3 Astra 三种设置均超90%，但平均轮数 80.6→107.1→122.6、平均时间 35.0→56.4→70.3 分钟）；下一步真机验证、扩大任务、大规模强化学习。X @TencentHunyuan（2026-12-28）：34.0→64.7% on RoboDojo-Sim & RoboTwin 2.0；23→46% on an unseen robot；coding agent harness + 5 robot tools；后续：RoboCasa365 原子 36→66%、复合 10→26%、整体 23→46%；去标定、深度并关闭代码执行后相对 DeepSeek V4.1 Flash 领先 5.5→16.1pp。explainX 对图表的读数（2026-12-28）：GPT-6.3 Astra 90.7/74.0、Claude Fable 5.2 82.7/94.0、Gemini 4 Neon 82.7/75.0、Hy4-Hypa 62.3/67.0、DeepSeek V4.1 Flash 56.8/60.0、Qwen4-Max 24.7/40.0、Kimi K3.1 Pro 40.7/45.0、GLM 5.4 43.2/42.0、Hy4 24.1/44.0；通用能力：Terminal-Bench 4.1 CPU 20.00→21.43%、内部 E-Bench 2.0 55.13→74.68%、Agents' Last Exam v1.1 30.42→26.72%；消融图 62.3→34.6→27.8%。报道：Pandaily（12-29）、TechNode（12-29）、superobserver（12-28）、xerj（12-28）、nextfor（12-29）、OrigoTech（12-29；RoboDojo 公开仓库列42个模拟任务而腾讯用54个；无真机成绩；无权重、许可）。RoboDojo GitHub README（2026-12-01 更新）：42个模拟任务与18个真实任务、公开排行榜。韩国：产业通商部新闻稿（2026-12-23）《AI机器人快速培育战略》——2027年跨部门公共采购机器人1,400台（3,100亿韩元）、强制国产零部件，数据工厂2,950亿韩元（2027~2031）、核心零部件研发1,000亿韩元（2027~2029），去年韩国人形机器人产量140台、中国1.1万台，公共采购比重0% vs 45%，民间实证补助产业部809亿韩元、中小风险企业部500亿韩元。电子新闻（2026-12-28）：国产人形机器人认定标准预计明年初出台，业界部分认为国产化率需60~70%，美国 FCC 7月把海外生产的先进机器人列入国家安全威胁设备清单。封面：用 images 命令为本稿生成的写实风格图片（机械臂、笔记本电脑、木块、显示器），无文字、无水印，1600×900（原图1344×756，按16:9放大）。图表：自制（Pretendard）。局限：全部成绩来自未经同行评审的技术博客与模拟；12-29 时腾讯混元 GitHub 组织无 Hypa 仓库（API 检索0条），代码、权重、许可、真机成绩均未公开；“未训练的机器人”未说明具体机体；单个模型与通用能力数字为 explainX 的图表读数。",
+   "confirmed": [],
+   "unconfirmed": [],
+   "sources": [
+    {
+     "name": "腾讯混元——Hypa：拓展物理世界智能体（技术博客原文）",
+     "url": "https://hunyuan.tencent.com/research/hypa",
+     "note": "2026-12-27 发表，Hypa 团队。Hypa（Hunyuan Physical Agent）四层结构，沿用 Claude Code·Codex 运行框架，工具5个（/spec、/status、/observe、/act、/finish），不提供特权信息，Tool/Code Mode，AutoRoboTask，30万+10万条轨迹，RoboDojo 162场景·RoboTwin 2.0 C2R 100场景，512k、50张图、6小时、pass@1，34.0→64.7%，14.03M→4.76M Token（−66%），$1.28→$0.52（−59%），32场景中位66→18轮·23.7→11.9分，RoboCasa365 23→46%，消融实验，下一步真机验证。"
+    },
+    {
+     "name": "腾讯混元——Hypa: Scaling Agents to the Physical World（英文版）",
+     "url": "https://hunyuan.tencent.com/en/research/hypa",
+     "note": "同一技术博客的英文版。已确认 HTTP 200（2026-12-29）。"
+    },
+    {
+     "name": "腾讯混元（@TencentHunyuan）——X 帖文",
+     "url": "https://x.com/TencentHunyuan/status/2137539261385826754",
+     "note": "\"Meet Hypa: scaling digital agents into the physical world. 34.0→64.7% on RoboDojo-Sim & RoboTwin 2.0; 23→46% on an unseen robot. Reuse coding agent harness + 5 robot tools.\" 后续：RoboCasa365 原子 36→66%、复合 10→26%、整体 23→46%；去标定、深度并关闭代码执行后相对 DeepSeek V4.1 Flash 领先 5.5→16.1pp。"
+    },
+    {
+     "name": "Aligned News——Tencent Hunyuan introduces Hypa, lifting robot-task success from 34.0% to 64.7%",
+     "url": "https://alignednews.com/stories/pulse-x-2137539261385826754",
+     "note": "引用 X 帖文原文（2026-12-28 13:20 UTC）。"
+    },
+    {
+     "name": "superobserver.ai——Tencent Hunyuan introduces Hypa robot-use agent framework",
+     "url": "https://superobserver.ai/story/tencent-hunyuan-hypa-robot-use-agents-coding-agent-harness/",
+     "note": "X 帖文与博客整理：RoboDojo 24.1→62.3%、RoboTwin 44.0→67.0%、平均 34.0→64.7%、成本 $1.28→$0.52、300K+100K、AutoRoboTask、结果为模拟、下一步真机测试。"
+    },
+    {
+     "name": "explainX——Tencent Hypa: A Coding-Agent Harness for Robots, Claimed 34.0 to 64.7%",
+     "url": "https://explainx.ai/blog/tencent-hypa-robot-use-agent-robodojo-62-3-claimed-vs-verified-december-2026",
+     "note": "图表读数：GPT-6.3 Astra 90.7/74.0、Claude Fable 5.2 82.7/94.0、Gemini 4 Neon 82.7/75.0、Hy4-Hypa 62.3/67.0、DeepSeek V4.1 Flash 56.8/60.0、Qwen4-Max 24.7/40.0、Kimi K3.1 Pro 40.7/45.0、GLM 5.4 43.2/42.0、Hy4 24.1/44.0；通用 Terminal-Bench 4.1 CPU 20.00→21.43%、内部 E-Bench 2.0 55.13→74.68%、Agents' Last Exam v1.1 30.42→26.72%；消融 62.3→34.6→27.8%；无仓库、无论文。"
+    },
+    {
+     "name": "XERJ——Tencent Hypa: Robot Agent Planner, 5 Tools, 64.7%",
+     "url": "https://xerj.org/science/tencent-hypa-robot-agent-five-tools",
+     "note": "五个工具作用表、Tool Mode·Code Mode、RoboDojo 24.1→62.3%、RoboTwin 44.0→67.0%、平均 34.0→64.7%、RoboCasa365 23→46%、$1.28→$0.52、32场景中位 66→18轮·23.7→11.9分。"
+    },
+    {
+     "name": "Pandaily——Tencent Hunyuan Releases Hypa, Letting Coding Agents Control Robots Through Five Interfaces",
+     "url": "https://pandaily.com/tencent-hunyuan-hypa-physical-agent-hy4-hypa-robot-control",
+     "note": "五个工具细节、AutoRoboTask、300k+100k、34.0→64.7%（+30.7%p）、Token 14.03M→4.76M（−66%）、$1.28→$0.52（−59%）、RoboCasa365 23→46%、开源计划、下一步真机验证。"
+    },
+    {
+     "name": "TechNode——Tencent adapts Claude Code and Codex frameworks to control robots",
+     "url": "https://technode.com/2026/12/29/tencent-adapts-claude-code-and-codex-frameworks-to-control-robots/",
+     "note": "2026-12-29 06:19 UTC。五个工具、30万条通用+10万条机器人轨迹、平均任务完成率 +30.7%p、Token 约减少66%。"
+    },
+    {
+     "name": "nextfor.ai——Tencent Hunyuan's Hypa points Claude Code and Codex at robots",
+     "url": "https://www.nextfor.ai/news/tencent-hunyuan-hypa-physical-agent-framework",
+     "note": "局限：无第三方复现、仅模拟、未定义“未训练的机器人”、许可与权重公开范围不明。"
+    },
+    {
+     "name": "OrigoTech——Tencent Hypa brings coding agents to robots, with 64.7% simulated success",
+     "url": "https://origotech.dev/articles/tencent-hypa-coding-agents-robot-simulation/",
+     "note": "RoboDojo 公开仓库列42个模拟任务（腾讯用54个），32场景耗时是选择性子集，成本只含 Token，无真机成绩，12-29 时无权重、代码、许可。"
+    },
+    {
+     "name": "RoboDojo——GitHub 仓库（README）",
+     "url": "https://github.com/RoboDojo-Benchmark/RoboDojo",
+     "note": "42个模拟任务与18个真实任务、5个能力维度、排行榜。README 2026-12-01 更新（RoboDojo Verified）。"
+    },
+    {
+     "name": "RoboDojo——排行榜",
+     "url": "https://robodojo-benchmark.com/leaderboard",
+     "note": "公开排行榜。2026-12-29 查看时未发现 Hy4-Hypa 条目。"
+    },
+    {
+     "name": "RoboTwin——排行榜",
+     "url": "https://robotwin-platform.github.io/leaderboard.html",
+     "note": "RoboTwin 2.0 排行榜页面（已确认 HTTP 200）。"
+    },
+    {
+     "name": "RoboCasa——官方网站",
+     "url": "https://robocasa.ai/",
+     "note": "RoboCasa365 移动单臂厨房模拟基准页面（已确认 HTTP 200）。"
+    },
+    {
+     "name": "GitHub——Tencent-Hunyuan 组织",
+     "url": "https://github.com/Tencent-Hunyuan",
+     "note": "2026-12-29 查看：组织仓库列表中没有 Hypa。GitHub Search API（q=hypa org:Tencent-Hunyuan）total_count 0。"
+    },
+    {
+     "name": "Anthropic——Introducing advanced tool use for Claude（Programmatic Tool Calling）",
+     "url": "https://www.anthropic.com/research/advanced-tool-use",
+     "note": "腾讯混元博客脚注4引用。Hypa 的 Code Mode 参考的编程式工具调用。"
+    },
+    {
+     "name": "Anthropic——Claude plays robotics",
+     "url": "https://www.anthropic.com/research/claude-plays-robotics",
+     "note": "腾讯混元博客脚注1。"
+    },
+    {
+     "name": "OpenAI——GPT-6 Astra: A new generation of intelligence",
+     "url": "https://openai.com/index/gpt-6-astra/",
+     "note": "腾讯混元博客脚注2。评测名单中的 GPT-6.3 Astra 系列。"
+    },
+    {
+     "name": "RoboProbe——An Unexpected Robot Policy: Early Evaluations of GPT-6 Astra on RoboDojo and Beyond",
+     "url": "https://roboprobe.org/blog/gpt-6-astra-eval/",
+     "note": "腾讯混元博客脚注3。"
+    },
+    {
+     "name": "腾讯混元——Hyra 2.0",
+     "url": "https://hunyuan.tencent.com/research/hyra2",
+     "note": "Hypa 博客把其列为工具层设计的先前案例。"
+    },
+    {
+     "name": "韩国产业通商部——「5极3特 全区域现场行步 ➓」‘跃升为机器人产业核心轴’的大邱（新闻稿）",
+     "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172584/view",
+     "note": "2026-12-23。《AI 机器人快速培育战略》：2027年跨部门机器人公共采购1,400台·3,100亿韩元·强制国产零部件；数据工厂2,950亿韩元（2027~2031）；核心零部件研发1,000亿韩元（2027~2029）；民间实证补助产业部809亿韩元、中小风险企业部500亿韩元；去年韩国人形机器人产量140台·中国1.1万台；公共采购比重0% vs 45%；大邱·庆北特化园区及1.2万亿韩元投资 MOU。"
+    },
+    {
+     "name": "韩国财经新闻（Financial News）——政府海淘国产机器人1400台…大邱获1.2万亿韩元机器人投资",
+     "url": "https://www.fnnews.com/news/202612231058445171",
+     "note": "2026-12-23 14:20。1,400台·3,100亿韩元，140台 vs 1.1万台，0% vs 45%，数据工厂2,950亿韩元，核心零部件1,000亿韩元。"
+    },
+    {
+     "name": "纽西斯（Newsis）——大邱机器人产业1.2万亿韩元投资协议…政府明年公共采购机器人1400台",
+     "url": "https://www.newsis.com/view/NISX20261223_0003920576",
+     "note": "2026-12-23 14:20。同一新闻稿内容确认。"
+    },
+    {
+     "name": "韩国 Etoday——大邱获1.2万亿韩元机器人投资…政府启动 AI 机器人快速培育",
+     "url": "https://www.etoday.co.kr/news/view/2664495",
+     "note": "2026-12-23 14:20。同一新闻稿内容确认。"
+    },
+    {
+     "name": "电子新闻——国产人形机器人标准拖过年底…业界“应尽快制定”",
+     "url": "https://www.etnews.com/20261228000290",
+     "note": "2026-12-28 14:23。国产人形机器人认定标准预计明年初出台；业界部分认为国产化率需60~70%；产业部23日《AI 机器人快速培育战略》3,100亿韩元·1,400台；美国 FCC 7月把海外生产先进机器人列入国家安全威胁设备清单。"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "腾讯混元——Hypa：拓展物理世界智能体（技术博客原文）",
+    "url": "https://hunyuan.tencent.com/research/hypa",
+    "note": "2026-12-27 发表，Hypa 团队。Hypa（Hunyuan Physical Agent）四层结构，沿用 Claude Code·Codex 运行框架，工具5个（/spec、/status、/observe、/act、/finish），不提供特权信息，Tool/Code Mode，AutoRoboTask，30万+10万条轨迹，RoboDojo 162场景·RoboTwin 2.0 C2R 100场景，512k、50张图、6小时、pass@1，34.0→64.7%，14.03M→4.76M Token（−66%），$1.28→$0.52（−59%），32场景中位66→18轮·23.7→11.9分，RoboCasa365 23→46%，消融实验，下一步真机验证。"
+   },
+   {
+    "name": "腾讯混元——Hypa: Scaling Agents to the Physical World（英文版）",
+    "url": "https://hunyuan.tencent.com/en/research/hypa",
+    "note": "同一技术博客的英文版。已确认 HTTP 200（2026-12-29）。"
+   },
+   {
+    "name": "腾讯混元（@TencentHunyuan）——X 帖文",
+    "url": "https://x.com/TencentHunyuan/status/2137539261385826754",
+    "note": "\"Meet Hypa: scaling digital agents into the physical world. 34.0→64.7% on RoboDojo-Sim & RoboTwin 2.0; 23→46% on an unseen robot. Reuse coding agent harness + 5 robot tools.\" 后续：RoboCasa365 原子 36→66%、复合 10→26%、整体 23→46%；去标定、深度并关闭代码执行后相对 DeepSeek V4.1 Flash 领先 5.5→16.1pp。"
+   },
+   {
+    "name": "Aligned News——Tencent Hunyuan introduces Hypa, lifting robot-task success from 34.0% to 64.7%",
+    "url": "https://alignednews.com/stories/pulse-x-2137539261385826754",
+    "note": "引用 X 帖文原文（2026-12-28 13:20 UTC）。"
+   },
+   {
+    "name": "superobserver.ai——Tencent Hunyuan introduces Hypa robot-use agent framework",
+    "url": "https://superobserver.ai/story/tencent-hunyuan-hypa-robot-use-agents-coding-agent-harness/",
+    "note": "X 帖文与博客整理：RoboDojo 24.1→62.3%、RoboTwin 44.0→67.0%、平均 34.0→64.7%、成本 $1.28→$0.52、300K+100K、AutoRoboTask、结果为模拟、下一步真机测试。"
+   },
+   {
+    "name": "explainX——Tencent Hypa: A Coding-Agent Harness for Robots, Claimed 34.0 to 64.7%",
+    "url": "https://explainx.ai/blog/tencent-hypa-robot-use-agent-robodojo-62-3-claimed-vs-verified-december-2026",
+    "note": "图表读数：GPT-6.3 Astra 90.7/74.0、Claude Fable 5.2 82.7/94.0、Gemini 4 Neon 82.7/75.0、Hy4-Hypa 62.3/67.0、DeepSeek V4.1 Flash 56.8/60.0、Qwen4-Max 24.7/40.0、Kimi K3.1 Pro 40.7/45.0、GLM 5.4 43.2/42.0、Hy4 24.1/44.0；通用 Terminal-Bench 4.1 CPU 20.00→21.43%、内部 E-Bench 2.0 55.13→74.68%、Agents' Last Exam v1.1 30.42→26.72%；消融 62.3→34.6→27.8%；无仓库、无论文。"
+   },
+   {
+    "name": "XERJ——Tencent Hypa: Robot Agent Planner, 5 Tools, 64.7%",
+    "url": "https://xerj.org/science/tencent-hypa-robot-agent-five-tools",
+    "note": "五个工具作用表、Tool Mode·Code Mode、RoboDojo 24.1→62.3%、RoboTwin 44.0→67.0%、平均 34.0→64.7%、RoboCasa365 23→46%、$1.28→$0.52、32场景中位 66→18轮·23.7→11.9分。"
+   },
+   {
+    "name": "Pandaily——Tencent Hunyuan Releases Hypa, Letting Coding Agents Control Robots Through Five Interfaces",
+    "url": "https://pandaily.com/tencent-hunyuan-hypa-physical-agent-hy4-hypa-robot-control",
+    "note": "五个工具细节、AutoRoboTask、300k+100k、34.0→64.7%（+30.7%p）、Token 14.03M→4.76M（−66%）、$1.28→$0.52（−59%）、RoboCasa365 23→46%、开源计划、下一步真机验证。"
+   },
+   {
+    "name": "TechNode——Tencent adapts Claude Code and Codex frameworks to control robots",
+    "url": "https://technode.com/2026/12/29/tencent-adapts-claude-code-and-codex-frameworks-to-control-robots/",
+    "note": "2026-12-29 06:19 UTC。五个工具、30万条通用+10万条机器人轨迹、平均任务完成率 +30.7%p、Token 约减少66%。"
+   },
+   {
+    "name": "nextfor.ai——Tencent Hunyuan's Hypa points Claude Code and Codex at robots",
+    "url": "https://www.nextfor.ai/news/tencent-hunyuan-hypa-physical-agent-framework",
+    "note": "局限：无第三方复现、仅模拟、未定义“未训练的机器人”、许可与权重公开范围不明。"
+   },
+   {
+    "name": "OrigoTech——Tencent Hypa brings coding agents to robots, with 64.7% simulated success",
+    "url": "https://origotech.dev/articles/tencent-hypa-coding-agents-robot-simulation/",
+    "note": "RoboDojo 公开仓库列42个模拟任务（腾讯用54个），32场景耗时是选择性子集，成本只含 Token，无真机成绩，12-29 时无权重、代码、许可。"
+   },
+   {
+    "name": "RoboDojo——GitHub 仓库（README）",
+    "url": "https://github.com/RoboDojo-Benchmark/RoboDojo",
+    "note": "42个模拟任务与18个真实任务、5个能力维度、排行榜。README 2026-12-01 更新（RoboDojo Verified）。"
+   },
+   {
+    "name": "RoboDojo——排行榜",
+    "url": "https://robodojo-benchmark.com/leaderboard",
+    "note": "公开排行榜。2026-12-29 查看时未发现 Hy4-Hypa 条目。"
+   },
+   {
+    "name": "RoboTwin——排行榜",
+    "url": "https://robotwin-platform.github.io/leaderboard.html",
+    "note": "RoboTwin 2.0 排行榜页面（已确认 HTTP 200）。"
+   },
+   {
+    "name": "RoboCasa——官方网站",
+    "url": "https://robocasa.ai/",
+    "note": "RoboCasa365 移动单臂厨房模拟基准页面（已确认 HTTP 200）。"
+   },
+   {
+    "name": "GitHub——Tencent-Hunyuan 组织",
+    "url": "https://github.com/Tencent-Hunyuan",
+    "note": "2026-12-29 查看：组织仓库列表中没有 Hypa。GitHub Search API（q=hypa org:Tencent-Hunyuan）total_count 0。"
+   },
+   {
+    "name": "Anthropic——Introducing advanced tool use for Claude（Programmatic Tool Calling）",
+    "url": "https://www.anthropic.com/research/advanced-tool-use",
+    "note": "腾讯混元博客脚注4引用。Hypa 的 Code Mode 参考的编程式工具调用。"
+   },
+   {
+    "name": "Anthropic——Claude plays robotics",
+    "url": "https://www.anthropic.com/research/claude-plays-robotics",
+    "note": "腾讯混元博客脚注1。"
+   },
+   {
+    "name": "OpenAI——GPT-6 Astra: A new generation of intelligence",
+    "url": "https://openai.com/index/gpt-6-astra/",
+    "note": "腾讯混元博客脚注2。评测名单中的 GPT-6.3 Astra 系列。"
+   },
+   {
+    "name": "RoboProbe——An Unexpected Robot Policy: Early Evaluations of GPT-6 Astra on RoboDojo and Beyond",
+    "url": "https://roboprobe.org/blog/gpt-6-astra-eval/",
+    "note": "腾讯混元博客脚注3。"
+   },
+   {
+    "name": "腾讯混元——Hyra 2.0",
+    "url": "https://hunyuan.tencent.com/research/hyra2",
+    "note": "Hypa 博客把其列为工具层设计的先前案例。"
+   },
+   {
+    "name": "韩国产业通商部——「5极3特 全区域现场行步 ➓」‘跃升为机器人产业核心轴’的大邱（新闻稿）",
+    "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172584/view",
+    "note": "2026-12-23。《AI 机器人快速培育战略》：2027年跨部门机器人公共采购1,400台·3,100亿韩元·强制国产零部件；数据工厂2,950亿韩元（2027~2031）；核心零部件研发1,000亿韩元（2027~2029）；民间实证补助产业部809亿韩元、中小风险企业部500亿韩元；去年韩国人形机器人产量140台·中国1.1万台；公共采购比重0% vs 45%；大邱·庆北特化园区及1.2万亿韩元投资 MOU。"
+   },
+   {
+    "name": "韩国财经新闻（Financial News）——政府海淘国产机器人1400台…大邱获1.2万亿韩元机器人投资",
+    "url": "https://www.fnnews.com/news/202612231058445171",
+    "note": "2026-12-23 14:20。1,400台·3,100亿韩元，140台 vs 1.1万台，0% vs 45%，数据工厂2,950亿韩元，核心零部件1,000亿韩元。"
+   },
+   {
+    "name": "纽西斯（Newsis）——大邱机器人产业1.2万亿韩元投资协议…政府明年公共采购机器人1400台",
+    "url": "https://www.newsis.com/view/NISX20261223_0003920576",
+    "note": "2026-12-23 14:20。同一新闻稿内容确认。"
+   },
+   {
+    "name": "韩国 Etoday——大邱获1.2万亿韩元机器人投资…政府启动 AI 机器人快速培育",
+    "url": "https://www.etoday.co.kr/news/view/2664495",
+    "note": "2026-12-23 14:20。同一新闻稿内容确认。"
+   },
+   {
+    "name": "电子新闻——国产人形机器人标准拖过年底…业界“应尽快制定”",
+    "url": "https://www.etnews.com/20261228000290",
+    "note": "2026-12-28 14:23。国产人形机器人认定标准预计明年初出台；业界部分认为国产化率需60~70%；产业部23日《AI 机器人快速培育战略》3,100亿韩元·1,400台；美国 FCC 7月把海外生产先进机器人列入国家安全威胁设备清单。"
+   }
+  ]
+ },
+ {
   "id": "china-korea-tariff-936-88-pe-3-0-20261229",
   "category": "trade",
   "title": "PE的3%从3,800美元起——中国936项、韩国88项关税表",
