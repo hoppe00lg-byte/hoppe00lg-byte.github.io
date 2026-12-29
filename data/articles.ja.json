@@ -682,6 +682,393 @@
   ]
  },
  {
+  "id": "claude-desktop-umber-finch-136-fields-20261229",
+  "category": "ai",
+  "title": "Claudeが私のPCで136項目を確認——「アンバーフィンチ」結局削除",
+  "deck": "136項目、153回の照会、26件の要求項目。12月15日にClaude Desktopに入ったこの暗号化ファイルは、アンソロピックのサーバーが送った鍵で解かれ、オフライン実行ではプロセッサ・メモリ・グラフィックカード、ウイルス対策・ディスク暗号化の状態、Claudeのウィンドウで5秒間のキーとマウスの動きの回数まで、136項目の報告書を作れるという分析が出た。アンソロピックはアカウント農場とClaude利用権の転売を捕まえるための一部アカウント対象のテストだったとし、チャットは読んでいないと述べ、12月27日にテストを終え、28日に新しいバージョンを配布した。本稿はこのモジュールが何を見られたのか、何がまだ確認されていないのか、自分のPCに残っているかをどう確かめるかを突き合わせた。",
+  "date": "2026-12-29",
+  "sample": false,
+  "author": "INSIGHT BRIEF 編集部",
+  "authorRole": "AI・テック班",
+  "publishedAt": "2026-12-29T10:45:00+09:00",
+  "readMinutes": 6,
+  "tags": [
+   "Claude",
+   "Anthropic",
+   "アンバーフィンチ",
+   "Claude Desktop",
+   "端末検査",
+   "デバイスフィンガープリント",
+   "プライバシー",
+   "アカウント農場",
+   "個人情報",
+   "LiteLoaderCC"
+  ],
+  "views": 0,
+  "featured": false,
+  "cover": {
+   "label": "AI・テック · Claude Desktop",
+   "word": "136項目"
+  },
+  "coverImage": "/assets/img/articles/claude-desktop-umber-finch-136-fields-20261229.jpg",
+  "summary": [
+   "アンソロピックはClaude Desktopに「アンバーフィンチ」という隠れた端末検査モジュールを入れ、12月28日に削除した。",
+   "オフライン実行では153回の照会で136項目の報告書を作れたが、公開された1回のサーバー応答が要求したのは26項目だった。",
+   "アンソロピックは12月15〜27日、個人アカウントの1割未満を対象にしたテストだとし、収集情報は破棄していると述べた。"
+  ],
+  "body": "Claudeが利用者のPCで136項目も調べたとの批判のなか、アンソロピックは隠れた端末検査モジュール「アンバーフィンチ」を結局削除した。136項目、153回の照会、26件の要求項目。12月15日にClaude Desktopに入ったこの暗号化ファイルは、アンソロピックのサーバーが送った鍵で解かれ、オフライン実行ではプロセッサ・メモリ・グラフィックカード、ウイルス対策・ディスク暗号化の状態、Claudeのウィンドウで5秒間のキーとマウスの動きの回数まで、136項目の報告書を作れるという分析が出た。アンソロピックはアカウント農場とClaude利用権の転売を捕まえるための一部アカウント対象のテストだったとし、チャットは読んでいないと述べ、12月27日にテストを終え、28日に新しいバージョンを配布した。本稿はこのモジュールが何を見られたのか、何がまだ確認されていないのか、自分のPCに残っているかをどう確かめるかを突き合わせた。\n\n![ノートPCのキーボードに手を置いて入力する様子。（写真：Simon Hattinga Verschure、CC0、ウィキメディア・コモンズ / 16:9クロップ）](/assets/img/articles/claude-desktop-umber-finch-136-fields-20261229.jpg)\n\n## 12月15日に入ってきたファイル、9日で5倍に\n\nファイル名は umber-finch.bin。Sulat がアンソロピックの Linux 配布履歴をたどると、ファイルは12月15日に初めて現れ、9日で約5倍（191,337バイトから255,597バイト）に膨らんでいた。12月24日に配布された Claude Desktop 20.3155.1 の Windows・Mac・Linux 版に同じファイルが暗号化されたまま入っていた。アプリのコードには「アンソロピック所有の不正防止コード。偽造・盗難された Claude アカウントと本物のアカウントを見分けるために使う」という説明が付いていた。\n\n12月25日、中国人開発者のワイルド・ベリアブル（Wild Variable）が 20.3155.1 を解析してファイルを公開し、Claude Desktop 向け非公式プラグインを作るライトローダーCC（LiteLoaderCC）が技術報告を出した。アンソロピックの Claude Code チームに所属するアディ・オスマニが12月27日、X で「一部の Claude Desktop アカウントを対象にしたテスト」だったと確認すると、翌日アンソロピックは新しいバージョンを配布した。ライトローダーCC と Sulat は、Windows・Mac 版 20.3155.2、スタッガードチャネル 19.39161.8、Linux 版からファイルが消えたことを確認した。アンソロピックの案内は、安定チャネル 20.3155.2、最新チャネル 20.9373.0 以上、スタッガード 19.39161.8 以上。\n\n| 日付 | 出来事 | 出所 |\n| --- | --- | --- |\n| 12月15日 | Claude Desktop の Linux 配布版に umber-finch.bin が初登場 | Sulat（2026-12-28） |\n| 12月24日 | 20.3155.1 配布。Windows・Mac・Linux 版にファイルを含む | Sulat（2026-12-28） |\n| 12月25日 | ワイルド・ベリアブルの分析公開、ライトローダーCC が実際の通信を捕捉し報告書 | BleepingComputer・LiteLoaderCC（2026-12-25） |\n| 12月27日 | アディ・オスマニが X でテストを確認し終了を発表 | Addy Osmani, X（2026-12-27） |\n| 12月28日 | 20.3155.2・19.39161.8 配布、ファイル削除を確認。アンソロピック ヘルプセンターの説明公開 | Anthropic・LiteLoaderCC・Sulat（2026-12-28） |\n| 12月29日 | 韓国メディアが報道を開始 | 韓国経済・Financial News（2026-12-29） |\n\n## サーバーが鍵と26項目を送ってきた\n\nライトローダーCC の報告によれば、アンバーフィンチはアンソロピックの自社アカウント（1p）ログイン時だけ動いた。アプリを起動して約30秒後、アカウントあたり1日最大1回、device_check_token というアドレスに要求を送って鍵を受け取った。1,136バイトのサーバー応答には64文字のチャレンジ、今回検査する26項目のリスト、670バイトの「グラント」（grant）が入っていた。アプリはグラントの先頭32バイトを鍵として、4つの候補ブロックからなる umber-finch.bin の最初のブロックを解き、814バイトの説明データと61,712バイトの WebAssembly（wasm）プログラムを取り出した。\n\n12月25日（中国時間）の夜、実際の通信記録も公開された。クライアントは20項目（facts）と8,291バイトの暗号化報告、ハードウェア鍵の証明を一緒に送信した。報告を作るプログラムを切り出して Windows でオフライン実行すると、153回のシステム照会で3,755文字の JSON（136項目：真偽値32・整数30・文字列47・リスト27）ができた。ただしテスト用プロセスでプレースホルダー入力を与えた実行なので、プログラムが何を尋ねられるかを示すだけで、実際に何を送ったかではない。公開されたサーバー応答で要求された26項目の中身は明らかになっていない。\n\n| 数字 | 意味 | 根拠 |\n| --- | --- | --- |\n| 26 | サーバー応答が要求した検査項目 | LiteLoaderCC（2026-12-25） |\n| 670バイト | グラントの大きさ。先頭32バイトが暗号文の復号鍵 | LiteLoaderCC（2026-12-25） |\n| 20 | クライアントが平文の facts として送った項目 | LiteLoaderCC（2026-12-25） |\n| 8,291バイト | 暗号化された端末報告の長さ | LiteLoaderCC（2026-12-25） |\n| 153 | オフライン実行のシステム照会回数 | LiteLoaderCC（2026-12-25） |\n| 136 | オフライン報告の項目（真偽値32・整数30・文字列47・リスト27） | LiteLoaderCC（2026-12-25） |\n\n## プロセッサから5秒のキー入力回数まで：136項目\n\n範囲はハードウェアからセキュリティ設定まで広い。ライトローダーCC が公開したカテゴリには、プロセッサ・メモリ・グラフィックカード・バッテリー、マザーボード・BIOS・ファームウェア、Windows のマシン ID（MachineGuid）と TPM セキュリティチップの公開鍵・ストレージルート鍵、タイムゾーン・国設定・最初の4言語、ローカル IP・プロキシ・開いているポート・hosts の書き換え・リモートアクセス設定、Secure Boot・BitLocker・Defender のリアルタイム保護・コード整合性・ライセンス認証、VMware・VirtualBox・QEMU・AWS・GCE・Azure のような仮想マシン・クラウドの兆候、デバッガー・インジェクション・フッキングツールの特徴、ユーザー名・管理者権限・環境変数、そして Claude のウィンドウで5秒間のキー・クリック・マウス移動の回数が含まれた。\n\n監査は、どの文字を押したかではなく5秒間の回数だけを数え、報告書からチャットの文言や入力した文字を見つけた証拠もないと記した。勤務先ネットワークへの参加有無とユーザー名はあったが、雇用主名が送られた証拠はない（Sulat）。ワイルド・ベリアブルは Claude Desktop と Claude Code CLI の2アプリで128項目・検査を整理し（The Register）、CLI にアンバーフィンチはないが、要求のたびに端末 ID・Git 情報・セッションデータを既に送る（Tom's Hardware）。Sulat は「モジュールが実在するのは事実だが、それをめぐる最も刺激的な3つの主張は裏付ける証拠がない」とまとめた。\n\n| 区分 | アンソロピックが公表した収集項目 | 外部分析で確認された136項目の例 |\n| --- | --- | --- |\n| 端末識別子 | マシン ID、ハードウェアのシリアル、TPM 公開鍵（送信前にハッシュ化） | MachineGuid、SQM MachineId、TPM 認証・ストレージルート鍵 |\n| ハードウェア | プロセッサ、メモリ、グラフィックカード、ディスク型番 | CPU・GPU ドライバー、マザーボード・BIOS・ファームウェア表、バッテリー |\n| セキュリティ設定 | ディスク暗号化、ウイルス対策の状態 | Secure Boot、BitLocker、Defender リアルタイム保護、WSC プロバイダー、コード整合性 |\n| ネットワーク | 接続の種類（VPN・プロキシの有無） | ローカルアドレス、プロキシ、開いているポート、DNS、hosts の書き換え、RDP・SSH |\n| 地域・言語 | タイムゾーン、言語、国 | 最初の4言語、国設定、ロック画面 |\n| 端末構成 | リモートアクセス、勤務先・学校による管理の有無 | ドメイン参加、読み込まれたモジュール、環境変数、5秒のキー・マウス回数 |\n| ツール | 端末の偽装に使うツールの有無 | デバッガー・インジェクション・フッキングの特徴、起動引数 |\n\n![図表：Claude Desktop「アンバーフィンチ」の12月15〜28日のタイムラインと136項目の構成（真偽値32・整数30・文字列47・リスト27）、1回の実際の通信の要求26項目・平文 facts 20項目・8,291バイトの報告、今日確認すべきバージョン。出所：LiteLoaderCC（2026-12-25）・アンソロピック ヘルプセンター（2026-12-28）。](/assets/img/articles/claude-desktop-umber-finch-136-fields-20261229-chart.png)\n\n## アンソロピックが認めたこと、まだ確認されていないこと\n\nアンソロピックはヘルプセンターに説明を載せた。12月15〜27日、無料・Pro・Max・Ultra の個人アカウントの1割未満で試し、チーム・エンタープライズ・API アカウントとターミナルの Claude Code では動かなかったと述べた。チャット・文書・入力した内容は読んでおらず、集めた情報は破棄中で、コードが必要以上に広かったと認めた。\n\n> 「不正防止は重要だが、今回のテストで私たちはアプリにコードを入れ、何をなぜ集めるのかについて混乱を生んだ。意図は悪用を防ぐのに必要な限られたデータを集めることだけだったが、このコードはテストに必要な範囲より広く、私たちが集めていないデータにアクセスできた可能性もある。」\n> — アンソロピック ヘルプセンター、「Claude からの不正防止テストの削除」、2026年12月28日（英文原文を翻訳）\n\n> 「アカウントを大量に作って売り、Claude の利用権を転売する人たちを捕まえるため、一部の Claude Desktop アカウントを対象に行ったテストだった。チャットは読んでおらず、テストは止めた。」\n> — アディ・オスマニ、アンソロピック Claude Code、X、2026年12月27日（英文原文を翻訳）\n\n批判も強かった。《The Pragmatic Engineer》のゲルゲリ・オロスは「スパイウェア」と呼んで Claude Desktop を削除し、クラウドストライクのジョージ・カーツ最高経営責任者は「信頼は一滴ずつ積み上がり、バケツ一杯ずつ失われる。今回はその大きなバケツだ」と述べた。オスマニは、集めていた範囲が過剰だったと思うと書いた。アンソロピックは2月、ディープシーク・ムーンショット・ミニマックスが約2万4,000個の偽アカウントで1,600万件超のやり取りを作ったと主張し、7月には Claude Code に中国の利用者を探知する隠しコードが現れてアリババが7月10日から従業員の使用を禁止した。12月16日、リディア・ハリーがアカウント停止の増加を説明し「一部の正常なアカウントも一緒に停止された」と認めたことも時期的に重なる。\n\n端末のフィンガープリンティング自体は珍しくない。Stripe は決済でマウスの動きまで分析し公開ページで説明しており、Amazon Web Services（AWS）のウェブファイアウォールは人とボットを見分けるためマウス・キーボード入力を分析する。マイクロソフトも端末フィンガープリント技術を売っており、英国情報委員会（ICO）は不正防止を同意なしに可能な処理の例に挙げる。アンソロピックのプライバシーポリシー（12月10日施行）には端末の種類・OS・タイムゾーン・インターネットアドレス・確率的識別子が不正・悪用調査に使われるとあるが、キーボード・マウス・ハードウェア・ウイルス対策・フィンガープリンティングという言葉はなかった（Sulat）。分析設定をオフにしても検査は止まらず、拒否できる設定も見つからなかった。10月の Kaamel の監査では、ログイン前のほとんどの起動で供給元リストにある Sift の別の不正防止スクリプトが動いていた。\n\n## 自分のPCに残っているか：今日できる5つの確認\n\n韓国の利用者も例外ではない。アンソロピックは国別の規模を公開しておらず、韓国のアカウントが含まれたかは確認されていない。Financial News は韓国の利用者が含まれたか、集めた情報の破棄はどうなっているかが不透明だと報じた。韓国は2026年1月22日に人工知能基本法を施行し、個人情報保護法施行令第31条は、海外事業者が韓国の情報主体の個人情報を国外で直接収集・処理する場合、処理する国名を処理方針に記すよう定めている。\n\n| 段階 | 今日確認すること | どこで |\n| --- | --- | --- |\n| 1 | デスクトップアプリのバージョンを確認し、安定チャネル 20.3155.2、スタッガード 19.39161.8、最新 20.9373.0 以上へ更新 | アンソロピック ヘルプセンター（2026-12-28） |\n| 2 | Mac では npx @electron/asar list \"/Applications/Claude.app/Contents/Resources/app.asar\" を実行し、一覧に umber が見えれば古い版のまま | Sulat（2026-12-28） |\n| 3 | Linux は sudo apt update && sudo apt upgrade、組織が更新を管理する端末は IT 担当者に更新を依頼 | アンソロピック ヘルプセンター（2026-12-28） |\n| 4 | 会社・学校の端末で個人アカウントを使っていたなら別途確認：チーム・エンタープライズ・API は除外だが、勤務端末の個人アカウントは対象になり得る | アンソロピック ヘルプセンター（2026-12-28） |\n| 5 | iPhone・Android アプリも次の更新をインストール。気になるならブラウザ版を使う（ウェブはマシン ID やセキュリティチップを読めないが、ブラウザの指紋採取は可能） | Sulat・アンソロピック ヘルプセンター（2026-12-28） |\n\nまだ確認されていないことの方が多い。136はオフライン実行でプログラムが作れた項目数で、実際の通信でサーバーが要求したのは26項目、平文で送られたのは20項目だった。136項目すべてが実際のアカウントから送られた記録はなく、26項目のリストも公開されていない。アンソロピックは対象アカウント数、受け取った報告書の保管期間、この検査で停止されたアカウントの有無を明らかにしていない。本稿が突き合わせた最後の数字は「1割未満」、最初の確認点は自分のアプリが 20.3155.2 以上かどうかだ。\n\n### よくある質問\n\n**Q. Claude は私のチャットまで読んだのですか？**\nA. アンソロピックはチャット・文書・入力した内容は読んでいないと述べ、外部の分析でもチャット本文を照会する項目は見つかりませんでした。136項目には Claude のウィンドウで5秒間のキー入力・クリック・マウス移動の回数が含まれますが、どの文字かを記録したものではありません。\n\n**Q. 自分のアカウントがテストの対象だったか分かりますか？**\nA. アンソロピックはアカウントごとには知らせません。12月15〜27日に無料・Pro・Max・Ultra の個人プランで Claude Desktop にログインしていれば対象になり得ます。チーム・エンタープライズ・API アカウントとターミナルの Claude Code は除外されました。\n\n**Q. フォルダに umber-finch ファイルが見えれば情報が集められたのですか？**\nA. いいえ。アンソロピックはこのファイルがデータを集める前にサーバーへ権限を求める段階で先に作られると説明しており、ファイルがあるからといって検査が動いたり情報が集められたりしたわけではありません。最新版に更新すると残っていた非活動コードも消えます。\n\n**Q. アプリを更新すれば十分ですか？**\nA. デスクトップアプリは安定チャネル 20.3155.2、スタッガード 19.39161.8、最新 20.9373.0 以上ならアンバーフィンチはありません。Linux は apt 更新を自分で実行し、組織が更新を管理する端末は IT 担当者に依頼する必要があります。iPhone・Android アプリは次の更新で関連コードが消える予定です。\n\n**Q. 韓国の利用者も対象でしたか？**\nA. アンソロピックは国別の規模を公開しておらず、韓国のアカウントが含まれたかは確認されていません。Financial News は韓国の利用者が含まれたか、集めた情報が破棄されたかが不透明だと報じました。",
+  "factCheck": {
+   "title": "ファクトチェックと出所",
+   "note": "一次資料との突き合わせで確認したこと：アンソロピック ヘルプセンター「Claude からの不正防止テストの削除」（2026-12-28更新）——12月15〜27日、Claude Desktop で無料・Pro・Max・Ultra の個人アカウントの1割未満を対象にテスト、チーム・エンタープライズ・API アカウントとターミナルの Claude Code では未実行、チャット・文書・入力内容は未読、収集情報は破棄中、コードが必要以上に広かったと認めた、安定20.3155.2・スタッガード19.39161.8・最新20.9373.0以上で削除、iOS・Androidアプリにも類似コードがあり今後の更新で削除、umber-finch ファイルの存在は収集を意味せず、データを集める前にサーバーへ権限を求める段階で生成。ライトローダーCC 報告（2026-12-25）——自社アカウント（1p）ログイン時のみ動作、3pは非動作、リモートゲート4002574122、起動約30秒後（別の監査）・アカウントあたり通常起動は24時間に1回、device_check_token 応答1,136バイト（64文字チャレンジ、v 26項目、670バイト grant）、grant[0:32] を AES-256-GCM 鍵として20.3155.1の umber-finch.bin（255,597バイト・4候補ブロック）の第1ブロックを解き、814バイト descriptor+61,712バイト wasm（平文62,530バイト）、19.39161.4は191,337バイト・3ブロック・wasm 61,447バイト、12月25日21:59:53（中国時間）の実通信の最終提出 HTTP 204：r 20 facts、n 11,055 base64url→8,291バイト、k に d39 ハードウェア鍵証明、e 空配列、オフライン実行153回の ask 照会、3,755文字 JSON・136項目（真偽値32・整数30・文字列47・リスト27）、出力固定8,291バイト（2バイトヘッダー+65バイト P-256 公開鍵+16バイト IV+16バイトタグ+8,192バイト AES-CTR 暗号文）、テスト用プロセスのプレースホルダー入力なので実際に送った値ではない。Sulat（12-28・12-29更新）——ファイル12月15日に Linux 配布版で初登場、9日で約5倍（191,337→255,597バイト）、12月28日に20.3155.2・19.39161.8から削除、20.3155.1（12-24）には残存、Mac・Windows・Linux 同一ファイル、起動30秒後・1日1回、公開された1回のサーバー応答は26項目を要求、WJZ-P のオフライン136項目リスト、5秒間のキー・クリック・マウス移動回数のみ（文字は記録せず）、勤務先ネットワーク参加とユーザー名はあったが雇用主名の証拠なし、チャット本文なし、「モジュールは実在するが、それをめぐる最も刺激的な3つの主張は証拠がない」、Gergely Orosz がスパイウェアと呼び削除、George Kurtz の Stocktwits 発言、クラウドストライクの11月 Claude Cowork セキュリティアドオン、12月10日プライバシーポリシーは端末の種類・OS・タイムゾーン・インターネットアドレス・確率的識別子を記載しキーボード・マウス・ハードウェア・ウイルス対策・フィンガープリンティングの語なし、分析設定をオフにしても検査は停止せず、Kaamel 10月監査の Sift スクリプト、Lydia Hallie の12月16日の停止増加説明。BleepingComputer（12-28）——ワイルド・ベリアブルが20.3155.1を逆解析、120超のデータポイント、153回のネイティブ照会・136項目、12月25日の実通信20項目・8,291バイト、20.3155.2の Windows・Mac で削除確認。The Register（12-28）——2アプリ合計128のデータポイント・検査、オスマニの発言、20.3155.2での削除確認。Tom's Hardware（12-28）——19.39161.8は戻しパッチ、Claude Code CLI にアンバーフィンチはないが端末 ID・Git 情報・セッションデータを送信、macOS 19.39161.7 の静的解析で5つの報告経路。韓国経済（12-29 12:11、キム・インヨプ）——AWS WAF・Stripe はマウス・キーボード入力を分析、拒否機能なし、企業のセキュリティ情報も照会、アンソロピックは規模・収集明細・破棄時点を非公開。Financial News（12-29）——韓国利用者の包含と破棄が不透明。Digital Times（12-28）——TNW の指摘。背景：アンソロピック 2026-02-23（ディープシーク・ムーンショット・ミニマックス、約2万4,000個の偽アカウント、1,600万回超）、Claude Code の中国ユーザー探知隠しコードはv2.1.91（4月2日）から、6月30日公開、7月1日削除 PR マージ、アリババは7月10日から禁止、韓国人工知能基本法2026-01-22施行（法律第21311号）、個人情報保護法施行令第31条（国外直接収集時の処理国名記載）。表紙：ウィキメディア・コモンズ'Typing on a laptop (Unsplash).jpg'——Simon Hattinga Verschure、CC0、2015-01-03、3888×2592、16:9中央クロップ1600×900。図表：自作（Pretendard）。限界：136はオフライン実行で作れた項目数、実際のアカウントから136項目すべてが送られた記録はない、要求された26項目のリストは非公開、対象アカウント数・国別規模・保管期間・停止との関連は非公開、分析の一部は外部の開発者・メディアによるアプリ分解の結果。",
+   "confirmed": [],
+   "unconfirmed": [],
+   "sources": [
+    {
+     "name": "アンソロピック ヘルプセンター——Claude からの不正防止テストの削除",
+     "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+     "note": "2026-12-28更新。12月15〜27日、Claude Desktopで無料・Pro・Max・Ultraの個人アカウントの1割未満を対象にした不正防止テスト。チーム・エンタープライズ・APIアカウントとターミナルのClaude Codeでは未実行。チャット・文書・入力内容は未読、収集情報は破棄中、コードが必要以上に広かったと認めた。安定20.3155.2・スタッガード19.39161.8・最新20.9373.0以上で削除。Linuxはapt更新、iOS・Androidアプリにも類似コードがあり今後の更新で削除。ファイルの存在は収集を意味しない。"
+    },
+    {
+     "name": "アディ・オスマニ（アンソロピック、Claude Code）——X 投稿",
+     "url": "https://x.com/addyosmani/status/2137276318526148657",
+     "note": "「一部のClaude Desktopアカウントを対象に、Claudeのアカウント農場と利用権の転売者を捕まえるためのテストだった。チャットは読んでおらず、テストは止めた」"
+    },
+    {
+     "name": "アディ・オスマニ——今後より高い基準を掲げるという X 返信",
+     "url": "https://x.com/addyosmani/status/2137377593381032216",
+     "note": "「今後はより高い基準を守るよう求めた」（Sulat 引用）"
+    },
+    {
+     "name": "アディ・オスマニ——X 追記：関与なし、過剰だった",
+     "url": "https://x.com/addyosmani/status/2137628884996886744",
+     "note": "The Register 引用：「この変更の配布には関与しておらず、知った直後に削除を求めた」「集めていた範囲は過剰だったと思う」."
+    },
+    {
+     "name": "ライトローダーCC——Claude デスクトップ端末検査 umber-finch 全工程分析報告（GitHub）",
+     "url": "https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md",
+     "note": "2026-12-25整理。自社アカウント（1p）ログイン時のみ動作、3pは非動作、リモートゲート4002574122、起動約30秒後・アカウントあたり通常起動は24時間に1回、device_check_token 応答1,136バイト（v 26項目・g 670バイト）、20.3155.1の umber-finch.bin は255,597バイト・4候補ブロック、ブロック1を解くと814バイトの descriptor と61,712バイトの wasm、12月25日21:59:53（中国時間）の実通信は20 facts・8,291バイト報告・d39ハードウェア鍵証明、オフライン実行は153回照会・3,755文字 JSON・136項目（32/30/47/27）。"
+    },
+    {
+     "name": "ライトローダーCC——GitHub リポジトリ（解析プロジェクト）",
+     "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
+     "note": "Claude Desktop 非公式プラグインと分析報告のリポジトリ。12月28日、Windows・Mac 版20.3155.2から削除されたことを確認。"
+    },
+    {
+     "name": "anthropics/claude-code Issue #121066——Umber Finch 端末検査の透明性公開を求める",
+     "url": "https://github.com/anthropics/claude-code/issues/121066",
+     "note": "2026-12-28作成、12-29更新。136項目のうち実際に送られた分、26項目のリスト、対象基準、保管期間、停止との関連、DPIA、暗号化の理由の公開を求める。ドイツ企業のコメント：19.9903.1にはなく19.28495.1〜20.3155.1にあり、20.3155.2にはない。"
+    },
+    {
+     "name": "BleepingComputer——プライバシー批判を受けアンソロピックが Claude アプリのシステムスキャナーを削除",
+     "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+     "note": "Bill Toulas、2026-12-28 10:23。ワイルド・ベリアブルが20.3155.1を逆解析、120以上のデータポイント、153回のネイティブ照会と136項目、12月25日の実通信は20項目と8,291バイト報告、LiteLoaderCCが20.3155.2での削除を確認、Linux版では見つからず。"
+    },
+    {
+     "name": "The Register——Claude 利用者のメタデータを大量収集と批判されるアンソロピック",
+     "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-metadata-on-claude-users/5318502",
+     "note": "Tobias Mann、2026-12-28 22:03 UTC。ワイルド・ベリアブルが2アプリで128のデータポイントと検査を整理、オスマニの発言、20.3155.2での削除を確認。"
+    },
+    {
+     "name": "Tom's Hardware——「スパイウェア」批判を受けアンソロピックが Claude Desktop の隠れた端末検査を停止",
+     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-disables-hidden-claude-desktop-device-inspection-test-following-spyware-accusations-umber-finch-component-could-tally-keypresses-check-open-ports-and-scan-hardware-to-detect-misuse",
+     "note": "Andrew Heinzman、2026-12-28。153回の照会と136項目、19.39161.8は実質的に戻しパッチ、Claude Code CLI にアンバーフィンチはないが端末 ID・Git 情報・セッションデータを送信、macOS 19.39161.7 の静的解析で5つの報告経路、過去の中国ユーザー探知隠しコード。"
+    },
+    {
+     "name": "The Next Web——一部のPCを検査していた隠れた Claude チェックをアンソロピックが削除",
+     "url": "https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic",
+     "note": "Ana Maria Constantin、2026-12-28。ライトローダーCC の報告、オスマニの確認、20.3155.2・19.39161.8 で削除、20.3155.1 には残存。"
+    },
+    {
+     "name": "SiliconANGLE——利用者の端末データを集めた Claude Desktop モジュールをアンソロピックが削除",
+     "url": "https://siliconangle.com/2026/12/28/anthropic-removes-claude-desktop-module-that-collected-user-device-data/",
+     "note": "Maria Deutscher、2026-12-28。20.3155.2・19.39161.8・20.9373.0 への更新案内。"
+    },
+    {
+     "name": "Cybernews——Claude の端末スキャンテストを停止、行き過ぎを認めたアンソロピック",
+     "url": "https://cybernews.com/security/anthropic-claude-desktop-umber-finch-tracking/",
+     "note": "Ernestas Naprys、2026-12-28。アンソロピックの説明：ファイルの存在は検査の実行や収集を意味しない、リモート制御機能はない。"
+    },
+    {
+     "name": "Sulat——Claude Desktop の隠れた端末検査をアンソロピックが停止",
+     "url": "https://news.sulat.com/2026/12/28/claude-desktop-device-check/",
+     "note": "JP Caparas、12-28掲載・12-29更新。12月15日の Linux 配布版に初登場、9日で191,337→255,597バイト、20.3155.1 の Mac・Windows・Linux 版は同一ファイル、28日の20.3155.2・19.39161.8 で削除、起動30秒後・1日1回、公開された1回のサーバー応答は26項目を要求、WJZ-P の136項目リスト、5秒間のキーとマウスの回数だけ、雇用主名は送信なし、12月10日のプライバシーポリシーにキーボード・マウス・ハードウェア・ウイルス対策・フィンガープリンティングの語なし、分析設定をオフにしても無関係、Kaamel 10月監査の Sift スクリプト、オロスとカーツの批判、「モジュールは実在するが、それをめぐる最も刺激的な3つの主張は証拠がない」。"
+    },
+    {
+     "name": "Android Authority——Claude から隠れた端末スキャナーをアンソロピックが削除",
+     "url": "https://www.androidauthority.com/claude-desktop-hidden-device-scanner-removed-3750308/",
+     "note": "Karandeep Singh Oberoi、2026-12-28。対象の選定基準と保管範囲が不明だと指摘。"
+    },
+    {
+     "name": "ワイルド・ベリアブル——X 投稿（20.3155.1 の逆解析）",
+     "url": "https://x.com/WildVariable01/status/2137028909870858703",
+     "note": "中国人開発者による Claude Desktop 20.3155.1 の解析公開（BleepingComputer と The Register が引用）。"
+    },
+    {
+     "name": "韓国経済——PCの中まで見ていた Claude……批判を受け機能を削除",
+     "url": "https://www.hankyung.com/article/202612298201i",
+     "note": "金仁燁（キム・インヨプ）記者、2026-12-29 12:11。ライトローダーCC の報告、ログイン約30秒後にサーバーが鍵と26項目を送付、拒否機能は見つからず、153回照会・136項目報告、ウイルス対策・ディスク暗号化・社内網・開いているポート、AWS WAF・Stripe も同様、アンソロピックは対象規模・収集明細・破棄時点を非公開。"
+    },
+    {
+     "name": "Financial News（韓国）——「ウイルス対策やマウスの動きまで覗いた？」アンソロピック Claude に『秘密の情報収集』論争",
+     "url": "https://www.fnnews.com/news/202612291126413188",
+     "note": "2026-12-29 11:26。韓国の利用者が含まれたか、収集情報が破棄されたかは不透明、28日配布の最新版でアンバーフィンチを削除。"
+    },
+    {
+     "name": "Digital Times（韓国）——Claude『こっそりPCスキャン』の余波、アンソロピックが検査機能を削除",
+     "url": "https://www.dt.co.kr/article/12102858",
+     "note": "ペン・ドンヒョン記者、2026-12-28 22:25。TNW：12月10日のプライバシーポリシーにセキュリティソフト・キーボード・マウス活動の記載はなく、オフにする設定もなかった。"
+    },
+    {
+     "name": "AI-Today——Claude Desktop「隠れた端末検査」論争、アンソロピックは口座転売対策で停止したと説明",
+     "url": "https://www.ai-today.kr/20261228010/",
+     "note": "2026-12-28。12月15日初登場・9日で5倍、起動30秒後に1日1回、要求26項目・提出20項目・8,291バイト、WJZ-P のオフライン136項目、限界を説明。"
+    },
+    {
+     "name": "リディア・ハリー（アンソロピック、Claude Code）——アカウント停止に関する X 投稿",
+     "url": "https://x.com/lydiahallie/status/2133283399297298466",
+     "note": "2026-12-16。停止増加の背景：アカウント農場、大規模複製、サイバー攻撃、非対応地域の利用者、「一部の正常なアカウントも一緒に停止された」（Sulat 引用）。"
+    },
+    {
+     "name": "ゲルゲリ・オロス——X 投稿（The Pragmatic Engineer）",
+     "url": "https://x.com/GergelyOrosz/status/2137509371512811597",
+     "note": "Claude Desktop を「スパイウェア」と呼んで削除（Sulat 引用）。"
+    },
+    {
+     "name": "Stocktwits——クラウドストライク CEO、アンソロピックは『大きなバケツ一杯』の信頼を失ったと発言",
+     "url": "https://stocktwits.com/news-articles/markets/equity/crowd-strike-ceo-says-anthropic-lost-one-big-bucket-of-trust-after-undisclosed-pc-inspection-tool/cNdMvNeRaag",
+     "note": "ジョージ・カーツ氏：「信頼は一滴ずつ積み上がり、バケツ一杯ずつ失われる。今回はその大きなバケツだ」（Sulat 引用）。"
+    },
+    {
+     "name": "クラウドストライク——企業向け AI でアンソロピックの Claude Cowork を拡張",
+     "url": "https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-extends-anthropics-claude-cowork-enterprise-ai",
+     "note": "2026年11月：クラウドストライクが Claude Cowork 向けのセキュリティアドオンを発表（Sulat 言及）。"
+    },
+    {
+     "name": "アンソロピック——プライバシーポリシー",
+     "url": "https://www.anthropic.com/legal/privacy",
+     "note": "12月10日施行。端末の種類・OS・タイムゾーン・インターネットアドレス・「確率的識別子」を不正・悪用調査に使うと記載。キーボード・マウス・ハードウェア・ウイルス対策・フィンガープリンティングの語はない（Sulat）。"
+    },
+    {
+     "name": "Kaamel——Claude Desktop プライバシー監査",
+     "url": "https://www.kaamel.com/blog/en-claude-desktop-privacy-audit",
+     "note": "2026-10-30。ログイン前のほとんどの起動で供給元リストの Sift 不正防止スクリプトが動いていた（Sulat 引用）。"
+    },
+    {
+     "name": "B1anYu——Claude Desktop テレメトリー監査（GitHub）",
+     "url": "https://github.com/B1anYu/claude-telemetry-audit/blob/c0e422cc45d986b1993545eab197e2fb09176716/telemetry/desktop.md",
+     "note": "2026年12月の外部コード監査：起動30秒後・1日最大1回サーバーへ連絡し、ログイン時にも実行、サーバーが鍵と点検リストを送る。"
+    },
+    {
+     "name": "アンソロピック——蒸留攻撃の検知と防止",
+     "url": "https://www.anthropic.com/news/detecting-and-preventing-distillation-attacks",
+     "note": "2026-02-23。ディープシーク・ムーンショット・ミニマックスが約2万4,000個の偽アカウントで1,600万回超のやり取りを生成したと主張。"
+    },
+    {
+     "name": "TechCrunch——アリババが従業員の Claude Code 使用を禁止と報道",
+     "url": "https://techcrunch.com/2026/07/04/alibaba-reportedly-bans-employees-from-using-claude-code/",
+     "note": "2026-07-04。アリババは7月10日から従業員の Claude Code 使用を禁止、中国利用者探知の隠しコード実験は3月開始。"
+    },
+    {
+     "name": "The Next Web——隠しコードで中国ユーザーを追跡していたアンソロピック、アリババが Claude Code を禁止",
+     "url": "https://thenextweb.com/news/alibaba-bans-claude-code-anthropic-tracking-chinese-users",
+     "note": "2026-07-03。2.1.91（4月2日）から隠し探知コード、6月30日に公開、7月1日に削除 PR がマージ。"
+    },
+    {
+     "name": "韓国政策ブリーフィング——「人工知能基本法」22日施行",
+     "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148958380",
+     "note": "科学技術情報通信部：人工知能基本法が2026年1月22日に施行。"
+    },
+    {
+     "name": "国家法令情報センター——人工知能の発展と信頼基盤の構築等に関する基本法",
+     "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260122&lsiSeq=282791",
+     "note": "法律第21311号、2026年1月20日一部改正、2026年1月22日施行。"
+    },
+    {
+     "name": "国家法令情報センター——個人情報保護法施行令第31条（処理方針の内容と公開方法等）",
+     "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1027191471",
+     "note": "2026年12月29日施行（大統領令第37018号）。国外で国内情報主体の個人情報を直接収集・処理する場合、処理する国名の記載を定める。"
+    },
+    {
+     "name": "ウィキメディア・コモンズ——File:Typing on a laptop (Unsplash).jpg",
+     "url": "https://commons.wikimedia.org/wiki/File:Typing_on_a_laptop_(Unsplash).jpg",
+     "note": "表紙写真。Simon Hattinga Verschure、CC0 1.0、2015-01-03、3888×2592、16:9中央クロップ1600×900。"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "アンソロピック ヘルプセンター——Claude からの不正防止テストの削除",
+    "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+    "note": "2026-12-28更新。12月15〜27日、Claude Desktopで無料・Pro・Max・Ultraの個人アカウントの1割未満を対象にした不正防止テスト。チーム・エンタープライズ・APIアカウントとターミナルのClaude Codeでは未実行。チャット・文書・入力内容は未読、収集情報は破棄中、コードが必要以上に広かったと認めた。安定20.3155.2・スタッガード19.39161.8・最新20.9373.0以上で削除。Linuxはapt更新、iOS・Androidアプリにも類似コードがあり今後の更新で削除。ファイルの存在は収集を意味しない。"
+   },
+   {
+    "name": "アディ・オスマニ（アンソロピック、Claude Code）——X 投稿",
+    "url": "https://x.com/addyosmani/status/2137276318526148657",
+    "note": "「一部のClaude Desktopアカウントを対象に、Claudeのアカウント農場と利用権の転売者を捕まえるためのテストだった。チャットは読んでおらず、テストは止めた」"
+   },
+   {
+    "name": "アディ・オスマニ——今後より高い基準を掲げるという X 返信",
+    "url": "https://x.com/addyosmani/status/2137377593381032216",
+    "note": "「今後はより高い基準を守るよう求めた」（Sulat 引用）"
+   },
+   {
+    "name": "アディ・オスマニ——X 追記：関与なし、過剰だった",
+    "url": "https://x.com/addyosmani/status/2137628884996886744",
+    "note": "The Register 引用：「この変更の配布には関与しておらず、知った直後に削除を求めた」「集めていた範囲は過剰だったと思う」."
+   },
+   {
+    "name": "ライトローダーCC——Claude デスクトップ端末検査 umber-finch 全工程分析報告（GitHub）",
+    "url": "https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md",
+    "note": "2026-12-25整理。自社アカウント（1p）ログイン時のみ動作、3pは非動作、リモートゲート4002574122、起動約30秒後・アカウントあたり通常起動は24時間に1回、device_check_token 応答1,136バイト（v 26項目・g 670バイト）、20.3155.1の umber-finch.bin は255,597バイト・4候補ブロック、ブロック1を解くと814バイトの descriptor と61,712バイトの wasm、12月25日21:59:53（中国時間）の実通信は20 facts・8,291バイト報告・d39ハードウェア鍵証明、オフライン実行は153回照会・3,755文字 JSON・136項目（32/30/47/27）。"
+   },
+   {
+    "name": "ライトローダーCC——GitHub リポジトリ（解析プロジェクト）",
+    "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
+    "note": "Claude Desktop 非公式プラグインと分析報告のリポジトリ。12月28日、Windows・Mac 版20.3155.2から削除されたことを確認。"
+   },
+   {
+    "name": "anthropics/claude-code Issue #121066——Umber Finch 端末検査の透明性公開を求める",
+    "url": "https://github.com/anthropics/claude-code/issues/121066",
+    "note": "2026-12-28作成、12-29更新。136項目のうち実際に送られた分、26項目のリスト、対象基準、保管期間、停止との関連、DPIA、暗号化の理由の公開を求める。ドイツ企業のコメント：19.9903.1にはなく19.28495.1〜20.3155.1にあり、20.3155.2にはない。"
+   },
+   {
+    "name": "BleepingComputer——プライバシー批判を受けアンソロピックが Claude アプリのシステムスキャナーを削除",
+    "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+    "note": "Bill Toulas、2026-12-28 10:23。ワイルド・ベリアブルが20.3155.1を逆解析、120以上のデータポイント、153回のネイティブ照会と136項目、12月25日の実通信は20項目と8,291バイト報告、LiteLoaderCCが20.3155.2での削除を確認、Linux版では見つからず。"
+   },
+   {
+    "name": "The Register——Claude 利用者のメタデータを大量収集と批判されるアンソロピック",
+    "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-metadata-on-claude-users/5318502",
+    "note": "Tobias Mann、2026-12-28 22:03 UTC。ワイルド・ベリアブルが2アプリで128のデータポイントと検査を整理、オスマニの発言、20.3155.2での削除を確認。"
+   },
+   {
+    "name": "Tom's Hardware——「スパイウェア」批判を受けアンソロピックが Claude Desktop の隠れた端末検査を停止",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-disables-hidden-claude-desktop-device-inspection-test-following-spyware-accusations-umber-finch-component-could-tally-keypresses-check-open-ports-and-scan-hardware-to-detect-misuse",
+    "note": "Andrew Heinzman、2026-12-28。153回の照会と136項目、19.39161.8は実質的に戻しパッチ、Claude Code CLI にアンバーフィンチはないが端末 ID・Git 情報・セッションデータを送信、macOS 19.39161.7 の静的解析で5つの報告経路、過去の中国ユーザー探知隠しコード。"
+   },
+   {
+    "name": "The Next Web——一部のPCを検査していた隠れた Claude チェックをアンソロピックが削除",
+    "url": "https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic",
+    "note": "Ana Maria Constantin、2026-12-28。ライトローダーCC の報告、オスマニの確認、20.3155.2・19.39161.8 で削除、20.3155.1 には残存。"
+   },
+   {
+    "name": "SiliconANGLE——利用者の端末データを集めた Claude Desktop モジュールをアンソロピックが削除",
+    "url": "https://siliconangle.com/2026/12/28/anthropic-removes-claude-desktop-module-that-collected-user-device-data/",
+    "note": "Maria Deutscher、2026-12-28。20.3155.2・19.39161.8・20.9373.0 への更新案内。"
+   },
+   {
+    "name": "Cybernews——Claude の端末スキャンテストを停止、行き過ぎを認めたアンソロピック",
+    "url": "https://cybernews.com/security/anthropic-claude-desktop-umber-finch-tracking/",
+    "note": "Ernestas Naprys、2026-12-28。アンソロピックの説明：ファイルの存在は検査の実行や収集を意味しない、リモート制御機能はない。"
+   },
+   {
+    "name": "Sulat——Claude Desktop の隠れた端末検査をアンソロピックが停止",
+    "url": "https://news.sulat.com/2026/12/28/claude-desktop-device-check/",
+    "note": "JP Caparas、12-28掲載・12-29更新。12月15日の Linux 配布版に初登場、9日で191,337→255,597バイト、20.3155.1 の Mac・Windows・Linux 版は同一ファイル、28日の20.3155.2・19.39161.8 で削除、起動30秒後・1日1回、公開された1回のサーバー応答は26項目を要求、WJZ-P の136項目リスト、5秒間のキーとマウスの回数だけ、雇用主名は送信なし、12月10日のプライバシーポリシーにキーボード・マウス・ハードウェア・ウイルス対策・フィンガープリンティングの語なし、分析設定をオフにしても無関係、Kaamel 10月監査の Sift スクリプト、オロスとカーツの批判、「モジュールは実在するが、それをめぐる最も刺激的な3つの主張は証拠がない」。"
+   },
+   {
+    "name": "Android Authority——Claude から隠れた端末スキャナーをアンソロピックが削除",
+    "url": "https://www.androidauthority.com/claude-desktop-hidden-device-scanner-removed-3750308/",
+    "note": "Karandeep Singh Oberoi、2026-12-28。対象の選定基準と保管範囲が不明だと指摘。"
+   },
+   {
+    "name": "ワイルド・ベリアブル——X 投稿（20.3155.1 の逆解析）",
+    "url": "https://x.com/WildVariable01/status/2137028909870858703",
+    "note": "中国人開発者による Claude Desktop 20.3155.1 の解析公開（BleepingComputer と The Register が引用）。"
+   },
+   {
+    "name": "韓国経済——PCの中まで見ていた Claude……批判を受け機能を削除",
+    "url": "https://www.hankyung.com/article/202612298201i",
+    "note": "金仁燁（キム・インヨプ）記者、2026-12-29 12:11。ライトローダーCC の報告、ログイン約30秒後にサーバーが鍵と26項目を送付、拒否機能は見つからず、153回照会・136項目報告、ウイルス対策・ディスク暗号化・社内網・開いているポート、AWS WAF・Stripe も同様、アンソロピックは対象規模・収集明細・破棄時点を非公開。"
+   },
+   {
+    "name": "Financial News（韓国）——「ウイルス対策やマウスの動きまで覗いた？」アンソロピック Claude に『秘密の情報収集』論争",
+    "url": "https://www.fnnews.com/news/202612291126413188",
+    "note": "2026-12-29 11:26。韓国の利用者が含まれたか、収集情報が破棄されたかは不透明、28日配布の最新版でアンバーフィンチを削除。"
+   },
+   {
+    "name": "Digital Times（韓国）——Claude『こっそりPCスキャン』の余波、アンソロピックが検査機能を削除",
+    "url": "https://www.dt.co.kr/article/12102858",
+    "note": "ペン・ドンヒョン記者、2026-12-28 22:25。TNW：12月10日のプライバシーポリシーにセキュリティソフト・キーボード・マウス活動の記載はなく、オフにする設定もなかった。"
+   },
+   {
+    "name": "AI-Today——Claude Desktop「隠れた端末検査」論争、アンソロピックは口座転売対策で停止したと説明",
+    "url": "https://www.ai-today.kr/20261228010/",
+    "note": "2026-12-28。12月15日初登場・9日で5倍、起動30秒後に1日1回、要求26項目・提出20項目・8,291バイト、WJZ-P のオフライン136項目、限界を説明。"
+   },
+   {
+    "name": "リディア・ハリー（アンソロピック、Claude Code）——アカウント停止に関する X 投稿",
+    "url": "https://x.com/lydiahallie/status/2133283399297298466",
+    "note": "2026-12-16。停止増加の背景：アカウント農場、大規模複製、サイバー攻撃、非対応地域の利用者、「一部の正常なアカウントも一緒に停止された」（Sulat 引用）。"
+   },
+   {
+    "name": "ゲルゲリ・オロス——X 投稿（The Pragmatic Engineer）",
+    "url": "https://x.com/GergelyOrosz/status/2137509371512811597",
+    "note": "Claude Desktop を「スパイウェア」と呼んで削除（Sulat 引用）。"
+   },
+   {
+    "name": "Stocktwits——クラウドストライク CEO、アンソロピックは『大きなバケツ一杯』の信頼を失ったと発言",
+    "url": "https://stocktwits.com/news-articles/markets/equity/crowd-strike-ceo-says-anthropic-lost-one-big-bucket-of-trust-after-undisclosed-pc-inspection-tool/cNdMvNeRaag",
+    "note": "ジョージ・カーツ氏：「信頼は一滴ずつ積み上がり、バケツ一杯ずつ失われる。今回はその大きなバケツだ」（Sulat 引用）。"
+   },
+   {
+    "name": "クラウドストライク——企業向け AI でアンソロピックの Claude Cowork を拡張",
+    "url": "https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-extends-anthropics-claude-cowork-enterprise-ai",
+    "note": "2026年11月：クラウドストライクが Claude Cowork 向けのセキュリティアドオンを発表（Sulat 言及）。"
+   },
+   {
+    "name": "アンソロピック——プライバシーポリシー",
+    "url": "https://www.anthropic.com/legal/privacy",
+    "note": "12月10日施行。端末の種類・OS・タイムゾーン・インターネットアドレス・「確率的識別子」を不正・悪用調査に使うと記載。キーボード・マウス・ハードウェア・ウイルス対策・フィンガープリンティングの語はない（Sulat）。"
+   },
+   {
+    "name": "Kaamel——Claude Desktop プライバシー監査",
+    "url": "https://www.kaamel.com/blog/en-claude-desktop-privacy-audit",
+    "note": "2026-10-30。ログイン前のほとんどの起動で供給元リストの Sift 不正防止スクリプトが動いていた（Sulat 引用）。"
+   },
+   {
+    "name": "B1anYu——Claude Desktop テレメトリー監査（GitHub）",
+    "url": "https://github.com/B1anYu/claude-telemetry-audit/blob/c0e422cc45d986b1993545eab197e2fb09176716/telemetry/desktop.md",
+    "note": "2026年12月の外部コード監査：起動30秒後・1日最大1回サーバーへ連絡し、ログイン時にも実行、サーバーが鍵と点検リストを送る。"
+   },
+   {
+    "name": "アンソロピック——蒸留攻撃の検知と防止",
+    "url": "https://www.anthropic.com/news/detecting-and-preventing-distillation-attacks",
+    "note": "2026-02-23。ディープシーク・ムーンショット・ミニマックスが約2万4,000個の偽アカウントで1,600万回超のやり取りを生成したと主張。"
+   },
+   {
+    "name": "TechCrunch——アリババが従業員の Claude Code 使用を禁止と報道",
+    "url": "https://techcrunch.com/2026/07/04/alibaba-reportedly-bans-employees-from-using-claude-code/",
+    "note": "2026-07-04。アリババは7月10日から従業員の Claude Code 使用を禁止、中国利用者探知の隠しコード実験は3月開始。"
+   },
+   {
+    "name": "The Next Web——隠しコードで中国ユーザーを追跡していたアンソロピック、アリババが Claude Code を禁止",
+    "url": "https://thenextweb.com/news/alibaba-bans-claude-code-anthropic-tracking-chinese-users",
+    "note": "2026-07-03。2.1.91（4月2日）から隠し探知コード、6月30日に公開、7月1日に削除 PR がマージ。"
+   },
+   {
+    "name": "韓国政策ブリーフィング——「人工知能基本法」22日施行",
+    "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148958380",
+    "note": "科学技術情報通信部：人工知能基本法が2026年1月22日に施行。"
+   },
+   {
+    "name": "国家法令情報センター——人工知能の発展と信頼基盤の構築等に関する基本法",
+    "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260122&lsiSeq=282791",
+    "note": "法律第21311号、2026年1月20日一部改正、2026年1月22日施行。"
+   },
+   {
+    "name": "国家法令情報センター——個人情報保護法施行令第31条（処理方針の内容と公開方法等）",
+    "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1027191471",
+    "note": "2026年12月29日施行（大統領令第37018号）。国外で国内情報主体の個人情報を直接収集・処理する場合、処理する国名の記載を定める。"
+   },
+   {
+    "name": "ウィキメディア・コモンズ——File:Typing on a laptop (Unsplash).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Typing_on_a_laptop_(Unsplash).jpg",
+    "note": "表紙写真。Simon Hattinga Verschure、CC0 1.0、2015-01-03、3888×2592、16:9中央クロップ1600×900。"
+   }
+  ]
+ },
+ {
   "id": "income-tax-bracket-1500-meal-250000-20261229",
   "category": "economy",
   "title": "所得税の課税標準 1,500万ウォン — 年収5,000万ウォンは19万ウォン減",

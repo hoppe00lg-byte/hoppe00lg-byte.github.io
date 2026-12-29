@@ -385,6 +385,255 @@ window.__ARTICLES__ = [
   ]
  },
  {
+  "id": "claude-desktop-umber-finch-136-fields-20261229",
+  "category": "ai",
+  "title": "클로드가 내 PC 136가지를 봤다 — '엄버 핀치' 결국 삭제",
+  "deck": "136개 항목, 153번의 조회, 26개 요청. 12월 15일 클로드 데스크톱에 들어온 암호화 파일 '엄버 핀치'는 서버가 보낸 열쇠로 풀려 프로세서·메모리·그래픽카드와 백신·디스크 암호화 상태, 클로드 창에서 5초 동안 누른 키와 마우스 움직임 횟수까지 136개 항목의 보고서를 만들 수 있다는 분석이 나왔다. 앤트로픽은 계정 농장과 이용권 재판매를 잡기 위한 일부 계정 대상 테스트였다며 채팅은 읽지 않았다고 밝혔고, 12월 27일 끄고 28일 코드를 지웠다. 이 기사는 이 모듈이 무엇을 볼 수 있었고 무엇이 아직 확인되지 않았는지, 내 PC에 남았는지 어떻게 확인하는지를 맞춰봤다.",
+  "date": "2026-12-29",
+  "sample": false,
+  "author": "인사이트 브리프 편집실",
+  "authorRole": "AI·테크팀",
+  "publishedAt": "2026-12-29T10:45:00+09:00",
+  "readMinutes": 6,
+  "tags": [
+   "클로드",
+   "앤트로픽",
+   "엄버 핀치",
+   "Claude Desktop",
+   "기기 검사",
+   "기기 지문",
+   "프라이버시",
+   "계정 농장",
+   "개인정보",
+   "LiteLoaderCC",
+   "20.3155.2",
+   "AI·테크"
+  ],
+  "views": 0,
+  "featured": false,
+  "cover": {
+   "label": "AI·테크 · 클로드 데스크톱",
+   "word": "136개"
+  },
+  "coverImage": "assets/img/articles/claude-desktop-umber-finch-136-fields-20261229.jpg",
+  "summary": [
+   "앤트로픽이 클로드 데스크톱에 숨은 기기 검사 모듈 '엄버 핀치'를 넣었다가 12월 28일 삭제했다.",
+   "오프라인 실행에서 153번 조회로 136개 항목을 만들 수 있었지만, 실제로 서버가 요청한 항목은 26개였다.",
+   "앤트로픽은 개인 계정 10% 미만을 대상으로 12월 15~27일 진행한 테스트라며 수집 정보를 파기한다고 밝혔다."
+  ],
+  "body": "클로드가 내 PC를 136가지나 검사했다는 논란 속에서 앤트로픽이 숨은 기기 검사 모듈 '엄버 핀치'를 결국 삭제했다. 136개 항목, 153번의 조회, 26개 요청. 12월 15일 클로드 데스크톱에 들어온 이 암호화 파일은 앤트로픽 서버가 보낸 열쇠로 풀렸고, 오프라인 실행에서 프로세서·메모리·그래픽카드와 백신·디스크 암호화 상태, 클로드 창에서 5초 동안 누른 키와 마우스 움직임 횟수까지 136개 항목의 보고서를 만들 수 있다는 분석이 나왔다. 앤트로픽은 계정 농장과 이용권 재판매를 잡기 위한 일부 계정 대상 테스트였다며 채팅은 읽지 않았다고 밝혔고, 12월 27일 테스트를 끝낸 뒤 28일 새 버전을 배포했다. 이 기사는 이 모듈이 무엇을 볼 수 있었는지, 무엇이 아직 확인되지 않았는지, 내 PC에 남았는지 어떻게 확인하는지를 맞춰봤다.\n\n![한 사람이 노트북 키보드에 손을 올리고 입력하는 모습. (사진: Simon Hattinga Verschure, CC0, 위키미디어 공용 / 16:9 크롭)](assets/img/articles/claude-desktop-umber-finch-136-fields-20261229.jpg)\n\n## 12월 15일 들어온 파일, 9일 만에 다섯 배로 컸다\n\n파일 이름은 umber-finch.bin이다. 술랏(Sulat)이 앤트로픽 리눅스 배포 기록을 거슬러 올라가자 파일은 12월 15일 처음 나타났고, 9일 만에 거의 다섯 배(19만 1,337바이트에서 25만 5,597바이트)로 커졌다. 12월 24일 배포된 클로드 데스크톱 20.3155.1 윈도·맥·리눅스 판에 같은 파일이 암호화된 채 들어 있었다. 앱 코드에는 \"앤트로픽 소유의 사기 방지 코드로, 가짜·도난 계정과 실제 계정을 구분하는 데 쓰인다\"는 설명이 붙었다.\n\n12월 25일 중국인 개발자 와일드 베리어블(Wild Variable)이 20.3155.1판을 분석해 파일을 공개했고, 클로드 데스크톱용 비공식 플러그인을 만드는 라이트로더CC(LiteLoaderCC)가 기술 보고서를 냈다. 앤트로픽 클로드 코드 팀의 애디 오스마니가 12월 27일 X에 \"일부 클로드 데스크톱 계정을 대상으로 한 테스트\"였다고 확인하자, 다음 날 앤트로픽은 새 버전을 배포했다. 라이트로더CC와 술랏은 윈도·맥용 20.3155.2와 스태거드 채널 19.39161.8, 리눅스 판에서 파일이 사라진 것을 확인했다.\n\n| 시점 | 일 | 출처 |\n| --- | --- | --- |\n| 12월 15일 | 클로드 데스크톱 리눅스 배포본에서 umber-finch.bin 첫 등장 | Sulat(2026-12-28) |\n| 12월 24일 | 20.3155.1 배포. 윈도·맥·리눅스 판에 파일 포함 | Sulat(2026-12-28) |\n| 12월 25일 | 와일드 베리어블 분석 공개, 라이트로더CC 실제 통신 포착·보고서 | BleepingComputer·LiteLoaderCC(2026-12-25) |\n| 12월 27일 | 애디 오스마니, X에서 테스트 확인·종료 발표 | Addy Osmani, X(2026-12-27) |\n| 12월 28일 | 20.3155.2·19.39161.8 배포, 파일 삭제 확인. 앤트로픽 고객지원 설명 공개 | Anthropic·LiteLoaderCC·Sulat(2026-12-28) |\n| 12월 29일 | 국내 보도 시작 | 한국경제·파이낸셜뉴스(2026-12-29) |\n\n## 서버가 열쇠와 26개 항목을 보냈다\n\n라이트로더CC 보고서에 따르면 엄버 핀치는 앤트로픽 자체 계정(1p) 로그인 상태에서만 돌았다. 앱을 켜고 약 30초 뒤 계정당 하루 최대 한 번 device_check_token 주소로 요청을 보내 열쇠를 받았다. 1,136바이트짜리 서버 응답에는 64자 챌린지, 이번에 검사할 26개 항목 목록, 670바이트짜리 '그랜트'(grant)가 들어 있었다. 앱은 그랜트 앞 32바이트를 열쇠로 써서 4개 후보 블록으로 이뤄진 umber-finch.bin의 첫 블록을 풀었고, 안에서 814바이트 설명 데이터와 6만 1,712바이트짜리 웹어셈블리(wasm) 프로그램을 꺼냈다.\n\n12월 25일(중국 시간) 밤 실제 통신 기록도 공개됐다. 클라이언트는 20개 항목(facts)과 8,291바이트짜리 암호화 보고서, 하드웨어 키 증명을 함께 제출했다. 보고서를 만든 프로그램을 떼어 윈도에서 오프라인으로 돌리자 153번의 시스템 조회로 3,755자짜리 JSON(136개 항목: 불리언 32·정수 30·문자열 47·목록 27)이 만들어졌다. 다만 시험용 프로세스에서 자리표시자 입력으로 돌린 것이라, 프로그램이 무엇을 물을 수 있는지를 보여줄 뿐 실제로 무엇을 보냈는지는 아니다. 공개된 서버 응답에서 요청된 26개 항목이 무엇인지는 밝혀지지 않았다.\n\n| 숫자 | 뜻 | 근거 |\n| --- | --- | --- |\n| 26개 | 서버 응답이 요청한 검사 항목 | LiteLoaderCC(2026-12-25) |\n| 670바이트 | 그랜트 크기. 앞 32바이트가 암호문 복호화 키 | LiteLoaderCC(2026-12-25) |\n| 20개 | 클라이언트가 평문 항목으로 제출한 facts | LiteLoaderCC(2026-12-25) |\n| 8,291바이트 | 암호화된 기기 보고서 길이 | LiteLoaderCC(2026-12-25) |\n| 153회 | 오프라인 실행의 시스템 조회 횟수 | LiteLoaderCC(2026-12-25) |\n| 136개 | 오프라인 보고서 필드(불리언 32·정수 30·문자열 47·목록 27) | LiteLoaderCC(2026-12-25) |\n\n## 136개 항목 — 프로세서부터 5초 키 입력 횟수까지\n\n범위는 하드웨어와 보안 설정까지 넓다. 라이트로더CC가 공개한 범주에는 프로세서·메모리·그래픽카드·배터리, 메인보드·BIOS·펌웨어, 윈도 머신 ID(MachineGuid)와 TPM 보안칩 공개키·저장 루트 키, 시간대·국가 설정·첫 네 개 언어, 로컬 IP·프록시·열린 포트·hosts 수정·원격 접속 설정, Secure Boot·BitLocker·디펜더 실시간 감시·코드 무결성, VMware·VirtualBox·QEMU·AWS·GCE·Azure 같은 가상머신·클라우드 징후, 디버거·인젝션·후킹 도구 시그니처, 사용자 이름·관리자 권한·환경변수, 클로드 창에서 5초 동안 누른 키·클릭·마우스 이동 횟수가 포함됐다.\n\n감사는 어떤 문자를 눌렀는지가 아니라 5초 동안의 횟수만 셌고, 보고서에서 채팅 문구나 입력한 글자를 찾아낸 증거도 없다고 적었다. 직장 네트워크 가입 여부와 사용자 이름은 있었지만 고용주 이름이 전송된 증거는 없었다(Sulat). 와일드 베리어블은 클로드 데스크톱과 클로드 코드 CLI 두 앱에서 128개 항목·점검을 정리했고(더 레지스터), CLI에는 엄버 핀치가 없지만 명령마다 기기 ID·Git 정보·세션 데이터를 이미 보낸다(톰스하드웨어). 술랏은 \"모듈이 실재하는 것은 사실이지만, 이를 둘러싼 가장 자극적인 주장 세 가지는 뒷받침할 증거가 없다\"고 정리했다.\n\n| 구분 | 앤트로픽이 밝힌 수집 항목 | 외부 분석에서 확인된 136개 항목의 예 |\n| --- | --- | --- |\n| 기기 식별자 | 머신 ID, 하드웨어 시리얼, TPM 공개키(전송 전 해시) | MachineGuid, SQM MachineId, TPM 인증·저장 루트 키 |\n| 하드웨어 | 프로세서, 메모리, 그래픽카드, 디스크 모델 | CPU·GPU 드라이버, 메인보드·BIOS·펌웨어 테이블, 배터리 |\n| 보안 설정 | 디스크 암호화, 백신 상태 | Secure Boot, BitLocker, 디펜더 실시간 감시, WSC 제공자, 코드 무결성 |\n| 네트워크 | 연결 유형(VPN·프록시 여부) | 로컬 주소, 프록시, 열린 포트, DNS, hosts 수정, RDP·SSH |\n| 지역·언어 | 시간대, 언어, 국가 | 첫 4개 언어, 국가 설정, 잠금 화면 |\n| 기기 설정 | 원격 접속, 직장·학교 관리 여부 | 도메인 가입, 로드된 모듈, 환경변수, 5초 키·마우스 입력 횟수 |\n| 도구 | 기기 위장에 쓰는 도구 존재 여부 | 디버거·인젝션·후킹 도구 시그니처, 시작 인수 |\n\n![도표: 클로드 데스크톱 '엄버 핀치'의 12월 15~28일 타임라인과 136개 필드 구성(불리언 32·정수 30·문자열 47·목록 27), 실제 통신 1건의 요청 26개·평문 facts 20개·암호문 8,291바이트, 오늘 확인할 버전. 출처: LiteLoaderCC(2026-12-25)·앤트로픽 고객지원(2026-12-28).](assets/img/articles/claude-desktop-umber-finch-136-fields-20261229-chart.png)\n\n## 앤트로픽이 인정한 것, 아직 확인되지 않은 것\n\n앤트로픽은 고객지원에 설명을 올렸다. 12월 15~27일 무료·프로·맥스·울트라 개인 계정의 10% 미만에서 시험했고, 팀·엔터프라이즈·API 계정과 터미널의 클로드 코드에서는 돌지 않았다고 밝혔다. 채팅·문서·입력한 내용은 읽지 않았고 수집 정보는 파기 중이며, 코드가 필요 이상으로 넓었다고 인정했다.\n\n> \"사기 예방은 중요하지만, 이번 테스트에서 우리는 앱에 코드를 넣었고 그것이 우리가 무엇을, 왜 수집하는지에 대한 혼란을 낳았다. 의도는 남용을 막는 데 필요한 제한된 데이터만 모으는 것이었지만, 이 코드는 테스트에 필요한 범위보다 넓었고 우리가 수집하지 않은 데이터에 접근할 수 있었을 수도 있다.\"\n> — 앤트로픽 고객지원, 「클로드에서 사기 방지 테스트 제거」, 2026년 12월 28일(영문 원문을 번역)\n\n> \"계정을 대량으로 만들어 팔고 클로드 이용권을 재판매하는 사람들을 잡기 위해 일부 클로드 데스크톱 계정에서 진행한 테스트였다. 채팅은 읽지 않았고 테스트를 껐다.\"\n> — 애디 오스마니, 앤트로픽 클로드 코드, X, 2026년 12월 27일(영문 원문을 번역)\n\n비판도 거셌다. 소프트웨어 엔지니어링 뉴스레터 '프래그매틱 엔지니어'의 게르겔리 오로스는 이를 '스파이웨어'라 부르며 클로드 데스크톱을 지웠고, 크라우드스트라이크의 조지 커츠 최고경영자는 \"신뢰는 방울방울 쌓이고 한 양동이씩 잃는다. 이번이 그 큰 양동이\"라고 했다. 오스마니는 \"수집 범위가 과했던 것 같다\"고 적었다. 앤트로픽은 2월 딥시크·문샷·미니맥스가 약 2만 4,000개 가짜 계정으로 1,600만 건 넘는 대화를 만들었다고 주장했고, 7월에는 클로드 코드의 중국 사용자 탐지 코드가 드러나 알리바바가 7월 10일부터 직원 사용을 금지했다. 12월 16일 리디아 할리가 계정 정지 증가의 배경을 설명하면서 \"일부 정상 계정도 함께 정지됐다\"고 인정한 일도 시기적으로 겹친다.\n\n기기 지문 수집이 이례적인 것은 아니다. 스트라이프는 결제에서 마우스 움직임까지 분석해 공개 페이지에 설명하고, 아마존웹서비스(AWS) 웹 방화벽은 사람과 봇을 가리기 위해 마우스·키보드 입력을 분석한다. 마이크로소프트도 기기 지문 기술을 팔고, 영국 정보위원회(ICO)는 사기 예방을 동의 없이 가능한 처리의 예로 든다. 앤트로픽 개인정보처리방침(12월 10일 시행)에는 기기 유형·운영체제·시간대·인터넷 주소·확률적 식별자가 사기·남용 조사에 쓰인다고 적혀 있지만 키보드·마우스·하드웨어·백신·핑거프린팅이라는 단어는 없었다(Sulat). 분석 설정을 꺼도 검사는 멈추지 않았고 거부 설정도 발견되지 않았다. 10월 카멜(Kaamel) 감사에서는 로그인 전 대부분의 실행에서 공급사 목록에 있는 Sift의 별도 사기 방지 스크립트가 돈다는 결과도 나왔다.\n\n## 내 PC에 남았는지, 오늘 확인할 다섯 단계\n\n한국 이용자도 예외가 아니다. 앤트로픽은 국가별 규모를 공개하지 않아 국내 계정 포함 여부는 확인되지 않았고, 파이낸셜뉴스는 국내 이용자 포함 여부와 수집 정보의 파기 여부가 불투명하다고 보도했다. 한국은 2026년 1월 22일 인공지능기본법을 시행했고, 개인정보보호법 시행령 제31조는 해외 사업자가 국내 정보주체의 개인정보를 국외에서 직접 수집·처리할 때 처리 국가명을 처리방침에 적도록 한다.\n\n| 단계 | 오늘 확인할 것 | 어디서 |\n| --- | --- | --- |\n| 1 | 데스크톱 앱 버전 확인: 안정 채널 20.3155.2, 스태거드 19.39161.8, 최신 20.9373.0 이상으로 업데이트 | 앤트로픽 고객지원(2026-12-28) |\n| 2 | 맥에서 파일 흔적 확인: npx @electron/asar list \"/Applications/Claude.app/Contents/Resources/app.asar\" 목록에 umber가 보이면 남은 버전 | Sulat(2026-12-28) |\n| 3 | 리눅스는 sudo apt update && sudo apt upgrade, 조직이 관리하는 기기는 IT 담당자에게 업데이트 요청 | 앤트로픽 고객지원(2026-12-28) |\n| 4 | 회사·학교 기기의 개인 계정이었다면 별도 확인: 팀·엔터프라이즈·API 계정은 제외지만 개인 계정은 직장 기기에서도 대상 가능 | 앤트로픽 고객지원(2026-12-28) |\n| 5 | 아이폰·안드로이드 앱도 다음 업데이트 설치. 불편하면 브라우저 버전 이용(웹은 머신 ID·보안칩을 읽지 못하지만 브라우저 지문은 가능) | Sulat·앤트로픽 고객지원(2026-12-28) |\n\n아직 확인되지 않은 것이 더 많다. 136개는 오프라인 실행에서 프로그램이 만들 수 있었던 필드 수이고, 실제 통신에서 서버가 요청한 항목은 26개, 평문으로 제출된 항목은 20개였다. 136개가 실제 계정에서 모두 전송된 기록은 없고 26개 목록도 공개되지 않았다. 앤트로픽은 대상 계정 수, 보고서 보관 기간, 이 검사로 정지된 계정이 있는지를 밝히지 않았다. 이 기사가 맞춰본 마지막 숫자는 10% 미만이고, 첫 확인 지점은 내 앱이 20.3155.2 이상인지다.\n\n### 자주 묻는 질문\n\n**Q. 클로드가 내 대화 내용까지 읽었나요?**\nA. 앤트로픽은 채팅·문서·입력한 내용을 읽지 않았다고 밝혔고, 외부 분석에서도 채팅 문구를 조회하는 항목은 발견되지 않았습니다. 136개 항목에는 클로드 창에서 5초 동안의 키 입력·클릭·마우스 이동 횟수가 포함됐지만 어떤 문자인지는 기록하지 않았습니다.\n\n**Q. 내 계정이 테스트 대상이었는지 알 수 있나요?**\nA. 앤트로픽은 계정별 대상 여부를 알려 주지 않습니다. 12월 15~27일 무료·프로·맥스·울트라 개인 요금제로 클로드 데스크톱에 로그인했다면 대상에 들 수 있고, 팀·엔터프라이즈·API 계정과 터미널의 클로드 코드는 제외됐습니다.\n\n**Q. 폴더에 umber-finch 파일이 보이면 정보가 수집된 건가요?**\nA. 아닙니다. 앤트로픽은 이 파일이 데이터를 모으기 전에 서버에 권한을 요청할 때 먼저 만들어지며, 파일이 있다고 해서 검사가 돌았거나 정보가 수집됐다는 뜻은 아니라고 설명했습니다. 버전을 최신으로 올리면 남아 있던 비활성 코드도 지워집니다.\n\n**Q. 앱을 업데이트하면 끝인가요?**\nA. 데스크톱 앱은 안정 채널 20.3155.2, 스태거드 채널 19.39161.8, 최신 채널 20.9373.0 이상이면 엄버 핀치가 없습니다. 리눅스는 apt 업데이트를 직접 돌려야 하고, 조직이 업데이트를 관리하는 기기는 IT 담당자에게 요청해야 합니다. 아이폰·안드로이드 앱은 다음 업데이트에서 코드가 지워질 예정입니다.\n\n**Q. 한국 이용자도 대상이었나요?**\nA. 앤트로픽은 국가별 규모를 공개하지 않아 국내 계정 포함 여부는 확인되지 않았습니다. 파이낸셜뉴스는 국내 이용자 포함 여부와 수집 정보의 파기 여부가 불투명하다고 보도했습니다.",
+  "factCheck": {
+   "title": "팩트체크 & 출처",
+   "note": "1차 자료 대조로 확인한 것: 앤트로픽 고객지원 「Removing a fraud prevention test from Claude」(2026-12-28 갱신) — 12월 15~27일 클로드 데스크톱에서 무료·프로·맥스·울트라 개인 계정의 10% 미만을 대상으로 사기 방지 테스트 실행, 팀·엔터프라이즈·API 계정과 터미널의 클로드 코드에서는 미실행, 채팅·문서·입력 내용 미열람, 수집 정보 파기 중, 테스트용 코드가 필요 이상으로 넓었다고 인정, 안정 채널 20.3155.2·스태거드 19.39161.8·최신 채널 20.9373.0 이상에서 제거, iOS·안드로이드 앱에도 유사 테스트 코드가 있었고 추후 업데이트에서 제거, umber-finch 파일 존재가 데이터 수집을 뜻하지는 않음, 데이터를 모으기 전 서버 권한 요청 때 파일이 생성됨. LiteLoaderCC 보고서(2026-12-25) — 자체 계정(1p) 로그인 모드에서만 실행, 3p 미작동, 원격 게이트 4002574122, 앱 실행·로그인 뒤 약 30초(별도 감사)·계정당 일반 실행 하루 최대 1회, POST /api/organizations/{org}/device_check_token 응답 1,136바이트(c 64자 챌린지, v 26개 검사 항목, u [1], g 894 base64url=670바이트 그랜트), grant[0:32]를 AES-256-GCM 키로 20.3155.1의 umber-finch.bin(255,597바이트, 4개 후보 블록) 첫 블록을 풀어 814바이트 descriptor+61,712바이트 wasm(평문 62,530바이트) 획득, 19.39161.4는 191,337바이트·3블록·wasm 61,447바이트, 12-25 21:59:53(중국 시간) 실제 통신에서 최종 제출 204: r 20개 facts, n 11,055 base64url→8,291바이트, k에 d39 하드웨어 키 증명, e 빈 배열; 오프라인 실행 153회 ask 조회, 보고서 JSON 3,755자·136필드(불리언 32·정수 30·문자열 47·목록 27), 출력 8,291바이트 고정(2바이트 헤더+65바이트 P-256 공개키+16바이트 IV+16바이트 태그+8,192바이트 AES-CTR 암호문), 자리표시자 입력의 시험용 프로세스 결과라 실제 전송값은 아님. 20.3155.1 파일에는 앱 코드의 \"앤트로픽 소유의 사기 방지 코드로, 가짜·도난 계정과 실제 계정을 구분하는 데 쓰인다\"는 설명과 '사기 우회 가이드' 경고가 붙음(Sulat 12-28·12-29 갱신). Sulat — 파일 12월 15일 리눅스 배포본 첫 등장, 9일 만에 약 5배(191,337→255,597바이트), 12월 28일 20.3155.2·19.39161.8에서 제거·20.3155.1(12-24)에는 남음, 맥·윈도·리눅스 판 동일, 감사 기준 30초 뒤·하루 1회, 서버 응답 하나에서 26개 요청, WJZ-P의 오프라인 136개 목록, 5초간 키·클릭·마우스 이동 횟수만 기록(어떤 키인지는 미기록), 직장 네트워크 가입 여부·사용자 이름은 있으나 고용주 이름 전송 증거 없음, 채팅 문구 없음, \"모듈은 실재하지만 가장 자극적인 주장 세 가지는 증거가 없다\"는 정리, Gergely Orosz '스파이웨어' 비판·앱 삭제, George Kurtz(크라우드스트라이크 CEO) Stocktwits 발언, 크라우드스트라이크의 11월 클로드 코워크 보안 애드온, 12월 10일 시행 개인정보처리방침에 기기 유형·OS·시간대·인터넷 주소·확률적 식별자만 있고 키보드·마우스·하드웨어·백신·핑거프린팅 단어 없음, 분석 설정을 꺼도 검사 지속, 카멜(Kaamel) 10월 감사의 Sift 사기 방지 스크립트, 12월 16일 리디아 할리 계정 정지 증가 설명. BleepingComputer(12-28) — 와일드 베리어블 20.3155.1 역분석, 120개 넘는 데이터 포인트, 153회 네이티브 조회·136개 필드, 12-25 실통신 20개 필드·8,291바이트, 20.3155.2 윈도·맥서 제거 확인. The Register(12-28) — 두 앱 합쳐 128개 항목·점검, 오스마니 \"관여 안 했다·과했다\", 20.3155.2 제거 확인. Tom's Hardware(12-28) — 19.39161.8 되돌림 패치, 클로드 코드 CLI에는 엄버 핀치 없으나 기기 ID·Git 정보·세션 데이터 전송, macOS 19.39161.7 정적 분석 5개 보고 경로. 한국경제(12-29 12:11, 김인엽 특파원) — AWS WAF·스트라이프의 유사 행동 분석, 거부 기능 미발견, 기업 보안 정보 조사, 앤트로픽이 대상 규모·수집 내역·폐기 시점 미공개. 파이낸셜뉴스(12-29) — 국내 이용자 포함 여부·파기 여부 불투명. 디지털타임스(12-28) — TNW 지적. 배경: 앤트로픽 2026-02-23 딥시크·문샷·미니맥스 24,000개 가짜 계정·1,600만 회 이상 대화 주장, 클로드 코드 중국 사용자 탐지 코드(v2.1.91, 4-02부터) 6-30 공개·7-01 제거 결정·알리바바 7-10 직원 금지, 한국 인공지능기본법 2026-01-22 시행(법률 제21311호), 개인정보보호법 시행령 제31조(국외 직접 수집 시 처리 국가명 기재). 표지: 위키미디어 공용 'Typing on a laptop (Unsplash).jpg' — Simon Hattinga Verschure, CC0, 2015-01-03, 3888×2592→16:9 중앙 크롭 1600×900. 도표: 자체 제작(Pretendard). 한계: 136개는 오프라인 실행에서 나온 '가능한' 필드이고 실제 계정에서 136개가 모두 전송됐다는 기록은 없음, 요청된 26개 항목의 목록은 비공개, 대상 계정 수와 국가별 규모·보관 기간·정지 연관성은 앤트로픽이 밝히지 않음, 분석 일부는 외부 개발자·언론이 앱을 분해한 결과."
+  },
+  "sources": [
+   {
+    "name": "Anthropic Help Center — Removing a fraud prevention test from Claude",
+    "date": "2026-12-28",
+    "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+    "note": "2026-12-28 갱신. 12월 15~27일 클로드 데스크톱에서 무료·프로·맥스·울트라 개인 계정의 10% 미만 대상 사기 방지 테스트. 팀·엔터프라이즈·API 계정과 터미널 클로드 코드 미실행. 채팅·문서·입력 내용 미열람, 수집 정보 파기 중, 코드가 테스트에 필요한 범위보다 넓었다고 인정. 안정 20.3155.2·스태거드 19.39161.8·최신 20.9373.0 이상에서 제거. 리눅스 apt 업데이트, iOS·안드로이드 앱에도 유사 코드가 있었고 추후 업데이트에서 제거. 파일 존재가 수집을 뜻하지 않음."
+   },
+   {
+    "name": "Addy Osmani (Anthropic, Claude Code) — X post",
+    "date": "2026-12-27",
+    "url": "https://x.com/addyosmani/status/2137276318526148657",
+    "note": "\"This was a test on some Claude Desktop accounts to help us catch account farms and people who resell access to Claude, which is against our policy. It didn't read your chats and we've turned off the test.\""
+   },
+   {
+    "name": "Addy Osmani — X reply on holding a higher bar",
+    "date": "2026-12-28",
+    "url": "https://x.com/addyosmani/status/2137377593381032216",
+    "note": "\"I've asked that we hold a higher bar in the future.\" (Sulat 인용)"
+   },
+   {
+    "name": "Addy Osmani — X follow-up: zero involvement, overzealous",
+    "date": "2026-12-28",
+    "url": "https://x.com/addyosmani/status/2137628884996886744",
+    "note": "The Register 인용: \"zero involvement in this change being shipped and pushed for it to be removed as soon as I learned what happened\", \"I feel it was overzealous in what was being collected\"."
+   },
+   {
+    "name": "LiteLoaderCC — Claude 桌面端设备检查 umber-finch 全流程分析报告 (GitHub)",
+    "date": "2026-12-25",
+    "url": "https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md",
+    "note": "2026-12-25 정리, 1p 로그인 모드에서만 실행·3p 미작동·원격 게이트 4002574122, 앱 실행 뒤 30초·계정당 일반 실행 24시간 1회, device_check_token 응답 1,136바이트(v 26개·g 670바이트), 20.3155.1의 umber-finch.bin 255,597바이트·4블록, 814바이트 descriptor+61,712바이트 wasm, 12-25 21:59:53 통신(20 facts·8,291바이트·d39), 오프라인 153회 조회·136필드(32/30/47/27)·3,755자 JSON."
+   },
+   {
+    "name": "LiteLoaderCC — GitHub repository (teardown project)",
+    "date": "2026-12-25",
+    "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
+    "note": "클로드 데스크톱 비공식 플러그인·분석 보고서 저장소. 12-28 20.3155.2 윈도·맥 제거 확인."
+   },
+   {
+    "name": "anthropics/claude-code Issue #121066 — Umber Finch device check transparency request",
+    "date": "2026-12-28",
+    "url": "https://github.com/anthropics/claude-code/issues/121066",
+    "note": "2026-12-28 생성, 12-29 갱신. 136개 중 실제 전송분·26개 항목 목록·대상 기준·보관 기간·정지 연관성·DPIA·암호화 이유 공개 요청. 독일 기업 댓글: 19.9903.1엔 없고 19.28495.1~20.3155.1엔 있었으며 20.3155.2엔 없음."
+   },
+   {
+    "name": "BleepingComputer — Anthropic removes Claude app system scanner after privacy backlash",
+    "date": "2026-12-28",
+    "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+    "note": "Bill Toulas, 2026-12-28 10:23 AM. 와일드 베리어블이 20.3155.1 역분석, 120개 넘는 데이터 포인트, 153회 네이티브 조회·136개 필드, 12-25 실제 통신 20개 필드·8,291바이트, LiteLoaderCC의 20.3155.2 제거 확인, 리눅스 판 미발견."
+   },
+   {
+    "name": "The Register — Anthropic under fire for hoovering up metadata on Claude users",
+    "date": "2026-12-28",
+    "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-metadata-on-claude-users/5318502",
+    "note": "Tobias Mann, 2026-12-28 22:03 UTC. 와일드 베리어블이 두 앱에서 128개 데이터 포인트·점검 정리, 오스마니 발언, 20.3155.2 제거 확인."
+   },
+   {
+    "name": "Tom's Hardware — Anthropic disables hidden Claude Desktop device-inspection test following 'spyware' accusations",
+    "date": "2026-12-28",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-disables-hidden-claude-desktop-device-inspection-test-following-spyware-accusations-umber-finch-component-could-tally-keypresses-check-open-ports-and-scan-hardware-to-detect-misuse",
+    "note": "Andrew Heinzman, 2026-12-28. 153회 조회·136개 필드, 19.39161.8은 되돌림 패치, 클로드 코드 CLI에는 엄버 핀치 없으나 기기 ID·Git 정보·세션 데이터 전송, macOS 19.39161.7 정적 분석 5개 보고 경로, 과거 중국 사용자 탐지 코드."
+   },
+   {
+    "name": "The Next Web — Anthropic removes a hidden Claude check that scanned some computers",
+    "date": "2026-12-28",
+    "url": "https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic",
+    "note": "Ana Maria Constantin, 2026-12-28. LiteLoaderCC 보고서·오스마니 확인·20.3155.2·19.39161.8 제거, 20.3155.1 잔존."
+   },
+   {
+    "name": "SiliconANGLE — Anthropic removes Claude Desktop module that collected user device data",
+    "date": "2026-12-28",
+    "url": "https://siliconangle.com/2026/12/28/anthropic-removes-claude-desktop-module-that-collected-user-device-data/",
+    "note": "Maria Deutscher, 2026-12-28. 20.3155.2·19.39161.8·20.9373.0 업데이트 안내."
+   },
+   {
+    "name": "Cybernews — Anthropic shuts down Claude device-scanning test, admits it went too far",
+    "date": "2026-12-28",
+    "url": "https://cybernews.com/security/anthropic-claude-desktop-umber-finch-tracking/",
+    "note": "Ernestas Naprys, 2026-12-28. 앤트로픽 설명: 파일 존재가 실행·수집을 뜻하지 않음, 원격 제어 기능 없음."
+   },
+   {
+    "name": "Sulat — Anthropic turns off a hidden device check in Claude Desktop",
+    "date": "2026-12-28",
+    "url": "https://news.sulat.com/2026/12/28/claude-desktop-device-check/",
+    "note": "JP Caparas, 12-28 게시·12-29 갱신. 12월 15일 리눅스 배포본 첫 등장, 9일 만에 191,337→255,597바이트, 20.3155.1 맥·윈·리눅스 동일 파일, 28일 20.3155.2·19.39161.8 제거, 30초 뒤·하루 1회, 서버 응답 하나 26개 요청, WJZ-P 136개 목록, 5초 키·마우스 횟수만, 12-10 개인정보처리방침 단어 부재, 분석 설정 무관, 카멜 10월 감사 Sift, 오로스·커츠 비판, \"모듈은 실재, 가장 자극적인 주장 셋은 증거 없음\"."
+   },
+   {
+    "name": "Android Authority — Anthropic removes hidden device scanner from Claude",
+    "date": "2026-12-28",
+    "url": "https://www.androidauthority.com/claude-desktop-hidden-device-scanner-removed-3750308/",
+    "note": "Karandeep Singh Oberoi, 2026-12-28. 대상 선택 기준·보관 범위 불명확 지적."
+   },
+   {
+    "name": "Wild Variable — X post (20.3155.1 reverse engineering)",
+    "date": "2026-12-25",
+    "url": "https://x.com/WildVariable01/status/2137028909870858703",
+    "note": "중국 개발자의 클로드 데스크톱 20.3155.1 분석 공개 (BleepingComputer·The Register이 인용)."
+   },
+   {
+    "name": "한국경제 — 컴퓨터 속까지 들여다본 클로드…논란 일자 결국 기능 삭제",
+    "date": "2026-12-29",
+    "url": "https://www.hankyung.com/article/202612298201i",
+    "note": "김인엽 특파원, 2026-12-29 12:11. 라이트로더CC 보고서, 로그인 약 30초 뒤 서버가 열쇠와 26개 항목 전달, 거부 기능 미발견, 153회 조회·136개 보고서, 백신·저장장치 암호화·내부망·열린 포트, AWS WAF·스트라이프 유사 관행, 앤트로픽이 대상 규모·수집 내역·폐기 시점 미공개."
+   },
+   {
+    "name": "파이낸셜뉴스 — \"백신·마우스 움직임까지 훔쳐봤다?\"…앤트로픽 클로드, '몰래 정보 수집' 논란",
+    "date": "2026-12-29",
+    "url": "https://www.fnnews.com/news/202612291126413188",
+    "note": "2026-12-29 11:26. 국내 이용자 포함 여부·이미 수집한 정보 파기 여부 불투명, 28일 배포 최신판에서 엄버 핀치 제거."
+   },
+   {
+    "name": "디지털타임스 — 클로드 '몰래 PC 스캔' 파장… 앤트로픽, 검사 기능 삭제",
+    "date": "2026-12-28",
+    "url": "https://www.dt.co.kr/article/12102858",
+    "note": "팽동현 기자, 2026-12-28 22:25. TNW: 12월 10일 개인정보처리방침에 보안 SW·키보드·마우스 활동 언급 없고 끌 설정도 없었음."
+   },
+   {
+    "name": "AI-Today — 클로드 데스크톱 '숨은 기기 검사' 논란…앤트로픽 \"계정 재판매 차단용, 껐다\"",
+    "date": "2026-12-28",
+    "url": "https://www.ai-today.kr/20261228010/",
+    "note": "2026-12-28. 12월 15일 등장·9일 만에 5배, 30초 뒤 하루 1회, 26개 요청·20개 제출·8,291바이트, WJZ-P 오프라인 136개, 한계 설명."
+   },
+   {
+    "name": "Lydia Hallie (Anthropic, Claude Code) — X post on account bans",
+    "date": "2026-12-16",
+    "url": "https://x.com/lydiahallie/status/2133283399297298466",
+    "note": "2026-12-16. 계정 정지 증가 배경: 계정 농장·대규모 복제·사이버 공격·지원하지 않는 지역, \"일부 정상 계정도 함께 정지\" (Sulat 인용)."
+   },
+   {
+    "name": "Gergely Orosz — X post (The Pragmatic Engineer)",
+    "date": "2026-12-28",
+    "url": "https://x.com/GergelyOrosz/status/2137509371512811597",
+    "note": "클로드 데스크톱을 '스파이웨어'라 부르며 삭제 (Sulat 인용)."
+   },
+   {
+    "name": "Stocktwits — CrowdStrike CEO says Anthropic lost 'one big bucket' of trust",
+    "date": "2026-12-29",
+    "url": "https://stocktwits.com/news-articles/markets/equity/crowd-strike-ceo-says-anthropic-lost-one-big-bucket-of-trust-after-undisclosed-pc-inspection-tool/cNdMvNeRaag",
+    "note": "조지 커츠 발언: \"Trust. Earned in drips. Lost in buckets. That's one big bucket.\" (Sulat 인용)."
+   },
+   {
+    "name": "CrowdStrike — CrowdStrike extends Anthropic's Claude Cowork for enterprise AI",
+    "date": "2026-11",
+    "url": "https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-extends-anthropics-claude-cowork-enterprise-ai",
+    "note": "2026년 11월 클로드 코워크 보안 애드온 발표 (Sulat 언급)."
+   },
+   {
+    "name": "Anthropic — Privacy Policy",
+    "date": "2026-12-10",
+    "url": "https://www.anthropic.com/legal/privacy",
+    "note": "12월 10일 시행. 기기 유형·운영체제·시간대·인터넷 주소·확률적 식별자를 사기·남용 조사에 사용한다고 기재. 키보드·마우스·하드웨어·백신·핑거프린팅 단어는 없음(Sulat)."
+   },
+   {
+    "name": "Kaamel — Claude Desktop Privacy audit",
+    "date": "2026-10-30",
+    "url": "https://www.kaamel.com/blog/en-claude-desktop-privacy-audit",
+    "note": "2026-10-30. 로그인 전 대부분의 실행에서 공급사 목록의 Sift 사기 방지 스크립트 탐지(Sulat 인용)."
+   },
+   {
+    "name": "B1anYu — Claude Desktop telemetry audit (GitHub)",
+    "date": "2026-12",
+    "url": "https://github.com/B1anYu/claude-telemetry-audit/blob/c0e422cc45d986b1993545eab197e2fb09176716/telemetry/desktop.md",
+    "note": "2026-12 외부 코드 감사: 실행 30초 뒤·하루 최대 1회 연락, 로그인 시에도 실행, 서버가 열쇠와 점검 목록 전달."
+   },
+   {
+    "name": "Anthropic — Detecting and preventing distillation attacks",
+    "date": "2026-02-23",
+    "url": "https://www.anthropic.com/news/detecting-and-preventing-distillation-attacks",
+    "note": "2026-02-23. 딥시크·문샷·미니맥스가 약 24,000개 가짜 계정으로 1,600만 회 이상 대화를 생성했다는 주장."
+   },
+   {
+    "name": "TechCrunch — Alibaba reportedly bans employees from using Claude Code",
+    "date": "2026-07-04",
+    "url": "https://techcrunch.com/2026/07/04/alibaba-reportedly-bans-employees-from-using-claude-code/",
+    "note": "2026-07-04. 7월 10일부터 알리바바 직원 클로드 코드 금지, 숨은 중국 사용자 식별 코드 실험(3월 시작)."
+   },
+   {
+    "name": "The Next Web — Alibaba bans Claude Code after Anthropic is caught tracking Chinese users with hidden code",
+    "date": "2026-07-03",
+    "url": "https://thenextweb.com/news/alibaba-bans-claude-code-anthropic-tracking-chinese-users",
+    "note": "2026-07-03. 2.1.91(4월 2일)부터 숨은 탐지 코드, 6월 30일 공개, 7월 1일 제거 PR 머지."
+   },
+   {
+    "name": "대한민국 정책브리핑 — '인공지능기본법' 22일 시행",
+    "date": "2026-01-21",
+    "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148958380",
+    "note": "과학기술정보통신부, 2026-01-22 인공지능기본법 시행."
+   },
+   {
+    "name": "국가법령정보센터 — 인공지능 발전과 신뢰 기반 조성 등에 관한 기본법",
+    "date": "2026-01-22",
+    "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260122&lsiSeq=282791",
+    "note": "법률 제21311호, 2026-01-20 일부개정, 2026-01-22 시행."
+   },
+   {
+    "name": "국가법령정보센터 — 개인정보 보호법 시행령 제31조(개인정보 처리방침의 내용 및 공개방법 등)",
+    "date": "2026-12-29",
+    "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1027191471",
+    "note": "시행 2026-12-29(대통령령 제37018호). 국외에서 국내 정보주체의 개인정보를 직접 수집·처리하는 경우 처리 국가명 기재."
+   },
+   {
+    "name": "Wikimedia Commons — File:Typing on a laptop (Unsplash).jpg",
+    "date": "2015-01-03",
+    "url": "https://commons.wikimedia.org/wiki/File:Typing_on_a_laptop_(Unsplash).jpg",
+    "note": "표지 사진. Simon Hattinga Verschure, CC0 1.0, 2015-01-03, 3888×2592 → 16:9 중앙 크롭 1600×900."
+   }
+  ]
+ },
+ {
   "id": "income-tax-bracket-1500-meal-250000-20261229",
   "category": "economy",
   "title": "소득세 과표 1,500만 원 — 연봉 5,000만 원은 19만 원",

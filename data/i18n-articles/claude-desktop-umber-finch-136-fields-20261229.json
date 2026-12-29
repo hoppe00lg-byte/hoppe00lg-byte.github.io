@@ -1,0 +1,629 @@
+{
+ "articleId": "claude-desktop-umber-finch-136-fields-20261229",
+ "sourceHash": "e91cdd18026e",
+ "generatedAt": "2026-12-29T10:45:00+09:00",
+ "lang": [
+  "en",
+  "zh",
+  "ja"
+ ],
+ "note": "인사이트 브리프 편집실 AI·테크팀이 en·zh·ja를 직접 작성(기계번역 미사용).",
+ "en": {
+  "title": "Claude checked 136 things on my PC — then 'Umber Finch' was deleted",
+  "deck": "136 fields, 153 queries, 26 requested items. The encrypted file that arrived in Claude Desktop on December 15 was unlocked with a key sent by Anthropic's servers, and an analysis found an offline run could build a 136-field report covering the processor, memory and graphics card, antivirus and disk-encryption status, and five seconds of key and mouse-movement counts in Claude's window. Anthropic says it was a test on some accounts to catch account farms and resellers of Claude access, that it did not read chats, and that it ended the test on December 27 and shipped a new version without the code on the 28th. This article sorts out what the module could see, what is still unconfirmed, and how to check whether it remains on your PC.",
+  "summary": [
+   "Anthropic put a hidden device-check module called 'Umber Finch' into Claude Desktop, then removed it on December 28.",
+   "An offline run could build 136 fields from 153 system queries, but one server response requested only 26 items.",
+   "Anthropic says it was a test on fewer than 10% of personal accounts from December 15 to 27 and that it is deleting the data."
+  ],
+  "tags": [
+   "Claude",
+   "Anthropic",
+   "Umber Finch",
+   "Claude Desktop",
+   "device check",
+   "device fingerprinting",
+   "privacy",
+   "account farms",
+   "personal data",
+   "LiteLoaderCC",
+   "20.3155.2",
+   "AI & Tech"
+  ],
+  "sources": [
+   {
+    "name": "Anthropic Help Center — Removing a fraud prevention test from Claude",
+    "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+    "note": "Updated 2026-12-28. A fraud-prevention test on Claude Desktop from Dec 15 to 27 across fewer than 10% of free, Pro, Max and Ultra personal accounts. Not run on Team, Enterprise or API accounts or Claude Code in the terminal. Did not read chats, documents or anything typed; collected data being deleted; the code was broader than the test required. Removed in stable 20.3155.2, staggered 19.39161.8 and latest 20.9373.0 or higher. Linux apt update; iOS and Android apps also had similar code, to be removed in upcoming updates. Presence of the file does not mean data was collected."
+   },
+   {
+    "name": "Addy Osmani (Anthropic, Claude Code) — X post",
+    "url": "https://x.com/addyosmani/status/2137276318526148657",
+    "note": "\"This was a test on some Claude Desktop accounts to help us catch account farms and people who resell access to Claude, which is against our policy. It didn't read your chats and we've turned off the test.\""
+   },
+   {
+    "name": "Addy Osmani — X reply on holding a higher bar",
+    "url": "https://x.com/addyosmani/status/2137377593381032216",
+    "note": "\"I've asked that we hold a higher bar in the future.\" (quoted by Sulat)"
+   },
+   {
+    "name": "Addy Osmani — X follow-up: zero involvement, overzealous",
+    "url": "https://x.com/addyosmani/status/2137628884996886744",
+    "note": "Quoted by The Register: \"zero involvement in this change being shipped and pushed for it to be removed as soon as I learned what happened\", \"I feel it was overzealous in what was being collected\"."
+   },
+   {
+    "name": "LiteLoaderCC — Claude 桌面端设备检查 umber-finch 全流程分析报告 (GitHub)",
+    "url": "https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md",
+    "note": "Dated 2026-12-25. Runs only in first-party (1p) sign-in mode, not 3p; remote gate 4002574122; about 30 seconds after launch, once per 24 hours per account for normal launches; device_check_token response 1,136 bytes (v 26 items, g 670 bytes); umber-finch.bin in 20.3155.1 is 255,597 bytes with 4 candidate blocks; decrypting block 1 yields an 814-byte descriptor and 61,712-byte wasm; live exchange on Dec 25 21:59:53 (China time): 20 facts, 8,291-byte report, d39 hardware-key proof; offline run: 153 queries, 3,755-character JSON, 136 fields (32/30/47/27)."
+   },
+   {
+    "name": "LiteLoaderCC — GitHub repository (teardown project)",
+    "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
+    "note": "Unofficial Claude Desktop plugin and analysis-report repository. On Dec 28 confirmed removal from Windows and Mac 20.3155.2."
+   },
+   {
+    "name": "anthropics/claude-code Issue #121066 — Umber Finch device check transparency request",
+    "url": "https://github.com/anthropics/claude-code/issues/121066",
+    "note": "Opened 2026-12-28, updated 12-29. Asks how much of the 136 was actually transmitted, the list of 26 items, selection criteria, retention, link to bans, DPIA and why the module is encrypted. A German company commented: absent in 19.9903.1, present in 19.28495.1 through 20.3155.1, absent in 20.3155.2."
+   },
+   {
+    "name": "BleepingComputer — Anthropic removes Claude app system scanner after privacy backlash",
+    "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+    "note": "Bill Toulas, 2026-12-28 10:23 AM. Wild Variable reverse-engineered 20.3155.1; more than 120 data points; 153 native queries and 136 fields; live exchange on Dec 25: 20 fields and an 8,291-byte report; LiteLoaderCC confirmed removal from 20.3155.2; not found in the Linux build."
+   },
+   {
+    "name": "The Register — Anthropic under fire for hoovering up metadata on Claude users",
+    "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-metadata-on-claude-users/5318502",
+    "note": "Tobias Mann, 2026-12-28 22:03 UTC. Wild Variable catalogued 128 data points and checks across the two apps; Osmani's remarks; removal confirmed in 20.3155.2."
+   },
+   {
+    "name": "Tom's Hardware — Anthropic disables hidden Claude Desktop device-inspection test following 'spyware' accusations",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-disables-hidden-claude-desktop-device-inspection-test-following-spyware-accusations-umber-finch-component-could-tally-keypresses-check-open-ports-and-scan-hardware-to-detect-misuse",
+    "note": "Andrew Heinzman, 2026-12-28. 153 queries and 136 fields; 19.39161.8 is technically a rollback patch; the Claude Code CLI has no Umber Finch but sends device IDs, Git context and session data; macOS 19.39161.7 static analysis found five reporting paths; earlier hidden China-detection code."
+   },
+   {
+    "name": "The Next Web — Anthropic removes a hidden Claude check that scanned some computers",
+    "url": "https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic",
+    "note": "Ana Maria Constantin, 2026-12-28. LiteLoaderCC report, Osmani's confirmation, removal in 20.3155.2 and 19.39161.8, remains in 20.3155.1."
+   },
+   {
+    "name": "SiliconANGLE — Anthropic removes Claude Desktop module that collected user device data",
+    "url": "https://siliconangle.com/2026/12/28/anthropic-removes-claude-desktop-module-that-collected-user-device-data/",
+    "note": "Maria Deutscher, 2026-12-28. Update guidance for 20.3155.2, 19.39161.8 and 20.9373.0."
+   },
+   {
+    "name": "Cybernews — Anthropic shuts down Claude device-scanning test, admits it went too far",
+    "url": "https://cybernews.com/security/anthropic-claude-desktop-umber-finch-tracking/",
+    "note": "Ernestas Naprys, 2026-12-28. Anthropic: the file's presence does not mean the check ran or data was collected; the code had no remote-control capability."
+   },
+   {
+    "name": "Sulat — Anthropic turns off a hidden device check in Claude Desktop",
+    "url": "https://news.sulat.com/2026/12/28/claude-desktop-device-check/",
+    "note": "JP Caparas, posted 12-28, updated 12-29. First appeared in a Linux release on Dec 15; 191,337 to 255,597 bytes in nine days; same file on Mac, Windows and Linux in 20.3155.1; gone from 20.3155.2 and 19.39161.8 on the 28th; 30 seconds after launch and once a day; one server response asked for 26 items; WJZ-P's 136-item list; five-second key and mouse counts only; employer name not sent; December 10 privacy policy lacks keyboard, mouse, hardware, antivirus and fingerprinting words; analytics setting irrelevant; Kaamel's October audit of the Sift script; Orosz and Kurtz criticism; \"The module is real. The three scariest claims about it don't have proof behind them.\""
+   },
+   {
+    "name": "Android Authority — Anthropic removes hidden device scanner from Claude",
+    "url": "https://www.androidauthority.com/claude-desktop-hidden-device-scanner-removed-3750308/",
+    "note": "Karandeep Singh Oberoi, 2026-12-28. Notes the selection criteria and retention scope are unclear."
+   },
+   {
+    "name": "Wild Variable — X post (20.3155.1 reverse engineering)",
+    "url": "https://x.com/WildVariable01/status/2137028909870858703",
+    "note": "A Chinese developer's analysis of Claude Desktop 20.3155.1 (cited by BleepingComputer and The Register)."
+   },
+   {
+    "name": "Hankyung (Korea Economic Daily) — Claude seen inside the computer; feature deleted after backlash",
+    "url": "https://www.hankyung.com/article/202612298201i",
+    "note": "Kim In-yeop, 2026-12-29 12:11. LiteLoaderCC report; about 30 seconds after sign-in the server sent a key and 26 items; no opt-out found; 153 queries and a 136-item report; antivirus, disk encryption, internal network and open ports; AWS WAF and Stripe do similar; Anthropic did not disclose the size of the test, what was collected or when it is discarded."
+   },
+   {
+    "name": "Financial News (Korea) — 'Did it peek even at antivirus and mouse movement?' Anthropic Claude in secret-collection controversy",
+    "url": "https://www.fnnews.com/news/202612291126413188",
+    "note": "2026-12-29 11:26. Inclusion of Korean users and deletion of data already collected remain unclear; Umber Finch removed in the latest build shipped on the 28th."
+   },
+   {
+    "name": "Digital Times (Korea) — 'Secret PC scan' fallout; Anthropic removes the inspection feature",
+    "url": "https://www.dt.co.kr/article/12102858",
+    "note": "Paeng Dong-hyun, 2026-12-28 22:25. TNW: the December 10 privacy policy did not mention security software or keyboard and mouse activity, and there was no setting to turn it off."
+   },
+   {
+    "name": "AI-Today — Claude Desktop 'hidden device check' controversy; Anthropic says it was to block account resale and is off",
+    "url": "https://www.ai-today.kr/20261228010/",
+    "note": "2026-12-28. First appeared Dec 15 and grew fivefold in nine days; 30 seconds after launch, once a day; 26 requested, 20 submitted, 8,291 bytes; WJZ-P's offline 136 items; limitations explained."
+   },
+   {
+    "name": "Lydia Hallie (Anthropic, Claude Code) — X post on account bans",
+    "url": "https://x.com/lydiahallie/status/2133283399297298466",
+    "note": "2026-12-16. Reasons for more bans: account farms, large-scale copying, cyberattacks, users in unsupported regions; \"some legit accounts got caught\" (quoted by Sulat)."
+   },
+   {
+    "name": "Gergely Orosz — X post (The Pragmatic Engineer)",
+    "url": "https://x.com/GergelyOrosz/status/2137509371512811597",
+    "note": "Called Claude Desktop spyware and uninstalled it (quoted by Sulat)."
+   },
+   {
+    "name": "Stocktwits — CrowdStrike CEO says Anthropic lost 'one big bucket' of trust",
+    "url": "https://stocktwits.com/news-articles/markets/equity/crowd-strike-ceo-says-anthropic-lost-one-big-bucket-of-trust-after-undisclosed-pc-inspection-tool/cNdMvNeRaag",
+    "note": "George Kurtz: \"Trust. Earned in drips. Lost in buckets. That's one big bucket.\" (quoted by Sulat)."
+   },
+   {
+    "name": "CrowdStrike — CrowdStrike extends Anthropic's Claude Cowork for enterprise AI",
+    "url": "https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-extends-anthropics-claude-cowork-enterprise-ai",
+    "note": "November 2026: CrowdStrike announced a security add-on for Claude Cowork (noted by Sulat)."
+   },
+   {
+    "name": "Anthropic — Privacy Policy",
+    "url": "https://www.anthropic.com/legal/privacy",
+    "note": "Effective December 10. Says device type, operating system, time zone, internet address and 'probabilistic identifiers' are used in fraud and abuse investigations. The words keyboard, mouse, hardware, antivirus and fingerprinting do not appear (Sulat)."
+   },
+   {
+    "name": "Kaamel — Claude Desktop Privacy audit",
+    "url": "https://www.kaamel.com/blog/en-claude-desktop-privacy-audit",
+    "note": "2026-10-30. Found a Sift fraud-prevention script from the supplier list running at most launches before sign-in (quoted by Sulat)."
+   },
+   {
+    "name": "B1anYu — Claude Desktop telemetry audit (GitHub)",
+    "url": "https://github.com/B1anYu/claude-telemetry-audit/blob/c0e422cc45d986b1993545eab197e2fb09176716/telemetry/desktop.md",
+    "note": "December 2026 external code audit: contacts the server 30 seconds after launch and at most once a day, also on sign-in; the server sends the key and checklist."
+   },
+   {
+    "name": "Anthropic — Detecting and preventing distillation attacks",
+    "url": "https://www.anthropic.com/news/detecting-and-preventing-distillation-attacks",
+    "note": "2026-02-23. Claims DeepSeek, Moonshot and MiniMax used about 24,000 fraudulent accounts for more than 16 million exchanges."
+   },
+   {
+    "name": "TechCrunch — Alibaba reportedly bans employees from using Claude Code",
+    "url": "https://techcrunch.com/2026/07/04/alibaba-reportedly-bans-employees-from-using-claude-code/",
+    "note": "2026-07-04. Alibaba bars employees from Claude Code from July 10; hidden China-user detection experiment started in March."
+   },
+   {
+    "name": "The Next Web — Alibaba bans Claude Code after Anthropic is caught tracking Chinese users with hidden code",
+    "url": "https://thenextweb.com/news/alibaba-bans-claude-code-anthropic-tracking-chinese-users",
+    "note": "2026-07-03. Hidden detection code from 2.1.91 (April 2); exposed June 30; removal PR merged July 1."
+   },
+   {
+    "name": "Korea Policy Briefing — 'AI Framework Act' takes effect on the 22nd",
+    "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148958380",
+    "note": "Ministry of Science and ICT: the AI Framework Act took effect on January 22, 2026."
+   },
+   {
+    "name": "National Law Information Center — Framework Act on AI Development and Establishment of Trust",
+    "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260122&lsiSeq=282791",
+    "note": "Act No. 21311, partially amended January 20, 2026, in force January 22, 2026."
+   },
+   {
+    "name": "National Law Information Center — Enforcement Decree of the Personal Information Protection Act, Article 31",
+    "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1027191471",
+    "note": "In force December 29, 2026 (Presidential Decree No. 37018). Requires stating the country of processing when personal information of domestic data subjects is collected and processed directly from abroad."
+   },
+   {
+    "name": "Wikimedia Commons — File:Typing on a laptop (Unsplash).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Typing_on_a_laptop_(Unsplash).jpg",
+    "note": "Cover photo. Simon Hattinga Verschure, CC0 1.0, 2015-01-03, 3888×2592, 16:9 centre crop 1600×900."
+   }
+  ],
+  "factCheck": {
+   "title": "Fact check & sources",
+   "note": "Verified against primary sources: Anthropic Help Center 'Removing a fraud prevention test from Claude' (updated 2026-12-28) — the test ran on Claude Desktop from Dec 15 to 27 on fewer than 10% of free, Pro, Max and Ultra personal accounts; never on Team, Enterprise or API accounts or Claude Code in the terminal; did not read chats, documents or anything typed; collected data being deleted; code was broader than the test required; removed in stable 20.3155.2, staggered 19.39161.8 and latest 20.9373.0 or higher; iOS and Android apps also had similar code to be removed in upcoming updates; presence of the umber-finch file does not mean data was collected, and the file is created when the app first asks servers for permission. LiteLoaderCC report (2026-12-25) — runs only in first-party (1p) sign-in mode, not 3p; remote gate 4002574122; about 30 seconds after launch (separate audit) and at most once per 24 hours per account for normal launches; device_check_token response 1,136 bytes (64-char challenge, v list of 26 items, 670-byte grant); grant[0:32] as AES-256-GCM key opens the first of four candidate blocks of umber-finch.bin in 20.3155.1 (255,597 bytes), yielding an 814-byte descriptor and 61,712-byte wasm (62,530 bytes plaintext); 19.39161.4 was 191,337 bytes with 3 blocks and 61,447-byte wasm; live exchange Dec 25 21:59:53 (China time) final submission HTTP 204: r 20 facts, n 11,055 base64url to 8,291 bytes, k with d39 hardware-key proof, empty error array; offline run: 153 ask queries, 3,755-character JSON, 136 fields (32 booleans, 30 integers, 47 strings, 27 lists); output fixed at 8,291 bytes (2-byte header, 65-byte P-256 public key, 16-byte IV, 16-byte tag, 8,192-byte AES-CTR ciphertext); the run used a test process with placeholder inputs, so it shows what the program could ask, not actual transmitted values. Sulat (12-28, updated 12-29) — file first appears in a Linux release Dec 15 and grows about fivefold in nine days (191,337 to 255,597 bytes); removed from 20.3155.2 and 19.39161.8 on Dec 28 but still in 20.3155.1 (Dec 24); same file on Mac, Windows and Linux; contact 30 seconds after launch, once a day; one server response asked for 26 items; WJZ-P's offline 136-item list; five-second key, click and mouse-movement counts only (no characters); work-network join status and user names present but no evidence of employer name; no chat text; 'The module is real. The three scariest claims about it don't have proof behind them'; Gergely Orosz called it spyware and uninstalled the app; George Kurtz comment via Stocktwits; CrowdStrike's November Claude Cowork security add-on; December 10 privacy policy lists device type, OS, time zone, internet address and probabilistic identifiers but not keyboard, mouse, hardware, antivirus or fingerprinting; analytics setting off did not stop the check; Kaamel's October audit found a Sift fraud script; Lydia Hallie's Dec 16 post on rising bans. BleepingComputer (12-28) — Wild Variable's 20.3155.1 teardown, more than 120 data points, 153 native queries and 136 fields, Dec 25 live exchange 20 fields and 8,291 bytes, removal confirmed in 20.3155.2 on Windows and Mac. The Register (12-28) — 128 data points and checks across two apps, Osmani's remarks, removal in 20.3155.2 confirmed. Tom's Hardware (12-28) — 19.39161.8 is a rollback patch; Claude Code CLI has no Umber Finch but sends device ID, Git context and session data; macOS 19.39161.7 static analysis found five reporting paths. Hankyung (12-29 12:11, Kim In-yeop) — AWS WAF and Stripe analyse mouse and keyboard input; no opt-out found; corporate security details queried; Anthropic did not disclose scale, data collected or deletion timing. Financial News (12-29) — inclusion of Korean users and deletion unclear. Digital Times (12-28) — TNW's point. Background: Anthropic Feb 23, 2026 (DeepSeek, Moonshot, MiniMax, about 24,000 fraudulent accounts, more than 16 million exchanges); Claude Code hidden China-user detection code from v2.1.91 (April 2), exposed June 30, removal merged July 1, Alibaba bar from July 10; Korea's AI Framework Act in force January 22, 2026 (Act No. 21311); Enforcement Decree of the Personal Information Protection Act Article 31 (country of processing stated for direct collection from abroad). Cover: Wikimedia Commons 'Typing on a laptop (Unsplash).jpg' — Simon Hattinga Verschure, CC0, 2015-01-03, 3888×2592, 16:9 centre crop 1600×900. Chart: own production (Pretendard). Limitations: 136 is the number of fields the offline run could build; no record shows all 136 sent from a real account; the list of 26 requested items is undisclosed; the number of accounts, country breakdown, retention and any link to bans are undisclosed; parts of the analysis come from outside developers and journalists who took the app apart."
+  },
+  "author": "INSIGHT BRIEF Editorial Desk",
+  "authorRole": "AI & Tech Desk",
+  "cover": {
+   "label": "AI & Tech · Claude Desktop",
+   "word": "136"
+  },
+  "body": "Amid a backlash over Claude inspecting 136 things on users' PCs, Anthropic has deleted a hidden device-check module called \"Umber Finch\". 136 fields, 153 queries, 26 requested items. The encrypted file that landed in Claude Desktop on December 15 was unlocked with a key sent by Anthropic's servers, and an analysis found an offline run could build a 136-field report covering the processor, memory and graphics card, antivirus and disk-encryption status, and five seconds of key and mouse-movement counts in Claude's window. Anthropic says it was a test on some accounts to catch account farms and resellers of Claude access, that it did not read chats, and that it ended the test on December 27 and shipped a new version without the code on the 28th. This article sorts out what the module could see, what is still unconfirmed, and how to check whether it remains on your PC.\n\n![Hands typing on a laptop keyboard. (Photo: Simon Hattinga Verschure, CC0, Wikimedia Commons / 16:9 crop)](assets/img/articles/claude-desktop-umber-finch-136-fields-20261229.jpg)\n\n## A file that arrived on December 15 grew fivefold in nine days\n\nThe file is called umber-finch.bin. When Sulat traced Anthropic's Linux release history, it first appeared on December 15 and in nine days grew almost fivefold (from 191,337 to 255,597 bytes). The Windows, Mac and Linux builds of Claude Desktop 20.3155.1, released on December 24, carried the same encrypted file. The app code around it carried a note: \"Anti-fraud code that belongs to Anthropic. It helps tell fake and stolen Claude accounts from real ones.\"\n\nOn December 25 the Chinese developer Wild Variable reverse-engineered 20.3155.1 and published the file, and LiteLoaderCC, which makes an unofficial plugin for Claude Desktop, published a technical report. On December 27 Addy Osmani, a member of Anthropic's Claude Code team, confirmed on X that it was \"a test on some Claude Desktop accounts\". The next day Anthropic shipped new builds. LiteLoaderCC and Sulat confirmed the file was gone from the Windows and Mac 20.3155.2, the staggered channel 19.39161.8 and the Linux build. Anthropic's help page lists stable 20.3155.2, latest 20.9373.0 or higher and staggered 19.39161.8 or higher.\n\n| Date | Event | Source |\n| --- | --- | --- |\n| Dec 15 | umber-finch.bin first appears in a Claude Desktop Linux release | Sulat (2026-12-28) |\n| Dec 24 | 20.3155.1 released; file included on Windows, Mac and Linux | Sulat (2026-12-28) |\n| Dec 25 | Wild Variable's analysis published; LiteLoaderCC captures live traffic and publishes its report | BleepingComputer · LiteLoaderCC (2026-12-25) |\n| Dec 27 | Addy Osmani confirms the test on X and says it is off | Addy Osmani, X (2026-12-27) |\n| Dec 28 | 20.3155.2 and 19.39161.8 released, removal confirmed; Anthropic Help Center explains | Anthropic · LiteLoaderCC · Sulat (2026-12-28) |\n| Dec 29 | Korean news outlets begin reporting | Hankyung · Financial News (2026-12-29) |\n\n## The server sent a key and a list of 26 items\n\nAccording to LiteLoaderCC's report, Umber Finch ran only in Anthropic's first-party (1p) sign-in mode. About 30 seconds after the app started, and at most once a day per account, the app sent a request to the device_check_token address on Anthropic's servers and received a key. The 1,136-byte response held a 64-character challenge, a list of 26 items to check this time, and a 670-byte \"grant\". Using the first 32 bytes of the grant as a key, the app unlocked the first of four candidate blocks that make up umber-finch.bin and took out 814 bytes of descriptor data and a 61,712-byte WebAssembly (wasm) program.\n\nOn the night of December 25 (China time) a live exchange was also published. The client submitted 20 fields of facts, an 8,291-byte encrypted report and a hardware-key proof. When the report program was extracted and run offline on Windows, 153 system queries produced a 3,755-character JSON with 136 fields (32 booleans, 30 integers, 47 strings, 27 lists). The run was made in a test process with placeholder inputs, so it shows what the program could ask, not what it actually sent. What the 26 requested items were has not been disclosed.\n\n| Number | Meaning | Basis |\n| --- | --- | --- |\n| 26 | Items the server response asked to check | LiteLoaderCC (2026-12-25) |\n| 670 bytes | Size of the grant; the first 32 bytes decrypt the payload | LiteLoaderCC (2026-12-25) |\n| 20 | Facts fields the client submitted in plain text | LiteLoaderCC (2026-12-25) |\n| 8,291 bytes | Length of the encrypted device report | LiteLoaderCC (2026-12-25) |\n| 153 | Native system queries in the offline run | LiteLoaderCC (2026-12-25) |\n| 136 | Fields in the offline report (32 booleans, 30 integers, 47 strings, 27 lists) | LiteLoaderCC (2026-12-25) |\n\n## From the processor to five seconds of keypress counts: 136 items\n\nThe scope runs from hardware to security settings. Categories published by LiteLoaderCC include the processor, memory, graphics card and battery; motherboard, BIOS and firmware; the Windows machine ID (MachineGuid) and TPM chip public key and storage root key; time zone, country setting and first four languages; local IP, proxy, open ports, hosts-file edits and remote-access settings; Secure Boot, BitLocker, Defender real-time protection, code integrity and licence status; VM and cloud signatures for VMware, VirtualBox, QEMU, AWS, GCE and Azure; debugger, injection and hooking-tool signatures; user names, administrator rights and environment variables; and five seconds of key, click and mouse-movement counts in Claude's window.\n\nThe audit said it counted only the number of events in five seconds, not which characters were pressed, and found no evidence that chat text or typed characters were in the report. Work-network membership and user names were there, but not the employer's name (Sulat). Wild Variable catalogued 128 data points and checks across the two apps, Claude Desktop and the Claude Code CLI (The Register); the CLI has no Umber Finch but already sends device IDs, Git context and session data with every request (Tom's Hardware). Sulat summed it up: \"The module is real. The three scariest claims about it don't have proof behind them.\"\n\n| Category | What Anthropic says it collected | Examples from the 136 fields reported externally |\n| --- | --- | --- |\n| Device identifiers | Machine IDs, hardware serial numbers, TPM public keys (hashed before sending) | MachineGuid, SQM MachineId, TPM endorsement and storage root keys |\n| Hardware | Processor, memory, graphics card, disk model | CPU/GPU drivers, motherboard/BIOS/firmware tables, battery |\n| Security settings | Disk encryption, antivirus status | Secure Boot, BitLocker, Defender real-time, WSC providers, code integrity |\n| Network | Connection type (VPN or proxy) | Local addresses, proxy, open ports, DNS, hosts edits, RDP/SSH |\n| Region and language | Time zone, language, country | First four languages, country setting, lock screen |\n| Device setup | Remote access, employer or school management | Domain join, loaded modules, environment variables, five-second key and mouse counts |\n| Tools | Presence of tools used to disguise a device | Debugger, injection and hooking signatures, launch arguments |\n\n![Chart: the December 15–28 timeline for Claude Desktop's \"Umber Finch\" and the 136-field breakdown (32 booleans, 30 integers, 47 strings, 27 lists), the single live exchange's 26 requested items, 20 facts fields and 8,291-byte report, and the versions to check today. Source: LiteLoaderCC (2026-12-25), Anthropic Help Center (2026-12-28).](assets/img/articles/claude-desktop-umber-finch-136-fields-20261229-chart.png)\n\n## What Anthropic admits, and what remains unconfirmed\n\nAnthropic posted an explanation in its Help Center. It said the test ran from December 15 to 27 on fewer than 10% of free, Pro, Max and Ultra personal accounts, and never on Team, Enterprise or API accounts or Claude Code in the terminal. It said the test did not read chats, documents or anything typed, that the data collected is being deleted, and that the code was broader than the test needed.\n\n> \"Preventing fraud is important, but with this test we added code to our app that led to confusion about what data we were collecting, and why. While our intention was only to gather limited data that would help us prevent abuse, this code was broader than the test required, and could have allowed for access to data that we did not collect.\"\n> — Anthropic Help Center, \"Removing a fraud prevention test from Claude\", December 28, 2026\n\n> \"This was a test on some Claude Desktop accounts to help us catch account farms and people who resell access to Claude, which is against our policy. It didn't read your chats and we've turned off the test.\"\n> — Addy Osmani, Anthropic Claude Code, on X, December 27, 2026\n\nCriticism was loud. Gergely Orosz of The Pragmatic Engineer newsletter called it spyware and uninstalled Claude Desktop, and CrowdStrike CEO George Kurtz said, \"Trust. Earned in drips. Lost in buckets. That's one big bucket.\" Osmani wrote that he felt it was overzealous in what was being collected. Anthropic said in February that DeepSeek, Moonshot and MiniMax had used about 24,000 fraudulent accounts for more than 16 million exchanges, and in July hidden code in Claude Code that detected Chinese users surfaced, after which Alibaba barred employees from using it from July 10. On December 16 Lydia Hallie of the Claude Code team, explaining a rise in account bans, acknowledged that \"some legit accounts got caught\".\n\nDevice fingerprinting is not unusual. Stripe analyses mouse movement at checkout and explains it on a public page, and Amazon Web Services' web firewall analyses mouse and keyboard input to tell people from bots. Microsoft sells device fingerprinting, and the UK Information Commissioner's Office cites fraud prevention as an example of processing that may not need consent. Anthropic's privacy policy (effective December 10) says device type, operating system, time zone, internet address and \"probabilistic identifiers\" are used for fraud and abuse investigations, but the words keyboard, mouse, hardware, antivirus and fingerprinting do not appear (Sulat). Turning off analytics did not stop the check, and no user setting to refuse it was found. An October Kaamel audit found a separate Sift fraud script running at most launches before sign-in.\n\n## Five checks today to see whether it is still on your PC\n\nKorean users are no exception. Anthropic has not published the number of accounts by country, so it is unconfirmed whether Korean accounts were included; Financial News wrote that both the inclusion of Korean users and the deletion of data already collected remain unclear. Korea's AI Framework Act took effect on January 22, 2026, and Article 31 of the Enforcement Decree of the Personal Information Protection Act requires an overseas business that directly collects and processes Korean data subjects' personal information from abroad to state the country of processing in its privacy policy.\n\n| Step | What to check today | Where |\n| --- | --- | --- |\n| 1 | Check the desktop app version and update to stable 20.3155.2, staggered 19.39161.8 or latest 20.9373.0 or higher | Anthropic Help Center (2026-12-28) |\n| 2 | On a Mac, run npx @electron/asar list \"/Applications/Claude.app/Contents/Resources/app.asar\"; if umber appears in the list, you are on an older build | Sulat (2026-12-28) |\n| 3 | On Linux run sudo apt update && sudo apt upgrade; on a managed device, ask IT to update | Anthropic Help Center (2026-12-28) |\n| 4 | If you used a personal account on a work or school device, check separately: Team, Enterprise and API accounts were out, but personal accounts on work devices may have been in | Anthropic Help Center (2026-12-28) |\n| 5 | Install the next iOS and Android app updates too. Prefer the browser version if uneasy (the web cannot read your machine ID or security chip, though browser fingerprinting is still possible) | Sulat · Anthropic Help Center (2026-12-28) |\n\nMore remains unconfirmed than confirmed. 136 is the number of fields the program could build offline; a live exchange requested 26 items and submitted 20 facts fields. No record shows all 136 sent from a real account, and the list of 26 has not been published. Anthropic has not said how many accounts were included, how long it keeps reports already received, or whether any account was suspended because of this check. The last number this article checked is \"fewer than 10%\", and the first thing to check is whether your app is 20.3155.2 or higher.\n\n### Frequently asked questions\n\n**Q. Did Claude read my chats?**\nA. Anthropic says it did not read chats, documents or anything typed, and external analysis found no query for chat text. The 136 fields include five-second counts of key presses, clicks and mouse movements in Claude's window, but not which characters were pressed.\n\n**Q. Can I tell whether my account was in the test?**\nA. Anthropic does not tell account holders individually. If you signed in to Claude Desktop on a free, Pro, Max or Ultra personal plan between December 15 and 27, you may have been included; Team, Enterprise and API accounts and Claude Code in the terminal were excluded.\n\n**Q. Does an umber-finch file on my disk mean my data was collected?**\nA. No. Anthropic says the file is created when the app first asks its servers for permission, before any data is collected, so the file's presence does not mean the check ran. Updating to the latest version removes the inactive code.\n\n**Q. Is updating the app enough?**\nA. Desktop builds on the stable channel 20.3155.2, staggered 19.39161.8 or latest 20.9373.0 or higher no longer contain Umber Finch. On Linux you must run the apt update yourself; on a managed device ask IT. The iOS and Android apps will lose the related code in upcoming updates.\n\n**Q. Were Korean users included?**\nA. Anthropic has not disclosed the number of accounts by country, so inclusion of Korean accounts is unconfirmed. Financial News reported that both inclusion and deletion remain unclear."
+ },
+ "zh": {
+  "title": "Claude 在我的电脑上查了136项——'Umber Finch' 最终被删",
+  "deck": "136个字段、153次查询、26个请求项。12月15日进入Claude Desktop的加密文件被Anthropic服务器发来的密钥解开；一项分析显示，离线运行中可以生成一份136项的报告，涵盖处理器、内存、显卡、杀毒软件与磁盘加密状态，以及在Claude窗口中5秒内的按键与鼠标移动次数。Anthropic称这是为抓住账户农场与Claude访问权转售者而对部分账户做的测试，没有读取聊天内容，12月27日结束测试，28日发布去掉该代码的新版本。本文梳理这个模块能看到什么、哪些尚未确认，以及如何确认自己的电脑是否还留有它。",
+  "summary": [
+   "Anthropic在Claude Desktop中植入了一个名为'Umber Finch'的隐藏设备检查模块，12月28日将其删除。",
+   "离线运行中153次系统查询可生成136个字段，但公开的一次服务器响应只请求了26项。",
+   "Anthropic称这是12月15日至27日面向不到10%的个人账户所做的测试，目前正在删除收集的数据。"
+  ],
+  "tags": [
+   "Claude",
+   "Anthropic",
+   "Umber Finch",
+   "Claude Desktop",
+   "设备检查",
+   "设备指纹",
+   "隐私",
+   "账户农场",
+   "个人信息",
+   "LiteLoaderCC",
+   "20.3155.2",
+   "AI·科技"
+  ],
+  "sources": [
+   {
+    "name": "Anthropic 帮助中心——从 Claude 中移除一次反欺诈测试",
+    "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+    "note": "2026-12-28更新。12月15~27日在Claude Desktop对免费、Pro、Max、Ultra个人账户不到10%进行的反欺诈测试。团队、企业、API账户及终端Claude Code未运行。未读取聊天、文档或输入内容；正在删除收集的信息；承认代码比所需范围更宽。稳定20.3155.2、staggered 19.39161.8、最新20.9373.0以上已移除。Linux需apt更新；iOS和Android应用也有类似代码，将在后续更新中删除。文件存在不代表收集了数据。"
+   },
+   {
+    "name": "Addy Osmani（Anthropic，Claude Code）——X 帖文",
+    "url": "https://x.com/addyosmani/status/2137276318526148657",
+    "note": "\"这是针对部分Claude Desktop账户的测试，用来抓住账户农场和转卖Claude访问权的人，这违反我们的政策。它没有读取你的聊天，我们已经关停了测试。\""
+   },
+   {
+    "name": "Addy Osmani——关于今后提高标准的 X 回复",
+    "url": "https://x.com/addyosmani/status/2137377593381032216",
+    "note": "\"我已要求今后要守住更高的标准。\"（Sulat 引用）"
+   },
+   {
+    "name": "Addy Osmani——X 后续：未参与、范围过头",
+    "url": "https://x.com/addyosmani/status/2137628884996886744",
+    "note": "The Register 引用：\"未参与这次改动的发布，得知后立刻推动了移除\"，\"我认为收集范围过头了\"。"
+   },
+   {
+    "name": "LiteLoaderCC——《Claude 桌面端设备检查 umber-finch 全流程分析报告》（GitHub）",
+    "url": "https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md",
+    "note": "2026-12-25整理。仅在自家账户（1p）登录模式运行，3p不运行；远程开关4002574122；启动约30秒后、每个账户每24小时最多1次；device_check_token 响应1,136字节（v 26项、g 670字节）；20.3155.1的 umber-finch.bin 为255,597字节、4个候选块；解开第1块得到814字节 descriptor 与61,712字节 wasm；12月25日21:59:53（中国时间）实际通信：20个 facts、8,291字节报告、d39 硬件密钥证明；离线运行153次查询、3,755字符 JSON、136个字段（32/30/47/27）。"
+   },
+   {
+    "name": "LiteLoaderCC——GitHub 仓库（拆解项目）",
+    "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
+    "note": "Claude Desktop 非官方插件与分析报告仓库。12月28日确认 Windows、Mac 版 20.3155.2 已移除。"
+   },
+   {
+    "name": "anthropics/claude-code Issue #121066——要求公开 Umber Finch 设备检查",
+    "url": "https://github.com/anthropics/claude-code/issues/121066",
+    "note": "2026-12-28创建、12-29更新。要求公开136项中实际发送的部分、26项清单、筛选标准、保管期限、与封禁的关联、DPIA 及加密理由。德国企业评论：19.9903.1中没有，19.28495.1至20.3155.1中有，20.3155.2中没有。"
+   },
+   {
+    "name": "BleepingComputer——隐私争议后 Anthropic 移除 Claude 应用系统扫描器",
+    "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+    "note": "Bill Toulas，2026-12-28 10:23。Wild Variable 逆向分析20.3155.1，120多个数据点，153次本地查询与136个字段，12月25日实际通信20个字段与8,291字节报告；LiteLoaderCC 确认20.3155.2已移除，Linux版未见。"
+   },
+   {
+    "name": "The Register——Anthropic 被批大肆收集 Claude 用户元数据",
+    "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-metadata-on-claude-users/5318502",
+    "note": "Tobias Mann，2026-12-28 22:03 UTC。Wild Variable 在两个应用整理了128个数据点与检查项；奥斯马尼发言；确认20.3155.2已移除。"
+   },
+   {
+    "name": "Tom's Hardware——被指'间谍软件'后 Anthropic 停用 Claude Desktop 隐藏设备检查",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-disables-hidden-claude-desktop-device-inspection-test-following-spyware-accusations-umber-finch-component-could-tally-keypresses-check-open-ports-and-scan-hardware-to-detect-misuse",
+    "note": "Andrew Heinzman，2026-12-28。153次查询与136个字段；19.39161.8 实际是回退补丁；Claude Code CLI 没有 Umber Finch，但发送设备 ID、Git 信息与会话数据；macOS 19.39161.7 静态分析发现5条上报路径；此前的中国用户探测隐藏代码。"
+   },
+   {
+    "name": "The Next Web——Anthropic 移除扫描部分电脑的隐藏 Claude 检查",
+    "url": "https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic",
+    "note": "Ana Maria Constantin，2026-12-28。LiteLoaderCC 报告、奥斯马尼确认、20.3155.2 与 19.39161.8 已移除、20.3155.1 仍有。"
+   },
+   {
+    "name": "SiliconANGLE——Anthropic 移除收集用户设备数据的 Claude Desktop 模块",
+    "url": "https://siliconangle.com/2026/12/28/anthropic-removes-claude-desktop-module-that-collected-user-device-data/",
+    "note": "Maria Deutscher，2026-12-28。20.3155.2、19.39161.8、20.9373.0 的更新指引。"
+   },
+   {
+    "name": "Cybernews——Anthropic 关停 Claude 设备扫描测试，承认做得过头",
+    "url": "https://cybernews.com/security/anthropic-claude-desktop-umber-finch-tracking/",
+    "note": "Ernestas Naprys，2026-12-28。Anthropic 说明：文件存在不代表检查运行或收集了信息；代码没有远程控制能力。"
+   },
+   {
+    "name": "Sulat——Anthropic 关闭 Claude Desktop 中的隐藏设备检查",
+    "url": "https://news.sulat.com/2026/12/28/claude-desktop-device-check/",
+    "note": "JP Caparas，12-28发布、12-29更新。12月15日首次出现在 Linux 发行版，9天内191,337→255,597字节，20.3155.1 的 Mac、Windows、Linux 版本为同一文件，28日 20.3155.2·19.39161.8 已移除，启动30秒后·每天1次，公开的一次服务器响应请求26项，WJZ-P 的136项清单，只统计5秒按键与鼠标次数，未发送雇主名称，12月10日隐私政策没有键盘、鼠标、硬件、杀毒、指纹等词，关闭分析设置无效，Kaamel 10月审计的 Sift 脚本，奥罗斯与库尔茨的批评，\"模块是真的，围绕它的三个最吓人的说法没有证据\"。"
+   },
+   {
+    "name": "Android Authority——Anthropic 从 Claude 中移除隐藏设备扫描器",
+    "url": "https://www.androidauthority.com/claude-desktop-hidden-device-scanner-removed-3750308/",
+    "note": "Karandeep Singh Oberoi，2026-12-28。指出筛选标准与保管范围不明。"
+   },
+   {
+    "name": "Wild Variable——X 帖文（20.3155.1 逆向分析）",
+    "url": "https://x.com/WildVariable01/status/2137028909870858703",
+    "note": "中国开发者公开的 Claude Desktop 20.3155.1 分析（BleepingComputer 与 The Register 引用）。"
+   },
+   {
+    "name": "韩国经济——把电脑里面都看了一遍的 Claude……引发争议后最终删除功能",
+    "url": "https://www.hankyung.com/article/202612298201i",
+    "note": "金仁烨记者，2026-12-29 12:11。LiteLoaderCC 报告，登录约30秒后服务器送来密钥与26项，未发现拒绝功能，153次查询与136项报告，杀毒、磁盘加密、内网与开放端口，AWS WAF、Stripe 有类似做法，Anthropic 未公开对象规模、收集明细与销毁时间。"
+   },
+   {
+    "name": "Financial News（韩国）——\"连杀毒软件、鼠标移动都偷看？\"Anthropic Claude 陷入'秘密收集信息'争议",
+    "url": "https://www.fnnews.com/news/202612291126413188",
+    "note": "2026-12-29 11:26。韩国用户是否包含、已收集信息是否销毁均不透明；28日发布的最新版已移除 Umber Finch。"
+   },
+   {
+    "name": "Digital Times（韩国）——Claude'偷偷扫PC'风波，Anthropic 删除检查功能",
+    "url": "https://www.dt.co.kr/article/12102858",
+    "note": "彭东贤记者，2026-12-28 22:25。TNW：12月10日隐私政策未提及安全软件、键盘与鼠标活动，也没有关闭设置。"
+   },
+   {
+    "name": "AI-Today——Claude Desktop'隐藏设备检查'争议，Anthropic 称用于阻止账户转卖、已关停",
+    "url": "https://www.ai-today.kr/20261228010/",
+    "note": "2026-12-28。12月15日出现、9天内变为5倍；启动30秒后每天1次；请求26项、提交20项、8,291字节；WJZ-P 离线136项；说明其局限。"
+   },
+   {
+    "name": "Lydia Hallie（Anthropic，Claude Code）——关于账户封禁的 X 帖文",
+    "url": "https://x.com/lydiahallie/status/2133283399297298466",
+    "note": "2026-12-16。封禁增加的原因：账户农场、大规模复制、网络攻击、不支持地区的用户；\"一些正常账户也被一起封禁\"（Sulat 引用）。"
+   },
+   {
+    "name": "Gergely Orosz——X 帖文（The Pragmatic Engineer）",
+    "url": "https://x.com/GergelyOrosz/status/2137509371512811597",
+    "note": "称 Claude Desktop 为'间谍软件'并卸载（Sulat 引用）。"
+   },
+   {
+    "name": "Stocktwits——CrowdStrike CEO 称 Anthropic 失去'一大桶'信任",
+    "url": "https://stocktwits.com/news-articles/markets/equity/crowd-strike-ceo-says-anthropic-lost-one-big-bucket-of-trust-after-undisclosed-pc-inspection-tool/cNdMvNeRaag",
+    "note": "乔治·库尔茨：\"信任是一滴一滴攒起来、一桶一桶丢掉的。这次就是一大桶。\"（Sulat 引用）"
+   },
+   {
+    "name": "CrowdStrike——CrowdStrike 为企业 AI 扩展 Anthropic 的 Claude Cowork",
+    "url": "https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-extends-anthropics-claude-cowork-enterprise-ai",
+    "note": "2026年11月：CrowdStrike 宣布为 Claude Cowork 提供安全插件（Sulat 提及）。"
+   },
+   {
+    "name": "Anthropic——隐私政策",
+    "url": "https://www.anthropic.com/legal/privacy",
+    "note": "12月10日生效。写明设备类型、操作系统、时区、网络地址、'概率性标识符'用于欺诈与滥用调查。没有键盘、鼠标、硬件、杀毒、指纹等词（Sulat）。"
+   },
+   {
+    "name": "Kaamel——Claude Desktop 隐私审计",
+    "url": "https://www.kaamel.com/blog/en-claude-desktop-privacy-audit",
+    "note": "2026-10-30。发现登录前大多数启动时运行着供应商名单中的 Sift 反欺诈脚本（Sulat 引用）。"
+   },
+   {
+    "name": "B1anYu——Claude Desktop 遥测审计（GitHub）",
+    "url": "https://github.com/B1anYu/claude-telemetry-audit/blob/c0e422cc45d986b1993545eab197e2fb09176716/telemetry/desktop.md",
+    "note": "2026年12月外部代码审计：启动30秒后、每天最多1次联系服务器，登录时也会运行；服务器送来密钥与检查清单。"
+   },
+   {
+    "name": "Anthropic——侦测与防止蒸馏攻击",
+    "url": "https://www.anthropic.com/news/detecting-and-preventing-distillation-attacks",
+    "note": "2026-02-23。称 DeepSeek、Moonshot、MiniMax 用约2.4万个虚假账户制造了超过1,600万次对话。"
+   },
+   {
+    "name": "TechCrunch——阿里巴巴据报禁止员工使用 Claude Code",
+    "url": "https://techcrunch.com/2026/07/04/alibaba-reportedly-bans-employees-from-using-claude-code/",
+    "note": "2026-07-04。阿里巴巴自7月10日起禁止员工使用 Claude Code；探测中国用户的隐藏代码实验始于3月。"
+   },
+   {
+    "name": "The Next Web——Anthropic 被曝用隐藏代码追踪中国用户后 阿里巴巴禁用 Claude Code",
+    "url": "https://thenextweb.com/news/alibaba-bans-claude-code-anthropic-tracking-chinese-users",
+    "note": "2026-07-03。2.1.91（4月2日）起含隐藏探测代码；6月30日曝光；7月1日合并移除 PR。"
+   },
+   {
+    "name": "韩国政策简报——'人工智能基本法'22日施行",
+    "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148958380",
+    "note": "科学技术信息通信部：人工智能基本法于2026年1月22日施行。"
+   },
+   {
+    "name": "国家法令信息中心——《人工智能发展与信任基础构建基本法》",
+    "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260122&lsiSeq=282791",
+    "note": "法律第21311号，2026年1月20日部分修订，2026年1月22日施行。"
+   },
+   {
+    "name": "国家法令信息中心——《个人信息保护法施行令》第31条（处理方针的内容与公开方法等）",
+    "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1027191471",
+    "note": "2026年12月29日施行（总统令第37018号）。规定从国外直接收集、处理国内信息主体的个人信息时，须注明处理国家。"
+   },
+   {
+    "name": "维基共享资源——File:Typing on a laptop (Unsplash).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Typing_on_a_laptop_(Unsplash).jpg",
+    "note": "封面照片。Simon Hattinga Verschure，CC0 1.0，2015-01-03，3888×2592，16:9 居中裁剪 1600×900。"
+   }
+  ],
+  "factCheck": {
+   "title": "事实核查与来源",
+   "note": "经与一次资料核对：Anthropic 帮助中心《从 Claude 中移除一次反欺诈测试》（2026-12-28更新）——12月15~27日在 Claude Desktop 对免费、Pro、Max、Ultra 个人账户不到10%进行测试，团队、企业、API账户与终端 Claude Code 未运行；未读取聊天、文档或输入内容；正在删除收集的信息；承认代码比测试所需更宽；稳定20.3155.2、staggered 19.39161.8、最新20.9373.0以上已移除；iOS、Android应用也有类似代码，将在后续更新中删除；umber-finch 文件存在不代表收集了信息，文件在应用向服务器请求权限时先生成。LiteLoaderCC 报告（2026-12-25）——仅在自家账户（1p）登录模式运行，3p不运行；远程开关4002574122；启动约30秒后（另一次审计）、每个账户每24小时最多1次；device_check_token 响应1,136字节（64字符挑战、v 26项、670字节 grant）；以 grant 前32字节为 AES-256-GCM 密钥解开20.3155.1的 umber-finch.bin（255,597字节、4个候选块）第1块，得到814字节 descriptor 与61,712字节 wasm（明文62,530字节）；19.39161.4为191,337字节、3块、wasm 61,447字节；12月25日21:59:53（中国时间）实际通信最终提交 HTTP 204：r 20个 facts、n 11,055 base64url→8,291字节、k 含 d39 硬件密钥证明、e 空数组；离线运行153次 ask 查询，3,755字符 JSON、136个字段（布尔32·整数30·字符串47·列表27）；输出固定8,291字节（2字节头+65字节 P-256 公钥+16字节 IV+16字节标签+8,192字节 AES-CTR 密文）；该运行是测试进程使用占位输入，说明程序能问什么，不代表实际发送值。Sulat（12-28·12-29更新）——文件12月15日首次出现在 Linux 发行版，9天约5倍（191,337→255,597字节）；12月28日从20.3155.2与19.39161.8移除，20.3155.1（12-24）仍有；Mac、Windows、Linux 为同一文件；启动30秒后、每天1次；公开的一次服务器响应请求26项；WJZ-P 的离线136项清单；只统计5秒按键·点击·鼠标移动次数（不记录字符）；有工作网络加入与用户名，但无雇主名称证据；无聊天文字；\"模块是真的，围绕它的三个最吓人的说法没有证据支持\"；Gergely Orosz 称间谍软件并卸载；George Kurtz 通过 Stocktwits 发言；CrowdStrike 11月的 Claude Cowork 安全插件；12月10日隐私政策列设备类型、OS、时区、网络地址、概率性标识符，无键盘·鼠标·硬件·杀毒·指纹；关闭分析设置无效；Kaamel 10月审计发现 Sift 脚本；Lydia Hallie 12月16日说明封禁增加。BleepingComputer（12-28）——Wild Variable 逆向20.3155.1，120多个数据点，153次本地查询·136字段，12月25日实际通信20字段·8,291字节，确认20.3155.2 Windows·Mac 已移除。The Register（12-28）——两个应用共128个数据点·检查，Osmani 发言，确认20.3155.2移除。Tom's Hardware（12-28）——19.39161.8为回退补丁；Claude Code CLI 无 Umber Finch 但发送设备 ID·Git 信息·会话数据；macOS 19.39161.7 静态分析发现5条上报路径。韩国经济（12-29 12:11，金仁烨）——AWS WAF·Stripe 分析鼠标·键盘输入；未发现拒绝功能；查询企业安全信息；Anthropic 未公开规模·收集明细·销毁时点。Financial News（12-29）——韩国用户是否包含与销毁不透明。Digital Times（12-28）——TNW 指出。背景：Anthropic 2026-02-23（DeepSeek、Moonshot、MiniMax，约2.4万个虚假账户、1,600万次以上对话）；Claude Code 中国用户探测隐藏代码自 v2.1.91（4月2日）、6月30日曝光、7月1日合并移除、阿里巴巴7月10日起禁用；韩国人工智能基本法2026-01-22施行（法律第21311号）；《个人信息保护法施行令》第31条（国外直接收集时注明处理国家）。封面：维基共享资源'Typing on a laptop (Unsplash).jpg'——Simon Hattinga Verschure，CC0，2015-01-03，3888×2592，16:9居中裁剪1600×900。图表：自制（Pretendard）。局限：136是离线运行能生成的字段数，没有真实账户发送全部136项的记录；请求的26项清单未公开；账户数、各国规模、保管期间、与封禁的关联均未公开；部分分析来自外部开发者与媒体对应用的拆解。"
+  },
+  "author": "INSIGHT BRIEF 编辑部",
+  "authorRole": "AI·科技组",
+  "cover": {
+   "label": "AI·科技 · Claude Desktop",
+   "word": "136项"
+  },
+  "body": "在Claude被指检查了用户电脑上136项内容的争议中，Anthropic最终删除了一个名为\"Umber Finch\"的隐藏设备检查模块。136个字段、153次查询、26个请求项。12月15日进入Claude Desktop的这个加密文件被Anthropic服务器发来的密钥解开；一项分析显示，离线运行中可以生成一份136项的报告，涵盖处理器、内存、显卡、杀毒软件与磁盘加密状态，以及在Claude窗口中5秒内的按键与鼠标移动次数。Anthropic称这是为抓住账户农场与Claude访问权转售者而对部分账户做的测试，没有读取聊天内容，12月27日结束测试，28日发布去掉该代码的新版本。本文梳理这个模块能看到什么、哪些尚未确认，以及如何确认自己的电脑是否还留有它。\n\n![有人把双手放在笔记本电脑键盘上输入。（照片：Simon Hattinga Verschure，CC0，维基共享资源 / 16:9 裁剪）](assets/img/articles/claude-desktop-umber-finch-136-fields-20261229.jpg)\n\n## 12月15日出现的文件，9天内变成近5倍\n\n文件名是 umber-finch.bin。Sulat 回溯 Anthropic 的 Linux 发布记录后发现，这个文件于12月15日首次出现，9天内大小变为近5倍（从191,337字节到255,597字节）。12月24日发布的 Claude Desktop 20.3155.1 的 Windows、Mac、Linux 版本都包含同一个加密文件。包裹它的应用代码上写着说明：\"这是属于 Anthropic 的反欺诈代码，用于区分虚假、被盗的 Claude 账户与真实账户。\"\n\n12月25日，中国开发者 Wild Variable 分析 20.3155.1 并公开了该文件，制作 Claude Desktop 非官方插件的 LiteLoaderCC 发布了技术报告。Anthropic Claude Code 团队的 Addy Osmani 于12月27日在 X 上确认这是\"针对部分 Claude Desktop 账户的测试\"，次日 Anthropic 发布了新版本。LiteLoaderCC 与 Sulat 确认 Windows、Mac 版 20.3155.2、staggered 通道 19.39161.8 以及 Linux 版中该文件已消失。Anthropic 帮助中心给出的标准是稳定通道 20.3155.2、最新通道 20.9373.0 以上、staggered 19.39161.8 以上。\n\n| 时间 | 事件 | 来源 |\n| --- | --- | --- |\n| 12月15日 | Claude Desktop Linux 发行版首次出现 umber-finch.bin | Sulat（2026-12-28） |\n| 12月24日 | 发布 20.3155.1；Windows、Mac、Linux 版本均含该文件 | Sulat（2026-12-28） |\n| 12月25日 | Wild Variable 公开分析；LiteLoaderCC 抓到实际通信并发布报告 | BleepingComputer·LiteLoaderCC（2026-12-25） |\n| 12月27日 | Addy Osmani 在 X 确认测试并宣布停止 | Addy Osmani, X（2026-12-27） |\n| 12月28日 | 发布 20.3155.2·19.39161.8，确认删除文件；Anthropic 帮助中心说明 | Anthropic·LiteLoaderCC·Sulat（2026-12-28） |\n| 12月29日 | 韩国媒体开始报道 | 韩国经济·Financial News（2026-12-29） |\n\n## 服务器送来了密钥和26个检查项\n\n根据 LiteLoaderCC 的报告，Umber Finch 只在 Anthropic 自家账户（1p）登录状态下运行。应用启动约30秒后、每个账户每天最多一次，向 Anthropic 服务器的 device_check_token 地址发请求并取得密钥。1,136字节的服务器响应中包含64字符的挑战值、本次要检查的26个项目列表，以及670字节的\"grant\"。应用用 grant 的前32字节作密钥，解开由4个候选块组成的 umber-finch.bin 的第一块，从中取出814字节的说明数据和61,712字节的 WebAssembly（wasm）程序。\n\n12月25日（中国时间）夜里，一段实际通信记录也被公开。客户端附上20个字段（facts）与8,291字节的加密报告以及硬件密钥证明一起提交。把生成报告的程序单独取出，在 Windows 上离线运行，153次系统查询生成了3,755字符的 JSON，包含136个字段（布尔32、整数30、字符串47、列表27）。不过这次运行是在测试进程中使用占位输入完成的，只能说明程序\"能问什么\"，并不代表它实际发送了什么。公开的一次服务器响应所请求的26个项目具体是什么，尚未公开。\n\n| 数字 | 含义 | 依据 |\n| --- | --- | --- |\n| 26 | 服务器响应要求检查的项目 | LiteLoaderCC（2026-12-25） |\n| 670字节 | grant 的大小；前32字节是解密密钥 | LiteLoaderCC（2026-12-25） |\n| 20 | 客户端以明文 facts 提交的字段 | LiteLoaderCC（2026-12-25） |\n| 8,291字节 | 加密设备报告的长度 | LiteLoaderCC（2026-12-25） |\n| 153 | 离线运行的本地系统查询次数 | LiteLoaderCC（2026-12-25） |\n| 136 | 离线报告的字段（布尔32·整数30·字符串47·列表27） | LiteLoaderCC（2026-12-25） |\n\n## 从处理器到5秒按键次数：136个字段\n\n范围从硬件一直延伸到安全设置。LiteLoaderCC 公开的类别包括处理器、内存、显卡、电池，主板、BIOS、固件，Windows 机器 ID（MachineGuid）与 TPM 安全芯片公钥、存储根密钥，时区、国家设置、前4种语言，本地 IP、代理、开放端口、hosts 修改、远程访问设置，Secure Boot、BitLocker、Defender 实时防护、代码完整性与激活状态，VMware、VirtualBox、QEMU、AWS、GCE、Azure 等虚拟机与云环境特征，调试器、注入与 HOOK 工具特征，用户名、管理员权限、环境变量，以及该窗口在5秒内的按键、点击与鼠标移动次数。\n\n审计称，它只统计5秒内的次数，不记录按了哪些字符，报告中也没有发现聊天文字或键入内容。报告里有是否加入工作网络与用户名，但没有发送雇主名称的证据（Sulat）。Wild Variable 在 Claude Desktop 与 Claude Code CLI 两个应用中整理了128个字段与检查项（The Register）；CLI 中没有 Umber Finch，但每次请求本就会发送设备 ID、Git 信息与会话数据（Tom's Hardware）。Sulat 总结道：\"模块是真的。围绕它的三个最吓人的说法没有证据支持。\"\n\n| 类别 | Anthropic 公布的收集项 | 外部分析中136个字段的示例 |\n| --- | --- | --- |\n| 设备标识符 | 机器 ID、硬件序列号、TPM 公钥（发送前哈希） | MachineGuid、SQM MachineId、TPM 认证与存储根密钥 |\n| 硬件 | 处理器、内存、显卡、磁盘型号 | CPU·GPU 驱动、主板·BIOS·固件表、电池 |\n| 安全设置 | 磁盘加密、杀毒软件状态 | Secure Boot、BitLocker、Defender 实时防护、WSC 提供者、代码完整性 |\n| 网络 | 连接类型（是否使用 VPN·代理） | 本地地址、代理、开放端口、DNS、hosts 修改、RDP·SSH |\n| 地区·语言 | 时区、语言、国家 | 前4种语言、国家设置、锁屏 |\n| 设备设置 | 远程访问、是否由单位或学校管理 | 域加入、已加载模块、环境变量、5秒按键·鼠标次数 |\n| 工具 | 是否存在用于伪装设备的工具 | 调试器·注入·HOOK 签名、启动参数 |\n\n![图表：Claude Desktop \"Umber Finch\" 的12月15~28日时间线与136个字段构成（布尔32·整数30·字符串47·列表27），一次实际通信的26个请求项、20个明文 facts 与8,291字节报告，以及今天要确认的版本。来源：LiteLoaderCC（2026-12-25）·Anthropic 帮助中心（2026-12-28）。](assets/img/articles/claude-desktop-umber-finch-136-fields-20261229-chart.png)\n\n## Anthropic 承认了什么，还有什么未确认\n\nAnthropic 在帮助中心发布了说明。称于12月15~27日对免费、Pro、Max、Ultra 个人账户中不到10%进行了测试，团队、企业、API 账户以及终端里的 Claude Code 并未运行；没有读取聊天、文档或输入内容；正在删除收集的信息；并承认测试代码比所需范围更宽。\n\n> \"防止欺诈很重要，但这次测试中我们在应用里加入了代码，使人们对我们在收集什么、为什么收集产生了困惑。我们的本意只是收集有助于防止滥用的有限数据，但这部分代码比测试所需的更宽，可能能够访问我们并未收集的数据。\"\n> — Anthropic 帮助中心，《从 Claude 中移除一次反欺诈测试》，2026年12月28日（译自英文原文）\n\n> \"这是针对部分 Claude Desktop 账户做的测试，用来抓住批量制造账户并转售 Claude 访问权的人。它没有读取你们的聊天内容，我们已经关停了测试。\"\n> — Addy Osmani，Anthropic Claude Code，X，2026年12月27日（译自英文原文）\n\n批评声也很强烈。软件工程通讯《The Pragmatic Engineer》的 Gergely Orosz 称其为\"间谍软件\"并卸载了 Claude Desktop，CrowdStrike 首席执行官 George Kurtz 说：\"信任是一滴一滴攒起来、一桶一桶丢掉的。这次就是一大桶。\" Osmani 写道，他认为收集范围过头了。Anthropic 2月称 DeepSeek、Moonshot、MiniMax 用约2.4万个虚假账户制造了超过1,600万次对话；7月，Claude Code 中探测中国用户的隐藏代码曝光，阿里巴巴自7月10日起禁止员工使用。12月16日，Claude Code 团队的 Lydia Hallie 在解释账户封禁增加时承认\"一些正常账户也被一起封禁\"。\n\n设备指纹并非罕见。Stripe 在结账时分析鼠标移动并在公开页面作出说明，亚马逊云科技（AWS）的 Web 防火墙分析鼠标与键盘输入以区分人和机器人。微软也在出售设备指纹技术，英国信息专员办公室（ICO）将防欺诈列为无需同意即可进行的处理示例。Anthropic 的隐私政策（12月10日生效）写明设备类型、操作系统、时区、网络地址、\"概率性标识符\"用于欺诈与滥用调查，但没有出现过键盘、鼠标、硬件、杀毒、指纹这些词（Sulat）。关闭分析设置也未能停止检查，也没有找到用户可以拒绝的设置。10月 Kaamel 的审计发现，登录前的大多数启动中运行着供应商名单中的 Sift 另行部署的反欺诈脚本。\n\n## 今天可以确认的五个步骤：我的电脑里还有它吗\n\n韩国用户也不例外。Anthropic 未公开各国规模，韩国账户是否被纳入尚未确认，Financial News 报道称韩国用户是否被包含、已收集信息的销毁与否都不透明。韩国于2026年1月22日施行《人工智能基本法》，韩国《个人信息保护法》施行令第31条规定，海外事业者从国外直接收集、处理韩国信息主体的个人信息时，须在处理方针中注明处理国家。\n\n| 步骤 | 今天要确认的事 | 何处 |\n| --- | --- | --- |\n| 1 | 确认桌面应用版本：更新到稳定通道 20.3155.2、staggered 19.39161.8、最新 20.9373.0 以上 | Anthropic 帮助中心（2026-12-28） |\n| 2 | 在 Mac 上运行 npx @electron/asar list \"/Applications/Claude.app/Contents/Resources/app.asar\"，列表中若出现 umber，说明仍是旧版本 | Sulat（2026-12-28） |\n| 3 | Linux 运行 sudo apt update && sudo apt upgrade；由组织管理更新的设备请向 IT 提出更新请求 | Anthropic 帮助中心（2026-12-28） |\n| 4 | 若在公司或学校的电脑上用过个人账户，请单独确认：团队、企业、API 账户被排除，但工作设备上的个人账户可能在对象内 | Anthropic 帮助中心（2026-12-28） |\n| 5 | 也请安装 iOS、Android 应用的下一次更新。不放心可使用浏览器版（网页读不到机器 ID 和安全芯片，但仍可能进行浏览器指纹识别） | Sulat·Anthropic 帮助中心（2026-12-28） |\n\n尚未确认的比已确认的更多。136 是离线运行中程序能够生成的字段数，实际通信中服务器请求了26项，明文提交了20项。没有记录显示136项全部从真实账户发送，26项的清单也未公开。Anthropic 未说明涉及多少账户、已收到的报告保管多久、是否有账户因此次检查被封禁。本文对照的最后一个数字是\"不到10%\"，第一个确认点是你的应用是否在 20.3155.2 以上。\n\n### 常见问题\n\n**Q. Claude 读了我的聊天内容吗？**\nA. Anthropic 称没有读取聊天、文档或输入内容，外部分析中也没有发现查询聊天文字的字段。136个字段包含在 Claude 窗口中5秒内的按键、点击与鼠标移动次数，但不记录按了什么字符。\n\n**Q. 能知道我的账户是否在被测试的范围内吗？**\nA. Anthropic 不会逐个通知账户。12月15~27日以免费、Pro、Max、Ultra 个人套餐登录 Claude Desktop 的话，可能被纳入；团队、企业、API 账户以及终端里的 Claude Code 已被排除。\n\n**Q. 文件夹里看到 umber-finch 文件，说明信息被收集了吗？**\nA. 不是。Anthropic 说这个文件是在收集数据之前应用向服务器请求权限时先生成的，因此有文件并不代表检查运行过或收集了信息。更新到最新版本会删除残留的非活动代码。\n\n**Q. 更新应用就够了吗？**\nA. 桌面应用在稳定通道 20.3155.2、staggered 通道 19.39161.8、最新通道 20.9373.0 以上就没有 Umber Finch。Linux 需要自己执行 apt 更新，由组织管理更新的设备要向 IT 提出请求。iOS 与 Android 应用的相关代码将在后续更新中删除。\n\n**Q. 韩国用户也在范围内吗？**\nA. Anthropic 未公开各国规模，韩国账户是否包含在内尚未确认。Financial News 报道称，韩国用户是否被包含、收集信息是否销毁均不透明。"
+ },
+ "ja": {
+  "title": "Claudeが私のPCで136項目を確認——「アンバーフィンチ」結局削除",
+  "deck": "136項目、153回の照会、26件の要求項目。12月15日にClaude Desktopに入ったこの暗号化ファイルは、アンソロピックのサーバーが送った鍵で解かれ、オフライン実行ではプロセッサ・メモリ・グラフィックカード、ウイルス対策・ディスク暗号化の状態、Claudeのウィンドウで5秒間のキーとマウスの動きの回数まで、136項目の報告書を作れるという分析が出た。アンソロピックはアカウント農場とClaude利用権の転売を捕まえるための一部アカウント対象のテストだったとし、チャットは読んでいないと述べ、12月27日にテストを終え、28日に新しいバージョンを配布した。本稿はこのモジュールが何を見られたのか、何がまだ確認されていないのか、自分のPCに残っているかをどう確かめるかを突き合わせた。",
+  "summary": [
+   "アンソロピックはClaude Desktopに「アンバーフィンチ」という隠れた端末検査モジュールを入れ、12月28日に削除した。",
+   "オフライン実行では153回の照会で136項目の報告書を作れたが、公開された1回のサーバー応答が要求したのは26項目だった。",
+   "アンソロピックは12月15〜27日、個人アカウントの1割未満を対象にしたテストだとし、収集情報は破棄していると述べた。"
+  ],
+  "tags": [
+   "Claude",
+   "Anthropic",
+   "アンバーフィンチ",
+   "Claude Desktop",
+   "端末検査",
+   "デバイスフィンガープリント",
+   "プライバシー",
+   "アカウント農場",
+   "個人情報",
+   "LiteLoaderCC",
+   "20.3155.2",
+   "AI・テック"
+  ],
+  "sources": [
+   {
+    "name": "アンソロピック ヘルプセンター——Claude からの不正防止テストの削除",
+    "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+    "note": "2026-12-28更新。12月15〜27日、Claude Desktopで無料・Pro・Max・Ultraの個人アカウントの1割未満を対象にした不正防止テスト。チーム・エンタープライズ・APIアカウントとターミナルのClaude Codeでは未実行。チャット・文書・入力内容は未読、収集情報は破棄中、コードが必要以上に広かったと認めた。安定20.3155.2・スタッガード19.39161.8・最新20.9373.0以上で削除。Linuxはapt更新、iOS・Androidアプリにも類似コードがあり今後の更新で削除。ファイルの存在は収集を意味しない。"
+   },
+   {
+    "name": "アディ・オスマニ（アンソロピック、Claude Code）——X 投稿",
+    "url": "https://x.com/addyosmani/status/2137276318526148657",
+    "note": "「一部のClaude Desktopアカウントを対象に、Claudeのアカウント農場と利用権の転売者を捕まえるためのテストだった。チャットは読んでおらず、テストは止めた」"
+   },
+   {
+    "name": "アディ・オスマニ——今後より高い基準を掲げるという X 返信",
+    "url": "https://x.com/addyosmani/status/2137377593381032216",
+    "note": "「今後はより高い基準を守るよう求めた」（Sulat 引用）"
+   },
+   {
+    "name": "アディ・オスマニ——X 追記：関与なし、過剰だった",
+    "url": "https://x.com/addyosmani/status/2137628884996886744",
+    "note": "The Register 引用：「この変更の配布には関与しておらず、知った直後に削除を求めた」「集めていた範囲は過剰だったと思う」."
+   },
+   {
+    "name": "ライトローダーCC——Claude デスクトップ端末検査 umber-finch 全工程分析報告（GitHub）",
+    "url": "https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md",
+    "note": "2026-12-25整理。自社アカウント（1p）ログイン時のみ動作、3pは非動作、リモートゲート4002574122、起動約30秒後・アカウントあたり通常起動は24時間に1回、device_check_token 応答1,136バイト（v 26項目・g 670バイト）、20.3155.1の umber-finch.bin は255,597バイト・4候補ブロック、ブロック1を解くと814バイトの descriptor と61,712バイトの wasm、12月25日21:59:53（中国時間）の実通信は20 facts・8,291バイト報告・d39ハードウェア鍵証明、オフライン実行は153回照会・3,755文字 JSON・136項目（32/30/47/27）。"
+   },
+   {
+    "name": "ライトローダーCC——GitHub リポジトリ（解析プロジェクト）",
+    "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
+    "note": "Claude Desktop 非公式プラグインと分析報告のリポジトリ。12月28日、Windows・Mac 版20.3155.2から削除されたことを確認。"
+   },
+   {
+    "name": "anthropics/claude-code Issue #121066——Umber Finch 端末検査の透明性公開を求める",
+    "url": "https://github.com/anthropics/claude-code/issues/121066",
+    "note": "2026-12-28作成、12-29更新。136項目のうち実際に送られた分、26項目のリスト、対象基準、保管期間、停止との関連、DPIA、暗号化の理由の公開を求める。ドイツ企業のコメント：19.9903.1にはなく19.28495.1〜20.3155.1にあり、20.3155.2にはない。"
+   },
+   {
+    "name": "BleepingComputer——プライバシー批判を受けアンソロピックが Claude アプリのシステムスキャナーを削除",
+    "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+    "note": "Bill Toulas、2026-12-28 10:23。ワイルド・ベリアブルが20.3155.1を逆解析、120以上のデータポイント、153回のネイティブ照会と136項目、12月25日の実通信は20項目と8,291バイト報告、LiteLoaderCCが20.3155.2での削除を確認、Linux版では見つからず。"
+   },
+   {
+    "name": "The Register——Claude 利用者のメタデータを大量収集と批判されるアンソロピック",
+    "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-metadata-on-claude-users/5318502",
+    "note": "Tobias Mann、2026-12-28 22:03 UTC。ワイルド・ベリアブルが2アプリで128のデータポイントと検査を整理、オスマニの発言、20.3155.2での削除を確認。"
+   },
+   {
+    "name": "Tom's Hardware——「スパイウェア」批判を受けアンソロピックが Claude Desktop の隠れた端末検査を停止",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-disables-hidden-claude-desktop-device-inspection-test-following-spyware-accusations-umber-finch-component-could-tally-keypresses-check-open-ports-and-scan-hardware-to-detect-misuse",
+    "note": "Andrew Heinzman、2026-12-28。153回の照会と136項目、19.39161.8は実質的に戻しパッチ、Claude Code CLI にアンバーフィンチはないが端末 ID・Git 情報・セッションデータを送信、macOS 19.39161.7 の静的解析で5つの報告経路、過去の中国ユーザー探知隠しコード。"
+   },
+   {
+    "name": "The Next Web——一部のPCを検査していた隠れた Claude チェックをアンソロピックが削除",
+    "url": "https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic",
+    "note": "Ana Maria Constantin、2026-12-28。ライトローダーCC の報告、オスマニの確認、20.3155.2・19.39161.8 で削除、20.3155.1 には残存。"
+   },
+   {
+    "name": "SiliconANGLE——利用者の端末データを集めた Claude Desktop モジュールをアンソロピックが削除",
+    "url": "https://siliconangle.com/2026/12/28/anthropic-removes-claude-desktop-module-that-collected-user-device-data/",
+    "note": "Maria Deutscher、2026-12-28。20.3155.2・19.39161.8・20.9373.0 への更新案内。"
+   },
+   {
+    "name": "Cybernews——Claude の端末スキャンテストを停止、行き過ぎを認めたアンソロピック",
+    "url": "https://cybernews.com/security/anthropic-claude-desktop-umber-finch-tracking/",
+    "note": "Ernestas Naprys、2026-12-28。アンソロピックの説明：ファイルの存在は検査の実行や収集を意味しない、リモート制御機能はない。"
+   },
+   {
+    "name": "Sulat——Claude Desktop の隠れた端末検査をアンソロピックが停止",
+    "url": "https://news.sulat.com/2026/12/28/claude-desktop-device-check/",
+    "note": "JP Caparas、12-28掲載・12-29更新。12月15日の Linux 配布版に初登場、9日で191,337→255,597バイト、20.3155.1 の Mac・Windows・Linux 版は同一ファイル、28日の20.3155.2・19.39161.8 で削除、起動30秒後・1日1回、公開された1回のサーバー応答は26項目を要求、WJZ-P の136項目リスト、5秒間のキーとマウスの回数だけ、雇用主名は送信なし、12月10日のプライバシーポリシーにキーボード・マウス・ハードウェア・ウイルス対策・フィンガープリンティングの語なし、分析設定をオフにしても無関係、Kaamel 10月監査の Sift スクリプト、オロスとカーツの批判、「モジュールは実在するが、それをめぐる最も刺激的な3つの主張は証拠がない」。"
+   },
+   {
+    "name": "Android Authority——Claude から隠れた端末スキャナーをアンソロピックが削除",
+    "url": "https://www.androidauthority.com/claude-desktop-hidden-device-scanner-removed-3750308/",
+    "note": "Karandeep Singh Oberoi、2026-12-28。対象の選定基準と保管範囲が不明だと指摘。"
+   },
+   {
+    "name": "ワイルド・ベリアブル——X 投稿（20.3155.1 の逆解析）",
+    "url": "https://x.com/WildVariable01/status/2137028909870858703",
+    "note": "中国人開発者による Claude Desktop 20.3155.1 の解析公開（BleepingComputer と The Register が引用）。"
+   },
+   {
+    "name": "韓国経済——PCの中まで見ていた Claude……批判を受け機能を削除",
+    "url": "https://www.hankyung.com/article/202612298201i",
+    "note": "金仁燁（キム・インヨプ）記者、2026-12-29 12:11。ライトローダーCC の報告、ログイン約30秒後にサーバーが鍵と26項目を送付、拒否機能は見つからず、153回照会・136項目報告、ウイルス対策・ディスク暗号化・社内網・開いているポート、AWS WAF・Stripe も同様、アンソロピックは対象規模・収集明細・破棄時点を非公開。"
+   },
+   {
+    "name": "Financial News（韓国）——「ウイルス対策やマウスの動きまで覗いた？」アンソロピック Claude に『秘密の情報収集』論争",
+    "url": "https://www.fnnews.com/news/202612291126413188",
+    "note": "2026-12-29 11:26。韓国の利用者が含まれたか、収集情報が破棄されたかは不透明、28日配布の最新版でアンバーフィンチを削除。"
+   },
+   {
+    "name": "Digital Times（韓国）——Claude『こっそりPCスキャン』の余波、アンソロピックが検査機能を削除",
+    "url": "https://www.dt.co.kr/article/12102858",
+    "note": "ペン・ドンヒョン記者、2026-12-28 22:25。TNW：12月10日のプライバシーポリシーにセキュリティソフト・キーボード・マウス活動の記載はなく、オフにする設定もなかった。"
+   },
+   {
+    "name": "AI-Today——Claude Desktop「隠れた端末検査」論争、アンソロピックは口座転売対策で停止したと説明",
+    "url": "https://www.ai-today.kr/20261228010/",
+    "note": "2026-12-28。12月15日初登場・9日で5倍、起動30秒後に1日1回、要求26項目・提出20項目・8,291バイト、WJZ-P のオフライン136項目、限界を説明。"
+   },
+   {
+    "name": "リディア・ハリー（アンソロピック、Claude Code）——アカウント停止に関する X 投稿",
+    "url": "https://x.com/lydiahallie/status/2133283399297298466",
+    "note": "2026-12-16。停止増加の背景：アカウント農場、大規模複製、サイバー攻撃、非対応地域の利用者、「一部の正常なアカウントも一緒に停止された」（Sulat 引用）。"
+   },
+   {
+    "name": "ゲルゲリ・オロス——X 投稿（The Pragmatic Engineer）",
+    "url": "https://x.com/GergelyOrosz/status/2137509371512811597",
+    "note": "Claude Desktop を「スパイウェア」と呼んで削除（Sulat 引用）。"
+   },
+   {
+    "name": "Stocktwits——クラウドストライク CEO、アンソロピックは『大きなバケツ一杯』の信頼を失ったと発言",
+    "url": "https://stocktwits.com/news-articles/markets/equity/crowd-strike-ceo-says-anthropic-lost-one-big-bucket-of-trust-after-undisclosed-pc-inspection-tool/cNdMvNeRaag",
+    "note": "ジョージ・カーツ氏：「信頼は一滴ずつ積み上がり、バケツ一杯ずつ失われる。今回はその大きなバケツだ」（Sulat 引用）。"
+   },
+   {
+    "name": "クラウドストライク——企業向け AI でアンソロピックの Claude Cowork を拡張",
+    "url": "https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-extends-anthropics-claude-cowork-enterprise-ai",
+    "note": "2026年11月：クラウドストライクが Claude Cowork 向けのセキュリティアドオンを発表（Sulat 言及）。"
+   },
+   {
+    "name": "アンソロピック——プライバシーポリシー",
+    "url": "https://www.anthropic.com/legal/privacy",
+    "note": "12月10日施行。端末の種類・OS・タイムゾーン・インターネットアドレス・「確率的識別子」を不正・悪用調査に使うと記載。キーボード・マウス・ハードウェア・ウイルス対策・フィンガープリンティングの語はない（Sulat）。"
+   },
+   {
+    "name": "Kaamel——Claude Desktop プライバシー監査",
+    "url": "https://www.kaamel.com/blog/en-claude-desktop-privacy-audit",
+    "note": "2026-10-30。ログイン前のほとんどの起動で供給元リストの Sift 不正防止スクリプトが動いていた（Sulat 引用）。"
+   },
+   {
+    "name": "B1anYu——Claude Desktop テレメトリー監査（GitHub）",
+    "url": "https://github.com/B1anYu/claude-telemetry-audit/blob/c0e422cc45d986b1993545eab197e2fb09176716/telemetry/desktop.md",
+    "note": "2026年12月の外部コード監査：起動30秒後・1日最大1回サーバーへ連絡し、ログイン時にも実行、サーバーが鍵と点検リストを送る。"
+   },
+   {
+    "name": "アンソロピック——蒸留攻撃の検知と防止",
+    "url": "https://www.anthropic.com/news/detecting-and-preventing-distillation-attacks",
+    "note": "2026-02-23。ディープシーク・ムーンショット・ミニマックスが約2万4,000個の偽アカウントで1,600万回超のやり取りを生成したと主張。"
+   },
+   {
+    "name": "TechCrunch——アリババが従業員の Claude Code 使用を禁止と報道",
+    "url": "https://techcrunch.com/2026/07/04/alibaba-reportedly-bans-employees-from-using-claude-code/",
+    "note": "2026-07-04。アリババは7月10日から従業員の Claude Code 使用を禁止、中国利用者探知の隠しコード実験は3月開始。"
+   },
+   {
+    "name": "The Next Web——隠しコードで中国ユーザーを追跡していたアンソロピック、アリババが Claude Code を禁止",
+    "url": "https://thenextweb.com/news/alibaba-bans-claude-code-anthropic-tracking-chinese-users",
+    "note": "2026-07-03。2.1.91（4月2日）から隠し探知コード、6月30日に公開、7月1日に削除 PR がマージ。"
+   },
+   {
+    "name": "韓国政策ブリーフィング——「人工知能基本法」22日施行",
+    "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148958380",
+    "note": "科学技術情報通信部：人工知能基本法が2026年1月22日に施行。"
+   },
+   {
+    "name": "国家法令情報センター——人工知能の発展と信頼基盤の構築等に関する基本法",
+    "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260122&lsiSeq=282791",
+    "note": "法律第21311号、2026年1月20日一部改正、2026年1月22日施行。"
+   },
+   {
+    "name": "国家法令情報センター——個人情報保護法施行令第31条（処理方針の内容と公開方法等）",
+    "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1027191471",
+    "note": "2026年12月29日施行（大統領令第37018号）。国外で国内情報主体の個人情報を直接収集・処理する場合、処理する国名の記載を定める。"
+   },
+   {
+    "name": "ウィキメディア・コモンズ——File:Typing on a laptop (Unsplash).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Typing_on_a_laptop_(Unsplash).jpg",
+    "note": "表紙写真。Simon Hattinga Verschure、CC0 1.0、2015-01-03、3888×2592、16:9中央クロップ1600×900。"
+   }
+  ],
+  "factCheck": {
+   "title": "ファクトチェックと出所",
+   "note": "一次資料との突き合わせで確認したこと：アンソロピック ヘルプセンター「Claude からの不正防止テストの削除」（2026-12-28更新）——12月15〜27日、Claude Desktop で無料・Pro・Max・Ultra の個人アカウントの1割未満を対象にテスト、チーム・エンタープライズ・API アカウントとターミナルの Claude Code では未実行、チャット・文書・入力内容は未読、収集情報は破棄中、コードが必要以上に広かったと認めた、安定20.3155.2・スタッガード19.39161.8・最新20.9373.0以上で削除、iOS・Androidアプリにも類似コードがあり今後の更新で削除、umber-finch ファイルの存在は収集を意味せず、データを集める前にサーバーへ権限を求める段階で生成。ライトローダーCC 報告（2026-12-25）——自社アカウント（1p）ログイン時のみ動作、3pは非動作、リモートゲート4002574122、起動約30秒後（別の監査）・アカウントあたり通常起動は24時間に1回、device_check_token 応答1,136バイト（64文字チャレンジ、v 26項目、670バイト grant）、grant[0:32] を AES-256-GCM 鍵として20.3155.1の umber-finch.bin（255,597バイト・4候補ブロック）の第1ブロックを解き、814バイト descriptor+61,712バイト wasm（平文62,530バイト）、19.39161.4は191,337バイト・3ブロック・wasm 61,447バイト、12月25日21:59:53（中国時間）の実通信の最終提出 HTTP 204：r 20 facts、n 11,055 base64url→8,291バイト、k に d39 ハードウェア鍵証明、e 空配列、オフライン実行153回の ask 照会、3,755文字 JSON・136項目（真偽値32・整数30・文字列47・リスト27）、出力固定8,291バイト（2バイトヘッダー+65バイト P-256 公開鍵+16バイト IV+16バイトタグ+8,192バイト AES-CTR 暗号文）、テスト用プロセスのプレースホルダー入力なので実際に送った値ではない。Sulat（12-28・12-29更新）——ファイル12月15日に Linux 配布版で初登場、9日で約5倍（191,337→255,597バイト）、12月28日に20.3155.2・19.39161.8から削除、20.3155.1（12-24）には残存、Mac・Windows・Linux 同一ファイル、起動30秒後・1日1回、公開された1回のサーバー応答は26項目を要求、WJZ-P のオフライン136項目リスト、5秒間のキー・クリック・マウス移動回数のみ（文字は記録せず）、勤務先ネットワーク参加とユーザー名はあったが雇用主名の証拠なし、チャット本文なし、「モジュールは実在するが、それをめぐる最も刺激的な3つの主張は証拠がない」、Gergely Orosz がスパイウェアと呼び削除、George Kurtz の Stocktwits 発言、クラウドストライクの11月 Claude Cowork セキュリティアドオン、12月10日プライバシーポリシーは端末の種類・OS・タイムゾーン・インターネットアドレス・確率的識別子を記載しキーボード・マウス・ハードウェア・ウイルス対策・フィンガープリンティングの語なし、分析設定をオフにしても検査は停止せず、Kaamel 10月監査の Sift スクリプト、Lydia Hallie の12月16日の停止増加説明。BleepingComputer（12-28）——ワイルド・ベリアブルが20.3155.1を逆解析、120超のデータポイント、153回のネイティブ照会・136項目、12月25日の実通信20項目・8,291バイト、20.3155.2の Windows・Mac で削除確認。The Register（12-28）——2アプリ合計128のデータポイント・検査、オスマニの発言、20.3155.2での削除確認。Tom's Hardware（12-28）——19.39161.8は戻しパッチ、Claude Code CLI にアンバーフィンチはないが端末 ID・Git 情報・セッションデータを送信、macOS 19.39161.7 の静的解析で5つの報告経路。韓国経済（12-29 12:11、キム・インヨプ）——AWS WAF・Stripe はマウス・キーボード入力を分析、拒否機能なし、企業のセキュリティ情報も照会、アンソロピックは規模・収集明細・破棄時点を非公開。Financial News（12-29）——韓国利用者の包含と破棄が不透明。Digital Times（12-28）——TNW の指摘。背景：アンソロピック 2026-02-23（ディープシーク・ムーンショット・ミニマックス、約2万4,000個の偽アカウント、1,600万回超）、Claude Code の中国ユーザー探知隠しコードはv2.1.91（4月2日）から、6月30日公開、7月1日削除 PR マージ、アリババは7月10日から禁止、韓国人工知能基本法2026-01-22施行（法律第21311号）、個人情報保護法施行令第31条（国外直接収集時の処理国名記載）。表紙：ウィキメディア・コモンズ'Typing on a laptop (Unsplash).jpg'——Simon Hattinga Verschure、CC0、2015-01-03、3888×2592、16:9中央クロップ1600×900。図表：自作（Pretendard）。限界：136はオフライン実行で作れた項目数、実際のアカウントから136項目すべてが送られた記録はない、要求された26項目のリストは非公開、対象アカウント数・国別規模・保管期間・停止との関連は非公開、分析の一部は外部の開発者・メディアによるアプリ分解の結果。"
+  },
+  "author": "INSIGHT BRIEF 編集部",
+  "authorRole": "AI・テック班",
+  "cover": {
+   "label": "AI・テック · Claude Desktop",
+   "word": "136項目"
+  },
+  "body": "Claudeが利用者のPCで136項目も調べたとの批判のなか、アンソロピックは隠れた端末検査モジュール「アンバーフィンチ」を結局削除した。136項目、153回の照会、26件の要求項目。12月15日にClaude Desktopに入ったこの暗号化ファイルは、アンソロピックのサーバーが送った鍵で解かれ、オフライン実行ではプロセッサ・メモリ・グラフィックカード、ウイルス対策・ディスク暗号化の状態、Claudeのウィンドウで5秒間のキーとマウスの動きの回数まで、136項目の報告書を作れるという分析が出た。アンソロピックはアカウント農場とClaude利用権の転売を捕まえるための一部アカウント対象のテストだったとし、チャットは読んでいないと述べ、12月27日にテストを終え、28日に新しいバージョンを配布した。本稿はこのモジュールが何を見られたのか、何がまだ確認されていないのか、自分のPCに残っているかをどう確かめるかを突き合わせた。\n\n![ノートPCのキーボードに手を置いて入力する様子。（写真：Simon Hattinga Verschure、CC0、ウィキメディア・コモンズ / 16:9クロップ）](assets/img/articles/claude-desktop-umber-finch-136-fields-20261229.jpg)\n\n## 12月15日に入ってきたファイル、9日で5倍に\n\nファイル名は umber-finch.bin。Sulat がアンソロピックの Linux 配布履歴をたどると、ファイルは12月15日に初めて現れ、9日で約5倍（191,337バイトから255,597バイト）に膨らんでいた。12月24日に配布された Claude Desktop 20.3155.1 の Windows・Mac・Linux 版に同じファイルが暗号化されたまま入っていた。アプリのコードには「アンソロピック所有の不正防止コード。偽造・盗難された Claude アカウントと本物のアカウントを見分けるために使う」という説明が付いていた。\n\n12月25日、中国人開発者のワイルド・ベリアブル（Wild Variable）が 20.3155.1 を解析してファイルを公開し、Claude Desktop 向け非公式プラグインを作るライトローダーCC（LiteLoaderCC）が技術報告を出した。アンソロピックの Claude Code チームに所属するアディ・オスマニが12月27日、X で「一部の Claude Desktop アカウントを対象にしたテスト」だったと確認すると、翌日アンソロピックは新しいバージョンを配布した。ライトローダーCC と Sulat は、Windows・Mac 版 20.3155.2、スタッガードチャネル 19.39161.8、Linux 版からファイルが消えたことを確認した。アンソロピックの案内は、安定チャネル 20.3155.2、最新チャネル 20.9373.0 以上、スタッガード 19.39161.8 以上。\n\n| 日付 | 出来事 | 出所 |\n| --- | --- | --- |\n| 12月15日 | Claude Desktop の Linux 配布版に umber-finch.bin が初登場 | Sulat（2026-12-28） |\n| 12月24日 | 20.3155.1 配布。Windows・Mac・Linux 版にファイルを含む | Sulat（2026-12-28） |\n| 12月25日 | ワイルド・ベリアブルの分析公開、ライトローダーCC が実際の通信を捕捉し報告書 | BleepingComputer・LiteLoaderCC（2026-12-25） |\n| 12月27日 | アディ・オスマニが X でテストを確認し終了を発表 | Addy Osmani, X（2026-12-27） |\n| 12月28日 | 20.3155.2・19.39161.8 配布、ファイル削除を確認。アンソロピック ヘルプセンターの説明公開 | Anthropic・LiteLoaderCC・Sulat（2026-12-28） |\n| 12月29日 | 韓国メディアが報道を開始 | 韓国経済・Financial News（2026-12-29） |\n\n## サーバーが鍵と26項目を送ってきた\n\nライトローダーCC の報告によれば、アンバーフィンチはアンソロピックの自社アカウント（1p）ログイン時だけ動いた。アプリを起動して約30秒後、アカウントあたり1日最大1回、device_check_token というアドレスに要求を送って鍵を受け取った。1,136バイトのサーバー応答には64文字のチャレンジ、今回検査する26項目のリスト、670バイトの「グラント」（grant）が入っていた。アプリはグラントの先頭32バイトを鍵として、4つの候補ブロックからなる umber-finch.bin の最初のブロックを解き、814バイトの説明データと61,712バイトの WebAssembly（wasm）プログラムを取り出した。\n\n12月25日（中国時間）の夜、実際の通信記録も公開された。クライアントは20項目（facts）と8,291バイトの暗号化報告、ハードウェア鍵の証明を一緒に送信した。報告を作るプログラムを切り出して Windows でオフライン実行すると、153回のシステム照会で3,755文字の JSON（136項目：真偽値32・整数30・文字列47・リスト27）ができた。ただしテスト用プロセスでプレースホルダー入力を与えた実行なので、プログラムが何を尋ねられるかを示すだけで、実際に何を送ったかではない。公開されたサーバー応答で要求された26項目の中身は明らかになっていない。\n\n| 数字 | 意味 | 根拠 |\n| --- | --- | --- |\n| 26 | サーバー応答が要求した検査項目 | LiteLoaderCC（2026-12-25） |\n| 670バイト | グラントの大きさ。先頭32バイトが暗号文の復号鍵 | LiteLoaderCC（2026-12-25） |\n| 20 | クライアントが平文の facts として送った項目 | LiteLoaderCC（2026-12-25） |\n| 8,291バイト | 暗号化された端末報告の長さ | LiteLoaderCC（2026-12-25） |\n| 153 | オフライン実行のシステム照会回数 | LiteLoaderCC（2026-12-25） |\n| 136 | オフライン報告の項目（真偽値32・整数30・文字列47・リスト27） | LiteLoaderCC（2026-12-25） |\n\n## プロセッサから5秒のキー入力回数まで：136項目\n\n範囲はハードウェアからセキュリティ設定まで広い。ライトローダーCC が公開したカテゴリには、プロセッサ・メモリ・グラフィックカード・バッテリー、マザーボード・BIOS・ファームウェア、Windows のマシン ID（MachineGuid）と TPM セキュリティチップの公開鍵・ストレージルート鍵、タイムゾーン・国設定・最初の4言語、ローカル IP・プロキシ・開いているポート・hosts の書き換え・リモートアクセス設定、Secure Boot・BitLocker・Defender のリアルタイム保護・コード整合性・ライセンス認証、VMware・VirtualBox・QEMU・AWS・GCE・Azure のような仮想マシン・クラウドの兆候、デバッガー・インジェクション・フッキングツールの特徴、ユーザー名・管理者権限・環境変数、そして Claude のウィンドウで5秒間のキー・クリック・マウス移動の回数が含まれた。\n\n監査は、どの文字を押したかではなく5秒間の回数だけを数え、報告書からチャットの文言や入力した文字を見つけた証拠もないと記した。勤務先ネットワークへの参加有無とユーザー名はあったが、雇用主名が送られた証拠はない（Sulat）。ワイルド・ベリアブルは Claude Desktop と Claude Code CLI の2アプリで128項目・検査を整理し（The Register）、CLI にアンバーフィンチはないが、要求のたびに端末 ID・Git 情報・セッションデータを既に送る（Tom's Hardware）。Sulat は「モジュールが実在するのは事実だが、それをめぐる最も刺激的な3つの主張は裏付ける証拠がない」とまとめた。\n\n| 区分 | アンソロピックが公表した収集項目 | 外部分析で確認された136項目の例 |\n| --- | --- | --- |\n| 端末識別子 | マシン ID、ハードウェアのシリアル、TPM 公開鍵（送信前にハッシュ化） | MachineGuid、SQM MachineId、TPM 認証・ストレージルート鍵 |\n| ハードウェア | プロセッサ、メモリ、グラフィックカード、ディスク型番 | CPU・GPU ドライバー、マザーボード・BIOS・ファームウェア表、バッテリー |\n| セキュリティ設定 | ディスク暗号化、ウイルス対策の状態 | Secure Boot、BitLocker、Defender リアルタイム保護、WSC プロバイダー、コード整合性 |\n| ネットワーク | 接続の種類（VPN・プロキシの有無） | ローカルアドレス、プロキシ、開いているポート、DNS、hosts の書き換え、RDP・SSH |\n| 地域・言語 | タイムゾーン、言語、国 | 最初の4言語、国設定、ロック画面 |\n| 端末構成 | リモートアクセス、勤務先・学校による管理の有無 | ドメイン参加、読み込まれたモジュール、環境変数、5秒のキー・マウス回数 |\n| ツール | 端末の偽装に使うツールの有無 | デバッガー・インジェクション・フッキングの特徴、起動引数 |\n\n![図表：Claude Desktop「アンバーフィンチ」の12月15〜28日のタイムラインと136項目の構成（真偽値32・整数30・文字列47・リスト27）、1回の実際の通信の要求26項目・平文 facts 20項目・8,291バイトの報告、今日確認すべきバージョン。出所：LiteLoaderCC（2026-12-25）・アンソロピック ヘルプセンター（2026-12-28）。](assets/img/articles/claude-desktop-umber-finch-136-fields-20261229-chart.png)\n\n## アンソロピックが認めたこと、まだ確認されていないこと\n\nアンソロピックはヘルプセンターに説明を載せた。12月15〜27日、無料・Pro・Max・Ultra の個人アカウントの1割未満で試し、チーム・エンタープライズ・API アカウントとターミナルの Claude Code では動かなかったと述べた。チャット・文書・入力した内容は読んでおらず、集めた情報は破棄中で、コードが必要以上に広かったと認めた。\n\n> 「不正防止は重要だが、今回のテストで私たちはアプリにコードを入れ、何をなぜ集めるのかについて混乱を生んだ。意図は悪用を防ぐのに必要な限られたデータを集めることだけだったが、このコードはテストに必要な範囲より広く、私たちが集めていないデータにアクセスできた可能性もある。」\n> — アンソロピック ヘルプセンター、「Claude からの不正防止テストの削除」、2026年12月28日（英文原文を翻訳）\n\n> 「アカウントを大量に作って売り、Claude の利用権を転売する人たちを捕まえるため、一部の Claude Desktop アカウントを対象に行ったテストだった。チャットは読んでおらず、テストは止めた。」\n> — アディ・オスマニ、アンソロピック Claude Code、X、2026年12月27日（英文原文を翻訳）\n\n批判も強かった。《The Pragmatic Engineer》のゲルゲリ・オロスは「スパイウェア」と呼んで Claude Desktop を削除し、クラウドストライクのジョージ・カーツ最高経営責任者は「信頼は一滴ずつ積み上がり、バケツ一杯ずつ失われる。今回はその大きなバケツだ」と述べた。オスマニは、集めていた範囲が過剰だったと思うと書いた。アンソロピックは2月、ディープシーク・ムーンショット・ミニマックスが約2万4,000個の偽アカウントで1,600万件超のやり取りを作ったと主張し、7月には Claude Code に中国の利用者を探知する隠しコードが現れてアリババが7月10日から従業員の使用を禁止した。12月16日、リディア・ハリーがアカウント停止の増加を説明し「一部の正常なアカウントも一緒に停止された」と認めたことも時期的に重なる。\n\n端末のフィンガープリンティング自体は珍しくない。Stripe は決済でマウスの動きまで分析し公開ページで説明しており、Amazon Web Services（AWS）のウェブファイアウォールは人とボットを見分けるためマウス・キーボード入力を分析する。マイクロソフトも端末フィンガープリント技術を売っており、英国情報委員会（ICO）は不正防止を同意なしに可能な処理の例に挙げる。アンソロピックのプライバシーポリシー（12月10日施行）には端末の種類・OS・タイムゾーン・インターネットアドレス・確率的識別子が不正・悪用調査に使われるとあるが、キーボード・マウス・ハードウェア・ウイルス対策・フィンガープリンティングという言葉はなかった（Sulat）。分析設定をオフにしても検査は止まらず、拒否できる設定も見つからなかった。10月の Kaamel の監査では、ログイン前のほとんどの起動で供給元リストにある Sift の別の不正防止スクリプトが動いていた。\n\n## 自分のPCに残っているか：今日できる5つの確認\n\n韓国の利用者も例外ではない。アンソロピックは国別の規模を公開しておらず、韓国のアカウントが含まれたかは確認されていない。Financial News は韓国の利用者が含まれたか、集めた情報の破棄はどうなっているかが不透明だと報じた。韓国は2026年1月22日に人工知能基本法を施行し、個人情報保護法施行令第31条は、海外事業者が韓国の情報主体の個人情報を国外で直接収集・処理する場合、処理する国名を処理方針に記すよう定めている。\n\n| 段階 | 今日確認すること | どこで |\n| --- | --- | --- |\n| 1 | デスクトップアプリのバージョンを確認し、安定チャネル 20.3155.2、スタッガード 19.39161.8、最新 20.9373.0 以上へ更新 | アンソロピック ヘルプセンター（2026-12-28） |\n| 2 | Mac では npx @electron/asar list \"/Applications/Claude.app/Contents/Resources/app.asar\" を実行し、一覧に umber が見えれば古い版のまま | Sulat（2026-12-28） |\n| 3 | Linux は sudo apt update && sudo apt upgrade、組織が更新を管理する端末は IT 担当者に更新を依頼 | アンソロピック ヘルプセンター（2026-12-28） |\n| 4 | 会社・学校の端末で個人アカウントを使っていたなら別途確認：チーム・エンタープライズ・API は除外だが、勤務端末の個人アカウントは対象になり得る | アンソロピック ヘルプセンター（2026-12-28） |\n| 5 | iPhone・Android アプリも次の更新をインストール。気になるならブラウザ版を使う（ウェブはマシン ID やセキュリティチップを読めないが、ブラウザの指紋採取は可能） | Sulat・アンソロピック ヘルプセンター（2026-12-28） |\n\nまだ確認されていないことの方が多い。136はオフライン実行でプログラムが作れた項目数で、実際の通信でサーバーが要求したのは26項目、平文で送られたのは20項目だった。136項目すべてが実際のアカウントから送られた記録はなく、26項目のリストも公開されていない。アンソロピックは対象アカウント数、受け取った報告書の保管期間、この検査で停止されたアカウントの有無を明らかにしていない。本稿が突き合わせた最後の数字は「1割未満」、最初の確認点は自分のアプリが 20.3155.2 以上かどうかだ。\n\n### よくある質問\n\n**Q. Claude は私のチャットまで読んだのですか？**\nA. アンソロピックはチャット・文書・入力した内容は読んでいないと述べ、外部の分析でもチャット本文を照会する項目は見つかりませんでした。136項目には Claude のウィンドウで5秒間のキー入力・クリック・マウス移動の回数が含まれますが、どの文字かを記録したものではありません。\n\n**Q. 自分のアカウントがテストの対象だったか分かりますか？**\nA. アンソロピックはアカウントごとには知らせません。12月15〜27日に無料・Pro・Max・Ultra の個人プランで Claude Desktop にログインしていれば対象になり得ます。チーム・エンタープライズ・API アカウントとターミナルの Claude Code は除外されました。\n\n**Q. フォルダに umber-finch ファイルが見えれば情報が集められたのですか？**\nA. いいえ。アンソロピックはこのファイルがデータを集める前にサーバーへ権限を求める段階で先に作られると説明しており、ファイルがあるからといって検査が動いたり情報が集められたりしたわけではありません。最新版に更新すると残っていた非活動コードも消えます。\n\n**Q. アプリを更新すれば十分ですか？**\nA. デスクトップアプリは安定チャネル 20.3155.2、スタッガード 19.39161.8、最新 20.9373.0 以上ならアンバーフィンチはありません。Linux は apt 更新を自分で実行し、組織が更新を管理する端末は IT 担当者に依頼する必要があります。iPhone・Android アプリは次の更新で関連コードが消える予定です。\n\n**Q. 韓国の利用者も対象でしたか？**\nA. アンソロピックは国別の規模を公開しておらず、韓国のアカウントが含まれたかは確認されていません。Financial News は韓国の利用者が含まれたか、集めた情報が破棄されたかが不透明だと報じました。"
+ }
+}
