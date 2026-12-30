@@ -1,0 +1,494 @@
+{
+ "articleId": "google-gemini-4-code-stolen-weights-20261230",
+ "sourceHash": "4a9c510103b8",
+ "generatedAt": "2026-12-30T05:15:00+09:00",
+ "lang": [
+  "en",
+  "zh",
+  "ja"
+ ],
+ "note": "인사이트 브리프 편집실 AI·테크팀이 en·zh·ja를 직접 작성(기계번역 미사용).",
+ "en": {
+  "title": "Google's Gemini 4 code stolen — two days, two models, one key",
+  "deck": "December 24 and 25, two models, one employee credential. Google says copies of code from Gemini 4 Hydrogen and Carbon were taken from a standalone cloud testing environment, in a blog post and an SEC filing. One question remains: was it code or weights? This article checks what Google said and what it left out.",
+  "summary": [
+   "Google said copies of Gemini 4 Hydrogen and Carbon code were taken over the Christmas two days, in a Dec 29 disclosure.",
+   "The attacker exploited a vulnerability involving an employee credential; Google did not say whether model weights were taken.",
+   "Alphabet filed an SEC 8-K as a material cyber incident; its shares fell 1.6% that day."
+  ],
+  "tags": [
+   "Google",
+   "Alphabet",
+   "Gemini 4",
+   "Gemini 4 Carbon",
+   "Gemini 4 Hydrogen",
+   "hack",
+   "code theft",
+   "model weights",
+   "SEC 8-K",
+   "AI security",
+   "cybersecurity",
+   "AI & Tech"
+  ],
+  "sources": [
+   {
+    "name": "Google — Unauthorized exfiltration from a testing environment (blog)",
+    "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+    "note": "2026-12-29. Heather Adkins (VP, Security Engineering) and Chris Betz (CISO, Google Cloud). Dec 24-25 intrusion into a standalone cloud testing environment hosting Gemini models; employee-credential vulnerability; copies of code from versions of Gemini 4 Hydrogen and Carbon; access blocked; no signs of tampering, insider involvement or unauthorized access to customer, user or training data; no access to other or unreleased models; operations normal; law enforcement; automated detection, anti-distillation sampling, rapid account enforcement, SAIF."
+   },
+   {
+    "name": "Alphabet Inc. — Form 8-K, Item 1.05 Material Cybersecurity Incidents (SEC EDGAR)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm",
+    "note": "2026-12-29. Accession 0001652044-26-000091. Earliest event Dec 24, 2026; signed Dec 29 by Corporate Secretary Kent Walker; accepted 2026-12-29 09:24:27 UTC. Dec 24-25 intrusion into a standalone cloud testing environment hosting Gemini models; employee-credential vulnerability; copies of Gemini 4 Hydrogen and Carbon code; access blocked; no tampering, insider or data-access signs; no estimate of financial damage."
+   },
+   {
+    "name": "U.S. SEC — SEC Adopts Rules on Cybersecurity Risk Management, Strategy, Governance, and Incident Disclosure (2023-139)",
+    "url": "https://www.sec.gov/newsroom/press-releases/2023-139",
+    "note": "2023-07-26. Form 8-K Item 1.05 requires disclosure of the material aspects of a material cybersecurity incident's nature, scope, timing and impact, due within four business days of the materiality determination."
+   },
+   {
+    "name": "Google DeepMind — Gemini 4 Carbon Model Card",
+    "url": "https://deepmind.google/models/model-cards/gemini-4-carbon/",
+    "note": "Published 2026-11-10. Frontier performance across long-horizon agentic work, knowledge work, engineering, cybersecurity and scientific reasoning. Channels: Gemini app, API, AI Studio, business, Antigravity, AI Mode, Fairwind Program. Up to 1M-token context. AA Intelligence Index 59, SWE-sweep 9.6%, FrontierSWE 2 61.2%, Terminal-Bench 4.0 65.2%, OSWorld-2.1 81.5%, Agents' Last Exam v1.1 77.4%, CWE-bench 71.0%, ExploitGym 54.8%, SEC-bench Pro 88.2%."
+   },
+   {
+    "name": "Google DeepMind — Gemini 4 Hydrogen Model Card",
+    "url": "https://deepmind.google/models/model-cards/gemini-4-hydrogen/",
+    "note": "Published 2026-11-12. Derived from Carbon; fast execution for coding and agentic workflows. Up to 1M-token context, up to 64K default synchronous output (1M via background long decode). SWE-sweep 13.5%, Terminal-Bench 4.1 57.0%, Agents' Last Exam v1.1 71.6%, AutomationBench-AA 76.1%, OSWorld-2.1 77.6%, HLE-Diamond 58.8%. Knowledge cutoff March 2026."
+   },
+   {
+    "name": "Google DeepMind — Gemini 4 Carbon Safety & Security Report (PDF)",
+    "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_carbon_safety_report.pdf",
+    "note": "Cannot rule out that Carbon without out-of-model mitigations reaches Cyber Uplift Level 1 CCL (carried from Argon); assesses residual risk below the CCL with inference-time mitigations. CyScenarioBench V2 12/14 end-to-end and 88/104 segments (Argon 13/14, 90/104). RAND security level 2 (SL2) as baseline plus SL2+ measures; working toward RAND SL3."
+   },
+   {
+    "name": "Google — Gemini 4 Carbon is now available (blog)",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/",
+    "note": "2026-11-10. Carbon fully available to developers, enterprises, scientists and consumers. API price $2 input / $10 output per million tokens (introductory price as Argon); AI Ultra subscribers in Gemini app, AI Mode and Antigravity."
+   },
+   {
+    "name": "Google — Introducing Gemini 4 Hydrogen for Agentic Workflows (blog)",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/",
+    "note": "2026-11-12. Hydrogen release: $1.50 input / $7.50 output per million tokens flat across the 1M-token context. AA Intelligence Index 51 at default high, 54 at xhigh (Argon 50). All tiers across AI Studio, API, business, Gemini app and Search."
+   },
+   {
+    "name": "Google — Gemini 4 Carbon: our next frontier model (blog)",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/",
+    "note": "2026-10-28. Announced as the next frontier model with state-of-the-art cybersecurity and long-horizon capabilities. Opened first to a subset of cyber defenders this week, then phased through the Fairwind Program; participating in the U.S. government's voluntary pre-release testing process."
+   },
+   {
+    "name": "Google — Introducing Gemini Helium (blog)",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "note": "2026-12-18. Gemini Helium released, replacing Hydrogen. $1.50/$7.50, 1M context, over 40% fewer output tokens than Hydrogen at default thinking. On Dec 23, Helium for cyber opened to approved Fairwind accounts."
+   },
+   {
+    "name": "Reuters (via NBC News) — Google says hacker stole code of two Gemini AI models in data breach",
+    "url": "https://www.nbcnews.com/tech/tech-news/google-says-hacker-stole-code-two-gemini-ai-models-data-breach-rcna616960",
+    "note": "2026-12-29. Experts called it the first disclosed theft of AI technology from a major Silicon Valley firm. Alphabet fell nearly 2% intraday before paring. Quotes SentinelOne's Guerrero-Saade, Semgrep's Evans, Tolmo's Suiche. FBI declined to comment, CISA did not respond. Google did not respond to follow-up questions. Mentions Mistral's Dec 24 security incident."
+   },
+   {
+    "name": "CNBC — Google says attacker stole code of Gemini AI models in cyber breach",
+    "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+    "note": "2026-12-29. Cites the SEC 8-K. Alphabet fell 1.6%; CrowdStrike and Palo Alto Networks each rose about 1%."
+   },
+   {
+    "name": "The Guardian — Cyber-attackers steal code linked to Google's Gemini AI models",
+    "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+    "note": "2026-12-29. Quotes Adkins and Betz; vulnerability 'involving an employee credential' (such as a username or password). AI Now Institute chief scientist Heidy Khlaaf: difficult to gauge risk because Google has not confirmed what was taken. Google declined further comment citing law enforcement."
+   },
+   {
+    "name": "The Next Web — Google says an attacker stole code from two Gemini AI models",
+    "url": "https://thenextweb.com/news/google-gemini-4-code-stolen-hydrogen-carbon-breach",
+    "note": "2026-12-29. Code describes how a model is built; weights are the learned numbers, and with weights and enough compute an outsider could run a copy. DeepMind's 2025 safety rules: access to model weights allows removal of most safeguards. Google did not mention weights."
+   },
+   {
+    "name": "ynetnews (citing a Financial Times report) — FBI investigates theft of Google's advanced Gemini AI model code",
+    "url": "https://www.ynetnews.com/business/article/b1xwl5wmxg",
+    "note": "2026-12-29. FT: FBI investigating (declined to confirm or deny). Cynthia Kaiser (Halcyon, former FBI cyber deputy assistant director): China or Russia most likely recipients; 'why spend years and billions of dollars developing a technology when you can steal it?' A former senior UK security official: 'potentially extremely bad' if weights were taken. A person familiar: recreating the models from the stolen code would be difficult."
+   },
+   {
+    "name": "CyberScoop — Hackers made off with Google's AI code, company says in SEC disclosure",
+    "url": "https://cyberscoop.com/google-sec-disclosure-gemini-4-carbon-hydrogen-code-theft-breach/",
+    "note": "2026-12-29. Mindgard's Fergal Glynn: 'a copy gives attackers somewhere to practice without being seen; any model extracted today becomes a test bench for prompt injection, jailbreaks and evasion against the real deployment tomorrow.' Google did not respond to further questions."
+   },
+   {
+    "name": "Cybersecurity News — Google Gemini Hacked: Attackers Steal Data from Two Gemini 4 AI Models",
+    "url": "https://cybersecuritynews.com/google-gemini-hacked/",
+    "note": "2026-12-29. Without weights a rival cannot run the model, but code can expose design choices, internal tooling and weaknesses to probe in live services. Google has not said whether weights were taken."
+   },
+   {
+    "name": "AI Frontier Post — Google says an intruder copied Gemini 4 Carbon and Hydrogen code, not, on its wording, the weights",
+    "url": "https://aifrontierpost.com/articles/google-gemini-4-carbon-hydrogen-code-exfiltrated-dec29/",
+    "note": "2026-12-29. A Reddit r/singularity post on the morning of Dec 29 headlined as a weights theft drew 312 points and 95 comments in 23 minutes. Google has not confirmed a weights theft."
+   },
+   {
+    "name": "Google Cloud — GTIG AI Threat Tracker: Distillation, Experimentation, and (Continued) Integration of AI for Adversarial Use",
+    "url": "https://cloud.google.com/blog/topics/threat-intelligence/distillation-experimentation-integration-ai-adversarial-use",
+    "note": "2026-02-12. Google Threat Intelligence Group report: model extraction (distillation) attacks rose in 2025; one campaign sent more than 100,000 prompts to Gemini; no direct attacks on frontier models by tracked APTs in 2025."
+   },
+   {
+    "name": "Anthropic — Countering misuse of AI: September 2026 (Threat Intelligence Report)",
+    "url": "https://www.anthropic.com/threat-intelligence-report-september-2026",
+    "note": "September 2026. GTG-50020 (Russian-speaking, financially motivated) injected malicious instructions into an AI vendor's evaluation sandbox, stole keys and attacked about 30 AI companies over about four days. Every path to pre-release Claude models failed. 'The AI supply chain has become a deliberate criminal target.'"
+   },
+   {
+    "name": "The Hacker News — Intruder Breached Mistral AI's Vibe Sandboxes",
+    "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+    "note": "2026-12-28. Mistral AI's Dec 24 email to customers: unauthorized access to some Vibe sandboxes created Nov 3-4; may have held GitHub source code, uploaded files, session histories and credentials; 'cannot confirm precisely what was copied'; contained within hours, credentials revoked."
+   },
+   {
+    "name": "Fireworks AI — Security bulletins (Update on October 2026 security incidents)",
+    "url": "https://fireworks.ai/security-bulletins",
+    "note": "2026-11-17. Two incidents (Aug 3-Oct 7 and Oct 23-30). Small numbers of customers' secrets, model files and datasets were accessed. Nov 9 update: 'a subset of incomplete model weights and datasets' were accessed for certain customers."
+   },
+   {
+    "name": "Yonhap — MSIT: security-specialized AI intermediate version to enter the field in January next year",
+    "url": "https://www.yna.co.kr/view/AKR20261229085400017",
+    "note": "2026-12-29 11:44. Second Vice Minister of Science and ICT Ryu Je-myung: security-specialized AI model, originally targeted for July 2027, to enter the field with an intermediate version around January 2027 after adding GPUs; developed with 33 institutions including Naver Cloud; open-weight approach publishing the model weights to support private use; cybersecurity control tower being prepared by the National Security Office."
+   },
+   {
+    "name": "NAVER — Naver Cloud consortium to build an AI model specialized for Korea's security environment (press release)",
+    "url": "https://www.navercorp.com/media/pressReleasesDetail?seq=10034628",
+    "note": "2026-09-03. Naver Cloud consortium of 33 institutions; two 700B-class MoE models (defense and offense) based on HyperCLOVA X and EXAONE; about 830TB of data; 4,000 own B200 GPUs plus LG's 256 H200s; to be open-sourced."
+   },
+   {
+    "name": "Bloter — CIO security investment note: Naver Cloud's warning that anonymization does not work on AI",
+    "url": "https://www.bloter.net/news/articleView.html?idxno=667853",
+    "note": "2026-07-13. Naver Cloud security development director Kwon Oh-hyun: model weights can exist in plaintext in cloud VM images and running memory, so a privileged operator could in theory reach them; Naver Cloud built its own HSM, KMS, private CA and secret manager."
+   }
+  ],
+  "factCheck": {
+   "title": "Fact check & sources",
+   "note": "Primary sources checked: Google blog 'Unauthorized exfiltration from a testing environment' (2026-12-29, Heather Adkins, VP Security Engineering, and Chris Betz, CISO Google Cloud) — a cyber intrusion on December 24 and 25, 2026 into a standalone cloud testing environment hosting Gemini models; the attacker exploited a vulnerability involving an employee credential to obtain copies of code from versions of two widely available models (Gemini 4 Hydrogen, Gemini 4 Carbon); access blocked; no signs of model tampering, insider involvement, or unauthorized access to customer, user or training data; no indication other models including unreleased ones were accessed; products and operations normal; working with law enforcement; automated detection, anti-distillation sampling, rapid account enforcement and Google's Secure AI Framework (SAIF). Alphabet Form 8-K, Item 1.05 Material Cybersecurity Incidents (SEC accession 0001652044-26-000091, date of earliest event 2026-12-24, signed 2026-12-29 by Corporate Secretary Kent Walker, SEC accepted 2026-12-29 09:24:27 UTC = 18:24 KST, no estimate of financial damage). SEC release 2023-139: Item 1.05 requires disclosure of the material aspects of a material incident's nature, scope, timing and material impact, due within four business days of the materiality determination. Markets: CNBC (12-29) Alphabet fell 1.6%, CrowdStrike and Palo Alto Networks each rose about 1%; Reuters via NBC (12-29) stock fell nearly 2% intraday before paring, 'experts said was the first disclosed theft of AI technology from a major Silicon Valley firm', FBI declined to comment, CISA did not respond, SentinelOne's Juan Andres Guerrero-Saade 'if model code is the inferencing stack or surrounding systems, this isn't all that worrying; if it is opaque shorthand for model weights, that's a different level of concern altogether; model weights are the crown jewels of the AI trade', Semgrep CEO Isaac Evans 'first publicly known code theft from a leading AI company, Google may be more likely to detect such a leak', Tolmo engineer Matt Suiche 'frontier labs are the most valuable target now, other labs may have been hacked and not disclosed it'. FT via ynetnews (12-29): FBI investigating (declined to confirm or deny), Cynthia Kaiser (Halcyon, ex-FBI cyber deputy assistant director) China or Russia most likely recipients, 'why spend years and billions of dollars developing a technology when you can steal it', a former senior UK security official 'potentially extremely bad' if weights were taken, a person familiar 'recreating the models from the stolen code alone would be difficult'. Guardian (12-29): AI Now Institute chief scientist Heidy Khlaaf, 'difficult' to gauge risk because Google has not confirmed what was taken. CyberScoop (12-29): Mindgard's Fergal Glynn 'a copy gives attackers somewhere to practice without being seen; any model extracted today becomes a test bench for prompt injection, jailbreaks and evasion against the real deployment tomorrow'. Cybersecurity News (12-29): code without weights cannot run a model, but code can expose design choices, internal tooling and weaknesses to probe; Google has not said whether weights were taken. The Next Web (12-29): weights are the learned numbers, with weights and enough compute an outsider could run a copy; DeepMind's 2025 safety rules 'access to model weights allows removal of most safeguards'. AI Frontier Post (12-29): a Reddit r/singularity post on the morning of Dec 29 headlined as a weights theft drew 312 points and 95 comments in 23 minutes; Google has not confirmed. Models: Gemini 4 Carbon — announced 2026-10-28 (first to a subset of cyber defenders via the Fairwind Program), fully released 2026-11-10 (paid developers, enterprises, AI Ultra subscribers), $2 input / $10 output per million tokens, 1M context, model card (2026-11-10) AA Intelligence Index 59, CWE-bench 71.0%, ExploitGym 54.8%, SEC-bench Pro 88.2%, FrontierSWE 2 61.2%, Terminal-Bench 4.0 65.2%, OSWorld-2.1 81.5%, Agents' Last Exam v1.1 77.4%; Carbon safety report 'cannot rule out that the model without out-of-model mitigations reaches Cyber Uplift Level 1 CCL' (carried from Argon), CyScenarioBench V2 12/14 end-to-end and 88/104 segments (Argon 13/14, 90/104), RAND security level 2 (SL2) plus SL2+, working toward SL3. Gemini 4 Hydrogen — released 2026-11-12 (derived from Carbon), $1.50 / $7.50 per million tokens, 1M context, AA Intelligence Index 51 at high and 54 at xhigh, model card SWE-sweep 13.5%, Terminal-Bench 4.1 57.0%, Agents' Last Exam v1.1 71.6%, AutomationBench-AA 76.1%, OSWorld-2.1 77.6%, HLE-Diamond 58.8%, knowledge cutoff March 2026. Gemini Helium — released 2026-12-18 as Hydrogen's replacement, $1.50/$7.50, 1M context, 40%+ fewer output tokens at default thinking, Helium for cyber opened to approved Fairwind accounts on Dec 23. Context: Google GTIG AI Threat Tracker (2026-02-12), model extraction (distillation) attacks rose in 2025, one campaign sent more than 100,000 prompts to Gemini, no direct attacks on frontier models by tracked APTs observed in 2025; Anthropic 'Countering misuse of AI: September 2026', GTG-50020 (Russian-speaking, financially motivated) attacked about 30 AI companies over four days and failed on every path to pre-release models; Mistral AI customer email 2026-12-24 on unauthorized access to some Vibe sandboxes created Nov 3-4 (GitHub source code, uploaded files, session history, credentials may have been present; 'cannot confirm precisely what was copied'; contained within hours); Fireworks AI security bulletin 2026-11-17 on two incidents (Aug 3-Oct 7 and Oct 23-30), small numbers of customers' secrets, model files and datasets, and a Nov 9 update confirming 'a subset of incomplete model weights and datasets' were accessed; Korea: Yonhap 2026-12-29, Second Vice Minister of Science and ICT Ryu Je-myung — security-specialized AI developed with 33 institutions, intermediate version to enter the field around January 2027 ahead of the original July 2027 target with extra GPUs, open-weight approach publishing model weights to support private use, cybersecurity control tower being prepared by the National Security Office; Naver Cloud press release 2026-09-03 — 33 institutions, two 700B-class MoE security models based on HyperCLOVA X and EXAONE (defense and offense), about 830TB of data, 4,000 own B200 GPUs plus LG's 256 H200s, to be open-sourced; Bloter 2026-07-13, Naver Cloud security development director Kwon Oh-hyun — weights can exist in plaintext in cloud VM images and running memory, a privileged operator could in theory reach them, Naver Cloud built its own HSM, KMS, private CA and secret manager. Cover: an images-generated photorealistic scene for this article (night data-center server aisle), no text or watermark, 1600x900. Chart: made in-house (Pretendard). Limits: Google did not say what the vulnerability was, what kind or how much code, whether weights were included, when it detected or blocked the intrusion, or who the attacker was, and did not answer Reuters' follow-up questions; the 8-K has no estimate of financial damage; Carbon is available to paid developers, AI Ultra subscribers and verified defenders via the Fairwind Program; both the blog and the 8-K say only 'copies of code'. Whether weights were included is not confirmed."
+  },
+  "author": "INSIGHT BRIEF Editorial Desk",
+  "authorRole": "AI & Tech Desk",
+  "cover": {
+   "label": "AI & Tech · Google Gemini 4 code leak",
+   "word": "Weights?"
+  },
+  "body": "Over the two days of Christmas, one employee credential and one related vulnerability let copies of code from two of Google's newest AI models leave the building. On December 29 (US time), Google said in a blog post and an SEC Form 8-K that there had been an external intrusion on December 24 and 25 into a separate cloud testing environment hosting Gemini models. The attacker obtained copies of code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon, two widely available models. This article checks what three numbers, two days, two models and one key, mean, and how the \"weights\" Google never mentioned divide the weight of the story.\n\n![A server-rack aisle in a data center at night. Under cold light, racks of bundled cables line both sides, and a person walks the aisle holding a tablet.](assets/img/articles/google-gemini-4-code-stolen-weights-20261230.jpg)\n\n## The Christmas two days: what left the testing environment was code\n\nGoogle's blog said there was a cyber intrusion on December 24 and 25 into a \"standalone cloud testing environment hosting Gemini models.\" The post, dated December 29, carries the names of Heather Adkins, VP of Security Engineering, and Chris Betz, CISO of Google Cloud. The attacker exploited a vulnerability involving an employee credential to obtain \"copies of code from versions of two widely available AI models.\" Google said its security teams blocked the attacker's access.\n\nThe same day, Alphabet filed a Form 8-K with the SEC under Item 1.05, Material Cybersecurity Incidents. The date of the earliest event reported is December 24, the SEC accepted the filing at 09:24 UTC on December 29 (18:24 Korean time), and there is no estimate of financial damage. CNBC reported that Alphabet shares fell 1.6% that day. Reuters said the stock dropped nearly 2% intraday before paring some of the loss.\n\nGoogle said there are no signs of model tampering, insider involvement, unauthorized access to customer, user or training data, or access to other models including unreleased ones. The Financial Times reported that the FBI has opened an investigation, and the FBI declined to comment. Google said it has seen \"a number of attempts to access, distill, or exfiltrate code of AI models from Google and other AI companies\" and counters them with automated detection, anti-distillation sampling and its Secure AI Framework (SAIF).\n\n| Date | Event | Source |\n| --- | --- | --- |\n| 2026-10-28 | Gemini 4 Carbon announced, opened first to a subset of cyber defenders | Google blog |\n| 2026-11-10 | Carbon opened to paid developers, enterprises and AI Ultra subscribers | Google blog |\n| 2026-11-12 | Gemini 4 Hydrogen released | Google blog, model card |\n| 2026-12-18 | Gemini Helium released, replacing Hydrogen | Google blog |\n| 2026-12-24~25 | Intrusion into standalone cloud testing environment; code copies taken | Google blog, 8-K |\n| 2026-12-29 | Blog and SEC 8-K disclosure; Alphabet shares fell 1.6% | SEC, CNBC |\n\n![Chart: what Google said and did not say, code versus weights, benchmark scores for Gemini 4 Hydrogen and Carbon, and a timeline from October 28 to December 29.](assets/img/articles/google-gemini-4-code-stolen-weights-20261230-chart.png)\n\n## Was it weights or code? One word divides the level of concern\n\nOne question remains: did the \"copies of code\" include model weights? Code and weights are different assets. Model code is the design, inference stack and surrounding software that build and run a model. Weights are the numeric parameters learned in training that turn an input into an output. The Next Web explained that with the weights and enough computing power, an outsider could run its own copy of the model. Google DeepMind wrote in its 2025 safety rules that \"access to model weights allows removal of most safeguards.\"\n\n> \"Assuming 'model code' refers to their inferencing stack or surrounding systems, this isn't all that worrying. If it's opaque shorthand for 'model weights,' then that's a different level of concern altogether. Model weights are considered the crown jewels of the AI trade. They represent the condensed results of a very expensive pipeline of data and computation that an attacker could probably make use of in replicating part of Google's offering.\"\n> — Juan Andres Guerrero-Saade, distinguished fellow for security and AI research, SentinelOne, via Reuters, December 29, 2026\n\nThe risk of code alone sits at a different layer. Cybersecurity News noted that code without weights cannot let a rival run the model, but code can expose design choices, internal tooling and weaknesses to probe in live services. Fergal Glynn of Mindgard told CyberScoop that \"a copy gives attackers somewhere to practice without being seen\" and that \"any model extracted today becomes a test bench for prompt injection, jailbreaks and evasion against the real deployment tomorrow.\"\n\nGoogle did not avoid the distinction. Neither the blog nor the 8-K uses the word \"weights\"; both say \"copies of code.\" Heidi Khlaaf, chief scientist at the AI Now Institute, told the Guardian it is \"difficult\" to gauge the risk because Google has not confirmed what was taken. On Reddit's r/singularity, a December 29 morning post headlined as a weights theft drew 312 points in 23 minutes, but Google has not confirmed it.\n\n| Item | Model code | Model weights | As of |\n| --- | --- | --- | --- |\n| What it is | Model design, inference stack and surrounding software | Numeric parameters learned in training | 2026-12-29 |\n| If leaked | Design choices, internal tooling and service weaknesses exposed | With compute, a copy can run and safeguards can be removed | 2026-12-29 |\n| Google's wording this time | Says \"copies of code\" | Not mentioned in blog or 8-K | 2026-12-29 |\n| Confirmed in this incident | Copies of code from versions of two models | Whether leaked is undisclosed | 2026-12-29 |\n\n## The model behind the stolen code is built for cybersecurity\n\nThe two models are different tiers of the Gemini 4 family Google released this autumn. Gemini 4 Carbon is the top model Google describes as having frontier performance in cybersecurity capabilities and long-horizon work. It opened first to a subset of verified cyber defenders on October 28 and was released to paid developers, enterprises and AI Ultra subscribers on November 10. Gemini 4 Hydrogen, derived from Carbon, is the fast-execution model released on November 12. Google released Gemini Helium on December 18 as Hydrogen's replacement.\n\nCarbon also stands apart in its safety report. Google DeepMind's Gemini 4 Carbon Safety & Security Report says it \"cannot rule out that the model without out-of-model mitigations reaches the Cyber Uplift Level 1 Critical Capability Level (CCL),\" a judgment carried over from Argon, and assesses that inference-time mitigations lower the residual risk below the CCL. On protecting model weights, the report says Google runs RAND security level 2 (SL2) plus an \"SL2+\" set of measures and is working toward level 3 (SL3).\n\nGoogle said there are no signs that safeguards on the two models were disabled by the intrusion. But if weights went with the code, the story changes: whoever holds the weights can run the model separately and strip its safeguards. The Financial Times reported a former senior UK security official saying the fallout could be \"potentially extremely bad\" if weights were taken, while a person familiar with the incident said recreating the models from the stolen code alone would be difficult.\n\n| Item | Hydrogen | Carbon | As of |\n| --- | --- | --- | --- |\n| Release | Full release 2026-11-12 | Announced 2026-10-28; full release 2026-11-10 | 2026-12-29 |\n| Role | Fast coding and agent execution | Frontier long-horizon reasoning and cybersecurity | 2026-12-29 |\n| Price (per M tokens) | $1.50 in, $7.50 out | $2 in, $10 out | 2026-12-29 |\n| Context | 1M tokens | 1M tokens | 2026-12-29 |\n| AA Intelligence Index | 51 (high), 54 (xhigh) | 59 | 2026-12-29 |\n| Key benchmarks | SWE-sweep 13.5%; Terminal-Bench 4.1 57.0% | CWE-bench 71.0%; ExploitGym 54.8%; SEC-bench Pro 88.2% | 2026-12-29 |\n| Cyber risk assessment | — | Without mitigations, CCL cannot be ruled out (carried from Argon) | 2026-12-29 |\n\n## \"First disclosed theft of AI technology at a Big Tech firm\": what experts see\n\nCiting experts, Reuters called the incident \"the first disclosed theft of AI technology from a major Silicon Valley firm.\" Isaac Evans, CEO of Semgrep, said Google may simply be \"more likely to detect a leak like this than other players\" because of its security strength, and Matt Suiche, an engineer at Tolmo, said \"other labs may also have been hacked and not disclosed it.\"\n\nThe investigation has moved to the FBI. The Financial Times reported that Cynthia Kaiser of Halcyon, a former deputy assistant director of the FBI's cyber division, said China or Russia were the most likely recipients of the code, asking \"why spend years and billions of dollars developing a technology when you can steal it?\" The FBI declined to confirm or deny an investigation.\n\nThis is not the first incident this year to hit AI companies' testing environments. Mistral AI told some customers on December 24 that there had been unauthorized access to some Vibe sandboxes created on November 3 and 4. Fireworks AI confirmed on November 17 that, for a small number of customers, \"a subset of incomplete model weights and datasets\" had been accessed, and Anthropic's September report said GTG-50020 attacked about 30 AI companies over four days but failed on every path to pre-release models.\n\nStill, it is early to fix the weight of this incident. Google said there are no signs of data access or model tampering, the 8-K carries no estimate of financial damage, and Alphabet's fall was 1.6%. If \"model code\" means the inference stack, the concern is not large. \"First disclosed theft\" may reflect detection rather than actual frequency.\n\n## Korea says it will open the weights: two directions compared\n\nOn the same day in Korea, the government said it would do the opposite and open the weights. At a December 29 plenary session of the National Assembly's science committee, Second Vice Minister of Science and ICT Ryu Je-myung said an intermediate version of the security-specialized AI model being developed with 33 institutions including Naver Cloud would go into the field around January next year, earlier than the original July 2027 target, with additional GPUs. He said the model would be applied first to major information and communications infrastructure and that \"the plan is to support private companies' own use through an open-weight approach that publishes the model's weights.\"\n\nThe Naver Cloud consortium said on September 3 that it would develop two 700B-class security-specialized models based on HyperCLOVA X and EXAONE and release them as open source, with about 830TB of data and 4,000 of its own B200 GPUs. Weight protection at Korean firms is handled on another layer. In a July Bloter report, Naver Cloud security development director Kwon Oh-hyun said weights can sit in plaintext in cloud virtual-machine images and running memory, so a privileged operator could in theory reach them, and that Naver Cloud has built its own hardware security module (HSM), key management service and secret manager in response.\n\nThe last numbers are 1.6% and 09:24 UTC. Alphabet pared some of the loss within the day, and the 8-K has no estimate of financial damage. Korean developers using Gemini 4 Hydrogen or Carbon through the API have no password or token to change today because of this incident. Google has asked nothing of users. Until the question of whether weights were taken is answered, the size of this incident is not settled. The first checkpoint is the Alphabet 8-K on SEC EDGAR and the original Google blog post.\n\n| Step | Check today | Where |\n| --- | --- | --- |\n| 1 | Review recent sign-in activity and 2-step verification in your Google Account's Security section | myaccount.google.com/security |\n| 2 | Check whether Google's post or the 8-K asks API customers to act: as of December 29 it does not | blog.google; SEC 8-K |\n| 3 | If your service uses Gemini 4 Hydrogen or Carbon, review credential separation between test and production environments, MFA and access logs | your security checklist |\n| 4 | Check and if needed rotate API keys, tokens and repository access stored in evaluation sandboxes | Mistral notice (2026-12-24); The Hacker News (2026-12-28) |\n| 5 | Keep watching for a weights disclosure: both the blog and the 8-K mention only \"code\" | SEC EDGAR Alphabet 8-K (2026-12-29); blog.google |\n\n### Frequently asked questions\n\n**Q. Were the model weights leaked as well?**\nA. Google has not said. Both the blog and the 8-K say only \"copies of code,\" and the word \"weights\" does not appear. If weights went too, a copy could be run with safeguards removed, which would change the severity.\n\n**Q. What are Gemini 4 Hydrogen and Gemini 4 Carbon?**\nA. Carbon is the frontier model for cybersecurity and long-horizon reasoning, announced on October 28 and fully released on November 10. Hydrogen is the fast model for coding and agent execution, released on November 12. Both have a 1 million-token context window.\n\n**Q. I use a Google account or the Gemini app. What should I do?**\nA. Google said there are no signs of unauthorized access to customer, user or training data, and it has not asked users or API customers to change passwords. Still, it is worth checking recent sign-in activity and 2-step verification once.\n\n**Q. What does an 8-K \"Item 1.05\" filing mean?**\nA. It is the SEC item requiring companies to disclose the nature, scope and timing of a material cybersecurity incident and its material impact. It is due within four business days of the materiality determination; Alphabet filed at 09:24 UTC on December 29.\n\n**Q. Have other AI companies had similar incidents?**\nA. Several were disclosed in 2026. Mistral AI reported unauthorized access to Vibe sandboxes on December 24, and Fireworks AI confirmed on November 17 that some customers' incomplete model weights and datasets had been accessed. Anthropic's September report said GTG-50020 attacked about 30 AI companies over four days but failed to reach pre-release models."
+ },
+ "zh": {
+  "title": "谷歌 Gemini 4 代码被窃——圣诞两日、两款模型、一把钥匙",
+  "deck": "12月24日至25日、两款模型、一条员工凭证。谷歌在博客和美国证券交易委员会（SEC）文件中称，存放在独立云测试环境中的 Gemini 4 Hydrogen 与 Carbon 代码副本被拿走。剩下一个问题：被拿走的是代码，还是权重？本文核对谷歌说了什么、没说什么。",
+  "summary": [
+   "谷歌12月29日称，Gemini 4 Hydrogen与Carbon的代码副本在圣诞节两天内被窃。",
+   "攻击者利用了涉及员工凭证的漏洞；谷歌未说明模型权重是否一并泄露。",
+   "Alphabet就此向SEC提交8-K重大网络安全事件文件，当日股价下跌1.6%。"
+  ],
+  "tags": [
+   "谷歌",
+   "Alphabet",
+   "Gemini 4",
+   "Gemini 4 Carbon",
+   "Gemini 4 Hydrogen",
+   "黑客",
+   "代码窃取",
+   "模型权重",
+   "SEC 8-K",
+   "AI 安全",
+   "网络安全",
+   "AI·科技"
+  ],
+  "sources": [
+   {
+    "name": "谷歌——Unauthorized exfiltration from a testing environment（博客）",
+    "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+    "note": "2026-12-29。Heather Adkins（安全工程副总裁）、Chris Betz（谷歌云 CISO）。12月24~25日托管 Gemini 模型的独立云测试环境遭入侵；利用员工凭证相关漏洞；获取 Gemini 4 Hydrogen、Carbon 版本的代码副本；已阻断；无篡改、内部人员、客户/用户/训练数据访问迹象；未访问其他及未发布模型；运营正常；与执法机关合作；自动检测、防蒸馏采样、快速账号处置、SAIF。"
+   },
+   {
+    "name": "Alphabet Inc. — Form 8-K 第1.05项 重大网络安全事件（SEC EDGAR）",
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm",
+    "note": "2026-12-29。受理编号 0001652044-26-000091。最早事件日 2026-12-24，2026-12-29 由公司秘书 Kent Walker 签署，SEC 受理 2026-12-29 09:24:27 UTC。12月24~25日托管 Gemini 模型的独立云测试环境遭入侵；员工凭证相关漏洞；Gemini 4 Hydrogen、Carbon 代码副本；已阻断；无篡改、内部人员、数据访问迹象；无财务损失估算。"
+   },
+   {
+    "name": "美国SEC — SEC Adopts Rules on Cybersecurity Risk Management, Strategy, Governance, and Incident Disclosure（2023-139）",
+    "url": "https://www.sec.gov/newsroom/press-releases/2023-139",
+    "note": "2023-07-26。Form 8-K 第1.05项要求披露重大网络安全事件的性质、范围、时间和影响，须在认定重大性后4个工作日内提交。"
+   },
+   {
+    "name": "Google DeepMind — Gemini 4 Carbon 模型卡",
+    "url": "https://deepmind.google/models/model-cards/gemini-4-carbon/",
+    "note": "2026-11-10 发布。长期智能体作业、知识工作、工程、网络安全、科学推理的前沿性能。分发渠道：Gemini 应用、API、AI Studio、企业、Antigravity、AI 模式、Fairwind 计划。上下文最多100万 token。AA 智能指数 59，SWE-sweep 9.6%，FrontierSWE 2 61.2%，Terminal-Bench 4.0 65.2%，OSWorld-2.1 81.5%，Agents' Last Exam v1.1 77.4%，CWE-bench 71.0%，ExploitGym 54.8%，SEC-bench Pro 88.2%。"
+   },
+   {
+    "name": "Google DeepMind — Gemini 4 Hydrogen 模型卡",
+    "url": "https://deepmind.google/models/model-cards/gemini-4-hydrogen/",
+    "note": "2026-11-12 发布。由 Carbon 衍生，面向快速编程与智能体工作流。上下文最多100万 token，默认同步输出最多 64K（后台长解码可达100万）。SWE-sweep 13.5%，Terminal-Bench 4.1 57.0%，Agents' Last Exam v1.1 71.6%，AutomationBench-AA 76.1%，OSWorld-2.1 77.6%，HLE-Diamond 58.8%。知识截止 2026年3月。"
+   },
+   {
+    "name": "Google DeepMind — Gemini 4 Carbon 安全与保障报告（PDF）",
+    "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_carbon_safety_report.pdf",
+    "note": "缺少模型外缓解措施时不能排除达到网络安全提升1级 CCL（继承自 Argon）；评估推理时缓解措施可将残余风险降至 CCL 以下。CyScenarioBench V2 端到端 12/14、片段 88/104（Argon 13/14、90/104）。以 RAND 安全第2级（SL2）为基础加 SL2+ 措施；正向 RAND SL3 迈进。"
+   },
+   {
+    "name": "谷歌——Gemini 4 Carbon is now available（博客）",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/",
+    "note": "2026-11-10。Carbon 全面开放给开发者、企业、科学家和消费者。API 价格输入 $2、输出 $10/百万 token（与 Argon 相同的引入价）；AI Ultra 订阅者可在 Gemini 应用、AI 模式和 Antigravity 使用。"
+   },
+   {
+    "name": "谷歌——Introducing Gemini 4 Hydrogen for Agentic Workflows（博客）",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/",
+    "note": "2026-11-12。Hydrogen 发布：输入 $1.50、输出 $7.50/百万 token，100万 token 上下文全区间同价。AA 智能指数默认 high 51、xhigh 54（Argon 50）。在 AI Studio、API、企业、Gemini 应用与搜索面向所有层级提供。"
+   },
+   {
+    "name": "谷歌——Gemini 4 Carbon: our next frontier model（博客）",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/",
+    "note": "2026-10-28。宣布为在网络安全与长期任务上具有最先进能力的下一代前沿模型。本周先向部分网络安全防御者开放，再通过 Fairwind 计划逐步扩大；参与美国政府自愿性发布前测试流程。"
+   },
+   {
+    "name": "谷歌——Introducing Gemini Helium（博客）",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "note": "2026-12-18。Gemini Helium 发布，替代 Hydrogen。$1.50/$7.50，100万上下文，默认思考下输出 token 比 Hydrogen 少40%以上。12月23日向获批 Fairwind 账户开放 Helium for cyber。"
+   },
+   {
+    "name": "路透社（经 NBC News）——Google says hacker stole code of two Gemini AI models in data breach",
+    "url": "https://www.nbcnews.com/tech/tech-news/google-says-hacker-stole-code-two-gemini-ai-models-data-breach-rcna616960",
+    "note": "2026-12-29。专家称这是美国主要硅谷公司首次公开的 AI 技术窃案。Alphabet 盘中一度跌近2%后收窄。引用 SentinelOne Guerrero-Saade、Semgrep Evans、Tolmo Suiche。FBI 拒绝置评，CISA 未回应。谷歌未回复后续询问。提及 Mistral 12月24日安全事件。"
+   },
+   {
+    "name": "CNBC — Google says attacker stole code of Gemini AI models in cyber breach",
+    "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+    "note": "2026-12-29。引用 SEC 8-K。Alphabet 跌1.6%；CrowdStrike 与 Palo Alto Networks 各涨约1%。"
+   },
+   {
+    "name": "卫报——Cyber-attackers steal code linked to Google's Gemini AI models",
+    "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+    "note": "2026-12-29。引用 Adkins 与 Betz；“涉及员工凭证（如用户名或密码）的漏洞”。AI Now 研究所首席科学家 Heidy Khlaaf：因谷歌未确认被拿走的内容，风险水平难以评估。谷歌以配合执法为由拒绝进一步置评。"
+   },
+   {
+    "name": "The Next Web — Google says an attacker stole code from two Gemini AI models",
+    "url": "https://thenextweb.com/news/google-gemini-4-code-stolen-hydrogen-carbon-breach",
+    "note": "2026-12-29。代码描述模型如何构建；权重是训练得到的数值，拿到权重与足够算力，外部人员即可运行副本。DeepMind 2025年安全规则：获取模型权重就能移除大部分安全防护。谷歌未提及权重。"
+   },
+   {
+    "name": "ynetnews（援引《金融时报》）——FBI investigates theft of Google's advanced Gemini AI model code",
+    "url": "https://www.ynetnews.com/business/article/b1xwl5wmxg",
+    "note": "2026-12-29。FT：FBI 调查中（既不确认也不否认）。Halcyon 的 Cynthia Kaiser（前 FBI 网络部门副主任）：中国或俄罗斯最可能是接收方；“能偷到，何必花数年数十亿美元开发”。前英国高级安全官员：若权重外泄，“可能极其糟糕”。知情人士：仅凭被盗代码重建模型很难。"
+   },
+   {
+    "name": "CyberScoop — Hackers made off with Google's AI code, company says in SEC disclosure",
+    "url": "https://cyberscoop.com/google-sec-disclosure-gemini-4-carbon-hydrogen-code-theft-breach/",
+    "note": "2026-12-29。Mindgard 的 Fergal Glynn：“副本让攻击者有了不被看见的练习场；今天提取的模型会成为明天针对真实部署的提示注入、越狱和规避检测的试验台。”谷歌未回复进一步询问。"
+   },
+   {
+    "name": "Cybersecurity News — Google Gemini Hacked: Attackers Steal Data from Two Gemini 4 AI Models",
+    "url": "https://cybersecuritynews.com/google-gemini-hacked/",
+    "note": "2026-12-29。没有权重，竞争对手无法运行模型，但代码可能暴露设计选择、内部工具和在真实服务中可试探的弱点。谷歌未说明权重是否外泄。"
+   },
+   {
+    "name": "AI Frontier Post — Google says an intruder copied Gemini 4 Carbon and Hydrogen code, not, on its wording, the weights",
+    "url": "https://aifrontierpost.com/articles/google-gemini-4-carbon-hydrogen-code-exfiltrated-dec29/",
+    "note": "2026-12-29。Reddit r/singularity 12月29日早上一条标题为“权重被偷”的帖子，23分钟内获312分、95条评论。谷歌未确认权重被窃。"
+   },
+   {
+    "name": "Google Cloud — GTIG AI Threat Tracker: Distillation, Experimentation, and (Continued) Integration of AI for Adversarial Use",
+    "url": "https://cloud.google.com/blog/topics/threat-intelligence/distillation-experimentation-integration-ai-adversarial-use",
+    "note": "2026-02-12。谷歌威胁情报小组报告：2025年模型提取（蒸馏）攻击增加；一次活动向 Gemini 发送逾10万条提示；2025年未观察到被追踪 APT 直接攻击前沿模型。"
+   },
+   {
+    "name": "Anthropic — Countering misuse of AI: September 2026（威胁情报报告）",
+    "url": "https://www.anthropic.com/threat-intelligence-report-september-2026",
+    "note": "2026年9月。GTG-50020（俄语、金钱动机）向 AI 厂商评估沙箱注入恶意指令、窃取密钥，并在约四天内攻击约30家 AI 公司。接触未发布 Claude 模型的所有路径均失败。“AI 供应链已成为有意的犯罪目标。”"
+   },
+   {
+    "name": "The Hacker News — Intruder Breached Mistral AI's Vibe Sandboxes",
+    "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+    "note": "2026-12-28。Mistral AI 12月24日致客户邮件：11月3~4日创建的部分 Vibe 沙箱遭未经授权访问；可能有 GitHub 源码、上传文件、会话记录与凭证；“无法准确确认复制了什么”；数小时内控制并吊销凭证。"
+   },
+   {
+    "name": "Fireworks AI — 安全公告（2026年10月安全事件更新）",
+    "url": "https://fireworks.ai/security-bulletins",
+    "note": "2026-11-17。两起事件（8月3日~10月7日、10月23~30日）。少数客户的秘密、模型文件与数据集被访问。11月9日更新：特定客户的“部分不完整的模型权重与数据集”被访问。"
+   },
+   {
+    "name": "韩联社——科技信通部：安全专用 AI 中间版本明年1月投入现场",
+    "url": "https://www.yna.co.kr/view/AKR20261229085400017",
+    "note": "2026-12-29 11:44。科学技术信息通信部第二次官柳济明：安全专用 AI 模型原定2027年7月目标，追加 GPU 后将于2027年1月左右以中间版本投入现场；与包括 Naver Cloud 在内的33家机构共同开发；以公开模型权重的开放权重方式支持民间使用；网络安全指挥塔由国家安保室筹备。"
+   },
+   {
+    "name": "NAVER——Naver Cloud 联盟打造面向韩国安全环境的专用 AI 模型（新闻稿）",
+    "url": "https://www.navercorp.com/media/pressReleasesDetail?seq=10034628",
+    "note": "2026-09-03。Naver Cloud 联盟33家机构；基于 HyperCLOVA X 与 EXAONE 的两款700B级 MoE 模型（防御与攻击）；约830TB 数据；自有4,000张 B200 GPU 加 LG 256张 H200；计划开源。"
+   },
+   {
+    "name": "Bloter——CIO 安全投资笔记：Naver Cloud 警告匿名化对 AI 无效",
+    "url": "https://www.bloter.net/news/articleView.html?idxno=667853",
+    "note": "2026-07-13。Naver Cloud 安全开发总监权五炫：模型权重可能以明文存在于云端虚拟机镜像和运行内存中，有权限的运维者理论上可访问；Naver Cloud 自研 HSM、KMS、私有 CA 与 Secret Manager。"
+   }
+  ],
+  "factCheck": {
+   "title": "事实核查与来源",
+   "note": "核对的一手资料：谷歌博客《Unauthorized exfiltration from a testing environment》（2026-12-29，安全工程副总裁 Heather Adkins、谷歌云 CISO Chris Betz）——2026年12月24日至25日，托管 Gemini 模型的独立云测试环境遭网络入侵；攻击者利用涉及员工凭证的漏洞，获取两款广泛开放的模型（Gemini 4 Hydrogen、Gemini 4 Carbon）版本的代码副本；已阻断访问；没有模型被篡改、内部人员参与、未经授权访问客户、用户或训练数据的迹象；未见访问包括未发布模型在内的其他模型；产品与运营正常；与执法机关合作；自动检测、防蒸馏采样、快速账号处置与安全 AI 框架（SAIF）。Alphabet Form 8-K 第1.05项 重大网络安全事件（SEC 受理编号 0001652044-26-000091，最早事件日 2026-12-24，2026-12-29 由公司秘书 Kent Walker 签署，SEC 受理时间 2026-12-29 09:24:27 UTC，即韩国时间18:24，无财务损失估算）。SEC 2023-139：第1.05项要求披露重大事件的性质、范围、时间和重大影响，须在认定重大性后4个工作日内提交。市场：CNBC（12-29）Alphabet 跌1.6%，CrowdStrike、Palo Alto Networks 各涨约1%；路透社（NBC，12-29）盘中一度跌近2%后收窄，专家称这是“美国主要硅谷公司首次公开的 AI 技术窃案”，FBI 拒绝置评，CISA 未回应；SentinelOne 的 Juan Andres Guerrero-Saade 称若“模型代码”指推理栈或周边系统则不必太担心，若指模型权重则担忧程度完全不同，模型权重是 AI 产业的皇冠宝石；Semgrep CEO Isaac Evans 称这是主要 AI 公司代码被盗的首个公开案例，谷歌可能更易发现此类泄露；Tolmo 工程师 Matt Suiche 称前沿实验室是最有价值的目标，其他实验室也可能被黑而未公开。FT（ynetnews，12-29）：FBI 已展开调查（既不确认也不否认）；Halcyon 的 Cynthia Kaiser（前 FBI 网络部门副主任）称中国或俄罗斯最可能是接收方，“能偷到，何必花数年数十亿美元开发”；前英国高级安全官员称若权重外泄后果“可能极其糟糕”；知情人士称仅凭被盗代码重建模型很难。卫报（12-29）：AI Now 研究所首席科学家 Heidy Khlaaf 称，因谷歌未确认被拿走的具体内容，风险水平“难以”评估。CyberScoop（12-29）：Mindgard 的 Fergal Glynn 称“副本让攻击者有了不被看见的练习场，今天提取的模型会成为明天针对真实部署的提示注入、越狱和规避检测的试验台”。Cybersecurity News（12-29）：没有权重，竞争对手无法运行模型，但代码可能暴露设计选择、内部工具和可试探的弱点；谷歌未说明权重是否外泄。The Next Web（12-29）：权重是训练得到的数值，拿到权重和足够算力即可运行副本；DeepMind 2025年安全规则称“获取模型权重就能移除大部分安全防护”。AI Frontier Post（12-29）：Reddit r/singularity 12月29日早上一条标题为“权重也被偷”的帖子23分钟内获312分、95条评论，谷歌未确认。模型：Gemini 4 Carbon——2026-10-28 发布（先向部分网络安全防御者开放），2026-11-10 全面开放（付费开发者、企业、AI Ultra 订阅者），输入 $2、输出 $10/百万 token，100万上下文，模型卡（2026-11-10）AA 智能指数 59、CWE-bench 71.0%、ExploitGym 54.8%、SEC-bench Pro 88.2%、FrontierSWE 2 61.2%、Terminal-Bench 4.0 65.2%、OSWorld-2.1 81.5%、Agents' Last Exam v1.1 77.4%；Carbon 安全报告称“缺少模型外缓解措施时不能排除达到网络安全提升1级 CCL”（继承自 Argon），CyScenarioBench V2 端到端 12/14、片段 88/104（Argon 13/14、90/104），权重保护采用 RAND 安全第2级（SL2）加 SL2+，正向 SL3 迈进。Gemini 4 Hydrogen——2026-11-12 发布（由 Carbon 衍生），输入 $1.50、输出 $7.50/百万 token，100万上下文，AA 智能指数 high 51、xhigh 54，模型卡 SWE-sweep 13.5%、Terminal-Bench 4.1 57.0%、Agents' Last Exam v1.1 71.6%、AutomationBench-AA 76.1%、OSWorld-2.1 77.6%、HLE-Diamond 58.8%，知识截止 2026年3月。Gemini Helium——2026-12-18 发布替代 Hydrogen，$1.50/$7.50，100万上下文，默认思考下输出 token 少40%以上，12-23 向获批 Fairwind 账户开放 Helium for cyber。背景：谷歌 GTIG「AI Threat Tracker」(2026-02-12)称2025年模型提取（蒸馏）攻击增加，一次活动向 Gemini 发送逾10万条提示，2025年未观察到被追踪 APT 直接攻击前沿模型；Anthropic 《Countering misuse of AI: September 2026》称 GTG-50020（俄语、金钱动机）四天内攻击约30家 AI 公司，接触未发布模型的所有路径均失败；Mistral AI 2026-12-24 客户邮件称11月3~4日创建的部分 Vibe 沙箱遭未经授权访问（可能有 GitHub 源码、上传文件、会话记录、凭证；“无法准确确认复制了什么”，数小时内控制）；Fireworks AI 公告 2026-11-17 披露两起事件（8-3~10-7、10-23~30），少数客户的秘密、模型文件与数据集被访问，11-9 更新称“部分不完整的模型权重与数据集”被访问；韩国：韩联社 2026-12-29，科学技术信息通信部第二次官柳济明称与33家机构开发的网络安全专用 AI 的中间版本将在2027年1月左右投入现场（原定2027年7月，追加 GPU 提前），以公开模型权重的开放权重方式支持民间使用，网络安全指挥塔由国家安保室筹备；Naver Cloud 新闻稿 2026-09-03：33家机构、基于 HyperCLOVA X 与 EXAONE 的两款700B级 MoE 安全模型（防御与攻击）、约830TB 数据、自有4,000张 B200 GPU 加 LG 256张 H200，计划开源；Bloter 2026-07-13，Naver Cloud 安全开发总监权五炫称云端虚拟机镜像和运行内存中的权重可能为明文、有权限的运维者理论上可访问，已自研 HSM、KMS、私有 CA 与 Secret Manager。封面：本文用 images 生成的照片级场景（夜间数据中心服务器通道），无文字水印，1600×900。图表：自制（Pretendard）。局限：谷歌未说明漏洞内容、代码种类与数量、是否含权重、何时发现与阻断、攻击者身份，也未回复路透社后续询问；8-K 无财务损失估算；Carbon 面向付费开发者、AI Ultra 订阅者及通过 Fairwind 计划验证的防御者；博客与 8-K 仅写“代码副本”，权重是否外泄未获确认。"
+  },
+  "author": "INSIGHT BRIEF 编辑部",
+  "authorRole": "AI·科技组",
+  "cover": {
+   "label": "AI·科技 · 谷歌 Gemini 4 代码外泄",
+   "word": "权重？"
+  },
+  "body": "圣诞节的两天里，一条员工凭证和一个相关漏洞，让谷歌最新人工智能（AI）两款模型的代码副本流出了门外。12月29日（美国时间），谷歌在官方博客和美国证券交易委员会（SEC）8-K文件中表示，12月24日至25日，托管 Gemini 模型的独立云测试环境遭到外部入侵。攻击者获取了已广泛开放的 Gemini 4 Hydrogen 与 Gemini 4 Carbon 两个模型版本的代码副本。本文核对这三个数字，两天、两款模型、一把钥匙，各是什么意思，以及谷歌始终没说出口的“模型权重”如何决定这件事的分量。\n\n![夜间数据中心的一条服务器机架通道。冷色灯光下，两侧是缠满线缆的机架，一人手持平板走在通道里。](assets/img/articles/google-gemini-4-code-stolen-weights-20261230.jpg)\n\n## 圣诞两日，测试环境里被拿走的是代码\n\n谷歌博客写道，12月24日至25日，“托管 Gemini 模型的独立云测试环境”遭到网络入侵。这篇署名谷歌安全工程副总裁 Heather Adkins 与谷歌云首席信息安全官（CISO）Chris Betz 的文章于12月29日发布。攻击者利用涉及员工凭证的漏洞，获得了“两款广泛开放的 AI 模型版本的代码副本”。谷歌称安全团队已阻断攻击者对测试环境的访问。\n\n同日，Alphabet 向 SEC 提交 8-K“第1.05项 重大网络安全事件”。最早事件报告日为12月24日，SEC 接收时间为12月29日09:24 UTC（韩国时间18:24），文件没有财务损失估算。CNBC 报道称，Alphabet 当日股价下跌1.6%；路透社称盘中一度下跌近2%，随后收窄跌幅。\n\n谷歌称没有发现模型被篡改、内部人员参与、未经授权访问客户、用户或训练数据的迹象，也没有迹象显示攻击者访问了包括未发布模型在内的其他模型。英国《金融时报》报道美国联邦调查局（FBI）已展开调查，FBI 拒绝置评。谷歌称“我们看到多起针对谷歌及其他 AI 公司模型代码的访问、蒸馏或外泄企图”，并用自动检测、防蒸馏采样和安全 AI 框架（SAIF）应对。\n\n| 日期 | 事件 | 来源 |\n| --- | --- | --- |\n| 2026-10-28 | 发布 Gemini 4 Carbon，先向部分网络安全防御者开放 | 谷歌博客 |\n| 2026-11-10 | Carbon 向付费开发者、企业和 AI Ultra 订阅者全面开放 | 谷歌博客 |\n| 2026-11-12 | 发布 Gemini 4 Hydrogen | 谷歌博客、模型卡 |\n| 2026-12-18 | 发布 Gemini Helium，替代 Hydrogen | 谷歌博客 |\n| 2026-12-24~25 | 独立云测试环境遭入侵，代码副本被复制 | 谷歌博客、8-K |\n| 2026-12-29 | 博客与 SEC 8-K 披露，Alphabet 股价跌1.6% | SEC、CNBC |\n\n![图表：谷歌说了什么、没说什么，代码与权重的区别，Gemini 4 Hydrogen 与 Carbon 的成绩，以及10月28日至12月29日的时间线。](assets/img/articles/google-gemini-4-code-stolen-weights-20261230-chart.png)\n\n## 是权重还是代码？一个词决定担忧的大小\n\n剩下的问题只有一个：谷歌所说的“代码副本”里是否包含模型权重（weights）。代码和权重是不同的资产。模型代码是决定如何构建和运行模型的设计、推理栈（inference stack）与周边软件；权重是经训练得到、把输入变成输出的数值参数。The Next Web 解释说，如果拿到权重并拥有足够的算力，外部人员就能直接运行模型副本。谷歌 DeepMind 在2025年的安全规则文章中也写道，“获取模型权重就能移除大部分安全防护”。\n\n> “假使‘模型代码’指的是推理栈或周边系统，那并不算太令人担忧。如果它是对‘模型权重’的模糊简称，那么担忧的程度完全不同。模型权重被视为 AI 产业皇冠上的宝石，是昂贵数据与算力流水线的浓缩结果，攻击者或许能用来复制谷歌服务的一部分。”\n> — Juan Andres Guerrero-Saade，SentinelOne 安全与 AI 研究杰出研究员，路透社，2026年12月29日（英文译）\n\n只泄露代码的风险在另一层。Cybersecurity News 指出，没有权重，竞争对手无法运行模型，但代码可能暴露设计选择、内部工具以及在真实服务中可试探的弱点。Mindgard 的 Fergal Glynn 对 CyberScoop 说，“一份副本让攻击者有了一个不被看见的练习场”，“今天提取的模型，会成为明天针对真实部署进行提示注入、越狱和规避检测的试验台”。\n\n谷歌并没有回避这一区分。博客和 8-K 里都没有“权重”一词，只写了“代码副本”。AI Now 研究所首席科学家 Heidi Khlaaf 对《卫报》说，由于谷歌没有确认被拿走的是什么，很难判断风险水平。Reddit 的 r/singularity 板块在12月29日早上有一篇标题为“权重也被偷了”的帖子，23分钟内获得312分，但谷歌并未确认。\n\n| 项目 | 模型代码 | 模型权重 | 基准日 |\n| --- | --- | --- | --- |\n| 是什么 | 模型设计、推理栈与周边软件 | 经训练得到的数值参数 | 2026-12-29 |\n| 外泄后果 | 暴露设计选择、内部工具与服务弱点 | 配合算力可运行副本，并可移除安全防护 | 2026-12-29 |\n| 谷歌此次措辞 | 明写“代码副本” | 博客与 8-K 均未提及 | 2026-12-29 |\n| 本次事件确认与否 | 确认两个模型版本的代码副本被获取 | 是否外泄未公开 | 2026-12-29 |\n\n## 被偷走代码的主人是网络安全专用模型\n\n代码外泄的两款模型，是谷歌今秋推出的 Gemini 4 系列中的不同层级。Gemini 4 Carbon 是谷歌称为“在前沿网络安全能力和长期作业上具有前沿性能”的顶级模型。10月28日先向经核验的部分网络安全防御者开放，11月10日向付费开发者、企业和 AI Ultra 订阅者开放。Gemini 4 Hydrogen 是从 Carbon 衍生出的快速执行模型，于11月12日发布。谷歌12月18日又推出替代 Hydrogen 的 Gemini Helium。\n\nCarbon 在安全报告中也不一样。谷歌 DeepMind 的 Gemini 4 Carbon 安全与保障报告写道，“不能排除在缺少模型外缓解措施时，Carbon 达到网络安全提升1级临界能力水平（CCL）”，这一判断继承自 Argon，谷歌评估推理时的缓解措施把剩余风险降至 CCL 以下。报告称，在模型权重保护上，谷歌以兰德（RAND）5级安全等级的第2级（SL2）为基础再加“SL2+”，并正向第3级（SL3）迈进。\n\n谷歌称此次入侵没有让两款模型安全防护失效的迹象。但如果权重一同被拿走，情况就不同了：掌握权重的一方可以单独运行模型并拆除安全防护。《金融时报》称，一位曾任英国情报机构高层的人士说，如果权重也被拿走，后果可能“极其糟糕”；一位知情人士则对《金融时报》说，仅凭被盗代码重建模型会很困难。\n\n| 项目 | Hydrogen | Carbon | 基准日 |\n| --- | --- | --- | --- |\n| 发布 | 2026-11-12 全面开放 | 2026-10-28 发布、11-10 全面开放 | 2026-12-29 |\n| 定位 | 快速编程与智能体执行 | 前沿长期推理与网络安全 | 2026-12-29 |\n| 价格（每百万 token） | 输入 $1.50、输出 $7.50 | 输入 $2、输出 $10 | 2026-12-29 |\n| 上下文 | 100万 token | 100万 token | 2026-12-29 |\n| AA 智能指数 | 51（high）、54（xhigh） | 59 | 2026-12-29 |\n| 代表基准 | SWE-sweep 13.5%、Terminal-Bench 4.1 57.0% | CWE-bench 71.0%、ExploitGym 54.8%、SEC-bench Pro 88.2% | 2026-12-29 |\n| 网络风险评估 | — | 缺少缓解措施时不能排除 CCL（继承自 Argon） | 2026-12-29 |\n\n## “大科技公司首起公开的 AI 技术窃案”：专家看什么\n\n路透社援引专家称，这是“美国主要硅谷公司首次公开的 AI 技术窃案”。赛格瑞（Semgrep）首席执行官 Isaac Evans 说，谷歌“可能因为安全能力强，比其他公司更容易发现这种泄露”；托尔莫（Tolmo）工程师 Matt Suiche 说，“其他实验室也可能被黑而没有公开”。\n\n调查已转交美国联邦调查局（FBI）。《金融时报》称，曾任 FBI 网络部门副主任、现任职于 Halcyon 的 Cynthia Kaiser 表示，中国或俄罗斯最可能是被盗代码的接收方，并称“花上数年、数十亿美元去开发一项技术，而你能偷到，何必呢？”FBI 既不确认也不否认调查。\n\n今年针对 AI 公司测试环境的事件并非头一回。米斯特拉尔（Mistral AI）12月24日通知部分客户，11月3日至4日创建的部分 Vibe 沙箱遭到未经授权的访问。Fireworks AI 11月17日确认，少数客户的“部分不完整的模型权重与数据集”被访问；Anthropic 9月的报告称，GTG-50020 在四天内攻击了约30家 AI 公司，但所有通往未发布模型的路径都失败了。\n\n不过，现在就给这件事定分量还太早。谷歌称没有数据访问或模型被篡改的迹象，8-K 里没有财务损失估算，Alphabet 股价跌幅也只有1.6%。如果“模型代码”指的是推理栈，担忧并不大。“首次公开的窃案”也可能反映的是发现与否，而不是实际频率。\n\n## 韩国说要把权重公开：两个方向对照\n\n同一天，韩国政府却说要把权重公开。12月29日国会科学技术情报广播通信委员会全体会议上，科学技术信息通信部第二次官柳济明（音）说，与包括 Naver Cloud 在内的33家机构共同开发的网络安全专用 AI 模型，将在明年1月左右把中间版本投入现场，借助追加 GPU 比原定明年7月的目标提前，并称“计划以公开模型权重的开放权重方式，支持民间企业自行应用”。\n\nNaver Cloud 联盟9月3日表示，将基于 HyperCLOVA X 与 EXAONE 开发两款700B级安全专用模型并开源，投入约830TB数据和自有4,000张 B200 GPU。韩国企业的权重保护在另一层。Bloter 7月的报道中，Naver Cloud 安全开发总监权五炫（音）说，云端虚拟机镜像和运行内存中的权重可能是明文，拥有权限的运维者理论上可以访问，Naver Cloud 已自行开发硬件安全模块（HSM）、密钥管理服务和密钥管理器来应对。\n\n最后两个数字是1.6%和09:24 UTC。Alphabet 当天收窄了部分跌幅，8-K 里没有财务损失估算。用 Gemini API 调用 Hydrogen 或 Carbon 的韩国开发者，今天没有因为这件事需要更换的密码或令牌。谷歌没有要求用户采取任何措施。在“权重是否外泄”有答案之前，这件事的规模仍未确定。第一个核对点是 SEC EDGAR 上 Alphabet 的 8-K 和谷歌博客原文。\n\n| 步骤 | 今天核对什么 | 哪里 |\n| --- | --- | --- |\n| 1 | 在谷歌账号“安全与登录”中查看近期登录活动和两步验证状态 | myaccount.google.com/security |\n| 2 | 核对谷歌官方文章和 8-K 是否要求 API 客户采取行动：截至12月29日没有 | blog.google；SEC 8-K |\n| 3 | 若企业服务使用 Gemini 4 Hydrogen 或 Carbon，检查测试环境与生产环境的凭证隔离、多因素认证和访问日志 | 企业安全检查表 |\n| 4 | 检查评估用沙箱中保存的 API 密钥、令牌与仓库权限，必要时更换 | Mistral 通知（2026-12-24）、The Hacker News（2026-12-28） |\n| 5 | 持续关注权重是否外泄的披露：博客与 8-K 都只提到“代码” | SEC EDGAR Alphabet 8-K（2026-12-29）；blog.google |\n\n### 常见问题\n\n**Q. Gemini 模型的权重也被泄露了吗？**\nA. 谷歌没有说明。博客和 8-K 都只写了“代码副本”，没有出现“权重”一词。如果权重也被拿走，就可以运行拆除了安全防护的副本，事件的分量会不同。\n\n**Q. Gemini 4 Hydrogen 和 Carbon 是什么模型？**\nA. Carbon 是10月28日发布、11月10日全面开放的网络安全与长期推理前沿模型；Hydrogen 是11月12日发布的快速编程与智能体执行模型。两款模型的上下文窗口都是100万 token。\n\n**Q. 我用谷歌账号或 Gemini 应用，需要做什么？**\nA. 谷歌称没有未经授权访问客户、用户或训练数据的迹象，也没有要求用户或 API 客户修改密码。不过，建议查看一次近期登录活动和两步验证状态。\n\n**Q. 8-K 的“第1.05项”披露是什么意思？**\nA. 这是美国证券交易委员会（SEC）要求企业披露重大网络安全事件的性质、范围、时间及重大影响的条目。企业需在认定重大性后4个工作日内提交；Alphabet 于12月29日09:24 UTC 提交。\n\n**Q. 其他 AI 公司也发生过类似事件吗？**\nA. 2026年已公开多起。Mistral AI 12月24日通报 Vibe 沙箱遭未经授权访问；Fireworks AI 11月17日确认少数客户的不完整模型权重与数据集被访问；Anthropic 9月报告称 GTG-50020 在四天内攻击约30家 AI 公司，但未能接触未发布模型。"
+ },
+ "ja": {
+  "title": "グーグル、Gemini 4のコード窃取——クリスマス2日間・モデル2種・鍵1つ",
+  "deck": "12月24日と25日、モデル2種、従業員の認証情報1つ。グーグルはブログと米証券取引委員会（SEC）への提出書類で、独立したクラウド試験環境に置かれたGemini 4 HydrogenとCarbonのコードのコピーが持ち出されたと発表した。残る問いは一つ、持ち出されたのはコードか重みか。グーグルが語ったことと語らなかったことを整理した。",
+  "summary": [
+   "グーグルは12月29日、Gemini 4 HydrogenとCarbonのコードのコピーがクリスマスの2日間に持ち出されたと発表した。",
+   "攻撃者は従業員の認証情報に関わる脆弱性を悪用した。モデルの重みが含まれたかは明らかにしていない。",
+   "アルファベットはSECに8-Kで重大なサイバー事案として届け出た。株価はこの日1.6%下がった。"
+  ],
+  "tags": [
+   "グーグル",
+   "アルファベット",
+   "Gemini 4",
+   "Gemini 4 Carbon",
+   "Gemini 4 Hydrogen",
+   "ハッキング",
+   "コード窃取",
+   "モデルの重み",
+   "SEC 8-K",
+   "AIセキュリティ",
+   "サイバーセキュリティ",
+   "AI・テック"
+  ],
+  "sources": [
+   {
+    "name": "Google — Unauthorized exfiltration from a testing environment（ブログ）",
+    "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+    "note": "2026-12-29。ヘザー・アドキンス（セキュリティエンジニアリング副社長）、クリス・ベッツ（グーグルクラウドCISO）。12月24〜25日、Geminiモデルをホストする独立クラウド試験環境へ侵入。従業員認証情報に関わる脆弱性、Gemini 4 Hydrogen・Carbonのバージョンのコードのコピー取得。アクセス遮断。改ざん・内部者・顧客・利用者・学習データへの不正アクセス兆候なし。他モデル・未公開モデルへのアクセスなし。運用正常。捜査機関に協力。自動検知、蒸留防止サンプリング、迅速なアカウント措置、SAIF。"
+   },
+   {
+    "name": "Alphabet Inc. — Form 8-K 項目1.05 重大なサイバーセキュリティ事案（SEC EDGAR）",
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm",
+    "note": "2026-12-29。受付番号 0001652044-26-000091。最初の報告対象日 2026-12-24、2026-12-29に企業秘書ケント・ウォーカー署名、SEC受付 2026-12-29 09:24:27 UTC。12月24〜25日にGeminiモデルをホストする独立クラウド試験環境へ侵入、従業員認証情報の脆弱性、Gemini 4 Hydrogen・Carbonのコードのコピー、アクセス遮断、改ざん・内部者・データアクセス兆候なし、財務的損害の見積もりなし。"
+   },
+   {
+    "name": "米SEC — SEC Adopts Rules on Cybersecurity Risk Management, Strategy, Governance, and Incident Disclosure（2023-139）",
+    "url": "https://www.sec.gov/newsroom/press-releases/2023-139",
+    "note": "2023-07-26。Form 8-K 項目1.05は重大なサイバー事案の性質・範囲・時期・影響の開示を求め、重要性判断から4営業日以内に提出。"
+   },
+   {
+    "name": "Google DeepMind — Gemini 4 Carbon モデルカード",
+    "url": "https://deepmind.google/models/model-cards/gemini-4-carbon/",
+    "note": "2026-11-10公開。長期エージェント作業・知識作業・エンジニアリング・サイバーセキュリティ・科学推論で最先端性能。配布：Geminiアプリ、API、AI Studio、ビジネス、Antigravity、AIモード、Fairwindプログラム。最大100万トークン。AA知能指数59、SWE-sweep 9.6%、FrontierSWE 2 61.2%、Terminal-Bench 4.0 65.2%、OSWorld-2.1 81.5%、Agents' Last Exam v1.1 77.4%、CWE-bench 71.0%、ExploitGym 54.8%、SEC-bench Pro 88.2%。"
+   },
+   {
+    "name": "Google DeepMind — Gemini 4 Hydrogen モデルカード",
+    "url": "https://deepmind.google/models/model-cards/gemini-4-hydrogen/",
+    "note": "2026-11-12公開。Carbonから派生し、高速なコーディング・エージェント作業向け。最大100万トークン、既定の同期出力最大64K（バックグラウンドのロングデコードで100万）。SWE-sweep 13.5%、Terminal-Bench 4.1 57.0%、Agents' Last Exam v1.1 71.6%、AutomationBench-AA 76.1%、OSWorld-2.1 77.6%、HLE-Diamond 58.8%。知識カットオフ2026年3月。"
+   },
+   {
+    "name": "Google DeepMind — Gemini 4 Carbon 安全・セキュリティ報告書（PDF）",
+    "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_carbon_safety_report.pdf",
+    "note": "モデル外の緩和策なしではCarbonがサイバー向上レベル1 CCLに達することを排除できない（Argonから引き継ぎ）、推論時の緩和策で残余リスクはCCL未満と評価。CyScenarioBench V2 12/14・88/104（Argon 13/14・90/104）。RANDセキュリティレベル2（SL2）を基本にSL2+を加え、RAND SL3へ。"
+   },
+   {
+    "name": "Google — Gemini 4 Carbon is now available（ブログ）",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/",
+    "note": "2026-11-10。Carbonを開発者・企業・科学者・消費者に全面公開。API価格は入力$2・出力$10/100万トークン（Argonと同じ導入価格）。AI Ultra契約者はGeminiアプリ、AIモード、Antigravityで利用可能。"
+   },
+   {
+    "name": "Google — Introducing Gemini 4 Hydrogen for Agentic Workflows（ブログ）",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/",
+    "note": "2026-11-12。Hydrogen公開：入力$1.50・出力$7.50/100万トークン、100万トークン全期間同一価格。AA知能指数は既定high 51、xhigh 54（Argon 50）。AI Studio、API、ビジネス、Geminiアプリ、検索の全階層に提供。"
+   },
+   {
+    "name": "Google — Gemini 4 Carbon: our next frontier model（ブログ）",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/",
+    "note": "2026-10-28。サイバーセキュリティと長期ホライゾンで最先端の次世代フロンティアモデルとして発表。今週まず一部のサイバー防御者に開放し、Fairwindプログラムで順次拡大。米政府の任意のリリース前テストに参加。"
+   },
+   {
+    "name": "Google — Introducing Gemini Helium（ブログ）",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "note": "2026-12-18。Gemini Heliumを公開しHydrogenを置き換え。$1.50/$7.50、100万コンテキスト、既定の思考でHydrogenより出力トークン40%以上減。12月23日に承認済みFairwindアカウントへHelium for cyberを開放。"
+   },
+   {
+    "name": "ロイター（NBC News経由）— Google says hacker stole code of two Gemini AI models in data breach",
+    "url": "https://www.nbcnews.com/tech/tech-news/google-says-hacker-stole-code-two-gemini-ai-models-data-breach-rcna616960",
+    "note": "2026-12-29。専門家は米主要シリコンバレー企業で公に知られた初のAI技術窃取と述べた。アルファベットは一時2%近く下落後一部回復。SentinelOneのゲレロサアデ氏、Semgrepのエバンス氏、Tolmoのスイシュ氏を引用。FBIはコメント拒否、CISAは無回答。グーグルは追加質問に無回答。Mistralの12月24日の事案に言及。"
+   },
+   {
+    "name": "CNBC — Google says attacker stole code of Gemini AI models in cyber breach",
+    "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+    "note": "2026-12-29。SEC 8-Kを引用。アルファベット1.6%下落、クラウドストライクとパロアルトネットワークスが各約1%上昇。"
+   },
+   {
+    "name": "ガーディアン — Cyber-attackers steal code linked to Google's Gemini AI models",
+    "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+    "note": "2026-12-29。アドキンス氏とベッツ氏を引用。「従業員の認証情報（ユーザー名やパスワードなど）に関わる脆弱性」。AI Now Institute首席科学者ハイディ・クラーフ氏は何が奪われたか確認されていないためリスク評価は難しいと述べた。グーグルは捜査協力を理由に追加コメントを拒否。"
+   },
+   {
+    "name": "The Next Web — Google says an attacker stole code from two Gemini AI models",
+    "url": "https://thenextweb.com/news/google-gemini-4-code-stolen-hydrogen-carbon-breach",
+    "note": "2026-12-29。コードはモデルの作り方を示し、重みは学習で得た数値。重みと十分な計算資源があれば外部の者がコピーを実行できる。DeepMindの2025年安全ルールは、重みへのアクセスで安全対策の大部分を外せるとした。グーグルは重みに触れていない。"
+   },
+   {
+    "name": "ynetnews（フィナンシャル・タイムズ報道を引用）— FBI investigates theft of Google's advanced Gemini AI model code",
+    "url": "https://www.ynetnews.com/business/article/b1xwl5wmxg",
+    "note": "2026-12-29。FT：FBIが捜査中（確認も否定もせず）。ハルシオンのシンシア・カイザー氏（元FBIサイバー局副次長）：中国かロシアが有力な受け取り手、「何年も何十億ドルもかけて開発する必要があるのか、盗めるのに」。元英国高官：重みまで漏れたなら「潜在的におそろしく悪い」。関係者：盗まれたコードだけからモデルを再現するのは難しい。"
+   },
+   {
+    "name": "CyberScoop — Hackers made off with Google's AI code, company says in SEC disclosure",
+    "url": "https://cyberscoop.com/google-sec-disclosure-gemini-4-carbon-hydrogen-code-theft-breach/",
+    "note": "2026-12-29。Mindgardのファーガル・グリン氏「コピーは攻撃者に見られずに練習できる場所を与える。今日抽出されたモデルは明日の実運用に対するプロンプトインジェクション・脱獄・検知回避の試験台になる」。グーグルは追加質問に無回答。"
+   },
+   {
+    "name": "Cybersecurity News — Google Gemini Hacked: Attackers Steal Data from Two Gemini 4 AI Models",
+    "url": "https://cybersecuritynews.com/google-gemini-hacked/",
+    "note": "2026-12-29。重みがなければ他社はモデルを動かせないが、コードは設計の選択・内部ツール・実サービスで突ける弱点を明らかにしうる。グーグルは重みの漏えい有無を明らかにしていない。"
+   },
+   {
+    "name": "AI Frontier Post — Google says an intruder copied Gemini 4 Carbon and Hydrogen code, not, on its wording, the weights",
+    "url": "https://aifrontierpost.com/articles/google-gemini-4-carbon-hydrogen-code-exfiltrated-dec29/",
+    "note": "2026-12-29。Reddit r/singularityで12月29日朝「重みまで抜かれた」という見出しの投稿が23分で312点・95コメント。グーグルは重みの窃取を確認していない。"
+   },
+   {
+    "name": "Google Cloud — GTIG AI Threat Tracker: Distillation, Experimentation, and (Continued) Integration of AI for Adversarial Use",
+    "url": "https://cloud.google.com/blog/topics/threat-intelligence/distillation-experimentation-integration-ai-adversarial-use",
+    "note": "2026-02-12。グーグル脅威インテリジェンスグループ報告：2025年にモデル抽出（蒸留）攻撃が増加、1つのキャンペーンがGeminiに10万件超のプロンプト、2025年に追跡APTによるフロンティアモデルへの直接攻撃は未観測。"
+   },
+   {
+    "name": "Anthropic — Countering misuse of AI: September 2026（脅威インテリジェンス報告）",
+    "url": "https://www.anthropic.com/threat-intelligence-report-september-2026",
+    "note": "2026年9月。GTG-50020（ロシア語、金銭目的）がAIベンダーの評価サンドボックスに悪意ある指示を注入して鍵を奪い、約4日間で約30社のAI企業を攻撃。公開前のClaudeモデルへの経路はすべて失敗。「AIサプライチェーンは意図的な犯罪標的になった」。"
+   },
+   {
+    "name": "The Hacker News — Intruder Breached Mistral AI's Vibe Sandboxes",
+    "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+    "note": "2026-12-28。Mistral AIの12月24日の顧客メール：11月3〜4日作成の一部Vibeサンドボックスに不正アクセス。GitHubのソースコード、アップロードファイル、セッション履歴、認証情報が含まれていた可能性。「何がコピーされたか正確に確認できない」。数時間内に制御し資格情報を失効。"
+   },
+   {
+    "name": "Fireworks AI — セキュリティ公表（2026年10月事案の更新）",
+    "url": "https://fireworks.ai/security-bulletins",
+    "note": "2026-11-17。2件の事案（8月3日〜10月7日、10月23〜30日）。少数顧客の秘密、モデルファイル、データセットへのアクセス。11月9日更新：特定顧客の「不完全なモデルの重みとデータセットの一部」へのアクセスを確認。"
+   },
+   {
+    "name": "聯合ニュース — 科学技術情報通信部：セキュリティ特化AIの中間版を来年1月に現場投入",
+    "url": "https://www.yna.co.kr/view/AKR20261229085400017",
+    "note": "2026-12-29 11:44。科学技術情報通信部第2次官リュ・ジェミョン氏：セキュリティ特化AIモデルは当初2027年7月目標、GPU追加で2027年1月ごろ中間版を現場投入。Naver Cloudを含む33機関と共同開発。モデルの重みを公開するオープンウェイト方式で民間利用を支援。サイバーセキュリティコントロールタワーは国家安保室が準備中。"
+   },
+   {
+    "name": "NAVER — Naver Cloudコンソーシアムが韓国のセキュリティ環境に特化したAIモデルを開発（報道資料）",
+    "url": "https://www.navercorp.com/media/pressReleasesDetail?seq=10034628",
+    "note": "2026-09-03。Naver Cloudコンソーシアム33機関、HyperCLOVA XとEXAONEを基にした700B級MoE 2モデル（防御・攻撃）、約830TBのデータ、自社B200 GPU 4,000枚とLG H200 256枚、オープンソース公開計画。"
+   },
+   {
+    "name": "Bloter — CIOセキュリティ投資ノート：Naver Cloudの警告、匿名化はAIに効かない",
+    "url": "https://www.bloter.net/news/articleView.html?idxno=667853",
+    "note": "2026-07-13。Naver Cloudのクォン・オヒョン保安開発担当取締役：モデルの重みがクラウドVMイメージや実行メモリに平文で存在しうる、権限ある運用者が理論上アクセス可能。HSM、KMS、プライベートCA、シークレットマネージャーを自社開発。"
+   }
+  ],
+  "factCheck": {
+   "title": "ファクトチェックと出所",
+   "note": "一次資料の突き合わせ：グーグルブログ「Unauthorized exfiltration from a testing environment」（2026-12-29、セキュリティエンジニアリング担当副社長ヘザー・アドキンス、グーグルクラウドCISOクリス・ベッツ）— 2026年12月24日と25日、Geminiモデルをホストする独立したクラウド試験環境にサイバー侵入。攻撃者は従業員の認証情報に関わる脆弱性を悪用し、広く利用可能な2モデル（Gemini 4 Hydrogen、Gemini 4 Carbon）のバージョンのコードのコピーを取得。アクセスを遮断。モデル改ざん・内部者関与・顧客・利用者・学習データへの不正アクセスの兆候なし。未公開モデルを含む他モデルへのアクセスもなし。製品・運用は正常。捜査機関に協力。自動検知、蒸留防止サンプリング、迅速なアカウント措置、安全なAIフレームワーク（SAIF）。アルファベットForm 8-K 項目1.05 重要サイバーセキュリティ事案（SEC受付番号 0001652044-26-000091、最初の報告対象日 2026-12-24、2026-12-29に企業秘書ケント・ウォーカー署名、SEC受付 2026-12-29 09:24:27 UTC＝韓国時間18:24、財務的損害の見積もりなし）。SEC 2023-139：項目1.05は重要事案の性質・範囲・時期・重要な影響の開示を求め、重要性判断から4営業日以内に提出。市場：CNBC（12-29）アルファベット1.6%下落、クラウドストライクとパロアルトネットワークスがそれぞれ約1%上昇。ロイター（NBC、12-29）一時2%近く下落後一部回復、「専門家は米国の主要シリコンバレー企業で公に知られた初のAI技術窃取と述べた」、FBIはコメント拒否、CISAは無回答。SentinelOneのフアン・アンドレス・ゲレロサアデ氏「モデルコードが推論スタックや周辺システムならそれほど心配ではない。モデルの重みの曖昧な言い換えなら懸念の水準はまったく別。重みはAI業界の王冠の宝石」。Semgrep CEOアイザック・エバンス氏「主要AI企業でのコード窃取が公表された初の例。グーグルはセキュリティに優れ検知しやすいのかもしれない」。Tolmoのマット・スイシュ技師「フロンティアラボは今や最も価値ある標的。他のラボもハッキングされ公表していないかもしれない」。FT（ynetnews、12-29）：FBIが捜査（確認も否定もせず）、ハルシオンのシンシア・カイザー氏（元FBIサイバー局副次長）「中国かロシアが有力な受け取り手。何年も何十億ドルもかけて開発する必要があるのか、盗めるのに」、元英国高官「重みまで漏れたなら潜在的におそろしく悪い」、事情に詳しい関係者「盗まれたコードだけからモデルを再現するのは難しい」。ガーディアン（12-29）：AI Now Institute首席科学者ハイディ・クラーフ氏「何が奪われたか確認されていないためリスクの水準を測るのは難しい」。CyberScoop（12-29）：Mindgardのファーガル・グリン氏「コピーは攻撃者に見られずに練習できる場所を与える。今日抽出されたモデルは明日の実運用に対するプロンプトインジェクション・脱獄・検知回避の試験台になる」。Cybersecurity News（12-29）：重みがなければ他社はモデルを動かせないが、コードは設計の選択・内部ツール・サービスの弱点を明らかにしうる。グーグルは重みの漏えい有無を非公開。The Next Web（12-29）：重みは学習で得た数値で、重みと十分な計算資源があれば外部の者がコピーを動かせる。DeepMindの2025年安全ルール「モデルの重みにアクセスできれば安全対策のほとんどを外せる」。AI Frontier Post（12-29）：Reddit r/singularityで12月29日朝「重みまで抜かれた」という見出しの投稿が23分で312点・95コメント、グーグルは未確認。モデル：Gemini 4 Carbon — 2026-10-28発表（一部のサイバー防御者に先行公開）、2026-11-10全面公開（有料開発者・企業・AI Ultra契約者）、入力$2・出力$10/100万トークン、100万トークンコンテキスト、モデルカード（2026-11-10）AA知能指数59、CWE-bench 71.0%、ExploitGym 54.8%、SEC-bench Pro 88.2%、FrontierSWE 2 61.2%、Terminal-Bench 4.0 65.2%、OSWorld-2.1 81.5%、Agents' Last Exam v1.1 77.4%。Carbon安全報告書「モデル外の緩和策なしではサイバー向上レベル1 CCLに達することを排除できない」（Argonから引き継ぎ）、CyScenarioBench V2 12/14・88/104（Argon 13/14・90/104）、RANDセキュリティレベル2（SL2）にSL2+を加えSL3へ。Gemini 4 Hydrogen — 2026-11-12公開（Carbonから派生）、入力$1.50・出力$7.50/100万トークン、100万トークンコンテキスト、AA知能指数high 51・xhigh 54、モデルカードSWE-sweep 13.5%、Terminal-Bench 4.1 57.0%、Agents' Last Exam v1.1 71.6%、AutomationBench-AA 76.1%、OSWorld-2.1 77.6%、HLE-Diamond 58.8%、知識カットオフ2026年3月。Gemini Helium — 2026-12-18公開、Hydrogenを置き換え、$1.50/$7.50、100万コンテキスト、既定の思考で出力トークン40%以上減、12-23に承認済みFairwindアカウントへHelium for cyberを開放。背景：グーグルGTIG「AI Threat Tracker」（2026-02-12）2025年にモデル抽出（蒸留）攻撃が増加、1つのキャンペーンがGeminiに10万件超のプロンプト、2025年に追跡APTによるフロンティアモデルへの直接攻撃は未観測。Anthropic「Countering misuse of AI: September 2026」GTG-50020（ロシア語、金銭目的）が4日間で約30社のAI企業を攻撃、公開前モデルへの経路はすべて失敗。Mistral AI 2026-12-24顧客メール：11月3〜4日作成の一部Vibeサンドボックスに不正アクセス、GitHubソースコード・アップロードファイル・セッション履歴・認証情報の可能性、「何がコピーされたか正確に確認できない」、数時間内に制御。Fireworks AI 2026-11-17公表：2件の事案（8-3〜10-7、10-23〜30）、少数顧客の秘密・モデルファイル・データセットへのアクセス、11-9更新で「不完全なモデルの重みとデータセットの一部」へのアクセスを確認。韓国：聯合ニュース2026-12-29、科学技術情報通信部第2次官リュ・ジェミョン氏 — 33機関と開発中のセキュリティ特化AI、追加GPUで当初の2027年7月目標を前倒しし2027年1月ごろ中間バージョンを現場投入、モデルの重みを公開するオープンウェイト方式で民間の独自活用を支援する計画、サイバーセキュリティコントロールタワーは国家安保室が準備中。Naver Cloud報道資料2026-09-03：33機関、HyperCLOVA XとEXAONEを基にした700B級MoEセキュリティモデル2つ（防御・攻撃）、約830TBのデータ、自社B200 GPU 4,000枚とLG H200 256枚、オープンソース公開計画。Bloter 2026-07-13、Naver Cloudのクォン・オヒョン保安開発担当取締役：クラウドのVMイメージや実行メモリに重みが平文で存在しうる、権限ある運用者が理論上アクセス可能、HSM・KMS・プライベートCA・シークレットマネージャーを自社開発。表紙：本記事用にimagesで生成した写真風の場面（夜のデータセンターのサーバー通路）、文字・透かしなし、1600×900。図表：自作（Pretendard）。限界：グーグルは脆弱性の内容、コードの種類・量、重みの有無、検知・遮断の時点、攻撃者の正体を明らかにせず、ロイターの追加質問にも答えなかった。8-Kに財務的損害の見積もりはない。Carbonは有料開発者、AI Ultra契約者、Fairwindプログラムで検証された防御者に提供される。ブログと8-Kの表現は「コードのコピー」のみで、重みの有無は未確認。"
+  },
+  "author": "INSIGHT BRIEF 編集部",
+  "authorRole": "AI・テック班",
+  "cover": {
+   "label": "AI・テック · グーグル Gemini 4 コード流出",
+   "word": "重み？"
+  },
+  "body": "クリスマスの2日間、従業員の認証情報1つとそれに関わる脆弱性1つで、グーグルの最新人工知能（AI）モデル2種のコードのコピーが外へ出た。グーグルは12月29日（米国時間）、公式ブログと米証券取引委員会（SEC）へのForm 8-Kで、12月24日と25日にGeminiモデルを置いていた独立したクラウド試験環境へ外部からの侵入があったと発表した。攻撃者は従業員の認証情報に関わる脆弱性を悪用し、広く公開されているGemini 4 HydrogenとGemini 4 Carbonという2モデルのバージョンのコードのコピーを入手した。この記事は3つの数字、すなわち2日間・モデル2種・鍵1つが何を意味するのか、そしてグーグルが最後まで口にしなかった「重み（weights）」が事件の重さをどう分けるのかを確かめた。\n\n![夜のデータセンターのサーバーラック通路。冷たい照明の下、ケーブルの絡むラックが両側に長く並び、1人がタブレットを持って通路を歩いている。](assets/img/articles/google-gemini-4-code-stolen-weights-20261230.jpg)\n\n## クリスマスの2日間、試験環境から出たのはコードだ\n\nグーグルのブログは、12月24日と25日に「Geminiモデルをホストする独立したクラウド試験環境」へのサイバー侵入があったと記した。記事はセキュリティエンジニアリング担当副社長ヘザー・アドキンスとグーグルクラウドCISOクリス・ベッツの名で12月29日に公開された。攻撃者は従業員の認証情報に関わる脆弱性を悪用し、「広く利用可能なAIモデル2種のバージョンからのコードのコピー」を得た。グーグルはセキュリティチームが攻撃者の試験環境へのアクセスを遮断したと述べた。\n\n同日、アルファベットはSECにForm 8-K「項目1.05 重大なサイバーセキュリティ事案」を提出した。最初の報告対象日は12月24日、SECの受付時刻は12月29日09:24 UTC（韓国時間18:24）で、財務的損害の見積もりはない。CNBCはこの日アルファベットの株価が1.6%下落したと伝えた。ロイターは一時2%近く下げた後、下げ幅の一部を取り戻したと書いた。\n\nグーグルはモデルの改ざん、内部者の関与、顧客・利用者・学習データへの不正アクセス、未公開モデルを含む他のモデルへのアクセスの兆候はないと発表した。フィナンシャル・タイムズは米連邦捜査局（FBI）が捜査を始めたと報じ、FBIはコメントを拒否した。グーグルは「グーグルや他のAI企業のモデルコードへのアクセス、蒸留、外部持ち出しの試みが複数あった」とし、自動検知、蒸留防止サンプリング、安全なAIフレームワーク（SAIF）で対処すると説明した。\n\n| 日付 | 出来事 | 出所 |\n| --- | --- | --- |\n| 2026-10-28 | Gemini 4 Carbon発表、一部のサイバー防御者に先行公開 | グーグルブログ |\n| 2026-11-10 | Carbonを有料開発者・企業・AI Ultra契約者に全面公開 | グーグルブログ |\n| 2026-11-12 | Gemini 4 Hydrogen公開 | グーグルブログ・モデルカード |\n| 2026-12-18 | Gemini Helium公開、Hydrogenを置き換え | グーグルブログ |\n| 2026-12-24~25 | 独立したクラウド試験環境へ侵入、コードのコピーを取得 | グーグルブログ・8-K |\n| 2026-12-29 | ブログとSEC 8-Kで開示、アルファベット株価1.6%下落 | SEC・CNBC |\n\n![図表：グーグルが明らかにしたこととしなかったこと、コードと重みの違い、Gemini 4 HydrogenとCarbonの成績、10月28日から12月29日までの年表。](assets/img/articles/google-gemini-4-code-stolen-weights-20261230-chart.png)\n\n## 重みかコードか、1つの言葉が懸念の大きさを分ける\n\n残る問いは1つだ。グーグルの言う「コードのコピー」にモデルの重み（weights）が含まれるのか。コードと重みは別の資産である。モデルコードは、モデルをどう作り動かすかを決める設計と推論スタック（inference stack）、周辺ソフトウェアだ。重みは学習を通じて得られ、入力を出力に変える数値パラメータである。The Next Webは、重みと十分な計算資源があれば外部の者がモデルのコピーを直接動かせる、と説明した。グーグルDeepMindも2025年の安全ルールの記事で「モデルの重みにアクセスできれば安全対策のほとんどを外せる」と書いた。\n\n> 「『モデルコード』が推論スタックや周辺システムを指すと仮定するなら、それほど心配すべきことではない。それが『モデルの重み』を曖昧に言い換えたものなら、懸念の水準はまったく別だ。モデルの重みはAI業界の王冠の宝石と見なされている。高価なデータと計算のパイプラインが圧縮された成果物であり、攻撃者はグーグルのサービスの一部を複製するのに使えるだろう。」\n> — ファン・アンドレス・ゲレロサアデ氏、SentinelOneセキュリティ・AI研究特別研究員、ロイター、2026年12月29日（英文からの翻訳）\n\nコードだけが漏れた場合のリスクは別の層にある。Cybersecurity Newsは、重みがなければ競合他社はモデルを動かせないが、コードは設計の選択や内部ツール、実際のサービスで突ける弱点を明らかにしうると指摘した。Mindgardのファーガル・グリン氏はCyberScoopに「コピーは攻撃者に、見られずに練習できる場所を与える」「今日抽出されたモデルは、明日の実運用に対するプロンプトインジェクション・脱獄・検知回避の試験台になる」と語った。\n\nグーグルはこの区別を避けてはいない。ブログにも8-Kにも「重み」という言葉はなく、「コードのコピー」とだけある。AI Now Instituteのハイディ・クラーフ首席科学者はガーディアンに、何が奪われたか正確に確認されていないためリスクの水準を測るのは「難しい」と述べた。Redditのr/singularityでは12月29日朝、「重みまで抜かれた」という見出しの投稿が23分で312点を得たが、グーグルは確認していない。\n\n| 項目 | モデルコード | モデルの重み | 基準日 |\n| --- | --- | --- | --- |\n| 何か | モデルの設計・推論スタック・周辺ソフト | 学習で得た数値パラメータ | 2026-12-29 |\n| 漏れた場合 | 設計の選択・内部ツール・サービスの弱点が露出 | 計算資源とともにコピーを実行でき、安全対策を外せる | 2026-12-29 |\n| グーグルの今回の表現 | 「コードのコピー」と明記 | ブログ・8-Kのどこにも記載なし | 2026-12-29 |\n| 今回の確認状況 | 2モデルのバージョンのコードのコピーを確認 | 漏えい有無は非公開 | 2026-12-29 |\n\n## 流出したコードの主はサイバーセキュリティ特化モデルだ\n\nコードが漏れた2モデルは、グーグルがこの秋に出したGemini 4シリーズの異なる層である。Gemini 4 Carbonは、グーグルが「サイバーセキュリティ能力と長期作業で最先端の性能」と紹介する最上位モデルだ。10月28日に検証済みのサイバー防御者の一部に先行公開し、11月10日に有料開発者・企業・AI Ultra契約者に公開した。Gemini 4 HydrogenはCarbonから派生した高速実行向けモデルで、11月12日に公開された。グーグルは12月18日、Hydrogenを置き換えるGemini Heliumを出した。\n\nCarbonは安全報告書でも性格が異なる。グーグルDeepMindのGemini 4 Carbon安全・セキュリティ報告書は「モデル外の緩和策なしではCarbonがサイバー向上レベル1の重要能力水準（CCL）に達することを排除できない」と記し、これはArgonから引き継いだ判断で、推論時の緩和策で残余リスクをCCL未満に下げたと評価している。報告書は、モデルの重み保護についてランド（RAND）の5段階のうち2段階（SL2）を基本に「SL2+」を加えて運用し、3段階（SL3）に向かっていると書いた。\n\nグーグルは今回の侵入で2モデルの安全対策が無効化された兆候はないと述べた。だが重みも一緒に漏れたなら話は変わる。重みを持つ側はモデルを別に動かし安全対策を外せるからだ。フィナンシャル・タイムズは、英国の情報機関で高位に就いた人物が重みまで漏れたなら結果は「潜在的におそろしく悪い」ものになりうると語ったと伝えた。事情に詳しい関係者は、漏れたコードだけからモデルを再現するのは難しいだろうとFTに話した。\n\n| 項目 | Hydrogen | Carbon | 基準日 |\n| --- | --- | --- | --- |\n| 公開 | 2026-11-12 全面公開 | 2026-10-28 発表・11-10 全面公開 | 2026-12-29 |\n| 性格 | 高速なコーディング・エージェント実行 | 最先端の長期推論・サイバーセキュリティ | 2026-12-29 |\n| 価格（100万トークン） | 入力$1.50・出力$7.50 | 入力$2・出力$10 | 2026-12-29 |\n| コンテキスト | 100万トークン | 100万トークン | 2026-12-29 |\n| AA知能指数 | 51（high）・54（xhigh） | 59 | 2026-12-29 |\n| 代表ベンチマーク | SWE-sweep 13.5%・Terminal-Bench 4.1 57.0% | CWE-bench 71.0%・ExploitGym 54.8%・SEC-bench Pro 88.2% | 2026-12-29 |\n| サイバーリスク評価 | — | 緩和策なしではCCLを排除できず（Argonから引き継ぎ） | 2026-12-29 |\n\n## 「ビッグテック初のAI技術窃取」、専門家は何を見るか\n\nロイターは専門家の言葉を引いて、今回の事件が「米国の主要シリコンバレー企業で公に知られた初のAI技術窃取」だと伝えた。Semgrepのアイザック・エバンス最高経営責任者は「グーグルはセキュリティに優れているため、他社よりこうした漏えいを検知しやすいのかもしれない」と語り、Tolmoのマット・スイシュ技師は「他のラボもハッキングされて公表していないかもしれない」と話した。\n\n捜査はFBIに移った。フィナンシャル・タイムズは、FBIサイバー局の副次長を務めたハルシオンのシンシア・カイザー氏が、中国かロシアが流出コードの有力な受け取り手になりうるとし、「何年も何十億ドルもかけて技術を開発する必要があるのか、盗めるのに」と語ったと伝えた。FBIは確認も否定もしなかった。\n\n今年、AI企業の試験環境を狙った事件は初めてではない。ミストラルAIは12月24日、11月3〜4日に作成された一部のVibeサンドボックスに不正なアクセスがあったと一部顧客に知らせた。Fireworks AIは11月17日、一部顧客の「不完全なモデルの重みとデータセットの一部」にアクセスがあったと確認し、Anthropicは9月の報告書で、GTG-50020が4日間で約30社のAI企業を攻撃したが、公開前モデルへの経路はすべて失敗したと記した。\n\nもっとも、今回の事件の重さを確定するのは早い。グーグルはデータへのアクセスやモデル改ざんの兆候はないとし、8-Kに財務的損害の見積もりはなく、アルファベットの株価下落は1.6%にとどまった。「モデルコード」が推論スタックなら懸念は大きくない。「初の公表された窃取」という表現も、実際の頻度ではなく検知の有無を映している可能性がある。\n\n## 韓国は重みを公開すると言った、対照的な二つの方向\n\n同じ日、韓国では政府が逆に重みを公開すると述べた。12月29日の国会科学技術情報放送通信委員会全体会議で、科学技術情報通信部の柳済明（リュ・ジェミョン）第2次官は、Naver Cloudを含む33機関と開発中のセキュリティ特化AIモデルについて、中間バージョンを来年1月ごろ現場に投入すると述べた。当初の来年7月の目標をGPUの追加投入で前倒しするもので、「モデルの重みを公開するオープンウェイト方式で民間企業の独自活用も支援する計画だ」と語った。\n\nNaver Cloudのコンソーシアムは9月3日、HyperCLOVA XとEXAONEを基にした700B級のセキュリティ特化モデル2つを開発し、オープンソースとして公開すると発表した。約830TBのデータと自社GPU 4,000枚（B200）を投入する。韓国企業の重み保護は別の層で語られる。Bloterが7月に報じたNaver Cloudのクォン・オヒョン保安開発担当取締役は、クラウドの仮想マシンイメージや実行メモリに重みが平文で存在しうるため、権限を持つ運用者が理論上アクセスできるとし、ハードウェアセキュリティモジュール（HSM）から鍵管理サービス、シークレットマネージャーまで自社開発して対処していると述べた。\n\n最後の数字は1.6%と09:24 UTCだ。アルファベットは同日のうちに下げ幅の一部を取り戻し、8-Kに財務的損害の見積もりはない。Gemini APIでHydrogenやCarbonを使う韓国の開発者が、この事件のため今日変えるべきパスワードやトークンはまだない。グーグルは利用者に何も求めていない。「重みが漏れたのか」という答えが出るまで、この事件の大きさは確定しない。最初の確認点はSEC EDGARのアルファベット8-Kとグーグルブログの原文だ。\n\n| 段階 | 今日確かめること | どこで |\n| --- | --- | --- |\n| 1 | グーグルアカウントの「セキュリティとログイン」で最近のログイン活動と2段階認証の状態を確認 | myaccount.google.com/security |\n| 2 | グーグルの公式記事と8-KがAPI顧客に別の対応を求めたか確認、12月29日時点では要求なし | blog.google原文・SEC 8-K |\n| 3 | 社内サービスがGemini 4 Hydrogen・Carbonを使うなら、試験環境と本番環境の認証情報の分離・多要素認証・アクセスログを点検 | 社内セキュリティチェックリスト |\n| 4 | 評価用サンドボックスに保存されたAPIキー・トークン・リポジトリ権限を確認し、必要なら交換 | ミストラル通知（2026-12-24）・The Hacker News（2026-12-28） |\n| 5 | 重みの漏えい有無の公開を注視、ブログと8-Kはどちらも「コード」のみ言及 | SEC EDGAR アルファベット8-K（2026-12-29）・blog.google |\n\n### よくある質問\n\n**Q. Geminiモデルの重みも漏えいしましたか？**\nA. グーグルは明らかにしていません。ブログと8-Kはどちらも「コードのコピー」とだけで、「重み」という言葉はありません。重みまで漏れたなら安全対策を外したコピーを動かせるため、事案の重さが変わります。\n\n**Q. Gemini 4 HydrogenとCarbonはどんなモデルですか？**\nA. Carbonは10月28日に発表され11月10日に全面公開されたサイバーセキュリティ・長期推論特化の最先端モデル、Hydrogenは11月12日に公開された高速コーディング・エージェント実行向けモデルです。どちらもコンテキストは100万トークンです。\n\n**Q. グーグルアカウントやGeminiアプリを使っていますが、何をすべきですか？**\nA. グーグルは顧客・利用者・学習データへの不正アクセスの兆候はないとし、利用者やAPI顧客にパスワード変更などの対応を求めていません。ただ、最近のログイン活動と2段階認証の状態は一度確認したほうがよいでしょう。\n\n**Q. 8-Kの「項目1.05」開示とは何ですか？**\nA. 米証券取引委員会（SEC）が、重大なサイバーセキュリティ事案の性質・範囲・時期と重大な影響を企業に開示させる項目です。重大性を判断した後4営業日以内に提出し、アルファベットは12月29日09:24 UTCに受理されました。\n\n**Q. 他のAI企業にも同様の事件がありましたか？**\nA. 2026年に複数公開されています。ミストラルAIは12月24日にVibeサンドボックスへの不正アクセスを通知し、Fireworks AIは11月17日に一部顧客の不完全なモデルの重みとデータセットへのアクセスを確認しました。Anthropicは9月の報告書で、GTG-50020が4日間で約30社のAI企業を攻撃したが公開前モデルには届かなかったとしています。"
+ }
+}
