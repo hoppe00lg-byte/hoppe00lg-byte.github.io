@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-29T18:26:30+09:00",
+ "generatedAt": "2026-12-30T18:20:34+09:00",
  "windowDays": 400,
  "note": "This is the actual daily closing price used in the market graph. For US futures, exchange rates, and crypto, Yahoo Finance and China's three major futures exchanges, Sina Finance, are the daily closing prices of the K line, and there are no interpolated or estimated values. Domestic, monthly, and single-shot indicators that do not have a free daily time series are not included in this file, and only the actual measurement reference point in market.json and the cumulative snapshot in market-history.json are displayed on the screen.",
  "series": {
@@ -15,10 +15,6 @@
    "sourceUrl": "https://finance.yahoo.com/quote/CL%3DF/history",
    "note": "NYMEX consecutive closing prices for nearby months. The price in the table is the December settlement price quoted by Reuters, so the value is slightly different due to the difference in settlement month.",
    "points": [
-    [
-     "2025-11-24",
-     58.84
-    ],
     [
      "2025-11-25",
      57.95
@@ -1113,7 +1109,11 @@
     ],
     [
      "2026-12-29",
-     81.11
+     78.93
+    ],
+    [
+     "2026-12-30",
+     77.98
     ]
    ]
   },
@@ -1128,10 +1128,6 @@
    "sourceUrl": "https://finance.yahoo.com/quote/BZ%3DF/history",
    "note": "ICE Brent close monthly closing price. The price in the table is the January 2027 settlement price.",
    "points": [
-    [
-     "2025-11-24",
-     63.37
-    ],
     [
      "2025-11-25",
      62.48
@@ -2226,7 +2222,11 @@
     ],
     [
      "2026-12-29",
-     89.0
+     89.37
+    ],
+    [
+     "2026-12-30",
+     86.07
     ]
    ]
   },
@@ -2241,10 +2241,6 @@
    "sourceUrl": "https://finance.yahoo.com/quote/KRW%3DX/history",
    "note": "Market exchange rate (24 hours) closing price. The values ​​in the table are the sales standard rates announced by the Export-Import Bank of Korea, so the announced times and standards are different.",
    "points": [
-    [
-     "2025-11-24",
-     1467.73
-    ],
     [
      "2025-11-25",
      1474.86
@@ -3375,7 +3371,11 @@
     ],
     [
      "2026-12-29",
-     1329.54
+     1337.14
+    ],
+    [
+     "2026-12-30",
+     1332.33
     ]
    ]
   },
@@ -3390,10 +3390,6 @@
    "sourceUrl": "https://finance.yahoo.com/quote/BTC-USD/history",
    "note": "Dollar spot closing price (UTC daily). The won price and Kimchi Premium in the table are based on Upbit.",
    "points": [
-    [
-     "2025-11-24",
-     88270.5625
-    ],
     [
      "2025-11-25",
      87341.8906
@@ -4992,7 +4988,11 @@
     ],
     [
      "2026-12-29",
-     48699.9102
+     48033.0781
+    ],
+    [
+     "2026-12-30",
+     48584.9414
     ]
    ]
   },
@@ -5007,10 +5007,6 @@
    "sourceUrl": "https://finance.yahoo.com/quote/ETH-USD/history",
    "note": "Dollar spot closing price (UTC daily). The KRW prices in the table are based on Upbit.",
    "points": [
-    [
-     "2025-11-24",
-     2952.7134
-    ],
     [
      "2025-11-25",
      2957.9363
@@ -6609,7 +6605,11 @@
     ],
     [
      "2026-12-29",
-     1559.1801
+     1536.2314
+    ],
+    [
+     "2026-12-30",
+     1569.5601
     ]
    ]
   },
@@ -6624,10 +6624,6 @@
    "sourceUrl": "https://finance.yahoo.com/quote/GC%3DF/history",
    "note": "COMEX gold front-month futures closing price. The values ​​in the table vary by the spot 1 troy ounce Gosirah futures premium.",
    "points": [
-    [
-     "2025-11-24",
-     4094.2
-    ],
     [
      "2025-11-25",
      4140.0
@@ -7722,7 +7718,11 @@
     ],
     [
      "2026-12-29",
-     3627.1001
+     3564.2
+    ],
+    [
+     "2026-12-30",
+     3565.3999
     ]
    ]
   },
@@ -7737,10 +7737,6 @@
    "sourceUrl": "https://finance.yahoo.com/quote/SI%3DF/history",
    "note": "COMEX is the closing price of front month futures. The values ​​in the table are spot notices.",
    "points": [
-    [
-     "2025-11-24",
-     50.295
-    ],
     [
      "2025-11-25",
      50.934
@@ -8835,7 +8831,11 @@
     ],
     [
      "2026-12-29",
-     42.91
+     41.133
+    ],
+    [
+     "2026-12-30",
+     41.41
     ]
    ]
   },
@@ -8850,10 +8850,6 @@
    "sourceUrl": "https://finance.yahoo.com/quote/HG%3DF/history",
    "note": "COMEX copper front-month futures (USD/lb) converted to per tonne. The values ​​in the table are LME 3-month futures, so the market and settlement months are different.",
    "points": [
-    [
-     "2025-11-24",
-     10939.3372
-    ],
     [
      "2025-11-25",
      11022.0104
@@ -9948,7 +9944,11 @@
     ],
     [
      "2026-12-29",
-     12136.4478
+     11856.46
+    ],
+    [
+     "2026-12-30",
+     12155.1873
     ]
    ]
   },
@@ -9963,10 +9963,6 @@
    "sourceUrl": "https://finance.yahoo.com/quote/ALI%3DF/history",
    "note": "CME aluminum futures closing price. The values ​​in the table are LME 3-month futures.",
    "points": [
-    [
-     "2025-11-24",
-     2740.5
-    ],
     [
      "2025-11-25",
      2725.0
@@ -11058,6 +11054,14 @@
     [
      "2026-12-28",
      2655.75
+    ],
+    [
+     "2026-12-29",
+     2670.0
+    ],
+    [
+     "2026-12-30",
+     2575.5
     ]
    ]
   },
@@ -11072,10 +11076,6 @@
    "sourceUrl": "https://finance.yahoo.com/quote/ZW%3DF/history",
    "note": "CBOT Wheat close monthly closing price. The values ​​in the table are December closing prices.",
    "points": [
-    [
-     "2025-11-24",
-     522.25
-    ],
     [
      "2025-11-25",
      527.25
@@ -12170,7 +12170,11 @@
     ],
     [
      "2026-12-29",
-     543.0
+     548.25
+    ],
+    [
+     "2026-12-30",
+     550.5
     ]
    ]
   },
@@ -12185,10 +12189,6 @@
    "sourceUrl": "https://finance.yahoo.com/quote/ZC%3DF/history",
    "note": "CBOT Corn close monthly consecutive closing prices. The values ​​in the table are December closing prices.",
    "points": [
-    [
-     "2025-11-24",
-     423.75
-    ],
     [
      "2025-11-25",
      423.5
@@ -13283,7 +13283,11 @@
     ],
     [
      "2026-12-29",
-     441.25
+     445.75
+    ],
+    [
+     "2026-12-30",
+     445.25
     ]
    ]
   },
@@ -13298,10 +13302,6 @@
    "sourceUrl": "https://finance.yahoo.com/quote/ZS%3DF/history",
    "note": "CBOT Soybean front-month consecutive closing prices. The values ​​in the table are the January contract closing prices.",
    "points": [
-    [
-     "2025-11-24",
-     1123.25
-    ],
     [
      "2025-11-25",
      1124.75
@@ -14396,7 +14396,11 @@
     ],
     [
      "2026-12-29",
-     1256.5
+     1265.75
+    ],
+    [
+     "2026-12-30",
+     1258.25
     ]
    ]
   },
@@ -14411,10 +14415,6 @@
    "sourceUrl": "https://finance.yahoo.com/quote/%5ESOX/history",
    "note": "This is the daily closing price of the Philadelphia Semiconductor Index, a market capitalization-weighted index of 30 U.S. semiconductors.",
    "points": [
-    [
-     "2025-11-24",
-     6703.2002
-    ],
     [
      "2025-11-25",
      6714.1802
@@ -15506,6 +15506,10 @@
     [
      "2026-12-28",
      9825.0703
+    ],
+    [
+     "2026-12-29",
+     9634.7998
     ]
    ]
   },
@@ -15520,10 +15524,6 @@
    "sourceUrl": "https://finance.yahoo.com/quote/%5EDJI/history",
    "note": "Daily closing price of the Dow Jones Industrial Average 30 price weighted index.",
    "points": [
-    [
-     "2025-11-24",
-     46448.2695
-    ],
     [
      "2025-11-25",
      47112.4492
@@ -16615,6 +16615,10 @@
     [
      "2026-12-28",
      50481.9219
+    ],
+    [
+     "2026-12-29",
+     50455.9414
     ]
    ]
   },
@@ -16629,10 +16633,6 @@
    "sourceUrl": "https://finance.yahoo.com/quote/%5EGSPC/history",
    "note": "Daily closing price of the S&P 500 market capitalization weighted index of 500 large-cap stocks.",
    "points": [
-    [
-     "2025-11-24",
-     6705.1201
-    ],
     [
      "2025-11-25",
      6765.8799
@@ -17724,6 +17724,10 @@
     [
      "2026-12-28",
      7418.9702
+    ],
+    [
+     "2026-12-29",
+     7393.3999
     ]
    ]
   },
@@ -17738,10 +17742,6 @@
    "sourceUrl": "https://finance.yahoo.com/quote/%5EIXIC/history",
    "note": "This is the daily closing price of the Nasdaq Composite Index.",
    "points": [
-    [
-     "2025-11-24",
-     22872.0098
-    ],
     [
      "2025-11-25",
      23025.5898
@@ -18833,6 +18833,10 @@
     [
      "2026-12-28",
      25090.6309
+    ],
+    [
+     "2026-12-29",
+     24936.3301
     ]
    ]
   },
@@ -18847,10 +18851,6 @@
    "sourceUrl": "https://finance.yahoo.com/quote/%5ERUT/history",
    "note": "This is the daily closing price of the US small-cap Russell 2000 index.",
    "points": [
-    [
-     "2025-11-24",
-     2414.28
-    ],
     [
      "2025-11-25",
      2465.98
@@ -19942,6 +19942,10 @@
     [
      "2026-12-28",
      2692.1899
+    ],
+    [
+     "2026-12-29",
+     2686.3301
     ]
    ]
   },
@@ -19956,10 +19960,6 @@
    "sourceUrl": "https://finance.yahoo.com/quote/%5EVIX/history",
    "note": "This is the daily closing price of the CBOE Volatility Index (VIX). When it rises, it is read as an increase in expected volatility.",
    "points": [
-    [
-     "2025-11-24",
-     20.52
-    ],
     [
      "2025-11-25",
      18.56
@@ -21066,7 +21066,11 @@
     ],
     [
      "2026-12-29",
-     15.73
+     15.55
+    ],
+    [
+     "2026-12-30",
+     15.72
     ]
    ]
   },
@@ -21081,10 +21085,6 @@
    "sourceUrl": "https://finance.yahoo.com/quote/%5EKS11/history",
    "note": "This is the daily closing price of the KOSPI index.",
    "points": [
-    [
-     "2025-11-24",
-     3846.0601
-    ],
     [
      "2025-11-25",
      3857.78
@@ -22156,6 +22156,10 @@
     [
      "2026-12-29",
      5238.4399
+    ],
+    [
+     "2026-12-30",
+     5177.7998
     ]
    ]
   },
@@ -22170,10 +22174,6 @@
    "sourceUrl": "https://finance.yahoo.com/quote/%5EKQ11/history",
    "note": "This is the daily closing price of the KOSDAQ market index.",
    "points": [
-    [
-     "2025-11-24",
-     856.44
-    ],
     [
      "2025-11-25",
      856.03
@@ -23245,6 +23245,10 @@
     [
      "2026-12-29",
      761.8
+    ],
+    [
+     "2026-12-30",
+     779.11
     ]
    ]
   },
@@ -24326,6 +24330,10 @@
     [
      "2026-12-29",
      60755.8086
+    ],
+    [
+     "2026-12-30",
+     61060.4609
     ]
    ]
   },
@@ -24340,10 +24348,6 @@
    "sourceUrl": "https://finance.yahoo.com/quote/000001.SS/history",
    "note": "This is the daily closing price of the Shanghai Stock Exchange Composite Index.",
    "points": [
-    [
-     "2025-11-24",
-     3836.7649
-    ],
     [
      "2025-11-25",
      3870.0229
@@ -25410,7 +25414,11 @@
     ],
     [
      "2026-12-29",
-     3562.5017
+     3562.502
+    ],
+    [
+     "2026-12-30",
+     3583.5686
     ]
    ]
   },
@@ -25425,10 +25433,6 @@
    "sourceUrl": "https://finance.yahoo.com/quote/%5EGDAXI/history",
    "note": "Daily closing price of the German DAX 40 index.",
    "points": [
-    [
-     "2025-11-24",
-     23239.1797
-    ],
     [
      "2025-11-25",
      23464.6309
@@ -26531,7 +26535,11 @@
     ],
     [
      "2026-12-29",
-     26460.8008
+     26493.6406
+    ],
+    [
+     "2026-12-30",
+     26609.9102
     ]
    ]
   },
@@ -26546,10 +26554,6 @@
    "sourceUrl": "https://finance.yahoo.com/quote/%5EFTSE/history",
    "note": "Daily closing price of the UK FTSE 100 index.",
    "points": [
-    [
-     "2025-11-24",
-     9534.9004
-    ],
     [
      "2025-11-25",
      9609.5
@@ -27652,7 +27656,11 @@
     ],
     [
      "2026-12-29",
-     10949.1396
+     10945.5
+    ],
+    [
+     "2026-12-30",
+     10973.29
     ]
    ]
   },
@@ -27667,10 +27675,6 @@
    "sourceUrl": "https://finance.yahoo.com/quote/NG%3DF/history",
    "note": "NYMEX natural gas closing price for consecutive months.",
    "points": [
-    [
-     "2025-11-24",
-     4.549
-    ],
     [
      "2025-11-25",
      4.424
@@ -28765,7 +28769,11 @@
     ],
     [
      "2026-12-29",
-     2.755
+     3.08
+    ],
+    [
+     "2026-12-30",
+     2.719
     ]
    ]
   },
@@ -28780,10 +28788,6 @@
    "sourceUrl": "https://finance.yahoo.com/quote/RB%3DF/history",
    "note": "NYMEX Reformulated Unleaded Gasoline (RBOB) closing price for the previous month.",
    "points": [
-    [
-     "2025-11-24",
-     1.8966
-    ],
     [
      "2025-11-25",
      1.8572
@@ -29878,7 +29882,11 @@
     ],
     [
      "2026-12-29",
-     2.4686
+     2.4194
+    ],
+    [
+     "2026-12-30",
+     2.4227
     ]
    ]
   },
@@ -29893,10 +29901,6 @@
    "sourceUrl": "https://finance.yahoo.com/quote/HO%3DF/history",
    "note": "NYMEX heating oil (low-oil diesel) closing price for consecutive months.",
    "points": [
-    [
-     "2025-11-24",
-     2.4061
-    ],
     [
      "2025-11-25",
      2.3538
@@ -30991,7 +30995,11 @@
     ],
     [
      "2026-12-29",
-     3.2039
+     3.0788
+    ],
+    [
+     "2026-12-30",
+     3.0662
     ]
    ]
   },
@@ -31006,10 +31014,6 @@
    "sourceUrl": "https://finance.yahoo.com/quote/PL%3DF/history",
    "note": "NYMEX platinum close monthly consecutive closing price. Futures price range is the same as the value in the table.",
    "points": [
-    [
-     "2025-11-24",
-     1542.5
-    ],
     [
      "2025-11-25",
      1556.9
@@ -32104,7 +32108,11 @@
     ],
     [
      "2026-12-29",
-     1445.6
+     1391.9
+    ],
+    [
+     "2026-12-30",
+     1385.0
     ]
    ]
   },
@@ -32119,10 +32127,6 @@
    "sourceUrl": "https://finance.yahoo.com/quote/PA%3DF/history",
    "note": "NYMEX Palladium consecutive closing prices for nearby months.",
    "points": [
-    [
-     "2025-11-24",
-     1403.1
-    ],
     [
      "2025-11-25",
      1402.2
@@ -33217,7 +33221,11 @@
     ],
     [
      "2026-12-29",
-     964.5
+     913.0
+    ],
+    [
+     "2026-12-30",
+     907.0
     ]
    ]
   },
@@ -33232,10 +33240,6 @@
    "sourceUrl": "https://finance.yahoo.com/quote/SB%3DF/history",
    "note": "ICE raw sugar No. 11 consecutive closing price for the previous month (cents/pound).",
    "points": [
-    [
-     "2025-11-24",
-     14.82
-    ],
     [
      "2025-11-25",
      14.91
@@ -34330,7 +34334,11 @@
     ],
     [
      "2026-12-29",
-     17.13
+     17.17
+    ],
+    [
+     "2026-12-30",
+     17.19
     ]
    ]
   },
@@ -34345,10 +34353,6 @@
    "sourceUrl": "https://finance.yahoo.com/quote/KC%3DF/history",
    "note": "ICE Arabica coffee closing price for the previous consecutive month (cents/pound).",
    "points": [
-    [
-     "2025-11-24",
-     407.45
-    ],
     [
      "2025-11-25",
      414.2
@@ -35440,6 +35444,10 @@
     [
      "2026-12-28",
      287.8
+    ],
+    [
+     "2026-12-29",
+     282.85
     ]
    ]
   },
@@ -36569,10 +36577,6 @@
    "note": "ICE Cotton No. 2 consecutive closing prices in cents/pound.",
    "points": [
     [
-     "2025-11-24",
-     61.44
-    ],
-    [
      "2025-11-25",
      62.43
     ],
@@ -37666,7 +37670,11 @@
     ],
     [
      "2026-12-29",
-     84.28
+     83.03
+    ],
+    [
+     "2026-12-30",
+     83.3
     ]
    ]
   },
@@ -37681,10 +37689,6 @@
    "sourceUrl": "https://finance.yahoo.com/quote/DX-Y.NYB/history",
    "note": "Daily closing price for ICE Dollar Index futures.",
    "points": [
-    [
-     "2025-11-24",
-     100.14
-    ],
     [
      "2025-11-25",
      99.66
@@ -38779,7 +38783,11 @@
     ],
     [
      "2026-12-29",
-     106.357
+     106.81
+    ],
+    [
+     "2026-12-30",
+     106.904
     ]
    ]
   },
@@ -38794,10 +38802,6 @@
    "sourceUrl": "https://finance.yahoo.com/quote/EURUSD%3DX/history",
    "note": "Market exchange rate closing price. The values ​​in the table are also 24-hour market rates.",
    "points": [
-    [
-     "2025-11-24",
-     1.1508
-    ],
     [
      "2025-11-25",
      1.152
@@ -39928,7 +39932,11 @@
     ],
     [
      "2026-12-29",
-     1.068
+     1.0676
+    ],
+    [
+     "2026-12-30",
+     1.0611
     ]
    ]
   },
@@ -39943,10 +39951,6 @@
    "sourceUrl": "https://finance.yahoo.com/quote/USDJPY%3DX/history",
    "note": "Market exchange rate closing price. The won and yen in the table are based on Hana Bank regulations, so the standards are different.",
    "points": [
-    [
-     "2025-11-24",
-     156.688
-    ],
     [
      "2025-11-25",
      156.939
@@ -41077,7 +41081,11 @@
     ],
     [
      "2026-12-29",
-     162.69
+     162.583
+    ],
+    [
+     "2026-12-30",
+     162.468
     ]
    ]
   },
@@ -41092,10 +41100,6 @@
    "sourceUrl": "https://finance.yahoo.com/quote/USDCNY%3DX/history",
    "note": "Market exchange rate closing price. The won and yuan in the table are based on Hana Bank regulations, so the standards are different.",
    "points": [
-    [
-     "2025-11-24",
-     7.1066
-    ],
     [
      "2025-11-25",
      7.1022
@@ -42226,7 +42230,11 @@
     ],
     [
      "2026-12-29",
-     6.6712
+     6.7052
+    ],
+    [
+     "2026-12-30",
+     6.6524
     ]
    ]
   },
@@ -42241,10 +42249,6 @@
    "sourceUrl": "https://finance.yahoo.com/quote/KRW%3DX/history",
    "note": "Won per 100 yen. It was calculated using the market exchange rate (USD/KRW ÷ USD/JPY × 100), and the values ​​in the table are announced by the Export-Import Bank of Korea.",
    "points": [
-    [
-     "2025-11-24",
-     936.7213
-    ],
     [
      "2025-11-25",
      939.7664
@@ -43375,7 +43379,11 @@
     ],
     [
      "2026-12-29",
-     817.223
+     822.4354
+    ],
+    [
+     "2026-12-30",
+     820.0568
     ]
    ]
   },
@@ -43390,10 +43398,6 @@
    "sourceUrl": "https://finance.yahoo.com/quote/KRW%3DX/history",
    "note": "Yuan Tang Won. It was calculated based on the market exchange rate (USD/KRW ÷ USD/CNY), and the values ​​in the table are announced by the Export-Import Bank.",
    "points": [
-    [
-     "2025-11-24",
-     206.5306
-    ],
     [
      "2025-11-25",
      207.6624
@@ -44524,7 +44528,11 @@
     ],
     [
      "2026-12-29",
-     199.2955
+     199.4184
+    ],
+    [
+     "2026-12-30",
+     200.2781
     ]
    ]
   },
@@ -44539,10 +44547,6 @@
    "sourceUrl": "https://finance.yahoo.com/quote/EURKRW%3DX/history",
    "note": "Market rate (24 hours) daily closing price. The values ​​in the table are the trading base rates announced by Hana Bank, so the announcement times and standards are different.",
    "points": [
-    [
-     "2025-11-24",
-     1690.3900146484375
-    ],
     [
      "2025-11-25",
      1699.4000244140625
@@ -45673,7 +45677,11 @@
     ],
     [
      "2026-12-29",
-     1419.0
+     1426.75
+    ],
+    [
+     "2026-12-30",
+     1412.800048828125
     ]
    ]
   },
@@ -45688,10 +45696,6 @@
    "sourceUrl": "https://finance.yahoo.com/quote/GBPKRW%3DX/history",
    "note": "Market rate (24 hours) daily closing price. The values ​​in the table are the trading base rates announced by Hana Bank, so the announcement times and standards are different.",
    "points": [
-    [
-     "2025-11-24",
-     1922.0811767578125
-    ],
     [
      "2025-11-25",
      1933.080810546875
@@ -46822,7 +46826,11 @@
     ],
     [
      "2026-12-29",
-     1700.0899658203125
+     1708.450439453125
+    ],
+    [
+     "2026-12-30",
+     1691.949951171875
     ]
    ]
   },
@@ -46837,10 +46845,6 @@
    "sourceUrl": "https://finance.yahoo.com/quote/AUDKRW%3DX/history",
    "note": "Market rate (24 hours) daily closing price. The values ​​in the table are the trading base rates announced by Hana Bank, so the announcement times and standards are different.",
    "points": [
-    [
-     "2025-11-24",
-     948.395751953125
-    ],
     [
      "2025-11-25",
      953.7222290039062
@@ -47971,7 +47975,11 @@
     ],
     [
      "2026-12-29",
-     867.9500122070312
+     870.8987426757812
+    ],
+    [
+     "2026-12-30",
+     863.6699829101562
     ]
    ]
   },
@@ -47986,10 +47994,6 @@
    "sourceUrl": "https://finance.yahoo.com/quote/CADKRW%3DX/history",
    "note": "Market rate (24 hours) daily closing price. The values ​​in the table are the trading base rates announced by Hana Bank, so the announcement times and standards are different.",
    "points": [
-    [
-     "2025-11-24",
-     1041.28662109375
-    ],
     [
      "2025-11-25",
      1045.4444580078125
@@ -49120,7 +49124,11 @@
     ],
     [
      "2026-12-29",
-     926.5800170898438
+     931.7381591796875
+    ],
+    [
+     "2026-12-30",
+     923.3599853515625
     ]
    ]
   },
@@ -49135,10 +49143,6 @@
    "sourceUrl": "https://finance.yahoo.com/quote/CHFKRW%3DX/history",
    "note": "Market rate (24 hours) daily closing price. The values ​​in the table are the trading base rates announced by Hana Bank, so the announcement times and standards are different.",
    "points": [
-    [
-     "2025-11-24",
-     1814.7568359375
-    ],
     [
      "2025-11-25",
      1824.1361083984375
@@ -50269,7 +50273,11 @@
     ],
     [
      "2026-12-29",
-     1539.510009765625
+     1546.174072265625
+    ],
+    [
+     "2026-12-30",
+     1535.5999755859375
     ]
    ]
   },
@@ -50284,10 +50292,6 @@
    "sourceUrl": "https://finance.sina.com.cn/futures/quotes/CU0.shtml",
    "note": "This is the daily closing price of the Shanghai Futures Exchange copper main contract.",
    "points": [
-    [
-     "2025-11-24",
-     86080.0
-    ],
     [
      "2025-11-25",
      86600.0
@@ -51355,6 +51359,10 @@
     [
      "2026-12-29",
      91720.0
+    ],
+    [
+     "2026-12-30",
+     91680.0
     ]
    ]
   },
@@ -51369,10 +51377,6 @@
    "sourceUrl": "https://finance.sina.com.cn/futures/quotes/AL0.shtml",
    "note": "This is the daily closing price of the aluminum main contract of the Shanghai Futures Exchange.",
    "points": [
-    [
-     "2025-11-24",
-     21380.0
-    ],
     [
      "2025-11-25",
      21465.0
@@ -52440,6 +52444,10 @@
     [
      "2026-12-29",
      17870.0
+    ],
+    [
+     "2026-12-30",
+     17625.0
     ]
    ]
   },
@@ -52454,10 +52462,6 @@
    "sourceUrl": "https://finance.sina.com.cn/futures/quotes/SC0.shtml",
    "note": "This is the daily closing price of the Shanghai International Energy Exchange (INE) crude oil main contract.",
    "points": [
-    [
-     "2025-11-24",
-     447.9
-    ],
     [
      "2025-11-25",
      448.6
@@ -53525,6 +53529,10 @@
     [
      "2026-12-29",
      577.8
+    ],
+    [
+     "2026-12-30",
+     555.8
     ]
    ]
   },
@@ -53539,10 +53547,6 @@
    "sourceUrl": "https://finance.sina.com.cn/futures/quotes/PP0.shtml",
    "note": "This is the daily closing price of the Dalian Commodity Exchange’s PP main contract.",
    "points": [
-    [
-     "2025-11-24",
-     6372.0
-    ],
     [
      "2025-11-25",
      6317.0
@@ -54610,6 +54614,10 @@
     [
      "2026-12-29",
      8536.0
+    ],
+    [
+     "2026-12-30",
+     8273.0
     ]
    ]
   },
@@ -54624,10 +54632,6 @@
    "sourceUrl": "https://finance.sina.com.cn/futures/quotes/L0.shtml",
    "note": "This is the daily closing price of the Dalian Commodity Exchange’s LLDPE flagship contract.",
    "points": [
-    [
-     "2025-11-24",
-     6793.0
-    ],
     [
      "2025-11-25",
      6762.0
@@ -55695,6 +55699,10 @@
     [
      "2026-12-29",
      8065.0
+    ],
+    [
+     "2026-12-30",
+     7893.0
     ]
    ]
   },
@@ -55709,10 +55717,6 @@
    "sourceUrl": "https://finance.sina.com.cn/futures/quotes/V0.shtml",
    "note": "This is the daily closing price of the Dalian Commodity Exchange’s PVC main contract.",
    "points": [
-    [
-     "2025-11-24",
-     4496.0
-    ],
     [
      "2025-11-25",
      4491.0
@@ -56780,6 +56784,10 @@
     [
      "2026-12-29",
      5310.0
+    ],
+    [
+     "2026-12-30",
+     5365.0
     ]
    ]
   },
@@ -56794,10 +56802,6 @@
    "sourceUrl": "https://finance.sina.com.cn/futures/quotes/EG0.shtml",
    "note": "This is the daily closing price of the Dalian Commodity Exchange EG main contract.",
    "points": [
-    [
-     "2025-11-24",
-     3884.0
-    ],
     [
      "2025-11-25",
      3873.0
@@ -57865,6 +57869,10 @@
     [
      "2026-12-29",
      4893.0
+    ],
+    [
+     "2026-12-30",
+     4786.0
     ]
    ]
   },
@@ -57879,10 +57887,6 @@
    "sourceUrl": "https://finance.sina.com.cn/futures/quotes/TA0.shtml",
    "note": "This is the daily closing price of the Zhengzhou Commodity Exchange PTA main contract.",
    "points": [
-    [
-     "2025-11-24",
-     4680.0
-    ],
     [
      "2025-11-25",
      4656.0
@@ -58950,6 +58954,10 @@
     [
      "2026-12-29",
      5930.0
+    ],
+    [
+     "2026-12-30",
+     5862.0
     ]
    ]
   },
@@ -58964,10 +58972,6 @@
    "sourceUrl": "https://finance.sina.com.cn/futures/quotes/MA0.shtml",
    "note": "This is the daily closing price of the methanol main contract on the Zhengzhou Commodity Exchange.",
    "points": [
-    [
-     "2025-11-24",
-     2077.0
-    ],
     [
      "2025-11-25",
      2067.0
@@ -60035,6 +60039,10 @@
     [
      "2026-12-29",
      3250.0
+    ],
+    [
+     "2026-12-30",
+     3109.0
     ]
    ]
   }

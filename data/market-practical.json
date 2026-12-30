@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T11:10:00+09:00",
+  "updatedAt": "2026-12-29T11:10:00+09:00",
   "customs": {
     "agency": "관세청 수출입무역통계",
     "sourceUrl": "https://tradedata.go.kr/cts/index.do",
@@ -94,7 +94,7 @@
     ]
   },
   "china": {
-    "asOf": "2026-12-28",
+    "asOf": "2026-12-29",
     "items": [
       {
         "id": "pc",
@@ -102,17 +102,17 @@
         "day": 0.0,
         "week": 0.7,
         "month": -8.13,
-        "date": "2026-12-28",
+        "date": "2026-12-29",
         "src": "SunSirs 100대 원자재 현물 (일반 등급)",
         "url": "https://www.sunsirs.com/uk/sectors-15.html"
       },
       {
         "id": "abs",
-        "price": "12,366.67",
-        "day": 2.34,
+        "price": "12,400.00",
+        "day": 0.27,
         "week": -1.01,
         "month": -9.73,
-        "date": "2026-12-28",
+        "date": "2026-12-29",
         "monthBasis": "11/1 12,850 대비",
         "src": "SunSirs 현물 + 100ppi ABS 기준가",
         "url": "https://abs.100ppi.com/kx/list---1.html"
@@ -123,17 +123,17 @@
         "day": 0.0,
         "week": 1.63,
         "month": -13.82,
-        "date": "2026-12-28",
+        "date": "2026-12-29",
         "src": "SunSirs 100대 원자재 현물 (일반 등급)",
         "url": "https://www.sunsirs.com/uk/sectors-15.html"
       },
       {
         "id": "pa66",
         "price": "17,766.67",
-        "day": -0.93,
+        "day": 0.0,
         "week": 0.0,
         "month": -4.36,
-        "date": "2026-12-28",
+        "date": "2026-12-29",
         "src": "SunSirs 100대 원자재 현물 (일반 등급)",
         "url": "https://www.sunsirs.com/uk/sectors-15.html"
       },
@@ -214,7 +214,7 @@
     }
   },
   "chinaIndustry": {
-    "asOf": "2026-12-29",
+    "asOf": "2026-12-30",
     "sourceUrl": "https://www.100ppi.com/ppi/",
     "excluded": [
       "ABS",
@@ -262,63 +262,78 @@
         "zh": "能源",
         "listUrl": "https://www.100ppi.com/mprice/mlist-1-11-1.html",
         "dailyUrl": "https://top.100ppi.com/zdb/detail-day---11.html",
-        "date": "2026-12-29",
+        "date": "2026-12-30",
         "total": 15,
-        "up": 9,
-        "down": 2,
+        "up": 6,
+        "down": 5,
         "flat": 4,
-        "avg": 0.58,
+        "avg": -0.25,
         "gainers": [
           {
             "name": "汽油",
             "url": "https://www.100ppi.com/vane/detail-437.html",
-            "price": "8,995.00",
+            "price": "9,060.43",
             "unit": "CNY/t",
-            "day": 1.37
-          },
-          {
-            "name": "燃料油380CST",
-            "url": "https://www.100ppi.com/vane/detail-1310.html",
-            "price": "668.00",
-            "unit": "USD/t",
-            "day": 1.37
-          },
-          {
-            "name": "石油焦",
-            "url": "https://www.100ppi.com/vane/detail-947.html",
-            "price": "3,124.75",
-            "unit": "CNY/t",
-            "day": 0.81
+            "day": 0.73
           },
           {
             "name": "动力煤",
             "url": "https://www.100ppi.com/vane/detail-369.html",
-            "price": "1,130.25",
+            "price": "1,138.00",
             "unit": "CNY/t",
-            "day": 0.67
+            "day": 0.69
+          },
+          {
+            "name": "柴油",
+            "url": "https://www.100ppi.com/vane/detail-490.html",
+            "price": "7,422.57",
+            "unit": "CNY/t",
+            "day": 0.68
+          },
+          {
+            "name": "燃料油",
+            "url": "https://www.100ppi.com/vane/detail-387.html",
+            "price": "6,825.00",
+            "unit": "CNY/t",
+            "day": 0.37
           }
         ],
-        "losers": [],
+        "losers": [
+          {
+            "name": "燃料油380CST",
+            "url": "https://www.100ppi.com/vane/detail-1310.html",
+            "price": "660.00",
+            "unit": "USD/t",
+            "day": -1.2
+          },
+          {
+            "name": "石油焦",
+            "url": "https://www.100ppi.com/vane/detail-947.html",
+            "price": "3,114.75",
+            "unit": "CNY/t",
+            "day": -0.32
+          }
+        ],
         "week": [
           {
             "name": "液化天然气",
-            "price": "7,730.00",
-            "week": 24.72
-          },
-          {
-            "name": "燃料油380CST",
-            "price": "659.00",
-            "week": -4.77
-          },
-          {
-            "name": "动力煤",
-            "price": "1,122.75",
-            "week": 4.66
+            "price": "7,896.00",
+            "week": 22.95
           },
           {
             "name": "石脑油",
-            "price": "8,275.00",
-            "week": 3.89
+            "price": "8,505.00",
+            "week": 5.0
+          },
+          {
+            "name": "动力煤",
+            "price": "1,130.25",
+            "week": 4.39
+          },
+          {
+            "name": "汽油",
+            "price": "8,995.00",
+            "week": 3.8
           }
         ]
       },
@@ -326,70 +341,70 @@
         "zh": "化工",
         "listUrl": "https://www.100ppi.com/mprice/mlist-1-14-1.html",
         "dailyUrl": "https://top.100ppi.com/zdb/detail-day---14.html",
-        "date": "2026-12-29",
+        "date": "2026-12-30",
         "total": 323,
-        "up": 27,
-        "down": 20,
-        "flat": 276,
-        "avg": 0.06,
+        "up": 19,
+        "down": 22,
+        "flat": 282,
+        "avg": -0.03,
         "gainers": [
-          {
-            "name": "甲酸",
-            "url": "https://www.100ppi.com/vane/detail-1302.html",
-            "price": "2,200.00",
-            "unit": "CNY/t",
-            "day": 4.76
-          },
-          {
-            "name": "苯胺",
-            "url": "https://www.100ppi.com/vane/detail-258.html",
-            "price": "12,400.00",
-            "unit": "CNY/t",
-            "day": 3.33
-          },
           {
             "name": "DBP",
             "url": "https://www.100ppi.com/vane/detail-1346.html",
-            "price": "9,918.33",
+            "price": "10,151.67",
             "unit": "CNY/t",
-            "day": 3.12
+            "day": 2.35
           },
           {
-            "name": "碳酸二甲酯",
-            "url": "https://www.100ppi.com/vane/detail-1333.html",
-            "price": "4,800.00",
+            "name": "正丁醇(工业级)",
+            "url": "https://www.100ppi.com/vane/detail-468.html",
+            "price": "7,333.33",
             "unit": "CNY/t",
-            "day": 2.86
+            "day": 2.33
+          },
+          {
+            "name": "磷酸(湿法)",
+            "url": "https://www.100ppi.com/vane/detail-1367.html",
+            "price": "7,816.67",
+            "unit": "CNY/t",
+            "day": 2.18
+          },
+          {
+            "name": "混二甲苯",
+            "url": "https://www.100ppi.com/vane/detail-1222.html",
+            "price": "6,950.00",
+            "unit": "CNY/t",
+            "day": 1.46
           }
         ],
         "losers": [
           {
+            "name": "环氧乙烷",
+            "url": "https://www.100ppi.com/vane/detail-856.html",
+            "price": "7,500.00",
+            "unit": "CNY/t",
+            "day": -8.54
+          },
+          {
+            "name": "次氯酸钠",
+            "url": "https://www.100ppi.com/vane/detail-1466.html",
+            "price": "420.00",
+            "unit": "CNY/t",
+            "day": -4.55
+          },
+          {
             "name": "七水硫酸亚铁",
             "url": "https://www.100ppi.com/vane/detail-1765.html",
-            "price": "1,007.50",
+            "price": "980.00",
             "unit": "CNY/t",
-            "day": -2.89
+            "day": -2.73
           },
           {
-            "name": "二氯甲烷",
-            "url": "https://www.100ppi.com/vane/detail-939.html",
-            "price": "2,562.50",
+            "name": "葡萄糖酸钠",
+            "url": "https://www.100ppi.com/vane/detail-1473.html",
+            "price": "4,333.33",
             "unit": "CNY/t",
-            "day": -2.57
-          },
-          {
-            "name": "氢氟酸",
-            "url": "https://www.100ppi.com/vane/detail-123.html",
-            "price": "14,460.00",
-            "unit": "CNY/t",
-            "day": -2.23
-          },
-          {
-            "name": "烧碱",
-            "url": "https://www.100ppi.com/vane/detail-368.html",
-            "price": "588.00",
-            "unit": "CNY/t",
-            "day": -1.67
+            "day": -2.26
           }
         ],
         "week": [
@@ -404,14 +419,14 @@
             "week": -13.41
           },
           {
-            "name": "硫酸",
-            "price": "962.50",
-            "week": -10.67
+            "name": "苯胺",
+            "price": "12,400.00",
+            "week": 9.73
           },
           {
-            "name": "苯胺",
-            "price": "12,000.00",
-            "week": 9.09
+            "name": "硫酸",
+            "price": "962.50",
+            "week": -9.62
           }
         ]
       },
@@ -419,63 +434,71 @@
         "zh": "橡塑",
         "listUrl": "https://www.100ppi.com/mprice/mlist-1-15-1.html",
         "dailyUrl": "https://top.100ppi.com/zdb/detail-day---15.html",
-        "date": "2026-12-29",
+        "date": "2026-12-30",
         "total": 19,
-        "up": 9,
-        "down": 1,
+        "up": 7,
+        "down": 3,
         "flat": 9,
-        "avg": 0.3,
+        "avg": 0.18,
         "gainers": [
           {
             "name": "顺丁橡胶",
             "url": "https://www.100ppi.com/vane/detail-358.html",
-            "price": "18,990.00",
+            "price": "19,110.00",
             "unit": "CNY/t",
-            "day": 1.12
+            "day": 0.63
           },
           {
-            "name": "丁腈橡胶",
-            "url": "https://www.100ppi.com/vane/detail-893.html",
-            "price": "18,325.00",
+            "name": "EVA",
+            "url": "https://www.100ppi.com/vane/detail-1326.html",
+            "price": "10,716.67",
             "unit": "CNY/t",
-            "day": 0.96
-          },
-          {
-            "name": "天然橡胶",
-            "url": "https://www.100ppi.com/vane/detail-586.html",
-            "price": "20,258.33",
-            "unit": "CNY/t",
-            "day": 0.66
+            "day": 0.63
           },
           {
             "name": "丁苯橡胶",
             "url": "https://www.100ppi.com/vane/detail-388.html",
-            "price": "17,691.67",
+            "price": "17,775.00",
             "unit": "CNY/t",
-            "day": 0.14
+            "day": 0.47
+          },
+          {
+            "name": "天然橡胶",
+            "url": "https://www.100ppi.com/vane/detail-586.html",
+            "price": "20,341.67",
+            "unit": "CNY/t",
+            "day": 0.41
           }
         ],
-        "losers": [],
+        "losers": [
+          {
+            "name": "PET",
+            "url": "https://www.100ppi.com/vane/detail-173.html",
+            "price": "8,356.67",
+            "unit": "CNY/t",
+            "day": -0.25
+          }
+        ],
         "week": [
           {
             "name": "丁苯橡胶",
-            "price": "17,666.67",
-            "week": 6.11
+            "price": "17,691.67",
+            "week": 6.26
           },
           {
             "name": "顺丁橡胶",
-            "price": "18,780.00",
-            "week": 4.51
+            "price": "18,990.00",
+            "week": 5.68
           },
           {
-            "name": "PVC",
-            "price": "5,170.00",
-            "week": 2.99
+            "name": "LLDPE",
+            "price": "10,046.67",
+            "week": 2.78
           },
           {
-            "name": "EPS",
-            "price": "10,625.00",
-            "week": -2.75
+            "name": "HDPE",
+            "price": "10,075.00",
+            "week": 2.54
           }
         ]
       },
@@ -483,48 +506,49 @@
         "zh": "纺织",
         "listUrl": "https://www.100ppi.com/mprice/mlist-1-16-1.html",
         "dailyUrl": "https://top.100ppi.com/zdb/detail-day---16.html",
-        "date": "2026-12-29",
+        "date": "2026-12-30",
         "total": 17,
         "up": 1,
-        "down": 5,
-        "flat": 11,
-        "avg": -0.18,
-        "gainers": [],
+        "down": 4,
+        "flat": 12,
+        "avg": -0.1,
+        "gainers": [
+          {
+            "name": "丙烯腈",
+            "url": "https://www.100ppi.com/vane/detail-1324.html",
+            "price": "10,033.33",
+            "unit": "CNY/t",
+            "day": 0.2
+          }
+        ],
         "losers": [
           {
-            "name": "皮棉",
-            "url": "https://www.100ppi.com/vane/detail-344.html",
-            "price": "15,910.33",
+            "name": "涤纶短纤",
+            "url": "https://www.100ppi.com/vane/detail-976.html",
+            "price": "8,281.17",
             "unit": "CNY/t",
-            "day": -2.19
+            "day": -0.69
           },
           {
             "name": "生丝",
             "url": "https://www.100ppi.com/vane/detail-322.html",
-            "price": "438,900.00",
+            "price": "435,900.00",
             "unit": "CNY/t",
-            "day": -0.48
+            "day": -0.68
           },
           {
-            "name": "涤纶POY",
-            "url": "https://www.100ppi.com/vane/detail-1006.html",
-            "price": "8,906.67",
+            "name": "皮棉",
+            "url": "https://www.100ppi.com/vane/detail-344.html",
+            "price": "15,841.00",
             "unit": "CNY/t",
-            "day": -0.37
-          },
-          {
-            "name": "涤纶FDY",
-            "url": "https://www.100ppi.com/vane/detail-1005.html",
-            "price": "9,070.00",
-            "unit": "CNY/t",
-            "day": -0.18
+            "day": -0.44
           }
         ],
         "week": [
           {
             "name": "皮棉",
-            "price": "16,267.17",
-            "week": -2.99
+            "price": "15,910.33",
+            "week": -5.4
           },
           {
             "name": "锦纶POY",
@@ -539,7 +563,7 @@
           {
             "name": "涤纶短纤",
             "price": "8,338.92",
-            "week": -1.32
+            "week": -1.26
           }
         ]
       },
@@ -547,78 +571,71 @@
         "zh": "有色",
         "listUrl": "https://www.100ppi.com/mprice/mlist-1-12-1.html",
         "dailyUrl": "https://top.100ppi.com/zdb/detail-day---12.html",
-        "date": "2026-12-29",
+        "date": "2026-12-30",
         "total": 29,
-        "up": 4,
-        "down": 14,
-        "flat": 11,
-        "avg": -0.4,
+        "up": 3,
+        "down": 11,
+        "flat": 15,
+        "avg": -0.48,
         "gainers": [
           {
-            "name": "镝铁合金",
-            "url": "https://www.100ppi.com/vane/detail-311.html",
-            "price": "1,355,000.00",
+            "name": "镁",
+            "url": "https://www.100ppi.com/vane/detail-766.html",
+            "price": "16,000.00",
             "unit": "CNY/t",
-            "day": 0.37
-          },
-          {
-            "name": "氧化镝",
-            "url": "https://www.100ppi.com/vane/detail-309.html",
-            "price": "1,390,000.00",
-            "unit": "CNY/t",
-            "day": 0.36
+            "day": 0.63
           }
         ],
         "losers": [
           {
-            "name": "仲钨酸铵",
-            "url": "https://www.100ppi.com/vane/detail-1767.html",
-            "price": "566,666.69",
+            "name": "氧化镝",
+            "url": "https://www.100ppi.com/vane/detail-309.html",
+            "price": "1,385,000.00",
             "unit": "CNY/t",
-            "day": -1.16
+            "day": -0.36
           },
           {
-            "name": "黑钨精矿",
-            "url": "https://www.100ppi.com/vane/detail-1769.html",
-            "price": "378,666.66",
+            "name": "镨钕氧化物",
+            "url": "https://www.100ppi.com/vane/detail-711.html",
+            "price": "727,500.00",
             "unit": "CNY/t",
-            "day": -0.87
+            "day": -0.34
           },
           {
-            "name": "白钨精矿",
-            "url": "https://www.100ppi.com/vane/detail-1768.html",
-            "price": "377,666.66",
+            "name": "镨钕合金",
+            "url": "https://www.100ppi.com/vane/detail-310.html",
+            "price": "887,500.00",
             "unit": "CNY/t",
-            "day": -0.87
+            "day": -0.28
           },
           {
-            "name": "锑",
-            "url": "https://www.100ppi.com/vane/detail-909.html",
-            "price": "92,000.00",
+            "name": "钴",
+            "url": "https://www.100ppi.com/vane/detail-602.html",
+            "price": "317,600.00",
             "unit": "CNY/t",
-            "day": -0.54
+            "day": -0.13
           }
         ],
         "week": [
           {
             "name": "铝",
-            "price": "18,546.67",
+            "price": "18,443.33",
             "week": -6.46
           },
           {
-            "name": "镝铁合金",
-            "price": "1,350,000.00",
-            "week": -3.91
+            "name": "锡",
+            "price": "314,650.00",
+            "week": -5.04
           },
           {
             "name": "白钨精矿",
-            "price": "381,000.00",
-            "week": -3.79
+            "price": "377,666.66",
+            "week": -4.23
           },
           {
             "name": "黑钨精矿",
-            "price": "382,000.00",
-            "week": -3.78
+            "price": "378,666.66",
+            "week": -4.22
           }
         ]
       },
@@ -626,71 +643,78 @@
         "zh": "钢铁",
         "listUrl": "https://www.100ppi.com/mprice/mlist-1-13-1.html",
         "dailyUrl": "https://top.100ppi.com/zdb/detail-day---13.html",
-        "date": "2026-12-29",
+        "date": "2026-12-30",
         "total": 17,
-        "up": 1,
-        "down": 8,
-        "flat": 8,
-        "avg": -0.16,
+        "up": 2,
+        "down": 9,
+        "flat": 6,
+        "avg": -0.19,
         "gainers": [
+          {
+            "name": "锰硅",
+            "url": "https://www.100ppi.com/vane/detail-1155.html",
+            "price": "5,770.00",
+            "unit": "CNY/t",
+            "day": 0.35
+          },
           {
             "name": "废钢",
             "url": "https://www.100ppi.com/vane/detail-1307.html",
-            "price": "2,263.50",
+            "price": "2,265.17",
             "unit": "CNY/t",
-            "day": 0.22
+            "day": 0.07
           }
         ],
         "losers": [
           {
-            "name": "热轧板卷",
-            "url": "https://www.100ppi.com/vane/detail-195.html",
-            "price": "3,100.00",
-            "unit": "CNY/t",
-            "day": -0.96
-          },
-          {
             "name": "铁矿石(澳)",
             "url": "https://www.100ppi.com/vane/detail-961.html",
-            "price": "651.89",
+            "price": "643.11",
             "unit": "CNY/t",
-            "day": -0.74
+            "day": -1.35
           },
           {
             "name": "线材",
             "url": "https://www.100ppi.com/vane/detail-740.html",
-            "price": "3,290.00",
+            "price": "3,272.50",
             "unit": "CNY/t",
-            "day": -0.3
+            "day": -0.53
           },
           {
             "name": "螺纹钢",
             "url": "https://www.100ppi.com/vane/detail-927.html",
-            "price": "3,047.00",
+            "price": "3,032.00",
             "unit": "CNY/t",
-            "day": -0.29
+            "day": -0.49
+          },
+          {
+            "name": "中厚板",
+            "url": "https://www.100ppi.com/vane/detail-257.html",
+            "price": "3,122.00",
+            "unit": "CNY/t",
+            "day": -0.32
           }
         ],
         "week": [
-          {
-            "name": "螺纹钢",
-            "price": "3,056.00",
-            "week": -0.88
-          },
-          {
-            "name": "硅铁",
-            "price": "5,584.29",
-            "week": 0.85
-          },
           {
             "name": "彩涂板",
             "price": "6,300.00",
             "week": -0.79
           },
           {
-            "name": "铁矿石(澳)",
-            "price": "656.78",
-            "week": 0.67
+            "name": "线材",
+            "price": "3,290.00",
+            "week": -0.6
+          },
+          {
+            "name": "冷轧板",
+            "price": "3,605.00",
+            "week": 0.56
+          },
+          {
+            "name": "无缝管",
+            "price": "3,908.00",
+            "week": 0.51
           }
         ]
       },
@@ -770,85 +794,78 @@
         "zh": "农副",
         "listUrl": "https://www.100ppi.com/mprice/mlist-1-18-1.html",
         "dailyUrl": "https://top.100ppi.com/zdb/detail-day---18.html",
-        "date": "2026-12-29",
+        "date": "2026-12-30",
         "total": 11,
-        "up": 3,
+        "up": 2,
         "down": 5,
-        "flat": 3,
-        "avg": 0.06,
+        "flat": 4,
+        "avg": -0.01,
         "gainers": [
-          {
-            "name": "大豆油",
-            "url": "https://www.100ppi.com/vane/detail-403.html",
-            "price": "8,502.00",
-            "unit": "CNY/t",
-            "day": 1.05
-          },
-          {
-            "name": "菜籽油",
-            "url": "https://www.100ppi.com/vane/detail-810.html",
-            "price": "10,134.00",
-            "unit": "CNY/t",
-            "day": 0.7
-          },
           {
             "name": "棕榈油",
             "url": "https://www.100ppi.com/vane/detail-820.html",
-            "price": "8,840.00",
+            "price": "8,890.00",
             "unit": "CNY/t",
-            "day": 0.43
+            "day": 0.57
+          },
+          {
+            "name": "豆粕",
+            "url": "https://www.100ppi.com/vane/detail-312.html",
+            "price": "3,272.00",
+            "unit": "CNY/t",
+            "day": 0.18
           }
         ],
         "losers": [
           {
             "name": "生猪",
             "url": "https://www.100ppi.com/vane/detail-936.html",
-            "price": "9.72",
+            "price": "9.68",
             "unit": "CNY/kg",
-            "day": -1.02
-          },
-          {
-            "name": "菜籽粕",
-            "url": "https://www.100ppi.com/vane/detail-1014.html",
-            "price": "2,376.00",
-            "unit": "CNY/t",
-            "day": -0.25
+            "day": -0.41
           },
           {
             "name": "白糖",
             "url": "https://www.100ppi.com/vane/detail-564.html",
-            "price": "5,060.00",
+            "price": "5,053.33",
             "unit": "CNY/t",
-            "day": -0.07
+            "day": -0.13
           },
           {
-            "name": "豆粕",
-            "url": "https://www.100ppi.com/vane/detail-312.html",
-            "price": "3,266.00",
+            "name": "大豆油",
+            "url": "https://www.100ppi.com/vane/detail-403.html",
+            "price": "8,492.00",
             "unit": "CNY/t",
-            "day": -0.06
+            "day": -0.12
+          },
+          {
+            "name": "菜籽油",
+            "url": "https://www.100ppi.com/vane/detail-810.html",
+            "price": "10,124.00",
+            "unit": "CNY/t",
+            "day": -0.1
           }
         ],
         "week": [
           {
             "name": "大豆油",
-            "price": "8,414.00",
-            "week": -3.13
+            "price": "8,502.00",
+            "week": -1.89
           },
           {
             "name": "菜籽粕",
-            "price": "2,382.00",
-            "week": -1.41
+            "price": "2,376.00",
+            "week": -1.82
+          },
+          {
+            "name": "豆粕",
+            "price": "3,266.00",
+            "week": -1.39
           },
           {
             "name": "菜籽油",
-            "price": "10,064.00",
-            "week": -0.73
-          },
-          {
-            "name": "白糖",
-            "price": "5,063.33",
-            "week": -0.59
+            "price": "10,134.00",
+            "week": 0.78
           }
         ]
       }
@@ -857,32 +874,32 @@
       {
         "name": "大豆",
         "url": "https://www.100ppi.com/vane/detail-769.html",
-        "price": "5,084.00",
+        "price": "5,080.00",
         "unit": "CNY/t",
-        "day": 0.0,
+        "day": -0.08,
         "sector": "农副",
         "sectorUrl": "https://top.100ppi.com/zdb/detail-day---18.html",
-        "date": "2026-12-29"
+        "date": "2026-12-30"
       },
       {
         "name": "玉米",
         "url": "https://www.100ppi.com/vane/detail-274.html",
         "price": "2,168.57",
         "unit": "CNY/t",
-        "day": -0.07,
+        "day": 0.0,
         "sector": "农副",
         "sectorUrl": "https://top.100ppi.com/zdb/detail-day---18.html",
-        "date": "2026-12-29"
+        "date": "2026-12-30"
       },
       {
         "name": "丙烯",
         "url": "https://www.100ppi.com/vane/detail-505.html",
-        "price": "9,453.00",
+        "price": "9,455.50",
         "unit": "CNY/t",
-        "day": 0.67,
+        "day": 0.03,
         "sector": "化工",
         "sectorUrl": "https://top.100ppi.com/zdb/detail-day---14.html",
-        "date": "2026-12-29"
+        "date": "2026-12-30"
       },
       {
         "name": "乙二醇",
@@ -892,167 +909,167 @@
         "day": 0.0,
         "sector": "化工",
         "sectorUrl": "https://top.100ppi.com/zdb/detail-day---14.html",
-        "date": "2026-12-29"
+        "date": "2026-12-30"
       },
       {
         "name": "甲苯",
         "url": "https://www.100ppi.com/vane/detail-177.html",
-        "price": "6,810.00",
+        "price": "6,916.67",
         "unit": "CNY/t",
-        "day": 1.09,
+        "day": 1.57,
         "sector": "化工",
         "sectorUrl": "https://top.100ppi.com/zdb/detail-day---14.html",
-        "date": "2026-12-29"
+        "date": "2026-12-30"
       },
       {
         "name": "甲醇",
         "url": "https://www.100ppi.com/vane/detail-817.html",
-        "price": "3,718.00",
+        "price": "3,700.00",
         "unit": "CNY/t",
-        "day": -0.43,
+        "day": -0.48,
         "sector": "化工",
         "sectorUrl": "https://top.100ppi.com/zdb/detail-day---14.html",
-        "date": "2026-12-29"
+        "date": "2026-12-30"
       },
       {
         "name": "纯苯",
         "url": "https://www.100ppi.com/vane/detail-120.html",
-        "price": "8,077.50",
+        "price": "8,107.50",
         "unit": "CNY/t",
-        "day": 1.03,
+        "day": 0.37,
         "sector": "化工",
         "sectorUrl": "https://top.100ppi.com/zdb/detail-day---14.html",
-        "date": "2026-12-29"
+        "date": "2026-12-30"
       },
       {
         "name": "苯乙烯",
         "url": "https://www.100ppi.com/vane/detail-168.html",
-        "price": "9,070.00",
+        "price": "9,064.00",
         "unit": "CNY/t",
-        "day": 0.24,
+        "day": -0.07,
         "sector": "化工",
         "sectorUrl": "https://top.100ppi.com/zdb/detail-day---14.html",
-        "date": "2026-12-29"
+        "date": "2026-12-30"
       },
       {
         "name": "白银",
         "url": "https://www.100ppi.com/vane/detail-544.html",
-        "price": "10,013.67",
+        "price": "9,777.33",
         "unit": "CNY/kg",
-        "day": -0.5,
+        "day": -2.36,
         "sector": "有色",
         "sectorUrl": "https://top.100ppi.com/zdb/detail-day---12.html",
-        "date": "2026-12-29"
+        "date": "2026-12-30"
       },
       {
         "name": "铅",
         "url": "https://www.100ppi.com/vane/detail-379.html",
-        "price": "15,570.00",
+        "price": "15,580.00",
         "unit": "CNY/t",
-        "day": 0.26,
+        "day": 0.06,
         "sector": "有色",
         "sectorUrl": "https://top.100ppi.com/zdb/detail-day---12.html",
-        "date": "2026-12-29"
+        "date": "2026-12-30"
       },
       {
         "name": "铜",
         "url": "https://www.100ppi.com/vane/detail-524.html",
-        "price": "99,540.00",
+        "price": "97,790.00",
         "unit": "CNY/t",
-        "day": -1.78,
+        "day": -1.76,
         "sector": "有色",
         "sectorUrl": "https://top.100ppi.com/zdb/detail-day---12.html",
-        "date": "2026-12-29"
+        "date": "2026-12-30"
       },
       {
         "name": "铝",
         "url": "https://www.100ppi.com/vane/detail-482.html",
-        "price": "18,443.33",
+        "price": "18,223.33",
         "unit": "CNY/t",
-        "day": -0.56,
+        "day": -1.19,
         "sector": "有色",
         "sectorUrl": "https://top.100ppi.com/zdb/detail-day---12.html",
-        "date": "2026-12-29"
+        "date": "2026-12-30"
       },
       {
         "name": "锌",
         "url": "https://www.100ppi.com/vane/detail-431.html",
-        "price": "24,140.00",
+        "price": "24,142.00",
         "unit": "CNY/t",
-        "day": -0.42,
+        "day": 0.01,
         "sector": "有色",
         "sectorUrl": "https://top.100ppi.com/zdb/detail-day---12.html",
-        "date": "2026-12-29"
+        "date": "2026-12-30"
       },
       {
         "name": "锡",
         "url": "https://www.100ppi.com/vane/detail-492.html",
-        "price": "314,650.00",
+        "price": "302,660.00",
         "unit": "CNY/t",
-        "day": -4.52,
+        "day": -3.81,
         "sector": "有色",
         "sectorUrl": "https://top.100ppi.com/zdb/detail-day---12.html",
-        "date": "2026-12-29"
+        "date": "2026-12-30"
       },
       {
         "name": "镍",
         "url": "https://www.100ppi.com/vane/detail-432.html",
-        "price": "114,200.00",
+        "price": "110,900.00",
         "unit": "CNY/t",
-        "day": 0.31,
+        "day": -2.89,
         "sector": "有色",
         "sectorUrl": "https://top.100ppi.com/zdb/detail-day---12.html",
-        "date": "2026-12-29"
+        "date": "2026-12-30"
       },
       {
         "name": "黄金",
         "url": "https://www.100ppi.com/vane/detail-551.html",
-        "price": "775.64",
+        "price": "764.32",
         "unit": "元/克",
-        "day": -0.08,
+        "day": -1.46,
         "sector": "有色",
         "sectorUrl": "https://top.100ppi.com/zdb/detail-day---12.html",
-        "date": "2026-12-29"
+        "date": "2026-12-30"
       },
       {
         "name": "ABS",
         "url": "https://www.100ppi.com/vane/detail-713.html",
         "price": "12,400.00",
         "unit": "CNY/t",
-        "day": 0.27,
+        "day": 0.0,
         "sector": "橡塑",
         "sectorUrl": "https://top.100ppi.com/zdb/detail-day---15.html",
-        "date": "2026-12-29"
+        "date": "2026-12-30"
       },
       {
         "name": "HDPE",
         "url": "https://www.100ppi.com/vane/detail-295.html",
         "price": "10,075.00",
         "unit": "CNY/t",
-        "day": 1.38,
+        "day": 0.0,
         "sector": "橡塑",
         "sectorUrl": "https://top.100ppi.com/zdb/detail-day---15.html",
-        "date": "2026-12-29"
+        "date": "2026-12-30"
       },
       {
         "name": "LDPE",
         "url": "https://www.100ppi.com/vane/detail-334.html",
-        "price": "10,866.67",
+        "price": "10,833.33",
         "unit": "CNY/t",
-        "day": 1.24,
+        "day": -0.31,
         "sector": "橡塑",
         "sectorUrl": "https://top.100ppi.com/zdb/detail-day---15.html",
-        "date": "2026-12-29"
+        "date": "2026-12-30"
       },
       {
         "name": "LLDPE",
         "url": "https://www.100ppi.com/vane/detail-435.html",
-        "price": "10,046.67",
+        "price": "10,016.67",
         "unit": "CNY/t",
-        "day": 0.7,
+        "day": -0.3,
         "sector": "橡塑",
         "sectorUrl": "https://top.100ppi.com/zdb/detail-day---15.html",
-        "date": "2026-12-29"
+        "date": "2026-12-30"
       },
       {
         "name": "PA6",
@@ -1062,17 +1079,17 @@
         "day": 0.0,
         "sector": "橡塑",
         "sectorUrl": "https://top.100ppi.com/zdb/detail-day---15.html",
-        "date": "2026-12-29"
+        "date": "2026-12-30"
       },
       {
         "name": "PA66",
         "url": "https://www.100ppi.com/vane/detail-1224.html",
         "price": "17,766.67",
         "unit": "CNY/t",
-        "day": -0.93,
+        "day": 0.0,
         "sector": "橡塑",
         "sectorUrl": "https://top.100ppi.com/zdb/detail-day---15.html",
-        "date": "2026-12-29"
+        "date": "2026-12-30"
       },
       {
         "name": "PC",
@@ -1082,7 +1099,7 @@
         "day": 0.0,
         "sector": "橡塑",
         "sectorUrl": "https://top.100ppi.com/zdb/detail-day---15.html",
-        "date": "2026-12-29"
+        "date": "2026-12-30"
       },
       {
         "name": "PMMA",
@@ -1092,87 +1109,87 @@
         "day": 0.0,
         "sector": "橡塑",
         "sectorUrl": "https://top.100ppi.com/zdb/detail-day---15.html",
-        "date": "2026-12-29"
+        "date": "2026-12-30"
       },
       {
         "name": "PP(拉丝)",
         "url": "https://www.100ppi.com/vane/detail-718.html",
-        "price": "10,746.67",
+        "price": "10,783.33",
         "unit": "CNY/t",
-        "day": 0.0,
+        "day": 0.34,
         "sector": "橡塑",
         "sectorUrl": "https://top.100ppi.com/zdb/detail-day---15.html",
-        "date": "2026-12-29"
+        "date": "2026-12-30"
       },
       {
         "name": "PP(纤维)",
         "url": "https://www.100ppi.com/vane/detail-1311.html",
-        "price": "10,712.50",
+        "price": "10,787.50",
         "unit": "CNY/t",
-        "day": 0.0,
+        "day": 0.7,
         "sector": "橡塑",
         "sectorUrl": "https://top.100ppi.com/zdb/detail-day---15.html",
-        "date": "2026-12-29"
+        "date": "2026-12-30"
       },
       {
         "name": "PVC",
         "url": "https://www.100ppi.com/vane/detail-107.html",
-        "price": "5,180.00",
+        "price": "5,241.00",
         "unit": "CNY/t",
-        "day": 0.19,
+        "day": 1.18,
         "sector": "橡塑",
         "sectorUrl": "https://top.100ppi.com/zdb/detail-day---15.html",
-        "date": "2026-12-29"
+        "date": "2026-12-30"
       },
       {
         "name": "PTA",
         "url": "https://www.100ppi.com/vane/detail-356.html",
-        "price": "6,387.75",
+        "price": "6,382.00",
         "unit": "CNY/t",
-        "day": 0.23,
+        "day": -0.09,
         "sector": "纺织",
         "sectorUrl": "https://top.100ppi.com/zdb/detail-day---16.html",
-        "date": "2026-12-29"
+        "date": "2026-12-30"
       },
       {
         "name": "Brent原油",
         "url": "https://www.100ppi.com/vane/detail-1127.html",
-        "price": "87.99",
+        "price": "87.18",
         "unit": "美元/桶",
-        "day": -0.26,
+        "day": -0.92,
         "sector": "能源",
         "sectorUrl": "https://top.100ppi.com/zdb/detail-day---11.html",
-        "date": "2026-12-29"
+        "date": "2026-12-30"
       },
       {
         "name": "WTI原油",
         "url": "https://www.100ppi.com/vane/detail-1036.html",
-        "price": "79.89",
+        "price": "78.93",
         "unit": "美元/桶",
-        "day": -1.29,
+        "day": -1.2,
         "sector": "能源",
         "sectorUrl": "https://top.100ppi.com/zdb/detail-day---11.html",
-        "date": "2026-12-29"
+        "date": "2026-12-30"
       },
       {
         "name": "液化天然气",
         "url": "https://www.100ppi.com/vane/detail-897.html",
-        "price": "7,896.00",
+        "price": "7,646.00",
         "unit": "CNY/t",
-        "day": 2.15,
+        "day": -3.17,
         "sector": "能源",
         "sectorUrl": "https://top.100ppi.com/zdb/detail-day---11.html",
-        "date": "2026-12-29"
+        "date": "2026-12-30"
       },
       {
         "name": "石脑油",
         "url": "https://www.100ppi.com/vane/detail-882.html",
-        "price": "8,505.00",
+        "price": "8,537.50",
         "unit": "CNY/t",
-        "day": 2.78,
+        "day": 0.38,
         "sector": "能源",
         "sectorUrl": "https://top.100ppi.com/zdb/detail-day---11.html",
-        "date": "2026-12-29"
+        "date": "2026-12-30"
       }
     ]
   }
