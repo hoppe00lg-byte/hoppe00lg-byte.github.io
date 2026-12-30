@@ -61,10 +61,6 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","mainEntityOfPage":{"@type":"WebPage","@id":"https://insightbriefnews.com/zh/a/tencent-hypa-claude-code-robot-647-20261229.html"},"url":"https://insightbriefnews.com/zh/a/tencent-hypa-claude-code-robot-647-20261229.html","headline":"腾讯 'Hypa'——用 Claude Code 把机器人成功率提到 34.0%→64.7%","description":"从 34.0% 到 64.7%，从 1,403 万 Token 到 476 万 Token，从 1.28 美元到 0.52 美元。本文梳理腾讯混元把 Claude Code、Codex 的运行框架直接接到机器人上的研究框架 Hypa，看模拟机器人操作的成功率与成本变了多少，以及这些数字还没有量到什么。","image":["https://insightbriefnews.com/assets/img/articles/tencent-hypa-claude-code-robot-647-20261229.jpg"],"datePublished":"2026-12-29T23:45:00+09:00","dateModified":"2026-12-29T23:45:00+09:00","inLanguage":"zh-Hans","author":{"@type":"Person","name":"INSIGHT BRIEF 编辑部"},"publisher":{"@type":"NewsMediaOrganization","name":"INSIGHT BRIEF","url":"https://insightbriefnews.com/","logo":{"@type":"ImageObject","url":"https://insightbriefnews.com/assets/img/logo-masthead.png","width":1344,"height":756}},"articleSection":"AI·科技","keywords":"腾讯, 混元, Hypa, Hy4-Hypa, 机器人, 编程智能体, Claude Code, Codex, RoboDojo, RoboTwin","isAccessibleForFree":true,"abstract":"腾讯混元发布机器人智能体框架 Hypa，原样复用 Claude Code、Codex 的运行框架。 模拟机器人操作成功率从 34.0% 升到 64.7%，每任务成本从 1.28 美元降到 0.52 美元。 但所有成绩均来自模拟，前沿模型仍更高，真机验证是下一步。"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","@id":"https://insightbriefnews.com/zh/a/tencent-hypa-claude-code-robot-647-20261229.html#faq","url":"https://insightbriefnews.com/zh/a/tencent-hypa-claude-code-robot-647-20261229.html","inLanguage":"zh-Hans","mainEntity":[{"@type":"Question","name":"Hypa 动过真实的机器人吗？","acceptedAnswer":{"@type":"Answer","text":"没有。腾讯公布的所有成绩都来自 RoboDojo、RoboTwin 2.0、RoboCasa365 等模拟器，团队把真机验证列为下一步。截至 12 月 29 日，真机成绩未公开。"}},{"@type":"Question","name":"只要有 Claude Code 或 Codex 订阅，就能操控机器人吗？","acceptedAnswer":{"@type":"Answer","text":"还不能。Hypa 是复用编程智能体运行框架的研究框架，截至 12 月 29 日，腾讯混元 GitHub 组织没有 Hypa 仓库、Hy4-Hypa 权重或许可。腾讯只说明了开源计划。"}},{"@type":"Question","name":"34.0% 到 64.7% 是什么条件下的数字？","acceptedAnswer":{"@type":"Answer","text":"是在同一无特权 Hypa 接口下，对 Hy4 Base 与 Hy4-Hypa 在 RoboDojo（162 个场景）和 RoboTwin 2.0 C2R（100 个场景）上测得的 pass@1 成功率平均值。条件为 512k 上下文、最多 50 张图像、每场景 6 小时、最多 300~400 轮。"}},{"@type":"Question","name":"\"未训练的机器人上 46%\" 是什么意思？","acceptedAnswer":{"@type":"Answer","text":"只用固定双臂桌面机器人训练的 Hy4-Hypa，在无训练样本的移动单臂厨房模拟器 RoboCasa365 上，把 50 项原子任务与 50 项复合任务的成功率从 23% 提到 46%；原子任务 36%→66%，复合任务 10%→26%，仍有一半以上失败。"}},{"@type":"Question","name":"腾讯超过了前沿模型吗？","acceptedAnswer":{"@type":"Answer","text":"没有。在 explainX 对腾讯图表的读数中，GPT-6.3 Astra 在 RoboDojo 为 90.7%，Claude Fable 5.2 在 RoboTwin 2.0 为 94.0%，Gemini 4 Neon 为 82.7% 与 75.0%，都高于 Hy4-Hypa（62.3%、67.0%）。"}}]}</script>
 <!-- /IB:JSONLD -->
-
-<!-- IB:TG-BANNER-CSS -->
-<link rel="stylesheet" href="../../assets/css/tg-banner.css?v=20261222a">
-<!-- /IB:TG-BANNER-CSS -->
 <!-- IB:VENDORS -->
 <script src="../../assets/js/today-date.js?v=20261215a" defer></script>
 <!-- Google Analytics 4 (insightbriefnews.com web stream) -->
@@ -75,6 +71,10 @@
 <link rel="stylesheet" href="../../assets/css/widgets.css?v=20261126a">
 <link rel="stylesheet" href="../../assets/css/chat.css?v=20261217c">
 <!-- /IB:VENDORS -->
+
+<!-- IB:TG-BANNER-CSS -->
+<link rel="stylesheet" href="../../assets/css/tg-banner.css?v=20261222a">
+<!-- /IB:TG-BANNER-CSS -->
 </head>
 <body data-page="article">
 <a class="skip" href="#main">跳到正文</a>
@@ -316,16 +316,16 @@
 <!-- IB:SEA-RECO -->
 <div class="container">
 <aside class="sea-reco" aria-label="SEA">
-  <a class="sea-reco__cv" href="../sea/song-31.html">
+  <a class="sea-reco__cv" href="../../sea/song-31.html">
     <img src="https://i.ytimg.com/vi/ZXBd2O8h2I0/mqdefault.jpg" width="320" height="180" alt="" loading="lazy" decoding="async">
     <span class="sea-reco__pl" aria-hidden="true"></span>
   </a>
   <div class="sea-reco__tx">
     <p class="sea-reco__k">让眼睛休息一下</p>
-    <p class="sea-reco__t">歌唱首尔之夜的AI艺人SEA的新歌《听过的人》</p>
-    <p class="sea-reco__b">献给读文章时没能休息的眼睛和耳朵。从SEA的31首中挑一首适合此刻心情的歌来听。</p>
+    <p class="sea-reco__t">唱首尔之夜的 AI 艺人 SEA 的新歌《听过的人》</p>
+    <p class="sea-reco__b">读文章读到疲倦的眼睛和耳朵。31 首里挑一首符合此刻心情的。</p>
   </div>
-  <p class="sea-reco__go"><a href="../sea/song-31.html">收听新歌 →</a><a href="../sea/">全部 31 首</a></p>
+  <p class="sea-reco__go"><a href="../../sea/song-31.html">听这首新歌 →</a><a href="../../sea/">全部31首</a></p>
 </aside>
 </div>
 <!-- /IB:SEA-RECO -->

@@ -61,10 +61,6 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","mainEntityOfPage":{"@type":"WebPage","@id":"https://insightbriefnews.com/ja/a/tencent-hypa-claude-code-robot-647-20261229.html"},"url":"https://insightbriefnews.com/ja/a/tencent-hypa-claude-code-robot-647-20261229.html","headline":"テンセント「Hypa」——Claude Codeでロボット成功率34.0%→64.7%","description":"34.0%から64.7%へ、1,403万トークンから476万トークンへ、1.28ドルから0.52ドルへ。Claude CodeやCodexの実行基盤をそのままロボットにつないだテンセント・フンユアンの研究フレームワーク「Hypa」で、シミュレーションのロボット操作の成功率と費用がどこまで変わるのか、その数字が何を測り何をまだ測れていないのかを整理した。","image":["https://insightbriefnews.com/assets/img/articles/tencent-hypa-claude-code-robot-647-20261229.jpg"],"datePublished":"2026-12-29T23:45:00+09:00","dateModified":"2026-12-29T23:45:00+09:00","inLanguage":"ja","author":{"@type":"Person","name":"INSIGHT BRIEF 編集部"},"publisher":{"@type":"NewsMediaOrganization","name":"INSIGHT BRIEF","url":"https://insightbriefnews.com/","logo":{"@type":"ImageObject","url":"https://insightbriefnews.com/assets/img/logo-masthead.png","width":1344,"height":756}},"articleSection":"AI・テック","keywords":"テンセント, フンユアン, Hypa, Hy4-Hypa, ロボット, コーディングエージェント, Claude Code, Codex, RoboDojo, RoboTwin","isAccessibleForFree":true,"abstract":"テンセント・フンユアンが、Claude Code・Codexの実行基盤をそのまま使うロボットエージェントの枠組み「Hypa」を公開した。 シミュレーションのロボット操作成功率は34.0%から64.7%へ、1課題あたり費用は1.28ドルから0.52ドルへ改善した。 ただし成績はすべてシミュレーションで、最先端モデルはなお上。実機の検証が次の段階だ。"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","@id":"https://insightbriefnews.com/ja/a/tencent-hypa-claude-code-robot-647-20261229.html#faq","url":"https://insightbriefnews.com/ja/a/tencent-hypa-claude-code-robot-647-20261229.html","inLanguage":"ja","mainEntity":[{"@type":"Question","name":"Hypa は実際のロボットを動かしましたか？","acceptedAnswer":{"@type":"Answer","text":"いいえ。テンセントが公開した成績はすべて RoboDojo、RoboTwin 2.0、RoboCasa365 などのシミュレーターで出たもので、チームは次の段階に実機検証を挙げました。12月29日時点で実機の成績は公開されていません。"}},{"@type":"Question","name":"Claude Code や Codex のサブスクリプションだけあればロボットを操作できますか？","acceptedAnswer":{"@type":"Answer","text":"まだできません。Hypa はコーディングエージェントの実行基盤を再利用する研究フレームワークで、12月29日時点でテンセント・フンユアンの GitHub 組織に Hypa のリポジトリ、Hy4-Hypa の重み、ライセンスは公開されていません。テンセントはオープンソースの計画を示しただけです。"}},{"@type":"Question","name":"34.0%から64.7%はどんな条件の数字ですか？","acceptedAnswer":{"@type":"Answer","text":"Hy4 Base と Hy4-Hypa を RoboDojo（162情景）と RoboTwin 2.0 C2R（100情景）で、同じ無特権の Hypa インターフェースにより評価した pass@1 成功率の平均です。コンテキスト512k、画像最大50枚、1情景6時間、最大300〜400ターンの条件でした。"}},{"@type":"Question","name":"「学習していないロボットで46%」とはどういう意味ですか？","acceptedAnswer":{"@type":"Answer","text":"固定双腕卓上ロボットだけで学習した Hy4-Hypa が、学習サンプルのない移動単腕キッチンのシミュレーター RoboCasa365 で、原子課題50件と複合課題50件の成功率を23%から46%に上げたという意味です。原子課題は36%から66%、複合課題は10%から26%に上がり、半分以上は依然として失敗しました。"}},{"@type":"Question","name":"テンセントは最先端モデルに勝ちましたか？","acceptedAnswer":{"@type":"Answer","text":"いいえ。explainX がテンセントのチャートを読み取った値では、GPT-6.3 Astra は RoboDojo 90.7%、Claude Fable 5.2 は RoboTwin 2.0 94.0%、Gemini 4 Neon は82.7%と75.0%で、Hy4-Hypa（62.3%、67.0%）より高かったです。"}}]}</script>
 <!-- /IB:JSONLD -->
-
-<!-- IB:TG-BANNER-CSS -->
-<link rel="stylesheet" href="../../assets/css/tg-banner.css?v=20261222a">
-<!-- /IB:TG-BANNER-CSS -->
 <!-- IB:VENDORS -->
 <script src="../../assets/js/today-date.js?v=20261215a" defer></script>
 <!-- Google Analytics 4 (insightbriefnews.com web stream) -->
@@ -75,6 +71,10 @@
 <link rel="stylesheet" href="../../assets/css/widgets.css?v=20261126a">
 <link rel="stylesheet" href="../../assets/css/chat.css?v=20261217c">
 <!-- /IB:VENDORS -->
+
+<!-- IB:TG-BANNER-CSS -->
+<link rel="stylesheet" href="../../assets/css/tg-banner.css?v=20261222a">
+<!-- /IB:TG-BANNER-CSS -->
 </head>
 <body data-page="article">
 <a class="skip" href="#main">本文へ</a>
@@ -316,16 +316,16 @@
 <!-- IB:SEA-RECO -->
 <div class="container">
 <aside class="sea-reco" aria-label="SEA">
-  <a class="sea-reco__cv" href="../sea/song-31.html">
+  <a class="sea-reco__cv" href="../../sea/song-31.html">
     <img src="https://i.ytimg.com/vi/ZXBd2O8h2I0/mqdefault.jpg" width="320" height="180" alt="" loading="lazy" decoding="async">
     <span class="sea-reco__pl" aria-hidden="true"></span>
   </a>
   <div class="sea-reco__tx">
     <p class="sea-reco__k">少し目を休めてください</p>
-    <p class="sea-reco__t">ソウルの夜を歌うAIアーティスト、セア（SEA）の新曲「聴いた人」</p>
-    <p class="sea-reco__b">記事を読むあいだ休めなかった目と耳に。セアの31曲から、今の気分に合う1曲を選んで聴いてください。</p>
+    <p class="sea-reco__t">ソウルの夜を歌うAIアーティスト、SEAの新曲「聞いた人」</p>
+    <p class="sea-reco__b">記事を読んで休めていない目と耳に。31曲の中から今の気分に合う一曲を選んでください。</p>
   </div>
-  <p class="sea-reco__go"><a href="../sea/song-31.html">新曲を聴く →</a><a href="../sea/">31曲すべて</a></p>
+  <p class="sea-reco__go"><a href="../../sea/song-31.html">新曲を聴く →</a><a href="../../sea/">31曲すべて</a></p>
 </aside>
 </div>
 <!-- /IB:SEA-RECO -->
