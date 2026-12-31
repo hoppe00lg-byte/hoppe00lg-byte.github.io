@@ -29,6 +29,7 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import re
 import sys
 from datetime import datetime, timedelta, timezone
 
@@ -115,6 +116,57 @@ def write_doc(doc: dict, name: str, targets: tuple[str, ...] = ("", "en", "zh", 
 
 
 FX_KEYS = {"usdKrw": "usd_krw", "jpyKrw": "jpy_krw", "eurKrw": "eur_krw", "gbpKrw": "gbp_krw"}
+
+
+# ---------------------------------------------------------------------------
+# 재발 방지 필터 — 2026-12-31 전수검증에서 드러난 오류를 스캐너 단계에서 막는다.
+#  ① 수량·묶음 매물(2개·세트·묶음·×2 …)을 1개 매입가와 비교하던 문제
+#  ② 품절·판매 종료 상품(스노우피크 MG-153·MG-143, 카드러시 품절 카드)이 순위에 오르던 문제
+#  ③ 낱장이 아닌 상태 등급(A- 등)·그레이딩 감정품(PSA/BGS) 슬랩 가격을 낱장과 비교하던 문제
+# 걸리는 항목은 순마진이 플러스여도 사이트 섹션으로 내보내지 않는다.
+# ---------------------------------------------------------------------------
+QTY_RE = re.compile(
+    r"(?<!\d)\d+\s*(?:(?:개|입|장|매|팩|켤레|박스|묶음|세트)(?![가-힣])|pcs?|pack|pairs?|sets?|個|枚|点|セット|本|袋)"
+    r"|1\s*\+\s*1|2\s*\+\s*1|3\s*\+\s*1|번들|묶음|더블팩|트리플팩|기획세트|bundle|set of|combo|twin pack|multi[- ]?pack|\d[- ]?pack|\dpk"
+    r"|(?<![가-힣])세트(?![가-힣])|まとめ売り|セット販売",
+    re.IGNORECASE)
+SOLD_RE = re.compile(
+    r"품절|sold\s*out|soldout|out of stock|unavailable|판매\s*종료|판매종료|단종|재고\s*없|재고\s*0|在庫なし|在庫切れ|売り切れ|品切れ",
+    re.IGNORECASE)
+GRADED_RE = re.compile(r"PSA|BGS|감정|그레이딩|graded", re.IGNORECASE)
+
+
+def blocked_reason(it: dict) -> str | None:
+    """묶음·수량, 품절, 낱장이 아닌 상태(등급·감정품) 항목이면 사유 문자열, 아니면 None."""
+    text = " | ".join(str(it.get(k) or "") for k in (
+        "name_ko", "name_en", "kr_name", "krName", "overseas_title", "name_us", "name_kr",
+        "koName", "enName", "jpName", "jp_name"))
+    m = QTY_RE.search(text)
+    if m:
+        return "수량·묶음(%s)" % m.group(0).strip()
+    m = SOLD_RE.search(text)
+    if m:
+        return "품절·판매종료(%s)" % m.group(0).strip()
+    for k in ("available", "in_stock", "inStock"):
+        if it.get(k) is False:
+            return "재고 없음(%s=false)" % k
+    for k in ("stock", "jp_stock", "jpStock", "inventory", "inventory_quantity"):
+        v = it.get(k)
+        if v is not None and str(v).strip() != "":
+            try:
+                if int(v) <= 0:
+                    return "재고 0(%s=%s)" % (k, v)
+            except (TypeError, ValueError):
+                pass
+    st = str(it.get("status") or "").upper()
+    if st in ("INACTIVE", "SOLD_OUT", "SOLDOUT", "OOS"):
+        return "판매 상태 %s" % st
+    cond = str(it.get("jp_condition") or it.get("jpCond") or "").strip()
+    if cond and cond not in ("기준", "정상", "A"):
+        return "낱장 기준이 아닌 상태 등급(%s)" % cond
+    if GRADED_RE.search(text):
+        return "감정품(PSA/BGS) 슬랩 매물"
+    return None
 
 
 def base_doc(kind: str, report: dict, fx_keys: tuple[str, ...]) -> dict:
@@ -223,8 +275,13 @@ def pick_sneaker_row(it: dict, rank: int) -> dict | None:
 
 def build_goods_doc(global_report: dict, sneaker_report: dict | None, top: int) -> dict:
     rows: list[dict] = []
+    blocked: list[str] = []
     for it in (global_report.get("items") or []):
         if str(it.get("cat")) == "lux":
+            continue
+        why = blocked_reason(it)
+        if why:
+            blocked.append("%s — %s" % (it.get("key") or it.get("model") or "", why))
             continue
         r = pick_goods_row(it, 0)
         if r:
@@ -232,9 +289,15 @@ def build_goods_doc(global_report: dict, sneaker_report: dict | None, top: int) 
     n_goods = len(rows)
     if sneaker_report:
         for it in (sneaker_report.get("items") or []):
+            why = blocked_reason(it)
+            if why:
+                blocked.append("%s — %s" % (it.get("sku") or "", why))
+                continue
             r = pick_sneaker_row(it, 0)
             if r:
                 rows.append(r)
+    if blocked:
+        print("[goods] 필터 차단 %d건: %s" % (len(blocked), " / ".join(blocked[:8])))
     rows.sort(key=lambda r: (r["margin"], r["roi"]), reverse=True)
     for i, r in enumerate(rows, 1):
         r["rank"] = i
@@ -262,12 +325,19 @@ def build_goods_doc(global_report: dict, sneaker_report: dict | None, top: int) 
 # ---------------------------------------------------------------------------
 def build_lux_doc(global_report: dict, top: int) -> dict:
     rows = []
+    blocked: list[str] = []
     for it in (global_report.get("items") or []):
         if str(it.get("cat")) != "lux":
+            continue
+        why = blocked_reason(it)
+        if why:
+            blocked.append("%s — %s" % (it.get("key") or it.get("model") or "", why))
             continue
         r = pick_goods_row(it, 0)
         if r:
             rows.append(r)
+    if blocked:
+        print("[lux] 필터 차단 %d건: %s" % (len(blocked), " / ".join(blocked[:8])))
     rows.sort(key=lambda r: (r["margin"], r["roi"]), reverse=True)
     for i, r in enumerate(rows, 1):
         r["rank"] = i
@@ -350,13 +420,20 @@ def pick_card_row(it: dict, rank: int) -> dict | None:
 
 def build_cards_doc(report: dict, top: int) -> dict:
     rows = []
+    blocked: list[str] = []
     spike_ids = {str(s.get("id")) for s in (report.get("spikes") or []) if s.get("id")}
     for it in (report.get("items") or []):
         if str(it.get("id")) in spike_ids:
             continue
+        why = blocked_reason(it)
+        if why:
+            blocked.append("%s — %s" % (it.get("id") or "", why))
+            continue
         r = pick_card_row(it, 0)
         if r:
             rows.append(r)
+    if blocked:
+        print("[cards] 필터 차단 %d건: %s" % (len(blocked), " / ".join(blocked[:8])))
     rows.sort(key=lambda r: (r["margin"], r["roi"]), reverse=True)
     for i, r in enumerate(rows, 1):
         r["rank"] = i
