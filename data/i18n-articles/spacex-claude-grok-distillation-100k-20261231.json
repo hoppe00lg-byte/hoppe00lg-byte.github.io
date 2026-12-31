@@ -1,0 +1,515 @@
+{
+  "articleId": "spacex-claude-grok-distillation-100k-20261231",
+  "sourceHash": "4f78aa122040",
+  "generatedAt": "2026-12-31T06:15:00+09:00",
+  "lang": [
+    "en",
+    "zh",
+    "ja"
+  ],
+  "note": "Direct editorial translation (human-written draft, not machine translation). sourceHash matches the Korean title+body.",
+  "en": {
+    "title": "What taught Grok was Claude — a year, 100,000 examples, $3.1 billion a month",
+    "deck": "More than a year, 100,000 examples, $3.1 billion a month. The New York Times reported on December 30 local time that SpaceX engineers trained Grok on rival Anthropic's Claude. Anthropic also rents SpaceX's data centers and pays up to $3.1 billion a month. This article traces where the data and the money flow.",
+    "summary": [
+      "The New York Times reported that SpaceX trained Grok on Anthropic's Claude for more than a year and lost access in November after Anthropic complained.",
+      "Musk said he himself cut access over a 'tainted data' dispute, and that Grok trains on 130 trillion tokens, making the Anthropic coding examples minimal.",
+      "Anthropic rents SpaceX's data centers and pays up to $120.5 billion through 2029, about $3.1 billion a month at full capacity. There is no court ruling."
+    ],
+    "tags": [
+      "SpaceX",
+      "Anthropic",
+      "Claude",
+      "Grok",
+      "distillation",
+      "Elon Musk",
+      "AI terms of service",
+      "model training",
+      "Colossus",
+      "AI compute",
+      "New York Times",
+      "xAI"
+    ],
+    "sources": [
+      {
+        "name": "Reuters (via Yahoo Finance) — SpaceX covertly used Anthropic AI to train Grok, New York Times reports",
+        "date": "2026-12-30",
+        "url": "https://finance.yahoo.com/technology/ai/articles/spacex-covertly-used-anthropic-ai-165400431.html",
+        "note": "First wire carry of the NYT report. SpaceX engineers used distillation to train Grok on Claude; access cut in November after Anthropic complained; personal accounts and third-party services such as Blackbox AI; SpaceX shares fell more than 3%, Anthropic edged higher; distillation prohibited by most terms."
+      },
+      {
+        "name": "Reuters (via Yahoo Finance) — Musk reveals long-term Tesla deal with Anthropic after report SpaceX secretly used its AI to train Grok",
+        "date": "2026-12-30",
+        "url": "https://finance.yahoo.com/technology/article/spacex-stopped-using-anthropics-ai-to-train-grok-after-getting-caught-nyt-reports-164029343.html",
+        "note": "Musk's X post: 'tainted data' dispute, access restored in days, Tesla long-term deal signed last week, relations 'very positive', '~130 trillion tokens', 'microscopic number of Anthropic coding examples is irrelevant', 'half-truths and outright lies', no explicit denial of the report."
+      },
+      {
+        "name": "Reuters (The Globe and Mail) — SpaceX staff lose access to Anthropic's AI after covertly using Claude models to train Grok",
+        "date": "2026-12-30",
+        "url": "https://www.theglobeandmail.com/business/article-spacex-employees-used-anthropic-claude-models-to-train-grok/",
+        "note": "Same Reuters story. Access 'disabled, effective immediately', projects with hundreds of workers shut down, January cutoff followed by personal accounts and Blackbox AI."
+      },
+      {
+        "name": "The Decoder — Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers",
+        "date": "2026-12-30",
+        "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+        "note": "Summary of the NYT report: more than a dozen employees and internal memos, over a year of comparison and training use, Anthropic's roughly $3 billion a month compute, Anthropic reasoning extraction down 90 to 99%, GPT-6 Astra 54.0% to GPT-6.2 Astra 0.2%, Chinese developers moving to Gemini 4."
+      },
+      {
+        "name": "The Decoder — Elon Musk's xAI reportedly trained its coding models on Claude outputs for months before getting cut off",
+        "date": "2026-06-06",
+        "url": "https://the-decoder.com/elon-musks-xai-reportedly-trained-its-coding-models-on-claude-outputs-for-months-before-getting-cut-off/",
+        "note": "June 2026 report on The Information: xAI trained coding models on Claude outputs for months; after official access was revoked in January, engineers used personal accounts and Blackbox AI; Musk admitted in court partial use of OpenAI models."
+      },
+      {
+        "name": "The Decoder — Anthropic says it cut Claude reasoning token theft by up to 99% in fight against industrial-scale distillation",
+        "date": "2026-10-13",
+        "url": "https://the-decoder.com/anthropic-says-it-cut-claude-reasoning-token-theft-by-up-to-99-in-fight-against-industrial-scale-distillation/",
+        "note": "Anthropic defenses: extracted reasoning tokens down 90 to 99%, classifiers, automatic bans, tens of thousands of accounts; Zhipu and Moonshot named."
+      },
+      {
+        "name": "The Next Web — SpaceX reportedly used Claude to improve Grok for more than a year",
+        "date": "2026-12-30",
+        "url": "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation",
+        "note": "Summary of the NYT report: January cutoff, personal accounts, Blackbox AI, 1 million target project stopped at 100,000, hundreds of staff, October Grok Bot concern, $3 billion a month, 90-day exit from early 2027, SpaceX's own similar terms, NYT suing SpaceX's AI unit."
+      },
+      {
+        "name": "Investor's Business Daily — SpaceX Used Anthropic Models To Train Grok, NYT. Stock Tumbles.",
+        "date": "2026-12-30",
+        "url": "https://www.investors.com/news/spacex-anthropic-ai-tesla-elon-musk-claude-openai/",
+        "note": "Encrypted access via Blackbox AI; Musk on X said he cut access over a 'tainted data' dispute; new long-term Tesla contract."
+      },
+      {
+        "name": "Decrypt — SpaceX Stock Sinks After Musk's Engineers Get Caught Secretly Using Claude to Train Grok",
+        "date": "2026-12-30",
+        "url": "https://decrypt.co/385814/spacex-stock-sinks-musk-engineers-secretly-using-claude-train-grok",
+        "note": "SPCX fell to $148.91 and closed the day around $149.78 (−3.06%); February DeepSeek, Moonshot, MiniMax 16 million exchanges and 24,000 accounts; May Colossus 1 deal with 220,000+ GPUs; project target was 1 million, stopped at 100,000."
+      },
+      {
+        "name": "Quartz — Musk disputes report SpaceX used Anthropic AI to train Grok",
+        "date": "2026-12-30",
+        "url": "https://qz.com/musk-spacex-anthropic-grok-training-report-123026",
+        "note": "Musk's rebuttal: 'microscopic' amount, 130 trillion tokens, he was the one who cut access."
+      },
+      {
+        "name": "Anthropic — Detecting and preventing distillation attacks",
+        "date": "2026-02-23",
+        "url": "https://www.anthropic.com/news/detecting-and-preventing-distillation-attacks",
+        "note": "Distillation is a widely used and legitimate training method. DeepSeek, Moonshot and MiniMax generated over 16 million exchanges via about 24,000 fraudulent accounts (DeepSeek over 150,000, Moonshot over 3.4 million, MiniMax over 13 million); one proxy network ran more than 20,000 accounts; detection, bans, stronger verification."
+      },
+      {
+        "name": "CNBC — Anthropic accuses DeepSeek, Moonshot and MiniMax of distillation attacks on Claude",
+        "date": "2026-02-24",
+        "url": "https://www.cnbc.com/2026/02/24/anthropic-openai-china-firms-distillation-deepseek.html",
+        "note": "16 million exchanges and 24,000 accounts; MiniMax 13 million; expert comment on the blurry line between legitimate use and adversarial exploitation."
+      },
+      {
+        "name": "Anthropic Help Center (Korean) — Can I use my Outputs to train an AI model?",
+        "date": "2026-03-16",
+        "url": "https://support.claude.com/ko/articles/12326764",
+        "note": "Customers own the outputs. Without written permission, no training or developing AI models with the services. Competing models prohibited. Non-competing specialized classifiers allowed (sentiment analysis, content classification, summarization, information extraction, semantic search, anomaly detection). General-purpose chatbots and open-ended text generation prohibited."
+      },
+      {
+        "name": "SpaceXSI — New Compute Partnership with Anthropic",
+        "date": "2026-05-06",
+        "url": "https://spacexsi.com/news/anthropic-compute-partnership",
+        "note": "Access to all of Colossus 1; more than 220,000 Nvidia GPUs (H100, H200, GB200); to raise Claude Pro and Max capacity."
+      },
+      {
+        "name": "The Motley Fool — Anthropic Will Pay SpaceX Up to $120.5 Billion for Compute Through 2029",
+        "date": "2026-11-18",
+        "url": "https://www.fool.com/investing/2026/11/18/anthropic-pay-spacex-120-billion-compute-ipo/",
+        "note": "Up to $120.5 billion through 2029; about $3.1 billion a month at full delivery in December 2026 (~$37.2 billion a year); lock-in through Q1 2027, then 90 days' notice."
+      },
+      {
+        "name": "Crypto Briefing — Anthropic's compute deal with SpaceX grows to up to $120.5 billion through 2029",
+        "date": "2026-12-27",
+        "url": "https://cryptobriefing.com/anthropic-spacex-compute-deal-120-billion/",
+        "note": "Per the S-1/A: up to $120.5 billion; $1.25 billion to about $3.1 billion a month; Colossus 1 with 220,000+ GPUs and 300MW+; initial non-cancelable periods end January and March 2027."
+      },
+      {
+        "name": "Yonhap News Agency — SpaceX caught covertly using Anthropic AI; Anthropic cuts access",
+        "date": "2026-12-31",
+        "url": "https://www.yna.co.kr/view/AKR20261231005500091",
+        "note": "Filed 05:05 KST December 31, citing the NYT. Over a year of training and workarounds; November cutoff; Tesla restored in days, Grok staff permanently blocked; audit rights; February 'misanthropic and evil' and April 'clearly the current leader'; April $3 billion a month deal; OpenAI's August Cursor block and later limited agreement; Musk's rebuttal; shares down more than 3.6% around $149."
+      },
+      {
+        "name": "MoneyToday — 'SpaceX secretly scraped a rival AI model... blocked, then bypassed again'",
+        "date": "2026-12-31",
+        "url": "https://www.mt.co.kr/world/2026/12/31/2026123105560551650",
+        "note": "Summary of the NYT report. 1 million coding examples planned, stopped at 100,000; third-party encrypted services; no official positions or share confirmed."
+      },
+      {
+        "name": "NewsPim — Musk says 'I, not Anthropic, cut it off', rejecting NYT report",
+        "date": "2026-12-31",
+        "url": "https://newspim.com/news/view/20261231000024",
+        "note": "Translation of Musk's X post: 'tainted data' dispute, he cut access, 'Grok trains on about 130 trillion tokens', 'a microscopic number of Anthropic coding examples is irrelevant', Tesla long-term deal last week, criticism of the NYT."
+      },
+      {
+        "name": "NewsPim (English) — NYT: SpaceX Used Anthropic AI to Train Grok, Then Blocked Access After Discovery",
+        "date": "2026-12-31",
+        "url": "https://global.newspim.com/news/view/20261231000019",
+        "note": "Six sources cited; 'disabled, effective immediately'; Tesla internal documents on engineers spending thousands of dollars a week; audit rights."
+      },
+      {
+        "name": "Wikitree — Anthropic–SpaceX up to $120.5 billion deal complicated by distillation dispute; exit possible next year",
+        "date": "2026-12-31",
+        "url": "https://www.wikitree.co.kr/articles/1187863",
+        "note": "OODA Loop, Shattered and CASRAI summaries. January cutoff and Tony Wu notice; 1 million to 100,000; November notice; terms comparison (Anthropic D.4, Google Gemini API, SpaceX 3.2); S-1 $120.5 billion and $3.1 billion a month; 5 to 7% of $33.2 billion nine-month revenue; April 30 'Partly' testimony; December 18 pre-training support cutoff; no court ruling or official admission; Claude version, query count and share unknown."
+      },
+      {
+        "name": "Korea Copyright Commission — Knowledge distillation through fraudulent accounts and bypassed access (Copyright Issue Brief 2026-3-2)",
+        "date": "2026-03-13",
+        "url": "https://m.blog.naver.com/kcc_press/224215206486",
+        "note": "DeepSeek, Moonshot and MiniMax: about 24,000 fake accounts and over 16 million exchanges (MiniMax 13 million, Moonshot 3.4 million, DeepSeek 150,000+). Distillation is common practice, but terms alone have limited deterrent effect."
+      }
+    ],
+    "factCheck": {
+      "title": "Fact-check & sources",
+      "note": "Verified against primary material: The New York Times report of December 30, 2026 local time, 'How Elon Musk Copied Anthropic's A.I. and Got Caught', based on more than a dozen current and former SpaceX employees and internal memos. The Times page returns HTTP 403 to automated requests, so the account was cross-checked through two Reuters wire copies carried by Yahoo Finance, the Globe and Mail copy, TNW, The Decoder, IBD, Decrypt, Quartz, Yonhap News, MoneyToday, two NewsPim pieces and Wikitree. Reported: SpaceX teams spent more than a year comparing Grok answers with Anthropic model outputs and sometimes fed Claude answers into Grok as training data; Anthropic cut access in January 2026 (announced internally by SpaceX AI co-founder Tony Wu); staff then used personal accounts and third-party encrypted services such as Blackbox AI; a project to collect 1 million step-by-step coding examples stopped at 100,000; in November senior Anthropic executives complained to SpaceX leadership, SpaceX and Tesla staff were told access was 'disabled, effective immediately', projects involving hundreds of people were shut down, Tesla staff regained access within days while Grok trainers were permanently blocked, and Anthropic gained audit rights. Source counts: 2 people on Grok training, 3 on the executives' complaint and cutoff, 6 on the hundreds-strong project ending (Wikitree, OODA Loop). Musk's December 30 X post: he briefly cut SpaceX and Tesla access over a 'tainted data' dispute (Reuters: 'The dispute with Anthropic was resolved rapidly in a common sense way and I restored access within a few days'), Tesla signed a long-term deal last week, relations 'very positive'; 'Grok trains with ~130 trillion tokens. Some microscopic number of Anthropic coding examples is irrelevant'; he called the Times 'half-truths and outright lies' but did not explicitly deny that SpaceX trained Grok on Claude (Yahoo Finance). April 30 federal court testimony in the OpenAI trial: 'standard practice to use other AIs to validate your AI' and 'Partly' (Wikitree, Reuters). OpenAI in August considered blocking model access after Cursor (now Grok Build) was acquired by SpaceX, then agreed to keep access with strict limits on using answers (Yonhap). Anthropic said on December 18 it would block pre-training research support from its next Opus model (Wikitree). Compute deal: SpaceXSI announced May 6, 2026 that Anthropic would take all of Colossus 1 (220,000+ Nvidia GPUs, H100/H200/GB200, 300MW+). Anthropic's S-1 (public November 2026): up to $120.5 billion with SpaceXAI through 2029, about $3.1 billion a month when capacity is fully delivered in December 2026; SpaceX's June S-1 listed $1.25 billion a month; initial non-cancelable periods end January and March 2027, then 90 days' written notice (The Motley Fool, Crypto Briefing, Blockspace, Wikitree). SpaceX Q3 2026 revenue $14.575 billion, Super Intelligence $7.56 billion (+195% QoQ), CFO Bret Johnsen's $100 billion year-end annualized run-rate, $3.1 billion a month is about 37% (Blockspace). Anthropic S-1: of $33.2 billion revenue in the nine months to September, 5 to 7% came from customers whose terms violations were found after the fact (Wikitree, CASRAI). February Musk 'misanthropic and evil', April 'clearly the current leader', October Grok Bot handing tasks to Claude and Anthropic's concern (Yonhap, TNW). Distillation: Anthropic February 23, 2026 post — DeepSeek, Moonshot and MiniMax generated over 16 million exchanges via about 24,000 fraudulent accounts (MiniMax over 13 million, Moonshot over 3.4 million, DeepSeek over 150,000), distillation is 'a widely used and legitimate training method'. October 2026: Anthropic reasoning-token extraction down 90 to 99%, tens of thousands of accounts banned; OpenAI GPT-6 Astra 54.0% to GPT-6.2 Astra 0.2% (The Decoder). Terms: Anthropic commercial terms D.4 (access to build competing products or services, including training competing AI models), usage policy (no model scraping or distillation without approval), Korean help page (customers own outputs; non-competing specialized models such as classification, sentiment analysis, summarization, information extraction, semantic search and anomaly detection allowed; general-purpose chatbots and open-ended text generation prohibited), Google Gemini API terms bar only competing models, SpaceX enterprise terms 3.2 bar training foundation models, LLMs or other AI systems regardless of competition, SpaceX prospectus lists model extraction or distillation as a risk factor (Wikitree, CASRAI). Balance: no court ruling or official admission; Claude version, query count and Claude's share of Grok training data undisclosed (Wikitree, Shattered). December 30: SpaceX shares fell more than 3.6% to around $149, Anthropic rose about 1% (Yonhap, Reuters). Korea Copyright Commission brief 2026-3-2 (March 13, 2026) on knowledge distillation through fraudulent accounts and bypassed access. Table totals: 13 million + 3.4 million + 150,000 < 16 million (all stated as 'more than')."
+    },
+    "author": "INSIGHT BRIEF Editorial Desk",
+    "authorRole": "AI & Tech Desk",
+    "cover": {
+      "label": "AI & TECH · SpaceX–Anthropic distillation dispute",
+      "word": "100,000"
+    },
+    "body": "A report says SpaceX secretly took rival Anthropic's artificial intelligence, Claude, to train its own AI, Grok. More than a year, 100,000 examples, $3.1 billion a month. Anthropic rents SpaceX's data centers and pays SpaceX up to $3.1 billion a month. That is what The New York Times reported on December 30 local time, citing current and former SpaceX employees. This article traces how distillation became a terms-of-service breach, and where the data and the money flow.\n\n![Two low concrete buildings with rooftop cooling fans, high-voltage transmission towers and a chain-link fence at a large data center campus under a grey winter sky. No people and no signage.](assets/img/articles/spacex-claude-grok-distillation-100k-20261231.jpg)\n\n## What the New York Times saw: a year, personal accounts, Blackbox AI\n\nThe New York Times interviewed more than a dozen current and former SpaceX employees and reviewed internal memos. SpaceX teams spent more than a year comparing Grok's answers with those of Anthropic's models, and sometimes fed Claude's answers directly into Grok as training data. Using one model's answers to train another is called distillation. Anthropic's terms prohibit that kind of training.\n\nAnthropic cut SpaceX's access once in January, and SpaceX AI co-founder Tony Wu told the company internally, according to the report. Employees kept using Claude through personal accounts, and when those were blocked too they moved to third-party services such as Blackbox AI, which sells encrypted access. A project to collect 1 million step-by-step coding examples stopped at 100,000.\n\nIn November, after senior Anthropic executives learned the scale of the work and complained to SpaceX leadership, SpaceX and Tesla staff were told that access was \"disabled, effective immediately.\" Projects involving hundreds of people were shut down; Tesla staff regained access within days, but engineers who worked on Grok training were cut off permanently. Anthropic also secured the right to audit how SpaceX uses its models.\n\n| Item | Value | Date |\n| --- | --- | --- |\n| Training period | More than a year | 2026-12-30 NYT report |\n| Collection target and stop point | 1 million Claude coding examples planned, stopped at 100,000 | 2026-12-30 |\n| People involved | Hundreds on the projects; more than 12 employee sources | 2026-12-30 |\n| Grok training tokens | About 130 trillion (Musk's claim) | 2026-12-30 |\n| First access cut | January 2026; personal accounts and Blackbox AI after that | 2026-12-30 |\n| Peak monthly payment | About $3.1 billion from Anthropic to SpaceX when capacity is fully delivered | 2026-11-18 Anthropic S-1 |\n\n![Chart: key figures and timeline of the New York Times report, the up-to-$120.5 billion, $3.1 billion-a-month compute deal Anthropic pays SpaceX, and distillation defense numbers.](assets/img/articles/spacex-claude-grok-distillation-100k-20261231-chart.png)\n\n## Musk's answer: 'I cut them off', '130 trillion tokens'\n\nIn a post on X on December 30, Musk said he, not Anthropic, briefly cut off Anthropic usage, over a dispute about what he called \"tainted data.\" He said the dispute was resolved rapidly \"in a common sense way,\" that he restored access within a few days, and that Tesla signed a long-term agreement with Anthropic last week. He called the relationship \"positive.\"\n\nMusk argued that SpaceX and Tesla data processed with tools from Anthropic, OpenAI or Google does not become the property of those companies. He added that Grok trains on about 130 trillion tokens, so \"a microscopic number of Anthropic coding examples is irrelevant.\" He accused the Times of trading in \"half-truths and outright lies\" but did not explicitly deny that SpaceX had trained Grok on Claude.\n\n> \"Regarding Grok, we train with ~130 trillion tokens. Some microscopic number of Anthropic coding examples is irrelevant.\"\n> — Elon Musk, X, December 30, 2026\n\nThis is not Musk's first brush with distillation. At an April 30 hearing in the OpenAI trial he called using other AIs to validate your own \"standard practice,\" and when asked again said \"Partly.\" OpenAI said in August it would block model access after the coding tool Cursor, now Grok Build, was acquired by SpaceX, then agreed to keep its models in Grok Build with strict limits on how answers may be used. Anthropic said on December 18 it would cut off pre-training research support starting with its next Opus model.\n\n## Landlord and tenant: a $3.1 billion-a-month bill\n\nThe two companies are competitors, customer and landlord. On May 6, 2026 Anthropic signed with SpaceXSI to lease all of the compute at Colossus 1 in Memphis: more than 220,000 Nvidia GPUs (H100, H200, GB200) and more than 300 megawatts. Anthropic said it would use the capacity to raise limits for paid Claude users.\n\nThe price is in the prospectus. In its S-1 made public in November, Anthropic said it could spend up to $120.5 billion with SpaceXAI through 2029. The fee was $1.25 billion a month under the May deal and rises to about $3.1 billion a month in December 2026, when capacity is fully delivered. After the initial non-cancelable periods end in January and March 2027, either side can terminate on 90 days' written notice.\n\nIt is a lot of money for SpaceX. Of $14.575 billion in consolidated third-quarter 2026 revenue, the Super Intelligence segment brought $7.56 billion, up 195% from the prior quarter. The CFO guided to a $100 billion annualized revenue run-rate by year-end; $3.1 billion a month is about 37% of that. Anthropic's S-1 said that of $33.2 billion in revenue in the nine months to September, 5 to 7% came from customers whose terms violations were found after the fact, a figure covering all violation types, not only distillation.\n\n| Item | Value | Date |\n| --- | --- | --- |\n| Contract size | Up to $120.5 billion through 2029 | 2026-11-18 Anthropic S-1 |\n| Monthly fee | $1.25 billion → about $3.1 billion (full delivery Dec 2026) | 2026-11-18 |\n| Infrastructure | All of Colossus 1; 220,000+ Nvidia GPUs; 300MW+ | 2026-05-06 |\n| Termination | Initial non-cancelable periods end Jan and Mar 2027, then 90 days' written notice | 2026-11-18 |\n| SpaceX Q3 revenue | $14.575 billion (Super Intelligence $7.56 billion, +195%) | 2026-10-26 |\n\nThe relationship has swung. In February Musk called Anthropic \"misanthropic and evil\"; after the compute deal in April he called it \"clearly the current leader in AI.\" In October, Grok Bot was to hand some tasks to Claude, and people briefed on the work say that worried Anthropic. Weeks later came the complaint and the cutoff.\n\n## Distillation was legal; the terms drew the line\n\nDistillation is not illegal. In a February 23, 2026 post Anthropic called it \"a widely used and legitimate training method\" that frontier labs use to make smaller, cheaper versions of their own models. Trouble starts when someone uses another company's model against that company's terms and access limits. In the same post Anthropic said DeepSeek, Moonshot and MiniMax had generated more than 16 million exchanges with Claude through about 24,000 fraudulent accounts: more than 13 million for MiniMax, more than 3.4 million for Moonshot and more than 150,000 for DeepSeek.\n\nDefenses also came with numbers. Anthropic said in October that extraction of its internal reasoning had fallen 90 to 99% and that it had banned tens of thousands of accounts. OpenAI said the success rate of extracting protected reasoning in its internal tests fell from 54.0% on GPT-6 Astra to 0.2% on GPT-6.2 Astra. With those doors closed, Chinese developers are shifting to Google's Gemini 4 Carbon and Neon.\n\nPut the terms side by side and the scopes differ. Anthropic's commercial terms D.4 prohibit access to build competing products or services, including training competing AI models. Its Korean-language help page says customers own the outputs but may train non-competing specialized models such as sentiment analysis, classification, summarization, information extraction, semantic search and anomaly detection; general-purpose chatbots and open-ended text-generation models are prohibited. Google's Gemini API terms bar only models that compete with its service. SpaceX's own enterprise terms 3.2 forbid training foundation models or other AI systems on outputs unless the order allows it, without limiting that to competitors.\n\n| Company / document | Prohibited scope | Note |\n| --- | --- | --- |\n| Anthropic commercial terms D.4 and usage policy | Access to build competing products or services; training competing AI models | Non-competing specialized models such as classifiers and summarizers allowed |\n| Google Gemini API terms | Development of models that compete with the service | Competitors only |\n| SpaceX enterprise terms 3.2 | Training foundation models, LLMs or other AI systems on outputs | Regardless of competition |\n| SpaceX prospectus | Lists rivals' and \"bad actors'\" model extraction or distillation as a risk factor | 2026 |\n\nFor balance, the other numbers: there is no court ruling and no official admission from Anthropic or SpaceX. Which Claude version was used, how many queries there were and what share of Grok's training data came from Claude outputs have not been established; the reporting rests on anonymous employee accounts and internal memos. On December 30 SpaceX shares fell more than 3.6% to trade around $149, while Anthropic rose about 1%.\n\n## What a company using the Claude API in Korea should check\n\nA Korea Copyright Commission brief published in March 2026 files the case under \"knowledge distillation through fraudulent accounts and bypassed access,\" noting that distillation is common but terms alone can hardly deter it without detection and enforcement. Anthropic's Korean help page states that it prohibits customers from using its services to train or develop AI models without written permission. The same sentence applies to Korean companies that build on the Claude or GPT API.\n\nIn practice the line is model training versus use. Getting text or code into a product or a workflow is allowed. Training a narrow non-competing model, such as an internal classifier or sentiment analyzer, is allowed. Training a general-purpose chatbot or a free-generation model is not. Helping a third party do so also breaches the terms, and creating new accounts after a suspicion notice weakens one's position. When in doubt, get prior written approval and keep keys and request logs.\n\nReaders can check three points in their own contracts and terms: whether outputs feed back into a training pipeline, whether that model is a competitor, and whether staff personal accounts or outside proxies created bypass usage. This is still reporting, not a verdict, and the two companies' official positions differ. Nobody has disclosed how much Claude output went into Grok's training data.\n\n| Step | What to check today | Where |\n| --- | --- | --- |\n| 1 | Whether our services use Claude or GPT outputs to train a competing general-purpose model | Anthropic commercial terms D.4, usage policy |\n| 2 | Whether the model is a non-competing specialized one (classification, summarization, extraction) and, if competing or unclear, request written approval | Anthropic help center, \"Can I use my Outputs to train an AI model?\" |\n| 3 | Record request volume and purpose of storing outputs per key and account; no new accounts after a warning | Internal API logs, developer console |\n| 4 | Check staff personal accounts and third-party proxy access such as Blackbox AI | Legal and security teams, expense records |\n| 5 | Align our own AI's output-protection clauses and monitoring indicators with the same standard | Our terms of service and contracts |\n\n### Frequently asked questions\n\n**Q. Is distillation illegal?**\nA. No. Anthropic itself called it \"a widely used and legitimate training method\" on February 23, 2026, and labs use it to make smaller, cheaper models from their own. Using another company's answers against its terms and access limits breaches a contract; there has been no court ruling on this case.\n\n**Q. Did Musk deny the report?**\nA. Not explicitly. On December 30 he said on X that he briefly cut off Anthropic access at SpaceX and Tesla over a \"tainted data\" dispute. He said Grok trains on about 130 trillion tokens, so \"a microscopic number of Anthropic coding examples is irrelevant.\"\n\n**Q. What is the relationship between Anthropic and SpaceX?**\nA. Competitors, and also biggest customer and landlord. Anthropic leased all of Colossus 1 from SpaceXSI in May 2026 (220,000+ Nvidia GPUs, 300MW+), and its prospectus lists up to $120.5 billion through 2029, about $3.1 billion a month when capacity is fully delivered. After the initial periods end in January and March 2027, either side can terminate with 90 days' notice.\n\n**Q. How much Claude answer went into Grok's training data?**\nA. It has not been disclosed. The Times reported that a project targeting 1 million examples stopped at 100,000; the Claude version used, the number of queries and Claude's share of Grok's training data are unconfirmed. Musk called it a minimal amount.\n\n**Q. Are Korean companies covered by these terms?**\nA. Korean companies using the Claude API follow the same commercial terms D.4 and usage policy. Using outputs in app features is allowed; training a general-purpose chatbot or generative model that competes with Anthropic is not. Non-competing specialized models such as sentiment analysis, classification, summarization and extraction are allowed, and unclear cases need prior written approval."
+  },
+  "zh": {
+    "title": "教会Grok的是Claude——一年、10万条、每月31亿美元",
+    "deck": "一年有余、10万条、每月31亿美元。《纽约时报》12月30日（当地时间）报道称，SpaceX工程师用竞争对手Anthropic的Claude训练了Grok。Anthropic还租用SpaceX的数据中心，每月向SpaceX支付最高31亿美元。本文梳理数据与资金如何在这两家公司之间流动。",
+    "summary": [
+      "《纽约时报》报道，SpaceX一年多来用Anthropic的Claude训练Grok，Anthropic交涉后于11月切断了访问。",
+      "马斯克称是自己因“受污染数据”争议切断了访问，并说Grok用130万亿词元训练，Anthropic的编程示例只是极小量。",
+      "Anthropic租用SpaceX的数据中心，到2029年最高支付1,205亿美元，完全交付时每月约31亿美元。目前无法院判决。"
+    ],
+    "tags": [
+      "SpaceX",
+      "Anthropic",
+      "Claude",
+      "Grok",
+      "蒸馏",
+      "埃隆·马斯克",
+      "AI服务条款",
+      "模型训练",
+      "Colossus",
+      "AI算力",
+      "纽约时报",
+      "xAI"
+    ],
+    "sources": [
+      {
+        "name": "路透社（雅虎财经转载）— SpaceX covertly used Anthropic AI to train Grok, New York Times reports",
+        "date": "2026-12-30",
+        "url": "https://finance.yahoo.com/technology/ai/articles/spacex-covertly-used-anthropic-ai-165400431.html",
+        "note": "《纽约时报》报道的路透社首篇转载。SpaceX工程师用蒸馏把Claude用于Grok训练；11月Anthropic交涉后切断访问；个人账号及Blackbox AI等第三方服务；SpaceX股价跌逾3%、Anthropic微涨；多数企业条款禁止蒸馏。"
+      },
+      {
+        "name": "路透社（雅虎财经转载）— Musk reveals long-term Tesla deal with Anthropic after report SpaceX secretly used its AI to train Grok",
+        "date": "2026-12-30",
+        "url": "https://finance.yahoo.com/technology/article/spacex-stopped-using-anthropics-ai-to-train-grok-after-getting-caught-nyt-reports-164029343.html",
+        "note": "马斯克X帖：“受污染数据”争议、数日内恢复访问、特斯拉上周签长期协议、关系“very positive”、“~130 trillion tokens”、“microscopic number of Anthropic coding examples is irrelevant”、“half-truths and outright lies”，未明确否认用Claude训练Grok。"
+      },
+      {
+        "name": "路透社（《环球邮报》转载）— SpaceX staff lose access to Anthropic's AI after covertly using Claude models to train Grok",
+        "date": "2026-12-30",
+        "url": "https://www.theglobeandmail.com/business/article-spacex-employees-used-anthropic-claude-models-to-train-grok/",
+        "note": "同一路透社报道。“disabled, effective immediately”，数百人项目关闭，1月切断后使用个人账号与Blackbox AI。"
+      },
+      {
+        "name": "The Decoder — Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers",
+        "date": "2026-12-30",
+        "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+        "note": "《纽约时报》摘要：十多名员工采访与内部备忘录，一年多比较与训练使用，Anthropic每月约30亿美元算力，Anthropic推理提取降90%~99%，GPT-6 Astra 54.0%→GPT-6.2 Astra 0.2%，中国开发者转向Gemini 4。"
+      },
+      {
+        "name": "The Decoder — Elon Musk's xAI reportedly trained its coding models on Claude outputs for months before getting cut off",
+        "date": "2026-06-06",
+        "url": "https://the-decoder.com/elon-musks-xai-reportedly-trained-its-coding-models-on-claude-outputs-for-months-before-getting-cut-off/",
+        "note": "2026年6月The Information报道摘要：xAI数月用Claude输出训练编程模型；1月正式访问被收回后用个人账号与Blackbox AI；马斯克在法庭承认部分使用OpenAI模型。"
+      },
+      {
+        "name": "The Decoder — Anthropic says it cut Claude reasoning token theft by up to 99% in fight against industrial-scale distillation",
+        "date": "2026-10-13",
+        "url": "https://the-decoder.com/anthropic-says-it-cut-claude-reasoning-token-theft-by-up-to-99-in-fight-against-industrial-scale-distillation/",
+        "note": "Anthropic防御：被提取推理词元降90%~99%，分类器、自动封禁、数万账号；点名智谱与月之暗面。"
+      },
+      {
+        "name": "The Next Web — SpaceX reportedly used Claude to improve Grok for more than a year",
+        "date": "2026-12-30",
+        "url": "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation",
+        "note": "《纽约时报》报道摘要：1月切断、个人账号、Blackbox AI、100万目标项目停在10万、数百人、10月Grok Bot担忧、每月30亿美元、2027年初起90天解约、SpaceX自身类似条款、纽约时报起诉SpaceX AI部门。"
+      },
+      {
+        "name": "Investor's Business Daily — SpaceX Used Anthropic Models To Train Grok, NYT. Stock Tumbles.",
+        "date": "2026-12-30",
+        "url": "https://www.investors.com/news/spacex-anthropic-ai-tesla-elon-musk-claude-openai/",
+        "note": "Blackbox AI加密访问；马斯克X上称因“tainted data”争议自行切断；特斯拉新签长期合同。"
+      },
+      {
+        "name": "Decrypt — SpaceX Stock Sinks After Musk's Engineers Get Caught Secretly Using Claude to Train Grok",
+        "date": "2026-12-30",
+        "url": "https://decrypt.co/385814/spacex-stock-sinks-musk-engineers-secretly-using-claude-train-grok",
+        "note": "SPCX盘中148.91美元、收于149.78美元（−3.06%）；2月DeepSeek、月之暗面、MiniMax 1,600万次对话与2.4万账号；5月Colossus 1协议含22万块以上GPU；目标100万条，止于10万条。"
+      },
+      {
+        "name": "Quartz — Musk disputes report SpaceX used Anthropic AI to train Grok",
+        "date": "2026-12-30",
+        "url": "https://qz.com/musk-spacex-anthropic-grok-training-report-123026",
+        "note": "马斯克反驳：只是“microscopic”量、130万亿词元、是他自己切断的。"
+      },
+      {
+        "name": "Anthropic — Detecting and preventing distillation attacks",
+        "date": "2026-02-23",
+        "url": "https://www.anthropic.com/news/detecting-and-preventing-distillation-attacks",
+        "note": "蒸馏是广泛使用的正当训练方法。DeepSeek、月之暗面、MiniMax用约2.4万个欺诈账号产生超过1,600万次对话（DeepSeek超15万、月之暗面超340万、MiniMax超1,300万）；单一代理网络同时运行2万多个账号；探测、封禁、加强认证。"
+      },
+      {
+        "name": "CNBC — Anthropic accuses DeepSeek, Moonshot and MiniMax of distillation attacks on Claude",
+        "date": "2026-02-24",
+        "url": "https://www.cnbc.com/2026/02/24/anthropic-openai-china-firms-distillation-deepseek.html",
+        "note": "1,600万次对话与2.4万账号，MiniMax 1,300万；专家评正当使用与恶意利用界限模糊。"
+      },
+      {
+        "name": "Anthropic帮助中心（韩语）— 我能否用输出训练AI模型？",
+        "date": "2026-03-16",
+        "url": "https://support.claude.com/ko/articles/12326764",
+        "note": "输出归客户所有。未经书面许可禁止用服务训练或开发AI模型；禁止训练竞争模型。非竞争专业分类器（情感分析、内容分类、摘要、信息提取、语义搜索、异常检测）允许；通用聊天机器人与开放式文本生成禁止。"
+      },
+      {
+        "name": "SpaceXSI — New Compute Partnership with Anthropic",
+        "date": "2026-05-06",
+        "url": "https://spacexsi.com/news/anthropic-compute-partnership",
+        "note": "提供Colossus 1全部，英伟达GPU 22万块以上（H100、H200、GB200），用于提高Claude Pro与Max容量。"
+      },
+      {
+        "name": "The Motley Fool — Anthropic Will Pay SpaceX Up to $120.5 Billion for Compute Through 2029",
+        "date": "2026-11-18",
+        "url": "https://www.fool.com/investing/2026/11/18/anthropic-pay-spacex-120-billion-compute-ipo/",
+        "note": "到2029年最高1,205亿美元；2026年12月完全交付时每月约31亿美元（年约372亿美元）；锁定至2027年第一季度，此后90天通知解约。"
+      },
+      {
+        "name": "Crypto Briefing — Anthropic's compute deal with SpaceX grows to up to $120.5 billion through 2029",
+        "date": "2026-12-27",
+        "url": "https://cryptobriefing.com/anthropic-spacex-compute-deal-120-billion/",
+        "note": "S-1/A口径最高1,205亿美元；月费12.5亿→约31亿美元；Colossus 1含22万块以上GPU、300兆瓦以上；初始不可解约期2027年1月与3月。"
+      },
+      {
+        "name": "韩联社 — SpaceX被发现擅自使用Anthropic的AI，Anthropic切断访问",
+        "date": "2026-12-31",
+        "url": "https://www.yna.co.kr/view/AKR20261231005500091",
+        "note": "12月31日05:05（韩国时间）发稿，援引《纽约时报》。一年多训练与绕过；11月切断；特斯拉数日恢复、Grok人员永久切断；审计权；2月“misanthropic and evil”、4月“clearly the current leader”；4月每月30亿美元合同；OpenAI 8月对Cursor的切断考虑与后来有限度协议；马斯克反驳；股价跌逾3.6%至149美元一线。"
+      },
+      {
+        "name": "MoneyToday — “SpaceX偷偷扒用竞争对手AI模型……被切断后又绕开”",
+        "date": "2026-12-31",
+        "url": "https://www.mt.co.kr/world/2026/12/31/2026123105560551650",
+        "note": "《纽约时报》报道摘要。计划100万条编程示例、止于10万条；加密第三方服务；官方立场与比重未确认。"
+      },
+      {
+        "name": "NewsPim — 马斯克：“不是Anthropic，是我切断的”，反驳《纽约时报》报道",
+        "date": "2026-12-31",
+        "url": "https://newspim.com/news/view/20261231000024",
+        "note": "马斯克X帖翻译：“受污染数据”争议、他自己切断、“Grok用约130万亿词元训练”、“极少数Anthropic编程示例无关紧要”、特斯拉上周签长期协议、批评《纽约时报》。"
+      },
+      {
+        "name": "NewsPim（英文）— NYT: SpaceX Used Anthropic AI to Train Grok, Then Blocked Access After Discovery",
+        "date": "2026-12-31",
+        "url": "https://global.newspim.com/news/view/20261231000019",
+        "note": "引用6名消息源；“disabled, effective immediately”；特斯拉内部文件显示工程师每周在Anthropic模型上花费数千美元；审计权。"
+      },
+      {
+        "name": "Wikitree — Anthropic与SpaceX最高1,205亿美元合同因蒸馏争议更复杂，明年可解约",
+        "date": "2026-12-31",
+        "url": "https://www.wikitree.co.kr/articles/1187863",
+        "note": "综合OODA Loop、Shattered、CASRAI。1月切断与Tony Wu通知；100万→10万条；11月通知；条款对比（Anthropic D.4、谷歌Gemini API、SpaceX 3.2）；S-1 1,205亿美元与每月31亿美元；9个月营收332亿美元中违规客户5%~7%；4月30日“Partly”证言；12月18日停止预训练支持；无法院判决或官方承认；Claude版本、查询次数与比重未确认。"
+      },
+      {
+        "name": "韩国著作权委员会 — 通过虚假账号与绕过访问进行知识蒸馏（著作权议题简报2026-3-2号）",
+        "date": "2026-03-13",
+        "url": "https://m.blog.naver.com/kcc_press/224215206486",
+        "note": "DeepSeek、月之暗面、MiniMax约2.4万虚假账号、超过1,600万次对话（MiniMax 1,300万、月之暗面340万、DeepSeek 15万以上）。蒸馏虽属常见，但仅靠条款难以形成威慑。"
+      }
+    ],
+    "factCheck": {
+      "title": "事实核查与来源",
+      "note": "依据原始材料核对：《纽约时报》2026年12月30日（当地时间）报道《How Elon Musk Copied Anthropic's A.I. and Got Caught》，采访了十多名SpaceX现任和前任员工并审阅了内部备忘录。纽约时报原网页对自动访问返回403，故以雅虎财经转载的两篇路透社稿、《环球邮报》转载稿、TNW、The Decoder、IBD、Decrypt、Quartz、韩联社、MoneyToday、NewsPim两篇与Wikitree交叉核对。报道内容：SpaceX团队一年多来比较Grok与Anthropic模型的回答，有时直接把Claude的回答放进Grok作训练数据；2026年1月Anthropic切断访问（SpaceX AI联合创始人Tony Wu在内部通报）；员工用个人账号及Blackbox AI等加密第三方服务绕过；计划收集100万条分步编程示例的项目在10万条中止；11月Anthropic高层向SpaceX管理层交涉后，SpaceX和特斯拉员工收到“立即停用”通知，数百人项目关闭，特斯拉员工数日后恢复、Grok训练人员永久切断，Anthropic获得审计权。消息人数：2人谈Grok训练，3人谈高层交涉与切断，6人谈数百人项目终止（Wikitree、OODA Loop）。马斯克12月30日X帖：因“受污染数据”争议暂时切断SpaceX与特斯拉的访问（路透社原文：The dispute with Anthropic was resolved rapidly in a common sense way and I restored access within a few days），特斯拉上周签长期协议，关系“非常积极”；“Grok trains with ~130 trillion tokens. Some microscopic number of Anthropic coding examples is irrelevant”；指《纽约时报》贩卖“半真半假与赤裸谎言”，但未明确否认用Claude训练Grok（雅虎财经）。4月30日OpenAI诉讼联邦法院庭审：“standard practice to use other AIs to validate your AI”及“Partly”（Wikitree、路透社）。OpenAI在8月Cursor（现Grok Build）被SpaceX收购后曾考虑切断模型访问，后以严格限制回答用途为条件同意继续（韩联社）。Anthropic 12月18日宣布下一代Opus模型起停止预训练研究支持（Wikitree）。算力合同：2026年5月6日SpaceXSI宣布Anthropic租下Colossus 1全部（英伟达GPU 22万块以上，H100/H200/GB200，300兆瓦以上）。Anthropic S-1（2026年11月公开）：到2029年与SpaceXAI最高1,205亿美元，2026年12月运力完全交付时每月约31亿美元；SpaceX 6月S-1为每月12.5亿美元；初始不可解约期2027年1月、3月结束，此后提前90天书面通知（The Motley Fool、Crypto Briefing、Blockspace、Wikitree）。SpaceX 2026年第三季度营收145.75亿美元，超级智能部门75.6亿美元（环比+195%），CFO Bret Johnsen给出年底年化1,000亿美元目标，每月31亿美元约占37%（Blockspace）。Anthropic S-1：截至9月九个月营收332亿美元中，事后确认违反条款的客户占5%~7%（Wikitree、CASRAI）。2月马斯克称“厌世而邪恶”，4月称“显然是目前AI领域领跑者”，10月Grok Bot把部分任务交给Claude引发Anthropic担忧（韩联社、TNW）。蒸馏：Anthropic 2026年2月23日文章——DeepSeek、月之暗面、MiniMax通过约2.4万个欺诈账号产生超过1,600万次对话（MiniMax超1,300万、月之暗面超340万、DeepSeek超15万），蒸馏是“widely used and legitimate training method”。2026年10月：Anthropic推理词元被提取量下降90%~99%，封禁数万账号；OpenAI GPT-6 Astra 54.0%→GPT-6.2 Astra 0.2%（The Decoder）。条款：Anthropic商业条款D.4（为构建竞争性产品或服务而访问，含训练竞争模型）、使用政策（未经许可不得模型抓取或蒸馏）、韩语帮助文档（输出归客户；分类、情感分析、摘要、信息提取、语义搜索、异常检测等非竞争专业模型允许；通用聊天机器人与开放式文本生成禁止）、谷歌Gemini API条款仅禁止竞争模型、SpaceX企业条款3.2不论竞争与否均禁止用输出训练基础模型、LLM或其他AI系统、SpaceX招股说明书将模型提取、蒸馏列为风险因素（Wikitree、CASRAI）。平衡：无法院判决或官方承认，所用Claude版本、查询次数及在Grok训练数据中的比重未公开（Wikitree、Shattered）。12月30日SpaceX股价跌逾3.6%至149美元一线，Anthropic涨约1%（韩联社、路透社）。韩国著作权委员会著作权议题简报2026-3-2号（2026-03-13）“通过虚假账号与绕过访问进行的知识蒸馏”。表格合计：1,300万+340万+15万＜1,600万（均为“以上”数）。"
+    },
+    "author": "INSIGHT BRIEF 编辑部",
+    "authorRole": "AI·科技组",
+    "cover": {
+      "label": "AI·科技 · SpaceX与Anthropic蒸馏争议",
+      "word": "10万条"
+    },
+    "body": "有报道称，SpaceX为了训练自家AI“Grok”，偷偷用上了竞争对手Anthropic的人工智能“Claude”。一年有余、10万条、每月31亿美元。Anthropic租用SpaceX的数据中心，每月向SpaceX支付最高31亿美元。这是《纽约时报》12月30日（当地时间）援引SpaceX现任和前任员工的说法报道的内容。本文梳理“蒸馏”这种训练为何成了违反服务条款的事，以及数据与资金如何在两家公司之间流动。\n\n![灰色冬日天空下，两栋低矮的混凝土建筑屋顶排着冷却风机，高压输电塔与铁丝网围栏连成一片大型数据中心园区。画面中没有人和招牌。](assets/img/articles/spacex-claude-grok-distillation-100k-20261231.jpg)\n\n## 纽约时报看到了什么：一年、个人账号、Blackbox AI\n\n《纽约时报》采访了十多名SpaceX现任和前任员工，并审阅了内部备忘录。SpaceX团队在一年多的时间里把Grok的回答与Anthropic模型的回答作比较，有时直接把Claude的回答放进Grok当作训练数据。用一个模型的回答去训练另一个模型，叫做蒸馏。Anthropic的服务条款禁止这种训练。\n\n据报道，Anthropic今年1月曾切断SpaceX的访问权限，SpaceX AI联合创始人Tony Wu在公司内部通报了此事。员工改用个人账号继续使用Claude，个人账号也被封后，他们转向Blackbox AI等提供加密访问的第三方服务。一个计划收集100万条分步编程示例的项目，在10万条处停了下来。\n\n今年11月，Anthropic高层得知规模后向SpaceX管理层提出交涉，SpaceX和特斯拉员工随即收到模型使用“立即停用”的通知。数百人参与的训练项目被关闭；特斯拉员工几天后恢复了访问，负责Grok训练的工程师则被永久切断。Anthropic还获得了审计SpaceX模型使用方式的权利。\n\n| 项目 | 内容 | 基准日 |\n| --- | --- | --- |\n| 训练时长 | 一年有余 | 2026-12-30 纽约时报报道 |\n| 收集目标与中止点 | 计划收集100万条Claude编程示例，到10万条中止 | 2026-12-30 |\n| 参与人数 | 项目投入数百人，受访员工超过12人 | 2026-12-30 |\n| Grok训练词元 | 约130万亿个（马斯克的说法） | 2026-12-30 |\n| 首次切断访问 | 2026年1月，此后用个人账号、Blackbox AI绕过 | 2026-12-30 |\n| 单月最高付款 | 约31亿美元（Anthropic付给SpaceX，运力完全交付时） | 2026-11-18 Anthropic S-1 |\n\n![图表：纽约时报报道的核心数字与时间线，Anthropic向SpaceX支付的最高1,205亿美元、每月31亿美元算力合同，以及蒸馏防御数字。](assets/img/articles/spacex-claude-grok-distillation-100k-20261231-chart.png)\n\n## 马斯克的回应：“是我切断的”“130万亿词元”\n\n马斯克12月30日在X上发文称，暂时切断Anthropic使用的不是Anthropic而是他自己，原因是围绕所谓“受污染数据”的争议。他说争议已按常理迅速解决，几天内就恢复了访问，特斯拉上周与Anthropic签了长期使用协议，并称两家关系“积极”。\n\n马斯克主张，SpaceX和特斯拉的数据即便用Anthropic、OpenAI或谷歌的工具处理过，也不会因此变成那些公司的财产。他还说Grok用约130万亿个词元训练，“极少数Anthropic编程示例无关紧要”。他指责《纽约时报》贩卖“半真半假的说法和赤裸裸的谎言”，但没有明确否认SpaceX用Claude训练过Grok。\n\n> “就Grok而言，我们使用约130万亿个词元训练。极少数Anthropic编程示例无关紧要。”\n> — 埃隆·马斯克，X，2026年12月30日\n\n这也不是马斯克第一次与蒸馏沾边。他在4月30日OpenAI诉讼的庭审中，被问及xAI是否用OpenAI模型做蒸馏时，称这是“用其他AI验证自家AI的行业惯例”，再被追问时回答“Partly”。OpenAI曾在8月编程工具Cursor（现为Grok Build）被SpaceX收购后表示要切断模型访问，后来以严格限制回答用途为条件同意继续合作。Anthropic则于12月18日宣布，从下一代Opus模型起停止提供预训练研究支持。\n\n## 房东与房客：每月31亿美元的账单\n\n两家公司既是竞争者，也是客户与房东。2026年5月6日，Anthropic与SpaceXSI签约，租下孟菲斯Colossus 1的全部算力：超过22万块英伟达GPU（H100、H200、GB200），用电超过300兆瓦。Anthropic表示将用这些算力提高Claude付费用户的额度。\n\n价格写在招股说明书里。Anthropic在11月公开的S-1中写道，到2029年与SpaceXAI的合同最高可支出1,205亿美元。5月签约时月费为12.5亿美元，到运力完全交付的2026年12月将升至约31亿美元。最初不可解约期在2027年1月和3月结束后，任何一方提前90天书面通知即可解约。\n\n对SpaceX来说这是一笔大钱。2026年第三季度合并营收145.75亿美元，其中超级智能部门为75.6亿美元，环比增长195%。首席财务官给出的年底年化营收目标为1,000亿美元，每月31亿美元约相当于其中的37%。Anthropic的S-1还披露，截至9月的九个月营收332亿美元中，事后确认违反条款的客户约占5%~7%，这是包含蒸馏在内的全部违规类型的合计。\n\n| 项目 | 内容 | 基准日 |\n| --- | --- | --- |\n| 合同规模 | 最高1,205亿美元，至2029年 | 2026-11-18 Anthropic S-1 |\n| 月费 | 12.5亿美元 → 约31亿美元（2026年12月完全交付时） | 2026-11-18 |\n| 基础设施 | Colossus 1全部，英伟达GPU 22万块以上，300兆瓦以上 | 2026-05-06 |\n| 解约条件 | 初始不可解约期2027年1月、3月结束，此后提前90天书面通知 | 2026-11-18 |\n| SpaceX第三季度营收 | 145.75亿美元（超级智能75.6亿美元，+195%） | 2026-10-26 |\n\n关系几度反复。2月马斯克还骂Anthropic“厌世而邪恶”，4月算力合同落地后便改口称其“显然是目前AI领域的领跑者”。10月，Grok Bot表示会把部分任务交给Claude，知情人士称这让Anthropic感到担忧。几周后便是交涉与切断。\n\n## 蒸馏本来合法，是条款划了线\n\n蒸馏并不违法。Anthropic在2026年2月23日发布的文章中也称其为“广泛使用的正当训练方法”，前沿实验室常用自家模型训练更小更便宜的版本。问题出在拿别人的模型、踏过那家公司的条款与访问限制去使用。同一篇文章中，Anthropic称DeepSeek、月之暗面（Moonshot）和MiniMax用约2.4万个欺诈账号与Claude产生了超过1,600万次对话，其中MiniMax超过1,300万次、月之暗面超过340万次、DeepSeek超过15万次。\n\n防御也用数字说话。Anthropic在10月称其内部推理过程被提取的量下降了90%~99%，并封禁了数万个账号。OpenAI表示，其内部测试中受保护推理的提取成功率从GPT-6 Astra的54.0%降至GPT-6.2 Astra的0.2%。这些门被关上之后，中国开发者正转向谷歌的Gemini 4 Carbon与Neon。\n\n把条款并排看，范围并不相同。Anthropic商业条款D.4禁止为构建竞争性产品或服务而访问服务，包括训练竞争性AI模型。其韩语帮助文档称，输出内容的所有权归客户，但情感分析、内容分类、摘要、信息提取、语义搜索、异常检测等非竞争的专业模型可以训练；通用聊天机器人和开放式文本生成模型则被禁止。谷歌Gemini API条款只禁止开发与服务竞争的模型。而SpaceX自己的企业条款3.2则规定，除非订单另有许可，不得用输出内容训练基础模型、大语言模型或其他AI系统，并不限于竞争模型。\n\n| 公司·文件 | 禁止范围 | 备注 |\n| --- | --- | --- |\n| Anthropic商业条款D.4与使用政策 | 为构建竞争性产品或服务而访问，训练竞争性AI模型 | 分类、摘要等非竞争专业模型允许 |\n| 谷歌Gemini API条款 | 开发与服务竞争的模型 | 仅限竞争模型 |\n| SpaceX企业条款3.2 | 用输出内容训练基础模型、LLM或其他AI系统 | 不论是否竞争 |\n| SpaceX招股说明书 | 将竞争对手和“恶意行为者”的模型提取、蒸馏列为风险因素 | 2026 |\n\n平衡起见，也写下另一面的数字。目前既无法院判决，也没有Anthropic或SpaceX的正式承认。用了哪个版本的Claude、查询了多少次、Grok训练数据中Claude输出占多大比重，都没有得到确认；报道的依据是匿名员工的证言和内部备忘录。12月30日SpaceX股价跌逾3.6%，在149美元一线波动，Anthropic股价涨约1%。\n\n## 在韩国使用Claude API的公司该查什么\n\n韩国著作权委员会2026年3月发布的著作权议题简报把这一事件归为“通过虚假账号与绕过访问进行的知识蒸馏”，并指出蒸馏是常见做法，但若没有探测与执法手段，仅靠条款难以形成威慑。Anthropic帮助中心的韩语文档写明，“未经本公司书面许可，禁止客户使用本公司服务训练或开发AI模型”。在Claude或GPT的API之上搭建服务的韩国公司，同样适用这句话。\n\n实务中的分界在于“模型训练”还是“使用”。把生成的文字和代码放进产品或工作流是允许的。训练内部文档分类器、情感分析器这类不竞争的窄模型也在允许范围。但用输出训练通用聊天机器人或自由生成模型则被禁止。帮助第三方这样做同样违反条款，收到可疑通知后再开新账号只会让处境更差。拿不准时先取得书面许可，并保留密钥与请求日志。\n\n读者可以在自己的合同与条款里检查三点：我们所用模型的输出是否又回流进训练管线；若回流，那个模型是否构成竞争；是否存在员工个人账号或外部代理造成的绕过使用。这件事目前仍只是报道而非判决，两家公司的正式立场也不相同。Grok训练数据里到底放进了多少Claude输出，没有人公开。\n\n| 步骤 | 今天要确认什么 | 在哪里 |\n| --- | --- | --- |\n| 1 | 我们的服务是否用Claude或GPT输出训练竞争的通用模型 | Anthropic商业条款D.4、使用政策 |\n| 2 | 是否属于非竞争专业模型（分类、摘要、信息提取等），属于竞争或拿不准就先申请书面许可 | Anthropic帮助中心“我能否用输出训练AI模型？” |\n| 3 | 按密钥和账号记录请求量与输出保存目的，收到警告后不再开新账号 | 内部API日志、开发者控制台 |\n| 4 | 排查员工个人账号与Blackbox AI等第三方代理的绕过访问 | 法务与安全团队、费用记录 |\n| 5 | 用同一标准整理自家AI的输出保护条款与监测指标 | 本公司服务条款与合同 |\n\n### 常见问题\n\n**Q. 蒸馏违法吗？**\nA. 不违法。Anthropic在2026年2月23日也称之为“广泛使用的正当训练方法”，实验室常用自家模型训练更小更便宜的版本。但拿别家模型的回答、违反其条款与访问限制去使用就属违约，此案尚无法院判决。\n\n**Q. 马斯克否认了报道吗？**\nA. 没有明确否认。他12月30日在X上说，因“受污染数据”争议暂时切断了SpaceX和特斯拉对Anthropic的访问。他说Grok用约130万亿词元训练，“极少数Anthropic编程示例无关紧要”。\n\n**Q. Anthropic与SpaceX是什么关系？**\nA. 既是竞争对手，也是最大客户与房东。Anthropic于2026年5月向SpaceXSI租下Colossus 1全部（英伟达GPU 22万块以上、300兆瓦以上），招股说明书列明到2029年最高1,205亿美元、运力完全交付时每月约31亿美元。2027年1月和3月初始期结束后，任何一方提前90天通知即可解约。\n\n**Q. Grok训练数据里有多少Claude的回答？**\nA. 未公开。《纽约时报》称目标100万条的项目停在10万条；所用Claude版本、查询次数、Claude输出在Grok训练数据中的比重均未确认。马斯克称只是极小量。\n\n**Q. 韩国企业也受这些条款约束吗？**\nA. 使用Claude API的韩国企业同样要遵守商业条款D.4和使用政策。把输出用于应用功能是允许的，但用它训练与Anthropic竞争的通用聊天机器人或生成模型则被禁止。情感分析、分类、摘要、信息提取等非竞争专业模型在允许范围内，拿不准就需要事先书面许可。"
+  },
+  "ja": {
+    "title": "グロークを教えたのはクロードだった — 1年、10万件、月31億ドル",
+    "deck": "1年あまり、10万件、月31億ドル。ニューヨーク・タイムズが12月30日（現地時間）、スペースXの技術者が競合アンソロピックのクロードでグロークを訓練したと報じた。アンソロピックはスペースXのデータセンターを借り、月最大31億ドルを支払う顧客でもある。そのデータと資金がどこを巡るのかを突き合わせた。",
+    "summary": [
+      "ニューヨーク・タイムズは、スペースXが1年あまりアンソロピックのクロードでグロークを訓練し、アンソロピックの申し入れで11月にアクセスが切れたと報じた。",
+      "マスクは「汚染されたデータ」の紛争で自分が切ったとし、グロークは130兆トークンで学習するのでアンソロピックのコーディング例はごくわずかだと反論した。",
+      "アンソロピックはスペースXのデータセンターを借り、2029年まで最大1,205億ドル、完全納入時は月約31億ドルを支払う。裁判所の判断はない。"
+    ],
+    "tags": [
+      "スペースX",
+      "アンソロピック",
+      "クロード",
+      "グローク",
+      "蒸留",
+      "distillation",
+      "イーロン・マスク",
+      "AI規約",
+      "モデル学習",
+      "コルサス",
+      "AI計算資源",
+      "ニューヨーク・タイムズ"
+    ],
+    "sources": [
+      {
+        "name": "ロイター（ヤフーファイナンス転載）— SpaceX covertly used Anthropic AI to train Grok, New York Times reports",
+        "date": "2026-12-30",
+        "url": "https://finance.yahoo.com/technology/ai/articles/spacex-covertly-used-anthropic-ai-165400431.html",
+        "note": "ニューヨーク・タイムズ報道のロイター転載。スペースXの技術者が蒸留でクロードをグローク訓練に使用、11月にアンソロピックが申し入れ後に遮断、個人アカウントやブラックボックスAIなど第三者サービス、スペースX株3%超下落・アンソロピック小幅上昇、大半の規約が蒸留を禁止。"
+      },
+      {
+        "name": "ロイター（ヤフーファイナンス転載）— Musk reveals long-term Tesla deal with Anthropic after report SpaceX secretly used its AI to train Grok",
+        "date": "2026-12-30",
+        "url": "https://finance.yahoo.com/technology/article/spacex-stopped-using-anthropics-ai-to-train-grok-after-getting-caught-nyt-reports-164029343.html",
+        "note": "マスクのX投稿：「tainted data」紛争、数日でアクセス復旧、テスラは先週長期契約、「very positive」、「~130 trillion tokens」、「microscopic number of Anthropic coding examples is irrelevant」、「half-truths and outright lies」、報道の明確な否定なし。"
+      },
+      {
+        "name": "ロイター（グローブ・アンド・メール転載）— SpaceX staff lose access to Anthropic's AI after covertly using Claude models to train Grok",
+        "date": "2026-12-30",
+        "url": "https://www.theglobeandmail.com/business/article-spacex-employees-used-anthropic-claude-models-to-train-grok/",
+        "note": "同じロイター記事。「disabled, effective immediately」、数百人規模のプロジェクト終了、1月遮断後の個人アカウント・ブラックボックスAI。"
+      },
+      {
+        "name": "The Decoder — Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers",
+        "date": "2026-12-30",
+        "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+        "note": "ニューヨーク・タイムズ要約：従業員12人以上への取材と社内メモ、1年あまりの比較と学習利用、アンソロピックの月約30億ドル計算費、アンソロピック推論抽出90〜99%減、GPT-6 Astra 54.0%→GPT-6.2 Astra 0.2%、中国の開発者はジェミニ4へ。"
+      },
+      {
+        "name": "The Decoder — Elon Musk's xAI reportedly trained its coding models on Claude outputs for months before getting cut off",
+        "date": "2026-06-06",
+        "url": "https://the-decoder.com/elon-musks-xai-reportedly-trained-its-coding-models-on-claude-outputs-for-months-before-getting-cut-off/",
+        "note": "2026年6月のThe Information報道要約：xAIは数カ月クロード出力でコーディングモデルを学習、1月に公式アクセスを失った後は個人アカウント・ブラックボックスAI、マスクは法廷でオープンAIモデルの一部利用を認める。"
+      },
+      {
+        "name": "The Decoder — Anthropic says it cut Claude reasoning token theft by up to 99% in fight against industrial-scale distillation",
+        "date": "2026-10-13",
+        "url": "https://the-decoder.com/anthropic-says-it-cut-claude-reasoning-token-theft-by-up-to-99-in-fight-against-industrial-scale-distillation/",
+        "note": "アンソロピックの防御：抽出された推論トークン90〜99%減、分類器、自動遮断、数万アカウント、智譜とムーンショットを名指し。"
+      },
+      {
+        "name": "The Next Web — SpaceX reportedly used Claude to improve Grok for more than a year",
+        "date": "2026-12-30",
+        "url": "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation",
+        "note": "ニューヨーク・タイムズ要約：1月遮断、個人アカウント、ブラックボックスAI、100万件目標プロジェクトが10万件で中止、数百人、10月のグローク・ボット懸念、月30億ドル、2027年初から90日解約、スペースX自身も類似規約、ニューヨーク・タイムズがスペースX AI部門を提訴中。"
+      },
+      {
+        "name": "Investor's Business Daily — SpaceX Used Anthropic Models To Train Grok, NYT. Stock Tumbles.",
+        "date": "2026-12-30",
+        "url": "https://www.investors.com/news/spacex-anthropic-ai-tesla-elon-musk-claude-openai/",
+        "note": "ブラックボックスAIの暗号化アクセス、マスクはXで「tainted data」紛争で自ら遮断したと反論、テスラの新長期契約。"
+      },
+      {
+        "name": "Decrypt — SpaceX Stock Sinks After Musk's Engineers Get Caught Secretly Using Claude to Train Grok",
+        "date": "2026-12-30",
+        "url": "https://decrypt.co/385814/spacex-stock-sinks-musk-engineers-secretly-using-claude-train-grok",
+        "note": "SPCXは一時148.91ドル、149.78ドルで引け（−3.06%）、2月のディープシーク・ムーンショット・ミニマックス1,600万件・2万4,000アカウント、5月のコルサス1契約（GPU22万個以上）、目標は100万件、10万件で中止。"
+      },
+      {
+        "name": "Quartz — Musk disputes report SpaceX used Anthropic AI to train Grok",
+        "date": "2026-12-30",
+        "url": "https://qz.com/musk-spacex-anthropic-grok-training-report-123026",
+        "note": "マスクの反論：「microscopic」な量、130兆トークン、遮断したのは自分。"
+      },
+      {
+        "name": "Anthropic — Detecting and preventing distillation attacks",
+        "date": "2026-02-23",
+        "url": "https://www.anthropic.com/news/detecting-and-preventing-distillation-attacks",
+        "note": "蒸留は広く使われる正当な学習方法。ディープシーク・ムーンショット・ミニマックスが約2万4,000個の不正アカウントで1,600万件超（ディープシーク15万件超、ムーンショット340万件超、ミニマックス1,300万件超）、一つのプロキシ網が2万個超のアカウントを同時運用、検知・遮断・認証強化。"
+      },
+      {
+        "name": "CNBC — Anthropic accuses DeepSeek, Moonshot and MiniMax of distillation attacks on Claude",
+        "date": "2026-02-24",
+        "url": "https://www.cnbc.com/2026/02/24/anthropic-openai-china-firms-distillation-deepseek.html",
+        "note": "1,600万件・2万4,000アカウント、ミニマックス1,300万件、正当な利用と悪意的利用の境界が曖昧だとの専門家コメント。"
+      },
+      {
+        "name": "Anthropicヘルプセンター（韓国語）— 出力をAIモデルの学習に使えますか",
+        "date": "2026-03-16",
+        "url": "https://support.claude.com/ko/articles/12326764",
+        "note": "出力の所有権は顧客。書面許可なくサービスでAIモデルを訓練・開発することを禁止。競合モデルの学習禁止。非競合の特化分類器（感情分析・コンテンツ分類・要約・情報抽出・意味検索・異常検知）は許容。汎用チャットボット・オープンなテキスト生成は禁止。"
+      },
+      {
+        "name": "SpaceXSI — New Compute Partnership with Anthropic",
+        "date": "2026-05-06",
+        "url": "https://spacexsi.com/news/anthropic-compute-partnership",
+        "note": "コルサス1全体を提供、エヌビディアGPU22万個以上（H100・H200・GB200）、Claude Pro・Maxの容量増強へ。"
+      },
+      {
+        "name": "The Motley Fool — Anthropic Will Pay SpaceX Up to $120.5 Billion for Compute Through 2029",
+        "date": "2026-11-18",
+        "url": "https://www.fool.com/investing/2026/11/18/anthropic-pay-spacex-120-billion-compute-ipo/",
+        "note": "2029年まで最大1,205億ドル、2026年12月の完全納入時で月約31億ドル（年約372億ドル）、2027年第1四半期までロックイン、以降90日前通知で解約。"
+      },
+      {
+        "name": "Crypto Briefing — Anthropic's compute deal with SpaceX grows to up to $120.5 billion through 2029",
+        "date": "2026-12-27",
+        "url": "https://cryptobriefing.com/anthropic-spacex-compute-deal-120-billion/",
+        "note": "S-1/A基準で最大1,205億ドル、月12億5,000万ドル→約31億ドル、コルサス1のGPU22万個以上・300MW以上、当初の解約不可期間は2027年1月と3月。"
+      },
+      {
+        "name": "連合ニュース — スペースXがアンソロピックのAIを無断使用と発覚、アンソロピックがアクセス遮断",
+        "date": "2026-12-31",
+        "url": "https://www.yna.co.kr/view/AKR20261231005500091",
+        "note": "12月31日05:05（韓国時間）配信、ニューヨーク・タイムズ引用。1年あまりの学習と回避、11月遮断、テスラは数日で復旧・グローク担当は永久遮断、監査権、2月「misanthropic and evil」・4月「clearly the current leader」、4月の月30億ドル契約、オープンAIの8月カーソル遮断検討と後日の制限付き合意、マスクの反論、株価3.6%以上下落し149ドル前後。"
+      },
+      {
+        "name": "MoneyToday — 「スペースX、競合AIモデルをこっそり流用…遮断されればまた突破」",
+        "date": "2026-12-31",
+        "url": "https://www.mt.co.kr/world/2026/12/31/2026123105560551650",
+        "note": "ニューヨーク・タイムズ報道要約。コーディング例100万件計画、10万件で中止、暗号化第三者サービス、公式立場と割合は未確認。"
+      },
+      {
+        "name": "NewsPim — マスク「アンソロピックではなく私が切った」、NYT報道に反論",
+        "date": "2026-12-31",
+        "url": "https://newspim.com/news/view/20261231000024",
+        "note": "マスクX投稿の翻訳：「汚染されたデータ」紛争、自分が遮断、「グロークは約130兆個のトークンで学習」、「ごくわずかなAnthropicのコーディング例は無関係」、テスラは先週長期契約、NYT批判。"
+      },
+      {
+        "name": "NewsPim（英語）— NYT: SpaceX Used Anthropic AI to Train Grok, Then Blocked Access After Discovery",
+        "date": "2026-12-31",
+        "url": "https://global.newspim.com/news/view/20261231000019",
+        "note": "取材源6人、「disabled, effective immediately」、テスラ技術者が週数千ドルをアンソロピックに支出との社内文書、監査権。"
+      },
+      {
+        "name": "Wikitree — アンソロピックとスペースXの最大1,205億ドル契約、蒸留紛争で複雑化…来年解約可能",
+        "date": "2026-12-31",
+        "url": "https://www.wikitree.co.kr/articles/1187863",
+        "note": "OODA Loop・Shattered・CASRAI整理。1月遮断とトニー・ウーの通知、100万→10万件、11月通告、規約比較（アンソロピックD.4、グーグル ジェミニAPI、スペースX3.2）、S-1の1,205億ドル・月31億ドル、9カ月売上332億ドルのうち違反顧客5〜7%、4月30日「Partly」証言、12月18日の事前学習支援停止、裁判所判断・公式認否なし、クロード版・問い合わせ件数・割合は未確認。"
+      },
+      {
+        "name": "韓国著作権委員会 — 虚偽アカウントと迂回アクセスによる知識蒸留（著作権イシュー・ブリーフ2026-3-2号）",
+        "date": "2026-03-13",
+        "url": "https://m.blog.naver.com/kcc_press/224215206486",
+        "note": "ディープシーク・ムーンショット・ミニマックス約2万4,000個の虚偽アカウント・1,600万件超（ミニマックス1,300万件、ムーンショット340万件、ディープシーク15万件以上）。蒸留は一般的だが規約だけでは抑止効果が限定的。"
+      }
+    ],
+    "factCheck": {
+      "title": "ファクトチェックと出典",
+      "note": "一次資料との照合：ニューヨーク・タイムズが2026年12月30日（現地時間）、スペースXの現職・元従業員12人あまりと社内メモをもとに報じた「How Elon Musk Copied Anthropic's A.I. and Got Caught」。ニューヨーク・タイムズの原ページは自動アクセスに403を返すため、ヤフーファイナンスに転載されたロイター2本、グローブ・アンド・メール転載、TNW、The Decoder、IBD、Decrypt、Quartz、連合ニュース、MoneyToday、NewsPim2本、Wikitreeで交差確認した。報道内容：スペースXのチームが1年あまりグロークの回答をアンソロピックのモデルの回答と比べ、ときにクロードの回答をグロークに直接入れて学習データに使用、2026年1月にアンソロピックがアクセス遮断（スペースX AI共同創業者トニー・ウーが社内通知）、その後は個人アカウントとブラックボックスAIなど暗号化された第三者サービスで回避、段階的なコーディング例100万件を目指す計画が10万件で中止、11月にアンソロピック幹部がスペースX経営陣へ申し入れ、スペースXとテスラの従業員に「直ちに無効化」と通告、数百人のプロジェクト終了、テスラの従業員は数日で復旧・グローク訓練担当は永久遮断、アンソロピックが監査権を取得。証言人数：2人がグローク訓練、3人が幹部の申し入れと遮断、6人が数百人規模のプロジェクト終了（Wikitree、OODA Loop）。マスクの12月30日X投稿：「汚染されたデータ」の紛争でスペースXとテスラのアンソロピック利用を一時停止（ロイター原文：The dispute with Anthropic was resolved rapidly in a common sense way and I restored access within a few days）、テスラは先週長期契約を締結、関係は「very positive」、「Grok trains with ~130 trillion tokens. Some microscopic number of Anthropic coding examples is irrelevant」、ニューヨーク・タイムズを「half-truths and outright lies」と批判したがクロードでグロークを訓練したことは明確に否定せず（ヤフーファイナンス）。4月30日のオープンAI訴訟連邦法廷証言：「standard practice to use other AIs to validate your AI」、「Partly」（Wikitree、ロイター）。オープンAIは8月、カーソル（現グローク・ビルド）のスペースX買収後にモデルアクセス遮断を検討したが、回答の利用範囲を厳しく制限する条件で維持に合意（連合ニュース）。アンソロピックは12月18日、次のオーパスモデルから事前学習の研究支援を止めると発表（Wikitree）。計算契約：2026年5月6日SpaceXSIがアンソロピックにコルサス1全体（エヌビディアGPU22万個以上、H100・H200・GB200、300MW以上）を提供すると発表。アンソロピックS-1（2026年11月公開）：スペースXAIと2029年まで最大1,205億ドル、2026年12月の完全納入時で月約31億ドル、スペースXの6月S-1は月12億5,000万ドル、当初の解約不可期間は2027年1月・3月終了でその後90日前の書面通知（The Motley Fool、Crypto Briefing、Blockspace、Wikitree）。スペースX2026年第3四半期売上高145億7,500万ドル、スーパーインテリジェンス部門75億6,000万ドル（前四半期比+195%）、CFOブレット・ジョンセンの年末年換算1,000億ドル目標、月31億ドルはその約37%（Blockspace）。アンソロピックS-1：9月までの9カ月売上高332億ドルのうち規約違反が後から確認された顧客が5〜7%（Wikitree、CASRAI）。2月にマスクは「misanthropic and evil」、4月に「clearly the current leader」、10月にグローク・ボットがクロードへ作業を回すと述べアンソロピックが懸念（連合ニュース、TNW）。蒸留：アンソロピック2026年2月23日記事——ディープシーク・ムーンショット・ミニマックスが約2万4,000個の不正アカウントで1,600万件超のやり取り（ミニマックス1,300万件超、ムーンショット340万件超、ディープシーク15万件超）、蒸留は「widely used and legitimate training method」。2026年10月：アンソロピックの推論トークン抽出90〜99%減、数万アカウント遮断、OpenAI GPT-6 Astra 54.0%→GPT-6.2 Astra 0.2%（The Decoder）。規約：アンソロピック商業規約D.4（競合製品・サービスの構築のためのアクセス、競合AIモデル学習）、利用ポリシー（許可なきモデルスクレイピング・蒸留の禁止）、韓国語ヘルプ文書（出力の所有権は顧客、分類・感情分析・要約・情報抽出・意味検索・異常検知など非競合の特化モデルは許容、汎用チャットボット・オープンなテキスト生成は禁止）、グーグル ジェミニAPI規約は競合モデルのみ禁止、スペースX企業規約3.2は競合かどうかに関係なく出力での基盤モデル・LLM・AIシステム学習を禁止、スペースX目論見書はモデル抽出・蒸留をリスク要因に記載（Wikitree、CASRAI）。均衡：裁判所の判断・公式な認否なし、使用したクロードの版・問い合わせ件数・グローク学習データに占める割合は未確認（Wikitree、Shattered）。12月30日のスペースX株価は3.6%以上下落して149ドル前後、アンソロピック株は約1%上昇（連合ニュース、ロイター）。韓国著作権委員会の著作権イシュー・ブリーフ2026-3-2号（2026-03-13）「虚偽アカウントと迂回アクセスによる知識蒸留」。表の合計：1,300万＋340万＋15万＜1,600万（いずれも「以上」の数）。"
+    },
+    "author": "INSIGHT BRIEF 編集部",
+    "authorRole": "AI・テック班",
+    "cover": {
+      "label": "AI・テック · スペースXとアンソロピックの蒸留問題",
+      "word": "10万件"
+    },
+    "body": "スペースXが自社AI「グローク」を訓練するため、競合アンソロピックの人工知能「クロード」をこっそり持ち出して使ったとの報道が出た。1年あまり、10万件、月31億ドル。アンソロピックはスペースXのデータセンターを借りて、スペースXに月最大31億ドルを支払う。ニューヨーク・タイムズが12月30日（現地時間）、スペースXの現職・元従業員の言葉を引いて伝えた内容だ。本稿は、蒸留（distillation）という学習がなぜ規約違反になったのか、そのデータと資金がどこを巡るのかを突き合わせた。\n\n![灰色の冬空の下、屋上に冷却ファンを並べた低いコンクリートの建物二棟、高圧送電塔、金網フェンスが続く大規模データセンター群。人も看板もない。](assets/img/articles/spacex-claude-grok-distillation-100k-20261231.jpg)\n\n## ニューヨーク・タイムズが見たもの、1年・個人アカウント・ブラックボックスAI\n\nニューヨーク・タイムズはスペースXの現職・元従業員12人あまりに取材し、社内メモを精査した。スペースXのチームは1年あまりにわたり、グロークの回答をアンソロピックのモデルの回答と比べ、ときにはクロードの回答をグロークに直接入れて学習データにした。あるモデルの回答を別のモデルの学習に使うことを蒸留という。アンソロピックの規約はこの種の学習を禁じている。\n\nアンソロピックは今年1月、スペースXのアクセスを一度遮断し、スペースX AI共同創業者のトニー・ウーが社内に伝えたという。従業員は個人アカウントでクロードを使い続け、それも止められると、暗号化されたアクセスを売るブラックボックスAIなどの第三者サービスへ移った。段階的なコーディング例100万件を集める計画は10万件で止まった。\n\n今年11月、アンソロピックの幹部が規模を把握してスペースX経営陣に申し入れると、スペースXとテスラの従業員はモデル利用が「直ちに無効化される」と通告された。数百人が携わったグローク訓練プロジェクトは閉じられ、テスラの従業員は数日後にアクセスを取り戻したが、グローク訓練を担当した技術者は永久に遮断された。アンソロピックはスペースXによるモデル利用を監査する権利も得た。\n\n| 項目 | 内容 | 基準日 |\n| --- | --- | --- |\n| 学習期間 | 1年あまり | 2026-12-30 ニューヨーク・タイムズ報道 |\n| 収集目標と中止点 | クロードのコーディング例100万件を計画、10万件で中止 | 2026-12-30 |\n| 関与人数 | プロジェクトに数百人、証言した従業員12人以上 | 2026-12-30 |\n| グローク学習トークン | 約130兆個（マスクの主張） | 2026-12-30 |\n| 最初の遮断 | 2026年1月、その後は個人アカウント・ブラックボックスAIで回避 | 2026-12-30 |\n| 月額上限 | 約31億ドル（アンソロピックがスペースXへ、容量の完全納入時） | 2026-11-18 アンソロピックS-1 |\n\n![図表：ニューヨーク・タイムズ報道の主要数字と年表、アンソロピックがスペースXに払う最大1,205億ドル・月31億ドルの計算契約、蒸留防御の数字。](assets/img/articles/spacex-claude-grok-distillation-100k-20261231-chart.png)\n\n## マスクの答え、「私が切った」「130兆トークン」\n\nマスクは12月30日、Xに投稿し、アンソロピックの利用を一時止めたのはアンソロピックではなく自分であり、「汚染されたデータ」をめぐる紛争が理由だったと述べた。紛争は常識的に速やかに解決し、数日でアクセスを回復し、テスラは先週アンソロピックと長期利用契約を結んだという。両社の関係は「前向き」だと語った。\n\nマスクは、スペースXとテスラのデータがアンソロピックやオープンAI、グーグルの道具で処理されたからといって、その企業の所有物になるわけではないと主張した。グロークは約130兆個のトークンで学習しており、「ごくわずかなアンソロピックのコーディング例は無関係だ」と述べた。ニューヨーク・タイムズについては「半端な真実と真っ赤な嘘を売る」と批判したが、スペースXがクロードでグロークを訓練したという事実そのものは明確には否定していない。\n\n> 「グロークについて言えば、われわれは約130兆個のトークンで学習する。ごくわずかなアンソロピックのコーディング例は無関係だ。」\n> — イーロン・マスク、X、2026年12月30日\n\nマスクが蒸留に関わるのは初めてではない。4月30日のオープンAI訴訟の法廷で、xAIがオープンAIモデルを蒸留に使ったかと問われ、他のAIで自社AIを検証するのは「業界の標準的な慣行」だと答え、重ねて問われて「Partly」と述べた。オープンAIは8月、コーディングツールのカーソル（現グローク・ビルド）がスペースXに買収された直後、モデルへのアクセスを遮断すると表明したが、回答の利用範囲を厳しく制限する条件で維持に合意した。アンソロピックは12月18日、次のオーパスモデルから事前学習の研究支援を止めると発表した。\n\n## 大家と借り手、月31億ドルの請求書\n\n二社は競合であり、顧客と大家でもある。アンソロピックは2026年5月6日、スペースXSIと契約し、メンフィスのコルサス1の計算資源すべてを借りた。エヌビディアGPU22万個以上（H100・H200・GB200）と300メガワット超の電力だ。アンソロピックはこの容量をクロードの有料利用者の上限引き上げに使うと表明した。\n\n価格は目論見書にある。アンソロピックは11月に公開したS-1で、スペースXAIとの契約に2029年まで最大1,205億ドルを費やし得ると記した。5月契約時の月額12億5,000万ドルは、容量がすべて入る2026年12月に月約31億ドルまで上がる。当初の解約不可期間が終わる2027年1月と3月以降は、どちらからでも90日前の書面通知で終了できる。\n\nスペースXには大金だ。2026年第3四半期の連結売上高145億7,500万ドルのうち、スーパーインテリジェンス部門が75億6,000万ドルと前四半期比195%増えた。最高財務責任者が年末の年換算売上高1,000億ドルを示しており、月31億ドルはその37%にあたる。アンソロピックのS-1は、9月までの9カ月の売上高332億ドルのうち、規約違反が後から確認された顧客の分が5〜7%だったと記した。蒸留を含む全違反類型の合計だ。\n\n| 項目 | 内容 | 基準日 |\n| --- | --- | --- |\n| 契約規模 | 最大1,205億ドル、2029年まで | 2026-11-18 アンソロピックS-1 |\n| 月額 | 12億5,000万ドル → 約31億ドル（2026年12月の完全納入時） | 2026-11-18 |\n| インフラ | コルサス1全体、エヌビディアGPU 22万個以上、300MW以上 | 2026-05-06 |\n| 解約条件 | 当初の解約不可期間が2027年1月・3月に終了、以降は90日前の書面通知 | 2026-11-18 |\n| スペースX第3四半期売上高 | 145億7,500万ドル（スーパーインテリジェンス75億6,000万ドル、+195%） | 2026-10-26 |\n\n関係は揺れ動いた。2月にマスクはアンソロピックを「人類嫌悪的で邪悪だ」と批判したが、4月に計算契約が成立すると「明らかに現在のAI分野の先頭走者」と手のひらを返した。10月にはグローク・ボットが一部の作業をクロードに回すと述べ、ここでアンソロピックが懸念したとの証言がある。数週間後に申し入れと遮断が続いた。\n\n## 蒸留はもともと合法、規約が線を引いた\n\n蒸留は違法ではない。アンソロピックも2026年2月23日の記事で、蒸留を「広く使われている正当な学習方法」とし、最先端の研究所が自社モデルからより小さく安いモデルを作るときに使うと説明した。問題は、他人のモデルをその会社の規約とアクセス制限を破って使うときに生じる。同じ記事でアンソロピックは、ディープシーク・ムーンショット・ミニマックスが約2万4,000個の不正アカウントでクロードと1,600万件を超えるやり取りを生んだと明らかにした。ミニマックスが1,300万件超、ムーンショットが340万件超、ディープシークが15万件超だ。\n\n防御も数字で示された。アンソロピックは10月、内部推論の抽出が90〜99%減り、数万個のアカウントを遮断したと述べた。オープンAIは、保護された推論の抽出自体の成功率がGPT-6アストラの54.0%からGPT-6.2アストラの0.2%に下がったと明らかにした。ふさがれると、中国の開発者はグーグルのジェミニ4カーボンとネオンへ移りつつある。\n\n規約を並べると範囲が違う。アンソロピックの商業規約D.4は、競合製品・サービスの構築のためのアクセス、すなわち競合AIモデルの学習を禁じる。韓国語のヘルプ文書は、出力の所有権は顧客にあるが、感情分析・分類・要約・情報抽出・意味検索・異常検知といった非競合の特化モデルは学ばせられ、汎用チャットボットやオープンなテキスト生成モデルは禁止だと説明する。グーグルのジェミニAPI規約はサービスと競合するモデルの開発だけを禁じる。一方、スペースXの企業規約3.2は、注文書が許さない限り、出力で基盤モデルやLLM、その他のAIシステムを学習させることを禁じる。競合モデルに限らない。\n\n| 企業・文書 | 禁止範囲 | 備考 |\n| --- | --- | --- |\n| アンソロピック商業規約D.4・利用ポリシー | 競合製品・サービスの構築のためのアクセス、競合AIモデルの学習 | 分類・要約など非競合の特化モデルは容認 |\n| グーグル ジェミニAPI規約 | サービスと競合するモデルの開発 | 競合モデルに限定 |\n| スペースX企業規約3.2 | 出力で基盤モデル・LLM・その他のAIシステムを学習 | 競合かどうかに関係なく |\n| スペースX目論見書 | 競合他社や「悪意ある主体」によるモデル抽出・蒸留をリスク要因として記載 | 2026 |\n\n均衡のために反対側の数字も記す。裁判所の判断も、アンソロピックとスペースXの公式な認否もない。どのクロードの版を使い、問い合わせが何件で、グロークの学習データにクロードの出力がどれだけ占めたかは確認されていない。報道の根拠は匿名の従業員の証言と社内メモだ。12月30日のスペースX株価は3.6%以上下げて149ドル前後で推移し、アンソロピック株は約1%上がった。\n\n## 韓国でClaude APIを使う会社が確かめること\n\n韓国著作権委員会が2026年3月に出した著作権イシュー・ブリーフは、この件を「虚偽アカウントと迂回アクセスによる知識蒸留」として整理し、蒸留は一般的だが、検知と執行の手段がなければ規約だけでの抑止は難しいと指摘した。アンソロピックのヘルプセンターの韓国語文書は「顧客が当社の書面による許可なく当社サービスを使ってAIモデルを訓練または開発することを禁止する」と明記する。ClaudeやGPTのAPIの上にサービスを載せた韓国の会社も同じだ。\n\n実務で分かれるのは、モデルの学習か利用かだ。文章やコードを製品に入れたり業務の流れに使ったりするのは許される。社内の文書分類器や感情分析器のように競合しない狭いモデルの学習も容認範囲だ。しかし汎用チャットボットや自由生成モデルを出力で学習させるのは禁止だ。第三者が同じことをするのを助けるのも規約違反であり、疑いの通知を受けた後に新しいアカウントを作ると立場が悪くなる。不明なら事前の書面許可を取り、鍵とリクエストのログを残す方が安全だ。\n\n読者が自分の契約書と規約で確かめる点は三つある。使っているモデルの出力が再び学習の流れに入るか、入るならそのモデルが競合関係か、従業員の個人アカウントや外部プロキシで迂回した利用がないか。この件はいまだ判決ではなく報道で、二社の公式の立場も異なる。グロークの学習データにクロードの出力がどれだけ入ったかは誰も公表していない。\n\n| 段階 | 今日確かめること | どこで |\n| --- | --- | --- |\n| 1 | 自社サービスがClaude・GPTの出力を競合する汎用モデルの学習に使っていないか | アンソロピック商業規約D.4、利用ポリシー |\n| 2 | 非競合の特化モデル（分類・要約・情報抽出等）かを見分け、競合か不明なら書面許可を申請 | アンソロピックヘルプセンター「出力をAIモデルの学習に使えますか」 |\n| 3 | 鍵・アカウントごとのリクエスト量と出力の保存目的を記録し、警告後は新規アカウントを作らない | 社内APIログ・開発者コンソール |\n| 4 | 従業員の個人アカウント、ブラックボックスAIなどの第三者プロキシによる迂回を点検 | 法務・セキュリティ部門、経費内訳 |\n| 5 | 自社AIの出力保護条項と監視指標を同じ基準で整える | 自社利用規約・契約書 |\n\n### よくある質問\n\n**Q. 蒸留は違法ですか。**\nA. 違法ではありません。アンソロピックも2026年2月23日「広く使われている正当な学習方法」と述べ、自社モデルからより小さく安いモデルを作るときに使います。ただし他社モデルの回答を、その会社の規約とアクセス制限を破って使えば規約違反で、この件には裁判所の判断がありません。\n\n**Q. マスクは報道を否定しましたか。**\nA. 明確には否定していません。12月30日、Xで「汚染されたデータ」の紛争のためスペースXとテスラのアンソロピック利用を一時止めたと述べました。グロークは約130兆トークンで学習するので「ごくわずかなアンソロピックのコーディング例は無関係だ」としました。\n\n**Q. アンソロピックとスペースXはどんな関係ですか。**\nA. 競合でありながら、最大の顧客であり大家でもあります。アンソロピックは2026年5月、スペースXSIのコルサス1全体（エヌビディアGPU22万個以上、300MW以上）を借用し、目論見書に2029年まで最大1,205億ドル、容量の完全納入時で月約31億ドルと記しました。2027年1月と3月に当初期間が終わると、90日前の通知でどちらからでも解約できます。\n\n**Q. グロークの学習データにクロードの回答はどれだけ入りましたか。**\nA. 公表されていません。ニューヨーク・タイムズは100万件目標のプロジェクトが10万件で止まったと伝え、使ったクロードの版、問い合わせ件数、グローク学習データに占めるクロード出力の割合は確認されていません。マスクはごくわずかだとしています。\n\n**Q. 韓国の企業もこの規約にかかりますか。**\nA. Claude APIを使う韓国の企業も同じ商業規約D.4と利用ポリシーに従います。出力をアプリの機能に使うことは許されますが、その出力でアンソロピックと競合する汎用チャットボットや生成モデルを学習させることは禁じられます。感情分析・分類・要約・情報抽出など非競合の特化モデルは容認範囲で、不明なら事前の書面許可が必要です。"
+  }
+}

@@ -1,5 +1,316 @@
 [
  {
+  "id": "spacex-claude-grok-distillation-100k-20261231",
+  "category": "ai",
+  "title": "教会Grok的是Claude——一年、10万条、每月31亿美元",
+  "deck": "一年有余、10万条、每月31亿美元。《纽约时报》12月30日（当地时间）报道称，SpaceX工程师用竞争对手Anthropic的Claude训练了Grok。Anthropic还租用SpaceX的数据中心，每月向SpaceX支付最高31亿美元。本文梳理数据与资金如何在这两家公司之间流动。",
+  "date": "2026-12-31",
+  "sample": false,
+  "author": "INSIGHT BRIEF 编辑部",
+  "authorRole": "AI·科技组",
+  "publishedAt": "2026-12-31T06:15:00+09:00",
+  "readMinutes": 6,
+  "tags": [
+   "SpaceX",
+   "Anthropic",
+   "Claude",
+   "Grok",
+   "蒸馏",
+   "埃隆·马斯克",
+   "AI服务条款",
+   "模型训练",
+   "Colossus",
+   "AI算力"
+  ],
+  "views": 0,
+  "featured": false,
+  "cover": {
+   "label": "AI·科技 · SpaceX与Anthropic蒸馏争议",
+   "word": "10万条"
+  },
+  "coverImage": "/assets/img/articles/spacex-claude-grok-distillation-100k-20261231.jpg",
+  "summary": [
+   "《纽约时报》报道，SpaceX一年多来用Anthropic的Claude训练Grok，Anthropic交涉后于11月切断了访问。",
+   "马斯克称是自己因“受污染数据”争议切断了访问，并说Grok用130万亿词元训练，Anthropic的编程示例只是极小量。",
+   "Anthropic租用SpaceX的数据中心，到2029年最高支付1,205亿美元，完全交付时每月约31亿美元。目前无法院判决。"
+  ],
+  "body": "有报道称，SpaceX为了训练自家AI“Grok”，偷偷用上了竞争对手Anthropic的人工智能“Claude”。一年有余、10万条、每月31亿美元。Anthropic租用SpaceX的数据中心，每月向SpaceX支付最高31亿美元。这是《纽约时报》12月30日（当地时间）援引SpaceX现任和前任员工的说法报道的内容。本文梳理“蒸馏”这种训练为何成了违反服务条款的事，以及数据与资金如何在两家公司之间流动。\n\n![灰色冬日天空下，两栋低矮的混凝土建筑屋顶排着冷却风机，高压输电塔与铁丝网围栏连成一片大型数据中心园区。画面中没有人和招牌。](/assets/img/articles/spacex-claude-grok-distillation-100k-20261231.jpg)\n\n## 纽约时报看到了什么：一年、个人账号、Blackbox AI\n\n《纽约时报》采访了十多名SpaceX现任和前任员工，并审阅了内部备忘录。SpaceX团队在一年多的时间里把Grok的回答与Anthropic模型的回答作比较，有时直接把Claude的回答放进Grok当作训练数据。用一个模型的回答去训练另一个模型，叫做蒸馏。Anthropic的服务条款禁止这种训练。\n\n据报道，Anthropic今年1月曾切断SpaceX的访问权限，SpaceX AI联合创始人Tony Wu在公司内部通报了此事。员工改用个人账号继续使用Claude，个人账号也被封后，他们转向Blackbox AI等提供加密访问的第三方服务。一个计划收集100万条分步编程示例的项目，在10万条处停了下来。\n\n今年11月，Anthropic高层得知规模后向SpaceX管理层提出交涉，SpaceX和特斯拉员工随即收到模型使用“立即停用”的通知。数百人参与的训练项目被关闭；特斯拉员工几天后恢复了访问，负责Grok训练的工程师则被永久切断。Anthropic还获得了审计SpaceX模型使用方式的权利。\n\n| 项目 | 内容 | 基准日 |\n| --- | --- | --- |\n| 训练时长 | 一年有余 | 2026-12-30 纽约时报报道 |\n| 收集目标与中止点 | 计划收集100万条Claude编程示例，到10万条中止 | 2026-12-30 |\n| 参与人数 | 项目投入数百人，受访员工超过12人 | 2026-12-30 |\n| Grok训练词元 | 约130万亿个（马斯克的说法） | 2026-12-30 |\n| 首次切断访问 | 2026年1月，此后用个人账号、Blackbox AI绕过 | 2026-12-30 |\n| 单月最高付款 | 约31亿美元（Anthropic付给SpaceX，运力完全交付时） | 2026-11-18 Anthropic S-1 |\n\n![图表：纽约时报报道的核心数字与时间线，Anthropic向SpaceX支付的最高1,205亿美元、每月31亿美元算力合同，以及蒸馏防御数字。](/assets/img/articles/spacex-claude-grok-distillation-100k-20261231-chart.png)\n\n## 马斯克的回应：“是我切断的”“130万亿词元”\n\n马斯克12月30日在X上发文称，暂时切断Anthropic使用的不是Anthropic而是他自己，原因是围绕所谓“受污染数据”的争议。他说争议已按常理迅速解决，几天内就恢复了访问，特斯拉上周与Anthropic签了长期使用协议，并称两家关系“积极”。\n\n马斯克主张，SpaceX和特斯拉的数据即便用Anthropic、OpenAI或谷歌的工具处理过，也不会因此变成那些公司的财产。他还说Grok用约130万亿个词元训练，“极少数Anthropic编程示例无关紧要”。他指责《纽约时报》贩卖“半真半假的说法和赤裸裸的谎言”，但没有明确否认SpaceX用Claude训练过Grok。\n\n> “就Grok而言，我们使用约130万亿个词元训练。极少数Anthropic编程示例无关紧要。”\n> — 埃隆·马斯克，X，2026年12月30日\n\n这也不是马斯克第一次与蒸馏沾边。他在4月30日OpenAI诉讼的庭审中，被问及xAI是否用OpenAI模型做蒸馏时，称这是“用其他AI验证自家AI的行业惯例”，再被追问时回答“Partly”。OpenAI曾在8月编程工具Cursor（现为Grok Build）被SpaceX收购后表示要切断模型访问，后来以严格限制回答用途为条件同意继续合作。Anthropic则于12月18日宣布，从下一代Opus模型起停止提供预训练研究支持。\n\n## 房东与房客：每月31亿美元的账单\n\n两家公司既是竞争者，也是客户与房东。2026年5月6日，Anthropic与SpaceXSI签约，租下孟菲斯Colossus 1的全部算力：超过22万块英伟达GPU（H100、H200、GB200），用电超过300兆瓦。Anthropic表示将用这些算力提高Claude付费用户的额度。\n\n价格写在招股说明书里。Anthropic在11月公开的S-1中写道，到2029年与SpaceXAI的合同最高可支出1,205亿美元。5月签约时月费为12.5亿美元，到运力完全交付的2026年12月将升至约31亿美元。最初不可解约期在2027年1月和3月结束后，任何一方提前90天书面通知即可解约。\n\n对SpaceX来说这是一笔大钱。2026年第三季度合并营收145.75亿美元，其中超级智能部门为75.6亿美元，环比增长195%。首席财务官给出的年底年化营收目标为1,000亿美元，每月31亿美元约相当于其中的37%。Anthropic的S-1还披露，截至9月的九个月营收332亿美元中，事后确认违反条款的客户约占5%~7%，这是包含蒸馏在内的全部违规类型的合计。\n\n| 项目 | 内容 | 基准日 |\n| --- | --- | --- |\n| 合同规模 | 最高1,205亿美元，至2029年 | 2026-11-18 Anthropic S-1 |\n| 月费 | 12.5亿美元 → 约31亿美元（2026年12月完全交付时） | 2026-11-18 |\n| 基础设施 | Colossus 1全部，英伟达GPU 22万块以上，300兆瓦以上 | 2026-05-06 |\n| 解约条件 | 初始不可解约期2027年1月、3月结束，此后提前90天书面通知 | 2026-11-18 |\n| SpaceX第三季度营收 | 145.75亿美元（超级智能75.6亿美元，+195%） | 2026-10-26 |\n\n关系几度反复。2月马斯克还骂Anthropic“厌世而邪恶”，4月算力合同落地后便改口称其“显然是目前AI领域的领跑者”。10月，Grok Bot表示会把部分任务交给Claude，知情人士称这让Anthropic感到担忧。几周后便是交涉与切断。\n\n## 蒸馏本来合法，是条款划了线\n\n蒸馏并不违法。Anthropic在2026年2月23日发布的文章中也称其为“广泛使用的正当训练方法”，前沿实验室常用自家模型训练更小更便宜的版本。问题出在拿别人的模型、踏过那家公司的条款与访问限制去使用。同一篇文章中，Anthropic称DeepSeek、月之暗面（Moonshot）和MiniMax用约2.4万个欺诈账号与Claude产生了超过1,600万次对话，其中MiniMax超过1,300万次、月之暗面超过340万次、DeepSeek超过15万次。\n\n防御也用数字说话。Anthropic在10月称其内部推理过程被提取的量下降了90%~99%，并封禁了数万个账号。OpenAI表示，其内部测试中受保护推理的提取成功率从GPT-6 Astra的54.0%降至GPT-6.2 Astra的0.2%。这些门被关上之后，中国开发者正转向谷歌的Gemini 4 Carbon与Neon。\n\n把条款并排看，范围并不相同。Anthropic商业条款D.4禁止为构建竞争性产品或服务而访问服务，包括训练竞争性AI模型。其韩语帮助文档称，输出内容的所有权归客户，但情感分析、内容分类、摘要、信息提取、语义搜索、异常检测等非竞争的专业模型可以训练；通用聊天机器人和开放式文本生成模型则被禁止。谷歌Gemini API条款只禁止开发与服务竞争的模型。而SpaceX自己的企业条款3.2则规定，除非订单另有许可，不得用输出内容训练基础模型、大语言模型或其他AI系统，并不限于竞争模型。\n\n| 公司·文件 | 禁止范围 | 备注 |\n| --- | --- | --- |\n| Anthropic商业条款D.4与使用政策 | 为构建竞争性产品或服务而访问，训练竞争性AI模型 | 分类、摘要等非竞争专业模型允许 |\n| 谷歌Gemini API条款 | 开发与服务竞争的模型 | 仅限竞争模型 |\n| SpaceX企业条款3.2 | 用输出内容训练基础模型、LLM或其他AI系统 | 不论是否竞争 |\n| SpaceX招股说明书 | 将竞争对手和“恶意行为者”的模型提取、蒸馏列为风险因素 | 2026 |\n\n平衡起见，也写下另一面的数字。目前既无法院判决，也没有Anthropic或SpaceX的正式承认。用了哪个版本的Claude、查询了多少次、Grok训练数据中Claude输出占多大比重，都没有得到确认；报道的依据是匿名员工的证言和内部备忘录。12月30日SpaceX股价跌逾3.6%，在149美元一线波动，Anthropic股价涨约1%。\n\n## 在韩国使用Claude API的公司该查什么\n\n韩国著作权委员会2026年3月发布的著作权议题简报把这一事件归为“通过虚假账号与绕过访问进行的知识蒸馏”，并指出蒸馏是常见做法，但若没有探测与执法手段，仅靠条款难以形成威慑。Anthropic帮助中心的韩语文档写明，“未经本公司书面许可，禁止客户使用本公司服务训练或开发AI模型”。在Claude或GPT的API之上搭建服务的韩国公司，同样适用这句话。\n\n实务中的分界在于“模型训练”还是“使用”。把生成的文字和代码放进产品或工作流是允许的。训练内部文档分类器、情感分析器这类不竞争的窄模型也在允许范围。但用输出训练通用聊天机器人或自由生成模型则被禁止。帮助第三方这样做同样违反条款，收到可疑通知后再开新账号只会让处境更差。拿不准时先取得书面许可，并保留密钥与请求日志。\n\n读者可以在自己的合同与条款里检查三点：我们所用模型的输出是否又回流进训练管线；若回流，那个模型是否构成竞争；是否存在员工个人账号或外部代理造成的绕过使用。这件事目前仍只是报道而非判决，两家公司的正式立场也不相同。Grok训练数据里到底放进了多少Claude输出，没有人公开。\n\n| 步骤 | 今天要确认什么 | 在哪里 |\n| --- | --- | --- |\n| 1 | 我们的服务是否用Claude或GPT输出训练竞争的通用模型 | Anthropic商业条款D.4、使用政策 |\n| 2 | 是否属于非竞争专业模型（分类、摘要、信息提取等），属于竞争或拿不准就先申请书面许可 | Anthropic帮助中心“我能否用输出训练AI模型？” |\n| 3 | 按密钥和账号记录请求量与输出保存目的，收到警告后不再开新账号 | 内部API日志、开发者控制台 |\n| 4 | 排查员工个人账号与Blackbox AI等第三方代理的绕过访问 | 法务与安全团队、费用记录 |\n| 5 | 用同一标准整理自家AI的输出保护条款与监测指标 | 本公司服务条款与合同 |\n\n### 常见问题\n\n**Q. 蒸馏违法吗？**\nA. 不违法。Anthropic在2026年2月23日也称之为“广泛使用的正当训练方法”，实验室常用自家模型训练更小更便宜的版本。但拿别家模型的回答、违反其条款与访问限制去使用就属违约，此案尚无法院判决。\n\n**Q. 马斯克否认了报道吗？**\nA. 没有明确否认。他12月30日在X上说，因“受污染数据”争议暂时切断了SpaceX和特斯拉对Anthropic的访问。他说Grok用约130万亿词元训练，“极少数Anthropic编程示例无关紧要”。\n\n**Q. Anthropic与SpaceX是什么关系？**\nA. 既是竞争对手，也是最大客户与房东。Anthropic于2026年5月向SpaceXSI租下Colossus 1全部（英伟达GPU 22万块以上、300兆瓦以上），招股说明书列明到2029年最高1,205亿美元、运力完全交付时每月约31亿美元。2027年1月和3月初始期结束后，任何一方提前90天通知即可解约。\n\n**Q. Grok训练数据里有多少Claude的回答？**\nA. 未公开。《纽约时报》称目标100万条的项目停在10万条；所用Claude版本、查询次数、Claude输出在Grok训练数据中的比重均未确认。马斯克称只是极小量。\n\n**Q. 韩国企业也受这些条款约束吗？**\nA. 使用Claude API的韩国企业同样要遵守商业条款D.4和使用政策。把输出用于应用功能是允许的，但用它训练与Anthropic竞争的通用聊天机器人或生成模型则被禁止。情感分析、分类、摘要、信息提取等非竞争专业模型在允许范围内，拿不准就需要事先书面许可。",
+  "factCheck": {
+   "title": "事实核查与来源",
+   "note": "依据原始材料核对：《纽约时报》2026年12月30日（当地时间）报道《How Elon Musk Copied Anthropic's A.I. and Got Caught》，采访了十多名SpaceX现任和前任员工并审阅了内部备忘录。纽约时报原网页对自动访问返回403，故以雅虎财经转载的两篇路透社稿、《环球邮报》转载稿、TNW、The Decoder、IBD、Decrypt、Quartz、韩联社、MoneyToday、NewsPim两篇与Wikitree交叉核对。报道内容：SpaceX团队一年多来比较Grok与Anthropic模型的回答，有时直接把Claude的回答放进Grok作训练数据；2026年1月Anthropic切断访问（SpaceX AI联合创始人Tony Wu在内部通报）；员工用个人账号及Blackbox AI等加密第三方服务绕过；计划收集100万条分步编程示例的项目在10万条中止；11月Anthropic高层向SpaceX管理层交涉后，SpaceX和特斯拉员工收到“立即停用”通知，数百人项目关闭，特斯拉员工数日后恢复、Grok训练人员永久切断，Anthropic获得审计权。消息人数：2人谈Grok训练，3人谈高层交涉与切断，6人谈数百人项目终止（Wikitree、OODA Loop）。马斯克12月30日X帖：因“受污染数据”争议暂时切断SpaceX与特斯拉的访问（路透社原文：The dispute with Anthropic was resolved rapidly in a common sense way and I restored access within a few days），特斯拉上周签长期协议，关系“非常积极”；“Grok trains with ~130 trillion tokens. Some microscopic number of Anthropic coding examples is irrelevant”；指《纽约时报》贩卖“半真半假与赤裸谎言”，但未明确否认用Claude训练Grok（雅虎财经）。4月30日OpenAI诉讼联邦法院庭审：“standard practice to use other AIs to validate your AI”及“Partly”（Wikitree、路透社）。OpenAI在8月Cursor（现Grok Build）被SpaceX收购后曾考虑切断模型访问，后以严格限制回答用途为条件同意继续（韩联社）。Anthropic 12月18日宣布下一代Opus模型起停止预训练研究支持（Wikitree）。算力合同：2026年5月6日SpaceXSI宣布Anthropic租下Colossus 1全部（英伟达GPU 22万块以上，H100/H200/GB200，300兆瓦以上）。Anthropic S-1（2026年11月公开）：到2029年与SpaceXAI最高1,205亿美元，2026年12月运力完全交付时每月约31亿美元；SpaceX 6月S-1为每月12.5亿美元；初始不可解约期2027年1月、3月结束，此后提前90天书面通知（The Motley Fool、Crypto Briefing、Blockspace、Wikitree）。SpaceX 2026年第三季度营收145.75亿美元，超级智能部门75.6亿美元（环比+195%），CFO Bret Johnsen给出年底年化1,000亿美元目标，每月31亿美元约占37%（Blockspace）。Anthropic S-1：截至9月九个月营收332亿美元中，事后确认违反条款的客户占5%~7%（Wikitree、CASRAI）。2月马斯克称“厌世而邪恶”，4月称“显然是目前AI领域领跑者”，10月Grok Bot把部分任务交给Claude引发Anthropic担忧（韩联社、TNW）。蒸馏：Anthropic 2026年2月23日文章——DeepSeek、月之暗面、MiniMax通过约2.4万个欺诈账号产生超过1,600万次对话（MiniMax超1,300万、月之暗面超340万、DeepSeek超15万），蒸馏是“widely used and legitimate training method”。2026年10月：Anthropic推理词元被提取量下降90%~99%，封禁数万账号；OpenAI GPT-6 Astra 54.0%→GPT-6.2 Astra 0.2%（The Decoder）。条款：Anthropic商业条款D.4（为构建竞争性产品或服务而访问，含训练竞争模型）、使用政策（未经许可不得模型抓取或蒸馏）、韩语帮助文档（输出归客户；分类、情感分析、摘要、信息提取、语义搜索、异常检测等非竞争专业模型允许；通用聊天机器人与开放式文本生成禁止）、谷歌Gemini API条款仅禁止竞争模型、SpaceX企业条款3.2不论竞争与否均禁止用输出训练基础模型、LLM或其他AI系统、SpaceX招股说明书将模型提取、蒸馏列为风险因素（Wikitree、CASRAI）。平衡：无法院判决或官方承认，所用Claude版本、查询次数及在Grok训练数据中的比重未公开（Wikitree、Shattered）。12月30日SpaceX股价跌逾3.6%至149美元一线，Anthropic涨约1%（韩联社、路透社）。韩国著作权委员会著作权议题简报2026-3-2号（2026-03-13）“通过虚假账号与绕过访问进行的知识蒸馏”。表格合计：1,300万+340万+15万＜1,600万（均为“以上”数）。",
+   "confirmed": [],
+   "unconfirmed": [],
+   "sources": [
+    {
+     "name": "路透社（雅虎财经转载）— SpaceX covertly used Anthropic AI to train Grok, New York Times reports",
+     "date": "2026-12-30",
+     "url": "https://finance.yahoo.com/technology/ai/articles/spacex-covertly-used-anthropic-ai-165400431.html",
+     "note": "《纽约时报》报道的路透社首篇转载。SpaceX工程师用蒸馏把Claude用于Grok训练；11月Anthropic交涉后切断访问；个人账号及Blackbox AI等第三方服务；SpaceX股价跌逾3%、Anthropic微涨；多数企业条款禁止蒸馏。"
+    },
+    {
+     "name": "路透社（雅虎财经转载）— Musk reveals long-term Tesla deal with Anthropic after report SpaceX secretly used its AI to train Grok",
+     "date": "2026-12-30",
+     "url": "https://finance.yahoo.com/technology/article/spacex-stopped-using-anthropics-ai-to-train-grok-after-getting-caught-nyt-reports-164029343.html",
+     "note": "马斯克X帖：“受污染数据”争议、数日内恢复访问、特斯拉上周签长期协议、关系“very positive”、“~130 trillion tokens”、“microscopic number of Anthropic coding examples is irrelevant”、“half-truths and outright lies”，未明确否认用Claude训练Grok。"
+    },
+    {
+     "name": "路透社（《环球邮报》转载）— SpaceX staff lose access to Anthropic's AI after covertly using Claude models to train Grok",
+     "date": "2026-12-30",
+     "url": "https://www.theglobeandmail.com/business/article-spacex-employees-used-anthropic-claude-models-to-train-grok/",
+     "note": "同一路透社报道。“disabled, effective immediately”，数百人项目关闭，1月切断后使用个人账号与Blackbox AI。"
+    },
+    {
+     "name": "The Decoder — Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers",
+     "date": "2026-12-30",
+     "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+     "note": "《纽约时报》摘要：十多名员工采访与内部备忘录，一年多比较与训练使用，Anthropic每月约30亿美元算力，Anthropic推理提取降90%~99%，GPT-6 Astra 54.0%→GPT-6.2 Astra 0.2%，中国开发者转向Gemini 4。"
+    },
+    {
+     "name": "The Decoder — Elon Musk's xAI reportedly trained its coding models on Claude outputs for months before getting cut off",
+     "date": "2026-06-06",
+     "url": "https://the-decoder.com/elon-musks-xai-reportedly-trained-its-coding-models-on-claude-outputs-for-months-before-getting-cut-off/",
+     "note": "2026年6月The Information报道摘要：xAI数月用Claude输出训练编程模型；1月正式访问被收回后用个人账号与Blackbox AI；马斯克在法庭承认部分使用OpenAI模型。"
+    },
+    {
+     "name": "The Decoder — Anthropic says it cut Claude reasoning token theft by up to 99% in fight against industrial-scale distillation",
+     "date": "2026-10-13",
+     "url": "https://the-decoder.com/anthropic-says-it-cut-claude-reasoning-token-theft-by-up-to-99-in-fight-against-industrial-scale-distillation/",
+     "note": "Anthropic防御：被提取推理词元降90%~99%，分类器、自动封禁、数万账号；点名智谱与月之暗面。"
+    },
+    {
+     "name": "The Next Web — SpaceX reportedly used Claude to improve Grok for more than a year",
+     "date": "2026-12-30",
+     "url": "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation",
+     "note": "《纽约时报》报道摘要：1月切断、个人账号、Blackbox AI、100万目标项目停在10万、数百人、10月Grok Bot担忧、每月30亿美元、2027年初起90天解约、SpaceX自身类似条款、纽约时报起诉SpaceX AI部门。"
+    },
+    {
+     "name": "Investor's Business Daily — SpaceX Used Anthropic Models To Train Grok, NYT. Stock Tumbles.",
+     "date": "2026-12-30",
+     "url": "https://www.investors.com/news/spacex-anthropic-ai-tesla-elon-musk-claude-openai/",
+     "note": "Blackbox AI加密访问；马斯克X上称因“tainted data”争议自行切断；特斯拉新签长期合同。"
+    },
+    {
+     "name": "Decrypt — SpaceX Stock Sinks After Musk's Engineers Get Caught Secretly Using Claude to Train Grok",
+     "date": "2026-12-30",
+     "url": "https://decrypt.co/385814/spacex-stock-sinks-musk-engineers-secretly-using-claude-train-grok",
+     "note": "SPCX盘中148.91美元、收于149.78美元（−3.06%）；2月DeepSeek、月之暗面、MiniMax 1,600万次对话与2.4万账号；5月Colossus 1协议含22万块以上GPU；目标100万条，止于10万条。"
+    },
+    {
+     "name": "Quartz — Musk disputes report SpaceX used Anthropic AI to train Grok",
+     "date": "2026-12-30",
+     "url": "https://qz.com/musk-spacex-anthropic-grok-training-report-123026",
+     "note": "马斯克反驳：只是“microscopic”量、130万亿词元、是他自己切断的。"
+    },
+    {
+     "name": "Anthropic — Detecting and preventing distillation attacks",
+     "date": "2026-02-23",
+     "url": "https://www.anthropic.com/news/detecting-and-preventing-distillation-attacks",
+     "note": "蒸馏是广泛使用的正当训练方法。DeepSeek、月之暗面、MiniMax用约2.4万个欺诈账号产生超过1,600万次对话（DeepSeek超15万、月之暗面超340万、MiniMax超1,300万）；单一代理网络同时运行2万多个账号；探测、封禁、加强认证。"
+    },
+    {
+     "name": "CNBC — Anthropic accuses DeepSeek, Moonshot and MiniMax of distillation attacks on Claude",
+     "date": "2026-02-24",
+     "url": "https://www.cnbc.com/2026/02/24/anthropic-openai-china-firms-distillation-deepseek.html",
+     "note": "1,600万次对话与2.4万账号，MiniMax 1,300万；专家评正当使用与恶意利用界限模糊。"
+    },
+    {
+     "name": "Anthropic帮助中心（韩语）— 我能否用输出训练AI模型？",
+     "date": "2026-03-16",
+     "url": "https://support.claude.com/ko/articles/12326764",
+     "note": "输出归客户所有。未经书面许可禁止用服务训练或开发AI模型；禁止训练竞争模型。非竞争专业分类器（情感分析、内容分类、摘要、信息提取、语义搜索、异常检测）允许；通用聊天机器人与开放式文本生成禁止。"
+    },
+    {
+     "name": "SpaceXSI — New Compute Partnership with Anthropic",
+     "date": "2026-05-06",
+     "url": "https://spacexsi.com/news/anthropic-compute-partnership",
+     "note": "提供Colossus 1全部，英伟达GPU 22万块以上（H100、H200、GB200），用于提高Claude Pro与Max容量。"
+    },
+    {
+     "name": "The Motley Fool — Anthropic Will Pay SpaceX Up to $120.5 Billion for Compute Through 2029",
+     "date": "2026-11-18",
+     "url": "https://www.fool.com/investing/2026/11/18/anthropic-pay-spacex-120-billion-compute-ipo/",
+     "note": "到2029年最高1,205亿美元；2026年12月完全交付时每月约31亿美元（年约372亿美元）；锁定至2027年第一季度，此后90天通知解约。"
+    },
+    {
+     "name": "Crypto Briefing — Anthropic's compute deal with SpaceX grows to up to $120.5 billion through 2029",
+     "date": "2026-12-27",
+     "url": "https://cryptobriefing.com/anthropic-spacex-compute-deal-120-billion/",
+     "note": "S-1/A口径最高1,205亿美元；月费12.5亿→约31亿美元；Colossus 1含22万块以上GPU、300兆瓦以上；初始不可解约期2027年1月与3月。"
+    },
+    {
+     "name": "韩联社 — SpaceX被发现擅自使用Anthropic的AI，Anthropic切断访问",
+     "date": "2026-12-31",
+     "url": "https://www.yna.co.kr/view/AKR20261231005500091",
+     "note": "12月31日05:05（韩国时间）发稿，援引《纽约时报》。一年多训练与绕过；11月切断；特斯拉数日恢复、Grok人员永久切断；审计权；2月“misanthropic and evil”、4月“clearly the current leader”；4月每月30亿美元合同；OpenAI 8月对Cursor的切断考虑与后来有限度协议；马斯克反驳；股价跌逾3.6%至149美元一线。"
+    },
+    {
+     "name": "MoneyToday — “SpaceX偷偷扒用竞争对手AI模型……被切断后又绕开”",
+     "date": "2026-12-31",
+     "url": "https://www.mt.co.kr/world/2026/12/31/2026123105560551650",
+     "note": "《纽约时报》报道摘要。计划100万条编程示例、止于10万条；加密第三方服务；官方立场与比重未确认。"
+    },
+    {
+     "name": "NewsPim — 马斯克：“不是Anthropic，是我切断的”，反驳《纽约时报》报道",
+     "date": "2026-12-31",
+     "url": "https://newspim.com/news/view/20261231000024",
+     "note": "马斯克X帖翻译：“受污染数据”争议、他自己切断、“Grok用约130万亿词元训练”、“极少数Anthropic编程示例无关紧要”、特斯拉上周签长期协议、批评《纽约时报》。"
+    },
+    {
+     "name": "NewsPim（英文）— NYT: SpaceX Used Anthropic AI to Train Grok, Then Blocked Access After Discovery",
+     "date": "2026-12-31",
+     "url": "https://global.newspim.com/news/view/20261231000019",
+     "note": "引用6名消息源；“disabled, effective immediately”；特斯拉内部文件显示工程师每周在Anthropic模型上花费数千美元；审计权。"
+    },
+    {
+     "name": "Wikitree — Anthropic与SpaceX最高1,205亿美元合同因蒸馏争议更复杂，明年可解约",
+     "date": "2026-12-31",
+     "url": "https://www.wikitree.co.kr/articles/1187863",
+     "note": "综合OODA Loop、Shattered、CASRAI。1月切断与Tony Wu通知；100万→10万条；11月通知；条款对比（Anthropic D.4、谷歌Gemini API、SpaceX 3.2）；S-1 1,205亿美元与每月31亿美元；9个月营收332亿美元中违规客户5%~7%；4月30日“Partly”证言；12月18日停止预训练支持；无法院判决或官方承认；Claude版本、查询次数与比重未确认。"
+    },
+    {
+     "name": "韩国著作权委员会 — 通过虚假账号与绕过访问进行知识蒸馏（著作权议题简报2026-3-2号）",
+     "date": "2026-03-13",
+     "url": "https://m.blog.naver.com/kcc_press/224215206486",
+     "note": "DeepSeek、月之暗面、MiniMax约2.4万虚假账号、超过1,600万次对话（MiniMax 1,300万、月之暗面340万、DeepSeek 15万以上）。蒸馏虽属常见，但仅靠条款难以形成威慑。"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "路透社（雅虎财经转载）— SpaceX covertly used Anthropic AI to train Grok, New York Times reports",
+    "date": "2026-12-30",
+    "url": "https://finance.yahoo.com/technology/ai/articles/spacex-covertly-used-anthropic-ai-165400431.html",
+    "note": "《纽约时报》报道的路透社首篇转载。SpaceX工程师用蒸馏把Claude用于Grok训练；11月Anthropic交涉后切断访问；个人账号及Blackbox AI等第三方服务；SpaceX股价跌逾3%、Anthropic微涨；多数企业条款禁止蒸馏。"
+   },
+   {
+    "name": "路透社（雅虎财经转载）— Musk reveals long-term Tesla deal with Anthropic after report SpaceX secretly used its AI to train Grok",
+    "date": "2026-12-30",
+    "url": "https://finance.yahoo.com/technology/article/spacex-stopped-using-anthropics-ai-to-train-grok-after-getting-caught-nyt-reports-164029343.html",
+    "note": "马斯克X帖：“受污染数据”争议、数日内恢复访问、特斯拉上周签长期协议、关系“very positive”、“~130 trillion tokens”、“microscopic number of Anthropic coding examples is irrelevant”、“half-truths and outright lies”，未明确否认用Claude训练Grok。"
+   },
+   {
+    "name": "路透社（《环球邮报》转载）— SpaceX staff lose access to Anthropic's AI after covertly using Claude models to train Grok",
+    "date": "2026-12-30",
+    "url": "https://www.theglobeandmail.com/business/article-spacex-employees-used-anthropic-claude-models-to-train-grok/",
+    "note": "同一路透社报道。“disabled, effective immediately”，数百人项目关闭，1月切断后使用个人账号与Blackbox AI。"
+   },
+   {
+    "name": "The Decoder — Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers",
+    "date": "2026-12-30",
+    "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+    "note": "《纽约时报》摘要：十多名员工采访与内部备忘录，一年多比较与训练使用，Anthropic每月约30亿美元算力，Anthropic推理提取降90%~99%，GPT-6 Astra 54.0%→GPT-6.2 Astra 0.2%，中国开发者转向Gemini 4。"
+   },
+   {
+    "name": "The Decoder — Elon Musk's xAI reportedly trained its coding models on Claude outputs for months before getting cut off",
+    "date": "2026-06-06",
+    "url": "https://the-decoder.com/elon-musks-xai-reportedly-trained-its-coding-models-on-claude-outputs-for-months-before-getting-cut-off/",
+    "note": "2026年6月The Information报道摘要：xAI数月用Claude输出训练编程模型；1月正式访问被收回后用个人账号与Blackbox AI；马斯克在法庭承认部分使用OpenAI模型。"
+   },
+   {
+    "name": "The Decoder — Anthropic says it cut Claude reasoning token theft by up to 99% in fight against industrial-scale distillation",
+    "date": "2026-10-13",
+    "url": "https://the-decoder.com/anthropic-says-it-cut-claude-reasoning-token-theft-by-up-to-99-in-fight-against-industrial-scale-distillation/",
+    "note": "Anthropic防御：被提取推理词元降90%~99%，分类器、自动封禁、数万账号；点名智谱与月之暗面。"
+   },
+   {
+    "name": "The Next Web — SpaceX reportedly used Claude to improve Grok for more than a year",
+    "date": "2026-12-30",
+    "url": "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation",
+    "note": "《纽约时报》报道摘要：1月切断、个人账号、Blackbox AI、100万目标项目停在10万、数百人、10月Grok Bot担忧、每月30亿美元、2027年初起90天解约、SpaceX自身类似条款、纽约时报起诉SpaceX AI部门。"
+   },
+   {
+    "name": "Investor's Business Daily — SpaceX Used Anthropic Models To Train Grok, NYT. Stock Tumbles.",
+    "date": "2026-12-30",
+    "url": "https://www.investors.com/news/spacex-anthropic-ai-tesla-elon-musk-claude-openai/",
+    "note": "Blackbox AI加密访问；马斯克X上称因“tainted data”争议自行切断；特斯拉新签长期合同。"
+   },
+   {
+    "name": "Decrypt — SpaceX Stock Sinks After Musk's Engineers Get Caught Secretly Using Claude to Train Grok",
+    "date": "2026-12-30",
+    "url": "https://decrypt.co/385814/spacex-stock-sinks-musk-engineers-secretly-using-claude-train-grok",
+    "note": "SPCX盘中148.91美元、收于149.78美元（−3.06%）；2月DeepSeek、月之暗面、MiniMax 1,600万次对话与2.4万账号；5月Colossus 1协议含22万块以上GPU；目标100万条，止于10万条。"
+   },
+   {
+    "name": "Quartz — Musk disputes report SpaceX used Anthropic AI to train Grok",
+    "date": "2026-12-30",
+    "url": "https://qz.com/musk-spacex-anthropic-grok-training-report-123026",
+    "note": "马斯克反驳：只是“microscopic”量、130万亿词元、是他自己切断的。"
+   },
+   {
+    "name": "Anthropic — Detecting and preventing distillation attacks",
+    "date": "2026-02-23",
+    "url": "https://www.anthropic.com/news/detecting-and-preventing-distillation-attacks",
+    "note": "蒸馏是广泛使用的正当训练方法。DeepSeek、月之暗面、MiniMax用约2.4万个欺诈账号产生超过1,600万次对话（DeepSeek超15万、月之暗面超340万、MiniMax超1,300万）；单一代理网络同时运行2万多个账号；探测、封禁、加强认证。"
+   },
+   {
+    "name": "CNBC — Anthropic accuses DeepSeek, Moonshot and MiniMax of distillation attacks on Claude",
+    "date": "2026-02-24",
+    "url": "https://www.cnbc.com/2026/02/24/anthropic-openai-china-firms-distillation-deepseek.html",
+    "note": "1,600万次对话与2.4万账号，MiniMax 1,300万；专家评正当使用与恶意利用界限模糊。"
+   },
+   {
+    "name": "Anthropic帮助中心（韩语）— 我能否用输出训练AI模型？",
+    "date": "2026-03-16",
+    "url": "https://support.claude.com/ko/articles/12326764",
+    "note": "输出归客户所有。未经书面许可禁止用服务训练或开发AI模型；禁止训练竞争模型。非竞争专业分类器（情感分析、内容分类、摘要、信息提取、语义搜索、异常检测）允许；通用聊天机器人与开放式文本生成禁止。"
+   },
+   {
+    "name": "SpaceXSI — New Compute Partnership with Anthropic",
+    "date": "2026-05-06",
+    "url": "https://spacexsi.com/news/anthropic-compute-partnership",
+    "note": "提供Colossus 1全部，英伟达GPU 22万块以上（H100、H200、GB200），用于提高Claude Pro与Max容量。"
+   },
+   {
+    "name": "The Motley Fool — Anthropic Will Pay SpaceX Up to $120.5 Billion for Compute Through 2029",
+    "date": "2026-11-18",
+    "url": "https://www.fool.com/investing/2026/11/18/anthropic-pay-spacex-120-billion-compute-ipo/",
+    "note": "到2029年最高1,205亿美元；2026年12月完全交付时每月约31亿美元（年约372亿美元）；锁定至2027年第一季度，此后90天通知解约。"
+   },
+   {
+    "name": "Crypto Briefing — Anthropic's compute deal with SpaceX grows to up to $120.5 billion through 2029",
+    "date": "2026-12-27",
+    "url": "https://cryptobriefing.com/anthropic-spacex-compute-deal-120-billion/",
+    "note": "S-1/A口径最高1,205亿美元；月费12.5亿→约31亿美元；Colossus 1含22万块以上GPU、300兆瓦以上；初始不可解约期2027年1月与3月。"
+   },
+   {
+    "name": "韩联社 — SpaceX被发现擅自使用Anthropic的AI，Anthropic切断访问",
+    "date": "2026-12-31",
+    "url": "https://www.yna.co.kr/view/AKR20261231005500091",
+    "note": "12月31日05:05（韩国时间）发稿，援引《纽约时报》。一年多训练与绕过；11月切断；特斯拉数日恢复、Grok人员永久切断；审计权；2月“misanthropic and evil”、4月“clearly the current leader”；4月每月30亿美元合同；OpenAI 8月对Cursor的切断考虑与后来有限度协议；马斯克反驳；股价跌逾3.6%至149美元一线。"
+   },
+   {
+    "name": "MoneyToday — “SpaceX偷偷扒用竞争对手AI模型……被切断后又绕开”",
+    "date": "2026-12-31",
+    "url": "https://www.mt.co.kr/world/2026/12/31/2026123105560551650",
+    "note": "《纽约时报》报道摘要。计划100万条编程示例、止于10万条；加密第三方服务；官方立场与比重未确认。"
+   },
+   {
+    "name": "NewsPim — 马斯克：“不是Anthropic，是我切断的”，反驳《纽约时报》报道",
+    "date": "2026-12-31",
+    "url": "https://newspim.com/news/view/20261231000024",
+    "note": "马斯克X帖翻译：“受污染数据”争议、他自己切断、“Grok用约130万亿词元训练”、“极少数Anthropic编程示例无关紧要”、特斯拉上周签长期协议、批评《纽约时报》。"
+   },
+   {
+    "name": "NewsPim（英文）— NYT: SpaceX Used Anthropic AI to Train Grok, Then Blocked Access After Discovery",
+    "date": "2026-12-31",
+    "url": "https://global.newspim.com/news/view/20261231000019",
+    "note": "引用6名消息源；“disabled, effective immediately”；特斯拉内部文件显示工程师每周在Anthropic模型上花费数千美元；审计权。"
+   },
+   {
+    "name": "Wikitree — Anthropic与SpaceX最高1,205亿美元合同因蒸馏争议更复杂，明年可解约",
+    "date": "2026-12-31",
+    "url": "https://www.wikitree.co.kr/articles/1187863",
+    "note": "综合OODA Loop、Shattered、CASRAI。1月切断与Tony Wu通知；100万→10万条；11月通知；条款对比（Anthropic D.4、谷歌Gemini API、SpaceX 3.2）；S-1 1,205亿美元与每月31亿美元；9个月营收332亿美元中违规客户5%~7%；4月30日“Partly”证言；12月18日停止预训练支持；无法院判决或官方承认；Claude版本、查询次数与比重未确认。"
+   },
+   {
+    "name": "韩国著作权委员会 — 通过虚假账号与绕过访问进行知识蒸馏（著作权议题简报2026-3-2号）",
+    "date": "2026-03-13",
+    "url": "https://m.blog.naver.com/kcc_press/224215206486",
+    "note": "DeepSeek、月之暗面、MiniMax约2.4万虚假账号、超过1,600万次对话（MiniMax 1,300万、月之暗面340万、DeepSeek 15万以上）。蒸馏虽属常见，但仅靠条款难以形成威慑。"
+   }
+  ]
+ },
+ {
   "id": "employment-insurance-80man-35man-20261231",
   "category": "economy",
   "title": "雇用保险80万韩元 — 60小时改为收入，35万人新加入",
