@@ -1,5 +1,328 @@
 [
  {
+  "id": "google-tpu-nvidia-950-1030-80-2027-20261231",
+  "category": "ai",
+  "title": "摩根大通眼中的谷歌TPU 950万颗——与英伟达相差80万颗",
+  "deck": "950万颗、1,030万颗、2.8倍。路透社报道，谷歌预计2027年委托生产产量将与英伟达相当（未给出数量）。具体数量来自摩根大通预测，单颗训练性能相差2.8倍。本文把产量、性能与HBM需求放到同一把尺子上。",
+  "date": "2026-12-31",
+  "sample": false,
+  "author": "《洞察简报》编辑部",
+  "authorRole": "AI·科技组",
+  "publishedAt": "2026-12-31T18:45:00+09:00",
+  "readMinutes": 6,
+  "tags": [
+   "谷歌",
+   "TPU",
+   "英伟达",
+   "Rubin",
+   "HBM",
+   "SK海力士",
+   "三星电子",
+   "Meta",
+   "Crux AI",
+   "AI芯片"
+  ],
+  "views": 0,
+  "featured": false,
+  "cover": {
+   "label": "AI·科技 · 谷歌TPU vs 英伟达 2027",
+   "word": "950万颗"
+  },
+  "coverImage": "/assets/img/articles/google-tpu-nvidia-950-1030-80-2027-20261231.jpg",
+  "summary": [
+   "路透社报道，谷歌预计2027年在台积电等代工厂制造的TPU产量与英伟达大致相当。",
+   "摩根大通预计谷歌TPU出货950万颗、英伟达GPU 1,030万颗，瑞银预计为900万颗对880万颗。",
+   "单颗芯片训练性能Rubin是TPU 8t的2.8倍，2027年HBM需求占比英伟达38.6%、谷歌33.3%。"
+  ],
+  "body": "产量即将拉平，可单颗芯片的性能却相差2.8倍。路透社12月29日（当地时间）援引两位知情人士报道，谷歌预计2027年在台积电等代工厂制造的自家AI芯片（TPU）产量将与英伟达大致相当。路透社没有给出具体数量，摩根大通预计谷歌TPU出货950万颗、英伟达GPU 1,030万颗。950万颗、1,030万颗、2.8倍。本文梳理这些数字究竟在数什么，以及这一变化对韩国HBM意味着什么。\n\n![一名身穿白色洁净服、戴口罩和手套的技术员双手托着一只深色托盘，盘中放着多颗AI加速器模块。身后是排列成行的银灰色芯片封装设备和晶圆载具。](/assets/img/articles/google-tpu-nvidia-950-1030-80-2027-20261231.jpg)\n\n## 路透社看到的：2027年在台积电拉平的产量\n\n路透社12月29日（当地时间）报道，谷歌预计2027年在台积电等代工厂制造的AI芯片产量将与英伟达大致持平。报道援引两名知情人士；谷歌拒绝置评，英伟达和Meta未作回应，台积电表示不对个别客户交易发表评论。路透社还采访了十几位行业高管和政治策略师。\n\n变化的背景是英伟达的领导层动荡。首席执行官黄仁勋在媒体报道后辞职，11天后的11月23日复职。在12月3日美国参议院银行委员会的听证会上，共和党参议员皮特·里基茨说：\"你说的每一个字我都不信。\"路透社采访的六人说，国会调查可能持续一年以上。与一年前不同，买家公开比较AMD和谷歌，部分分销商订单取消增多，一位高管称这场动荡对竞争格局而言如同\"地震\"。\n\n自今年4月起，谷歌直接向其他公司的数据中心销售TPU系统；甲骨文将从2027年起对外出租TPU，成为谷歌之外首家云服务商。OpenAI的采购计划也有报道。谷歌在11月9日的官方博客中表示TPU客户已接近100家，谷歌云首席执行官托马斯·库里安在10月28日的财报电话会上提到\"100多家重要TPU客户\"。Alphabet第三季度谷歌云营收为307亿美元，同比增长103%，TPU系统销售也做出了贡献。\n\n## 为什么各家银行数字不同：950万颗与1,030万颗\n\n路透社没有给出具体数量，也没有说明产量包含哪一代TPU。数字来自外部预测。据TrendForce在12月30日汇总的预测，摩根大通认为英伟达GPU出货量将从2026年的890万颗增至2027年的1,030万颗，增长15.7%；谷歌TPU从460万颗增至950万颗，增长106.5%，差距从430万颗缩小到80万颗。瑞银预计英伟达AI GPU产量为880万颗，谷歌TPU封装量约900万颗，谷歌略占上风。\n\n分析师郭明錤在11月预计，TPU出货量2027年为800万至900万颗，2028年为1,400万至1,500万颗，2029年为1,600万至1,800万颗，并称OpenAI和Anthropic的订单把可见度延长到2029年。DIGITIMES Research认为2027年谷歌AI芯片出货量为801万颗（+134%），英伟达为910万颗（+18.2%），差距约109万颗。\n\n需要注意的是各自统计的口径。摩根大通统计出货量，瑞银统计封装量和产量，郭明錤统计出货量，所处的制造环节各不相同。Rubin把两颗计算裸片封装在一颗芯片里，TPU 8t只用一颗，按封装数计算等于把不同的零件按同样的个数来算。\n\n| 预测机构 | 谷歌 2027 | 英伟达 2027 | 统计口径 |\n| --- | --- | --- | --- |\n| 摩根大通 | 950万颗 | 1,030万颗 | TPU与GPU出货量 |\n| 瑞银 | 约900万颗 | 880万颗 | TPU封装量 vs AI GPU产量 |\n| 郭明錤（TF国际证券） | 800万至900万颗 | 未给出 | TPU出货量 |\n| DIGITIMES Research | 801万颗 | 910万颗 | AI芯片出货量 |\n\n![图表：2027年产量预测（摩根大通、瑞银、DIGITIMES）、单颗芯片性能对比（Rubin 35 vs TPU 8t 12.6 PF）、HBM需求占比变化。](/assets/img/articles/google-tpu-nvidia-950-1030-80-2027-20261231-chart.png)\n\n## 单颗芯片相差2.8倍：35与12.6 PFLOPS\n\n单颗芯片的公开峰值规格仍是英伟达领先。英伟达列出单颗Rubin GPU的4位（FP4）训练性能为35 PFLOPS（每秒千万亿次浮点运算），谷歌公布训练芯片TPU 8t的FP4峰值为12.6 PFLOPS。Tech Times计算两者相差约2.8倍。内存方面Rubin为288GB，TPU 8t为216GB；带宽分别为19.2TB/s和6,528GB/s。谷歌的推理芯片TPU 8i为10.1 PFLOPS、288GB、8,601GB/s。\n\n这两个数字不能直接相比。两者都是厂商公开的峰值，且两家采用的4位数值格式不同，Tech Times也指出这一比值只是参考，不是实测基准。谷歌用规模来弥补差距。一个TPU 8t超级集群（superpod）连接9,600颗芯片，算力约121 EFLOPS（12.1万PFLOPS）；英伟达Vera Rubin NVL72一个机柜装72颗GPU，FP4训练性能为2,520 PFLOPS。超级集群和机柜体量不同，无法直接并列。谷歌称TPU 8t每美元训练性能比上一代Ironwood最高提升2.7倍，TPU 8i每美元推理性能最高提升80%。这是谷歌自家代际比较，不是与英伟达比较。\n\n| 项目 | 英伟达Rubin GPU | 谷歌TPU 8t | 备注 |\n| --- | --- | --- | --- |\n| 训练性能（FP4） | 35 PF | 12.6 PF | 约2.8倍 |\n| HBM容量 | 288GB | 216GB | 1.3倍 |\n| HBM带宽 | 19.2TB/s | 6,528GB/s | 约3倍 |\n| 计算裸片 | 2颗 | 1颗 | 按封装计 |\n| 系统 | NVL72：72颗GPU，2,520 PF | 超级集群：9,600颗芯片，约121 EF | 规模不同，不可直接比较 |\n\n## Meta租走的TPU：HBM为何从59.7%变成38.6%\n\n最大的变化在客户。路透社报道，英伟达的重要客户Meta最近同意租用谷歌与黑石合资公司Crux AI所持有的2027年TPU产能的大部分。最终价格、期限和电力规模未公开。彭博社12月2日报道，Meta正就五年约375兆瓦进行谈判，相当于Crux AI 2027年500兆瓦目标的75%，当时尚未签约。\n\n软件门槛也在降低。谷歌和Meta于10月20日开源了TorchTPU，可在TPU上直接运行PyTorch模型，并称已在Hugging Face下载量最高的5,000个模型上验证。\n\nHBM需求的重心也在移动。DIGITIMES Research预计，云AI芯片HBM需求中英伟达的占比将从2026年的59.7%降至2027年的38.6%，谷歌则从19.3%升至33.3%。英伟达自身的HBM需求数量2027年仍预计增长约14%，但DIGITIMES也指出，若美国新出口管制生效，英伟达2027年出货可能比预测少50万颗。\n\n韩国存储企业站在这场变化的两端。SK海力士12月27日在业内率先量产HBM4E 8层32GB产品，将8颗32Gb DRAM堆叠，每引脚速度超过16Gbps，能效比HBM4提升20%以上。三星电子5月先供应了HBM4E 12层48GB样品，目标2027年上半年量产。Counterpoint Research预计2027年HBM出货量份额为三星电子40%、SK海力士37%，与2026年估算的31%和46%相比各变动9个百分点。该公司还预计，AI服务器定制芯片（ASIC）的HBM比特需求到2028年将达到2024年的35倍。\n\n| 项目 | 数值 | 日期 |\n| --- | --- | --- |\n| SK海力士HBM4E 8层量产 | 32GB，每引脚16Gbps以上，能效提升20%以上 | 2026-12-27 |\n| 三星电子HBM4E | 12层48GB样品（5月），2027年上半年量产目标 | 2026-12-27 News1 |\n| 2027年HBM出货份额 | 三星电子40% vs SK海力士37% | 2026-12-21 Counterpoint |\n| ASIC用HBM需求 | 2028年为2024年的35倍 | 2026-12-29 Counterpoint |\n\n这并不意味着英伟达已经落败。公司表示需求超过供给，并预计2027年2月至2028年1月的下一财年营收增长75%，超过7,000亿美元。旧的CUDA代码必须重写，调试经验也不会自动迁移。SemiAnalysis总裁Doug O'Laughlin在被问及英伟达的策略是否会改变时说：\"那就像让黄仁勋改名叫AMD。\"\n\n> \"我们不想受制于任何一家供应商。\"\n> — Judson Althoff，微软商业业务首席执行官，路透社采访，2026年11月17日\n\n微软的Judson Althoff一方面称英伟达是\"好伙伴\"，一方面表示将继续开发自有芯片并推进供应多元化。不过路透社没有给出数量，Crux AI的产能尚未交付，Alphabet也不单独公布TPU营收。\n\n## 韩国HBM企业和投资者该核对什么\n\n读者需要核对四处。第一，台积电2027年先进封装产能会在谷歌和英伟达之间如何分配。第二，SK海力士和三星电子的HBM4E 8层、12层产品何时通过主要客户的质量验证并转入大批量供应。第三，HBM份额预测是以出货量还是营收为口径；Counterpoint按出货量、TrendForce按营收，给出的数字不同。第四，1月6日至9日在拉斯维加斯举行的CES 2027上黄仁勋将宣布什么，美国出口管制是否变化。路透社称他预计将登上CES舞台。\n\n| 步骤 | 今天核对什么 | 在哪里查 |\n| --- | --- | --- |\n| 1 | 台积电先进封装产能向谷歌还是英伟达增加 | 台积电月营收、季度财报 |\n| 2 | HBM4E 8层、12层客户质量验证与大批量供应时点 | SK海力士、三星电子公告与财报 |\n| 3 | HBM份额预测是出货量口径还是营收口径 | Counterpoint、TrendForce原文 |\n| 4 | CES 2027（1月6日至9日）黄仁勋主题演讲与美国出口管制变化 | CES日程、美国商务部公告 |\n\n本文所有2027年产量数字都是外部预测，不是已售出的芯片。路透社没有给出具体数量，Meta与Crux AI的最终价格、期限和电力也未公开。Rubin和TPU 8t的性能是厂商公开峰值，不是实测。即便产量拉平，单颗芯片的性能差距如何转化为实际任务成本，目前仍无测量结果。\n\n### 常见问题\n\n**Q. 谷歌是否正式公布2027年要生产多少颗TPU？**\nA. 没有。路透社没有给出具体数量，谷歌拒绝置评。950万颗、900万颗等数字是摩根大通、瑞银、DIGITIMES等外部机构的预测。\n\n**Q. 一颗TPU比一颗Rubin GPU慢多少？**\nA. 按厂商公开的峰值规格（4位FP4），Rubin为35 PFLOPS，TPU 8t为12.6 PFLOPS，相差约2.8倍。两家4位格式不同，并非严格对比，也不是实测基准。\n\n**Q. Meta用了多少谷歌TPU？**\nA. 路透社报道，Meta同意租用谷歌与黑石合资公司Crux AI持有的2027年TPU产能的大部分。彭博社12月2日报道，Meta就五年约375兆瓦进行谈判，相当于Crux 500兆瓦目标的75%，当时尚未签约。最终价格和期限未公开。\n\n**Q. 这对韩国HBM企业意味着什么？**\nA. HBM需求的中心正从英伟达一家向谷歌等定制AI芯片（ASIC）扩大。DIGITIMES Research预计，云AI芯片HBM需求中英伟达占比将从2026年的59.7%降至2027年的38.6%，谷歌从19.3%升至33.3%。英伟达自身的HBM需求数量2027年仍预计增长约14%。\n\n**Q. 英伟达是不是走到头了？**\nA. 不是。英伟达表示需求超过供给，预计下一财年营收增长75%至7,000亿美元以上。CUDA定制代码和调试经验仍在。路透社称短期财务影响可能有限。",
+  "factCheck": {
+   "title": "事实核查与来源",
+   "note": "以一手资料核对：路透社2026年12月29日（当地时间）报道（reuters.com自动访问返回401，改读BNN Bloomberg转载）——知情人士两人：谷歌预计2027年在台积电等代工厂制造的AI芯片（TPU）产量与英伟达大致持平；谷歌拒绝置评，英伟达与Meta未回应，台积电不对个别客户交易置评；一名知情人士：Meta最近同意租用谷歌与黑石合资公司Crux AI持有的2027年TPU产能的大部分。采访十几位行业高管与政治策略师；八人表示一年前买家不愿公开比较，如今公开比较AMD与谷歌；三位专家认为AI辅助开发的软件降低了对CUDA的依赖；部分分销商订单取消增多；一位高管称这场动荡如同“地震”；黄仁勋在媒体报道后辞职，11天后董事会于11月23日让其复职；12月3日参议院银行委员会作证（里基茨：“你说的每一个字我都不信”）；国会调查或持续一年以上（六人）；加州与纽约当局调查；英伟达称需求超过供给，下一财年营收+75%，有望超过7,000亿美元；与Coherent、英特尔、Marvell的合作不太可能破裂（三人）；微软Judson Althoff 11月17日采访（“好伙伴”“我们不想受制于任何一家供应商”）；SemiAnalysis总裁Doug O'Laughlin（“那就像让黄仁勋改名叫AMD”）；黄仁勋预计登上1月CES舞台。首尔经济（12月30日）：DIGITIMES Research预计2027年谷歌AI芯片出货+134%至801万颗，英伟达+18.2%至910万颗；英伟达2028财年（2027年2月至2028年1月）营收+75%至7,000亿美元以上。TrendForce（12月30日）：摩根大通英伟达GPU出货890万→1,030万颗（+15.7%）、谷歌TPU 460万→950万颗（+106.5%）；瑞银英伟达AI GPU产量820万→880万颗、谷歌TPU封装约900万颗；郭明錤2027年800万~900万颗、2028年1,400万~1,500万、2029年1,600万~1,800万；OpenAI与Anthropic订单使可见度延伸至2029年。TechTimes（12月30日）与TNW（12月30日）：Rubin GPU FP4训练35 PF、288GB、19.2TB/s（技术博客最高22TB/s）、两颗计算裸片；TPU 8t 12.6 PF、216GB、6.5TB/s、一颗裸片；TPU 8i 10.1 PF、288GB；TPU 8t超级集群9,600颗约121 EF；Vera Rubin NVL72 72颗GPU；2.8倍为两家公司公开峰值、4位格式不同，并非实测基准。Google Cloud博客（4月22日）：TPU 8t 216GB、6,528GB/s、12.6 PF FP4、9,600颗超级集群、每美元训练性能比Ironwood最高2.7倍；TPU 8i 288GB、8,601GB/s、10.1 PF、推理性价比最高提升80%；两款每瓦性能最高2倍。NVIDIA Vera Rubin NVL72页面：Rubin GPU NVFP4训练35 PF、推理50 PF、HBM4 288GB、19.2TB/s；NVL72 72颗GPU、训练2,520 PF、HBM4 20.7TB、1,400TB/s；相比GB200 NVL72训练GPU为四分之一、每百万词元推理成本为十分之一。谷歌博客（11月9日）：TPU客户接近100家；第八代TPU四款系统。CRN（10月29日）：Alphabet三季度谷歌云营收307亿美元（上年同期151.6亿美元，+103%）、营业利润111.2亿美元（+209%），库里安“100多家重要TPU客户”，TPU系统销售贡献显著。TNW（10月28日）：甲骨文OCI自2027年起提供TPU，为谷歌之外首家超大规模云；OpenAI计划购买TPU（The Information）。TNW（12月2日）：彭博——Meta就五年约375MW（Crux 2027年目标500MW的75%）谈判，规模数百亿美元，另有谷歌云协议接近达成，当时未签约，黑石5月50亿美元股本。TechTimes（12月3日）：Crux目标2027年上线500MW，产能尚未交付，最终价格、期限、电力未公开。PyTorch博客（10月20日）：谷歌与Meta开源TorchTPU，PyTorch原生运行，.to(\"cuda\")改为.to(\"tpu\")，在Hugging Face下载量最高的5,000个模型上验证。DIGITIMES Research（经TechTimes）：云AI芯片HBM需求占比英伟达59.7%（2026年）→38.6%（2027年）、谷歌19.3%→33.3%；英伟达自身需求2027年仍约+14%；美国新出口管制或使英伟达2027年出货少50万颗。SK hynix Newsroom（12月27日）：HBM4E开发完成，业内首个8层32GB量产（32Gb 1c DRAM 8颗，每引脚16Gbps以上，能效比HBM4提升20%以上，12nm基础裸片，Advanced MR-MUF，6月起12层48GB样品）。Global Economic（12月28日）与News1（12月27日）：三星电子5月供应HBM4E 12层48GB样品，目标2027年上半年量产。Counterpoint（12月21日）：2027年HBM出货份额三星40%、SK海力士37%（2026年31%、46%），美光22%→23%。Counterpoint（12月29日，NewsPim）：2028年ASIC HBM比特需求为2024年的35倍；2028年结构HBM3E 56.3%、HBM4 22.1%、HBM4E 15.6%。计算：1,030万−950万=80万；890万−460万=430万；910万−801万=109万；35÷12.6≈2.78倍；288÷216≈1.33倍；19.2÷6.528≈2.94倍；9,600×12.6 PF≈120,960 PF≈121 EF。局限：2027年产量均为外部预测；路透未给出数量；最终合同条件未公开；性能为厂商公开峰值。",
+   "confirmed": [],
+   "unconfirmed": [],
+   "sources": [
+    {
+     "name": "路透社（经BNN Bloomberg转载）— Nvidia's grip on AI market loosens as Huang's troubles persist",
+     "date": "2026-12-29",
+     "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/29/nvidias-grip-on-ai-market-loosens-as-huangs-troubles-persist/",
+     "note": "路透社报道转载（reuters.com自动访问返回401）。谷歌预计2027年在台积电等代工厂制造的TPU产量与英伟达大致持平（两名知情人士）；Meta同意租用Crux AI持有的2027年TPU产能大部分（一名知情人士）；谷歌与Crux拒绝置评，英伟达和Meta未回应；采访十几位高管和政治策略师；黄仁勋辞职11天后于11月23日复职；12月3日参议院银行委员会作证；国会调查可能持续一年以上（六人）；英伟达称需求超过供给，下一财年营收增长75%至7,000亿美元以上；Althoff与O'Laughlin引语。"
+    },
+    {
+     "name": "TrendForce — Google Closes In on NVIDIA, with 2027 TPU Production Reportedly to Match the Chip Giant's AI GPU Volumes",
+     "date": "2026-12-30",
+     "url": "https://www.trendforce.com/news/2026/12/30/news-google-closes-in-on-nvidia-with-2027-tpu-production-reportedly-to-match-the-chip-giants-ai-gpu-volumes/",
+     "note": "摩根大通：英伟达GPU出货2026年890万颗→2027年1,030万颗，谷歌TPU 460万→950万颗。瑞银：英伟达AI GPU产量820万→880万颗，谷歌TPU封装约900万颗。郭明錤（11月）：2027年800万~900万颗，2028年1,400万~1,500万，2029年1,600万~1,800万；OpenAI与Anthropic订单使可见度延伸至2029年；CUDA依赖减弱、分销商订单取消。"
+    },
+    {
+     "name": "The Next Web — Google expects to match Nvidia on AI chip volume in 2027, Reuters reports",
+     "date": "2026-12-30",
+     "url": "https://thenextweb.com/news/google-ai-chips-tpu-match-nvidia-volume-2027",
+     "note": "路透社摘要。各银行预测（摩根大通950万对1,030万；瑞银900万对880万），口径不一致，Rubin 35 PF对TPU 8t 12.6 PF，9,600芯片超级集群，Meta与Crux，OpenAI采购计划，甲骨文2027年，谷歌11月近100家客户，Althoff引语，英伟达营收+75%至7,000亿美元以上。"
+    },
+    {
+     "name": "TechTimes — Google Expects 2027 TPU Output to Match Nvidia; Rubin Chip Lists Nearly Triple Training Peak",
+     "date": "2026-12-30",
+     "url": "https://www.techtimes.com/articles/333174/20261230/google-expects-2027-tpu-output-match-nvidia-rubin-chip-lists-nearly-triple-training-peak.htm",
+     "note": "Rubin 35 PF（4位）、288GB（19.2TB/s，技术博客最高22TB/s）、两颗计算裸片；TPU 8t 12.6 PF、216GB、6.5TB/s、一颗裸片；TPU 8i 10.1 PF、288GB；9,600芯片超级集群约121 EF；NVL72 72颗GPU；TPU 8t每美元训练性能比Ironwood最高2.7倍（谷歌内部比较）；Crux获黑石50亿美元股本、2027年500MW目标；彭博12月2日Meta五年约375MW；Alphabet三季度谷歌云307亿美元（+103%）；DIGITIMES HBM占比59.7%→38.6%对19.3%→33.3%，英伟达需求+14%，出口管制或使出货少50万颗。"
+    },
+    {
+     "name": "首尔经济 — Google TPU Output Nears Nvidia GPU Levels Next Year",
+     "date": "2026-12-30",
+     "url": "https://en.sedaily.com/world/2026/12/30/google-tpu-output-nears-nvidia-gpu-levels-next-year",
+     "note": "DIGITIMES Research：2027年谷歌AI芯片出货+134%至801万颗，英伟达+18.2%至910万颗。英伟达2028财年（2027年2月至2028年1月）营收+75%至7,000亿美元以上。Meta-Crux AI租用，微软自研芯片与供应多元化，分销商订单取消。"
+    },
+    {
+     "name": "Wikitree — 谷歌2027年AI芯片产量将与英伟达相当，单颗性能Rubin高2.8倍",
+     "date": "2026-12-30",
+     "url": "https://www.wikitree.co.kr/articles/1187824",
+     "note": "韩国媒体对路透社、TrendForce、Tech Times的整理。摩根大通950万对1,030万；瑞银900万对880万；郭明錤；DIGITIMES HBM占比、+14%、出口管制50万颗；Rubin 35 PF、288GB对TPU 8t 12.6 PF、216GB；9,600芯片超级集群对NVL72 72颗GPU；Crux 500MW与彭博375MW。"
+    },
+    {
+     "name": "The Finance Journal — 谷歌到2027年AI芯片产量或超英伟达",
+     "date": "2026-12-31",
+     "url": "https://thefinance.co.kr/ko/information-technology/story/2026/12/n-6888",
+     "note": "12月31日韩文整理。摩根大通TPU 460万→950万、英伟达1,030万；瑞银TPU约900万、英伟达880万。"
+    },
+    {
+     "name": "The Next Web — Meta nears deals worth tens of billions to rent Google's AI chips",
+     "date": "2026-12-02",
+     "url": "https://thenextweb.com/news/meta-google-tpu-crux-ai-blackstone-lease-bloomberg",
+     "note": "彭博社报道。Meta就五年约375MW（Crux 2027年500MW目标的75%）谈判，规模数百亿美元，另有一项谷歌云协议也接近达成，当时尚未签约。黑石5月以50亿美元股本取得多数股权；Crux要求银行将220亿美元贷款提高至290亿美元。"
+    },
+    {
+     "name": "TechTimes — Google TPU Lease: Meta Nears Deal for 75% of Blackstone-Backed Crux AI Capacity Not Yet Online",
+     "date": "2026-12-03",
+     "url": "https://www.techtimes.com/articles/332116/20261203/google-tpu-lease-meta-nears-deal-75-blackstone-backed-crux-ai-capacity-not-yet-online.htm",
+     "note": "Crux AI由黑石与谷歌合资、以黑石50亿美元股本起步，目标2027年上线500MW，产能尚未交付。Meta五年约375MW谈判（12月2日彭博），未签约。"
+    },
+    {
+     "name": "The Next Web — OpenAI reportedly plans to buy Google's TPU chips alongside Nvidia",
+     "date": "2026-10-28",
+     "url": "https://thenextweb.com/news/openai-google-tpu-chips",
+     "note": "The Information报道：OpenAI计划购买谷歌TPU（条件未公开）。谷歌4月表示将向少数客户直接销售TPU硬件。Alphabet CFO：今年TPU营收占比小，大部分在2027年。"
+    },
+    {
+     "name": "The Next Web — Oracle will sell Google's TPUs in its cloud and put ChatGPT in its apps",
+     "date": "2026-10-28",
+     "url": "https://thenextweb.com/news/oracle-ai-world-google-tpus-openai-chatgpt",
+     "note": "甲骨文AI世界（10月27日）：OCI将从2027年起出租谷歌TPU，为谷歌之外首家超大规模云。OCI高管Batta：多年、数吉瓦级合作。"
+    },
+    {
+     "name": "甲骨文 — Oracle Brings Google TPUs to Oracle Cloud Infrastructure",
+     "date": "2026-10-27",
+     "url": "https://www.oracle.com/news/announcement/ai-world-oracle-brings-google-tpus-to-oracle-cloud-infrastructure-2026-10-27/",
+     "note": "官方新闻稿。OCI为谷歌之外首家提供谷歌TPU的超大规模云，2027日历年内提供并逐年扩大。TPU 8t用于训练，8i用于推理。"
+    },
+    {
+     "name": "Google Cloud Blog — TPU 8t and TPU 8i technical deep dive",
+     "date": "2026-04-22",
+     "url": "https://cloud.google.com/blog/products/compute/tpu-8t-and-tpu-8i-technical-deep-dive",
+     "note": "TPU 8t：HBM 216GB、6,528GB/s、FP4峰值12.6 PFLOPS、SRAM 128MB、超级集群9,600颗。TPU 8i：HBM 288GB、8,601GB/s、10.1 PFLOPS、SRAM 384MB。每美元训练性能比Ironwood最高2.7倍，推理性价比最高提升80%，两款每瓦性能最高2倍。"
+    },
+    {
+     "name": "NVIDIA — NVIDIA Vera Rubin NVL72",
+     "date": "2026",
+     "url": "https://www.nvidia.com/en-us/data-center/vera-rubin-nvl72/",
+     "note": "公开产品规格。单颗Rubin GPU：NVFP4训练35 PFLOPS、推理50 PFLOPS、HBM4 288GB、19.2TB/s。NVL72：72颗GPU、训练2,520 PFLOPS、HBM4 20.7TB、1,400TB/s。相比GB200 NVL72训练所需GPU为四分之一、每百万词元推理成本为十分之一。"
+    },
+    {
+     "name": "Google — Our newest TPUs: 8tx and 8i Max, built for the agentic era",
+     "date": "2026-11-09",
+     "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/tpu-8i-max-and-8tx/",
+     "note": "TPU客户接近100家（前沿实验室、交易公司、零售、大学）。第八代TPU四款系统（8t、8i、8i Max、8tx）。TPU 8t与8i训练性能最高2.7倍、推理性价比提升80%。"
+    },
+    {
+     "name": "CRN — Google Cloud Sales Explode 103 Percent As CEO Touts TPU 'Extraordinary Demand'",
+     "date": "2026-10-29",
+     "url": "https://www.crn.com/news/cloud/2026/google-cloud-sales-explode-103-percent-as-ceo-touts-tpu-extraordinary-demand",
+     "note": "Alphabet三季度：谷歌云营收307亿美元（上年同期151.6亿美元，+103%），营业利润111.2亿美元（+209%）。库里安：100多家重要TPU客户，TPU系统销售贡献显著，与甲骨文、Crux合作。"
+    },
+    {
+     "name": "PyTorch — Introducing TorchTPU",
+     "date": "2026-10-20",
+     "url": "https://pytorch.org/blog/introducing-torchtpu/",
+     "note": "谷歌与Meta开源TorchTPU。PyTorch在TPU上原生运行，.to(\"cuda\")改为.to(\"tpu\")，约450个Aten算子，在Hugging Face下载量最高的5,000个模型上验证。TPU 8i 288GB、8.6TB/s。"
+    },
+    {
+     "name": "SK hynix Newsroom — SK hynix Completes Development and Begins Mass Production of 'HBM4E'",
+     "date": "2026-12-27",
+     "url": "https://news.skhynix.com/en/mass-production-hbm4e/",
+     "note": "官方公告。HBM4E开发完成，业内首个8层32GB量产并提前；每引脚16Gbps以上，能效比HBM4提升20%以上；32Gb 1c DRAM、12nm基础裸片、Advanced MR-MUF；6月起供应12层48GB样品。"
+    },
+    {
+     "name": "韩联社 — SK海力士完成第七代HBM4E开发，全球首量产8层产品",
+     "date": "2026-12-27",
+     "url": "https://www.yna.co.kr/view/AKR20261227012800003",
+     "note": "SK海力士全球首量产HBM4E 8层32GB；客户需求向8层转移；6月起供应12层48GB样品；每引脚16Gbps以上、能效提升20%以上；1c DRAM、12nm基础裸片、MR-MUF。"
+    },
+    {
+     "name": "Counterpoint Research — 三星电子2027年HBM出货量份额预计以40%居首",
+     "date": "2026-12-21",
+     "url": "https://counterpointresearch.com/ko/insights/hbm-2027-samsung-shipment-share-lead",
+     "note": "2027年HBM出货量份额：三星电子40%、SK海力士37%（2026年三星31%、SK海力士46%），美光22%→23%。各变动9个百分点。"
+    },
+    {
+     "name": "NewsPim — 定制AI芯片用HBM需求四年内将增35倍",
+     "date": "2026-12-29",
+     "url": "https://www.newspim.com/news/view/20261229000933",
+     "note": "Counterpoint：2028年AI服务器ASIC的HBM比特需求为2024年的35倍；2028年结构HBM3E 56.3%、HBM4 22.1%、HBM4E 15.6%；HBM3 25.1%→5.5%。"
+    },
+    {
+     "name": "Global Economic — 第七代HBM竞争：SK海力士提前量产，三星进行客户验证",
+     "date": "2026-12-28",
+     "url": "https://www.g-enews.com/article/Economy/2026/12/202612280941127050b90aa72290_1",
+     "note": "SK海力士HBM4E 8层32GB提前量产；三星电子5月供应HBM4E 12层48GB样品，目标2027年上半年量产，规划8层32GB、16层64GB产品线。TrendForce 2027年营收份额三星40%、SK海力士32%。"
+    },
+    {
+     "name": "韩国经济TV — “HBM需求35倍”前景",
+     "date": "2026-12-29",
+     "url": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612290077",
+     "note": "Counterpoint 12月29日：2028年ASIC HBM比特需求为2024年的35倍；2028年结构HBM3E 56.3%、HBM4 22.1%、HBM4E 15.6%；2027年HBM出货份额三星40%、SK海力士37%；CES 2027（1月6至9日）。"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "路透社（经BNN Bloomberg转载）— Nvidia's grip on AI market loosens as Huang's troubles persist",
+    "date": "2026-12-29",
+    "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/29/nvidias-grip-on-ai-market-loosens-as-huangs-troubles-persist/",
+    "note": "路透社报道转载（reuters.com自动访问返回401）。谷歌预计2027年在台积电等代工厂制造的TPU产量与英伟达大致持平（两名知情人士）；Meta同意租用Crux AI持有的2027年TPU产能大部分（一名知情人士）；谷歌与Crux拒绝置评，英伟达和Meta未回应；采访十几位高管和政治策略师；黄仁勋辞职11天后于11月23日复职；12月3日参议院银行委员会作证；国会调查可能持续一年以上（六人）；英伟达称需求超过供给，下一财年营收增长75%至7,000亿美元以上；Althoff与O'Laughlin引语。"
+   },
+   {
+    "name": "TrendForce — Google Closes In on NVIDIA, with 2027 TPU Production Reportedly to Match the Chip Giant's AI GPU Volumes",
+    "date": "2026-12-30",
+    "url": "https://www.trendforce.com/news/2026/12/30/news-google-closes-in-on-nvidia-with-2027-tpu-production-reportedly-to-match-the-chip-giants-ai-gpu-volumes/",
+    "note": "摩根大通：英伟达GPU出货2026年890万颗→2027年1,030万颗，谷歌TPU 460万→950万颗。瑞银：英伟达AI GPU产量820万→880万颗，谷歌TPU封装约900万颗。郭明錤（11月）：2027年800万~900万颗，2028年1,400万~1,500万，2029年1,600万~1,800万；OpenAI与Anthropic订单使可见度延伸至2029年；CUDA依赖减弱、分销商订单取消。"
+   },
+   {
+    "name": "The Next Web — Google expects to match Nvidia on AI chip volume in 2027, Reuters reports",
+    "date": "2026-12-30",
+    "url": "https://thenextweb.com/news/google-ai-chips-tpu-match-nvidia-volume-2027",
+    "note": "路透社摘要。各银行预测（摩根大通950万对1,030万；瑞银900万对880万），口径不一致，Rubin 35 PF对TPU 8t 12.6 PF，9,600芯片超级集群，Meta与Crux，OpenAI采购计划，甲骨文2027年，谷歌11月近100家客户，Althoff引语，英伟达营收+75%至7,000亿美元以上。"
+   },
+   {
+    "name": "TechTimes — Google Expects 2027 TPU Output to Match Nvidia; Rubin Chip Lists Nearly Triple Training Peak",
+    "date": "2026-12-30",
+    "url": "https://www.techtimes.com/articles/333174/20261230/google-expects-2027-tpu-output-match-nvidia-rubin-chip-lists-nearly-triple-training-peak.htm",
+    "note": "Rubin 35 PF（4位）、288GB（19.2TB/s，技术博客最高22TB/s）、两颗计算裸片；TPU 8t 12.6 PF、216GB、6.5TB/s、一颗裸片；TPU 8i 10.1 PF、288GB；9,600芯片超级集群约121 EF；NVL72 72颗GPU；TPU 8t每美元训练性能比Ironwood最高2.7倍（谷歌内部比较）；Crux获黑石50亿美元股本、2027年500MW目标；彭博12月2日Meta五年约375MW；Alphabet三季度谷歌云307亿美元（+103%）；DIGITIMES HBM占比59.7%→38.6%对19.3%→33.3%，英伟达需求+14%，出口管制或使出货少50万颗。"
+   },
+   {
+    "name": "首尔经济 — Google TPU Output Nears Nvidia GPU Levels Next Year",
+    "date": "2026-12-30",
+    "url": "https://en.sedaily.com/world/2026/12/30/google-tpu-output-nears-nvidia-gpu-levels-next-year",
+    "note": "DIGITIMES Research：2027年谷歌AI芯片出货+134%至801万颗，英伟达+18.2%至910万颗。英伟达2028财年（2027年2月至2028年1月）营收+75%至7,000亿美元以上。Meta-Crux AI租用，微软自研芯片与供应多元化，分销商订单取消。"
+   },
+   {
+    "name": "Wikitree — 谷歌2027年AI芯片产量将与英伟达相当，单颗性能Rubin高2.8倍",
+    "date": "2026-12-30",
+    "url": "https://www.wikitree.co.kr/articles/1187824",
+    "note": "韩国媒体对路透社、TrendForce、Tech Times的整理。摩根大通950万对1,030万；瑞银900万对880万；郭明錤；DIGITIMES HBM占比、+14%、出口管制50万颗；Rubin 35 PF、288GB对TPU 8t 12.6 PF、216GB；9,600芯片超级集群对NVL72 72颗GPU；Crux 500MW与彭博375MW。"
+   },
+   {
+    "name": "The Finance Journal — 谷歌到2027年AI芯片产量或超英伟达",
+    "date": "2026-12-31",
+    "url": "https://thefinance.co.kr/ko/information-technology/story/2026/12/n-6888",
+    "note": "12月31日韩文整理。摩根大通TPU 460万→950万、英伟达1,030万；瑞银TPU约900万、英伟达880万。"
+   },
+   {
+    "name": "The Next Web — Meta nears deals worth tens of billions to rent Google's AI chips",
+    "date": "2026-12-02",
+    "url": "https://thenextweb.com/news/meta-google-tpu-crux-ai-blackstone-lease-bloomberg",
+    "note": "彭博社报道。Meta就五年约375MW（Crux 2027年500MW目标的75%）谈判，规模数百亿美元，另有一项谷歌云协议也接近达成，当时尚未签约。黑石5月以50亿美元股本取得多数股权；Crux要求银行将220亿美元贷款提高至290亿美元。"
+   },
+   {
+    "name": "TechTimes — Google TPU Lease: Meta Nears Deal for 75% of Blackstone-Backed Crux AI Capacity Not Yet Online",
+    "date": "2026-12-03",
+    "url": "https://www.techtimes.com/articles/332116/20261203/google-tpu-lease-meta-nears-deal-75-blackstone-backed-crux-ai-capacity-not-yet-online.htm",
+    "note": "Crux AI由黑石与谷歌合资、以黑石50亿美元股本起步，目标2027年上线500MW，产能尚未交付。Meta五年约375MW谈判（12月2日彭博），未签约。"
+   },
+   {
+    "name": "The Next Web — OpenAI reportedly plans to buy Google's TPU chips alongside Nvidia",
+    "date": "2026-10-28",
+    "url": "https://thenextweb.com/news/openai-google-tpu-chips",
+    "note": "The Information报道：OpenAI计划购买谷歌TPU（条件未公开）。谷歌4月表示将向少数客户直接销售TPU硬件。Alphabet CFO：今年TPU营收占比小，大部分在2027年。"
+   },
+   {
+    "name": "The Next Web — Oracle will sell Google's TPUs in its cloud and put ChatGPT in its apps",
+    "date": "2026-10-28",
+    "url": "https://thenextweb.com/news/oracle-ai-world-google-tpus-openai-chatgpt",
+    "note": "甲骨文AI世界（10月27日）：OCI将从2027年起出租谷歌TPU，为谷歌之外首家超大规模云。OCI高管Batta：多年、数吉瓦级合作。"
+   },
+   {
+    "name": "甲骨文 — Oracle Brings Google TPUs to Oracle Cloud Infrastructure",
+    "date": "2026-10-27",
+    "url": "https://www.oracle.com/news/announcement/ai-world-oracle-brings-google-tpus-to-oracle-cloud-infrastructure-2026-10-27/",
+    "note": "官方新闻稿。OCI为谷歌之外首家提供谷歌TPU的超大规模云，2027日历年内提供并逐年扩大。TPU 8t用于训练，8i用于推理。"
+   },
+   {
+    "name": "Google Cloud Blog — TPU 8t and TPU 8i technical deep dive",
+    "date": "2026-04-22",
+    "url": "https://cloud.google.com/blog/products/compute/tpu-8t-and-tpu-8i-technical-deep-dive",
+    "note": "TPU 8t：HBM 216GB、6,528GB/s、FP4峰值12.6 PFLOPS、SRAM 128MB、超级集群9,600颗。TPU 8i：HBM 288GB、8,601GB/s、10.1 PFLOPS、SRAM 384MB。每美元训练性能比Ironwood最高2.7倍，推理性价比最高提升80%，两款每瓦性能最高2倍。"
+   },
+   {
+    "name": "NVIDIA — NVIDIA Vera Rubin NVL72",
+    "date": "2026",
+    "url": "https://www.nvidia.com/en-us/data-center/vera-rubin-nvl72/",
+    "note": "公开产品规格。单颗Rubin GPU：NVFP4训练35 PFLOPS、推理50 PFLOPS、HBM4 288GB、19.2TB/s。NVL72：72颗GPU、训练2,520 PFLOPS、HBM4 20.7TB、1,400TB/s。相比GB200 NVL72训练所需GPU为四分之一、每百万词元推理成本为十分之一。"
+   },
+   {
+    "name": "Google — Our newest TPUs: 8tx and 8i Max, built for the agentic era",
+    "date": "2026-11-09",
+    "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/tpu-8i-max-and-8tx/",
+    "note": "TPU客户接近100家（前沿实验室、交易公司、零售、大学）。第八代TPU四款系统（8t、8i、8i Max、8tx）。TPU 8t与8i训练性能最高2.7倍、推理性价比提升80%。"
+   },
+   {
+    "name": "CRN — Google Cloud Sales Explode 103 Percent As CEO Touts TPU 'Extraordinary Demand'",
+    "date": "2026-10-29",
+    "url": "https://www.crn.com/news/cloud/2026/google-cloud-sales-explode-103-percent-as-ceo-touts-tpu-extraordinary-demand",
+    "note": "Alphabet三季度：谷歌云营收307亿美元（上年同期151.6亿美元，+103%），营业利润111.2亿美元（+209%）。库里安：100多家重要TPU客户，TPU系统销售贡献显著，与甲骨文、Crux合作。"
+   },
+   {
+    "name": "PyTorch — Introducing TorchTPU",
+    "date": "2026-10-20",
+    "url": "https://pytorch.org/blog/introducing-torchtpu/",
+    "note": "谷歌与Meta开源TorchTPU。PyTorch在TPU上原生运行，.to(\"cuda\")改为.to(\"tpu\")，约450个Aten算子，在Hugging Face下载量最高的5,000个模型上验证。TPU 8i 288GB、8.6TB/s。"
+   },
+   {
+    "name": "SK hynix Newsroom — SK hynix Completes Development and Begins Mass Production of 'HBM4E'",
+    "date": "2026-12-27",
+    "url": "https://news.skhynix.com/en/mass-production-hbm4e/",
+    "note": "官方公告。HBM4E开发完成，业内首个8层32GB量产并提前；每引脚16Gbps以上，能效比HBM4提升20%以上；32Gb 1c DRAM、12nm基础裸片、Advanced MR-MUF；6月起供应12层48GB样品。"
+   },
+   {
+    "name": "韩联社 — SK海力士完成第七代HBM4E开发，全球首量产8层产品",
+    "date": "2026-12-27",
+    "url": "https://www.yna.co.kr/view/AKR20261227012800003",
+    "note": "SK海力士全球首量产HBM4E 8层32GB；客户需求向8层转移；6月起供应12层48GB样品；每引脚16Gbps以上、能效提升20%以上；1c DRAM、12nm基础裸片、MR-MUF。"
+   },
+   {
+    "name": "Counterpoint Research — 三星电子2027年HBM出货量份额预计以40%居首",
+    "date": "2026-12-21",
+    "url": "https://counterpointresearch.com/ko/insights/hbm-2027-samsung-shipment-share-lead",
+    "note": "2027年HBM出货量份额：三星电子40%、SK海力士37%（2026年三星31%、SK海力士46%），美光22%→23%。各变动9个百分点。"
+   },
+   {
+    "name": "NewsPim — 定制AI芯片用HBM需求四年内将增35倍",
+    "date": "2026-12-29",
+    "url": "https://www.newspim.com/news/view/20261229000933",
+    "note": "Counterpoint：2028年AI服务器ASIC的HBM比特需求为2024年的35倍；2028年结构HBM3E 56.3%、HBM4 22.1%、HBM4E 15.6%；HBM3 25.1%→5.5%。"
+   },
+   {
+    "name": "Global Economic — 第七代HBM竞争：SK海力士提前量产，三星进行客户验证",
+    "date": "2026-12-28",
+    "url": "https://www.g-enews.com/article/Economy/2026/12/202612280941127050b90aa72290_1",
+    "note": "SK海力士HBM4E 8层32GB提前量产；三星电子5月供应HBM4E 12层48GB样品，目标2027年上半年量产，规划8层32GB、16层64GB产品线。TrendForce 2027年营收份额三星40%、SK海力士32%。"
+   },
+   {
+    "name": "韩国经济TV — “HBM需求35倍”前景",
+    "date": "2026-12-29",
+    "url": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612290077",
+    "note": "Counterpoint 12月29日：2028年ASIC HBM比特需求为2024年的35倍；2028年结构HBM3E 56.3%、HBM4 22.1%、HBM4E 15.6%；2027年HBM出货份额三星40%、SK海力士37%；CES 2027（1月6至9日）。"
+   }
+  ]
+ },
+ {
   "id": "tin-1863-75-lme-835-20261231",
   "category": "trade",
   "title": "锡价下跌8.35%——印尼出口减少75%",
@@ -48564,7 +48887,7 @@
   ],
   "factCheck": {
    "title": "事实核查与来源",
-   "note": "美国银行目标价（280 → 180 美元） · 维持购买 · 三个理由 · 预计 2027 年增长 65%，2028 年增长 13%，每股收益 16.11 和 18.64 美元，2027 年预期利润 8 倍，市场规模 6000 亿 → 1.9 万亿美元，市场份额 65% → 48%，年增长率为26% 利润增长是 Investing.com、Proactive Investors 和 TipRanks 发布的美国银行报告内容 (2026-12-14)。同一天，Financial Lents 报道称，Evercore ISI 的价格从 184 美元下调至 151 美元。股价123.60美元（-3.1%），市值低于3万亿美元，SOX 8,886.1（-3.1%），较6月22日高点上涨39.3%，韩联社和首尔经济日报证实了股票波动（2026-12-15）。四位参议员（沃伦、金、班克斯、肯尼迪）的信函，要求取消在中国、马来西亚、泰国、越南和新加坡的经纪牌照，并采取 9 项额外措施，12 月 17 日举行的卢特尼克听证会，市场观察 (2026-12-14) 和道琼斯重印 (2026-12-15) 报道了 NDAA 延迟。客户集中度数据基于向 SEC 提交的原始 NVIDIA 10-Q (2026-12-09) — 前五名直接客户位于美国 76%（去年为 85%）、台湾地区 91%（92%）、中国/香港地区 77%，按地区划分的销售额分别为 729 亿美元、303 亿美元、110 亿美元。 71.6% 是内部计算，划分了两个地区的前五名份额（76% Broadcom 的数字得到了该公司新闻稿 (2026-12-09)、Reuters/Trend Force (2026-12-10)、Chip Dispatch (2026-12-12) 和 Generation (2026-12-07) 的确认。HBM 需求比例 (Nvidia 55 → 42%，谷歌22 → 31%）、四大科技公司的ASIC出货量（675.7万颗→1316.4万颗）以及自家芯片的30亿GB HBM是《财经新闻》（2026-12-15）根据Trend Force、凯基证券和韩亚证券3月份HBM4E量产以及14 SK海力士的预测得出的数值。 HBM4/长期供应合同由 AI LENS、首尔经济日报和 Aju 经济日报报道（2026-12-15） 未确认的内容包括：五家客户的名称（未披露）、BIS 是否会真正撤销许可证以及博通是否会达到其第一季度的预测。",
+   "note": "目标价（280至180美元）、维持买入评级、三个理由、2027年增长65%和2028年增长13%的预测、每股收益16.11与18.64美元、2027年预期利润的8倍估值、市场规模从6,000亿美元增至1.9万亿美元、份额从65%降至48%但每股收益年增26%，均出自美国银行报告，由Investing.com、Proactive Investors与TipRanks（2026年12月14日）报道。同日Evercore ISI将目标价从184美元下调至151美元，出自Finanztrends。收盘123.60美元（跌3.1%）、市值跌破3万亿美元、费城半导体指数8,886.1（跌3.1%）、较6月22日高点低39.3%以及个股涨跌，经韩联社与首尔经济（2026年12月15日）确认。四名参议员（沃伦、安迪·金、班克斯、肯尼迪）的联名信、要求撤销对中国及马来西亚、泰国、越南、新加坡中间商出口许可、另外九项措施、12月17日卢特尼克听证会以及国防授权法（NDAA）拖延，出自MarketWatch（2026年12月14日）与道琼斯稿件（2026年12月15日）。客户集中度数字按英伟达提交美国证交会的10-Q（2026年12月9日）原文摘录：美国前五大直接客户76%（上年85%）、台湾91%（92%）、中国含香港77%，地区收入分别为729亿、303亿、110亿美元。71.6%为本刊计算，即用两地上榜客户比重乘以各自地区收入、除以1,158亿美元总收入；36%为280至180美元的下调幅度。博通数据经公司新闻稿（2026年12月9日）、路透与TrendForce（2026年12月10日）、Chip Dispatch（2026年12月12日）、Generational（2026年12月7日）确认。HBM需求比重（英伟达55%至42%、谷歌22%至31%）、四大科技公司自研AI芯片出货量675.7万至1,316.4万颗、自研芯片用HBM 30亿GB，均为TrendForce、KGI证券与韩亚证券的预测，由《파이낸셜뉴스》（2026年12月15日）转述。HBM4E三月量产、SK海力士HBM4与14家长期供货客户，出自AI LENS、首尔经济与亚洲经济（2026年12月15日）。未确认事项：五家客户的名称（报告未披露）、美国工业与安全局（BIS）是否真的撤销许可、博通能否完成第一季度指引。",
    "sources": [
     {
      "name": "美银目标价与预测",
@@ -62795,7 +63118,7 @@
    "促进年假使用",
    "劳动基准法第61条",
    "3年消灭时效",
-   "全体普通工资",
+   "大法院全员合议庭2020다247190",
    "定期奖金通常工资",
    "拖欠工资刑罚加重",
    "12月31日年假作废",
@@ -62814,7 +63137,7 @@
    "公司若要免除未休年假的补偿义务，必须履行第61条的促进使用程序：在使用期限结束前6个月起10天内以书面催促，劳动者10天内未答复的，须在期限结束前2个月以书面指定使用日期。按会计年度计算，今年的这一窗口是7月1日至10日。",
    "若未履行该程序，未休年假即成为适用3年消灭时效的工资债权。金额为日通常工资乘以未休天数；2024年12月19日大法院全员合议庭判决把附在职条件的定期奖金纳入通常工资。自2026年10月8日起，拖欠工资的法定刑提高至5年以下有期徒刑或5,000万韩元以下罚金。"
   ],
-  "body": "距2026年12月31日还剩35天。按会计年度安排年假的企业，今年产生的年假使用期限就在那天结束。《劳动基准法》第60条第7项规定，一年内未行使的年假作废。那天消失的是假期；这假期是否已经变成工资，则由其他条款决定。\n\n![用红色签字笔圈出最后一天的桌面日历、一叠尚未审批的休假申请表、未封口的信封，以及被模糊处理的工资单。](/assets/img/articles/annual-leave-dec31-unused-pay-3years-2026.jpg)\n\n## 12月31日消失的东西\n\n第60条第1项规定，一年出勤率80%以上的劳动者享有15天带薪年假。第2项对连续工作不满一年或出勤率不足80%的劳动者，每全勤一个月给1天。第4项对连续工作3年以上者，除最初一年外每连续工作满2年加1天，含加算天数在内以25天为限。\n\n第7项规定，这些假期在一年内未使用即作废，同时补充道：因雇主原因未能使用时不受此限。为作废留出例外的那句话，就是下文计算的出发点。\n\n这些条款的适用范围也有界定。经常雇用的劳动者在4人以下的企业不适用第60条和第61条（同一法律施行令附表1）。不满5人的企业，以劳动合同和就业规则为判断标准。\n\n## 公司在7月寄出书面通知了吗\n\n公司若要免除对未休年假的补偿义务，必须履行第61条的促进使用程序。对于工作满一年以上的劳动者，公司须在使用期限结束前6个月起的10天内，按人告知剩余假期天数，并以书面催促其确定使用时间后通报。按会计年度计算，今年的这一窗口是2026年7月1日至10日。\n\n劳动者收到催促后10天内未答复的，公司须在期限结束前2个月（10月31日）之前指定使用时间并再次以书面通报。两个阶段都必须是书面，超过期限即无效力。仅凭口头劝导、公司公告或人事系统提醒，很难视为已完成该程序。\n\n即使遵循程序，也有例外。如果员工在公司指定的休假日上班，但公司在没有明确表示拒绝接受劳动的情况下下令工作，则仍有支付该日津贴的义务（最高法院第2019Da279283号判决，2020年2月27日）。\n\n如果没有7月的那封书面通知，剩余年假就不是公司作废的假期，而是劳动者未能使用的假期。使用期限结束的次日，这些天数即成为工资债权。\n\n## 剩下的钱有效期为3年\n\n未休年假津贴属于工资。依《劳动基准法》第49条适用3年消灭时效，时效自取得假期权利满一年、确定未能使用之日的次日起进行。2026年的部分，债权于2027年1月1日产生，经过3年、2029年12月31日一过即完成时效。\n\n离职者的算法不同。雇主须自离职日起14天内结清工资等款项（第36条），离职年度产生的年假津贴债权自劳动关系终止次日起产生。雇佣劳动部的咨询答复也同时提示：离职日起14天内支付，以及债权产生之日起3年的时效。\n\n## 同样的10天为何更值钱\n\n金额以日通常工资乘以未使用天数求得。每周工作40小时者，把月通常工资除以209小时（含带薪周休）得出时薪，再乘以一日约定劳动8小时。月通常工资300万韩元时，时薪1万4,354韩元，日额11万4,832韩元，10天为114万8,320韩元（韩元以下四舍五入）。\n\n改变金额的是分子中包含的内容，即每月正常工资。最高法院于2024年12月19日一致决定（2020da247190），从确定普通工资的标准中删除了“固定性”。仅向在支付日就业的人员支付的定期奖金，如果定期、统一支付以换取正常工作，则包含在普通工资中。\n\n年领300万韩元定期奖金的劳动者，月通常工资提高到325万韩元。时薪1万5,550韩元，日额12万4,401韩元，10天为124万4,010韩元。同样的10天贵了9万5,690韩元。加班、夜间、休息日津贴与解雇预告津贴也按同一时薪计算，因此一并上升。\n\n适用范围并不宽。新法理适用于判决宣告日之后提供劳动的法定津贴，2024年12月18日之前的劳动部分仍按旧标准计算。绩效奖金中，与等级无关的保障最低额计入通常工资，随业绩变动的部分不计入。\n\n## 10月8日起改变的处罚\n\n2026年10月8日施行的《劳动基准法》修正案（法律第21533号）把拖欠工资的法定刑从3年以下有期徒刑或3,000万韩元以下罚金，提高到5年以下有期徒刑或5,000万韩元以下罚金，条款也从第109条移到第107条。同条新增了违反被害人明示意愿不得起诉的条款（被公开名单的欠薪雇主除外）。\n\n不支付年假津贴属于违反工资支付（第43条）与离职时结清款项（第36条）义务，适用该条款。处罚依行为时法律，工资须过了支付日才构成违反，因此2026年10月8日之后支付日到期的工资适用新的法定刑。未给予年假本身另按第110条处理，为2年以下有期徒刑或2,000万韩元以下罚金。\n\n## 先确认三件事\n\n首先要确认自己有多少天年假。依工作年限与基准日不同，分为不满一年的每月1天、满一年的15天、满3年以上的加算。在 Insight Brief 的[工资·劳动计算器](https://insightbriefnews.com/zh/salary.html)第②栏输入入职日和基准日，即可得出发生天数。\n\n其次是三件事：公司的年假使用期限是按会计年度还是按入职日计算，7月是否收到书面催促，工资单上的时薪是否只以基本工资计算。12月31日消失的是日历上的10天；这10天是否已成为工资，由这三项决定。\n",
+  "body": "距2026年12月31日还剩35天。按会计年度安排年假的企业，今年产生的年假使用期限就在那天结束。《劳动基准法》第60条第7项规定，一年内未行使的年假作废。那天消失的是假期；这假期是否已经变成工资，则由其他条款决定。\n\n![用红色签字笔圈出最后一天的桌面日历、一叠尚未审批的休假申请表、未封口的信封，以及被模糊处理的工资单。](/assets/img/articles/annual-leave-dec31-unused-pay-3years-2026.jpg)\n\n## 12月31日消失的东西\n\n第60条第1项规定，一年出勤率80%以上的劳动者享有15天带薪年假。第2项对连续工作不满一年或出勤率不足80%的劳动者，每全勤一个月给1天。第4项对连续工作3年以上者，除最初一年外每连续工作满2年加1天，含加算天数在内以25天为限。\n\n第7项规定，这些假期在一年内未使用即作废，同时补充道：因雇主原因未能使用时不受此限。为作废留出例外的那句话，就是下文计算的出发点。\n\n这些条款的适用范围也有界定。经常雇用的劳动者在4人以下的企业不适用第60条和第61条（同一法律施行令附表1）。不满5人的企业，以劳动合同和就业规则为判断标准。\n\n## 公司在7月寄出书面通知了吗\n\n公司若要免除对未休年假的补偿义务，必须履行第61条的促进使用程序。对于工作满一年以上的劳动者，公司须在使用期限结束前6个月起的10天内，按人告知剩余假期天数，并以书面催促其确定使用时间后通报。按会计年度计算，今年的这一窗口是2026年7月1日至10日。\n\n劳动者收到催促后10天内未答复的，公司须在期限结束前2个月（10月31日）之前指定使用时间并再次以书面通报。两个阶段都必须是书面，超过期限即无效力。仅凭口头劝导、公司公告或人事系统提醒，很难视为已完成该程序。\n\n即使程序合规也有例外。公司指定的休假当天劳动者出勤，而公司未明确表示拒绝受领劳动便安排工作，则该日的津贴支付义务仍然存在（大法院2020年2月27日宣告2019다279283判决）。\n\n如果没有7月的那封书面通知，剩余年假就不是公司作废的假期，而是劳动者未能使用的假期。使用期限结束的次日，这些天数即成为工资债权。\n\n## 剩下的钱有效期为3年\n\n未休年假津贴属于工资。依《劳动基准法》第49条适用3年消灭时效，时效自取得假期权利满一年、确定未能使用之日的次日起进行。2026年的部分，债权于2027年1月1日产生，经过3年、2029年12月31日一过即完成时效。\n\n离职者的算法不同。雇主须自离职日起14天内结清工资等款项（第36条），离职年度产生的年假津贴债权自劳动关系终止次日起产生。雇佣劳动部的咨询答复也同时提示：离职日起14天内支付，以及债权产生之日起3年的时效。\n\n## 同样的10天为何更值钱\n\n金额以日通常工资乘以未使用天数求得。每周工作40小时者，把月通常工资除以209小时（含带薪周休）得出时薪，再乘以一日约定劳动8小时。月通常工资300万韩元时，时薪1万4,354韩元，日额11万4,832韩元，10天为114万8,320韩元（韩元以下四舍五入）。\n\n改变金额的是分子——月通常工资里放进什么。大法院在2024年12月19日全员合议庭判决（2020다247190）中，把“固定性”从判断通常工资的标准中去除。仅在支付日在职者才可领取的定期奖金，只要是作为约定劳动的对价定期、统一支付的工资，也计入通常工资。\n\n年领300万韩元定期奖金的劳动者，月通常工资提高到325万韩元。时薪1万5,550韩元，日额12万4,401韩元，10天为124万4,010韩元。同样的10天贵了9万5,690韩元。加班、夜间、休息日津贴与解雇预告津贴也按同一时薪计算，因此一并上升。\n\n适用范围并不宽。新法理适用于判决宣告日之后提供劳动的法定津贴，2024年12月18日之前的劳动部分仍按旧标准计算。绩效奖金中，与等级无关的保障最低额计入通常工资，随业绩变动的部分不计入。\n\n## 10月8日起改变的处罚\n\n2026年10月8日施行的《劳动基准法》修正案（法律第21533号）把拖欠工资的法定刑从3年以下有期徒刑或3,000万韩元以下罚金，提高到5年以下有期徒刑或5,000万韩元以下罚金，条款也从第109条移到第107条。同条新增了违反被害人明示意愿不得起诉的条款（被公开名单的欠薪雇主除外）。\n\n不支付年假津贴属于违反工资支付（第43条）与离职时结清款项（第36条）义务，适用该条款。处罚依行为时法律，工资须过了支付日才构成违反，因此2026年10月8日之后支付日到期的工资适用新的法定刑。未给予年假本身另按第110条处理，为2年以下有期徒刑或2,000万韩元以下罚金。\n\n## 先确认三件事\n\n首先要确认自己有多少天年假。依工作年限与基准日不同，分为不满一年的每月1天、满一年的15天、满3年以上的加算。在 Insight Brief 的[工资·劳动计算器](https://insightbriefnews.com/zh/salary.html)第②栏输入入职日和基准日，即可得出发生天数。\n\n其次是三件事：公司的年假使用期限是按会计年度还是按入职日计算，7月是否收到书面催促，工资单上的时薪是否只以基本工资计算。12月31日消失的是日历上的10天；这10天是否已成为工资，由这三项决定。\n",
   "sources": [
    {
     "name": "국가법령정보센터 — 근로기준법 [시행 2026. 10. 8.] [법률 제21533호, 2026. 4. 7. 일부개정] 제36조·제43조·제49조·제60조·제61조·제107조·제110조",
