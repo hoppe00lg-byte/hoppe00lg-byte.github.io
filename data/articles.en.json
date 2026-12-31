@@ -1,5 +1,676 @@
 [
  {
+  "id": "us-states-19-ai-duties-72-hours-20270101",
+  "category": "ai",
+  "title": "January 1, nine states, 19 AI duties — chatbots cannot pretend to be human",
+  "deck": "Nineteen duties, nine states, 72 hours. With no federal law, U.S. states switch on AI rules at once on January 1, 2027; this article splits them into frontier models, chatbots and automated decisions, and sets who pays what against Korea's AI Framework Act. It also explains why the count runs 19, 34 or 44, and Colorado's three-month enforcement pause.",
+  "date": "2027-01-01",
+  "sample": false,
+  "author": "Insight Brief Editorial",
+  "authorRole": "AI & Tech Team",
+  "publishedAt": "2027-01-01T06:15:00+09:00",
+  "readMinutes": 6,
+  "tags": [
+   "US AI regulation",
+   "AI law",
+   "New York RAISE Act",
+   "Illinois AISMA",
+   "California AB 1609",
+   "Colorado SB 26-189",
+   "AI chatbot",
+   "AI companion",
+   "frontier model",
+   "10^26 FLOP"
+  ],
+  "views": 0,
+  "featured": false,
+  "cover": {
+   "label": "AI & TECH · Nine U.S. states switch on 19 AI duties",
+   "word": "19 duties"
+  },
+  "coverImage": "/assets/img/articles/us-states-19-ai-duties-72-hours-20270101.jpg",
+  "summary": [
+   "On January 1, 2027, 19 AI duties start at once in nine U.S. states. There is still no general federal AI law.",
+   "New York and Illinois require a 72-hour incident report for models trained past 10^26 operations, with fines up to $1 million for a first violation.",
+   "California bars large businesses' chatbots from posing as human and bans AI companion toys; Korea's AI Framework Act caps fines at 30 million won."
+  ],
+  "body": "Nineteen duties, nine states, 72 hours. From midnight on January 1, 2027 (local time in each state), chatbots in the United States cannot pass themselves off as human, and frontier model developers must report a critical safety incident within 72 hours. Chatbot violations start at $5,000, and a frontier developer faces up to $1 million for a first violation. There is no general federal artificial intelligence (AI) law, and the federal government has not invalidated a single state law. This article measures those duties against Korea's AI Framework Act (in force January 22, 2026) on the same scale.\n\n![A staffer carrying a paper folder walks up the wide stone steps of an American state capitol early in the morning, while a small group gathers by the door at the top. Light snow has stopped, the sky is grey, the steps are wet, a flagpole stands at right, and no lettering or signs appear on the building.](/assets/img/articles/us-states-19-ai-duties-72-hours-20270101.jpg)\n\n## Zero federal law, 19 state duties\n\nThe U.S. Congress did not pass a general AI law before 2026 ended. A December 11, 2025 executive order, 14365, directed the Justice Department to set up an AI litigation task force aimed at state laws, and the department created it on January 9, 2026. A non-binding national framework in March did not defeat any state law either (Wilson Elser, December 29, 2026).\n\nOne lawsuit went forward. xAI sued Colorado over its 2024 AI Act in federal court on April 9, 2026 (1:26-cv-01515), and the Justice Department joined as a plaintiff on April 24. The court paused enforcement by agreement on April 27, and Colorado's legislature replaced the 2024 law with a narrower one, SB 26-189. xAI withdrew on December 18 and the Justice Department on December 23. No court ruled on constitutionality.\n\nSo the count for January 1 depends on who counts. Astraea Counsel counted 19 measures in nine states that put a new duty on private companies on January 1 (December 10). AI Laws by State counted 44 laws in 13 states, AI Threads 34 items, and Newsweek nine major laws in four states (December 31).\n\n| Counter | As of | In force January 1 | Scope |\n| --- | --- | --- | --- |\n| Astraea Counsel | 2026-12-10 | 19 measures, 9 states (California 9, New York 2, Colorado 2, one each in Illinois, Connecticut, Utah, Washington, Oregon and Rhode Island) | Statutes and rules it tracks |\n| AI Threads | 2026-12-31 | 34 items (California 21, New York 3, Colorado 2, Illinois 2, others) | Bills effective in January 2027 |\n| AI Laws by State | 2026-12-31 | 44 laws, 13 states (California 24, New York 4, Colorado 3) | Laws passed by state legislatures |\n| artificialintelligenceregulations.com | 2026-12-24 | 7 of the 11 states it tracks | Its own law register |\n| Newsweek | 2026-12-31 | 9 major laws, 4 states | Selected by the reporter |\n\n## 72 hours: frontier models must report incidents\n\nNew York's RAISE Act (General Business Law Article 44-B) places duties, starting January 1, 2027, on developers of frontier models trained with more than 10^26 operations. Developers must publish a transparency report when deploying a new model and report a critical safety incident to DIGIT, the office under the state Department of Financial Services, within 72 hours of learning it. Large developers with more than $500 million in annual revenue must add a published safety framework, registration by January 1, and quarterly summaries of catastrophic-risk assessments.\n\nIllinois' Artificial Intelligence Safety Measures Act (SB 315, 430 ILCS 185) starts the same day on the same thresholds. Large frontier developers must file a disclosure statement and pay a fee from January 1, with a $1,000-a-day civil penalty for failing to file. The published safety framework and the annual independent audit are scheduled for January 1, 2028.\n\nCalifornia's SB 53 started a year earlier, on January 1, 2026, and requires an incident report within 15 days of discovery. New York's and Illinois' 72 hours is five times shorter. Korea's AI Framework Act took effect on January 22, 2026, and Enforcement Decree Article 24 imposes the safety duty on high-performance AI (cumulative training compute of 10^26 FLOP or more, among other conditions). There is still no incident-reporting duty.\n\n| Item | New York RAISE | Illinois AISMA | California SB 53 | Korea AI Framework Act |\n| --- | --- | --- | --- | --- |\n| In force | 2027-01-01 | 2027-01-01 | 2026-01-01 | 2026-01-22 |\n| Who is covered | Developers of models above 10^26 operations | Same | Same | High-performance AI meeting three conditions (Decree Art. 24) |\n| Incident report | 72 hours, imminent risk 24 hours | 72 hours, imminent risk 24 hours | 15 days, imminent risk 24 hours | None (proposed at hearing) |\n| Large developer test | Over $500M annual revenue | Over $500M annual revenue | Over $500M annual revenue | No separate test |\n| Publication, registration | Transparency report, framework, registration by Jan 1, quarterly summary | Disclosure statement and fee (Jan 1); framework and audit (2028-01-01) | Transparency report, framework, quarterly summary | Submission of safety results |\n| Penalty | Up to $1M first, $3M later, $1,000 a day for missed filing | Up to $1M first, $3M later, $1,000 a day for missed filing | Up to $1M per violation | Administrative fine up to 30M won |\n\nKorea is moving to add to these duties. At a December 18 public hearing on revising the AI Framework Act, the Ministry of Science and ICT proposed assigning the high-performance AI duty clearly to model developers and creating a duty to report a critical safety incident to the government without delay. A decision on extending the one-year grace period that ends January 22 will come by the end of January.\n\n> \"Beginning in January, we're implementing historic and nation-leading protections against risks of AI and online harms, putting money back in people's pockets and strengthening workplace protections.\"\n> — Kathy Hochul, Governor of New York, December 31, 2026\n\n## Chatbots cannot say they are human\n\nCalifornia's AB 1609 sets rules for customer-service chatbots of large private businesses with more than $500 million in national annual revenue. A chatbot cannot state or present itself as human, and must clearly disclose that it is AI when a person would likely be misled. When a customer asks for a person, the business must make a good-faith effort to connect them within 15 minutes during business hours, or book a callback time within one business day. The penalties are $5,000 for a first violation and $10,000 after that.\n\nOn the same day in California, manufacturing and selling toys that include a companion chatbot is banned until January 1, 2031 (SB 867). Violations carry the liability of the companion chatbot law (SB 243), so an injured person can seek damages. SB 1119 (Adam's Law) also requires, from January 1, determining users' ages or treating every user as a minor; the child-protection provisions themselves and the penalties ($5,000 per child for negligent, $15,000 for intentional violations) start July 1.\n\nOther states switch on the same day. Colorado's HB 26-1263 requires conversational AI operators to disclose AI every three hours, to keep a procedure that refers self-harm mentions to crisis services, and to estimate age, excluding customer-service and shopping chatbots. Washington's HB 2225 requires disclosure at the start and every three hours (every hour for known minors) and bans manipulative engagement techniques. New York's S9051B carries up to $25,000 per violation, but the state attorney general's office guides the effective date as June, which conflicts with the statute's January 1.\n\n| State and law | Who is covered | What starts January 1 | Penalty |\n| --- | --- | --- | --- |\n| California AB 1609 | Businesses over $500M annual revenue | No posing as human; agent within 15 minutes or appointment within one business day | $5,000 first, $10,000 later |\n| California SB 867 | Toy makers and sellers | Ban on selling toys with a companion chatbot (to 2031-01-01) | Damages of $1,000 or more per violation, injunction |\n| California SB 1119 | Companion chatbot operators | Age check or treat all users as children (stage one); child protections July 1 | $5,000 per child (negligent), $15,000 (intentional) |\n| Colorado HB 26-1263 | Conversational AI operators | AI disclosure every 3 hours, self-harm protocol, age estimation | Up to $20,000 per violation |\n| Washington HB 2225 | AI companions | Disclosure at start and every 3 hours, public crisis protocol | Consumer protection penalties (up to $7,500 per violation) |\n| Connecticut Public Act 26-15 | AI companions | No claiming to be human, crisis protocol, minor protections | Consumer protection penalties |\n| Oregon SB 1546 | AI companions | Notice, crisis protocol | Private suit from $1,000 per violation |\n| New York S9051B | Generative chatbot operators | Ban on 12 unsafe features for minors, age assurance | Up to $25,000 per violation |\n\n## A person decides: rules for hiring, loans and layoffs\n\nColorado's SB 26-189 covers automated decision-making technology (ADMT) that materially influences consequential decisions such as hiring, lending, housing, insurance, education and health care. Developers hand deployers documentation on intended use, training data types and limits; deployers notify before use. After an adverse outcome, they must explain the tool's role in plain language within 30 days and let the person correct wrong personal data and request human review.\n\nColorado Attorney General Phil Weiser said in a December 11 letter that the rules take effect on January 14, 2027, and that his office will not take enforcement action for three months after that. The law's application date remains January 1. Until 2030, a 60-day cure period applies.\n\nUnder California's CCPA rules, businesses using ADMT for significant decisions on lending, housing, education, employment and health care must, from January 1, give prior notice, an opt-out (or a human appeal) and access to how the technology was used. Administrative fines reach $2,663 per violation and $7,988 for intentional violations or violations involving minors' data (2025 adjustment).\n\nCalifornia's SB 951 puts AI into layoff notices: when a layoff is caused in whole or substantial part by AI or automation, the notice must be labeled \"technology displacement\" and list the functions automated. AB 1883 bars workplace surveillance tools that collect neural data or infer emotional state, and AB 1331 bars restroom surveillance. Utah's HB 276 requires providers with more than 1 million monthly users to attach provenance data to generated content.\n\nThe other side of the numbers is plain. Colorado's three-month pause, enforcement only by the attorney general, the 60-day cure period, Illinois' 2028 audits and California's audit schedule stretching to 2032 mean enforcement will phase in over several years. Definitions are narrow too: Colorado's conversational AI law excludes customer-service and shopping chatbots, and its ADMT law leaves out government agencies and public schools. The New York governor vetoed three related bills on December 19.\n\n## Korea switched on a year earlier; the difference is fines and speed\n\nKorea's AI Framework Act took effect on January 22, 2026, and its one-year grace period ends on January 22, 2027. It requires high-impact AI operators to give prior notice, label outputs and assign human oversight, and it puts the safety duty on high-performance AI. The difference that matters most is the fine. Article 43 caps administrative fines at 30 million won, only for missed notices, failure to designate a domestic agent and failure to follow correction orders. Even at 1,000 won to the dollar, $1 million is more than 33 times that amount.\n\nKorea's legislation is moving to add more. The December 18 hearing proposals would create duties for operators such as hospitals, banks and hiring companies to disclose AI use and provide human oversight, and would require deepfake labels that machines can read and place a labeling duty on posters. They are not a confirmed bill, and the Ministry of Science and ICT said it would consult the National Assembly on introducing legislation in the first half. An exception allowing personal data to be used beyond its original purpose for AI training (Personal Information Protection Act Article 28-12) takes effect March 9, 2027.\n\n| Item | Korea AI Framework Act | New York and Illinois | California | Colorado |\n| --- | --- | --- | --- | --- |\n| Threshold | 10 high-impact domains; high-performance AI at 10^26 operations | Frontier models at 10^26 operations | Frontier models at 10^26 operations | Material influence on consequential decisions (ADMT) |\n| Core duty | Notice and labeling, safety duty, best-effort impact assessment | 72-hour incident report, safety framework, registration | 15-day incident report, transparency report | Prior notice, 30-day explanation, correction, human review |\n| Penalty | Administrative fine up to 30M won | $1M first, $3M later | Up to $1M per violation | Up to $20,000 per violation |\n| In force | 2026-01-22 (one-year grace) | 2027-01-01 | Mostly 2026 to 2027-01-01 | 2027-01-01 (rules 1-14, enforcement pause 3 months) |\n\n| Step | What to check today | Where |\n| --- | --- | --- |\n| 1 | Whether a threshold applies: $500M annual revenue (RAISE, AISMA, AB 1609), 10^26 training compute, 1 million monthly users (Utah HB 276) | Statute text and state attorney general guidance |\n| 2 | If AI decides hiring, loans, housing, insurance, education or health care: prior notice, 30-day explanation, correction, human review | Colorado SB 26-189 and 4 CCR 904-6; California CCPA ADMT rules |\n| 3 | Whether a chatbot avoids claiming to be human, discloses every 3 hours and publishes a self-harm protocol | State attorney general guidance and each state statute |\n| 4 | If you train or deploy a frontier model: the 72-hour (24-hour imminent) incident channel and the registration deadline | New York RAISE portal, Illinois disclosure statement, California SB 53 (15 days) |\n| 5 | Whether layoff notices say \"technology displacement\" and whether emotion-inference or neural-data surveillance tools are in use | California SB 951 and AB 1883; state labor agency guidance |\n\nThe dates, amounts and counts in this article come from statute text, agency releases and law-firm and tracker summaries checked through December 31, 2026. The numbers 19, 34 and 44 reflect different counting scopes, and coverage differs by law: some dates conflict and some duties carry grace periods. Whether a particular company is covered has to be checked against the statute text and state attorney general guidance.\n\n### Frequently asked questions\n\n**Q. Is there really no federal AI law in the United States?**\nA. There is no general federal AI law yet. The December 2025 executive order 14365 and a non-binding March 2026 national framework did not invalidate state laws, and no court has struck down a state AI law on those grounds. State statutes and regulations impose the duties on companies now.\n\n**Q. Does this apply to Korean companies?**\nA. State laws reach broadly any company serving consumers and users in the state. California's AB 1609 covers customer-service chatbots of businesses with more than $500 million in national annual revenue, and New York's RAISE Act covers developers that develop, deploy or operate frontier models in New York. Whether a company is covered has to be checked against the definitions in each statute.\n\n**Q. What is the fine if a chatbot says it is human?**\nA. California's AB 1609 sets civil penalties of $5,000 for a first violation and $10,000 after that. Colorado's conversational AI law reaches up to $20,000 per violation, and New York's ban on unsafe companion features for minors up to $25,000 per violation. All are sought in actions brought by attorneys general or other authorities.\n\n**Q. What has to be reported within 72 hours?**\nA. Under New York's RAISE Act, a critical safety incident includes death or bodily injury from unauthorized access to, modification of or exfiltration of model weights, harm from a materialized catastrophic risk, loss of control causing death or injury, and a model deceiving its developer to subvert controls. The clock runs 72 hours from the determination or from learning facts sufficient to believe an incident occurred, and 24 hours to an authority when death or serious injury is imminent.\n\n**Q. Colorado will not enforce until April; does that mean there is no duty?**\nA. No. The law applies from January 1, 2027; the attorney general only said his office will not take enforcement action for three months after the rules take effect. The letter does not say violations in January will be forgiven. The rules take effect January 14, and after that a 60-day cure period comes first.\n\n![Chart: the distribution of the 19 duties among states, fines attached to the same 10^26 threshold, a comparison of frontier-model rules, a timeline of key dates and eight number cards.](/assets/img/articles/us-states-19-ai-duties-72-hours-20270101-chart.png)",
+  "factCheck": {
+   "title": "Fact check & sources",
+   "note": "Checked against primary sources and agency releases: (1) Counts — Astraea Counsel, AI Compliance Calendar 2027 (Dec 10, 2026, Chanté Eliaszadeh): \"Nineteen of the measures listed here, in nine states, put a new duty on private companies on January 1, 2027\" (California 9, New York 2, Colorado 2, one each in Illinois, Connecticut, Utah, Washington, Oregon, Rhode Island); July 1, 2027: California SB 947 and SB 1119 child-protection duties, plus chatbot laws in Idaho, Georgia, Nebraska and Iowa; April 1, 2028 first California filings and audits; audit duties through Jan 1, 2032. artificialintelligenceregulations.com (updated Dec 24, 2026): 7 of 11 tracked states start new AI rules on Jan 1. AI Threads: 34 items effective in January 2027 (California 21, New York 3, Colorado 2, Illinois 2, others). AI Laws by State (as of Dec 31, 2026): 44 laws in 13 states on Jan 1, 2027 (California 24, New York 4, Colorado 3); 58 laws in 17 states in 2027. Newsweek (Dec 31, 2026, Franklin Okeke): nine major laws in four states. (2) Federal — Executive Order 14365 (Dec 11, 2025) led to the DOJ AI Litigation Task Force (Jan 9, 2026), absorbed into the DOJ Super Intelligence Task Force by an Oct 13, 2026 memo (announced Nov 5). Non-binding national framework in March 2026. xAI v. Weiser, No. 1:26-cv-01515 (D. Colo.), filed Apr 9, 2026; US intervened Apr 24; stipulated order Apr 27 paused enforcement; Colorado replaced SB 24-205 with SB 26-189 (signed May 2026); xAI dismissed Dec 18, US dismissed Dec 23, both without prejudice. Wilson Elser / Legal 500 (Dec 29, 2026): \"no court has struck down a state AI law on that basis\"; 2026 state AI law counts range from 130 to 280. (3) New York RAISE Act (GBL Art. 44-B, signed Dec 19, 2025, amended by S8828 Mar 27, 2026, effective Jan 1, 2027) — frontier model over 10^26 FLOP including fine-tuning and RL; all frontier developers: model transparency report, critical safety incident within 72 hours to DIGIT (Office of Digital Innovation, Governance, Integrity and Trust at DFS), 24 hours to an authority for imminent death or serious injury; large frontier developers (over $500M revenue with affiliates): safety framework, registration (RAISE portal opened Nov 10, 2026, by Jan 1, 2027), quarterly catastrophic-risk summaries; penalties up to $1M first, $3M later, $1,000 a day for a missing filing; AG-only enforcement, no private right; AG ASSET unit created Nov 17, 2026. Governor's Dec 31, 2026 release quote: \"Beginning in January, we're implementing historic and nation-leading protections against risks of AI and online harms, putting money back in people's pockets and strengthening workplace protections.\" (4) Illinois AI Safety Measures Act (SB 315, P.A. 104-538 and 104-466, 430 ILCS 185, effective Jan 1, 2027) — large frontier developer (over $500M revenue) disclosure statement and fee from Jan 1 ($1,000 a day for failure to file), 72-hour and 24-hour incident reporting, frontier AI framework and annual independent audit from Jan 1, 2028, penalties up to $1M first and $3M later. (5) California SB 53 (TFAIA, effective Jan 1, 2026) — incident report within 15 days of discovery, 24 hours for imminent risk, up to $1M per violation (BPC §22757.15); definitions in §§22757.10 and 22757.13. (6) Korea — AI Framework Act (Act No. 21311, in force Jan 22, 2026) Art. 31 transparency, Art. 32 safety duty, Art. 43 fines up to 30 million won (missed notice, domestic agent, correction order), Enforcement Decree Art. 24 (10^26 FLOP plus frontier technology plus broad and serious risk); Dec 18, 2026 MSIT hearing (49 experts, 49 meetings from March to October) proposing to assign the duty to model developers, a new 'without delay' government reporting duty for critical incidents, operator notice and oversight, machine-readable deepfake labels and poster duty; the one-year grace period ends Jan 22 and an extension decision is due by end of January. Personal Information Protection Act (Act No. 21910, promulgated Sep 8, 2026, effective Mar 9, 2027) Art. 28-12 AI training exception. (7) Chatbots — California AB 1609 (Ch. 733, effective Jan 1, 2027): businesses over $500M revenue, no posing as human, disclosure, agent within 15 minutes during business hours or appointment within one business day, $5,000 first and $10,000 later (BPC §22628), public prosecutor, no private right, hospitals and consumer reporting agencies excluded. California SB 867 (Ch. 189, Jan 1, 2027 to Jan 1, 2031): ban on toys (for children under 16) with a companion chatbot; violation carries SB 243 liability (BPC §22605: injunction, greater of actual damages or $1,000 per violation, fees). California SB 1119 (Ch. 190): from Jan 1, age determination or treat every user as a minor; child protections July 1; up to $5,000 per child negligent, $15,000 intentional (BPC §21816). Colorado HB 26-1263 (signed May 29, 2026, effective Jan 1, 2027): disclosure at the start of the first interaction each day and at least every 3 hours in continuous interaction, self-harm protocol, age estimation, minor protections, customer-service and shopping tools excluded, up to $20,000 per violation under the Colorado Consumer Protection Act. Washington HB 2225 (Ch. 168, effective Jan 1, 2027): disclosure at start and every 3 hours (every hour for known minors), no claiming to be human, no manipulative engagement, public crisis protocol, Consumer Protection Act penalties (up to $7,500 per violation, RCW 19.86.140). Connecticut PA 26-15: no claiming to be human, crisis protocol, minor protections, frontier whistleblower process. Oregon SB 1546: notice and crisis protocol, private suit for the greater of actual damages or $1,000 per violation. New York S9051B (Ch. 368, GBL Art. 48): 12 unsafe companion features barred for minors, age assurance, up to $25,000 per violation; the statute says Jan 1, 2027 while the AG's office guides June 2027. (8) Automated decisions — Colorado SB 26-189 (signed May 14, 2026, applies Jan 1, 2027): developer documentation, deployer notice, 30-day explanation, correction, human review, up to $20,000 per violation, AG-only, no private right; final rules 4 CCR 904-6 adopted Nov 19, 2026, effective Jan 14, 2027; Weiser's Dec 11 letter: no enforcement for three months after the rules take effect, 60-day cure until 2030, government entities and public schools outside the 'person' definition. California CCPA ADMT rules: from Jan 1, 2027 notice, opt-out or human appeal, access for significant decisions (lending, housing, education, employment, health care); administrative fines $2,663 per violation, $7,988 intentional or minors' data (2025 CPI). California SB 951: WARN Act layoff notice labeled 'technology displacement' and list of automated functions. AB 1883: no emotion inference or neural data collection tools. AB 1331: no restroom surveillance. Utah HB 276: providers over 1 million monthly users embed provenance data. (9) Arithmetic — at 1,000 won to the dollar, $1 million is 1 billion won, 33.3 times 30 million won; 15 days / 3 days = 5 times. Limits: counts differ with the tracker's scope (19, 34, 44) and each is attributed in the text; the New York S9051B date conflicts (statute Jan 1 vs AG June); Colorado's enforcement pause does not change the Jan 1 application date; Illinois audits and framework and California audits phase in 2028 to 2032; Korea's revision proposals are a hearing study-group plan, not an enacted bill; no estimated or invented figures are used.",
+   "confirmed": [],
+   "unconfirmed": [],
+   "sources": [
+    {
+     "name": "Astraea Counsel — AI Compliance Calendar 2027: State AI Law Deadlines by Date",
+     "date": "2026-12-10",
+     "url": "https://astraea.law/insights/ai-compliance-calendar-2027",
+     "note": "Quote: \"Nineteen of the measures listed here, in nine states, put a new duty on private companies on January 1, 2027\" — California 9, New York 2, Colorado 2, one each in Illinois, Connecticut, Utah, Washington, Oregon and Rhode Island; July 1, 2027 SB 947 and SB 1119 child-safety duties; April 1, 2028 first California filings and audit reports; audit duties phase in through January 1, 2032."
+    },
+    {
+     "name": "artificialintelligenceregulations.com — US state AI laws taking effect January 1, 2027",
+     "date": "2026-12-24",
+     "url": "https://artificialintelligenceregulations.com/ai-laws-january-1-2027.html",
+     "note": "New AI rules start in 7 of the 11 states it tracks (California, Colorado, Connecticut, Illinois, New York, Utah, Washington); state-by-state who and what; no federal preemption as of December 24, 2026."
+    },
+    {
+     "name": "artificialintelligenceregulations.com — New York AI laws",
+     "date": "2026-12-24",
+     "url": "https://artificialintelligenceregulations.com/jurisdictions/new-york.html",
+     "note": "RAISE Act signed Dec 19, 2025, amended by S8828 Mar 27, 2026, effective Jan 1, 2027; penalties up to $1M first, $3M after, $1,000 a day for a missing filing; AG ASSET unit created Nov 17, 2026; RAISE portal opened Nov 10, 2026; S9051B up to $25,000 per violation, AG guidance says June effect."
+    },
+    {
+     "name": "artificialintelligenceregulations.com — California AI laws",
+     "date": "2026-12-24",
+     "url": "https://artificialintelligenceregulations.com/jurisdictions/california.html",
+     "note": "SB 53 in force Jan 1, 2026: 15-day incident report, up to $1M per violation; SB 1050, AB 1609, SB 951, AB 1883, AB 1331, SB 1111, SB 1159, AB 1979, SB 503 and others effective Jan 1, 2027; CCPA ADMT rules from Jan 1, 2027; SB 1119 child protections July 1."
+    },
+    {
+     "name": "AI Threads — AI laws taking effect in January 2027",
+     "date": "2026-12-31",
+     "url": "https://aithreads.org/laws/effective/2027-01",
+     "note": "34 enacted AI items take effect in January 2027 (California 21, New York 3, Colorado 2, Illinois 2 and others), each linked to its official source."
+    },
+    {
+     "name": "AI Laws by State — 44 AI laws take effect on January 1, 2027",
+     "date": "2026-12-31",
+     "url": "https://www.ailawsbystate.com/new-ai-laws/2027",
+     "note": "Data as of Dec 31, 2026: 44 laws in 13 states on Jan 1, 2027 (California 24, New York 4, Colorado 3); 58 laws in 17 states during 2027."
+    },
+    {
+     "name": "AI Laws by State — Federal AI Preemption: The DOJ Task Force vs. State AI Laws",
+     "date": "2026-12-29",
+     "url": "https://www.ailawsbystate.com/blog/federal-ai-preemption-doj-task-force-state-law-fight-2026",
+     "note": "Executive Order 14365 (Dec 11, 2025); AI Litigation Task Force created Jan 9, 2026 and folded into the DOJ Super Intelligence Task Force by an Oct 13, 2026 memo; xAI v. Weiser No. 1:26-cv-01515 (filed Apr 9, 2026; US intervened Apr 24; Apr 27 stipulated order; no PI motion filed; xAI dismissed Dec 18; case closed Dec 22; US dismissed Dec 23)."
+    },
+    {
+     "name": "Newsweek — List of Major New AI Laws Going Into Effect in 2027",
+     "date": "2026-12-31",
+     "url": "https://www.newsweek.com/list-of-major-new-ai-laws-going-into-effect-in-2027-12905352",
+     "note": "Nine major AI laws in four states (New York, Illinois, Colorado, California); RAISE 72-hour reporting, registration, $1M/$3M penalties; Illinois independent audits from 2028; Colorado HB 26-1263 disclosure, crisis protocol, up to $20,000 per violation; California SB 867 (until 2031), SB 951 'technology displacement' label, AB 1609 15 minutes, one business day, $500M threshold; executive order, DOJ task force and the Feb 9 House hearing."
+    },
+    {
+     "name": "Legal 500 (Wilson Elser) — State AI Laws In The Absence Of A Federal Standard",
+     "date": "2026-12-29",
+     "url": "https://www.legal500.com/intelligence/united-states/corporate-commercial-law/state-ai-laws-in-the-absence-of-a-federal-standard",
+     "note": "EO 14365, task force set up Jan 9, 2026 with no public challenge list, non-binding March 2026 framework, \"no court has struck down a state AI law on that basis\"; 2026 state AI law counts range from 130 to 280; 2026 legislation moved to narrower, use-specific rules."
+    },
+    {
+     "name": "Rocky Mountain Voice — DOJ drops Colorado AI case, but new law starts Jan. 1",
+     "date": "2026-12-28",
+     "url": "https://rockymountainvoice.com/2026/12/28/colorado-ai-law-doj-drops-case/",
+     "note": "Justice Department voluntarily dismissed on Dec 23 because Colorado repealed and replaced the law; xAI dismissed Dec 18; both without prejudice; no constitutional ruling; SB 26-189 effective Jan 1."
+    },
+    {
+     "name": "Counterfactual (Sophie Kim) — What happened to the pre-emption fight?",
+     "date": "2026-12-21",
+     "url": "https://counterfactual.blog/p/what-happened-to-the-pre-emption",
+     "note": "The Colorado case was effectively the task force's only court action and ended without a ruling; merged into the DOJ Super Intelligence Task Force in October 2026; no challenge to any California AI law."
+    },
+    {
+     "name": "Office of the Governor of New York — Governor Hochul Announces New Policies Taking Effect in 2027",
+     "date": "2026-12-31",
+     "url": "https://www.governor.ny.gov/news/governor-hochul-announces-new-policies-taking-effect-2027-protect-new-yorkers-against-online",
+     "note": "RAISE Act: largest AI developers register with the state by Jan 1, 2027; RAISE portal released in Nov 2026; large frontier developers publish safety frameworks; all frontier developers report critical safety incidents and publish model transparency reports; SAFE for Kids Act Jan 25, 2027; AI toy ban Feb 22, 2027; the governor's quote."
+    },
+    {
+     "name": "New York DFS — Information for Frontier Developers (RAISE Act)",
+     "date": "2026-12-31",
+     "url": "https://www.dfs.ny.gov/digit/Frontier-Developers",
+     "note": "Frontier model: trained with more than 10^26 FLOP, including fine-tuning and RL; critical safety incident reported to DIGIT within 72 hours, 24 hours to an authority for imminent death or serious injury; transparency report fields; large frontier developer (over $500M revenue with affiliates) registers by Jan 1, 2027, publishes a safety framework, files quarterly catastrophic-risk summaries."
+    },
+    {
+     "name": "New York Senate — General Business Law, Article 44-B (RAISE Act)",
+     "date": "2026-12-31",
+     "url": "https://www.nysenate.gov/legislation/laws/GBS/A44-B",
+     "note": "RAISE Act text; note: effective January 1, 2027."
+    },
+    {
+     "name": "New York Senate — S8828 (RAISE Act chapter amendment)",
+     "date": "2026-03-27",
+     "url": "https://www.nysenate.gov/legislation/bills/2025/S8828",
+     "note": "Chapter amendment that repealed and replaced Article 44-B and set the effective date at January 1, 2027."
+    },
+    {
+     "name": "New York Senate — N.Y. General Business Law § 1428",
+     "date": "2026-12-31",
+     "url": "https://www.nysenate.gov/legislation/laws/GBS/1428",
+     "note": "Large frontier developer disclosure statement, renewed every two years; $1,000 a day civil penalty for failing to file."
+    },
+    {
+     "name": "Illinois General Assembly — 430 ILCS 185/18 (Large frontier developer disclosure)",
+     "date": "2026-12-31",
+     "url": "https://www.ilga.gov/Documents/legislation/ilcs/documents/043001850K18.htm",
+     "note": "From Jan 1, 2027 no large frontier developer may develop, deploy or operate a frontier model in Illinois without a current disclosure statement and fee; $1,000 a day for failure to file."
+    },
+    {
+     "name": "Illinois General Assembly — 430 ILCS 185/25 (Civil penalty)",
+     "date": "2026-12-31",
+     "url": "https://www.ilga.gov/Documents/legislation/ilcs/documents/043001850K25.htm",
+     "note": "Up to $1 million for a first violation, up to $3 million for each later violation; AG enforcement only, no private right of action."
+    },
+    {
+     "name": "Illinois General Assembly — 430 ILCS 185/10 (Frontier AI framework)",
+     "date": "2026-12-31",
+     "url": "https://www.ilga.gov/Documents/legislation/ilcs/documents/043001850K10.htm",
+     "note": "Frontier AI framework and related duties apply from January 1, 2028."
+    },
+    {
+     "name": "Illinois General Assembly — SB 315 (Artificial Intelligence Safety Measures Act, enrolled)",
+     "date": "2026-07-06",
+     "url": "https://www.ilga.gov/documents/legislation/104/SB/PDF/10400SB0315enr.pdf",
+     "note": "Frontier model defined as a foundation model trained with more than 10^26 FLOP including fine-tuning and RL; large frontier developer over $500M revenue; 72-hour and 24-hour incident reporting; effective Jan 1, 2027."
+    },
+    {
+     "name": "California Legislative Information — SB 53 (Transparency in Frontier Artificial Intelligence Act)",
+     "date": "2025-09-29",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB53",
+     "note": "Frontier model at 10^26 FLOP; 15-day incident report, 24 hours for imminent risk; large frontier developer over $500M revenue; effective Jan 1, 2026."
+    },
+    {
+     "name": "California Business & Professions Code § 22757.13",
+     "date": "2026-12-31",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=22757.13.",
+     "note": "Critical safety incident report within 15 days of discovery, 24 hours for imminent death or serious physical injury."
+    },
+    {
+     "name": "California Business & Professions Code § 22757.15",
+     "date": "2026-12-31",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=22757.15.",
+     "note": "Civil penalty up to $1 million per violation, brought only by the Attorney General."
+    },
+    {
+     "name": "California Legislative Information — AB 1609 (Customer service chatbots)",
+     "date": "2026-09-28",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1609",
+     "note": "Ch. 733, effective Jan 1, 2027; large private business over $500 million national gross annual revenue; no claiming to be human, disclosure when misleading, agent within 15 minutes or appointment within one business day; hospitals, consumer reporting agencies and others excluded."
+    },
+    {
+     "name": "California Business & Professions Code § 22627",
+     "date": "2026-12-31",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=22627.",
+     "note": "Feature to request an agent; good-faith effort to connect within 15 minutes or book an appointment within one business day; hold time 15 minutes and 1 hour cumulative."
+    },
+    {
+     "name": "California Business & Professions Code § 22628",
+     "date": "2026-12-31",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=22628.",
+     "note": "Civil penalty up to $5,000 for a first violation and $10,000 for each later one; public prosecutor enforcement; no private right of action."
+    },
+    {
+     "name": "California Legislative Information — SB 867 (Toys: companion chatbots)",
+     "date": "2026-09-10",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB867",
+     "note": "Ch. 189; ban on toys for children under 16 that include a companion chatbot, from Jan 1, 2027 to Jan 1, 2031; violations carry SB 243 liability."
+    },
+    {
+     "name": "California Business & Professions Code § 22604.5 (SB 867)",
+     "date": "2026-12-31",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=22604.5.",
+     "note": "No manufacture, sale or exchange of a toy that includes a companion chatbot; repealed Jan 1, 2031."
+    },
+    {
+     "name": "California Business & Professions Code § 22605",
+     "date": "2026-12-31",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=22605.",
+     "note": "A person injured by a companion chatbot law violation may seek an injunction, the greater of actual damages or $1,000 per violation, and attorney's fees."
+    },
+    {
+     "name": "California Business & Professions Code § 21816 (SB 1119)",
+     "date": "2026-12-31",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=21816.",
+     "note": "Up to $5,000 per affected child for a negligent violation, up to $15,000 for an intentional one; effective Jan 1, 2027."
+    },
+    {
+     "name": "California Privacy Protection Agency — CCPA statute (Civ. Code § 1798.155)",
+     "date": "2026-01-01",
+     "url": "https://www.cppa.ca.gov/pdf/20260101_ccpa_statute.pdf",
+     "note": "Administrative fine up to $2,500 per violation, $7,500 for intentional violations or involving consumers under 16 (adjusted for inflation)."
+    },
+    {
+     "name": "California Privacy Protection Agency — 2025 increases for CCPA fines and penalties",
+     "date": "2024-12-17",
+     "url": "https://www.cppa.ca.gov/announcements/2024/20241217.html",
+     "note": "2025 adjusted amounts: $2,663 per violation, $7,988 for intentional or minors' data violations."
+    },
+    {
+     "name": "Colorado Attorney General — ADMT and Chatbot cover letter (Dec 11, 2026)",
+     "date": "2026-12-11",
+     "url": "https://coag.gov/app/uploads/2026/12/2026.12.11-ADMT-Chatbot-Cover-Letter_.pdf",
+     "note": "Rules effective Jan 14, 2027; no ADMT Act enforcement for three months after that; 60-day cure until 2030 (not for knowing or repeated violations); the acts do not reach government entities or public schools."
+    },
+    {
+     "name": "Colorado Attorney General — AI rulemaking (ADMT Act and Chatbot Safety Act)",
+     "date": "2026-12-31",
+     "url": "https://coag.gov/ai/",
+     "note": "SB 26-189 and HB 26-1263 effective Jan 1, 2027; final rules filed Dec 9, 2026, effective Jan 14, 2027."
+    },
+    {
+     "name": "Colorado General Assembly — SB26-189 (Automated Decision-Making Technology)",
+     "date": "2026-05-14",
+     "url": "https://leg.colorado.gov/bills/sb26-189",
+     "note": "Developer documentation, deployer prior notice, explanation within 30 days, correction, human review; applies Jan 1, 2027."
+    },
+    {
+     "name": "Colorado General Assembly — HB26-1263 (Conversational AI Service Operator Requirements)",
+     "date": "2026-05-29",
+     "url": "http://leg.colorado.gov/bills/hb26-1263",
+     "note": "AI disclosure, suicide and self-harm protocol, age estimation, minor protections, annual report to the AG; effective Jan 1, 2027."
+    },
+    {
+     "name": "TechBullion — AI Today: Colorado, New York and California AI rules start on New Year's Day",
+     "date": "2026-12-31",
+     "url": "https://techbullion.com/ai-today-colorado-new-york-california-ai-rules-31-december-2026/",
+     "note": "Colorado 30-day explanation, New York 72 and 24 hours, California CCPA ADMT rules side by side; Weiser's Dec 11 letter and the xAI enforcement-pause order."
+    },
+    {
+     "name": "Fisher Phillips — Colorado Won't Enforce New AI Law Until April, But It Still Takes Effect January 1",
+     "date": "2026-12-29",
+     "url": "https://www.fisherphillips.com/en/insights/insights/colorado-wont-enforce-new-ai-law-until-april-but-it-still-takes-effect-january-1",
+     "note": "Application date stays Jan 1, 2027; three-month enforcement pause to about April 14; 60-day cure until 2030; unclear whether January violations could be pursued later."
+    },
+    {
+     "name": "Akerman — Colorado Adopts Automated Decision-Making Technology Rules",
+     "date": "2026-12-21",
+     "url": "https://www.akerman.com/en/perspectives/colorado-adopts-automated-decision-making-technology-rules-is-your-business-covered.html",
+     "note": "Rules 4 CCR 904-6 adopted Nov 19, 2026, effective Jan 14, 2027; the three-month pause covers the ADMT Act only; new attorney general takes office Jan 12, 2027."
+    },
+    {
+     "name": "Washington Legislature — Engrossed Substitute HB 2225 (session law)",
+     "date": "2026-03-24",
+     "url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Session%20Laws/House/2225-S.SL.pdf",
+     "note": "Ch. 168; AI companion disclosure at the start and every 3 hours (every hour for known minors), no claiming to be human, no manipulative engagement techniques, public crisis protocol; effective Jan 1, 2027."
+    },
+    {
+     "name": "Chatbot Laws (AI Laws by State) — Washington HB 2225",
+     "date": "2026-11-11",
+     "url": "https://chatbotlaws.com/laws/washington/hb-2225/",
+     "note": "Consumer Protection Act enforcement: AG civil penalty up to $7,500 per violation; private suits allowed."
+    },
+    {
+     "name": "Cloud Security Alliance — Colorado's Chatbot Safety Act research note",
+     "date": "2026-07-11",
+     "url": "https://labs.cloudsecurityalliance.org/wp-content/uploads/2026/07/CSA_research_note_colorado-ai-chatbot-safety-admt_20260711-csa-styled.pdf",
+     "note": "HB 26-1263 violations are deceptive trade practices: up to $20,000 per violation under the Colorado Consumer Protection Act, with no overall cap."
+    },
+    {
+     "name": "Dynamic Comply — New AI Laws January 1, 2027: Small Business Checklist",
+     "date": "2026-11-24",
+     "url": "https://industries.dynamiccomply.com/industries/state-federal-law/new-ai-laws-january-2027/",
+     "note": "Colorado HB 26-1263 excludes customer-service, shopping and internal business tools; CCPA ADMT compliance by Jan 1; RAISE Act definitions; the New York S9051B effective-date dispute."
+    },
+    {
+     "name": "Zerowiz — New York S9051B: 12 unsafe AI companion features for minors banned",
+     "date": "2026-11-04",
+     "url": "https://zerowiz.com/magazine/news/2026-11-04-new-york-s9051b-ai-chatbot-minors-unsafe-features-law",
+     "note": "S9051B (A10379C) signed Oct 28, 2026; up to $25,000 per violation; two age-assurance methods; date conflict, Jan 1 (IAPP) vs June 1 (FPF)."
+    },
+    {
+     "name": "RateAI — State AI chatbot laws in 2026 and 2027",
+     "date": "2026-12-06",
+     "url": "https://www.rateai.ai/ko/blog-post.php?slug=state-ai-chatbot-laws-in-2026-and-2027-which-states-require-disclosure-crisis-protocols-and-age-checks",
+     "note": "Colorado, Connecticut, New York, Rhode Island and Washington chatbot duties start Jan 1, 2027; Georgia, Idaho, Iowa and Nebraska follow July 1."
+    },
+    {
+     "name": "National Law Information Center (Korea) — AI Development and Trust-based Foundation Act (in force 2026-01-22)",
+     "date": "2026-01-22",
+     "url": "https://www.law.go.kr/LSW/lsInfoR.do?ancYnChk=0&chrClsCd=010202&efYd=20260122&lsiSeq=268543",
+     "note": "Article 31 transparency, Article 32 safety duty, Article 43 administrative fine up to 30 million won (missed notice, failure to designate a domestic agent, failure to follow a correction order)."
+    },
+    {
+     "name": "National Law Information Center (Korea) — Enforcement Decree of the AI Framework Act (in force 2026-01-22)",
+     "date": "2026-01-22",
+     "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260122&lsiSeq=282879",
+     "note": "Article 24: cumulative training compute of 10^26 FLOP or more, frontier technology, and broad and serious risk."
+    },
+    {
+     "name": "Ministry of Science and ICT (Korea) — Public hearing on revising the AI Framework Act (2026-12-18)",
+     "date": "2026-12-18",
+     "url": "https://www.msit.go.kr/bbs/view.do?bbsSeqNo=94&nttSeqNo=3188116&sCode=user",
+     "note": "49-member study group; high-performance AI duty assigned to model developers; new duty to report a critical safety incident to the government without delay; operator notice and human oversight; machine-readable deepfake labels and poster duty; self-regulatory presumption; pilot exemptions."
+    },
+    {
+     "name": "Yonhap News — AI Framework Act set for revision",
+     "date": "2026-12-18",
+     "url": "https://www.yna.co.kr/view/AKR20261217166200017",
+     "note": "Dec 18 hearing (49 experts, 1,207 field questions, 49 meetings, 4 areas 9 tasks); new reporting duty for critical high-performance AI incidents; grace-period extension undecided."
+    },
+    {
+     "name": "ET News — AI Framework Act: high-impact and high-performance duties specified",
+     "date": "2026-12-18",
+     "url": "https://www.etnews.com/20261218000264",
+     "note": "Duty holder clarified for high-performance AI; critical incident reporting to the government; whether to extend the grace period ending in late January to be decided after further consultation."
+    },
+    {
+     "name": "Newsis — Korea pushes revision of the AI Framework Act",
+     "date": "2026-12-18",
+     "url": "https://www.newsis.com/view/NISX20261218_0003914799",
+     "note": "Decree threshold of 10^26 FLOP; more flexible criteria; operator notice; a one-year grace-period extension to be announced by late January."
+    },
+    {
+     "name": "Data Law Note — Guide to the AI training exception (PIPA Articles 28-12 to 28-15)",
+     "date": "2026-12-23",
+     "url": "https://datalaw.kr/guides/pipa-ai-training-exception/",
+     "note": "Act No. 21910 promulgated Sep 8, 2026, effective Mar 9, 2027; exception for using personal data beyond its original purpose for AI training with PIPC deliberation; enforcement decree draft noticed Nov 23, 2026 (comments to Jan 4, 2027)."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "Astraea Counsel — AI Compliance Calendar 2027: State AI Law Deadlines by Date",
+    "date": "2026-12-10",
+    "url": "https://astraea.law/insights/ai-compliance-calendar-2027",
+    "note": "Quote: \"Nineteen of the measures listed here, in nine states, put a new duty on private companies on January 1, 2027\" — California 9, New York 2, Colorado 2, one each in Illinois, Connecticut, Utah, Washington, Oregon and Rhode Island; July 1, 2027 SB 947 and SB 1119 child-safety duties; April 1, 2028 first California filings and audit reports; audit duties phase in through January 1, 2032."
+   },
+   {
+    "name": "artificialintelligenceregulations.com — US state AI laws taking effect January 1, 2027",
+    "date": "2026-12-24",
+    "url": "https://artificialintelligenceregulations.com/ai-laws-january-1-2027.html",
+    "note": "New AI rules start in 7 of the 11 states it tracks (California, Colorado, Connecticut, Illinois, New York, Utah, Washington); state-by-state who and what; no federal preemption as of December 24, 2026."
+   },
+   {
+    "name": "artificialintelligenceregulations.com — New York AI laws",
+    "date": "2026-12-24",
+    "url": "https://artificialintelligenceregulations.com/jurisdictions/new-york.html",
+    "note": "RAISE Act signed Dec 19, 2025, amended by S8828 Mar 27, 2026, effective Jan 1, 2027; penalties up to $1M first, $3M after, $1,000 a day for a missing filing; AG ASSET unit created Nov 17, 2026; RAISE portal opened Nov 10, 2026; S9051B up to $25,000 per violation, AG guidance says June effect."
+   },
+   {
+    "name": "artificialintelligenceregulations.com — California AI laws",
+    "date": "2026-12-24",
+    "url": "https://artificialintelligenceregulations.com/jurisdictions/california.html",
+    "note": "SB 53 in force Jan 1, 2026: 15-day incident report, up to $1M per violation; SB 1050, AB 1609, SB 951, AB 1883, AB 1331, SB 1111, SB 1159, AB 1979, SB 503 and others effective Jan 1, 2027; CCPA ADMT rules from Jan 1, 2027; SB 1119 child protections July 1."
+   },
+   {
+    "name": "AI Threads — AI laws taking effect in January 2027",
+    "date": "2026-12-31",
+    "url": "https://aithreads.org/laws/effective/2027-01",
+    "note": "34 enacted AI items take effect in January 2027 (California 21, New York 3, Colorado 2, Illinois 2 and others), each linked to its official source."
+   },
+   {
+    "name": "AI Laws by State — 44 AI laws take effect on January 1, 2027",
+    "date": "2026-12-31",
+    "url": "https://www.ailawsbystate.com/new-ai-laws/2027",
+    "note": "Data as of Dec 31, 2026: 44 laws in 13 states on Jan 1, 2027 (California 24, New York 4, Colorado 3); 58 laws in 17 states during 2027."
+   },
+   {
+    "name": "AI Laws by State — Federal AI Preemption: The DOJ Task Force vs. State AI Laws",
+    "date": "2026-12-29",
+    "url": "https://www.ailawsbystate.com/blog/federal-ai-preemption-doj-task-force-state-law-fight-2026",
+    "note": "Executive Order 14365 (Dec 11, 2025); AI Litigation Task Force created Jan 9, 2026 and folded into the DOJ Super Intelligence Task Force by an Oct 13, 2026 memo; xAI v. Weiser No. 1:26-cv-01515 (filed Apr 9, 2026; US intervened Apr 24; Apr 27 stipulated order; no PI motion filed; xAI dismissed Dec 18; case closed Dec 22; US dismissed Dec 23)."
+   },
+   {
+    "name": "Newsweek — List of Major New AI Laws Going Into Effect in 2027",
+    "date": "2026-12-31",
+    "url": "https://www.newsweek.com/list-of-major-new-ai-laws-going-into-effect-in-2027-12905352",
+    "note": "Nine major AI laws in four states (New York, Illinois, Colorado, California); RAISE 72-hour reporting, registration, $1M/$3M penalties; Illinois independent audits from 2028; Colorado HB 26-1263 disclosure, crisis protocol, up to $20,000 per violation; California SB 867 (until 2031), SB 951 'technology displacement' label, AB 1609 15 minutes, one business day, $500M threshold; executive order, DOJ task force and the Feb 9 House hearing."
+   },
+   {
+    "name": "Legal 500 (Wilson Elser) — State AI Laws In The Absence Of A Federal Standard",
+    "date": "2026-12-29",
+    "url": "https://www.legal500.com/intelligence/united-states/corporate-commercial-law/state-ai-laws-in-the-absence-of-a-federal-standard",
+    "note": "EO 14365, task force set up Jan 9, 2026 with no public challenge list, non-binding March 2026 framework, \"no court has struck down a state AI law on that basis\"; 2026 state AI law counts range from 130 to 280; 2026 legislation moved to narrower, use-specific rules."
+   },
+   {
+    "name": "Rocky Mountain Voice — DOJ drops Colorado AI case, but new law starts Jan. 1",
+    "date": "2026-12-28",
+    "url": "https://rockymountainvoice.com/2026/12/28/colorado-ai-law-doj-drops-case/",
+    "note": "Justice Department voluntarily dismissed on Dec 23 because Colorado repealed and replaced the law; xAI dismissed Dec 18; both without prejudice; no constitutional ruling; SB 26-189 effective Jan 1."
+   },
+   {
+    "name": "Counterfactual (Sophie Kim) — What happened to the pre-emption fight?",
+    "date": "2026-12-21",
+    "url": "https://counterfactual.blog/p/what-happened-to-the-pre-emption",
+    "note": "The Colorado case was effectively the task force's only court action and ended without a ruling; merged into the DOJ Super Intelligence Task Force in October 2026; no challenge to any California AI law."
+   },
+   {
+    "name": "Office of the Governor of New York — Governor Hochul Announces New Policies Taking Effect in 2027",
+    "date": "2026-12-31",
+    "url": "https://www.governor.ny.gov/news/governor-hochul-announces-new-policies-taking-effect-2027-protect-new-yorkers-against-online",
+    "note": "RAISE Act: largest AI developers register with the state by Jan 1, 2027; RAISE portal released in Nov 2026; large frontier developers publish safety frameworks; all frontier developers report critical safety incidents and publish model transparency reports; SAFE for Kids Act Jan 25, 2027; AI toy ban Feb 22, 2027; the governor's quote."
+   },
+   {
+    "name": "New York DFS — Information for Frontier Developers (RAISE Act)",
+    "date": "2026-12-31",
+    "url": "https://www.dfs.ny.gov/digit/Frontier-Developers",
+    "note": "Frontier model: trained with more than 10^26 FLOP, including fine-tuning and RL; critical safety incident reported to DIGIT within 72 hours, 24 hours to an authority for imminent death or serious injury; transparency report fields; large frontier developer (over $500M revenue with affiliates) registers by Jan 1, 2027, publishes a safety framework, files quarterly catastrophic-risk summaries."
+   },
+   {
+    "name": "New York Senate — General Business Law, Article 44-B (RAISE Act)",
+    "date": "2026-12-31",
+    "url": "https://www.nysenate.gov/legislation/laws/GBS/A44-B",
+    "note": "RAISE Act text; note: effective January 1, 2027."
+   },
+   {
+    "name": "New York Senate — S8828 (RAISE Act chapter amendment)",
+    "date": "2026-03-27",
+    "url": "https://www.nysenate.gov/legislation/bills/2025/S8828",
+    "note": "Chapter amendment that repealed and replaced Article 44-B and set the effective date at January 1, 2027."
+   },
+   {
+    "name": "New York Senate — N.Y. General Business Law § 1428",
+    "date": "2026-12-31",
+    "url": "https://www.nysenate.gov/legislation/laws/GBS/1428",
+    "note": "Large frontier developer disclosure statement, renewed every two years; $1,000 a day civil penalty for failing to file."
+   },
+   {
+    "name": "Illinois General Assembly — 430 ILCS 185/18 (Large frontier developer disclosure)",
+    "date": "2026-12-31",
+    "url": "https://www.ilga.gov/Documents/legislation/ilcs/documents/043001850K18.htm",
+    "note": "From Jan 1, 2027 no large frontier developer may develop, deploy or operate a frontier model in Illinois without a current disclosure statement and fee; $1,000 a day for failure to file."
+   },
+   {
+    "name": "Illinois General Assembly — 430 ILCS 185/25 (Civil penalty)",
+    "date": "2026-12-31",
+    "url": "https://www.ilga.gov/Documents/legislation/ilcs/documents/043001850K25.htm",
+    "note": "Up to $1 million for a first violation, up to $3 million for each later violation; AG enforcement only, no private right of action."
+   },
+   {
+    "name": "Illinois General Assembly — 430 ILCS 185/10 (Frontier AI framework)",
+    "date": "2026-12-31",
+    "url": "https://www.ilga.gov/Documents/legislation/ilcs/documents/043001850K10.htm",
+    "note": "Frontier AI framework and related duties apply from January 1, 2028."
+   },
+   {
+    "name": "Illinois General Assembly — SB 315 (Artificial Intelligence Safety Measures Act, enrolled)",
+    "date": "2026-07-06",
+    "url": "https://www.ilga.gov/documents/legislation/104/SB/PDF/10400SB0315enr.pdf",
+    "note": "Frontier model defined as a foundation model trained with more than 10^26 FLOP including fine-tuning and RL; large frontier developer over $500M revenue; 72-hour and 24-hour incident reporting; effective Jan 1, 2027."
+   },
+   {
+    "name": "California Legislative Information — SB 53 (Transparency in Frontier Artificial Intelligence Act)",
+    "date": "2025-09-29",
+    "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB53",
+    "note": "Frontier model at 10^26 FLOP; 15-day incident report, 24 hours for imminent risk; large frontier developer over $500M revenue; effective Jan 1, 2026."
+   },
+   {
+    "name": "California Business & Professions Code § 22757.13",
+    "date": "2026-12-31",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=22757.13.",
+    "note": "Critical safety incident report within 15 days of discovery, 24 hours for imminent death or serious physical injury."
+   },
+   {
+    "name": "California Business & Professions Code § 22757.15",
+    "date": "2026-12-31",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=22757.15.",
+    "note": "Civil penalty up to $1 million per violation, brought only by the Attorney General."
+   },
+   {
+    "name": "California Legislative Information — AB 1609 (Customer service chatbots)",
+    "date": "2026-09-28",
+    "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1609",
+    "note": "Ch. 733, effective Jan 1, 2027; large private business over $500 million national gross annual revenue; no claiming to be human, disclosure when misleading, agent within 15 minutes or appointment within one business day; hospitals, consumer reporting agencies and others excluded."
+   },
+   {
+    "name": "California Business & Professions Code § 22627",
+    "date": "2026-12-31",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=22627.",
+    "note": "Feature to request an agent; good-faith effort to connect within 15 minutes or book an appointment within one business day; hold time 15 minutes and 1 hour cumulative."
+   },
+   {
+    "name": "California Business & Professions Code § 22628",
+    "date": "2026-12-31",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=22628.",
+    "note": "Civil penalty up to $5,000 for a first violation and $10,000 for each later one; public prosecutor enforcement; no private right of action."
+   },
+   {
+    "name": "California Legislative Information — SB 867 (Toys: companion chatbots)",
+    "date": "2026-09-10",
+    "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB867",
+    "note": "Ch. 189; ban on toys for children under 16 that include a companion chatbot, from Jan 1, 2027 to Jan 1, 2031; violations carry SB 243 liability."
+   },
+   {
+    "name": "California Business & Professions Code § 22604.5 (SB 867)",
+    "date": "2026-12-31",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=22604.5.",
+    "note": "No manufacture, sale or exchange of a toy that includes a companion chatbot; repealed Jan 1, 2031."
+   },
+   {
+    "name": "California Business & Professions Code § 22605",
+    "date": "2026-12-31",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=22605.",
+    "note": "A person injured by a companion chatbot law violation may seek an injunction, the greater of actual damages or $1,000 per violation, and attorney's fees."
+   },
+   {
+    "name": "California Business & Professions Code § 21816 (SB 1119)",
+    "date": "2026-12-31",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=21816.",
+    "note": "Up to $5,000 per affected child for a negligent violation, up to $15,000 for an intentional one; effective Jan 1, 2027."
+   },
+   {
+    "name": "California Privacy Protection Agency — CCPA statute (Civ. Code § 1798.155)",
+    "date": "2026-01-01",
+    "url": "https://www.cppa.ca.gov/pdf/20260101_ccpa_statute.pdf",
+    "note": "Administrative fine up to $2,500 per violation, $7,500 for intentional violations or involving consumers under 16 (adjusted for inflation)."
+   },
+   {
+    "name": "California Privacy Protection Agency — 2025 increases for CCPA fines and penalties",
+    "date": "2024-12-17",
+    "url": "https://www.cppa.ca.gov/announcements/2024/20241217.html",
+    "note": "2025 adjusted amounts: $2,663 per violation, $7,988 for intentional or minors' data violations."
+   },
+   {
+    "name": "Colorado Attorney General — ADMT and Chatbot cover letter (Dec 11, 2026)",
+    "date": "2026-12-11",
+    "url": "https://coag.gov/app/uploads/2026/12/2026.12.11-ADMT-Chatbot-Cover-Letter_.pdf",
+    "note": "Rules effective Jan 14, 2027; no ADMT Act enforcement for three months after that; 60-day cure until 2030 (not for knowing or repeated violations); the acts do not reach government entities or public schools."
+   },
+   {
+    "name": "Colorado Attorney General — AI rulemaking (ADMT Act and Chatbot Safety Act)",
+    "date": "2026-12-31",
+    "url": "https://coag.gov/ai/",
+    "note": "SB 26-189 and HB 26-1263 effective Jan 1, 2027; final rules filed Dec 9, 2026, effective Jan 14, 2027."
+   },
+   {
+    "name": "Colorado General Assembly — SB26-189 (Automated Decision-Making Technology)",
+    "date": "2026-05-14",
+    "url": "https://leg.colorado.gov/bills/sb26-189",
+    "note": "Developer documentation, deployer prior notice, explanation within 30 days, correction, human review; applies Jan 1, 2027."
+   },
+   {
+    "name": "Colorado General Assembly — HB26-1263 (Conversational AI Service Operator Requirements)",
+    "date": "2026-05-29",
+    "url": "http://leg.colorado.gov/bills/hb26-1263",
+    "note": "AI disclosure, suicide and self-harm protocol, age estimation, minor protections, annual report to the AG; effective Jan 1, 2027."
+   },
+   {
+    "name": "TechBullion — AI Today: Colorado, New York and California AI rules start on New Year's Day",
+    "date": "2026-12-31",
+    "url": "https://techbullion.com/ai-today-colorado-new-york-california-ai-rules-31-december-2026/",
+    "note": "Colorado 30-day explanation, New York 72 and 24 hours, California CCPA ADMT rules side by side; Weiser's Dec 11 letter and the xAI enforcement-pause order."
+   },
+   {
+    "name": "Fisher Phillips — Colorado Won't Enforce New AI Law Until April, But It Still Takes Effect January 1",
+    "date": "2026-12-29",
+    "url": "https://www.fisherphillips.com/en/insights/insights/colorado-wont-enforce-new-ai-law-until-april-but-it-still-takes-effect-january-1",
+    "note": "Application date stays Jan 1, 2027; three-month enforcement pause to about April 14; 60-day cure until 2030; unclear whether January violations could be pursued later."
+   },
+   {
+    "name": "Akerman — Colorado Adopts Automated Decision-Making Technology Rules",
+    "date": "2026-12-21",
+    "url": "https://www.akerman.com/en/perspectives/colorado-adopts-automated-decision-making-technology-rules-is-your-business-covered.html",
+    "note": "Rules 4 CCR 904-6 adopted Nov 19, 2026, effective Jan 14, 2027; the three-month pause covers the ADMT Act only; new attorney general takes office Jan 12, 2027."
+   },
+   {
+    "name": "Washington Legislature — Engrossed Substitute HB 2225 (session law)",
+    "date": "2026-03-24",
+    "url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Session%20Laws/House/2225-S.SL.pdf",
+    "note": "Ch. 168; AI companion disclosure at the start and every 3 hours (every hour for known minors), no claiming to be human, no manipulative engagement techniques, public crisis protocol; effective Jan 1, 2027."
+   },
+   {
+    "name": "Chatbot Laws (AI Laws by State) — Washington HB 2225",
+    "date": "2026-11-11",
+    "url": "https://chatbotlaws.com/laws/washington/hb-2225/",
+    "note": "Consumer Protection Act enforcement: AG civil penalty up to $7,500 per violation; private suits allowed."
+   },
+   {
+    "name": "Cloud Security Alliance — Colorado's Chatbot Safety Act research note",
+    "date": "2026-07-11",
+    "url": "https://labs.cloudsecurityalliance.org/wp-content/uploads/2026/07/CSA_research_note_colorado-ai-chatbot-safety-admt_20260711-csa-styled.pdf",
+    "note": "HB 26-1263 violations are deceptive trade practices: up to $20,000 per violation under the Colorado Consumer Protection Act, with no overall cap."
+   },
+   {
+    "name": "Dynamic Comply — New AI Laws January 1, 2027: Small Business Checklist",
+    "date": "2026-11-24",
+    "url": "https://industries.dynamiccomply.com/industries/state-federal-law/new-ai-laws-january-2027/",
+    "note": "Colorado HB 26-1263 excludes customer-service, shopping and internal business tools; CCPA ADMT compliance by Jan 1; RAISE Act definitions; the New York S9051B effective-date dispute."
+   },
+   {
+    "name": "Zerowiz — New York S9051B: 12 unsafe AI companion features for minors banned",
+    "date": "2026-11-04",
+    "url": "https://zerowiz.com/magazine/news/2026-11-04-new-york-s9051b-ai-chatbot-minors-unsafe-features-law",
+    "note": "S9051B (A10379C) signed Oct 28, 2026; up to $25,000 per violation; two age-assurance methods; date conflict, Jan 1 (IAPP) vs June 1 (FPF)."
+   },
+   {
+    "name": "RateAI — State AI chatbot laws in 2026 and 2027",
+    "date": "2026-12-06",
+    "url": "https://www.rateai.ai/ko/blog-post.php?slug=state-ai-chatbot-laws-in-2026-and-2027-which-states-require-disclosure-crisis-protocols-and-age-checks",
+    "note": "Colorado, Connecticut, New York, Rhode Island and Washington chatbot duties start Jan 1, 2027; Georgia, Idaho, Iowa and Nebraska follow July 1."
+   },
+   {
+    "name": "National Law Information Center (Korea) — AI Development and Trust-based Foundation Act (in force 2026-01-22)",
+    "date": "2026-01-22",
+    "url": "https://www.law.go.kr/LSW/lsInfoR.do?ancYnChk=0&chrClsCd=010202&efYd=20260122&lsiSeq=268543",
+    "note": "Article 31 transparency, Article 32 safety duty, Article 43 administrative fine up to 30 million won (missed notice, failure to designate a domestic agent, failure to follow a correction order)."
+   },
+   {
+    "name": "National Law Information Center (Korea) — Enforcement Decree of the AI Framework Act (in force 2026-01-22)",
+    "date": "2026-01-22",
+    "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260122&lsiSeq=282879",
+    "note": "Article 24: cumulative training compute of 10^26 FLOP or more, frontier technology, and broad and serious risk."
+   },
+   {
+    "name": "Ministry of Science and ICT (Korea) — Public hearing on revising the AI Framework Act (2026-12-18)",
+    "date": "2026-12-18",
+    "url": "https://www.msit.go.kr/bbs/view.do?bbsSeqNo=94&nttSeqNo=3188116&sCode=user",
+    "note": "49-member study group; high-performance AI duty assigned to model developers; new duty to report a critical safety incident to the government without delay; operator notice and human oversight; machine-readable deepfake labels and poster duty; self-regulatory presumption; pilot exemptions."
+   },
+   {
+    "name": "Yonhap News — AI Framework Act set for revision",
+    "date": "2026-12-18",
+    "url": "https://www.yna.co.kr/view/AKR20261217166200017",
+    "note": "Dec 18 hearing (49 experts, 1,207 field questions, 49 meetings, 4 areas 9 tasks); new reporting duty for critical high-performance AI incidents; grace-period extension undecided."
+   },
+   {
+    "name": "ET News — AI Framework Act: high-impact and high-performance duties specified",
+    "date": "2026-12-18",
+    "url": "https://www.etnews.com/20261218000264",
+    "note": "Duty holder clarified for high-performance AI; critical incident reporting to the government; whether to extend the grace period ending in late January to be decided after further consultation."
+   },
+   {
+    "name": "Newsis — Korea pushes revision of the AI Framework Act",
+    "date": "2026-12-18",
+    "url": "https://www.newsis.com/view/NISX20261218_0003914799",
+    "note": "Decree threshold of 10^26 FLOP; more flexible criteria; operator notice; a one-year grace-period extension to be announced by late January."
+   },
+   {
+    "name": "Data Law Note — Guide to the AI training exception (PIPA Articles 28-12 to 28-15)",
+    "date": "2026-12-23",
+    "url": "https://datalaw.kr/guides/pipa-ai-training-exception/",
+    "note": "Act No. 21910 promulgated Sep 8, 2026, effective Mar 9, 2027; exception for using personal data beyond its original purpose for AI training with PIPC deliberation; enforcement decree draft noticed Nov 23, 2026 (comments to Jan 4, 2027)."
+   }
+  ]
+ },
+ {
   "id": "ecommerce-dkx-otp-6-20270101",
   "category": "trade",
   "title": "Overseas shopping hits 185.94 million parcels — the customs manifest switches to DKX today",
