@@ -1316,3 +1316,42 @@ button.pc-q:focus-visible{outline:2px solid var(--accent-deep);outline-offset:2p
 .seo-intro-p{margin-top:9px;max-width:860px;color:var(--ink-3);font-size:14px;line-height:1.78}
 body.is-filtered .seo-intro{display:none}
 @media (max-width:640px){.seo-intro{padding-bottom:16px}.seo-intro-p{font-size:13.5px}}
+
+/* =========================================================
+   2026-12-31 모바일 헤더 컴팩트 — 390px 첫 화면에 히어로 노출
+   · 상단 유틸리티 바: 한 줄 고정 · 언어 전환기(KO/EN/CN/JP)와 VOL. 01 잘림·줄바꿈 방지
+   · 마스트헤드·티커·SEO 소개문의 세로 여백을 줄여 첫 화면에 기사 제목이 보이게
+   ========================================================= */
+/* 태블릿(≤900px)까지: 상단 바를 한 줄로 고정 — 언어 전환기·VOL. 01 잘림·줄바꿈 방지.
+   좁은 폭에서는 설명 태그(.opt)를 접어 자리를 내줍니다. */
+@media (max-width:900px){
+  .topbar .container{min-height:32px;gap:8px;flex-wrap:nowrap}
+  .topbar .tb-left{min-width:0;gap:8px}
+  .topbar .tb-left #today-date{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .topbar .tb-right{flex:0 0 auto;gap:8px}
+  .topbar .tb-right .opt{display:none}
+  .topbar .tb-right [data-site="brand.issue"]{white-space:nowrap;flex:0 0 auto}
+  .topbar .lang-switch{flex:0 0 auto}
+}
+@media (max-width:680px){
+  .topbar .container{min-height:30px;font-size:10.5px}
+
+  .masthead{padding:9px 0 8px}
+  .brand{gap:5px}
+  .brand .name{font-size:clamp(24px,7.6vw,30px)}
+  .brand .sub{font-size:10.5px;gap:6px}
+  .brand .sub b{flex:0 0 auto;white-space:nowrap}
+  .icon-btn{width:34px;height:34px}
+  .ticker-item{font-size:11.5px;padding:7px 14px}
+  .ticker-item::after{margin-left:12px}
+  .home{padding-top:14px}
+  .seo-intro{padding-bottom:12px}
+  .seo-intro-t{font-size:18px}
+  .seo-intro-p{font-size:13px;line-height:1.62;margin-top:6px}
+  .hero{gap:16px}
+}
+/* 390px 폭: 'INDEPENDENT' 태그와 구분선을 접어 날짜·언어 전환기·VOL. 01이 한 줄에 들어가게 */
+@media (max-width:520px){
+  .topbar .tb-left .live,
+  .topbar .tb-left .tb-sep{display:none}
+}

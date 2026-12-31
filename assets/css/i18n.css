@@ -20,7 +20,9 @@
 .lang-switch a:focus-visible{outline:2px solid var(--accent,#b3261e);outline-offset:-2px}
 
 @media (max-width:720px){
+  .lang-switch{flex:0 0 auto}
   .lang-switch a{padding:4px 5px;font-size:9px;letter-spacing:.06em}
+  .lang-switch a{flex:0 0 auto}
   .topbar .tb-right .opt{display:none}
 }
 

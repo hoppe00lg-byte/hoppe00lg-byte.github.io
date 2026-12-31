@@ -80,9 +80,12 @@ body.ib-has-fs:not(.ib-fs-rail).ib-has-chat .to-top {
   bottom: calc(62px + 14px + 56px + 10px + env(safe-area-inset-bottom));
 }
 
-/* ---------- 모바일(≤768px): 초컴팩트 — 높이 30px·글자 11px·아이콘 12px ---------- */
+/* ---------- 모바일(≤768px): 초컴팩트 — 높이 30px·글자 11px·아이콘 12px ----------
+   · 2026-12-31: 구글 애드센스 하단 앵커 광고(약 50~60px)와 겹치지 않도록
+     구독 버튼을 화면 바닥에서 84px 위로 올립니다. (광고 코드·표시는 건드리지 않음)
+   · 앵커 광고가 없는 기기에서도 오른쪽 아래에 그대로 떠 있습니다. */
 @media (max-width: 768px) {
-  .ib-cf { right: 12px; bottom: 10px; }
+  .ib-cf { right: 12px; bottom: calc(84px + env(safe-area-inset-bottom)); }
 
   .ib-cf-launch {
     min-width: 0;
@@ -94,7 +97,7 @@ body.ib-has-fs:not(.ib-fs-rail).ib-has-chat .to-top {
   .ib-cf-launch svg { width: 12px; height: 12px; margin-top: 0; }
   .ib-cf-launch-txt { font-size: 11px; }
 
-  body.ib-has-chat .to-top { right: 12px; bottom: calc(10px + 30px + 8px); }
+  body.ib-has-chat .to-top { right: 12px; bottom: calc(84px + 30px + 8px + env(safe-area-inset-bottom)); }
 
   /* 좁은 화면에서는 하단 공유 바(높이 약 61px)가 있어 바 위로 8px만 띄웁니다 */
   body.ib-has-fs:not(.ib-fs-rail) .ib-cf {

@@ -213,3 +213,33 @@ html[lang="ja"] .nav-panel a{font-size:12.5px;letter-spacing:0}
   .nav .nav-top{font-size:11px;letter-spacing:-.05em}
   .nav-caret{display:none}
 }
+
+/* ---- 2026-12-31 좁은 모바일(≤600px): 6개 메뉴를 가로 스크롤 한 줄로 ----
+   기존 2칸×3줄(약 110px)을 한 줄(약 40px)로 접어 390px 첫 화면에 히어로가 보이게 합니다.
+   드롭다운 패널은 예전처럼 .nav-wrap 기준(전체 폭)으로 펼쳐집니다. */
+@media (max-width:600px){
+  .nav-wrap .container{padding-right:0;gap:0}
+  .nav#site-nav,
+  .nav{
+    display:flex;flex-wrap:nowrap;align-items:center;gap:2px;
+    flex:1 1 auto;min-width:0;width:auto;
+    overflow-x:auto;overflow-y:hidden;scrollbar-width:none;-ms-overflow-style:none;
+    -webkit-overflow-scrolling:touch;
+    padding-right:var(--pad,18px);
+  }
+  .nav#site-nav::-webkit-scrollbar,
+  .nav::-webkit-scrollbar{display:none}
+  .nav-group{display:flex;flex:0 0 auto;position:static}
+  .nav .nav-top{
+    width:auto;height:auto;padding:11px 8px 10px;
+    font-size:12.5px;letter-spacing:-.02em;white-space:nowrap;justify-content:center;
+    border-top:0;
+  }
+  html[lang="en"] .nav .nav-top{font-size:12px}
+  html[lang="zh-Hans"] .nav .nav-top,
+  html[lang="zh"] .nav .nav-top,
+  html[lang="ja"] .nav .nav-top{font-size:12.5px}
+  .nav-group:nth-child(-n+3) .nav-top{border-top:0}
+  .nav .nav-top::after{left:8px;right:8px;bottom:0}
+  .nav-panel{left:0;width:100%}
+}
