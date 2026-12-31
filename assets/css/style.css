@@ -1355,3 +1355,12 @@ body.is-filtered .seo-intro{display:none}
   .topbar .tb-left .live,
   .topbar .tb-left .tb-sep{display:none}
 }
+
+/* 2026-12-31 애드센스 수동 배치 슬롯 — 헤더·히어로·첫 화면은 건드리지 않고
+   기사 목록 하단(홈)·본문 하단(기사)에만 들어갑니다. 390px에서도 가로 넘침 0. */
+.ib-ad-slot{display:block;width:100%;max-width:100%;margin:28px auto;padding:0;overflow:hidden;clear:both;text-align:center}
+.ib-ad-slot .ib-ad-label{display:block;margin-bottom:6px;font-family:var(--mono);font-size:10px;font-weight:600;letter-spacing:.16em;line-height:1.2;color:var(--ink-3);text-transform:uppercase}
+.ib-ad-slot .adsbygoogle{display:block;width:100%;max-width:100%;margin:0 auto}
+.ib-ad-slot::after{content:"";display:block;clear:both}
+@media (max-width:680px){.ib-ad-slot{margin:22px auto}}
+.grid > .ib-ad-slot{grid-column:1/-1}

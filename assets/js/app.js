@@ -2742,6 +2742,35 @@
     } catch (e) { return false; }
   }
 
+  /* 2026-12-31 수동 애드센스 슬롯 — 자동 광고 OFF 뒤 기사 본문 하단(팩트체크·출처·작성자 박스 아래),
+     관련 기사 위에만 반응형 디스플레이 1개를 둡니다. 홈 슬롯은 index.html 정적 마크업에 있습니다. */
+  var IB_AD_CLIENT = 'ca-pub-7853253075143438';
+  var IB_AD_SLOT_HOME = '1156853626';
+  var IB_AD_SLOT_ARTICLE = '5928943350';
+  var homeAdEl = null;
+  function manualAdHTML(slot) {
+    return '<div class="ib-ad-slot" role="complementary" aria-label="Advertisement">' +
+      '<span class="ib-ad-label">ADVERTISEMENT</span>' +
+      '<ins class="adsbygoogle" style="display:block" data-ad-client="' + IB_AD_CLIENT + '" data-ad-slot="' + slot + '" data-ad-format="auto" data-full-width-responsive="true"></ins>' +
+      '</div>';
+  }
+
+  /* 홈 슬롯은 index.html 의 #ib-ad-home(기사 목록 끝)에서 시작해, 렌더가 끝나면
+     기사 카드 6장 뒤(목록 중간)로 옮깁니다. 첫 화면·히어로·헤더보다 훨씬 아래입니다. */
+  function placeHomeAd() {
+    var grid = $('#latest-grid');
+    if (!grid) return;
+    if (!homeAdEl) homeAdEl = document.getElementById('ib-ad-home');
+    if (!homeAdEl) {
+      var holder = document.createElement('div');
+      holder.innerHTML = manualAdHTML(IB_AD_SLOT_HOME);
+      homeAdEl = holder.firstChild;
+    }
+    var cards = grid.children;
+    if (cards.length > 6) grid.insertBefore(homeAdEl, cards[6]);
+    else grid.parentNode.insertBefore(homeAdEl, grid.nextSibling);
+  }
+
   function mountAdsense() {
     var slots = $$('.adsbygoogle');
     if (!slots.length) return;
@@ -3053,6 +3082,7 @@
         : '<div class="empty" style="grid-column:1/-1"><h3>해당하는 리포트가 없습니다</h3><p>다른 검색어를 입력하거나 <a href="' + UH() + '" style="color:var(--accent)">전체 리포트</a>를 둘러보세요.</p></div>';
     }
 
+    placeHomeAd();
     var note = $('#editor-note');
     if (note) {
       var en = state.site.editorNote;
@@ -3285,6 +3315,7 @@
             '<div class="tip-box"><p><b>이어지는 단서가 있나요?</b> 기사에 대한 정정 요청이나 추가 제보를 보내 주세요. 제보자의 신원은 공개하지 않습니다.</p>' +
               '<a class="btn btn-sm btn-ghost" href="' + U('contact.html#tip') + '">제보하기</a></div>' +
           '</div>' +
+          manualAdHTML(IB_AD_SLOT_ARTICLE) +
           channelBlockHTML('article') +
           funnelHTML(a) +
           '<section class="comments" id="comments" aria-label="기사 댓글" hidden></section>' +

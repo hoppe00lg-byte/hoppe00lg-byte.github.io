@@ -443,6 +443,20 @@ def related_block(site, a, lang="ko"):
             '<div class="grid grid-3">' + "".join(cards) + '</div></section>')
 
 
+# 2026-12-31 애드센스 수동 배치 — 자동 광고 OFF 뒤 기사의 본문 하단(팩트체크·출처·작성자 박스 아래)에만
+# 반응형 디스플레이 1개. 헤더·히어로·첫 화면과 겹치지 않습니다. app.js 의 manualAdHTML 과 같은 마크업.
+AD_CLIENT = "ca-pub-7853253075143438"
+AD_SLOT_ARTICLE = "5928943350"
+
+
+def manual_ad_block(slot=AD_SLOT_ARTICLE):
+    return ('<div class="ib-ad-slot" role="complementary" aria-label="Advertisement">'
+            '<span class="ib-ad-label">ADVERTISEMENT</span>'
+            f'<ins class="adsbygoogle" style="display:block" data-ad-client="{AD_CLIENT}" '
+            f'data-ad-slot="{slot}" data-ad-format="auto" data-full-width-responsive="true"></ins>'
+            '</div>')
+
+
 def article_html(site, a, lang="ko"):
     """#article-root 안에 미리 그려 둘 기사 본문(JS 없이도 읽히는 정적 HTML)."""
     base = _base(site)
@@ -489,6 +503,7 @@ def article_html(site, a, lang="ko"):
         f'<p>{esc(a.get("disclaimer") or "")}</p></div></div>'
         f'<div class="tip-box"><p><b>{esc(t["investigate"])}</b> {esc(t["tip"])}</p>'
         f'<a class="btn btn-sm btn-ghost" href="../contact.html#tip">{esc(t["tip_cta"])}</a></div></div>'
+        + manual_ad_block()
         + next_path_block(a, lang)
         + related_block(site, a, lang)
         + "</div>"
