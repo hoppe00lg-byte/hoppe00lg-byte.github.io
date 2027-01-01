@@ -1,0 +1,632 @@
+{
+  "articleId": "river-ai-266t-750m-open-weights-20270101",
+  "sourceHash": "ed4c2ecbdbd2",
+  "generatedAt": "2027-01-02T00:45:00+09:00",
+  "lang": [
+    "en",
+    "zh",
+    "ja"
+  ],
+  "note": "en·zh·ja 수기 번역 (2027-01-01, AI·테크팀). 기계번역 미사용.",
+  "en": {
+    "title": "Four people, 60 days, $7.5 million — 2.66T parameters, zero independent checks",
+    "deck": "River AI released River-1-Base, a 2.66-trillion-parameter open-weight foundation model, on December 31. The company puts the training run at $7.5 million (about 9.94 billion won) with a team of four. This article examines what the figure leaves out and sets it against MSIT's 9.42-trillion-won AI budget for 2027.",
+    "summary": [
+      "River AI released River-1-Base, a 2.66-trillion-parameter open-weight model, on December 31, 2026. The company estimates the training run at $7.5 million (9.94 billion won at 1,325.9 won per dollar).",
+      "The company says four people trained it in 60 days on 2,304 GB300s. Every score is the company's own, with no independent reproduction yet.",
+      "The weights are free, but the license requires 'River' in downstream model names. Dokpamo's 40-billion-won rent for 1,000 B200s over six months is about four times $7.5 million."
+    ],
+    "tags": [
+      "River AI",
+      "River-1-Base",
+      "open weights",
+      "2.66 trillion parameters",
+      "$7.5 million",
+      "AI training cost",
+      "MoE",
+      "sparsity",
+      "Dokpamo",
+      "Frontier AI",
+      "AI budget",
+      "license",
+      "foundation model",
+      "January 1 2027",
+      "AI chips"
+    ],
+    "author": "Insight Brief Editorial",
+    "authorRole": "AI & Tech Team",
+    "sources": [
+      {
+        "name": "River AI — Introducing River-1-Base: Beyond Frontier Efficiency (announcement)",
+        "date": "2026-12-31",
+        "url": "https://river.ai/river-1-base",
+        "note": "2.66T total, 52.8B active, 50.4x sparsity, 1M context; 62 layers, 1,536 experts (top-16), 2 shared, Engram 234.98B; 15.42T tokens, 4.88e24 FLOPs; 2,304 GB300s, MFU 57.3%, goodput 97.7%; 1.38M GPU-hours at an example $5.45/hr, about $7.5M (about $6M steady state); 4 people, about 60 days; private eval set of 2,000 items, BPB and downstream tables; limits (25.5% dormant in first 20 layers, behind on SimpleQA, TriviaQA, non-English)."
+      },
+      {
+        "name": "Hugging Face — riverai-org/River-1-Base model card",
+        "date": "2026-12-31",
+        "url": "https://huggingface.co/riverai-org/River-1-Base",
+        "note": "Base checkpoint after pretraining, not a chat model (BOS 128000); 62 layers, 1,048,576 context, vocab 128,256; 254 shards, 4,957.64 GiB / 5.32 TB in BF16; Engram 437.1 GiB / 469.3 GB host DRAM, GPU HBM about 1.71 TiB / 1.88 TB (NVFP4/MXFP8, EP16)."
+      },
+      {
+        "name": "Hugging Face — River-1-Base LICENSE (River Open Model License Agreement)",
+        "date": "2026-12-31",
+        "url": "https://huggingface.co/riverai-org/River-1-Base/blob/main/LICENSE",
+        "note": "Effective 2026-12-31; commercial use, research, fine-tuning, RL, distillation and redistribution allowed; Section 10 requires 'River' in the name of externally released AI models; Section 11 acceptable-use policy."
+      },
+      {
+        "name": "Hugging Face — River-1-Base commit history",
+        "date": "2026-12-31",
+        "url": "https://huggingface.co/riverai-org/River-1-Base/commits/main",
+        "note": "Three commits, including two license changes on the day of release."
+      },
+      {
+        "name": "Hugging Face — initial commit: River-1 Permissive Model License",
+        "date": "2026-12-31",
+        "url": "https://huggingface.co/riverai-org/River-1-Base/commit/5cda25dec1406aad29c73dbe2c087a0ec05225ba",
+        "note": "Short permissive license; public derivatives must include 'River' in the model name (e.g. River-1-Base-Instruct)."
+      },
+      {
+        "name": "Hugging Face — second commit: River-1 Open Model License Agreement",
+        "date": "2026-12-31",
+        "url": "https://huggingface.co/riverai-org/River-1-Base/commit/ddbd2d063c14c2d8f905eba3088f02e3214776cc",
+        "note": "Clause 2.2.1 tightened: the name of any such AI model must begin with 'River-1'."
+      },
+      {
+        "name": "Hugging Face — final commit: River Open Model License Agreement (#2)",
+        "date": "2026-12-31",
+        "url": "https://huggingface.co/riverai-org/River-1-Base/commit/89ec1a28776df17cd27a4289a83b4ff00e93e298",
+        "note": "Section 10 changed to including 'River'; Section 11 acceptable-use policy added."
+      },
+      {
+        "name": "River AI — River AI raises $1.1B across Series Seed and Series A",
+        "date": "2026-08-11",
+        "url": "https://river.ai/series-seed-series-a-funding",
+        "note": "$1.1B seed and Series A led by General Catalyst and AMP PBC, with Nvidia, AMD Ventures, Y Combinator and Temasek; CEO Igor Babuschkin."
+      },
+      {
+        "name": "River AI — Introducing River AI",
+        "date": "2026-06-10",
+        "url": "https://river.ai/introducing-river-ai",
+        "note": "Igor Babuschkin (DeepMind, OpenAI, xAI) founds River; open weights and personally owned AI."
+      },
+      {
+        "name": "X — Igor Babuschkin post",
+        "date": "2026-12-31",
+        "url": "https://x.com/ibab/status/2138700042487873969",
+        "note": "Quote: trained in a few weeks on hardware costing less than $8M, still plenty of room to optimize (quoted by The Decoder); HTTP 200 via curl, text checked through coverage."
+      },
+      {
+        "name": "X — River AI post",
+        "date": "2026-12-31",
+        "url": "https://x.com/river_ai_inc/status/2138699333369495631",
+        "note": "Release post for River-1-Base."
+      },
+      {
+        "name": "The Decoder (Matthias Bastian) — Four people, a few weeks, and under $8 million in hardware",
+        "date": "2027-01-01",
+        "url": "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/",
+        "note": "CEO X quotes; 4 people, 2,304 GB300s, Rust training software; post-training under way, next run started with more compute; $1.1B raised in August."
+      },
+      {
+        "name": "Euronews (Nela Heidner) — Four people, 60 days: Could this new AI model challenge the tech giants?",
+        "date": "2027-01-01",
+        "url": "https://www.euronews.com/2027/01/01/four-people-60-days-could-this-new-ai-model-challenge-the-tech-giants",
+        "note": "California-based; 4 people, about 60 days, $7.5M in computing; 5.32 TB; about half the compute of DeepSeek-V4-Pro-Base; not a conversational assistant."
+      },
+      {
+        "name": "SiliconANGLE (Maria Deutscher) — River AI releases cutting-edge River-1-Base model developed in 60 days",
+        "date": "2026-12-31",
+        "url": "https://siliconangle.com/2026/12/31/river-ai-releases-cutting-edge-river-1-base-model-developed-in-60-days/",
+        "note": "60-day development, 1.38M GPU-hours, about $7.5M."
+      },
+      {
+        "name": "University 365 (Martin Swartz) — River-1-Base: a 2.66-Trillion-Parameter Open-Weight Base Model",
+        "date": "2027-01-01",
+        "url": "https://www.university-365.com/post/river-ai-river-1-base",
+        "note": "Three license commits, not OSI-approved; 254 shards 5.32 TB; 469.3 GB host; 1.88 TB GPU; no arXiv report; not on OpenRouter or River's inference price list; 25.5% dormant in first 20 layers; behind on Paloma100 and SimpleQA; no independent eval."
+      },
+      {
+        "name": "TechMeasured — River AI's River-1-Base: the claims and limits",
+        "date": "2027-01-01",
+        "url": "https://techmeasured.com/ai/river-ai-river-1-base-2-66t-open-weights-7-5m-60-days-benchmarks-license-limits",
+        "note": "All benchmarks are the company's own; no independent result at release."
+      },
+      {
+        "name": "Startup Fortune (Julian Lim) — River AI says four people built a 2.66 trillion parameter model for $7.5M",
+        "date": "2027-01-01",
+        "url": "https://startupfortune.com/river-ai-says-four-people-built-a-266-trillion-parameter-model-for-75m/",
+        "note": "$7.5M is a rental estimate for one training run; excludes salaries and prior experiments."
+      },
+      {
+        "name": "i10X News (Christopher Ort) — River-1-Base benchmarks, license and hardware needs",
+        "date": "2026-12-31",
+        "url": "https://i10x.ai/news/river-1-base-open-weight-model-license-benchmarks",
+        "note": "Downstream benchmark table vs DeepSeek-V4-Pro-Base; the 'River-1' prefix clause; DeepSeek-V4 Pro is MIT."
+      },
+      {
+        "name": "Neural Brew — River-1-Base: 2.66-trillion-parameter open base model that needs nearly 1.9 TB of GPU memory",
+        "date": "2027-01-01",
+        "url": "https://neuralbrew.ai/en/articles/2027/01/river-ai-river-1-base-open-weights-2-66-trillion-gpu-cost-license/",
+        "note": "Reads Section 10 as covering models distilled from outputs; no independent evaluation."
+      },
+      {
+        "name": "GPUJournal — River AI releases River-1-Base: 2.66T open weights",
+        "date": "2026-12-31",
+        "url": "https://gpujournal.ai/story/river-1-base-open-weights-dec-31",
+        "note": "4 people, 60 days, 2,304 GB300s, 57.3% MFU, 97.7% goodput, 1.38M GPU-hours, about $7.5M; cost shifts from pretraining to post-training."
+      },
+      {
+        "name": "DeepSeek-AI — DeepSeek-V3 Technical Report (arXiv:2412.19437)",
+        "date": "2024-12-27",
+        "url": "https://arxiv.org/abs/2412.19437",
+        "note": "671B total, 37B active, 14.8T tokens; 2.788M H800 GPU-hours in total, $5.576M assuming $2/hr; excludes prior research and architecture experiments."
+      },
+      {
+        "name": "Sanhak News (Lee Dong-gyu) — Ministry pours 9.4 trillion won into AI... three Dokpamo teams get 1,000 B200s",
+        "date": "2026-08-29",
+        "url": "https://www.sanhaknews.kr/news/articleView.html?idxno=21652",
+        "note": "Dokpamo second evaluation: Upstage, SK Telecom, LG AI Research; B200 768 to 1,000 per team; about 40 billion won per team for six months, 120 billion won for three (government estimate); best AAII 47."
+      },
+      {
+        "name": "ZDNet Korea — Government bets 5.6 trillion won on independent AI... 10,000 more GPUs",
+        "date": "2026-09-01",
+        "url": "https://zdnet.co.kr/view/?no=20260901094137",
+        "note": "2027 budget: 5,593.7 billion won for top-tier AI models and technology; GPU expansion 3,850 billion won (9,704 chips including Vera Rubin); data from 30 billion to 800 billion won; Dokpamo three teams get 1,000 B200s each."
+      },
+      {
+        "name": "Yonhap — [AI Prism] A 9.4-trillion-won AI bet",
+        "date": "2026-09-04",
+        "url": "https://www.yna.co.kr/view/AKR20260904158500017",
+        "note": "MSIT AI budget 9,421.1 billion won (+84.3%); Deputy PM Bae Kyung-hoon: 10,000 Vera Rubin GPUs cost about 3.5 trillion won."
+      },
+      {
+        "name": "MoneyToday (Koo Ja-yoon, Kim Hoon-nam) — Korea enters the AI hegemony race",
+        "date": "2026-12-30",
+        "url": "https://www.mt.co.kr/tech/2026/12/31/2026123017160551684",
+        "note": "Frontier AI: 4,645 billion won government equity, at least 11,612.5 billion won public-private, 2 trillion parameters or more, contest in March, launch in July."
+      },
+      {
+        "name": "AI Times (Park Hyun-jin) — Korea solidifies third place behind the U.S. and China: three Dokpamo teams advance",
+        "date": "2026-08-18",
+        "url": "https://www.aitimes.kr/news/articleView.html?idxno=41486",
+        "note": "All four Dokpamo models scored 31+ on AAII, best 47 (6th among open-weight models); A.X K2 97.1% on MathArena AIME 2026; K-EXAONE 2.0 9th on non-hallucination."
+      },
+      {
+        "name": "Yonhap — Won/dollar closes the year at 1,325.9",
+        "date": "2026-12-31",
+        "url": "https://www.yna.co.kr/view/AKR20261231126600002",
+        "note": "Won/dollar closed at 1,325.9 at 15:30, down 7.1 won from the previous session."
+      },
+      {
+        "name": "Digital Today (Son Seul-gi) — Dokpamo support unchanged... Frontier AI separate contest as early as December",
+        "date": "2026-10-05",
+        "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=704801",
+        "note": "Dokpamo third round runs to end-January 2027, final two teams in February; about 29,000 B200-equivalent GPUs for government use in 2027; Frontier AI is a separate project."
+      }
+    ],
+    "factCheck": {
+      "title": "Fact check & sources",
+      "note": "Checked against primary materials (company blog, Hugging Face model card, license and commit history), reporting, the DeepSeek-V3 technical report and Korean and foreign government and press materials: (1) River AI, 'Introducing River-1-Base' (Dec 31, 2026): 2.66T (2,661.50B) total parameters, 52.8B active, 50.4x sparsity, 1,048,576 native context; 62 latent-MoE layers (1,536 experts, top-16, 2 shared); 234.98B Engram conditional memory (0.31B active; layers 1 and 30); 15.42T tokens, 4.88e24 FLOPs; curriculum 14.05T at 16K, 1.19T at 262K, 178B cooldown at 1M; 2,304 GB300s, BF16-equivalent MFU 57.3% (peak 57.7%), 24-hour median goodput 97.7%; about 1.38M GB300 GPU-hours at an example $5.45/hr, about $7.5M (about $6M at steady state); team of 4, about 60 days; neuron revival in four waves 269.6B, dormancy 18.0% to 8.8%, 25.5% of SwiGLU units in the first 20 layers still dormant. Private Eval Set (Dec 2026) of 2,000 items; OSS NewFiles n=444 BPB: River-1-Base 0.1856, Kimi K3.1 Pro (recovered) 0.2057, Inkling-2-Small (recovered) 0.2176, DeepSeek-V4 Pro Base 0.2413. Downstream: SWE-bench Verified Func 59.91% vs 44.40% (River-0 43.97%), Aider Polyglot 50.22 vs 48.44, MATH 4-shot 82.18 vs 71.24, GPQA Diamond 57.07 vs 51.52, MMLU-Pro 74.34 vs 71.98, LongBench-v2 50.50 vs 47.71, HumanEval+ raw 64.63 vs River-0 67.07, BigCodeBench Hard raw 34.46 vs River-0 35.14, Paloma100 Micro 0.2256 vs DeepSeek 0.2237 and recovered Kimi 0.2051. (2) Hugging Face model card: base checkpoint, not a chat model (BOS 128000); 254 shards, 4,957.64 GiB / 5.32 TB in BF16; Engram tables 437.1 GiB / 469.3 GB in host CPU DRAM, GPU HBM about 1.71 TiB / 1.88 TB (NVFP4/MXFP8, EP16). (3) License: River Open Model License Agreement, effective Dec 31, 2026; commercial use, research, fine-tuning, RL, distillation and redistribution allowed; Section 10 requires 'River' in the name of externally released AI models; Section 11 acceptable-use policy; three commits: 5cda25d River-1 Permissive Model License ('River' in the name), ddbd2d0 clause 2.2.1 requiring the name to begin with 'River-1', 89ec1a2 Section 10 requiring 'River'; not OSI-approved (University 365). (4) Company and people: 'Introducing River AI' June 10, 2026; $1.1B seed and Series A on Aug 11, 2026 (General Catalyst and AMP PBC led; Nvidia, AMD Ventures, Y Combinator, Temasek); CEO Igor Babuschkin (xAI co-founder; DeepMind and OpenAI). (5) Independent evaluation: none as of Jan 1, 2027 (TechMeasured, University 365); no arXiv technical report and not on OpenRouter or River's public inference price list (University 365); post-training under way and the next run started (The Decoder). (6) DeepSeek-V3: 671B total, 37B active, 14.8T tokens, 2.788M H800 GPU-hours, $5.576M at $2/hr (excludes prior research and architecture experiments). (7) Korea: Dokpamo three teams (Upstage, SK Telecom, LG AI Research) with 1,000 B200s each; about 40 billion won per team for six months, 120 billion won for three (government estimate, Sanhak News, Aug 29, 2026); MSIT 2027 AI budget 9,421.1 billion won (+84.3%), 5,593.7 billion won for top-tier AI models and technology, 3,850 billion won for GPUs, 800 billion won for data; Frontier AI government equity 4,645 billion won, 2 trillion parameters or more, July 2027 launch target; best Dokpamo AAII 47 (Aug 18, 2026), A.X K2 97.1% on AIME 2026; 2027 GPU pool about 29,000 B200-equivalents (Oct 5, 2026). (8) Editor's arithmetic: $7.5M x 1,325.9 won = about 9.94 billion won; 1.38M / 2,304 = 599 hours (about 25 days); 40 billion / 9.944 billion = about 4.0x; 40 billion / (1,000 x 4,380 hours) = 9,132 won per GPU-hour, about $6.89. (9) Limits: all benchmarks are the company's own runs on an unpublished evaluation set; Kimi and Inkling are LoRA recoveries; token counts for Kimi and Amazon Ergo are assumed at 500 tokens per active parameter."
+    },
+    "cover": {
+      "label": "AI & TECH · River AI releases 2.66-trillion-parameter open weights",
+      "word": "2.66 trillion"
+    },
+    "body": "2.66 trillion parameters built by four people in 60 days for $7.5 million (about 9.94 billion won at 1,325.9 won per dollar). That is the claim behind River-1-Base, the open-weight foundation model that the U.S. company River AI released on December 31. But the $7.5 million is an estimate of GPU rent for one run, and every score on the report card was graded by the company itself. This article examines what the price tag leaves out and compares the run with the 9.42 trillion won AI budget of Korea's Ministry of Science and ICT for 2027.\n\n![A data center aisle lined with black server racks. One person points at a bundle of orange fiber-optic cables at an open rack while four colleagues, one holding a laptop, lean in to look. Overcast daylight comes through a window at the end of the aisle; green status lights glow on the racks, and there is no lettering or logo on the equipment or walls.](assets/img/articles/river-ai-266t-750m-open-weights-20270101.jpg)\n\n## $7.5 million is the rent for one training run\n\nRiver AI published River-1-Base on its blog and on Hugging Face on December 31 (local time). It has 2.66 trillion total parameters, 52.8 billion active parameters per token and a native one-million-token context. Training used 2,304 Nvidia GB300 GPUs, and the company says a team of four finished the work from design to training in about 60 days. River AI, which came out of stealth in June 2026, raised $1.1 billion in a seed and Series A round on August 11; co-founder and CEO Igor Babuschkin is a co-founder of xAI and worked at Google DeepMind and OpenAI.\n\nThe company reports about 1.38 million GB300 GPU-hours of training. At its example rental rate of $5.45 per hour that is about $7.5 million, or about $6 million at steady-state speed. At the Seoul foreign exchange close of 1,325.9 won per dollar on December 31, $7.5 million is about 9.94 billion won (editor's calculation). It is an estimate of GPU rent for a single run; salaries, prior architecture experiments, data, evaluation and post-training are not included. Dividing 1.38 million hours by 2,304 GPUs gives 599 hours, about 25 days; the rest of the period went to architecture experiments and to writing the Rust and CUDA training engine and communication library from scratch.\n\n> \"Our model was trained in a few weeks on hardware that costs less than $8 million, and there's still plenty of room to optimize.\"\n> — Igor Babuschkin, co-founder and CEO, River AI, on X, December 31, 2026 (quoted by The Decoder)\n\nFor comparison, DeepSeek-V3 (December 2024) took 2.788 million H800 GPU-hours on 2,048 H800s, or $5.576 million at an assumed $2 per hour. It is an estimate made the same way, but the chip generation and the hourly rate differ, so the two figures alone cannot rank the two runs.\n\n| Item | River-1-Base | DeepSeek-V3 (reference) |\n| --- | --- | --- |\n| Total / active parameters | 2.66T / 52.8B | 671B / 37B |\n| Training tokens | 15.42T | 14.8T |\n| GPUs | 2,304 GB300 | 2,048 H800 |\n| GPU use | About 1.38M GPU-hours | 2.788M GPU-hours |\n| Rate assumed for cost | $5.45 per hour (example) | $2 per hour (assumed) |\n| Reported training cost | About $7.5M | $5.576M |\n| Left out of the figure | Salaries, prior experiments, data, evaluation, post-training | Prior research, architecture experiments |\n\n## 2.66 trillion parameters, but only 52.8B per token\n\nAll 62 layers of River-1-Base are sparse latent Mixture-of-Experts blocks; there is no dense layer. Each layer holds 1,536 experts, of which only the top 16 plus two shared experts compute for each token. The model therefore has 2.66 trillion parameters but computes with 52.8 billion per token, a sparsity ratio of 50.4 times. The company calls it the highest sparsity of any public autoregressive foundation model.\n\nLayers 1 and 30 add 235 billion parameters of \"Engram\" conditional memory, tables hashed by 2-, 3- and 4-gram lookups. Attention alternates 46 local sliding-window layers with 16 global projected-MLA layers in a 3:1 mix. Training moved from 14.05 trillion tokens at 16K context to 262K and then 1M, reaching a native million-token context without YaRN.\n\nBy the company's measurement, the run sustained a model FLOPs utilization of 57.3% (57.7% peak) and a 24-hour median goodput of 97.7% on 2,304 GB300s. In the company's comparison table, Llama 3.1 405B is 40.0% on 16,384 H100s and DeepSeek-V3 is 35.0% on 2,048 H800s. River says it revived dormant experts in four waves and recovered 269.6 billion parameters, while 25.5% of SwiGLU units in the first 20 layers stayed dormant to the end.\n\n| Model | Total / active | Total to active | Published MFU |\n| --- | --- | --- | --- |\n| River-1-Base | 2.66T / 52.8B | 50.4x | 57.3% (GB300) |\n| DeepSeek-V4.1 Flash | 749B / 16B | 46.8x | - |\n| Inkling-2-Small | 594B / 17B | 34.9x | - |\n| DeepSeek-V4 Pro | 1.60T / 49B | 32.7x | - |\n| Kimi K3.1 Pro | 2.78T / 104B | 26.9x | - |\n| Qwen3.8-Max | 2.40T / 95B | 25.3x | - |\n| DeepSeek-V3 | 671B / 37B | 18.1x | About 35% (H800) |\n| Nvidia Nemotron 3 Ultra | 550B / 55B | 10.0x | - |\n\n## Ahead on the scorecard, graded by the company itself\n\nThe first line of the report card is loss. The company built a \"Private Eval Set (December 2026)\" of 2,000 open-source code files and arXiv papers published after the training cutoff of every model compared, and scored them in bits per byte (BPB, lower is better) at 4K context. On 444 new files, River-1-Base scored 0.1856, Kimi K3.1 Pro (recovered) 0.2057 and DeepSeek-V4 Pro Base 0.2413. It also led on downstream tasks, with SWE-bench Verified Func at 59.91% against 44.40% and MATH at 82.18% against 71.24%.\n\nBut the evaluation set is not public, and every score was run by the company. As of January 1, 2027 there was no independent reproduction. Kimi and Inkling-2-Small exist only as post-trained releases, so River fitted rank-16 LoRA adapters on 56 MB of text and code and labelled the results \"recovered\". Only the comparison with DeepSeek-V4 Pro Base (49B active, 33T tokens), whose figures are public, holds up arithmetically as half the compute.\n\nRiver also lists the columns it loses. HumanEval+ raw at 64.63% and BigCodeBench Hard raw at 34.46% were below its own predecessor River-0 (67.07% and 35.14%), and Paloma100 Micro at 0.2256 lost to recovered Kimi (0.2051) and DeepSeek (0.2237). It trails DeepSeek on SimpleQA and TriviaQA. The \"under $8 million\" figure is a hardware-cost assumption; as of January 1 there was no arXiv technical report, no OpenRouter listing and no place on River's public inference price list.\n\n| Benchmark | River-1-Base | DeepSeek-V4 Pro Base | River-0-Base |\n| --- | --- | --- | --- |\n| SWE-bench Verified Func (execution) | 59.91% | 44.40% | 43.97% |\n| Aider Polyglot | 50.22% | 48.44% | 29.78% |\n| MATH 4-shot | 82.18% | 71.24% | 75.58% |\n| GPQA Diamond | 57.07% | 51.52% | 48.48% |\n| MMLU-Pro 5-shot | 74.34% | 71.98% | 73.19% |\n| LongBench-v2 256K | 50.50% | 47.71% | - |\n| HumanEval+ (raw) | 64.63% | 58.54% | 67.07% |\n| Paloma100 Micro (BPB, lower is better) | 0.2256 | 0.2237 | - |\n\n## The license changed three times on release day\n\nThe weights are open to anyone on Hugging Face: 254 safetensors shards, 4,958 GiB (5.32 TB) in 16-bit form. The 437 GiB (469 GB) of Engram tables are meant to sit in host CPU memory, and the rest takes about 1.71 TiB (1.88 TB) of GPU memory in NVFP4 and MXFP8 across 16-way expert parallelism. The model card states plainly that this is a base checkpoint after pretraining, not a chat model.\n\nThe license is the River Open Model License Agreement, effective December 31, 2026. It allows commercial use, research, fine-tuning, reinforcement learning, distillation and redistribution for organizations of any size. Section 10 requires any AI model released externally that was created, trained, fine-tuned or improved using the model, its derivatives or its outputs to include \"River\" in its name. Section 11 is a broad acceptable-use policy: do no harm, obey the law, respect guardrails. It is not an OSI-approved open-source license.\n\nThe Hugging Face commit history shows the license changed three times on release day. The first, the short River-1 Permissive Model License, required \"River\" in the name; the second, the River-1 Open Model License Agreement, tightened it so the name must begin with \"River-1\"; the third and current text went back to including \"River\" anywhere in the name and added the acceptable-use policy. Unlike DeepSeek-V4 Pro's MIT license, the conditions are broad. A company reading the contract should check which commit it is relying on.\n\n## Against Korea: $7.5 million and 40 billion won\n\nThe government is lending 1,000 Nvidia B200s each to three teams that passed the second evaluation of its \"Independent AI Foundation Model\" (Dokpamo) project: Upstage, SK Telecom and LG AI Research. The government estimates six months of rent at about 40 billion won per team (August 29, 2026). Against River's $7.5 million (about 9.94 billion won), half a year of GPU rent for one team is about four times the cost of one training run. Divided by 4,380 hours in six months, that is 9,132 won (about $6.89) per GPU-hour, more than River's assumed $5.45 for a GB300. The chips differ, so this is a conversion for scale only.\n\nThe Ministry of Science and ICT's 2027 AI budget is 9.42 trillion won, up 84.3%. It sets aside 5.59 trillion won for \"top-tier AI models and technology\", 3.85 trillion won for GPUs (about 10,000 Vera Rubin-class chips) and 800 billion won for data. A separate \"Frontier AI\" project, seeded with 4.65 trillion won of government equity, requires capacity for models of 2 trillion parameters or more. River has already released 2.66 trillion parameters for free.\n\nScores can be compared too. On August 18, 2026 all four Dokpamo team models scored 31 or higher on the Artificial Analysis Intelligence Index, with a best of 47, sixth among open-weight models. SK Telecom's A.X K2 shared the top score of 97.1% on MathArena AIME 2026. Dokpamo will finish its third evaluation at the end of January 2027 and pick two final teams in February; the government's 2027 GPU pool is about 29,000 B200-equivalents.\n\n| Item | Figure | Date and source |\n| --- | --- | --- |\n| River-1-Base training cost | About $7.5M, about 9.94 billion won | 2026-12-31, River AI; FX 1,325.9 won |\n| Dokpamo GPU rent per team (1,000 B200s, 6 months) | About 40 billion won (government estimate) | 2026-08-29, Sanhak News |\n| Dokpamo three-team rent | About 120 billion won (government estimate) | 2026-08-29, Sanhak News |\n| MSIT 2027 AI budget | 9.42 trillion won (+84.3% year on year) | 2026-09-04, Yonhap |\n| Top-tier AI models and technology | 5.59 trillion won | 2026-09-01, ZDNet Korea |\n| GPU expansion (10,000 Vera Rubin-class) | 3.85 trillion won | 2026-09-01, ZDNet Korea |\n| Best Dokpamo score (AAII) | 47 (6th among open-weight models) | 2026-08-18, AI Times |\n\n| Step | What to check today | Where |\n| --- | --- | --- |\n| 1 | The assumptions behind the training cost (rental rate, GPU hours, utilization) and what is excluded | Cost passages in the River blog and model card |\n| 2 | Whether the scorecard is the company's own or independent | Artificial Analysis, OpenRouter, arXiv |\n| 3 | The full license text and commit history: naming clause, acceptable use, redistribution conditions | LICENSE file and commit history on Hugging Face |\n| 4 | Whether it fits your servers: 5.32 TB checkpoint, 469 GB Engram in CPU memory, about 1.88 TB of GPU memory | Serving notes in the model card |\n| 5 | Test Korean and your own tasks separately: Paloma100 put it behind DeepSeek and Kimi | Your own evaluation set |\n\nThe figures in this article are matched to the River AI blog, the Hugging Face model card and license file released on December 31, 2026, the day's reports, the DeepSeek-V3 technical report and Korean and foreign government and press materials. Every benchmark was run by the company itself, and as of January 1, 2027 there is no independent reproduction. The $7.5 million figure uses an example rate of $5.45 per hour and excludes salaries, prior experiments, data, evaluation and post-training. The 1,325.9 won exchange rate and ratios such as four times or 9,132 won are editor's calculations; they change if the rate or the assumptions change. License and commit details are as found in the repository on January 1 and may change again.\n\n### Frequently asked questions\n\n**Q. Can I use River-1-Base as a chatbot right now?**\nA. No. The model card says this file is a base checkpoint after pretraining only. Instruction-following chat quality comes after post-training. As of January 1, 2027 the model was not on OpenRouter and not on River's public inference price list. To use it directly, you must post-train it or go through a fine-tuning service.\n\n**Q. Where do the $7.5 million, four people and 60 days come from?**\nA. The company reports about 1.38 million GB300 GPU-hours and multiplies them by an example rate of $5.45 per hour to get about $7.5 million (about $6 million at steady-state speed). It is a GPU-rent estimate that excludes salaries, prior experiments, data, evaluation and post-training. \"Four people in 60 days\" is the time from design to finished training; the actual GPU run, 1.38 million hours divided by 2,304 GPUs, is 599 hours, or about 25 days (editor's calculation).\n\n**Q. Was the top performance verified by an independent institution?**\nA. No. As of January 1, 2027 every score was run by River AI and there was no independent reproduction. The comparators Kimi K3.1 Pro and Inkling-2-Small exist only as post-trained models, so the company fitted LoRA adapters on the same data and used the \"recovered\" estimates. River also says it trails DeepSeek on Paloma100 Micro, SimpleQA and TriviaQA, and that its HumanEval+ raw score is below its predecessor.\n\n**Q. What does the license require? Is it really free?**\nA. The weights can be downloaded free by anyone, and commercial use, fine-tuning, reinforcement learning, distillation and redistribution are allowed. In return, any AI model released externally that uses the model or its outputs must include \"River\" in its name (Section 10), must respect the acceptable-use policy (Section 11), and redistribution must carry a copy of the license and attribution. It is not an OSI-approved open-source license, and the commit changed three times on release day.\n\n**Q. How does it perform in Korean?**\nA. The company published no separate Korean score. On Paloma100 Micro, a 100-language evaluation, River-1-Base scored 0.2256 bits per byte, worse than DeepSeek-V4 Pro Base (0.2237) and recovered Kimi K3.1 Pro (0.2051); lower is better. The company says focusing training on code, STEM and long documents trades off non-English web recall. Test it yourself before using it for Korean work.\n\n![Chart: River-1-Base training cost of $7.5 million compared with DeepSeek-V3 at $5.576 million and Korean Dokpamo GPU rent of 40 billion won, the 50.4x total-to-active sparsity bar against eight competing models, eight key-number cards, and a timeline from June 2026 to January 2027.](assets/img/articles/river-ai-266t-750m-open-weights-20270101-chart.png)"
+  },
+  "zh": {
+    "title": "4个人60天、99亿韩元 — 2.66万亿参数，独立验证为零",
+    "deck": "美国River AI于12月31日发布2.66万亿参数的开放权重基础模型River-1-Base。按公司计算，训练成本750万美元（约99.44亿韩元），团队4人。本文梳理这一数字省略了什么，并与韩国科学技术信息通信部2027年9.4211万亿韩元AI预算作对比。",
+    "summary": [
+      "美国River AI于2026年12月31日发布2.66万亿参数开放权重模型River-1-Base。公司估算训练成本750万美元（约99.44亿韩元）。",
+      "公司称4人用60天、2,304块GB300完成训练。所有成绩均为公司自评，尚无独立复现。",
+      "权重免费，但衍生模型名称须含“River”。Dokpamo的1,000块B200六个月GPU租金400亿韩元约为750万美元的4倍。"
+    ],
+    "tags": [
+      "River AI",
+      "River-1-Base",
+      "开放权重",
+      "2.66万亿参数",
+      "750万美元",
+      "AI训练成本",
+      "MoE",
+      "稀疏度",
+      "Dokpamo",
+      "前沿AI",
+      "AI预算",
+      "许可证",
+      "基础模型",
+      "2027年1月1日",
+      "AI芯片"
+    ],
+    "author": "Insight Brief Editorial",
+    "authorRole": "AI & Tech Team",
+    "sources": [
+      {
+        "name": "River AI — Introducing River-1-Base: Beyond Frontier Efficiency（发布文）",
+        "date": "2026-12-31",
+        "url": "https://river.ai/river-1-base",
+        "note": "总参数2.66万亿、激活52.8B、稀疏50.4倍、100万上下文；62层、1,536专家（top-16）、共享2、Engram 234.98B；15.42万亿token、4.88e24 FLOPs；GB300 2,304块、MFU 57.3%、goodput 97.7%；138万GPU小时、按5.45美元/小时约750万美元（稳定约600万）；4人、约60天；私设评测集2,000件、BPB与下游表；局限（前20层25.5%休眠，SimpleQA、TriviaQA、非英语落后）。"
+      },
+      {
+        "name": "Hugging Face — riverai-org/River-1-Base 模型卡",
+        "date": "2026-12-31",
+        "url": "https://huggingface.co/riverai-org/River-1-Base",
+        "note": "仅完成预训练的基础检查点（非对话模型，BOS 128000）；62层、1,048,576上下文、词表128,256；254分片4,957.64GiB/5.32TB BF16；Engram 437.1GiB/469.3GB主机DRAM，GPU HBM约1.71TiB/1.88TB（NVFP4/MXFP8，EP16）。"
+      },
+      {
+        "name": "Hugging Face — River-1-Base LICENSE（River Open Model License Agreement）",
+        "date": "2026-12-31",
+        "url": "https://huggingface.co/riverai-org/River-1-Base/blob/main/LICENSE",
+        "note": "2026-12-31生效；允许商用、研究、微调、RL、蒸馏、再分发；第10条对外发布的AI模型名称须含River；第11条使用政策。"
+      },
+      {
+        "name": "Hugging Face — River-1-Base 提交记录",
+        "date": "2026-12-31",
+        "url": "https://huggingface.co/riverai-org/River-1-Base/commits/main",
+        "note": "共三次提交，其中发布当天两次修改许可证。"
+      },
+      {
+        "name": "Hugging Face — 首次提交：River-1 Permissive Model License",
+        "date": "2026-12-31",
+        "url": "https://huggingface.co/riverai-org/River-1-Base/commit/5cda25dec1406aad29c73dbe2c087a0ec05225ba",
+        "note": "简短的宽松许可；公开衍生模型名称须含River（如River-1-Base-Instruct）。"
+      },
+      {
+        "name": "Hugging Face — 第二次提交：River-1 Open Model License Agreement",
+        "date": "2026-12-31",
+        "url": "https://huggingface.co/riverai-org/River-1-Base/commit/ddbd2d063c14c2d8f905eba3088f02e3214776cc",
+        "note": "第2.2.1条收紧：此类AI模型名称必须以River-1开头。"
+      },
+      {
+        "name": "Hugging Face — 最终提交：River Open Model License Agreement (#2)",
+        "date": "2026-12-31",
+        "url": "https://huggingface.co/riverai-org/River-1-Base/commit/89ec1a28776df17cd27a4289a83b4ff00e93e298",
+        "note": "第10条改为包含River；新增第11条使用政策。"
+      },
+      {
+        "name": "River AI — River AI raises $1.1B across Series Seed and Series A",
+        "date": "2026-08-11",
+        "url": "https://river.ai/series-seed-series-a-funding",
+        "note": "种子与A轮11亿美元，General Catalyst、AMP PBC领投，英伟达、AMD Ventures、Y Combinator、淡马锡参与；CEO伊戈尔·巴布什金。"
+      },
+      {
+        "name": "River AI — Introducing River AI",
+        "date": "2026-06-10",
+        "url": "https://river.ai/introducing-river-ai",
+        "note": "伊戈尔·巴布什金（DeepMind、OpenAI、xAI）创立River；开放权重与个人拥有的AI。"
+      },
+      {
+        "name": "X — Igor Babuschkin 帖子",
+        "date": "2026-12-31",
+        "url": "https://x.com/ibab/status/2138700042487873969",
+        "note": "引语：不到800万美元硬件、几周完成训练，仍有很大优化空间（The Decoder引用）；curl 200，正文经报道确认。"
+      },
+      {
+        "name": "X — River AI 官方帖子",
+        "date": "2026-12-31",
+        "url": "https://x.com/river_ai_inc/status/2138699333369495631",
+        "note": "River-1-Base发布帖。"
+      },
+      {
+        "name": "The Decoder（Matthias Bastian）— Four people, a few weeks, and under $8 million in hardware",
+        "date": "2027-01-01",
+        "url": "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/",
+        "note": "CEO的X引语；4人、2,304块GB300、Rust训练软件；后训练进行中、下一代训练开始；8月融资11亿美元。"
+      },
+      {
+        "name": "Euronews（Nela Heidner）— Four people, 60 days: Could this new AI model challenge the tech giants?",
+        "date": "2027-01-01",
+        "url": "https://www.euronews.com/2027/01/01/four-people-60-days-could-this-new-ai-model-challenge-the-tech-giants",
+        "note": "总部加州；4人、约60天、约750万美元算力；5.32TB；约为DeepSeek-V4-Pro-Base一半算力；不是对话助手。"
+      },
+      {
+        "name": "SiliconANGLE（Maria Deutscher）— River AI releases cutting-edge River-1-Base model developed in 60 days",
+        "date": "2026-12-31",
+        "url": "https://siliconangle.com/2026/12/31/river-ai-releases-cutting-edge-river-1-base-model-developed-in-60-days/",
+        "note": "60天开发、138万GPU小时、约750万美元。"
+      },
+      {
+        "name": "University 365（Martin Swartz）— River-1-Base: a 2.66-Trillion-Parameter Open-Weight Base Model",
+        "date": "2027-01-01",
+        "url": "https://www.university-365.com/post/river-ai-river-1-base",
+        "note": "三次许可证提交、非OSI认可；254分片5.32TB；469.3GB主机；1.88TB GPU；无arXiv报告；未上OpenRouter与River推理价目表；前20层25.5%休眠；Paloma100、SimpleQA落后；无独立评测。"
+      },
+      {
+        "name": "TechMeasured — River AI's River-1-Base: the claims and limits",
+        "date": "2027-01-01",
+        "url": "https://techmeasured.com/ai/river-ai-river-1-base-2-66t-open-weights-7-5m-60-days-benchmarks-license-limits",
+        "note": "所有基准均为公司自评；发布时无独立结果。"
+      },
+      {
+        "name": "Startup Fortune（Julian Lim）— River AI says four people built a 2.66 trillion parameter model for $7.5M",
+        "date": "2027-01-01",
+        "url": "https://startupfortune.com/river-ai-says-four-people-built-a-266-trillion-parameter-model-for-75m/",
+        "note": "750万美元是一次训练的租赁估算，不含工资与前期实验。"
+      },
+      {
+        "name": "i10X News（Christopher Ort）— River-1-Base benchmarks, license and hardware needs",
+        "date": "2026-12-31",
+        "url": "https://i10x.ai/news/river-1-base-open-weight-model-license-benchmarks",
+        "note": "对比DeepSeek-V4-Pro-Base的下游基准表；River-1前缀条款；DeepSeek-V4 Pro为MIT。"
+      },
+      {
+        "name": "Neural Brew — River-1-Base: 2.66-trillion-parameter open base model that needs nearly 1.9 TB of GPU memory",
+        "date": "2027-01-01",
+        "url": "https://neuralbrew.ai/en/articles/2027/01/river-ai-river-1-base-open-weights-2-66-trillion-gpu-cost-license/",
+        "note": "认为第10条也适用于用输出蒸馏出的模型；无独立评测。"
+      },
+      {
+        "name": "GPUJournal — River AI releases River-1-Base: 2.66T open weights",
+        "date": "2026-12-31",
+        "url": "https://gpujournal.ai/story/river-1-base-open-weights-dec-31",
+        "note": "4人、60天、2,304块GB300、57.3% MFU、97.7% goodput、138万GPU小时、约750万美元；成本从预训练转向后训练。"
+      },
+      {
+        "name": "DeepSeek-AI — DeepSeek-V3 Technical Report（arXiv:2412.19437）",
+        "date": "2024-12-27",
+        "url": "https://arxiv.org/abs/2412.19437",
+        "note": "671B总、37B激活、14.8T token；共2.788M H800 GPU小时，按2美元/小时557.6万美元；不含前期研究与结构实验。"
+      },
+      {
+        "name": "Sanhak News（Lee Dong-gyu）— 科技部向AI投入9.4万亿韩元…Dokpamo三队获1,000块B200",
+        "date": "2026-08-29",
+        "url": "https://www.sanhaknews.kr/news/articleView.html?idxno=21652",
+        "note": "Dokpamo第二轮评估：Upstage、SK电讯、LG AI研究院；B200由768增至1,000块；六个月每队约400亿韩元、三队1,200亿韩元（政府估算）；最高AAII 47分。"
+      },
+      {
+        "name": "ZDNet Korea — 政府向独立AI投入5.6万亿韩元…扩充1万块GPU",
+        "date": "2026-09-01",
+        "url": "https://zdnet.co.kr/view/?no=20260901094137",
+        "note": "2027年预算：最高水平AI模型与技术5,593.7亿韩元；GPU扩充3,850亿韩元（含Vera Rubin共9,704块）；数据由30亿增至800亿韩元；Dokpamo三队各1,000块B200。"
+      },
+      {
+        "name": "Yonhap — [AI Prism] 9.4万亿韩元AI赌注",
+        "date": "2026-09-04",
+        "url": "https://www.yna.co.kr/view/AKR20260904158500017",
+        "note": "科技信息通信部AI预算9,421.1亿韩元（+84.3%）；副总理裴庆勋：Vera Rubin 1万块约3.5万亿韩元。"
+      },
+      {
+        "name": "MoneyToday（Koo Ja-yoon、Kim Hoon-nam）— 韩国加入AI霸权竞争",
+        "date": "2026-12-30",
+        "url": "https://www.mt.co.kr/tech/2026/12/31/2026123017160551684",
+        "note": "前沿AI：政府出资4,645亿韩元，官民合计至少11,612.5亿韩元，2万亿参数以上，3月征集、7月启动。"
+      },
+      {
+        "name": "AI Times（Park Hyun-jin）— 韩国稳居美中之后第三：Dokpamo三队晋级",
+        "date": "2026-08-18",
+        "url": "https://www.aitimes.kr/news/articleView.html?idxno=41486",
+        "note": "Dokpamo四个模型AAII均31分以上，最高47分（开放权重世界第六）；A.X K2 MathArena AIME 2026 97.1%；K-EXAONE 2.0 幻觉最小化第九。"
+      },
+      {
+        "name": "Yonhap — 年末韩元汇率收于1,325.9",
+        "date": "2026-12-31",
+        "url": "https://www.yna.co.kr/view/AKR20261231126600002",
+        "note": "韩元/美元15:30收于1,325.9，较前一日下跌7.1韩元。"
+      },
+      {
+        "name": "Digital Today（Son Seul-gi）— Dokpamo支持不变…前沿AI最早12月另行征集",
+        "date": "2026-10-05",
+        "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=704801",
+        "note": "Dokpamo第三轮至2027年1月底、2月选最终两队；2027年政府可用GPU按B200折算约2.9万块；前沿AI为独立项目。"
+      }
+    ],
+    "factCheck": {
+      "title": "事实核查与来源",
+      "note": "依据一手材料（公司博客、Hugging Face模型卡、许可证与提交记录）、报道、DeepSeek-V3技术报告以及韩国内外政府和媒体资料核对：(1) River AI《Introducing River-1-Base》（2026-12-31）：总参数2.66万亿（2,661.50B），激活52.8B，稀疏度50.4倍，原生1,048,576上下文；62层潜在MoE（1,536专家、top-16、共享2）；234.98B Engram条件记忆（激活0.31B，第1、30层）；15.42万亿token、4.88e24 FLOPs；16K 14.05万亿、262K 1.19万亿、1M 1,780亿token课程；GB300 2,304块，BF16换算MFU 57.3%（峰值57.7%），24小时goodput中位数97.7%；约138万GB300 GPU小时，按每小时5.45美元示例约750万美元（稳定状态约600万）；团队4人、约60天；四轮回魂269.6B，休眠18.0%→8.8%，前20层SwiGLU单元25.5%仍休眠。私设评测集（2026-12）2,000件；OSS NewFiles n=444 BPB：River-1-Base 0.1856，Kimi K3.1 Pro（恢复）0.2057，Inkling-2-Small（恢复）0.2176，DeepSeek-V4 Pro Base 0.2413。下游：SWE-bench Verified Func 59.91%对44.40%（River-0 43.97%），Aider Polyglot 50.22对48.44，MATH 4-shot 82.18对71.24，GPQA Diamond 57.07对51.52，MMLU-Pro 74.34对71.98，LongBench-v2 50.50对47.71，HumanEval+原始64.63对River-0 67.07，BigCodeBench Hard原始34.46对River-0 35.14，Paloma100 Micro 0.2256对DeepSeek 0.2237、恢复Kimi 0.2051。(2) Hugging Face模型卡：仅完成预训练的基础检查点（非对话模型，BOS 128000）；254分片4,957.64GiB/5.32TB BF16；Engram表437.1GiB/469.3GB在主机CPU DRAM，GPU HBM约1.71TiB/1.88TB（NVFP4/MXFP8，EP16）。(3) 许可证：River Open Model License Agreement，2026-12-31生效；允许商用、研究、微调、RL、蒸馏、再分发；第10条对外发布的AI模型名称须含“River”；第11条使用政策；提交三次：5cda25d River-1 Permissive Model License（名称含River），ddbd2d0第2.2.1条名称须以River-1开头，89ec1a2第10条含River；非OSI认可（University 365）。(4) 公司与人：2026-06-10《Introducing River AI》；2026-08-11种子与A轮11亿美元（General Catalyst、AMP PBC领投；英伟达、AMD Ventures、Y Combinator、淡马锡）；CEO伊戈尔·巴布什金（xAI联合创始人、曾任职DeepMind与OpenAI）。(5) 独立评测：截至2027-01-01无（TechMeasured、University 365）；无arXiv技术报告，未上OpenRouter与River公开推理价格表（University 365）；后训练进行中、下一代训练已开始（The Decoder）。(6) DeepSeek-V3：671B总、37B激活，14.8T token，2.788M H800 GPU小时，按2美元/小时为557.6万美元（不含前期研究与结构实验）。(7) 韩国：Dokpamo三队（Upstage、SK电讯、LG AI研究院）各1,000块B200；六个月每队约400亿韩元、三队1,200亿韩元（政府估算，Sanhak News 2026-08-29）；科技信息通信部2027年AI预算9,421.1亿韩元（+84.3%），最高水平AI模型与技术5,593.7亿韩元，GPU扩充3,850亿韩元，数据800亿韩元；前沿AI政府出资4,645亿韩元、2万亿参数以上、2027年7月启动目标；Dokpamo最高AAII 47分（2026-08-18），A.X K2 AIME 2026 97.1%；2027年可运用GPU按B200折算约2.9万块（2026-10-05）。(8) 编辑部计算：750万美元×1,325.9韩元=约99.44亿韩元；138万÷2,304=599小时（约25天）；400亿÷99.44亿≈4.0倍；400亿÷（1,000块×4,380小时）=9,132韩元/块·小时≈6.89美元。(9) 局限：所有基准均为公司自行运行，评测集未公开；Kimi与Inkling为LoRA恢复估计；Kimi与Amazon Ergo的token数按每激活参数500 token假设。"
+    },
+    "cover": {
+      "label": "AI·科技 · River AI发布2.66万亿参数开放权重模型",
+      "word": "2.66万亿"
+    },
+    "body": "2.66万亿个参数，4个人用60天、750万美元（按1,325.9韩元汇率约合99.44亿韩元）做成。这是美国River AI于12月31日发布的开放权重基础模型River-1-Base的说法。但750万美元只是一次训练的GPU租金估算，成绩单上的所有分数都由公司自己打。本文梳理这份价目表漏掉了什么，并与韩国科学技术信息通信部2027年9.4211万亿韩元的AI预算作了对比。\n\n![黑色服务器机柜排成一条的数据中心走廊。一人指着打开的机柜里一束橙色光纤线，拿着笔记本电脑的同事和另外两人一起俯身查看。走廊尽头的窗户透进阴天的自然光，机柜上亮着绿色指示灯，设备和墙面上没有文字或标志。](assets/img/articles/river-ai-266t-750m-open-weights-20270101.jpg)\n\n## 750万美元是跑一次训练的租金\n\nRiver AI于12月31日（当地时间）在公司博客和Hugging Face上发布了River-1-Base。总参数2.66万亿（2.66T），每个token激活528亿（52.8B），原生100万token上下文。训练使用了2,304块英伟达GB300，公司称4人团队从设计到训练约60天完成。River AI于2026年6月公开，8月11日在种子轮和A轮融资11亿美元；联合创始人兼首席执行官伊戈尔·巴布什金是xAI的联合创始人，曾任职于谷歌DeepMind和OpenAI。\n\n公司公布的训练用量约为138万GB300 GPU小时。按每小时5.45美元的示例租金计算约750万美元（稳定状态约600万美元）；按12月31日首尔外汇市场收盘价1美元兑1,325.9韩元换算，750万美元约为99.44亿韩元（编辑部计算）。这是一次训练的GPU租金估算，不包含人员工资、前期结构实验、数据、评测和后训练。138万小时除以2,304块GPU是599小时，约25天；其余时间用于结构实验以及从零编写Rust和CUDA训练引擎与通信库。\n\n> \"我们的模型用不到800万美元的硬件在几周内完成训练，而且仍有很大的优化空间。\"\n> — 伊戈尔·巴布什金，River AI联合创始人兼首席执行官，X，2026年12月31日（The Decoder引用）\n\n作为对比，DeepSeek-V3（2024年12月）用2,048块H800、278.8万GPU小时，按每小时2美元假设为557.6万美元。两者同为估算，但芯片代际和小时单价不同，仅凭两个数字无法分出高下。\n\n| 项目 | River-1-Base | DeepSeek-V3（参考） |\n| --- | --- | --- |\n| 总参数 / 激活参数 | 2.66万亿 / 52.8B | 6,710亿 / 37B |\n| 训练token | 15.42万亿 | 14.8万亿 |\n| GPU | GB300 2,304块 | H800 2,048块 |\n| GPU用量 | 约138万GPU小时 | 278.8万GPU小时 |\n| 计算的单价 | 每小时5.45美元（示例） | 每小时2美元（假设） |\n| 报告的培训成本 | 约750万美元 | 557.6万美元 |\n| 未计入的部分 | 人员工资、前期实验、数据、评测、后训练 | 前期研究、结构实验 |\n\n## 装了2.66万亿参数，每个token却只算528亿\n\nRiver-1-Base的62个层全部是稀疏潜在混合专家（MoE）块，没有稠密层。每层有1,536个专家，每个token只计算前16个和2个共享专家。因此总参数2.66万亿，但每个token的激活参数为528亿，稀疏度50.4倍。公司称这是公开的自回归基础模型中最高的。\n\n第1层和第30层加入了以2、3、4元哈希查表构成的2,350亿参数\"Engram\"条件记忆。注意力由46个局部滑动窗口层和16个全局投影MLA层按3比1交替组成。训练从16K上下文14.05万亿token开始，扩展到262K和1M，在没有YaRN的情况下达到原生100万token上下文。\n\n据公司测量，在2,304块GB300上模型浮点运算利用率（MFU）为57.3%（峰值57.7%），24小时goodput中位数为97.7%。在公司对照表中，Llama 3.1 405B为40.0%（16,384块H100），DeepSeek-V3为35.0%（2,048块H800）。公司还称在训练中四次复活休眠专家、恢复2,696亿参数，但前20层的SwiGLU单元仍有25.5%处于休眠状态。\n\n| 模型 | 总参数 / 激活 | 总/激活 | 公布的MFU |\n| --- | --- | --- | --- |\n| River-1-Base | 2.66万亿 / 52.8B | 50.4倍 | 57.3%（GB300） |\n| DeepSeek-V4.1 Flash | 749B / 16B | 46.8倍 | - |\n| Inkling-2-Small | 594B / 17B | 34.9倍 | - |\n| DeepSeek-V4 Pro | 1.60万亿 / 49B | 32.7倍 | - |\n| Kimi K3.1 Pro | 2.78万亿 / 104B | 26.9倍 | - |\n| Qwen3.8-Max | 2.40万亿 / 95B | 25.3倍 | - |\n| DeepSeek-V3 | 6,710亿 / 37B | 18.1倍 | 约35%（H800） |\n| 英伟达Nemotron 3 Ultra | 550B / 55B | 10.0倍 | - |\n\n## 分数领先，评分表是公司自己做的\n\n成绩单的第一行是损失率。公司构建了\"私设评测集（2026年12月）\"，从所有对比模型训练截止之后发布的2,000个开源代码文件和arXiv论文中取材，在4K上下文下以每字节比特数（BPB，越低越好）计分。在444个新文件中，River-1-Base为0.1856，Kimi K3.1 Pro（恢复）为0.2057，DeepSeek-V4 Pro Base为0.2413。下游任务也领先：SWE-bench Verified Func为59.91%对44.40%，数学82.18%对71.24%。\n\n但评测集没有公开，所有分数都是公司自己跑的。截至2027年1月1日没有独立复现。Kimi和Inkling-2-Small只发布了后训练模型，公司用56MB文本和代码加上秩16的LoRA适配器\"恢复\"后作比较。只有公开了数字的DeepSeek-V4 Pro Base（激活490亿、33万亿token）的\"一半算力\"对比在算术上成立。\n\n公司也列出了自己输掉的格子。HumanEval+原始分64.63%和BigCodeBench Hard原始分34.46%低于上一代River-0（67.07%和35.14%），Paloma100 Micro的0.2256输给恢复版Kimi（0.2051）和DeepSeek（0.2237），在SimpleQA和TriviaQA上也落后于DeepSeek。\"不到800万美元\"是硬件成本假设；截至1月1日，arXiv技术报告、OpenRouter列表和公司的公开推理价目表中都没有这个模型。\n\n| 基准 | River-1-Base | DeepSeek-V4 Pro Base | River-0-Base |\n| --- | --- | --- | --- |\n| SWE-bench Verified Func（执行） | 59.91% | 44.40% | 43.97% |\n| Aider Polyglot | 50.22% | 48.44% | 29.78% |\n| MATH 4-shot | 82.18% | 71.24% | 75.58% |\n| GPQA Diamond | 57.07% | 51.52% | 48.48% |\n| MMLU-Pro 5-shot | 74.34% | 71.98% | 73.19% |\n| LongBench-v2 256K | 50.50% | 47.71% | - |\n| HumanEval+（原始） | 64.63% | 58.54% | 67.07% |\n| Paloma100 Micro（BPB，越低越好） | 0.2256 | 0.2237 | - |\n\n## 许可证在发布当天改了三次\n\n权重在Hugging Face上向所有人开放：254个safetensors分片，4,958GiB（5.32TB），以16位存储。437GiB（469GB）的Engram查表放在主机CPU内存，其余部分以NVFP4和MXFP8压缩，在16路专家并行下约需1.71TiB（1.88TB）GPU内存。模型卡明确说明，这不是对话模型，而是仅完成预训练的基础检查点。\n\n许可证是《River开放模型许可协议》（River Open Model License Agreement，2026年12月31日生效）。允许任何规模的机构商用、研究、微调、强化学习、蒸馏和再分发。第10条规定，使用该模型、其衍生品或其\"输出\"创建、训练、微调或改进AI模型并对外发布时，模型名称中必须包含\"River\"。第11条是宽泛的使用政策：不伤害他人、遵守法律、尊重安全护栏。这不是OSI认可的开源许可证。\n\nHugging Face的提交记录显示，许可证在发布当天改了三次。最早是简短的《River-1 Permissive Model License》，要求名称含\"River\"；第二次《River-1 Open Model License Agreement》收紧为名称必须以\"River-1\"开头；第三次也就是现行版本，改回在名称中包含\"River\"，并加入了使用政策。与DeepSeek-V4 Pro的MIT不同，这里的条件更宽。审阅合同的公司应确认自己依据的是哪一个提交版本。\n\n## 和韩国比：750万美元与400亿韩元\n\n政府向通过\"独立AI基础模型\"（Dokpamo）项目第二轮评估的三支团队（Upstage、SK电讯和LG AI研究院）各出借1,000块英伟达B200。政府估算租用1,000块六个月，每队约400亿韩元，三队合计1,200亿韩元（2026年8月29日）。与River的750万美元（约99.44亿韩元）相比，一支团队半年的GPU租金约是一次训练的四倍。按六个月4,380小时折算，每块每小时9,132韩元（约6.89美元），高于River假设的GB300每小时5.45美元。芯片代际不同，这只是规模换算。\n\n科学技术信息通信部2027年AI预算为9.4211万亿韩元，同比增长84.3%。其中\"确保最高水平AI模型与技术\"为5.5937万亿韩元，GPU扩充（约1万块Vera Rubin级）为3.85万亿韩元，数据为8,000亿韩元。另有以政府出资4.645万亿韩元为引子的\"前沿AI\"项目，要求具备2万亿参数以上模型的开发能力。River已经把2.66万亿参数免费放出来了。\n\n成绩也可以比。2026年8月18日，Dokpamo四支团队的模型在Artificial Analysis智能指数（AAII）上均达到31分以上，最高47分，在开放权重模型中排第六。SK电讯A.X K2在MathArena AIME 2026中获得97.1%的共同最高分。Dokpamo将于2027年1月底完成第三轮评估，2月选出最终两支团队；政府2027年可调配的GPU按B200折算约2.9万块。\n\n| 项目 | 数值 | 基准日·来源 |\n| --- | --- | --- |\n| River-1-Base训练成本 | 约750万美元 ≈ 99.44亿韩元 | 2026-12-31，River AI·汇率1,325.9韩元 |\n| Dokpamo每队GPU租金（B200 1,000块·6个月） | 约400亿韩元（政府估算） | 2026-08-29，Sanhak News |\n| Dokpamo三队租金合计 | 约1,200亿韩元（政府估算） | 2026-08-29，Sanhak News |\n| 科技信息通信部2027年AI预算 | 9.4211万亿韩元（同比+84.3%） | 2026-09-04，韩联社 |\n| 最高水平AI模型与技术 | 5.5937万亿韩元 | 2026-09-01，ZDNet Korea |\n| GPU扩充（1万块Vera Rubin级） | 3.85万亿韩元 | 2026-09-01，ZDNet Korea |\n| Dokpamo最高成绩（AAII） | 47分（开放权重世界第六） | 2026-08-18，AI Times |\n\n| 步骤 | 今天要确认什么 | 在哪里看 |\n| --- | --- | --- |\n| 1 | 训练成本的前提（租金单价、GPU小时、利用率）和未计入的项目 | River博客、模型卡的成本段落 |\n| 2 | 成绩单是自评还是独立评测 | Artificial Analysis、OpenRouter、arXiv上是否存在 |\n| 3 | 许可证全文和提交历史：名称条款、使用政策、再分发条件 | Hugging Face的LICENSE文件和提交记录 |\n| 4 | 能否装进自己的服务器：检查点5.32TB，Engram 469GB在CPU内存，GPU内存约1.88TB | 模型卡的部署说明 |\n| 5 | 单独测试韩语和自身业务：Paloma100上落后于DeepSeek和Kimi | 用自有评测集实测 |\n\n本文数字根据2026年12月31日公开的River AI博客、Hugging Face模型卡和许可证文件、当日报道、DeepSeek-V3技术报告以及韩国内外政府和媒体资料核对。所有基准均为公司自行运行，截至2027年1月1日没有独立复现。750万美元是按每小时5.45美元示例单价计算的值，不含人员工资、前期实验、数据、评测和后训练。汇率1,325.9韩元以及4倍、9,132韩元等比例均为编辑部计算，汇率或前提变化时数值也会变化。许可证和提交细节以1月1日仓库内容为准，之后可能再次更改。\n\n### 常见问题\n\n**Q. 现在就能把River-1-Base当聊天机器人用吗？**\nA. 不能。模型卡说明该文件只是完成预训练的基础检查点，遵循指令的对话质量要经过后训练才出现。截至2027年1月1日，OpenRouter列表和River的公开推理价目表中都没有这个模型。要直接使用，需要自行后训练或通过微调服务。\n\n**Q. 750万美元、4个人、60天这些数字是怎么来的？**\nA. 公司公布的训练用量约为138万GB300 GPU小时，乘以每小时5.45美元的示例单价，得到约750万美元（稳定状态约600万美元）。这是不含人员工资、前期实验、数据、评测和后训练的GPU租金估算。\"4人60天\"是从设计到训练完成的时间；138万GPU小时除以2,304块GPU，实际GPU运行时间是599小时（约25天，编辑部计算）。\n\n**Q. \"性能最好\"是独立机构验证的吗？**\nA. 不是。截至2027年1月1日，所有分数都是River AI自己跑的，没有独立复现。对比模型Kimi K3.1 Pro和Inkling-2-Small只发布了后训练模型，公司用相同数据加LoRA适配器\"恢复\"后估算比较。公司也承认在Paloma100 Micro、SimpleQA和TriviaQA上落后于DeepSeek，HumanEval+原始分低于上一代模型。\n\n**Q. 许可证要求什么？真的免费吗？**\nA. 任何人都可以免费下载权重，也允许商用、微调、强化学习、蒸馏和再分发。但使用该模型或其输出制作的AI模型对外发布时，名称中必须含\"River\"（第10条），须遵守使用政策（第11条），再分发时须附许可副本和署名。它不是OSI认可的开源许可证，发布当天的提交就改了三次。\n\n**Q. 韩语性能怎么样？**\nA. 公司没有发布单独的韩语分数。在100种语言的Paloma100 Micro中，River-1-Base为0.2256比特每字节，差于DeepSeek-V4 Pro Base（0.2237）和恢复版Kimi K3.1 Pro（0.2051），数值越低越好。公司称把训练集中在代码、STEM和长文档上，代价是非英语网页记忆较弱。用于韩语工作前需要自行评测。\n\n![图表：River-1-Base训练成本750万美元与DeepSeek-V3的557.6万美元、韩国Dokpamo团队GPU租金400亿韩元的对比，总参数与激活参数之比50.4倍及8个竞争模型的稀疏度条形图，8张关键数字卡片，2026年6月至2027年1月的时间线。](assets/img/articles/river-ai-266t-750m-open-weights-20270101-chart.png)"
+  },
+  "ja": {
+    "title": "4人で60日・99億ウォン — 2.66兆パラメータ、独立検証は0件",
+    "deck": "米リバーAIが12月31日、2兆6,600億パラメータのオープンウェイト基盤モデル「River-1-Base」を公開した。会社の計算では学習費用750万ドル（約99億4,400万ウォン）、チーム4人。この数字が何を除いているのか、韓国科学技術情報通信部の2027年AI予算9兆4,211億ウォンと比べた。",
+    "summary": [
+      "米リバーAIが2026年12月31日、2.66兆パラメータのオープンウェイトモデルを公開。学習費750万ドル（約99億4,400万ウォン）。",
+      "4人が60日、GB300 2,304枚で学習したという。成績はすべて自社評価で、独立した再現はまだない。",
+      "重みは無料だが名前に「River」が必要。ドクパモのB200 1,000枚・6か月の賃借料400億ウォンは750万ドルの約4倍。"
+    ],
+    "tags": [
+      "リバーAI",
+      "River-1-Base",
+      "オープンウェイト",
+      "2.66兆パラメータ",
+      "750万ドル",
+      "AI学習コスト",
+      "MoE",
+      "疎性",
+      "ドクパモ",
+      "フロンティアAI",
+      "AI予算",
+      "ライセンス",
+      "基盤モデル",
+      "2027年1月1日",
+      "AI半導体"
+    ],
+    "author": "Insight Brief Editorial",
+    "authorRole": "AI & Tech Team",
+    "sources": [
+      {
+        "name": "リバーAI — Introducing River-1-Base: Beyond Frontier Efficiency（発表文）",
+        "date": "2026-12-31",
+        "url": "https://river.ai/river-1-base",
+        "note": "総2.66兆・活性52.8B・50.4倍疎性・100万文脈、62層・1,536専門家（top-16）・共有2・Engram 234.98B、15.42兆トークン・4.88e24 FLOPs、GB300 2,304枚・MFU 57.3%・goodput 97.7%、138万GPU時間・例示5.45ドル/時で約750万ドル（定常約600万）、4人・約60日、私設評価セット2,000件・BPBと下流表、限界（最初の20層25.5%休眠、SimpleQA・TriviaQA・非英語で後れ）。"
+      },
+      {
+        "name": "Hugging Face — riverai-org/River-1-Base モデルカード",
+        "date": "2026-12-31",
+        "url": "https://huggingface.co/riverai-org/River-1-Base",
+        "note": "事前学習だけを終えた基盤チェックポイント（対話モデルではない、BOS 128000）、62層・1,048,576文脈・語彙128,256、254シャード4,957.64GiB/5.32TB BF16、Engram 437.1GiB/469.3GBはホストDRAM、GPU HBM約1.71TiB/1.88TB（NVFP4/MXFP8、EP16）。"
+      },
+      {
+        "name": "Hugging Face — River-1-Base LICENSE（River Open Model License Agreement）",
+        "date": "2026-12-31",
+        "url": "https://huggingface.co/riverai-org/River-1-Base/blob/main/LICENSE",
+        "note": "2026-12-31発効、商用・研究・微調整・RL・蒸留・再配布を許可、第10条は外部公開するAIモデル名にRiverを含めること、第11条は利用政策。"
+      },
+      {
+        "name": "Hugging Face — River-1-Base コミット履歴",
+        "date": "2026-12-31",
+        "url": "https://huggingface.co/riverai-org/River-1-Base/commits/main",
+        "note": "コミット3件、公開当日にライセンス変更2件を含む。"
+      },
+      {
+        "name": "Hugging Face — 最初のコミット：River-1 Permissive Model License",
+        "date": "2026-12-31",
+        "url": "https://huggingface.co/riverai-org/River-1-Base/commit/5cda25dec1406aad29c73dbe2c087a0ec05225ba",
+        "note": "短い許容的ライセンス、公開する派生物のモデル名にRiverを含めること（例：River-1-Base-Instruct）。"
+      },
+      {
+        "name": "Hugging Face — 2番目のコミット：River-1 Open Model License Agreement",
+        "date": "2026-12-31",
+        "url": "https://huggingface.co/riverai-org/River-1-Base/commit/ddbd2d063c14c2d8f905eba3088f02e3214776cc",
+        "note": "第2.2.1条で強化、モデル名がRiver-1で始まることを要求。"
+      },
+      {
+        "name": "Hugging Face — 最終コミット：River Open Model License Agreement (#2)",
+        "date": "2026-12-31",
+        "url": "https://huggingface.co/riverai-org/River-1-Base/commit/89ec1a28776df17cd27a4289a83b4ff00e93e298",
+        "note": "第10条をRiverを含むことに変更、第11条利用政策を追加。"
+      },
+      {
+        "name": "リバーAI — River AI raises $1.1B across Series Seed and Series A",
+        "date": "2026-08-11",
+        "url": "https://river.ai/series-seed-series-a-funding",
+        "note": "シード・Aラウンド11億ドル、General Catalyst・AMP PBC主導、エヌビディア・AMD Ventures・Y Combinator・テマセク参加、CEOイゴール・バブシキン。"
+      },
+      {
+        "name": "リバーAI — Introducing River AI",
+        "date": "2026-06-10",
+        "url": "https://river.ai/introducing-river-ai",
+        "note": "イゴール・バブシキン（DeepMind・OpenAI・xAI）が創業、オープンウェイトと個人が所有するAI。"
+      },
+      {
+        "name": "X — Igor Babuschkin 投稿",
+        "date": "2026-12-31",
+        "url": "https://x.com/ibab/status/2138700042487873969",
+        "note": "引用：800万ドル未満のハードウェアで数週間、最適化の余地は大きい（The Decoder引用）、curl 200、本文は報道で確認。"
+      },
+      {
+        "name": "X — River AI 公式投稿",
+        "date": "2026-12-31",
+        "url": "https://x.com/river_ai_inc/status/2138699333369495631",
+        "note": "River-1-Base公開投稿。"
+      },
+      {
+        "name": "The Decoder（Matthias Bastian）— Four people, a few weeks, and under $8 million in hardware",
+        "date": "2027-01-01",
+        "url": "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/",
+        "note": "CEOのX引用、4人・2,304枚GB300・Rust学習ソフト、事後学習進行中・次世代学習開始、8月に約11億ドル調達。"
+      },
+      {
+        "name": "Euronews（Nela Heidner）— Four people, 60 days: Could this new AI model challenge the tech giants?",
+        "date": "2027-01-01",
+        "url": "https://www.euronews.com/2027/01/01/four-people-60-days-could-this-new-ai-model-challenge-the-tech-giants",
+        "note": "カリフォルニア拠点、4人・約60日・約750万ドルの計算資源、5.32TB、DeepSeek-V4-Pro-Baseの約半分の演算、対話アシスタントではない。"
+      },
+      {
+        "name": "SiliconANGLE（Maria Deutscher）— River AI releases cutting-edge River-1-Base model developed in 60 days",
+        "date": "2026-12-31",
+        "url": "https://siliconangle.com/2026/12/31/river-ai-releases-cutting-edge-river-1-base-model-developed-in-60-days/",
+        "note": "60日開発、138万GPU時間、約750万ドル。"
+      },
+      {
+        "name": "University 365（Martin Swartz）— River-1-Base: a 2.66-Trillion-Parameter Open-Weight Base Model",
+        "date": "2027-01-01",
+        "url": "https://www.university-365.com/post/river-ai-river-1-base",
+        "note": "ライセンス3コミット・OSI未承認、254シャード5.32TB・469.3GBホスト・1.88TB GPU、arXiv報告なし、OpenRouter・リバー価格表に未掲載、最初の20層25.5%休眠、Paloma100・SimpleQAで後れ、独立評価なし。"
+      },
+      {
+        "name": "TechMeasured — River AI's River-1-Base: the claims and limits",
+        "date": "2027-01-01",
+        "url": "https://techmeasured.com/ai/river-ai-river-1-base-2-66t-open-weights-7-5m-60-days-benchmarks-license-limits",
+        "note": "すべてのベンチマークは自社評価、公開時に独立結果なし。"
+      },
+      {
+        "name": "Startup Fortune（Julian Lim）— River AI says four people built a 2.66 trillion parameter model for $7.5M",
+        "date": "2027-01-01",
+        "url": "https://startupfortune.com/river-ai-says-four-people-built-a-266-trillion-parameter-model-for-75m/",
+        "note": "750万ドルは1回の学習の賃借料推計、人件費・先行実験を含まない。"
+      },
+      {
+        "name": "i10X News（Christopher Ort）— River-1-Base benchmarks, license and hardware needs",
+        "date": "2026-12-31",
+        "url": "https://i10x.ai/news/river-1-base-open-weight-model-license-benchmarks",
+        "note": "DeepSeek-V4-Pro-Baseとの下流ベンチ表、River-1開始条項、DeepSeek-V4 ProはMIT。"
+      },
+      {
+        "name": "Neural Brew — River-1-Base: 2.66-trillion-parameter open base model that needs nearly 1.9 TB of GPU memory",
+        "date": "2027-01-01",
+        "url": "https://neuralbrew.ai/en/articles/2027/01/river-ai-river-1-base-open-weights-2-66-trillion-gpu-cost-license/",
+        "note": "第10条は出力から蒸留したモデルにも及ぶとの解釈、独立評価なし。"
+      },
+      {
+        "name": "GPUJournal — River AI releases River-1-Base: 2.66T open weights",
+        "date": "2026-12-31",
+        "url": "https://gpujournal.ai/story/river-1-base-open-weights-dec-31",
+        "note": "4人・60日・2,304枚GB300・57.3% MFU・97.7% goodput・138万GPU時間・約750万ドル、コストは事前学習から事後学習へ。"
+      },
+      {
+        "name": "DeepSeek-AI — DeepSeek-V3 Technical Report（arXiv:2412.19437）",
+        "date": "2024-12-27",
+        "url": "https://arxiv.org/abs/2412.19437",
+        "note": "671B総・37B活性、14.8Tトークン、2.788M H800 GPU時間、1時間2ドルで557万6,000ドル、事前研究・構造実験を除く。"
+      },
+      {
+        "name": "サンハクニュース（Lee Dong-gyu）— 科技部、AIに9.4兆ウォン…ドクパモ3チームにB200 1,000枚",
+        "date": "2026-08-29",
+        "url": "https://www.sanhaknews.kr/news/articleView.html?idxno=21652",
+        "note": "ドクパモ第2次評価：アップステージ・SKテレコム・LG AI研究院、B200 768→1,000枚、6か月1チーム約400億ウォン・3チーム1,200億ウォン（政府推計）、最高AAII 47点。"
+      },
+      {
+        "name": "ZDNet Korea — 政府、独自AIに5.6兆ウォン…GPU 1万枚を拡充",
+        "date": "2026-09-01",
+        "url": "https://zdnet.co.kr/view/?no=20260901094137",
+        "note": "2027年予算：最上位AIモデル・技術5兆5,937億ウォン、GPU拡充3兆8,500億ウォン（Vera Rubinを含む9,704枚）、データ300億→8,000億ウォン、ドクパモ3チームにB200各1,000枚。"
+      },
+      {
+        "name": "聯合ニュース — [AIプリズム] 9.4兆ウォンのAI勝負手",
+        "date": "2026-09-04",
+        "url": "https://www.yna.co.kr/view/AKR20260904158500017",
+        "note": "科技情通部のAI予算9兆4,211億ウォン（+84.3%）、裴慶勲副総理：Vera Rubin 1万枚で約3兆5,000億ウォン。"
+      },
+      {
+        "name": "MoneyToday（Koo Ja-yoon・Kim Hoon-nam）— 韓国、AI覇権競争に参戦",
+        "date": "2026-12-30",
+        "url": "https://www.mt.co.kr/tech/2026/12/31/2026123017160551684",
+        "note": "フロンティアAI：政府出資4兆6,450億ウォン、官民合わせ最低11兆6,125億ウォン、2兆個以上、3月公募・7月始動。"
+      },
+      {
+        "name": "AI Times（Park Hyun-jin）— 韓国AI、米中に続く世界3強を固める：ドクパモ3チームが次段階へ",
+        "date": "2026-08-18",
+        "url": "https://www.aitimes.kr/news/articleView.html?idxno=41486",
+        "note": "ドクパモ4モデルすべてAAII 31点以上・最高47点（オープンウェイト世界6位）、A.X K2 MathArena AIME 2026 97.1%、K-EXAONE 2.0 幻覚最小化9位。"
+      },
+      {
+        "name": "聯合ニュース — 年の最終日、ウォン/ドルは1,325.9で引け",
+        "date": "2026-12-31",
+        "url": "https://www.yna.co.kr/view/AKR20261231126600002",
+        "note": "ウォン/ドルは15:30に1,325.9で引け、前日比7.1ウォン下落。"
+      },
+      {
+        "name": "Digital Today（Son Seul-gi）— ドクパモ支援はそのまま…フロンティアAIは早ければ12月に別公募",
+        "date": "2026-10-05",
+        "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=704801",
+        "note": "ドクパモ第3ラウンドは2027年1月末まで・2月に最終2チーム、2027年の政府運用GPUはB200換算約2万9,000枚、フロンティアAIは別事業。"
+      }
+    ],
+    "factCheck": {
+      "title": "ファクトチェックと出典",
+      "note": "一次資料（会社ブログ、Hugging Faceのモデルカード、ライセンスとコミット履歴）、報道、DeepSeek-V3の技術報告、韓国内外の政府・報道資料に合わせて確認した：(1) リバーAI「Introducing River-1-Base」（2026-12-31）：総パラメータ2.66兆（2,661.50B）、活性52.8B、疎性50.4倍、ネイティブ1,048,576文脈、62層の潜在MoE（1,536専門家、top-16、共有2）、Engram条件付き記憶234.98B（活性0.31B、第1・30層）、15.42兆トークン・4.88e24 FLOPs、16K 14.05兆→262K 1.19兆→1M 1,780億トークンのカリキュラム、GB300 2,304枚、BF16換算MFU 57.3%（ピーク57.7%）、24時間goodput中央値97.7%、約138万GB300 GPU時間、例示1時間5.45ドルで約750万ドル（定常状態約600万ドル）、チーム4人・約60日、4回のニューロン復活269.6B、休眠18.0%→8.8%、最初の20層のSwiGLUユニット25.5%が休眠。私設評価セット（2026-12）2,000件、OSS NewFiles n=444 BPB：River-1-Base 0.1856、Kimi K3.1 Pro（復元）0.2057、Inkling-2-Small（復元）0.2176、DeepSeek-V4 Pro Base 0.2413。下流：SWE-bench Verified Func 59.91%対44.40%（River-0 43.97%）、Aider Polyglot 50.22対48.44、MATH 4-shot 82.18対71.24、GPQA Diamond 57.07対51.52、MMLU-Pro 74.34対71.98、LongBench-v2 50.50対47.71、HumanEval+生値64.63対River-0 67.07、BigCodeBench Hard生値34.46対River-0 35.14、Paloma100 Micro 0.2256対DeepSeek 0.2237・復元Kimi 0.2051。(2) Hugging Faceモデルカード：事前学習だけを終えた基盤チェックポイント（対話モデルではない、BOS 128000）、254シャード4,957.64GiB/5.32TB BF16、Engram表437.1GiB/469.3GBはホストCPU DRAM、GPU HBM約1.71TiB/1.88TB（NVFP4/MXFP8、EP16）。(3) ライセンス：River Open Model License Agreement、2026-12-31発効、商用・研究・微調整・RL・蒸留・再配布を許可、第10条は外部公開するAIモデル名に「River」を含めること、第11条は利用政策、コミット3件：5cda25d River-1 Permissive Model License（名前にRiver）、ddbd2d0第2.2.1条は名前がRiver-1で始まること、89ec1a2第10条はRiverを含むこと、OSI承認ではない（University 365）。(4) 会社と人物：2026-06-10「Introducing River AI」、2026-08-11シード・Aラウンド11億ドル（General Catalyst・AMP PBC主導、エヌビディア・AMD Ventures・Y Combinator・テマセク）、CEOイゴール・バブシキン（xAI共同創業者、DeepMind・OpenAI出身）。(5) 独立評価：2027-01-01時点でなし（TechMeasured、University 365）、arXiv技術報告なし、OpenRouter・リバー公開推論価格表に未掲載（University 365）、事後学習進行中・次世代学習開始（The Decoder）。(6) DeepSeek-V3：671B総・37B活性、14.8Tトークン、2.788M H800 GPU時間、1時間2ドルで557万6,000ドル（事前研究・構造実験を除く）。(7) 韓国：ドクパモ3チーム（アップステージ・SKテレコム・LG AI研究院）にB200を1,000枚ずつ、6か月1チーム約400億ウォン・3チーム1,200億ウォン（政府推計、サンハクニュース2026-08-29）、科技情通部2027年AI予算9兆4,211億ウォン（+84.3%）、最上位AIモデル・技術5兆5,937億ウォン、GPU拡充3兆8,500億ウォン、データ8,000億ウォン、フロンティアAI政府出資4兆6,450億ウォン・2兆個以上・2027年7月始動目標、ドクパモ最高AAII 47点（2026-08-18）、A.X K2 AIME 2026 97.1%、2027年運用GPUはB200換算約2万9,000枚（2026-10-05）。(8) 編集部計算：750万ドル×1,325.9ウォン=約99億4,400万ウォン、138万÷2,304=599時間（約25日）、400億÷99.44億≈4.0倍、400億÷（1,000枚×4,380時間）=9,132ウォン/枚・時間≈6.89ドル。(9) 限界：すべてのベンチマークは会社自身の実行で評価セット非公開、Kimi・InklingはLoRA復元の推計、Kimi・Amazon Ergoのトークン数は活性パラメータ当たり500トークンと仮定。"
+    },
+    "cover": {
+      "label": "AI・テック · リバーAI、2.66兆パラメータのオープンウェイト公開",
+      "word": "2.66兆"
+    },
+    "body": "2兆6,600億個のパラメータを4人が60日、750万ドル（1ドル=1,325.9ウォンで約99億4,400万ウォン）で作った。米リバーAIが12月31日に公開したオープンウェイトの基盤モデル「River-1-Base」の主張だ。だが750万ドルは学習1回分のGPU賃借料の推計で、成績表の点はすべて会社が自ら採点したものだ。この価格表に何が含まれ、何が除かれているのか、韓国科学技術情報通信部の2027年AI予算9兆4,211億ウォンと比べた。\n\n![黒いサーバーラックが並ぶデータセンターの通路。開いたラックのオレンジ色の光ファイバーケーブルの束を一人が指さし、ノートPCを持つ同僚を含む4人が身を乗り出して見ている。通路の奥の窓から曇り空の自然光が差し込み、ラックには緑色の表示灯がともる。機器や壁に文字やロゴはない。](assets/img/articles/river-ai-266t-750m-open-weights-20270101.jpg)\n\n## 750万ドルは一度回した賃借料\n\nリバーAIは12月31日（現地時間）、会社のブログとHugging FaceでRiver-1-Baseを公開した。総パラメータ2兆6,600億個（2.66T）、トークン当たりの活性パラメータ5,280億個（52.8B）、ネイティブ100万トークンの文脈長だ。学習にはエヌビディアGB300を2,304枚使い、会社は4人のチームが設計から学習まで約60日で終えたと発表した。リバーAIは2026年6月に公開された会社で、8月11日のシード・Aラウンドで11億ドルを調達した。共同創業者兼CEOのイゴール・バブシキンはxAIの共同創業者で、グーグルDeepMindとOpenAIに在籍していた。\n\n会社が公表した学習使用量は約138万GB300 GPU時間だ。例示の賃借単価1時間5.45ドルを掛けて約750万ドル（定常状態で約600万ドル）と計算し、12月31日のソウル外国為替市場の終値1ドル=1,325.9ウォンで換算すると約99億4,400万ウォンになる（編集部計算）。これは学習1回分のGPU賃借料の推計であり、人件費、事前の構造実験、データ、評価、事後学習は含まれない。138万時間を2,304枚で割ると599時間、約25日で、残りは構造実験とRust・CUDAの学習エンジンをゼロから書いた期間だ。\n\n> 「私たちのモデルは800万ドル未満のハードウェアで数週間のうちに学習され、最適化の余地はまだ大きく残っています。」\n> — イゴール・バブシキン、リバーAI共同創業者兼CEO、X、2026年12月31日（The Decoder引用）\n\n比較対象として挙がるDeepSeek-V3（2024年12月）は、H800を2,048枚使って278万8,000 GPU時間、1時間2ドルと仮定して557万6,000ドルだった。同じ方法の推計だが、チップの世代と時間単価が違うため、二つの数字だけで優劣は付けられない。\n\n| 項目 | River-1-Base | DeepSeek-V3（参考） |\n| --- | --- | --- |\n| 総パラメータ / 活性パラメータ | 2.66兆 / 52.8B | 6,710億 / 37B |\n| 学習トークン | 15.42兆 | 14.8兆 |\n| GPU | GB300 2,304枚 | H800 2,048枚 |\n| GPU使用量 | 約138万GPU時間 | 278万8,000 GPU時間 |\n| コスト計算の単価 | 1時間5.45ドル（例示） | 1時間2ドル（仮定） |\n| 報告された学習コスト | 約750万ドル | 557万6,000ドル |\n| 計算から除かれたもの | 人件費・事前実験・データ・評価・事後学習 | 事前研究・構造実験 |\n\n## 2.66兆を積んだが1トークンは52.8Bだけ\n\nRiver-1-Baseは62層すべてが疎な潜在混合エキスパート（MoE）ブロックで、密な層は一つもない。各層に専門家1,536個を置き、トークンごとに上位16個と共有専門家2個だけを計算する。総パラメータは2.66兆だがトークン当たりの活性は52.8B、総量に対する比で50.4倍の疎性だ。会社は公開された自己回帰基盤モデルの中で最も高いと主張する。\n\n第1層と第30層には、2・3・4グラムのハッシュ表で引く2,350億パラメータの「Engram」条件付き記憶を付けた。注意機構は局所スライディングウィンドウ46層と全体投影MLA16層を3対1で組み合わせる。学習は16K文脈14.05兆トークンから始め、262K、1Mへと延ばし、YaRNなしでネイティブ100万文脈を満たした。\n\n会社の測定ではGB300 2,304枚でモデルFLOPs利用率（MFU）57.3%（ピーク57.7%）、24時間goodput中央値97.7%だった。会社の比較表ではLlama 3.1 405Bが40.0%（H100 16,384枚）、DeepSeek-V3が35.0%（H800 2,048枚）だ。会社は学習中に眠った専門家を4回よみがえらせて2,696億パラメータを回復したが、最初の20層のSwiGLUユニットの25.5%は最後まで眠っていたと公表した。\n\n| モデル | 総パラメータ / 活性 | 総/活性 | 公表MFU |\n| --- | --- | --- | --- |\n| River-1-Base | 2.66兆 / 52.8B | 50.4倍 | 57.3%（GB300） |\n| DeepSeek-V4.1 Flash | 749B / 16B | 46.8倍 | - |\n| Inkling-2-Small | 594B / 17B | 34.9倍 | - |\n| DeepSeek-V4 Pro | 1.60兆 / 49B | 32.7倍 | - |\n| Kimi K3.1 Pro | 2.78兆 / 104B | 26.9倍 | - |\n| Qwen3.8-Max | 2.40兆 / 95B | 25.3倍 | - |\n| DeepSeek-V3 | 6,710億 / 37B | 18.1倍 | 約35%（H800） |\n| エヌビディア Nemotron 3 Ultra | 550B / 55B | 10.0倍 | - |\n\n## 点数は先行、採点表は会社が作った\n\n成績表の最初の行は損失率だ。会社が作った「私設評価セット（2026年12月）」は、比較したすべてのモデルの学習終了後に出たオープンソースのコードファイルとarXiv論文2,000件を4K文脈のビット毎バイト（BPB、低いほど良い）で採点した。新規ファイル444件でRiver-1-Baseが0.1856、Kimi K3.1 Pro（復元）が0.2057、DeepSeek-V4 Pro Baseが0.2413だった。下流課題でもSWE-bench Verified Funcが59.91%対44.40%、数学が82.18%対71.24%と先行した。\n\nしかし評価セットは公開されておらず、点はすべて会社が自ら実行したものだ。2027年1月1日時点で独立した再現はない。KimiとInkling-2-Smallは事後学習モデルしか公開されていないため、会社は同じ56MBの文章・コードに低ランク（LoRA）アダプターを付けて「復元」した値で比べた。数値が公開されているDeepSeek-V4 Pro Base（活性490億・33兆トークン）との「半分の演算」という比較だけが計算として成り立つ。\n\n会社は負けた欄も書いている。HumanEval+の生値64.63%とBigCodeBench Hard生値34.46%は直前のRiver-0（67.07%と35.14%）を下回り、Paloma100 Microの0.2256は復元Kimi（0.2051）とDeepSeek（0.2237）に負けた。SimpleQAとTriviaQAでもDeepSeekの後塵を拝する。「800万ドル未満」はハードウェア費用の仮定で、1月1日時点でarXivの技術報告も、OpenRouterの掲載も、会社の公開推論価格表の名前もない。\n\n| ベンチマーク | River-1-Base | DeepSeek-V4 Pro Base | River-0-Base |\n| --- | --- | --- | --- |\n| SWE-bench Verified Func（実行） | 59.91% | 44.40% | 43.97% |\n| Aider Polyglot | 50.22% | 48.44% | 29.78% |\n| MATH 4-shot | 82.18% | 71.24% | 75.58% |\n| GPQA Diamond | 57.07% | 51.52% | 48.48% |\n| MMLU-Pro 5-shot | 74.34% | 71.98% | 73.19% |\n| LongBench-v2 256K | 50.50% | 47.71% | - |\n| HumanEval+（生値） | 64.63% | 58.54% | 67.07% |\n| Paloma100 Micro（BPB、低いほど良い） | 0.2256 | 0.2237 | - |\n\n## ライセンスは公開初日に3回変わった\n\n重みはHugging Faceで誰でも取得できる。セーフテンサー254シャード、4,958GiB（5.32TB）で、16ビット保存だ。このうち「Engram」の表437GiB（469GB）はホストCPUメモリに置き、残りはNVFP4・MXFP8で圧縮して16方向のエキスパート並列で約1.71TiB（1.88TB）のGPUメモリが要る。モデルカードは、対話用ではなく事前学習だけを終えた基盤チェックポイントだと明記する。\n\nライセンスは「River Open Model License Agreement」（2026年12月31日発効）だ。商業利用、研究、微調整、強化学習、蒸留、再配布を組織の規模を問わず認める。第10条は、このモデルや派生物、その「出力」を使ってAIモデルを作り、学習・微調整・改善して外部に公開する場合、そのモデル名に「River」を含めるよう求める。第11条は害を与えず法を守り安全装置を尊重せよという広い利用政策だ。OSI承認のオープンソースライセンスではない。\n\nHugging Faceのコミット履歴を見ると、ライセンスは公開当日に3回変わった。最初は短い「River-1 Permissive Model License」で名前に「River」を要求し、2回目の「River-1 Open Model License Agreement」は名前が「River-1」で始まらなければならないと強化し、3回目の現行版は先頭ではなく「含む」に戻して利用政策を加えた。DeepSeek-V4 ProのMITと違い条件は広い。契約書を読む会社は、どのコミットを基準にしたかを確かめる必要がある。\n\n## 韓国と比べる：750万ドルと400億ウォン\n\n政府は「独自AI基盤モデル」（ドクパモ）の第2次評価を通ったアップステージ、SKテレコム、LG AI研究院の3チームに、エヌビディアB200を1,000枚ずつ貸し出す。政府の推計では1,000枚を6か月借りると1チーム約400億ウォン、3チームで1,200億ウォンだ（2026年8月29日）。リバーの750万ドル（約99億4,400万ウォン）と比べると、1チームの半年のGPU賃借料は学習1回の約4倍になる。6か月を4,380時間として割ると1枚1時間9,132ウォン（約6.89ドル）で、リバーが仮定したGB300の1時間5.45ドルより高い。チップの世代が違うため、規模を測るための換算だ。\n\n科学技術情報通信部の2027年AI予算は9兆4,211億ウォンで、前年比84.3%増えた。「最上位AIモデル・技術の確保」に5兆5,937億ウォン、GPU拡充（ベラ・ルービン級1万枚分）に3兆8,500億ウォン、データに8,000億ウォンが計上された。政府出資4兆6,450億ウォンを呼び水とする「フロンティアAI」事業は2兆個以上のパラメータを扱う能力を求め、2027年7月の始動を目指す。リバーがすでに無料で公開した2.66兆と同じ規模だ。\n\n成績も比べられる。2026年8月18日、ドクパモ4チームのモデルはすべてArtificial Analysis知能指数（AAII）で31点以上、最高は47点でオープンウェイトモデル中6位だった。SKテレコムのA.X K2はMathArena AIME 2026で97.1%の共同最高点を取った。ドクパモは2027年1月末に第3次評価を終え、2月に最終2チームを選ぶ。政府が2027年に運用するGPUはB200換算で約2万9,000枚だ。\n\n| 項目 | 数値 | 基準日・出典 |\n| --- | --- | --- |\n| River-1-Baseの学習コスト | 約750万ドル ≈ 99億4,400万ウォン | 2026-12-31、リバーAI・為替1,325.9ウォン |\n| ドクパモ1チーム当たりGPU賃借料（B200 1,000枚・6か月） | 約400億ウォン（政府推計） | 2026-08-29、サンハクニュース |\n| ドクパモ3チームの賃借料合計 | 約1,200億ウォン（政府推計） | 2026-08-29、サンハクニュース |\n| 科技情通部2027年AI予算 | 9兆4,211億ウォン（前年比+84.3%） | 2026-09-04、聯合ニュース |\n| 最上位AIモデル・技術の確保 | 5兆5,937億ウォン | 2026-09-01、ZDNet Korea |\n| GPU拡充（ベラ・ルービン級1万枚） | 3兆8,500億ウォン | 2026-09-01、ZDNet Korea |\n| ドクパモ最高成績（AAII） | 47点（オープンウェイト世界6位） | 2026-08-18、AI Times |\n\n| 段階 | 今日確かめること | どこで |\n| --- | --- | --- |\n| 1 | 学習コストの前提（賃借単価・GPU時間・利用率）と除かれた項目 | リバーのブログ・モデルカードの費用の段落 |\n| 2 | 成績表が自社評価か独立評価かを見分ける | Artificial Analysis・OpenRouter・arXivの有無 |\n| 3 | ライセンス全文とコミット履歴：名称条項・利用政策・再配布条件 | Hugging FaceのLICENSEファイルとコミット記録 |\n| 4 | 自分のサーバーに載るか：チェックポイント5.32TB、Engram 469GBはCPUメモリ、GPUメモリ約1.88TB | モデルカードの配備項目 |\n| 5 | 韓国語・自社業務の性能を別に試す：Paloma100でDeepSeek・Kimiに後れ | 自前の評価セットで直接比較 |\n\n本記事の数値は2026年12月31日に公開されたリバーAIのブログ、Hugging Faceのモデルカードとライセンスファイル、同日の報道、DeepSeek-V3の技術報告、韓国内外の政府・報道資料に合わせた。ベンチマークはすべて会社が自ら実行した値で、2027年1月1日時点で独立した再現はない。750万ドルは1時間5.45ドルという例示単価で計算した値で、人件費・事前実験・データ・評価・事後学習は含まれない。為替1,325.9ウォンや4倍・9,132ウォンの比率は編集部計算であり、為替や前提が変われば値も変わる。ライセンスとコミットの詳細は1月1日時点のリポジトリで確認したもので、その後また変わる可能性がある。\n\n### よくある質問\n\n**Q. River-1-Baseは今すぐ対話型チャットボットとして使えますか？**\nA. いいえ。モデルカードはこのファイルが事前学習だけを終えた基盤チェックポイントだと明記しています。指示に従う対話の品質は事後学習の後に出ます。2027年1月1日時点でOpenRouterの一覧にも、リバーの公開推論価格表にもこのモデル名はありません。直接使うには事後学習をするか、ファインチューニングのサービスを通す必要があります。\n\n**Q. 750万ドル、4人、60日はどうやって出た数字ですか？**\nA. 会社が公開した学習使用量は約138万GB300 GPU時間で、例示単価の1時間5.45ドルを掛けて約750万ドル（定常状態で約600万ドル）と計算しています。人件費・事前実験・データ・評価・事後学習を含まないGPU賃借料の推計です。「4人で60日」は設計から学習完了までの期間で、138万GPU時間を2,304枚で割った実際のGPU稼働期間は599時間（約25日）です（編集部計算）。\n\n**Q. 性能が一番良いというのは独立機関が検証したのですか？**\nA. いいえ。2027年1月1日時点で、すべての点数はリバーAIが自ら実行したもので、独立した再現はありませんでした。比較対象のKimi K3.1 ProとInkling-2-Smallは事後学習モデルしか公開されていないため、会社が同じデータにLoRAアダプターを付けて「復元」した推計で比べました。会社もPaloma100 MicroとSimpleQA・TriviaQAでDeepSeekに後れ、HumanEval+の生値が直前のモデルより低いと書いています。\n\n**Q. ライセンスは何を求めますか？本当に無料ですか？**\nA. 重みは誰でも無料でダウンロードでき、商業利用、微調整、強化学習、蒸留、再配布も認められています。代わりに、このモデルやその出力で作ったAIモデルを外部に公開するときは名前に「River」を含め（第10条）、利用政策（第11条）を守り、再配布時にはライセンスの写しと帰属表示を添える必要があります。OSI承認のオープンソースライセンスではなく、公開当日にコミットが3回変わりました。\n\n**Q. 韓国語の性能はどうですか？**\nA. 会社の発表に韓国語だけの点数はありません。100言語評価のPaloma100 MicroでRiver-1-Baseは0.2256ビット毎バイトで、DeepSeek-V4 Pro Base（0.2237）と復元Kimi K3.1 Pro（0.2051）より悪かったです（低いほど良い）。会社は学習をコード・STEM・長文書に集中した代償として非英語のウェブ記憶が弱いと述べています。韓国語の業務に使う前に自前の評価が必要です。\n\n![図表：River-1-Baseの学習コスト750万ドルとDeepSeek-V3の557万6,000ドル、韓国ドクパモチームのGPU賃借料400億ウォンの比較、総パラメータと活性パラメータの比50.4倍および競合8モデルの疎性バー、主要数字カード8枚、2026年6月から2027年1月までのタイムライン。](assets/img/articles/river-ai-266t-750m-open-weights-20270101-chart.png)"
+  }
+}
