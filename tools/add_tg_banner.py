@@ -26,11 +26,17 @@ CSS_END = "<!-- /IB:TG-BANNER-CSS -->"
 
 SKIP_DIRS = {".git", "node_modules", "screenshots", "assets", "data", "supabase", ".github", "tools", ".local", "browser"}
 SKIP_FILES = {"sea.html", "db-partners.html", "store-bot-chat.html"}
+# 2027-01-01: en/links.html 은 미국 아마존 쇼퍼용 랜딩 페이지라 텔레그램 배너를 넣지 않습니다
+# (기존 배너가 있으면 지웁니다).
+SKIP_RELS = {"en/links.html"}
 SKIP_DIR_PREFIXES = ("ai-room/", "sea/")
 
 
 def is_skipped(rel):
-    name = rel.replace(os.sep, "/").split("/")[-1]
+    rel = rel.replace(os.sep, "/")
+    if rel in SKIP_RELS:
+        return True
+    name = rel.split("/")[-1]
     if name in SKIP_FILES or name.startswith("sea-"):
         return True
     if rel.replace(os.sep, "/").startswith(SKIP_DIR_PREFIXES):
