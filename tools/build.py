@@ -627,6 +627,7 @@ LLMS_TOOLS = (
     ("insurance-credit.html", "보험료 세액공제 계산기 — 일반 보장성 12%·장애인전용 15%(각 연 100만 원)·실손·자동차보험·12월 31일 마감·표준세액공제 비교"),
     ("freelance-withholding.html", "프리랜서 원천징수 계산기 2027 — 3.3%→2.2%(2027.1.1 지급분부터)·지급일 기준·3% 유지 업종·실수령액·원천세 기한"),
     ("sme-tax-relief.html", "중소기업 취업자 소득세 감면 계산기 2027 — 지방우대 1~4권역별 청년 90%·5~10년, 청년 외 3년·70~90%, 연 200만 원 한도·감면 종료일·근로소득세액공제 조정"),
+    ("national-pension.html", "국민연금 보험료 계산기 2027 — 1월 1일부터 10%(근로자 5%·지역 10%)·상한 659만 원·하한 41만 원·2026년 9.5% 대비 인상액·저소득 지역가입자 50% 지원·청년 첫 보험료 41,000원"),
     ("itlg.html", "ITLG 가짜 토큰 판별기 — Base·Solana 사칭 주소 확인·보유 수량 시나리오·P2P 5단계 체크리스트"),
     ("seller.html", "셀러 무료툴 — 썸네일·상세페이지 860·SEO 분석·QR/UTM"),
     ("seller-seo.html", "상품명 SEO·상세 카피 생성기 — 상품명 5종·헤드라인·FAQ·태그"),
@@ -741,6 +742,7 @@ def write_sitemap(site, articles):
         ("insurance-credit.html", "0.9"),
         ("freelance-withholding.html", "0.9"),
         ("sme-tax-relief.html", "0.9"),
+        ("national-pension.html", "0.9"),
         ("itlg.html", "0.9"),
         ("visa-work.html", "0.9"),
         ("style.html", "0.8"),
@@ -792,7 +794,7 @@ def write_sitemap(site, articles):
     ]
     # 한국어 단일 페이지 — 4개국어 복제가 없는 페이지는 ko 주소만 넣습니다.
     # (없는 /en·/zh·/ja 주소를 사이트맵에 넣으면 검색엔진이 404 를 받습니다.)
-    KO_ONLY_PAGES = {"db-partners.html", "medical-credit.html", "mortgage-interest.html", "cheongyak-score.html", "insurance-credit.html", "freelance-withholding.html", "sme-tax-relief.html"}
+    KO_ONLY_PAGES = {"db-partners.html", "medical-credit.html", "mortgage-interest.html", "cheongyak-score.html", "insurance-credit.html", "freelance-withholding.html", "sme-tax-relief.html", "national-pension.html"}
     groups = [(path, today, prio, (["ko"] if path in KO_ONLY_PAGES else list(LANG_FOLDER)))
               for path, prio in pages]
     # 기사는 그 기사가 실제로 발행된 언어만 사이트맵·hreflang 에 넣습니다.
