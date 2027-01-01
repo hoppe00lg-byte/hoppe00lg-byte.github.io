@@ -1,5 +1,400 @@
 [
  {
+  "id": "starcloud-88000-orbital-data-centers-2033-2040-20270101",
+  "category": "ai",
+  "title": "88,000 orbital data centers — the FCC licensed only the backup radio",
+  "deck": "The U.S. FCC granted Starcloud conditional authority for up to 88,000 orbital data centers. The order holds backup radio, four deadlines and no processor, power or cooling figure. This article sets the 20 GW claim against Korea's 18.4 GW AI data center target for 2035 and runs the launch and re-entry numbers.",
+  "date": "2027-01-01",
+  "sample": false,
+  "author": "Insight Brief Editorial",
+  "authorRole": "AI & Tech Team",
+  "publishedAt": "2027-01-01T18:45:00+09:00",
+  "readMinutes": 6,
+  "tags": [
+   "orbital data center",
+   "space data center",
+   "Starcloud",
+   "FCC",
+   "SpaceX Starmind",
+   "Starlink",
+   "satellite data center",
+   "space AI",
+   "AI data center power",
+   "20 GW"
+  ],
+  "views": 0,
+  "featured": false,
+  "cover": {
+   "label": "AI & TECH · Starcloud wins FCC approval for 88,000 orbital data centers",
+   "word": "88,000 satellites"
+  },
+  "coverImage": "/assets/img/articles/starcloud-88000-orbital-data-centers-2033-2040-20270101.jpg",
+  "summary": [
+   "The FCC granted Starcloud conditional authority for up to 88,000 orbital data centers on December 31. None is in orbit yet.",
+   "The license covers backup Ka-band radio and deadlines from 2033 to 2040. The 20 GW of computing is the company's claim, not an FCC finding.",
+   "The American Astronomical Society says a five-year life means 17,600 satellites replaced each year. Korea's K-Moonshot targets a 100 kg demonstration by 2028."
+  ],
+  "body": "The U.S. Federal Communications Commission (FCC) has authorized 88,000 orbital data centers. Right now, none is in orbit. Raising 88,000 satellites by 2040 to deliver 20 GW is the company's plan; what the order holds is backup radio and four deadlines. This article checks that scope against Korea's target of 18.4 GW of AI data center capacity by 2035.\n\n![A flat rectangular satellite body sits on a wheeled assembly stand in a cleanroom. Folded silver radiator panels, copper and gold-foil components and wiring are exposed, and three technicians in white cleanroom suits lean in to inspect the wiring. Overcast daylight comes through high windows; no lettering or logos appear on the walls or equipment.](/assets/img/articles/starcloud-88000-orbital-data-centers-2033-2040-20270101.jpg)\n\n## 88,000 is a ceiling; the first satellite is due in 2033\n\nThe FCC Space Bureau issued Starcloud's authorization (DA 26-1400) on December 31. The application, filed on February 4 (ICFS SAT-LOA-20260202-00073), authorizes up to 88,000 non-geostationary (NGSO) satellites in five orbital shells between 600 and 850 km, at sun-synchronous inclinations.\n\nThere are four deadlines. Starcloud must deploy one satellite into its assigned orbit and operate it by December 30, 2033, then 10% (8,800) by 2035, 50% (44,000) by 2038, and all 88,000 by December 30, 2040. The license runs 15 years and starts when Starcloud certifies to the FCC that the first satellite is working under the authorization.\n\nNo satellite is in orbit under this license. Starcloud has flown one experimental satellite, Starcloud-1 (about 60 kg, one Nvidia H100), since November 2025. Starcloud-2, carrying eight H100s, is set to launch in 2027; Starcloud-3, with at least one NVL72-class rack (72 GPUs) and about 2,500 kg, is targeted for its first launch in 2028. The FCC made no finding on that hardware.\n\nA month earlier, the FCC granted SpaceX's Starmind up to 1 million satellites (November 25, 2026; corrected December 28 as DA 26-1384), 11.4 times Starcloud's number. Starcloud's ceiling is 7.9 times the roughly 11,150 satellites now in orbit for Starlink, the largest constellation.\n\n| Item | Starcloud | SpaceX Starmind | Reference: Starlink |\n| --- | --- | --- | --- |\n| Authorized size | Up to 88,000 | Up to 1 million | About 11,150 (in orbit) |\n| Authorization | 2026-12-31 (DA 26-1400) | 2026-11-25 (DA 26-1273), corrected 12-28 (DA 26-1384) | - |\n| First satellite | 2033-12-30 | 2033-11-25 | - |\n| Interim milestones | 10% (8,800) by 2035-12-30; 50% (44,000) by 2038-12-30 | 10% (100,000) by 2035-11-25; 50% by 2038-11-25 | - |\n| Full constellation | 2040-12-30 | 2040-11-25 | - |\n| Orbit | 600-850 km, 5 shells, sun-synchronous | 500-2,000 km (nominal 550-1,002 km), 30 degrees and sun-synchronous | Low Earth orbit |\n\n## What the order covers is one line of backup radio\n\nThe order's \"scope of grant\" is radio use for the constellation, not the operation of data centers itself. The satellites will rely almost entirely on optical inter-satellite links, and the Ka-band at 18.8-19.3 GHz (space-to-Earth) and 28.6-29.1 GHz (Earth-to-space) is authorized only for backup and emergency telemetry, tracking and command (TT&C), on an unprotected, non-interference basis. Starcloud estimated no more than 200 satellites transmitting in the band at once and committed to deorbit any satellite that cannot establish or restore optical links.\n\nThe order contains no processor, power, cooling, capacity or cost figure. In the Starmind order the FCC put the feasibility of orbital computing and thermal management outside its regulatory authority, and the Starcloud order follows that reasoning. The company's numbers are separate: Starcloud-3 carries at least one NVL72-class rack with 72 GPUs, weighs about 2,500 kg, and the 88,000-satellite system is claimed to deliver more than 20 GW of orbital compute. Starcloud says it will stack flat satellites to launch about 10 MW per Starship-class flight, 50 satellites at a time.\n\n> \"By authorizing a second set of data centers in space, we act today to advance America's leadership in space and super intelligence. Data centers are essential to sustaining America's leadership in SI.\"\n> — Brendan Carr, FCC Chairman, news release, December 31, 2026\n\nThe FCC denied petitions for a programmatic environmental impact statement and for cumulative orbital-safety review. It wrote that its rules do not assess cumulative collision risk and that atmospheric effects of reentry remain \"speculative\". It imposed no extra astronomy conditions after Starcloud promised impact analyses for observatories, efforts to reduce infrared effects and coordination with the National Science Foundation (NSF). Instead, the order added semiannual reports and Condition 9, which requires a written report as soon as practicable of any technical problem that prevents a satellite from holding or changing its orbit. The condition says it was added \"out of an abundance of caution\" after anomalies on Starcloud-1, which Starcloud committed to fix; the order does not describe the anomalies.\n\n| Item | What the order says | Decided by |\n| --- | --- | --- |\n| Scale | Up to 88,000 satellites in five shells from 600 to 850 km | FCC Space Bureau |\n| Spectrum | Ka-band 18.8-19.3 and 28.6-29.1 GHz, backup and emergency TT&C only | FCC Space Bureau |\n| Links | Nearly all traffic on optical inter-satellite links; no more than 200 simultaneous Ka transmitters | Applicant estimate |\n| Deadlines | One by 2033-12-30, then 10% by 2035, 50% by 2038, 100% by 2040 | FCC Space Bureau |\n| License and reports | 15 years from first-satellite certification; semiannual reports each January 1 and July 1 | FCC Space Bureau |\n| Condition 9 | Written report as soon as practicable of any technical problem holding or changing orbit (Starcloud-1 anomalies; CTO letter, December 21) | FCC Space Bureau |\n| Environment and astronomy | PEIS and cumulative-safety petitions denied; no NEPA review; no added conditions | FCC Space Bureau |\n| Compute, power, cooling, cost | No figures | Company claims (20 GW, 2,500 kg) |\n\n## 20 GW is larger than everything Korea plans to build by 2035\n\nIn its April 2025 report, the International Energy Agency (IEA) put world data center electricity use at 415 TWh in 2024 (about 1.5% of global electricity) and its base-case 2030 forecast at 945 TWh. Twenty gigawatts running all year would be 175.2 TWh (editor's calculation): 42% of the 2024 total and 18.5% of the 2030 forecast.\n\nAgainst Korea the scale is clearer. The government's three mega-projects of June 29, 2026 proposed 8.4 GW in a first phase (SK 5, GS 2.4, Naver 1) and 18.4 GW in total by 2035 as SK expands to 15 GW. Park Woo-young of the Korea Energy Economics Institute estimated on August 20 that 18.4 GW at 75% utilization would use about 121 TWh a year. One company's 20 GW claim exceeds the country's entire 2035 target by 1.6 GW.\n\nOrbital data centers build power directly in a dawn-dusk sun-synchronous orbit where sunlight is nearly continuous and use no land or cooling water on the ground. Starcloud CEO Philip Johnston said in a July interview that permitting new ground generation takes 5 to 10 years and put the break-even launch cost at about $500 per kg. The 20 GW is the company's claim; the order did not verify the figure.\n\n| Item | Figure | Date and source |\n| --- | --- | --- |\n| Starcloud planned compute capacity | More than 20 GW (company claim) | 2026-12-31, company and GeekWire |\n| Korea's AI data center target (2035) | 18.4 GW (first phase 8.4 GW) | 2026-06-29, government mega-projects |\n| Korea's AI data center power (2035) | About 121 TWh a year (75% utilization assumed) | 2026-08-20, Korea Energy Economics Institute |\n| World data center electricity (2024) | 415 TWh | IEA, April 2025 |\n| World data center electricity (2030) | 945 TWh (base case) | IEA, April 2025 |\n| 20 GW running all year | 175.2 TWh | Editor's calculation (8,760 hours) |\n\n## The other side's numbers: a five-year life, 17,600 satellites a year\n\nIn comments to the FCC dated April 13, 2026, the American Astronomical Society (AAS) challenged Starcloud's orbit choice. It said the 600-850 km sun-synchronous satellites would cross near 06:00, stay sunlit for more than 99% of their orbital period and leave streaks in images all night at many observatories. The group also said unwanted radio emission and heat from 88,000 high-power computing nodes would raise the background for radio and infrared astronomy. On the five-year satellite life stated in Starcloud's application, the constellation would need about 17,600 satellites brought down and replaced every year, and the AAS warned that metal particles released in the process could accumulate in the stratosphere and alter Earth's heat balance.\n\nCarried forward, the numbers grow heavier. 17,600 satellites at about 2,500 kg is 44,000 tonnes re-entering a year. At 50 satellites per Starship launch that is 352 launches a year, nearly one a day. Putting up 88,000 takes 1,760 launches and 220,000 tonnes. Even at the $500 per kg that Johnston called the break-even point, launch alone would cost $110 billion (all editor's calculations). The company has raised $450 million in total, including $250 million in August 2026 at a $2.3 billion valuation.\n\nThe counter-evidence in the order is numeric too. The FCC found that Starcloud meets existing orbital-debris rules, that its rules do not assess cumulative collision risk, and that atmospheric effects of reentry remain speculative. It waived a bond rule that usually requires $5 million and the processing-round rules, but applied four new Part 100 deadlines and relied on Starcloud's estimate of no more than 200 simultaneous Ka-band transmitters. Both sides accept the physical limit: there is no convection in vacuum, so heat leaves only by radiation and a large radiator is needed. Starcloud points to direct-to-chip liquid cooling and deployable radiators.\n\n## Korea starts in 2028 with 100 kg, aiming at the parts\n\nThe Korea AeroSpace Administration (KASA) made a space data center the space mission of K-Moonshot. At the first expert meeting on April 17 it said it would secure in-orbit validation by 2030 for three core technologies: high-efficiency solar-cell power control, radiation-tolerant AI chips and thermal control, and low-latency, high-capacity low-orbit communications.\n\nAt the ninth on-site meeting at Rebellions on August 10, 17 companies gathered, including six AI fabless firms. Lee Chun-woo, K-Moonshot's space program director, told Edaily on October 1 that a 100 kg-class small space data center was to fly on Nuri's seventh launch by 2028, followed by a medium model in 2031 and a large one in 2034, with a handover to private leadership in 2035. He also said the aim was to validate domestic neural processing units (NPUs) in orbit so they can supply parts for SpaceX's million satellites. He said only part of the budget was reflected and that Congress must be persuaded.\n\nThe terrestrial bottleneck is a number as well. According to Korea IDC data cited by Korea Data Economy News, of 195 data center grid-impact assessments received in the Seoul area from August 2024 to June 2025, four reached final approval: a 2.1% rate.\n\n| Step | What to check today | Where |\n| --- | --- | --- |\n| 1 | The scope and conditions of Starcloud's authorization: spectrum, four deadlines, reporting | FCC document page and ICFS file SAT-LOA-20260202-00073 |\n| 2 | The semiannual reports (conjunctions, reentries, launches, Ka use) | FCC ICFS filings, each January 1 and July 1 |\n| 3 | Next authorizations, including Starmind (1 million) and Blue Origin Project Sunrise (51,600) | FCC Space Bureau releases and application files |\n| 4 | Whether your cloud or AI provider's power and siting disclosures mention orbital compute | Pricing, SLAs, sustainability reports, grid-impact assessments |\n| 5 | K-Moonshot space data center budget and the Nuri seventh launch schedule | KASA releases and National Assembly budget papers |\n\nThe figures here compare the FCC order released on December 31, 2026, reporting through January 1, 2027, company statements and data from the IEA and Korean institutes. The 88,000 is a ceiling, and no satellite is in orbit under this license. The 20 GW and 2,500 kg are company figures; the order makes no finding on compute, power, cooling or cost. The 17,600 satellites, 1,760 launches, 352 launches, 175.2 TWh and $110 billion are editor's arithmetic from the stated assumptions and would move if those change. Before the first deadline in 2033, the license may be extended or conditioned again.\n\n### Frequently asked questions\n\n**Q. Are 88,000 satellites going into orbit in 2027?**\nA. No. The authorization is a ceiling. Starcloud must deploy and operate one satellite by December 30, 2033, 10% (8,800) by 2035, 50% (44,000) by 2038 and all 88,000 by December 30, 2040. None is in orbit under this license; Starcloud has one experimental satellite, Starcloud-1, launched in November 2025.\n\n**Q. Did the FCC license construction of a data center?**\nA. The order covers radio. The satellites use optical links between themselves, and the Ka-band (18.8-19.3 GHz downlink, 28.6-29.1 GHz uplink) is limited to backup and emergency telemetry, tracking and command. The document has no processor, power, cooling, capacity or cost figure, and the FCC made no finding on them. Conditions and deadlines sit under a public-interest finding about American leadership in space and superintelligence.\n\n**Q. How is this different from SpaceX's Starmind?**\nA. Scale and dates. Starmind was authorized for up to 1 million satellites on November 25, 2026 (corrected December 28 as DA 26-1384), with the first satellite due by November 25, 2033, 10% by 2035, 50% by 2038 and completion in 2040. Starcloud is 88,000, or 8.8% of that, with dates from December 30, 2033 to December 30, 2040. Both licenses cover backup Ka-band TT&C only.\n\n**Q. Space is cold; is cooling easier there?**\nA. In a vacuum there is no convection, so heat leaves only by radiation. Disposing of heat from high-power AI chips therefore needs a large radiator, which adds mass and volume. Starcloud cites direct-to-chip liquid cooling and deployable radiators; the FCC order did not examine whether the design works.\n\n**Q. What is Korea doing?**\nA. KASA's K-Moonshot space mission is to build a space data center. By 2030 it aims to validate in orbit high-efficiency solar-cell power control, radiation-tolerant AI chips and thermal control, and low-orbit communications. Its roadmap puts a 100 kg-class small space data center on Nuri's seventh launch by 2028, a medium one in 2031 and a large one in 2034, moving to private leadership in 2035.\n\n![Chart: the scale and deadlines of Starcloud's 88,000-satellite authorization, a power comparison with Korea's 18.4 GW AI data center target, a 2033-2040 timeline and eight number cards.](/assets/img/articles/starcloud-88000-orbital-data-centers-2033-2040-20270101-chart.png)",
+  "factCheck": {
+   "title": "Fact check & sources",
+   "note": "Checked against primary documents (FCC orders and releases), reporting and company materials: (1) FCC Space Bureau DA 26-1400 (adopted and released December 31, 2026) on Starcloud's application ICFS SAT-LOA-20260202-00073 (filed February 4, 2026; public notice March 13): up to 88,000 NGSO satellites in five 50 km shells from 600 to 850 km at sun-synchronous inclinations; scope of grant is Ka-band 18.8-19.3 GHz (space-to-Earth) and 28.6-29.1 GHz (Earth-to-space) backup and emergency TT&C only, unprotected and non-interference; optical links nearly exclusive; nominal zero Ka use and no more than 200 simultaneous Ka transmitters; satellites that lose optical connectivity must deorbit; waivers of processing-round rules (25.156, 25.157), surety bond (25.165) and old milestones, with Part 100 milestones applied. Deadlines: one satellite by December 30, 2033; 10% (8,800) by December 30, 2035; 50% (44,000) by December 30, 2038; all by December 30, 2040. License term 15 years from certification that the first satellite is in orbit and conforming (certification within five business days of operation). Semiannual reports each January 1 and July 1 (conjunctions and maneuvers, satellites retired or re-entered, launches and orbits, Ka users). Condition 9: report as soon as practicable any technical issue preventing a satellite from holding, raising or lowering its orbit, added 'out of an abundance of caution following anomalies on Starcloud-1' cited to a December 21, 2026 CTO letter; the order does not describe them. Programmatic environmental impact statement petition (DarkSky International, Environment America, PEER) and M. Looney's cumulative orbital-safety petition denied; no NEPA review; no extra astronomy conditions after Starcloud's commitments (observatory impact analyses, infrared mitigation, NSF coordination, December 30 letter). Order contains no processor, power, cooling, capacity or cost figure. (2) FCC news release (December 31, 2026): second orbital data center authorization; Carr quotes; Starmind described as up to 1 million orbital compute modules. (3) SpaceX Starmind: DA 26-1273 (November 25, 2026), rescinded and reissued December 28 as DA 26-1384; 1,000,000 satellites; 500-2,000 km at 30 degrees and sun-synchronous (nominal six bands 550-1,002 km); first satellite November 25, 2033, 10% (100,000) November 25, 2035, 50% November 25, 2038, all November 25, 2040; backup Ka TT&C only. (4) Comparisons: Starlink about 11,150 satellites in orbit (Via Satellite, December 31, 2026); 88,000/11,150 = 7.9x; 1,000,000/88,000 = 11.4x; 1,000,000/11,150 = 89.7x; Blue Origin Project Sunrise 51,600 satellites pending (Via Satellite). (5) Company claims: Starcloud-1 about 60 kg with one H100, on orbit since November 2025; Starcloud-2 eight H100s and about 500 kg, due 2027 (GeekWire says January on a Falcon 9 rideshare); Starcloud-3 minimum one NVL72-class rack (72 GPUs), about 2,500 kg, first launch targeted 2028; more than 20 GW; about 10 MW per Starship-class launch and 50 satellites per launch; $450 million raised in total ($250 million extension in August 2026 at a $2.3 billion valuation, with Nvidia participating). CEO remarks (RAISE Summit, July 2026): 5-10 year ground permitting, break-even launch cost about $500 per kg, Starcloud-3 200 kW. (6) AAS comments (April 13, 2026): five-year life means about 17,600 satellites re-entering a year; alumina and metals in the stratosphere; 06:00-crossing SSO illuminated more than 99% of the orbital period; unintended emissions and infrared background; debris kinetic energy under 15 J design; opposition to waiver of the usual $5 million bond; quotes the application saying the system is 'not economically viable at scale' without the terminator orbit. (7) IEA (April 2025): world data center electricity 415 TWh in 2024 (about 1.5% of global electricity), about 945 TWh in 2030 (base case). (8) Korea: government three mega-projects (June 29, 2026) AI data center first phase 8.4 GW (SK 5, GS 2.4, Naver 1) and second phase 10 GW (SK to 15 GW) = 18.4 GW by 2035; Park Woo-young, Korea Energy Economics Institute (August 20, 2026): 18.4 GW at 75% utilization is about 121 TWh a year; 12th electricity plan re-forecast: 2040 peak demand 165.0 GW (high case), AI data center additional demand 11.9 GW; Korea IDC via Korea Data Economy News: 195 Seoul-area grid-impact assessments from August 2024 to June 2025, four final approvals (2.1%). (9) K-Moonshot: KASA releases of April 17 and August 10, 2026, Edaily interview with Lee Chun-woo (October 1, 2026): in-orbit validation of three core technologies by 2030; ninth on-site meeting with 17 companies; 100 kg-class small satellite on Nuri's seventh launch by 2028, medium 2031, large 2034, private-led from 2035; budget only partly reflected. (10) Editor's arithmetic: 20 GW x 8,760 h = 175.2 TWh (42.2% of 415 TWh, 18.5% of 945 TWh); 88,000 x 2,500 kg = 220,000 tonnes; /50 = 1,760 launches; 17,600 x 2,500 kg = 44,000 tonnes a year; /50 = 352 launches a year; 220,000 tonnes x $500/kg = $110 billion. The 'corrected' status of DA 26-1384 follows the FCC document page (Erratum, released December 28, 2026).",
+   "confirmed": [],
+   "unconfirmed": [],
+   "sources": [
+    {
+     "name": "FCC — Starcloud, Inc. Application for License for Starcloud Orbital Data Center System (DA 26-1400, full text)",
+     "date": "2026-12-31",
+     "url": "https://docs.fcc.gov/public/attachments/DA-26-1400A1.txt",
+     "note": "Up to 88,000 NGSO satellites in five shells from 600 to 850 km, sun-synchronous; Ka-band backup and emergency TT&C only, at most 200 simultaneous transmitters; deadlines 2033-12-30 (1), 2035-12-30 (8,800), 2038-12-30 (44,000), 2040-12-30 (all); 15-year license; semiannual reports; Condition 9 cites Starcloud-1 anomalies (December 21 CTO letter); PEIS and Looney petitions denied; no NEPA review."
+    },
+    {
+     "name": "FCC — FCC Authorizes Starcloud Data Centers in Space (document page)",
+     "date": "2026-12-31",
+     "url": "https://www.fcc.gov/document/fcc-authorizes-starcloud-data-centers-space",
+     "note": "DA 26-1400 Report and Order; adopted and released December 31, 2026."
+    },
+    {
+     "name": "FCC — FCC Authorizes a Second Set of Data Centers in Space (news release text)",
+     "date": "2026-12-31",
+     "url": "https://docs.fcc.gov/public/attachments/DOC-428724A1.txt",
+     "note": "Second orbital data center authorization; Chairman Carr's statement; Starmind described as up to 1 million orbital compute modules; operations by December 30, 2033 and completion by December 30, 2040; environmental petitions denied."
+    },
+    {
+     "name": "FCC — FCC Authorizes a Second Set of Data Centers in Space (release page)",
+     "date": "2026-12-31",
+     "url": "https://www.fcc.gov/document/fcc-authorizes-second-set-data-centers-space",
+     "note": "Links to the news release and the Report and Order."
+    },
+    {
+     "name": "FCC — SpaceX Orbital Data Center System (Starmind), DA 26-1384 corrected authorization (full text)",
+     "date": "2026-12-28",
+     "url": "https://docs.fcc.gov/public/attachments/DA-26-1384A1.txt",
+     "note": "1,000,000 satellites; 500-2,000 km at 30 degrees and sun-synchronous (nominal six bands 550-1,002 km); first satellite by November 25, 2033, 10% (100,000) by November 25, 2035, 50% by November 25, 2038, all by November 25, 2040; backup Ka TT&C only."
+    },
+    {
+     "name": "FCC — FCC Authorizes 1 Million Satellites for Data Centers in Space (Erratum: DA 26-1273 rescinded, DA 26-1384 reissued)",
+     "date": "2026-12-28",
+     "url": "https://www.fcc.gov/document/fcc-authorizes-1-million-satellites-data-centers-space-2",
+     "note": "Erratum rescinding DA 26-1273 released November 25, 2026."
+    },
+    {
+     "name": "FCC — FCC Authorizes 1 Million Satellites for Data Centers in Space (DA 26-1384 document page)",
+     "date": "2026-12-28",
+     "url": "https://www.fcc.gov/document/fcc-authorizes-1-million-satellites-data-centers-space-1",
+     "note": "DA 26-1384, adopted December 28, 2026."
+    },
+    {
+     "name": "Via Satellite (Rachel Jewett) — FCC Approves Starcloud's Data Center in Space Constellation of 88,000 Satellites",
+     "date": "2026-12-31",
+     "url": "https://www.satellitetoday.com/connectivity/2026/12/31/fcc-approves-starclouds-data-center-in-space-constellation-of-88000-satellites/",
+     "note": "Second authorization; Starlink about 11,150 satellites in orbit; five shells 600-850 km; four deadlines; comments by SWF, DarkSky and Viasat; Blue Origin Project Sunrise 51,600 pending; Starcloud founded in 2024; $250 million raise in August at a $2.3 billion valuation."
+    },
+    {
+     "name": "GeekWire (Alan Boyle) — FCC authorizes Starcloud to send 88,000 data center satellites into orbit",
+     "date": "2026-12-31",
+     "url": "https://www.geekwire.com/2026/fcc-authorizes-starcloud-88000-data-center-satellites/",
+     "note": "More than 20 GW; Starcloud-3 about 2,500 kg (five times Starcloud-2); Starcloud-2 due in January on a Falcon 9 rideshare; first Starship launch targeted for 2028; $450 million raised since 2024; Woodinville factory; Carr and Johnston remarks."
+    },
+    {
+     "name": "Al Jazeera (Andy Hirschfeld) — FCC approves second US data centre project in space",
+     "date": "2026-12-31",
+     "url": "https://www.aljazeera.com/economy/2026/12/31/fcc-approves-second-us-data-centre-project-in-space",
+     "note": "February application; AAS warning of a five-year life and about 17,600 re-entering satellites a year, with aluminium and other metal particles; Nvidia-backed startup."
+    },
+    {
+     "name": "Engadget (Mariella Moon) — FCC grants second approval for an orbital AI data center",
+     "date": "2026-12-31",
+     "url": "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/",
+     "note": "Vacuum traps heat and heat leaves by radiation, so large radiator panels would be needed; Starmind first satellite deadline November 25, 2033; Johnston post on X."
+    },
+    {
+     "name": "Starcloud — Starcloud-3",
+     "date": "2026-11-25",
+     "url": "https://www.starcloud.com/starcloud-3",
+     "note": "NVL72-class rack, more than 2,000 kg, dawn-dusk sun-synchronous orbit, up to 88,000 satellites, more than 20 GW, first launch 2028, about 10 MW per Starship-class launch, liquid cooling to deployable radiators, laser links."
+    },
+    {
+     "name": "Starcloud — Data Centers in Space (company site)",
+     "date": "2026-12-17",
+     "url": "https://www.starcloud.com/",
+     "note": "Starcloud-1 about 60 kg with one H100; Starcloud-2 eight H100s and about 500 kg; Starcloud-3 at least one NVL72-class rack (72 GPUs) and about 2,500 kg."
+    },
+    {
+     "name": "Via Satellite (Rachel Jewett) — Starcloud Adds $250M to Series A at a $2.3B Valuation",
+     "date": "2026-08-21",
+     "url": "https://www.satellitetoday.com/finance/2026/08/21/starcloud-adds-250m-to-series-a-at-a-2-3b-valuation/",
+     "note": "$250 million extension at a $2.3 billion valuation; $450 million raised in total; Nvidia and Cisco Investments among new investors; 88,000 satellites and 20 GW plan."
+    },
+    {
+     "name": "American Astronomical Society — AAS Leadership Available to Comment on FCC Approval of SpaceX's Orbital Data Center System",
+     "date": "2026-11-25",
+     "url": "https://aas.org/press/spacex-data-center-fcc-approval",
+     "note": "'Disheartened and dismayed'; Starmind 1 million satellites, start 2033, 100,000 by 2035, all by 2040; optical and infrared astronomy, radio astronomy, launch and re-entry pollution, collision risk."
+    },
+    {
+     "name": "AAS COMPASSE — Comments of the American Astronomical Society on the Starcloud application (ICFS SAT-LOA-20260202-00073)",
+     "date": "2026-04-13",
+     "url": "https://compasse.aas.org/aas-starcloud-data-centers-comment",
+     "note": "88,000 satellites in five shells; 600-850 km sun-synchronous orbit with 06:00 crossing, illuminated over 99% of the orbital period; five-year life means about 17,600 re-entries a year; alumina; unintended emissions and infrared; debris kinetic energy under 15 J design; opposition to waiving the $5 million bond; quotes 'not economically viable at scale'."
+    },
+    {
+     "name": "CEOInterviews.ai — Fireside Chat with Philip Johnston, Starcloud & Chetan Puttagunta, Benchmark | RAISE Summit 2026",
+     "date": "2026-07-22",
+     "url": "https://ceointerviews.ai/interview/3012022/",
+     "note": "5-10 year ground permitting; break-even launch cost about $500 per kg; Starcloud-2 10 kW; Starcloud-3 200 kW; 50 satellites and 10 MW per Starship launch; 88,000 satellites and 20 GW."
+    },
+    {
+     "name": "IEA — Energy and AI: Energy demand from AI",
+     "date": "2025-04-10",
+     "url": "https://www.iea.org/reports/energy-and-ai/energy-demand-from-ai",
+     "note": "World data center electricity about 415 TWh in 2024 (about 1.5% of global electricity); base case about 945 TWh in 2030."
+    },
+    {
+     "name": "IEA — Energy and AI: Executive summary",
+     "date": "2025-04-10",
+     "url": "https://www.iea.org/reports/energy-and-ai/executive-summary",
+     "note": "415 TWh in 2024 to about 945 TWh in 2030 (slightly more than Japan's total electricity use today); about 1,200 TWh in 2035 in the base case."
+    },
+    {
+     "name": "Yonhap News (Kwon Young-jun) — US FCC approves Starcloud orbital data center after SpaceX",
+     "date": "2027-01-01",
+     "url": "https://www.yna.co.kr/view/AKR20270101004900091",
+     "note": "Up to 88,000 low-orbit satellites; operations by December 30, 2033 and completion by December 30, 2040; laser links with backup radio; environmental petitions not accepted; Starmind 1 million is more than ten times larger; Carr remark."
+    },
+    {
+     "name": "News1 / Financial News (Hwang Deok-hyun) — Semiconductor and AI power demand adds 38.4 GW; 173 GW of renewables needed",
+     "date": "2026-08-20",
+     "url": "https://www.fnnews.com/news/202608201106406860",
+     "note": "Park Woo-young of the Korea Energy Economics Institute: AI data center demand 18.4 GW by 2035, about 121 TWh a year at 75% utilization; Korea generated 596 TWh in 2025."
+    },
+    {
+     "name": "Energy Newspaper (Kwon Jun-beom) — Korea's 18.4 GW AI data center blueprint: the deciding factor is grid connection",
+     "date": "2026-09-21",
+     "url": "https://www.energy-news.co.kr/news/articleView.html?idxno=228455",
+     "note": "Three mega-projects of June 29, 2026: 8.4 GW first phase with SK, GS and Naver; SK expansion to 18.4 GW in total by 2035; a long-term target, not contracted or connected in full."
+    },
+    {
+     "name": "Korea Energy Economics Institute, ENERGY (Kwon Hyo-jae) — Power and grid supply plan for the three mega-projects",
+     "date": "2026",
+     "url": "https://www.keei.re.kr/boardDownload.es?bid=ATT&list_no=128437&seq=3",
+     "note": "First phase 8.4 GW = SK 5 GW + GS 2.4 GW + Naver 1 GW; second phase 10 GW = SK from 5 GW to 15 GW by 2035; 12th electricity plan re-forecast: 2040 peak demand 158.4-165 GW, AI data center demand from 4.0 GW to 11.9 GW."
+    },
+    {
+     "name": "Korea Data Economy News (Woo Tae-seon) — 12th electricity plan: data centers 11.9 GW, semiconductors 24.3 GW",
+     "date": "2026-09-03",
+     "url": "https://www.dataeconomy.co.kr/news/articleView.html?idxno=42319",
+     "note": "Korea IDC: of 195 Seoul-area data center grid-impact assessments from August 2024 to June 2025, four final approvals (2.1%); 12th plan re-forecast: 2040 peak demand 165.0 GW (high case), AI data center additional demand 11.9 GW."
+    },
+    {
+     "name": "Korea AeroSpace Administration (KASA) — K-space data center: first expert meeting (press release)",
+     "date": "2026-04-17",
+     "url": "https://www.kasa.go.kr/prog/plcyBrf/brief/kor/sub01_01_04/view.do?plcyBrfNo=392",
+     "note": "Space data center as the only space mission of K-Moonshot; in-orbit validation of core technologies by 2030; high-efficiency solar-cell power control, radiation-tolerant AI chips and thermal control, low-orbit low-latency high-capacity communications; test platform satellite on Nuri."
+    },
+    {
+     "name": "Korea AeroSpace Administration (KASA) — K-space data center as a gateway for AI and ICT firms (press release)",
+     "date": "2026-08-10",
+     "url": "https://www.kasa.go.kr/prog/plcyBrf/brief/kor/sub01_01_04/view.do?plcyBrfNo=464",
+     "note": "Ninth Aerospace SOS meeting at Rebellions; 17 companies including six AI fabless firms, four power firms, two cooling firms and five satellite system firms."
+    },
+    {
+     "name": "Edaily (Kang Min-gu) — Korea to put a data center in space: validating domestic AI chips and solar cells in orbit",
+     "date": "2026-10-01",
+     "url": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02069686645608656",
+     "note": "Lee Chun-woo, K-Moonshot space program director: 100 kg-class small model on Nuri's seventh launch by 2028, medium in 2031, large in 2034, private-led in 2035; domestic NPUs for inference validation; goal to supply parts for the million-satellite constellation; budget only partly reflected."
+    },
+    {
+     "name": "Yonhap News — K-space data center project starts: three technologies to be validated on Nuri",
+     "date": "2026-04-17",
+     "url": "https://www.yna.co.kr/view/AKR20260417064300017",
+     "note": "KASA goal of in-orbit validation by 2030; power control, radiation-tolerant semiconductors and thermal control, low-orbit communications."
+    },
+    {
+     "name": "IT Chosun (Cheon Seon-woo) — Nvidia-backed Starcloud to launch 88,000 data center satellites",
+     "date": "2027-01-01",
+     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004658",
+     "note": "Bloomberg report: 600-850 km low orbit, conditional approval; deadlines 2033-12-30, 8,800 by 2035, 44,000 by 2038, all by 2040-12-30; cooling, collision, astronomy and economics concerns."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "FCC — Starcloud, Inc. Application for License for Starcloud Orbital Data Center System (DA 26-1400, full text)",
+    "date": "2026-12-31",
+    "url": "https://docs.fcc.gov/public/attachments/DA-26-1400A1.txt",
+    "note": "Up to 88,000 NGSO satellites in five shells from 600 to 850 km, sun-synchronous; Ka-band backup and emergency TT&C only, at most 200 simultaneous transmitters; deadlines 2033-12-30 (1), 2035-12-30 (8,800), 2038-12-30 (44,000), 2040-12-30 (all); 15-year license; semiannual reports; Condition 9 cites Starcloud-1 anomalies (December 21 CTO letter); PEIS and Looney petitions denied; no NEPA review."
+   },
+   {
+    "name": "FCC — FCC Authorizes Starcloud Data Centers in Space (document page)",
+    "date": "2026-12-31",
+    "url": "https://www.fcc.gov/document/fcc-authorizes-starcloud-data-centers-space",
+    "note": "DA 26-1400 Report and Order; adopted and released December 31, 2026."
+   },
+   {
+    "name": "FCC — FCC Authorizes a Second Set of Data Centers in Space (news release text)",
+    "date": "2026-12-31",
+    "url": "https://docs.fcc.gov/public/attachments/DOC-428724A1.txt",
+    "note": "Second orbital data center authorization; Chairman Carr's statement; Starmind described as up to 1 million orbital compute modules; operations by December 30, 2033 and completion by December 30, 2040; environmental petitions denied."
+   },
+   {
+    "name": "FCC — FCC Authorizes a Second Set of Data Centers in Space (release page)",
+    "date": "2026-12-31",
+    "url": "https://www.fcc.gov/document/fcc-authorizes-second-set-data-centers-space",
+    "note": "Links to the news release and the Report and Order."
+   },
+   {
+    "name": "FCC — SpaceX Orbital Data Center System (Starmind), DA 26-1384 corrected authorization (full text)",
+    "date": "2026-12-28",
+    "url": "https://docs.fcc.gov/public/attachments/DA-26-1384A1.txt",
+    "note": "1,000,000 satellites; 500-2,000 km at 30 degrees and sun-synchronous (nominal six bands 550-1,002 km); first satellite by November 25, 2033, 10% (100,000) by November 25, 2035, 50% by November 25, 2038, all by November 25, 2040; backup Ka TT&C only."
+   },
+   {
+    "name": "FCC — FCC Authorizes 1 Million Satellites for Data Centers in Space (Erratum: DA 26-1273 rescinded, DA 26-1384 reissued)",
+    "date": "2026-12-28",
+    "url": "https://www.fcc.gov/document/fcc-authorizes-1-million-satellites-data-centers-space-2",
+    "note": "Erratum rescinding DA 26-1273 released November 25, 2026."
+   },
+   {
+    "name": "FCC — FCC Authorizes 1 Million Satellites for Data Centers in Space (DA 26-1384 document page)",
+    "date": "2026-12-28",
+    "url": "https://www.fcc.gov/document/fcc-authorizes-1-million-satellites-data-centers-space-1",
+    "note": "DA 26-1384, adopted December 28, 2026."
+   },
+   {
+    "name": "Via Satellite (Rachel Jewett) — FCC Approves Starcloud's Data Center in Space Constellation of 88,000 Satellites",
+    "date": "2026-12-31",
+    "url": "https://www.satellitetoday.com/connectivity/2026/12/31/fcc-approves-starclouds-data-center-in-space-constellation-of-88000-satellites/",
+    "note": "Second authorization; Starlink about 11,150 satellites in orbit; five shells 600-850 km; four deadlines; comments by SWF, DarkSky and Viasat; Blue Origin Project Sunrise 51,600 pending; Starcloud founded in 2024; $250 million raise in August at a $2.3 billion valuation."
+   },
+   {
+    "name": "GeekWire (Alan Boyle) — FCC authorizes Starcloud to send 88,000 data center satellites into orbit",
+    "date": "2026-12-31",
+    "url": "https://www.geekwire.com/2026/fcc-authorizes-starcloud-88000-data-center-satellites/",
+    "note": "More than 20 GW; Starcloud-3 about 2,500 kg (five times Starcloud-2); Starcloud-2 due in January on a Falcon 9 rideshare; first Starship launch targeted for 2028; $450 million raised since 2024; Woodinville factory; Carr and Johnston remarks."
+   },
+   {
+    "name": "Al Jazeera (Andy Hirschfeld) — FCC approves second US data centre project in space",
+    "date": "2026-12-31",
+    "url": "https://www.aljazeera.com/economy/2026/12/31/fcc-approves-second-us-data-centre-project-in-space",
+    "note": "February application; AAS warning of a five-year life and about 17,600 re-entering satellites a year, with aluminium and other metal particles; Nvidia-backed startup."
+   },
+   {
+    "name": "Engadget (Mariella Moon) — FCC grants second approval for an orbital AI data center",
+    "date": "2026-12-31",
+    "url": "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/",
+    "note": "Vacuum traps heat and heat leaves by radiation, so large radiator panels would be needed; Starmind first satellite deadline November 25, 2033; Johnston post on X."
+   },
+   {
+    "name": "Starcloud — Starcloud-3",
+    "date": "2026-11-25",
+    "url": "https://www.starcloud.com/starcloud-3",
+    "note": "NVL72-class rack, more than 2,000 kg, dawn-dusk sun-synchronous orbit, up to 88,000 satellites, more than 20 GW, first launch 2028, about 10 MW per Starship-class launch, liquid cooling to deployable radiators, laser links."
+   },
+   {
+    "name": "Starcloud — Data Centers in Space (company site)",
+    "date": "2026-12-17",
+    "url": "https://www.starcloud.com/",
+    "note": "Starcloud-1 about 60 kg with one H100; Starcloud-2 eight H100s and about 500 kg; Starcloud-3 at least one NVL72-class rack (72 GPUs) and about 2,500 kg."
+   },
+   {
+    "name": "Via Satellite (Rachel Jewett) — Starcloud Adds $250M to Series A at a $2.3B Valuation",
+    "date": "2026-08-21",
+    "url": "https://www.satellitetoday.com/finance/2026/08/21/starcloud-adds-250m-to-series-a-at-a-2-3b-valuation/",
+    "note": "$250 million extension at a $2.3 billion valuation; $450 million raised in total; Nvidia and Cisco Investments among new investors; 88,000 satellites and 20 GW plan."
+   },
+   {
+    "name": "American Astronomical Society — AAS Leadership Available to Comment on FCC Approval of SpaceX's Orbital Data Center System",
+    "date": "2026-11-25",
+    "url": "https://aas.org/press/spacex-data-center-fcc-approval",
+    "note": "'Disheartened and dismayed'; Starmind 1 million satellites, start 2033, 100,000 by 2035, all by 2040; optical and infrared astronomy, radio astronomy, launch and re-entry pollution, collision risk."
+   },
+   {
+    "name": "AAS COMPASSE — Comments of the American Astronomical Society on the Starcloud application (ICFS SAT-LOA-20260202-00073)",
+    "date": "2026-04-13",
+    "url": "https://compasse.aas.org/aas-starcloud-data-centers-comment",
+    "note": "88,000 satellites in five shells; 600-850 km sun-synchronous orbit with 06:00 crossing, illuminated over 99% of the orbital period; five-year life means about 17,600 re-entries a year; alumina; unintended emissions and infrared; debris kinetic energy under 15 J design; opposition to waiving the $5 million bond; quotes 'not economically viable at scale'."
+   },
+   {
+    "name": "CEOInterviews.ai — Fireside Chat with Philip Johnston, Starcloud & Chetan Puttagunta, Benchmark | RAISE Summit 2026",
+    "date": "2026-07-22",
+    "url": "https://ceointerviews.ai/interview/3012022/",
+    "note": "5-10 year ground permitting; break-even launch cost about $500 per kg; Starcloud-2 10 kW; Starcloud-3 200 kW; 50 satellites and 10 MW per Starship launch; 88,000 satellites and 20 GW."
+   },
+   {
+    "name": "IEA — Energy and AI: Energy demand from AI",
+    "date": "2025-04-10",
+    "url": "https://www.iea.org/reports/energy-and-ai/energy-demand-from-ai",
+    "note": "World data center electricity about 415 TWh in 2024 (about 1.5% of global electricity); base case about 945 TWh in 2030."
+   },
+   {
+    "name": "IEA — Energy and AI: Executive summary",
+    "date": "2025-04-10",
+    "url": "https://www.iea.org/reports/energy-and-ai/executive-summary",
+    "note": "415 TWh in 2024 to about 945 TWh in 2030 (slightly more than Japan's total electricity use today); about 1,200 TWh in 2035 in the base case."
+   },
+   {
+    "name": "Yonhap News (Kwon Young-jun) — US FCC approves Starcloud orbital data center after SpaceX",
+    "date": "2027-01-01",
+    "url": "https://www.yna.co.kr/view/AKR20270101004900091",
+    "note": "Up to 88,000 low-orbit satellites; operations by December 30, 2033 and completion by December 30, 2040; laser links with backup radio; environmental petitions not accepted; Starmind 1 million is more than ten times larger; Carr remark."
+   },
+   {
+    "name": "News1 / Financial News (Hwang Deok-hyun) — Semiconductor and AI power demand adds 38.4 GW; 173 GW of renewables needed",
+    "date": "2026-08-20",
+    "url": "https://www.fnnews.com/news/202608201106406860",
+    "note": "Park Woo-young of the Korea Energy Economics Institute: AI data center demand 18.4 GW by 2035, about 121 TWh a year at 75% utilization; Korea generated 596 TWh in 2025."
+   },
+   {
+    "name": "Energy Newspaper (Kwon Jun-beom) — Korea's 18.4 GW AI data center blueprint: the deciding factor is grid connection",
+    "date": "2026-09-21",
+    "url": "https://www.energy-news.co.kr/news/articleView.html?idxno=228455",
+    "note": "Three mega-projects of June 29, 2026: 8.4 GW first phase with SK, GS and Naver; SK expansion to 18.4 GW in total by 2035; a long-term target, not contracted or connected in full."
+   },
+   {
+    "name": "Korea Energy Economics Institute, ENERGY (Kwon Hyo-jae) — Power and grid supply plan for the three mega-projects",
+    "date": "2026",
+    "url": "https://www.keei.re.kr/boardDownload.es?bid=ATT&list_no=128437&seq=3",
+    "note": "First phase 8.4 GW = SK 5 GW + GS 2.4 GW + Naver 1 GW; second phase 10 GW = SK from 5 GW to 15 GW by 2035; 12th electricity plan re-forecast: 2040 peak demand 158.4-165 GW, AI data center demand from 4.0 GW to 11.9 GW."
+   },
+   {
+    "name": "Korea Data Economy News (Woo Tae-seon) — 12th electricity plan: data centers 11.9 GW, semiconductors 24.3 GW",
+    "date": "2026-09-03",
+    "url": "https://www.dataeconomy.co.kr/news/articleView.html?idxno=42319",
+    "note": "Korea IDC: of 195 Seoul-area data center grid-impact assessments from August 2024 to June 2025, four final approvals (2.1%); 12th plan re-forecast: 2040 peak demand 165.0 GW (high case), AI data center additional demand 11.9 GW."
+   },
+   {
+    "name": "Korea AeroSpace Administration (KASA) — K-space data center: first expert meeting (press release)",
+    "date": "2026-04-17",
+    "url": "https://www.kasa.go.kr/prog/plcyBrf/brief/kor/sub01_01_04/view.do?plcyBrfNo=392",
+    "note": "Space data center as the only space mission of K-Moonshot; in-orbit validation of core technologies by 2030; high-efficiency solar-cell power control, radiation-tolerant AI chips and thermal control, low-orbit low-latency high-capacity communications; test platform satellite on Nuri."
+   },
+   {
+    "name": "Korea AeroSpace Administration (KASA) — K-space data center as a gateway for AI and ICT firms (press release)",
+    "date": "2026-08-10",
+    "url": "https://www.kasa.go.kr/prog/plcyBrf/brief/kor/sub01_01_04/view.do?plcyBrfNo=464",
+    "note": "Ninth Aerospace SOS meeting at Rebellions; 17 companies including six AI fabless firms, four power firms, two cooling firms and five satellite system firms."
+   },
+   {
+    "name": "Edaily (Kang Min-gu) — Korea to put a data center in space: validating domestic AI chips and solar cells in orbit",
+    "date": "2026-10-01",
+    "url": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02069686645608656",
+    "note": "Lee Chun-woo, K-Moonshot space program director: 100 kg-class small model on Nuri's seventh launch by 2028, medium in 2031, large in 2034, private-led in 2035; domestic NPUs for inference validation; goal to supply parts for the million-satellite constellation; budget only partly reflected."
+   },
+   {
+    "name": "Yonhap News — K-space data center project starts: three technologies to be validated on Nuri",
+    "date": "2026-04-17",
+    "url": "https://www.yna.co.kr/view/AKR20260417064300017",
+    "note": "KASA goal of in-orbit validation by 2030; power control, radiation-tolerant semiconductors and thermal control, low-orbit communications."
+   },
+   {
+    "name": "IT Chosun (Cheon Seon-woo) — Nvidia-backed Starcloud to launch 88,000 data center satellites",
+    "date": "2027-01-01",
+    "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004658",
+    "note": "Bloomberg report: 600-850 km low orbit, conditional approval; deadlines 2033-12-30, 8,800 by 2035, 44,000 by 2038, all by 2040-12-30; cooling, collision, astronomy and economics concerns."
+   }
+  ]
+ },
+ {
   "id": "uk-cbam-1033-50k-20270101",
   "category": "trade",
   "title": "UK carbon tax starts today — £34 a tonne of steel, £50,000 threshold",

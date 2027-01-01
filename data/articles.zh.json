@@ -1,5 +1,400 @@
 [
  {
+  "id": "starcloud-88000-orbital-data-centers-2033-2040-20270101",
+  "category": "ai",
+  "title": "8万8千颗轨道数据中心 — FCC放行的只是备用频段",
+  "deck": "美国FCC附条件许可Starcloud最多8万8千颗轨道数据中心。许可书写的是备用频段和四个期限，没有处理器、电力或散热数字。本文把公司所称的20 GW与韩国2035年18.4 GW的AI数据中心目标对照，并算出发射与再入的账。",
+  "date": "2027-01-01",
+  "sample": false,
+  "author": "洞见简报编辑部",
+  "authorRole": "AI·科技组",
+  "publishedAt": "2027-01-01T18:45:00+09:00",
+  "readMinutes": 6,
+  "tags": [
+   "轨道数据中心",
+   "太空数据中心",
+   "Starcloud",
+   "FCC",
+   "SpaceX Starmind",
+   "星链",
+   "卫星数据中心",
+   "太空AI",
+   "AI数据中心电力",
+   "20 GW"
+  ],
+  "views": 0,
+  "featured": false,
+  "cover": {
+   "label": "AI·科技 · Starcloud获准在轨部署8万8千颗数据中心卫星",
+   "word": "8万8千颗"
+  },
+  "coverImage": "/assets/img/articles/starcloud-88000-orbital-data-centers-2033-2040-20270101.jpg",
+  "summary": [
+   "美国FCC 12月31日附条件许可Starcloud最多8万8千颗轨道数据中心。目前在轨的这类卫星为0颗。",
+   "许可范围只是备用Ka频段和2033至2040年的期限。20 GW算力是公司说法，并非FCC认定。",
+   "美国天文学会说，卫星寿命5年意味着每年要更换1万7,600颗。韩国K-Moonshot目标是2028年做100公斤验证。"
+  ],
+  "body": "美国联邦通信委员会（FCC）许可了8万8千颗轨道数据中心。然而，眼下在轨的卫星是0颗。到2040年凑齐88,000颗、输出20 GW是公司的计划，许可书写明的只是备用频段和四个期限。本文把这一范围与韩国2035年18.4 GW的AI数据中心目标放在一起核对。\n\n![洁净室里，一台平板状的长方形卫星本体放在带轮子的装配架上。折叠的银色散热板、铜箔与金箔部件以及线束露在外面，三名穿白色洁净服的技术人员俯身检查接线。高窗透进阴天的自然光，墙面和设备上没有文字或标志。](/assets/img/articles/starcloud-88000-orbital-data-centers-2033-2040-20270101.jpg)\n\n## 8万8千颗是上限，首颗卫星在2033年\n\nFCC太空局12月31日向Starcloud发出许可书（DA 26-1400）。2月4日受理的申请（ICFS SAT-LOA-20260202-00073）获准规模为非地球静止轨道（NGSO）卫星最多88,000颗，分布在600至850公里的五个轨道层，采用太阳同步倾角。\n\n期限有四个。到2033年12月30日须将1颗卫星送入指定轨道并投入运行，到2035年为10%（8,800颗），到2038年为50%（4万4,000颗），到2040年12月30日完成全部88,000颗。许可证期限15年，自Starcloud向FCC证明首颗卫星按许可条件运行之日起算。\n\n依这份许可，目前在轨的卫星为0颗。Starcloud于2025年11月发射试验卫星Starcloud-1（约60公斤，一块英伟达H100），此后在轨运行。搭载8块H100的Starcloud-2计划2027年发射；至少装一个NVL72级机架（72块GPU）、重约2,500公斤的Starcloud-3，公司定于2028年首次发射。FCC没有对这些硬件作出认定。\n\n一个月前，FCC于2026年11月25日许可SpaceX的Starmind最多100万颗，12月28日以DA 26-1384更正，是Starcloud数量的11.4倍。现役最大星座星链约1万1,150颗，Starcloud的上限是它的7.9倍。\n\n| 项目 | Starcloud | SpaceX Starmind | 参考：星链 |\n| --- | --- | --- | --- |\n| 许可规模 | 最多88,000颗 | 最多100万颗 | 约11,150颗（在轨） |\n| 许可日 | 2026-12-31（DA 26-1400） | 2026-11-25（DA 26-1273），12-28更正（DA 26-1384） | - |\n| 首颗卫星期限 | 2033-12-30 | 2033-11-25 | - |\n| 中期期限 | 10%（8,800颗）2035-12-30；50%（44,000颗）2038-12-30 | 10%（10万颗）2035-11-25；50% 2038-11-25 | - |\n| 全部完成 | 2040-12-30 | 2040-11-25 | - |\n| 轨道 | 600~850公里，5层，太阳同步 | 500~2,000公里（名义550~1,002公里），30度与太阳同步 | 近地轨道 |\n\n## 许可书写的只是一行备用频段\n\n许可书的\"授权范围\"是这些卫星的无线电使用，并非数据中心运营本身。卫星之间几乎全部使用激光链路，Ka频段18.8~19.3 GHz（太空到地面）和28.6~29.1 GHz（地面到太空）仅限用于备用和应急遥测、跟踪与指令（TT&C），条件是不受保护、不造成干扰。Starcloud估计同一时间使用该频段发射的卫星不超过200颗，并承诺让无法建立或恢复激光链路的卫星主动离轨。\n\n因此许可书里没有处理器、电力、散热、算力容量或成本的数字。FCC在Starmind许可中把轨道算力的可行性和热管理视为监管权限之外，此次许可书沿用了这一判断。公司的数字另算：Starcloud-3至少搭载一个72块GPU的NVL72级机架，重约2,500公斤，88,000颗合计宣称超过20 GW的轨道算力。公司说把平板卫星叠放发射，一次星舰级发射约10 MW、50颗。\n\n> \"通过批准第二批太空数据中心，我们今天推进美国在太空和超级智能领域的领导地位。数据中心对维持美国在SI领域的领导地位至关重要。\"\n> — 布伦丹·卡尔，FCC主席，2026年12月31日新闻稿\n\nFCC驳回了要求全面环境影响评价和累积轨道安全审查的请愿。许可书写道，现行规则不评估累积碰撞风险，再入对大气的影响仍属\"推测\"。Starcloud承诺提供对天文台的影响分析、尽力降低红外影响并与美国国家科学基金会（NSF）协调，FCC据此未加天文方面的条件。取而代之的是半年报告和第9项条件：任何妨碍卫星维持轨道或变轨的技术问题须尽快书面报告。许可书称该项是鉴于Starcloud-1出现异常、公司承诺修正而\"以防万一\"加入，但未说明异常内容。\n\n| 项目 | 许可书写明的内容 | 决定方 |\n| --- | --- | --- |\n| 规模 | 最多88,000颗，5个轨道层600~850公里 | FCC太空局 |\n| 频谱 | Ka频段18.8~19.3、28.6~29.1 GHz，仅备用与应急TT&C | FCC太空局 |\n| 链路 | 几乎全部走星间激光链路，Ka同时发射不超过200颗（公司估计） | 申请方估计 |\n| 期限 | 2033-12-30一颗，2035年10%，2038年50%，2040年100% | FCC太空局 |\n| 许可与报告 | 15年（首颗卫星认证起算），每年1月1日、7月1日半年报告 | FCC太空局 |\n| 第9项条件 | 妨碍维持或调整轨道的技术问题尽快书面报告（Starcloud-1异常，12-21 CTO函） | FCC太空局 |\n| 环境与天文 | 全面环评与累积安全审查请愿被驳回，无需NEPA审查，未加条件 | FCC太空局 |\n| 算力、电力、散热、成本 | 没有数字 | 公司发布（20 GW、2,500公斤） |\n\n## 20 GW比韩国到2035年要建的全部还大\n\n国际能源署（IEA）在2025年4月的报告中估算，2024年全球数据中心用电415 TWh（约占全球电力的1.5%），2030年基准预测为945 TWh。20 GW全年运行是175.2 TWh（编辑部计算），相当于2024年总量的42%、2030年预测的18.5%。\n\n与韩国相比规模更清楚。韩国政府2026年6月29日提出的三大超级项目计划第一阶段建8.4 GW（SK 5、GS 2.4、Naver 1），随SK到2035年扩至15 GW，总规模达18.4 GW。韩国能源经济研究院的Park Woo-young在8月20日估算，18.4 GW按75%利用率运行，到2035年每年用电约121 TWh。一家公司的20 GW说法比韩国2035年的全国目标还多1.6 GW。\n\n轨道数据中心在阳光几乎不断的晨昏太阳同步轨道上自建电力，不占用地表土地和冷却水。Starcloud首席执行官菲利普·约翰斯顿在7月采访中说，在地面建新电源的许可需要5到10年，并把盈亏平衡的发射成本定为每公斤约500美元。不过20 GW是公司说法，许可书没有核实这个数字。\n\n| 项目 | 数字 | 基准日与来源 |\n| --- | --- | --- |\n| Starcloud计划算力容量 | 20 GW以上（公司说法） | 2026-12-31，公司、GeekWire |\n| 韩国AI数据中心目标（2035） | 18.4 GW（第一阶段8.4 GW） | 2026-06-29，政府三大超级项目 |\n| 韩国AI数据中心用电（2035） | 每年约121 TWh（假设利用率75%） | 2026-08-20，韩国能源经济研究院 |\n| 全球数据中心用电（2024） | 415 TWh | IEA，2025年4月 |\n| 全球数据中心用电（2030） | 945 TWh（基准预测） | IEA，2025年4月 |\n| 20 GW全年运行折算 | 175.2 TWh | 编辑部计算（8,760小时） |\n\n## 另一面的数字：寿命5年，每年替换1万7,600颗\n\n美国天文学会（AAS）在2026年4月13日向FCC提交的意见书中质疑了Starcloud的轨道选择。600~850公里的太阳同步轨道约在早上6点经过，轨道周期的99%以上被阳光照射，许多天文台整夜都会在图像上看到卫星条纹。该学会还认为，88,000个高功率算力节点产生的杂散电磁辐射和热辐射会抬高射电与红外天文观测的背景。按申请书所写的5年寿命计算，维持星座每年须让17,600颗卫星再入大气层，释放的金属微粒可能在平流层累积，改变地球的热平衡。\n\n把数字继续算下去，负担更重。每年17,600颗、每颗约2,500公斤，就是每年4万4,000吨再入。按公司所说星舰一次50颗，每年需发射352次，几乎一天一次。把88,000颗全部送上需要1,760次发射、22万吨。即使按约翰斯顿所说的每公斤500美元盈亏平衡线，发射费也达1,100亿美元（以上为编辑部计算）。公司成立以来共融资4.5亿美元（2026年8月追加2.5亿美元，估值23亿美元）。\n\n许可书里的另一方依据同样是数字。FCC认为Starcloud符合现行轨道碎片减缓要求，现行规则不累积评估碰撞风险，再入的大气影响仍属推测。它免除了通常为500万美元的保证金规则和处理轮次规则，但适用新的Part 100四个期限，Ka频段同时发射按公司估计不超过200颗。双方都承认物理限制：真空中没有对流，散热只能靠辐射，因此需要大型散热板。Starcloud主张采用芯片直接液冷和可展开散热板。\n\n## 韩国2028年从100公斤起步，目标是零部件\n\n韩国宇宙航空厅（KASA）把\"建设太空数据中心\"定为K-Moonshot的太空任务。4月17日的首次专家会议上，它表示到2030年要获得三项核心技术的太空验证记录：高效太阳能电池的电力控制、耐辐射AI芯片与热控、低轨超低延迟大容量通信。\n\n8月10日在Rebellions举行的第九次现场会议上，AI无晶圆厂设计公司等17家企业到场。K-Moonshot太空领域项目总监Lee Chun-woo在10月1日接受Edaily采访时说，到2028年要把100公斤级小型太空数据中心送上努里号第七次发射，2031年做中型、2034年做大型，2035年起转为民间主导。他还说，目标是让国产神经网络处理器（NPU）在轨道上得到验证，为SpaceX的100万颗星座供应零部件。他说预算只落实了一部分，需要说服国会。\n\n地面上的瓶颈也是数字。据韩国数据经济新闻援引韩国IDC的统计，2024年8月至2025年6月首尔圈受理的195件数据中心电网影响评估中，最终获批4件，批准率2.1%。\n\n| 步骤 | 今天核对的事项 | 到哪里查 |\n| --- | --- | --- |\n| 1 | Starcloud许可的范围和条件：频谱、四个期限、报告义务 | FCC文件页面和ICFS文件SAT-LOA-20260202-00073 |\n| 2 | 半年报告（接近事件、再入、发射数、Ka使用） | FCC ICFS提交件，每年1月1日和7月1日 |\n| 3 | Starmind（100万颗）和蓝色起源Project Sunrise（51,600颗）等后续许可日程 | FCC太空局新闻稿和申请文件 |\n| 4 | 你所用的云或AI服务的用电、选址披露里是否出现轨道算力 | 价格、SLA、可持续报告、电网影响评估 |\n| 5 | K-Moonshot太空数据中心预算和努里号第七次发射日程 | 宇宙航空厅新闻稿和国会预算审议资料 |\n\n本文的数字对齐了2026年12月31日公布的FCC许可书、截至2027年1月1日的报道、公司发布以及IEA和韩国研究机构的数据。88,000是许可证的上限，依此许可证在轨的卫星为0颗。20 GW和2,500公斤是公司发布，许可书没有对算力、电力、散热、成本作出认定。17,600颗、1,760次、352次、175.2 TWh和1,100亿美元是按已说明的前提计算的编辑部算术，前提改变数值也会改变。2033年首个期限届满前，许可还可能被延长或附加条件。\n\n### 常见问题\n\n**Q. 8万8千颗会在2027年就进入轨道吗？**\nA. 不会。许可是最高数量。到2033年12月30日须部署并运行1颗，到2035年达10%（8,800颗），到2038年达50%（44,000颗），到2040年12月30日补齐88,000颗。依此许可在轨的卫星目前为0颗，Starcloud在轨的只有2025年11月发射的试验卫星Starcloud-1。\n\n**Q. FCC许可的是建数据中心吗？**\nA. 许可书覆盖的是无线电。卫星之间使用激光链路，Ka频段（下行18.8~19.3 GHz，上行28.6~29.1 GHz）仅限备用与应急遥测、跟踪与指令。文件里没有处理器、电力、散热、容量、成本的数字，FCC也未对此作出认定。与太空和超级智能领域美国领导地位这一公共利益判断一起，附上的是条件和期限。\n\n**Q. 和SpaceX的Starmind有何不同？**\nA. 规模和日期。Starmind于2026年11月25日获准最多100万颗（12月28日更正为DA 26-1384），首颗期限2033年11月25日，2035年10%，2038年50%，2040年完成。Starcloud是它的8.8%即88,000颗，日期为2033年12月30日至2040年12月30日。两份许可都只覆盖备用Ka频段TT&C。\n\n**Q. 太空很冷，散热不是更容易吗？**\nA. 真空中没有对流，热量只能通过辐射散出。要排出高功率AI芯片的热量就需要大型散热板，这会增加卫星的质量和体积。Starcloud主张采用直接液冷和可展开散热板，FCC许可书没有审查该设计能否工作。\n\n**Q. 韩国在做什么？**\nA. 韩国宇宙航空厅的K-Moonshot太空任务就是建设太空数据中心。目标是到2030年取得高效太阳能电池电力控制、耐辐射AI芯片与热控、低轨通信三项技术的太空验证记录。路线是2028年用努里号第七次发射把100公斤级小型太空数据中心送上轨道，2031年中型、2034年大型，2035年进入民间主导阶段。\n\n![图表：Starcloud 8万8千颗许可的规模与期限、与韩国AI数据中心目标18.4 GW的电力比较、2033至2040年时间线，以及8张数字卡。](/assets/img/articles/starcloud-88000-orbital-data-centers-2033-2040-20270101-chart.png)",
+  "factCheck": {
+   "title": "事实核查与来源",
+   "note": "以一次文献（FCC许可书、新闻稿）、报道和公司发布核对：FCC太空局DA 26-1400（2026-12-31通过并发布）就Starcloud的申请ICFS SAT-LOA-20260202-00073（2026-02-04受理、3-13公告）许可最多88,000颗NGSO卫星，分布于600~850公里的五个50公里轨道层、太阳同步倾角；授权范围仅为Ka频段18.8~19.3GHz（太空到地面）和28.6~29.1GHz（地面到太空）的备用与应急TT&C，不受保护、不造成干扰；几乎全部使用光链路，Ka平时为零、同时发射不超过200颗；失去光链路的卫星须主动离轨；免除处理轮次、保证金和旧里程碑规则，适用Part 100。期限：2033-12-30一颗，2035-12-30的10%（8,800颗），2038-12-30的50%（44,000颗），2040-12-30全部。许可15年，自证明首颗卫星在轨并按条件运行之日起算（投入运行后5个工作日内提交证明）。每年1月1日和7月1日提交半年报告。第9项条件要求尽快书面报告妨碍维持或调整轨道的技术问题，起因是2026-12-21 CTO函件所述的Starcloud-1异常，但许可书未说明异常内容。全面环境影响评价请愿（DarkSky International、Environment America、PEER）和Looney的累积轨道安全请愿被驳回；无需NEPA审查；Starcloud承诺天文台影响分析、红外减缓及与NSF协调（12-30函件）后未加天文条件。许可书没有处理器、电力、散热、容量或成本数字。FCC新闻稿（2026-12-31）称这是第二次轨道数据中心许可，并引用卡尔主席的话。Starmind：DA 26-1273（2026-11-25）经2026-12-28的DA 26-1384更正，100万颗，500~2,000公里（名义550~1,002公里）、30度与太阳同步，期限2033-11-25、2035-11-25（10万颗）、2038-11-25、2040-11-25，同样仅为备用Ka TT&C。比较：星链约11,150颗（Via Satellite，2026-12-31），88,000为其7.9倍，100万为88,000的11.4倍、星链的89.7倍；蓝色起源Project Sunrise 51,600颗待审。公司发布：Starcloud-1约60公斤、H100一块（2025年11月在轨）；Starcloud-2八块H100、约500公斤（2027年，GeekWire称1月搭猎鹰9拼车）；Starcloud-3至少一个NVL72级机架（72块GPU）、约2,500公斤、2028年首射目标、20 GW以上、星舰级一次约10 MW、50颗；累计融资4.5亿美元（2026年8月追加2.5亿美元、估值23亿美元，英伟达等参与）；CEO访谈（2026年7月）：地面许可5~10年、盈亏平衡发射成本约500美元/公斤、200 kW。AAS意见（2026-04-13）：5年寿命对应每年约17,600颗再入、平流层金属微粒、06:00太阳同步轨道99%以上受照、杂散电磁与红外背景、碎片动能低于15焦耳设计、反对免除通常500万美元保证金、引用申请书『not economically viable at scale』。IEA（2025-04）：2024年415 TWh（约1.5%）→2030年945 TWh（基准）。韩国：政府三大超级项目（2026-06-29）AI数据中心第一阶段8.4 GW（SK 5、GS 2.4、Naver 1）、第二阶段10 GW（SK增至15 GW），2035年共18.4 GW；韩国能源经济研究院Park Woo-young（2026-08-20）：18.4 GW按75%利用率约121 TWh/年；第12次电力供需基本计划重估：2040年最高需求165.0 GW（上行情景）、AI数据中心新增11.9 GW；韩国IDC经韩国数据经济新闻引用：2024年8月~2025年6月首尔圈195件电网影响评估最终批准4件（2.1%）。K-Moonshot：宇宙航空厅2026-04-17、08-10新闻稿，Edaily 2026-10-01对Lee Chun-woo的采访：2030年前三项核心技术太空验证；第九次现场会议17家企业；2028年100公斤级小型随努里号第七次发射、2031年中型、2034年大型、2035年转民间主导；预算仅部分落实。编辑部计算：20 GW×8,760小时=175.2 TWh（占415 TWh的42.2%、945 TWh的18.5%）；88,000×2,500公斤=22万吨；÷50=1,760次发射；17,600×2,500公斤=4.4万吨/年；÷50=每年352次；22万吨×500美元/公斤=1,100亿美元。",
+   "confirmed": [],
+   "unconfirmed": [],
+   "sources": [
+    {
+     "name": "FCC — Starcloud轨道数据中心系统许可申请（DA 26-1400，许可书全文）",
+     "date": "2026-12-31",
+     "url": "https://docs.fcc.gov/public/attachments/DA-26-1400A1.txt",
+     "note": "最多88,000颗NGSO卫星，600~850公里五层、太阳同步；仅Ka频段备用与应急TT&C，同时不超过200颗；期限2033-12-30（1颗）、2035-12-30（8,800颗）、2038-12-30（44,000颗）、2040-12-30（全部）；许可15年；半年报告；第9项条件引用Starcloud-1异常（12-21 CTO函）；驳回环评与累积安全请愿；无需NEPA审查。"
+    },
+    {
+     "name": "FCC — FCC批准Starcloud太空数据中心（文件页）",
+     "date": "2026-12-31",
+     "url": "https://www.fcc.gov/document/fcc-authorizes-starcloud-data-centers-space",
+     "note": "DA 26-1400报告与命令；2026年12月31日通过并发布。"
+    },
+    {
+     "name": "FCC — FCC批准第二批太空数据中心（新闻稿全文）",
+     "date": "2026-12-31",
+     "url": "https://docs.fcc.gov/public/attachments/DOC-428724A1.txt",
+     "note": "第二次轨道数据中心许可；卡尔主席声明；Starmind为最多100万『轨道计算模块』；2033年12月30日启动、2040年12月30日完成；环境条件请愿被驳回。"
+    },
+    {
+     "name": "FCC — FCC批准第二批太空数据中心（新闻稿页）",
+     "date": "2026-12-31",
+     "url": "https://www.fcc.gov/document/fcc-authorizes-second-set-data-centers-space",
+     "note": "新闻稿与许可书链接。"
+    },
+    {
+     "name": "FCC — 太空探索公司轨道数据中心系统（Starmind）DA 26-1384更正许可书全文",
+     "date": "2026-12-28",
+     "url": "https://docs.fcc.gov/public/attachments/DA-26-1384A1.txt",
+     "note": "100万颗；500~2,000公里、30度与太阳同步（名义六段550~1,002公里）；2033-11-25一颗、2035-11-25的10%（10万颗）、2038-11-25的50%、2040-11-25全部；仅备用Ka TT&C。"
+    },
+    {
+     "name": "FCC — FCC批准100万颗太空数据中心卫星（更正：撤销DA 26-1273、重发DA 26-1384）",
+     "date": "2026-12-28",
+     "url": "https://www.fcc.gov/document/fcc-authorizes-1-million-satellites-data-centers-space-2",
+     "note": "2026年12月28日更正，撤销2026年11月25日发布的DA 26-1273。"
+    },
+    {
+     "name": "FCC — FCC批准100万颗太空数据中心卫星（DA 26-1384文件页）",
+     "date": "2026-12-28",
+     "url": "https://www.fcc.gov/document/fcc-authorizes-1-million-satellites-data-centers-space-1",
+     "note": "DA 26-1384，2026年12月28日通过。"
+    },
+    {
+     "name": "Via Satellite（Rachel Jewett）— FCC批准Starcloud 8万8千颗太空数据中心星座",
+     "date": "2026-12-31",
+     "url": "https://www.satellitetoday.com/connectivity/2026/12/31/fcc-approves-starclouds-data-center-in-space-constellation-of-88000-satellites/",
+     "note": "第二次许可；星链在轨约11,150颗；600~850公里五层；四个期限；SWF、DarkSky、Viasat意见；蓝色起源Project Sunrise 51,600颗待审；Starcloud 2024年成立；8月融资2.5亿美元、估值23亿美元。"
+    },
+    {
+     "name": "GeekWire（Alan Boyle）— FCC授权Starcloud把8万8千颗数据中心卫星送入轨道",
+     "date": "2026-12-31",
+     "url": "https://www.geekwire.com/2026/fcc-authorizes-starcloud-88000-data-center-satellites/",
+     "note": "20 GW以上；Starcloud-3约2,500公斤（Starcloud-2的5倍）；Starcloud-2计划1月搭猎鹰9拼车；2028年首次星舰发射目标；成立以来融资4.5亿美元。"
+    },
+    {
+     "name": "Al Jazeera（Andy Hirschfeld）— FCC批准美国第二个太空数据中心项目",
+     "date": "2026-12-31",
+     "url": "https://www.aljazeera.com/economy/2026/12/31/fcc-approves-second-us-data-centre-project-in-space",
+     "note": "2月申请；AAS警告5年寿命意味着每年约17,600颗再入，铝等金属微粒进入大气；英伟达投资。"
+    },
+    {
+     "name": "Engadget（Mariella Moon）— FCC批准第二个轨道AI数据中心",
+     "date": "2026-12-31",
+     "url": "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/",
+     "note": "真空困住热量、只能靠辐射散热、需大型散热板；Starmind首颗期限2033-11-25；约翰斯顿X发帖。"
+    },
+    {
+     "name": "Starcloud — Starcloud-3",
+     "date": "2026-11-25",
+     "url": "https://www.starcloud.com/starcloud-3",
+     "note": "NVL72级机架、2,000公斤以上、晨昏太阳同步、最多88,000颗、20 GW以上、2028年首射、星舰级一次约10MW、液冷与可展开散热板、激光链路。"
+    },
+    {
+     "name": "Starcloud — 太空数据中心（公团网站）",
+     "date": "2026-12-17",
+     "url": "https://www.starcloud.com/",
+     "note": "Starcloud-1约60公斤、H100一块；Starcloud-2八块H100、约500公斤；Starcloud-3至少一个NVL72级机架（72块GPU）、约2,500公斤。"
+    },
+    {
+     "name": "Via Satellite（Rachel Jewett）— Starcloud A轮追加2.5亿美元，估值23亿美元",
+     "date": "2026-08-21",
+     "url": "https://www.satellitetoday.com/finance/2026/08/21/starcloud-adds-250m-to-series-a-at-a-2-3b-valuation/",
+     "note": "追加2.5亿美元；累计融资4.5亿美元；英伟达、思科投资等新投资方；88,000颗与20 GW计划。"
+    },
+    {
+     "name": "美国天文学会 — AAS就FCC批准SpaceX轨道数据中心系统发表声明",
+     "date": "2026-11-25",
+     "url": "https://aas.org/press/spacex-data-center-fcc-approval",
+     "note": "『disheartened and dismayed』；Starmind 100万颗、2033年启动、2035年10万颗、2040年完成；光学与红外、射电天文、发射与再入污染、碰撞风险。"
+    },
+    {
+     "name": "AAS COMPASSE — 美国天文学会关于Starcloud申请的意见（ICFS SAT-LOA-20260202-00073）",
+     "date": "2026-04-13",
+     "url": "https://compasse.aas.org/aas-starcloud-data-centers-comment",
+     "note": "88,000颗五层；600~850公里太阳同步、06:00交叉、99%以上轨道周期受照；5年寿命每年约17,600颗再入；氧化铝；杂散电磁与红外；碎片动能低于15焦耳；反对免除500万美元保证金；引用『not economically viable at scale』。"
+    },
+    {
+     "name": "CEOInterviews.ai — Starcloud CEO Philip Johnston访谈（RAISE Summit 2026）",
+     "date": "2026-07-22",
+     "url": "https://ceointerviews.ai/interview/3012022/",
+     "note": "地面电力许可5~10年；盈亏平衡发射成本约500美元/公斤；Starcloud-2 10 kW；Starcloud-3 200 kW；星舰一次50颗、10 MW；88,000颗与20 GW。"
+    },
+    {
+     "name": "IEA — Energy and AI：AI带来的能源需求",
+     "date": "2025-04-10",
+     "url": "https://www.iea.org/reports/energy-and-ai/energy-demand-from-ai",
+     "note": "2024年世界数据中心用电约415 TWh（约1.5%）；2030年基准约945 TWh。"
+    },
+    {
+     "name": "IEA — Energy and AI：执行摘要",
+     "date": "2025-04-10",
+     "url": "https://www.iea.org/reports/energy-and-ai/executive-summary",
+     "note": "2024年415 TWh→2030年约945 TWh（略高于今日日本全国用电）；2035年基准约1,200 TWh。"
+    },
+    {
+     "name": "韩联社（Kwon Young-jun）— 美FCC继SpaceX后批准Starcloud太空数据中心",
+     "date": "2027-01-01",
+     "url": "https://www.yna.co.kr/view/AKR20270101004900091",
+     "note": "最多8万8千颗低轨卫星；2033-12-30开始、2040-12-30完成；激光链路与备用无线电；环境条件请愿未获接受；Starmind 100万颗是其10倍以上；卡尔发言。"
+    },
+    {
+     "name": "News1·Financial News（Hwang Deok-hyun）— 半导体与AI电力需求增加38.4 GW，需173 GW可再生能源",
+     "date": "2026-08-20",
+     "url": "https://www.fnnews.com/news/202608201106406860",
+     "note": "韩国能源经济研究院Park Woo-young：2035年AI数据中心18.4 GW，利用率75%时年约121 TWh；2025年韩国发电量596 TWh。"
+    },
+    {
+     "name": "Energy Newspaper（Kwon Jun-beom）— 韩国AI数据中心18.4 GW蓝图，成败在电网接入",
+     "date": "2026-09-21",
+     "url": "https://www.energy-news.co.kr/news/articleView.html?idxno=228455",
+     "note": "2026年6月29日三大超级项目：与SK、GS、Naver第一阶段8.4 GW，SK扩至2035年共18.4 GW；是中长期目标，并非全部已签约或接入。"
+    },
+    {
+     "name": "韩国能源经济研究院 ENERGY（Kwon Hyo-jae）— 三大超级项目的电力与电网供应方案",
+     "date": "2026",
+     "url": "https://www.keei.re.kr/boardDownload.es?bid=ATT&list_no=128437&seq=3",
+     "note": "第一阶段8.4 GW＝SK 5＋GS 2.4＋Naver 1；第二阶段10 GW＝SK从5 GW增至2035年15 GW；第12次电力计划重估：2040年最高需求158.4~165 GW，AI数据中心需求4.0→11.9 GW。"
+    },
+    {
+     "name": "韩国数据经济新闻（Woo Tae-seon）— 第12次电力计划：数据中心11.9 GW、半导体24.3 GW",
+     "date": "2026-09-03",
+     "url": "https://www.dataeconomy.co.kr/news/articleView.html?idxno=42319",
+     "note": "韩国IDC：2024年8月至2025年6月首尔圈195件数据中心电网影响评估最终批准4件（2.1%）；2040年最高需求165.0 GW（上行情景）、AI数据中心新增11.9 GW。"
+    },
+    {
+     "name": "韩国宇宙航空厅（KASA）— K-太空数据中心专家合作体系启动（新闻稿）",
+     "date": "2026-04-17",
+     "url": "https://www.kasa.go.kr/prog/plcyBrf/brief/kor/sub01_01_04/view.do?plcyBrfNo=392",
+     "note": "K-Moonshot唯一太空任务；2030年前核心技术太空验证；高效太阳能电池电力控制、耐辐射AI芯片与热控、低轨超低延迟大容量通信；验证平台卫星与努里号。"
+    },
+    {
+     "name": "韩国宇宙航空厅（KASA）— K-太空数据中心成为AI·ICT企业进入太空产业的跳板（新闻稿）",
+     "date": "2026-08-10",
+     "url": "https://www.kasa.go.kr/prog/plcyBrf/brief/kor/sub01_01_04/view.do?plcyBrfNo=464",
+     "note": "第9次宇宙航空SOS会议在Rebellions举行；17家企业，包括6家AI无晶圆厂、4家电力、2家冷却、5家卫星系统企业。"
+    },
+    {
+     "name": "Edaily（Kang Min-gu）— 韩国也要把数据中心送入太空：国产AI芯片与太阳能电池在轨验证",
+     "date": "2026-10-01",
+     "url": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02069686645608656",
+     "note": "K-Moonshot太空领域项目总监Lee Chun-woo：2028年100公斤级小型随努里号第7次发射、2031年中型、2034年大型、2035年民间主导；国产NPU推理验证；为100万颗星座供应零部件；预算仅部分落实。"
+    },
+    {
+     "name": "韩联社 — K-太空数据中心启动：三大技术在努里号上验证",
+     "date": "2026-04-17",
+     "url": "https://www.yna.co.kr/view/AKR20260417064300017",
+     "note": "宇宙航空厅目标2030年前完成太空验证；电力控制、耐辐射半导体与热控、低轨通信。"
+    },
+    {
+     "name": "IT Chosun（Cheon Seon-woo）— 英伟达投资的Starcloud将在太空部署8万8千颗数据中心卫星",
+     "date": "2027-01-01",
+     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004658",
+     "note": "彭博报道：600~850公里低轨、附条件批准；期限2033-12-30、2035年8,800颗、2038年4万4,000颗、2040-12-30全部；散热、碰撞、天文与经济性担忧。"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "FCC — Starcloud轨道数据中心系统许可申请（DA 26-1400，许可书全文）",
+    "date": "2026-12-31",
+    "url": "https://docs.fcc.gov/public/attachments/DA-26-1400A1.txt",
+    "note": "最多88,000颗NGSO卫星，600~850公里五层、太阳同步；仅Ka频段备用与应急TT&C，同时不超过200颗；期限2033-12-30（1颗）、2035-12-30（8,800颗）、2038-12-30（44,000颗）、2040-12-30（全部）；许可15年；半年报告；第9项条件引用Starcloud-1异常（12-21 CTO函）；驳回环评与累积安全请愿；无需NEPA审查。"
+   },
+   {
+    "name": "FCC — FCC批准Starcloud太空数据中心（文件页）",
+    "date": "2026-12-31",
+    "url": "https://www.fcc.gov/document/fcc-authorizes-starcloud-data-centers-space",
+    "note": "DA 26-1400报告与命令；2026年12月31日通过并发布。"
+   },
+   {
+    "name": "FCC — FCC批准第二批太空数据中心（新闻稿全文）",
+    "date": "2026-12-31",
+    "url": "https://docs.fcc.gov/public/attachments/DOC-428724A1.txt",
+    "note": "第二次轨道数据中心许可；卡尔主席声明；Starmind为最多100万『轨道计算模块』；2033年12月30日启动、2040年12月30日完成；环境条件请愿被驳回。"
+   },
+   {
+    "name": "FCC — FCC批准第二批太空数据中心（新闻稿页）",
+    "date": "2026-12-31",
+    "url": "https://www.fcc.gov/document/fcc-authorizes-second-set-data-centers-space",
+    "note": "新闻稿与许可书链接。"
+   },
+   {
+    "name": "FCC — 太空探索公司轨道数据中心系统（Starmind）DA 26-1384更正许可书全文",
+    "date": "2026-12-28",
+    "url": "https://docs.fcc.gov/public/attachments/DA-26-1384A1.txt",
+    "note": "100万颗；500~2,000公里、30度与太阳同步（名义六段550~1,002公里）；2033-11-25一颗、2035-11-25的10%（10万颗）、2038-11-25的50%、2040-11-25全部；仅备用Ka TT&C。"
+   },
+   {
+    "name": "FCC — FCC批准100万颗太空数据中心卫星（更正：撤销DA 26-1273、重发DA 26-1384）",
+    "date": "2026-12-28",
+    "url": "https://www.fcc.gov/document/fcc-authorizes-1-million-satellites-data-centers-space-2",
+    "note": "2026年12月28日更正，撤销2026年11月25日发布的DA 26-1273。"
+   },
+   {
+    "name": "FCC — FCC批准100万颗太空数据中心卫星（DA 26-1384文件页）",
+    "date": "2026-12-28",
+    "url": "https://www.fcc.gov/document/fcc-authorizes-1-million-satellites-data-centers-space-1",
+    "note": "DA 26-1384，2026年12月28日通过。"
+   },
+   {
+    "name": "Via Satellite（Rachel Jewett）— FCC批准Starcloud 8万8千颗太空数据中心星座",
+    "date": "2026-12-31",
+    "url": "https://www.satellitetoday.com/connectivity/2026/12/31/fcc-approves-starclouds-data-center-in-space-constellation-of-88000-satellites/",
+    "note": "第二次许可；星链在轨约11,150颗；600~850公里五层；四个期限；SWF、DarkSky、Viasat意见；蓝色起源Project Sunrise 51,600颗待审；Starcloud 2024年成立；8月融资2.5亿美元、估值23亿美元。"
+   },
+   {
+    "name": "GeekWire（Alan Boyle）— FCC授权Starcloud把8万8千颗数据中心卫星送入轨道",
+    "date": "2026-12-31",
+    "url": "https://www.geekwire.com/2026/fcc-authorizes-starcloud-88000-data-center-satellites/",
+    "note": "20 GW以上；Starcloud-3约2,500公斤（Starcloud-2的5倍）；Starcloud-2计划1月搭猎鹰9拼车；2028年首次星舰发射目标；成立以来融资4.5亿美元。"
+   },
+   {
+    "name": "Al Jazeera（Andy Hirschfeld）— FCC批准美国第二个太空数据中心项目",
+    "date": "2026-12-31",
+    "url": "https://www.aljazeera.com/economy/2026/12/31/fcc-approves-second-us-data-centre-project-in-space",
+    "note": "2月申请；AAS警告5年寿命意味着每年约17,600颗再入，铝等金属微粒进入大气；英伟达投资。"
+   },
+   {
+    "name": "Engadget（Mariella Moon）— FCC批准第二个轨道AI数据中心",
+    "date": "2026-12-31",
+    "url": "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/",
+    "note": "真空困住热量、只能靠辐射散热、需大型散热板；Starmind首颗期限2033-11-25；约翰斯顿X发帖。"
+   },
+   {
+    "name": "Starcloud — Starcloud-3",
+    "date": "2026-11-25",
+    "url": "https://www.starcloud.com/starcloud-3",
+    "note": "NVL72级机架、2,000公斤以上、晨昏太阳同步、最多88,000颗、20 GW以上、2028年首射、星舰级一次约10MW、液冷与可展开散热板、激光链路。"
+   },
+   {
+    "name": "Starcloud — 太空数据中心（公团网站）",
+    "date": "2026-12-17",
+    "url": "https://www.starcloud.com/",
+    "note": "Starcloud-1约60公斤、H100一块；Starcloud-2八块H100、约500公斤；Starcloud-3至少一个NVL72级机架（72块GPU）、约2,500公斤。"
+   },
+   {
+    "name": "Via Satellite（Rachel Jewett）— Starcloud A轮追加2.5亿美元，估值23亿美元",
+    "date": "2026-08-21",
+    "url": "https://www.satellitetoday.com/finance/2026/08/21/starcloud-adds-250m-to-series-a-at-a-2-3b-valuation/",
+    "note": "追加2.5亿美元；累计融资4.5亿美元；英伟达、思科投资等新投资方；88,000颗与20 GW计划。"
+   },
+   {
+    "name": "美国天文学会 — AAS就FCC批准SpaceX轨道数据中心系统发表声明",
+    "date": "2026-11-25",
+    "url": "https://aas.org/press/spacex-data-center-fcc-approval",
+    "note": "『disheartened and dismayed』；Starmind 100万颗、2033年启动、2035年10万颗、2040年完成；光学与红外、射电天文、发射与再入污染、碰撞风险。"
+   },
+   {
+    "name": "AAS COMPASSE — 美国天文学会关于Starcloud申请的意见（ICFS SAT-LOA-20260202-00073）",
+    "date": "2026-04-13",
+    "url": "https://compasse.aas.org/aas-starcloud-data-centers-comment",
+    "note": "88,000颗五层；600~850公里太阳同步、06:00交叉、99%以上轨道周期受照；5年寿命每年约17,600颗再入；氧化铝；杂散电磁与红外；碎片动能低于15焦耳；反对免除500万美元保证金；引用『not economically viable at scale』。"
+   },
+   {
+    "name": "CEOInterviews.ai — Starcloud CEO Philip Johnston访谈（RAISE Summit 2026）",
+    "date": "2026-07-22",
+    "url": "https://ceointerviews.ai/interview/3012022/",
+    "note": "地面电力许可5~10年；盈亏平衡发射成本约500美元/公斤；Starcloud-2 10 kW；Starcloud-3 200 kW；星舰一次50颗、10 MW；88,000颗与20 GW。"
+   },
+   {
+    "name": "IEA — Energy and AI：AI带来的能源需求",
+    "date": "2025-04-10",
+    "url": "https://www.iea.org/reports/energy-and-ai/energy-demand-from-ai",
+    "note": "2024年世界数据中心用电约415 TWh（约1.5%）；2030年基准约945 TWh。"
+   },
+   {
+    "name": "IEA — Energy and AI：执行摘要",
+    "date": "2025-04-10",
+    "url": "https://www.iea.org/reports/energy-and-ai/executive-summary",
+    "note": "2024年415 TWh→2030年约945 TWh（略高于今日日本全国用电）；2035年基准约1,200 TWh。"
+   },
+   {
+    "name": "韩联社（Kwon Young-jun）— 美FCC继SpaceX后批准Starcloud太空数据中心",
+    "date": "2027-01-01",
+    "url": "https://www.yna.co.kr/view/AKR20270101004900091",
+    "note": "最多8万8千颗低轨卫星；2033-12-30开始、2040-12-30完成；激光链路与备用无线电；环境条件请愿未获接受；Starmind 100万颗是其10倍以上；卡尔发言。"
+   },
+   {
+    "name": "News1·Financial News（Hwang Deok-hyun）— 半导体与AI电力需求增加38.4 GW，需173 GW可再生能源",
+    "date": "2026-08-20",
+    "url": "https://www.fnnews.com/news/202608201106406860",
+    "note": "韩国能源经济研究院Park Woo-young：2035年AI数据中心18.4 GW，利用率75%时年约121 TWh；2025年韩国发电量596 TWh。"
+   },
+   {
+    "name": "Energy Newspaper（Kwon Jun-beom）— 韩国AI数据中心18.4 GW蓝图，成败在电网接入",
+    "date": "2026-09-21",
+    "url": "https://www.energy-news.co.kr/news/articleView.html?idxno=228455",
+    "note": "2026年6月29日三大超级项目：与SK、GS、Naver第一阶段8.4 GW，SK扩至2035年共18.4 GW；是中长期目标，并非全部已签约或接入。"
+   },
+   {
+    "name": "韩国能源经济研究院 ENERGY（Kwon Hyo-jae）— 三大超级项目的电力与电网供应方案",
+    "date": "2026",
+    "url": "https://www.keei.re.kr/boardDownload.es?bid=ATT&list_no=128437&seq=3",
+    "note": "第一阶段8.4 GW＝SK 5＋GS 2.4＋Naver 1；第二阶段10 GW＝SK从5 GW增至2035年15 GW；第12次电力计划重估：2040年最高需求158.4~165 GW，AI数据中心需求4.0→11.9 GW。"
+   },
+   {
+    "name": "韩国数据经济新闻（Woo Tae-seon）— 第12次电力计划：数据中心11.9 GW、半导体24.3 GW",
+    "date": "2026-09-03",
+    "url": "https://www.dataeconomy.co.kr/news/articleView.html?idxno=42319",
+    "note": "韩国IDC：2024年8月至2025年6月首尔圈195件数据中心电网影响评估最终批准4件（2.1%）；2040年最高需求165.0 GW（上行情景）、AI数据中心新增11.9 GW。"
+   },
+   {
+    "name": "韩国宇宙航空厅（KASA）— K-太空数据中心专家合作体系启动（新闻稿）",
+    "date": "2026-04-17",
+    "url": "https://www.kasa.go.kr/prog/plcyBrf/brief/kor/sub01_01_04/view.do?plcyBrfNo=392",
+    "note": "K-Moonshot唯一太空任务；2030年前核心技术太空验证；高效太阳能电池电力控制、耐辐射AI芯片与热控、低轨超低延迟大容量通信；验证平台卫星与努里号。"
+   },
+   {
+    "name": "韩国宇宙航空厅（KASA）— K-太空数据中心成为AI·ICT企业进入太空产业的跳板（新闻稿）",
+    "date": "2026-08-10",
+    "url": "https://www.kasa.go.kr/prog/plcyBrf/brief/kor/sub01_01_04/view.do?plcyBrfNo=464",
+    "note": "第9次宇宙航空SOS会议在Rebellions举行；17家企业，包括6家AI无晶圆厂、4家电力、2家冷却、5家卫星系统企业。"
+   },
+   {
+    "name": "Edaily（Kang Min-gu）— 韩国也要把数据中心送入太空：国产AI芯片与太阳能电池在轨验证",
+    "date": "2026-10-01",
+    "url": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02069686645608656",
+    "note": "K-Moonshot太空领域项目总监Lee Chun-woo：2028年100公斤级小型随努里号第7次发射、2031年中型、2034年大型、2035年民间主导；国产NPU推理验证；为100万颗星座供应零部件；预算仅部分落实。"
+   },
+   {
+    "name": "韩联社 — K-太空数据中心启动：三大技术在努里号上验证",
+    "date": "2026-04-17",
+    "url": "https://www.yna.co.kr/view/AKR20260417064300017",
+    "note": "宇宙航空厅目标2030年前完成太空验证；电力控制、耐辐射半导体与热控、低轨通信。"
+   },
+   {
+    "name": "IT Chosun（Cheon Seon-woo）— 英伟达投资的Starcloud将在太空部署8万8千颗数据中心卫星",
+    "date": "2027-01-01",
+    "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004658",
+    "note": "彭博报道：600~850公里低轨、附条件批准；期限2033-12-30、2035年8,800颗、2038年4万4,000颗、2040-12-30全部；散热、碰撞、天文与经济性担忧。"
+   }
+  ]
+ },
+ {
   "id": "uk-cbam-1033-50k-20270101",
   "category": "trade",
   "title": "英国碳税今日开征——钢每吨34英镑，门槛5万英镑",
