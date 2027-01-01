@@ -1,5 +1,783 @@
 [
  {
+  "id": "samsung-ds-supplier-cert-53h-1625-20270101",
+  "category": "ai",
+  "title": "One supplier certificate, 53 hours — 1,625 Samsung chip-unit records exposed",
+  "deck": "A certificate leaked from the source-code repository of Clocus, a cloud partner of Samsung Electronics' semiconductor (DS) division. A hacker used it to enter Samsung's work cloud for 53 hours and downloaded 1,625 records, including employee contact details. Samsung reported to the PIPC two days after learning of the breach; the legal deadline is 72 hours. Neglect of contractor supervision draws a surcharge of up to 3% of revenue, or up to 10% for repeat violations.",
+  "date": "2027-01-01",
+  "sample": false,
+  "author": "Insight Brief Editorial",
+  "authorRole": "AI & Tech Team",
+  "publishedAt": "2027-01-02T06:15:00+09:00",
+  "readMinutes": 6,
+  "tags": [
+   "Samsung Electronics",
+   "Clocus",
+   "DS division",
+   "supplier hack",
+   "stolen certificate",
+   "data breach",
+   "Personal Information Protection Commission",
+   "contractor supervision",
+   "surcharge",
+   "72-hour reporting"
+  ],
+  "views": 0,
+  "featured": false,
+  "cover": {
+   "label": "AI & TECH · One partner certificate exposed 1,625 Samsung DS records in 53 hours",
+   "word": "53 hours"
+  },
+  "coverImage": "/assets/img/articles/samsung-ds-supplier-cert-53h-1625-20270101.jpg",
+  "summary": [
+   "A certificate stolen from the source-code repository of Clocus, a Samsung DS-division partner, exposed Samsung's work cloud for 53 hours.",
+   "1,625 records leaked, including employee contact details. No leak of chip design or fab data has been confirmed.",
+   "Samsung reported two days after learning of the breach. Neglect of contractor supervision carries a surcharge of up to 3% of revenue."
+  ],
+  "body": "A single certificate leaked out of the source-code repository of Clocus, a cloud partner serving Samsung Electronics' Device Solutions (DS) division. From 1:11 a.m. on December 6 to 6:24 a.m. on December 8 (about 53 hours) that certificate opened Samsung's internal work cloud, and a hacker downloaded a file holding 1,625 records of personal data, including employee contact details (Newsis and Hankyoreh, December 27-28, 2026). Samsung, however, only noticed on the evening after the access had ended, and its report to regulators came two days after it learned of the breach, at 11:52 a.m. on December 11. What opened the door of a company that spends more on security than any other in Korea was not its own network, but a key sitting in a partner's repository.\n\n![A corporate office at dusk with city towers outside the windows. Through a glass wall, monitors in an IT room show lines of code and a black server rack glows with green status LEDs. A person holding a laptop stands at the glass doorway looking in, and an employee badge lies beside a keyboard on the desk in the foreground. No readable text or company logos appear on the screens or walls.](/assets/img/articles/samsung-ds-supplier-cert-53h-1625-20270101.jpg)\n\n## One certificate kept a cloud open for 53 hours\n\nAccording to documents that lawmaker Kim Hyeong-yeon of the Rebuilding Korea Party on the National Assembly's Political Affairs Committee obtained from the Personal Information Protection Commission (PIPC) and released on December 27, together with Samsung's own breach report, the hacker first broke into the source-code repository of Clocus, a DS-division partner, and stole a certificate that could access Samsung systems. With that certificate the attacker passed account authentication, reached Microsoft Entra ID and SharePoint, and downloaded a file called \"Book9.csv\" from OneDrive. The file contained failure-handling records for Knox Meeting, Samsung's internal video-conferencing service, along with employees' contact details and other personal data (Newsis, December 28).\n\nClocus is a Korean cloud specialist that builds, operates and manages corporate clouds on Microsoft Azure, including access control and incident response. A client's entry pass was sitting in that company's source-code repository, and when the repository was breached the pass went with it. Newsis quoted Samsung as saying that \"the source-code repository of our partner Clocus was hacked and the certificate used to access our systems leaked.\" Clocus acknowledged the breach and apologized, but declined to answer questions about the precise attack path or whether other clients were affected.\n\nSamsung's response followed quickly. According to the report, the company replaced the abused account's certificate with a new one on December 8 and deleted all 15 existing certificates, shutting down the affected app service. On December 9 it added an \"app account monitoring service\" that detects repeated authentication attempts or logins from unusual locations in real time, and on December 10 it blocked logins from external IP addresses. It also changed its rules so that operational private keys are generated and stored only inside a controlled internal environment, and it audited and trained the partner that had leaked the certificate (Aju Business Daily and Yonhap, December 27).\n\n| Date and time | What happened | Source |\n| --- | --- | --- |\n| December 4 | Unauthorized access to Clocus's own work system; a marketing-event contact file suspected of leaking | Newsis |\n| December 6, 1:11 a.m. | Unauthorized access to Samsung's work cloud begins | Newsis |\n| December 8, 6:24 a.m. | Access ends (about 53 hours). Samsung replaces the abused certificate and deletes 15 existing certificates | Newsis, Aju Business Daily |\n| December 9, 8 p.m. | Samsung learns of the leak (about 91 hours after it began); app account monitoring introduced | Newsis, Newspim |\n| December 10 | External IP logins blocked | Yonhap |\n| December 11, 11:52 a.m. | Reported to the Personal Information Protection Commission | Newsis |\n| December 23 | PIPC opens an investigation | PIPC reply |\n| December 27 | Lawmaker Kim's office releases the PIPC documents | Yonhap |\n| December 28 | National Assembly forum on supervision of delegated data; Clocus apologizes | Newsis, National Assembly News ON |\n\nThe report has a timing gap in one place. Samsung says it learned of the leak at 8 p.m. on December 9, yet also says it replaced and deleted the certificates a day earlier, on December 8. The duration is also reported differently: Newsis, Hankyoreh and Aju Business Daily say about 53 hours, while Yonhap and The Elec say about 51 hours. Yonhap puts the discovery on the afternoon of December 9; Newsis puts it at 8 p.m.\n\n## 1,625 records: 975 mobile numbers and 642 office numbers\n\nBroken down, the leak contains 975 mobile phone numbers and 642 office phone numbers. Of the mobile numbers, 145 came with names and 830 came without. Add seven respondent names and one account ID, and the total is 1,625 records (Newspim, Newsis and Aju Business Daily, December 27-29). Yonhap and The Elec count one respondent name instead of seven, but every outlet agrees on the 1,625 total.\n\n| Item | Records | Note |\n| --- | --- | --- |\n| Name plus mobile number | 145 | A combination ready for impersonation texts and calls |\n| Mobile number without a name | 830 | A number alone is enough to target smishing |\n| Office phone number | 642 | Could be used in voice phishing posing as staff |\n| Respondent name | 7 | Some outlets report one |\n| Account ID | 1 | Could be used in attempts to take over an account |\n| Total | 1,625 | Records, not the number of people |\n\nRecords are not the same as people. The same person's number may appear more than once, and PIPC and the Korea Internet and Security Agency (KISA) have not yet fixed the number of affected individuals. Samsung's December 11 report lists the leaked items by count; the company said it notified those affected by email and text message, with precautions against secondary harm and how to seek remedies (Newspim, December 29).\n\nWhat has been confirmed so far is contact information and the failure log. As of December 28, no direct leak of national core technology such as chip design data or a fab-system intrusion had been confirmed, and Samsung said no semiconductor-technology information was included (Chosun Biz, December 28). Still, the fact that names and numbers were mixed into an operational log that a company does not manage as a \"personal data file\" shows how personal data ends up in places nobody is watching.\n\nThis is not the first time Samsung has been exposed to a hack through a partner. Aju Business Daily reported that in late March 2025, the employee account of Spectos, a partner operating Samsung's German service center, was used to leak about 270,000 customer records that then circulated online. At 1,625 records this is not a large incident by volume. The issue is not the size but the path: one repository at a contractor passed straight through a conglomerate's authentication gate.\n\n## The law says 72 hours; supervision neglect caps at 3% of revenue\n\nThe legal clock starts when a company learns of a leak. Article 40 of the Enforcement Decree of the Personal Information Protection Act requires a report to the PIPC or KISA within 72 hours of learning that personal data on 1,000 or more data subjects leaked, that sensitive or unique-identifier data leaked, or that data leaked through unauthorized external access. Any one of the three triggers the duty. Samsung learned of the leak at 8 p.m. on December 9 and reported at 11:52 a.m. on December 11, about 40 hours, inside the deadline (editor's calculation).\n\nNotification to data subjects has the same 72-hour clock. Article 39 of the decree requires notice within 72 hours of learning of a leak, and Articles 39-2 and 39-3, in force since September 11, 2026, introduced a notice of the \"possibility of a leak\": where unauthorized access has occurred but the affected individuals cannot yet be identified, the company must still notify within 72 hours of learning of it. Failing to report carries an administrative fine of up to 30 million won under Article 75 (PIPC guidance).\n\nWhat companies watch more closely is the penalty. Article 64-2(1) of the law allows the PIPC to impose a surcharge of up to 3% of total revenue where, under item 5, a delegating company neglected its management, supervision or training of a contractor and the contractor violated the law, or, under item 9, personal data leaked. If revenue is zero or cannot be calculated, the cap is 2 billion won. Paragraph 2, amended on March 10, 2026 and in force since September 11, raises the cap to 10% of revenue (5 billion won if calculation is difficult) for repeat violations within three years or for gross negligence causing harm to 10 million or more people (PIPC press release, September 10, 2026).\n\n| Item | Standard | Deadline or cap | Basis |\n| --- | --- | --- | --- |\n| Breach report | 1,000+ data subjects, sensitive or unique-identifier data, or unauthorized external access | Within 72 hours of learning | Decree Art. 40 |\n| Notice to data subjects | When a leak is confirmed | Within 72 hours of learning | Decree Art. 39 |\n| Notice of possible leak | Suspected unauthorized access with subjects not yet identifiable, etc. | Within 72 hours of learning | Act Art. 34(2), Decree Arts. 39-2 and 39-3 |\n| Failure to report | Reportable breach not reported | Fine up to 30 million won | Act Art. 75 |\n| Neglect of contractor supervision | Poor training or inspection led the contractor to violate the law | Up to 3% of revenue (2 billion won if incalculable) | Act Art. 64-2(1)(5) |\n| Repeat or grossly negligent large leak | Repeat within three years or harm to 10 million+ people | Up to 10% of revenue (5 billion won if incalculable) | Act Art. 64-2(2) |\n\nThe rules are moving faster in the other direction too. A decree amendment that took effect on December 29, 2026 makes privacy certification audits and follow-up audits combine desk and on-site reviews, and lets qualified technical staff join on-site inspections of companies that have had a reportable breach. The PIPC is also preparing to make the ISMS-P certification mandatory for high-risk sectors, with effect from July 1, 2027.\n\n## The delegating company pays too — but there is no standard to check against\n\nRegulators have already penalized delegating companies. In October 2025 the PIPC fined Seoul Country Club 53.1 million won for failing to supervise its contractor, and Hanyang Country Club 148 million won for violating security measures, after spam texts carrying gambling-site links were sent to 87,923 members. In May 2026 the Rural Development Administration received a 168 million won fine after about 575,000 records (including duplicates) leaked from a storage device at its contractor Misotech. The agency had only collected a \"no-data-retention confirmation letter\" and never checked whether the data was actually destroyed, while Misotech had kept personal data on a storage device reachable from outside.\n\nA confirmation letter received on paper has also failed to substitute for a real check elsewhere. TechM reported on December 28, 2026 that Woori Bank received a destruction confirmation from subcontractor Blocko after a project, yet around September 2025 a Blocko employee's error exposed the nicknames and connecting information (CI) of 17,551 customers, and the bank only learned of it on June 30, 2026, about nine months later.\n\nThe number of incidents is rising on its own. According to the PIPC, 1,019 breach reports were filed from January to October 2026, more than double the 447 filed in all of 2025 (National Assembly News ON, December 28). In November last year, the AI customer-service contractor MetaM was hacked and damage spread to about ten client companies including Coinone, Bungaejangter and MegaMGC Coffee. MetaM ran call-center work for about 150 corporate clients (more than 200 call centers). Coinone disclosed that resident registration numbers and bank account numbers taken during consultations may have leaked; Samsung Fire & Marine Insurance was first told there was no leak, then confirmed three weeks later in its own forensic review that 18 customers' mobile numbers had leaked (Daily Secu, December 2). Two Air Premia consultation servers had no access logs from before and after the incident, making it impossible to tell whether data leaked at all.\n\n| Case | When | Scale | Action against the delegating company |\n| --- | --- | --- | --- |\n| Seoul CC and Hanyang CC | Decision October 2025 | Spam texts sent to 87,923 members | Seoul CC fined 53.1 million won |\n| Rural Development Administration and Misotech | Decision May 2026 | About 575,000 records (including duplicates) | RDA fined 168 million won; Misotech 82.5 million won |\n| Woori Bank and Blocko | Leak September 2025, discovered June 2026 | 17,551 customers' nicknames and CI | Destruction confirmation obtained, exposure still confirmed |\n| MetaM customer-service contracting | November 2026 | About 10 client companies reported, including Coinone | Contractor hacked; investigation under way |\n| Samsung Electronics and Clocus | December 2026 | 1,625 records | PIPC investigation under way |\n\nWhat the law does not say is what a company must check, and how often, to count as having supervised its contractor. At a National Assembly forum on \"standards for supervising delegated personal data\" on December 28, Choi Kyung-jin, a law professor at Gachon University and chair of the Personal Information Dispute Mediation Committee, said that \"hacking a single specialist contractor can have the same effect as hacking dozens or hundreds of companies,\" and proposed minimum standards for inspection methods, frequency and destruction checks (TechM). The forum also heard that loading responsibility on delegating companies creates an imbalance between control and liability, because an individual delegator can hardly inspect a global cloud provider or a large SaaS company in detail. Lee Jae-woo, head of SK Shieldus's cyber technology division, noted that \"companies inspect about once or twice a year while the code keeps changing,\" and cited a cloud-based learning-management-system supply-chain breach that leaked about 2.4 million records from 22 client companies (National Assembly News ON).\n\n> \"Even the company that invests the most in security in this country is not safe in the face of a partner's security weakness.\"\n> — Kim Hyeong-yeon, National Assembly Political Affairs Committee (Rebuilding Korea Party), December 28, 2026\n\nThe PIPC said it is preparing a bill to extend its improvement recommendations to contractors and system providers. Choi Yun-jeong, head of the PIPC's personal information policy division, said a proportional responsibility structure is needed by processing scale, sensitivity and contractor type (Financial News, December 28). There is also a counterargument: strengthening contractors' liability must not weaken the delegating company's responsibility to consumers. Chung Ji-yeon, secretary-general of the Korea Consumer Federation, stressed that this must be an expansion of responsibility, not a redistribution. Kim Hyeong-yeon said he would introduce an amendment reflecting the forum's discussion by the first quarter of 2027.\n\n## Four things to check in your contracts and repositories\n\nSamsung's post-incident measures double as a checklist that applies to any company. The question is what should have been checked before the incident, not after it. The certificate in Clocus's repository passed straight through Samsung's account authentication and reached a document-sharing platform and a cloud file. Where along that chain access should have been narrowed or an anomalous login cut off is what the investigation has to determine.\n\n| Step | What to check today | Where to look |\n| --- | --- | --- |\n| 1 | List and remove any company access certificate, private key or API key sitting in a contractor's or developer's source-code repository | The contractor's repository secret-scan results, the security clauses in the delegation contract |\n| 2 | Confirm who generates and stores operational private keys where, and move generation and storage in-house to a controlled environment | Certificate issuance and delivery procedures, the cloud key-management console |\n| 3 | Check whether external IP logins are blocked, anomalous logins are detected in real time and short-lived credentials are used | Account logs and conditional-access policies in Microsoft Entra ID and similar services |\n| 4 | Confirm the delegation contract spells out processing scope, security measures, inspection methods and frequency, and destruction checks | The standard delegation contract, the list of contractors in the privacy policy |\n| 5 | Confirm who reports and notifies within 72 hours of learning of a leak, and check access-log retention periods | Decree Arts. 39 and 40, the incident-response manual |\n\nInternational figures show this is not only a Korean problem. IBM's Cost of a Data Breach Report 2026 put the global average cost of a breach at $4.99 million, with supply-chain compromise the second most common initial attack vector. Supply-chain breaches averaged $4.96 million and took 258 days to identify and contain. IBM listed supply-chain compromise as the single biggest cost-increasing factor (average +$227,250), while certificate lifecycle management tools lowered the average by $205,265 and mismanaged secrets and keys raised it by $198,933. Replacing and storing certificates is, in effect, measurable in money.\n\nThe figures in this article are based on reports from December 27 to 31, 2026 about the documents submitted to the National Assembly, domestic and foreign coverage of Samsung's breach report, PIPC press releases and statute text, and the IBM report. As of January 1, 2027 the PIPC and KISA investigations are still under way, so no violation or surcharge has been determined. The number of affected individuals, the hacker's identity and whether Clocus's December 4 intrusion is connected to this incident remain unknown. Outlets differ on the leak duration (51 or 53 hours) and the count of respondent names (one or seven), and figures such as 53 hours, 91 hours and about 40 hours are editor's calculations from reported times. Samsung had not answered nine questions sent by Senmoney on December 28 by its December 30 deadline, and said it is awaiting the government investigation's results.\n\n### Frequently asked questions\n\n**Q. Did any Samsung semiconductor technology data leak as well?**\nA. As of December 28, 2026, no leak of national core technology such as chip design data or a fab-system intrusion had been confirmed. The file the hacker downloaded was reported to be a CSV containing failure-handling records of Knox Meeting, the internal video-conferencing service. Samsung also said no semiconductor-technology information was included. The PIPC and KISA investigations are still under way.\n\n**Q. Do 1,625 records mean 1,625 victims?**\nA. No. The 1,625 figure counts leaked items (records), not people. It is the sum of 145 name-plus-mobile entries, 830 mobile numbers without names, 642 office numbers, seven respondent names and one account ID. The same person's number may appear more than once, so regulators have not yet fixed the number of affected individuals.\n\n**Q. Was the report late?**\nA. No. Samsung learned of the leak at 8 p.m. on December 9 and reported at 11:52 a.m. on December 11, about 40 hours, inside the 72-hour legal deadline. The leak itself, however, ran from 1:11 a.m. on December 6 and went unnoticed until the evening of December 9, about 91 hours. Samsung's report says certificates were replaced on December 8, a day before the stated discovery, and that sequence is something the investigation will have to clarify.\n\n**Q. The partner was hacked — can Samsung still be penalized?**\nA. It can, depending on the investigation. Article 26(4) of the law requires a delegating company to train its contractor and inspect and supervise how personal data is handled, and Article 64-2(1)(5) allows a surcharge of up to 3% of total revenue (2 billion won if revenue cannot be calculated) when neglect of that duty leads the contractor to violate the law. The Rural Development Administration (168 million won) and Seoul Country Club (53.1 million won) have been fined for supervision failures.\n\n**Q. What should our company check first?**\nA. Start by checking whether any of our access certificates or private keys sit in a contractor's or developer's source-code repository. Generate and store operational private keys in a controlled in-house environment, and review external IP login blocking, real-time detection of anomalous logins, and the procedure for reporting and notifying within 72 hours of learning of a leak. The government is preparing a bill to bring contractors and system providers under its improvement recommendations, and the National Assembly amendment on supervision standards is expected to be proposed in the first quarter of 2027.\n\n![Chart: the timeline of the Samsung DS supplier certificate leak from the December 4 Clocus intrusion to the December 28 National Assembly forum, the composition of the 1,625 leaked records, eight key figures, and a comparison of 447 breach reports in all of 2025 with 1,019 in January-October 2026.](/assets/img/articles/samsung-ds-supplier-cert-53h-1625-20270101-chart.png)",
+  "factCheck": {
+   "title": "Fact check & sources",
+   "note": "Checked against the documents lawmaker Kim Hyeong-yeon's office obtained from the Personal Information Protection Commission (PIPC) and released on December 27, 2026, Samsung's breach report of December 11 as quoted by Korean and foreign outlets (Yonhap, Hankyoreh, Newsis, Aju Business Daily, Newspim, Chosun Biz, The Elec, Kyunghyang), PIPC press releases, National Law Information Center statute text and the IBM report: (1) Path — source-code repository of DS-division partner Clocus (a Microsoft Azure cloud specialist) hacked, Samsung access certificate stolen, account authentication passed, Microsoft Entra ID and SharePoint reached, a OneDrive CSV file 'Book9.csv' (Knox Meeting failure-handling records and personal data) downloaded (Newsis, Dec 28). (2) Times — leak from 1:11 a.m. Dec 6 to 6:24 a.m. Dec 8, about 53 hours (Newsis, Hankyoreh and Aju say about 53 hours; Yonhap and The Elec about 51 hours); discovery at 8 p.m. Dec 9 (Newsis; about 91 hours after the start; Yonhap says the afternoon of Dec 9); report at 11:52 a.m. Dec 11 (Newsis), about 40 hours after discovery; PIPC investigation opened Dec 23; documents released Dec 27; National Assembly forum Dec 28. (3) Records — 145 name-plus-mobile, 830 mobile without names, 642 office numbers, 7 respondent names and 1 account ID = 1,625 (975 mobile numbers). Yonhap and The Elec list one respondent name. Records are not people; the number of affected individuals is undetermined. (4) Response — on Dec 8 Samsung replaced the abused account's certificate and deleted 15 existing certificates (Newspim, Aju and others); app account monitoring on Dec 9; external IP logins blocked on Dec 10; operational private keys to be generated and stored in a controlled internal environment; partner audited and trained. The report says discovery was on Dec 9 but certificate replacement on Dec 8, a one-day gap. (5) Clocus — its own work system was breached on Dec 4, with a marketing-event contact file (name, email, phone) suspected of leaking; it blocked suspicious accounts, changed passwords, revoked tokens and applied MFA. Whether the same attacker was involved is unconfirmed. Clocus acknowledged the breach and apologized but declined to answer on other clients (Newsis, Dec 28). (6) Unconfirmed limits — as of Dec 28 no national core technology leak such as chip design data or a fab-system intrusion was confirmed; hacker identity unknown; affected headcount unknown; Samsung had not answered nine questions from Senmoney by its Dec 30 deadline and said it awaits KISA's findings; PIPC and KISA investigations were under way as of Jan 1, 2027. (7) Law — Enforcement Decree Art. 40 (report within 72 hours of learning; 1,000+ data subjects, sensitive/unique-identifier data, or unauthorized external access; amended Sep 10, 2026); Decree Art. 39 (notice within 72 hours); Arts. 39-2 and 39-3 new notice of possible leak (in force Sep 11, 2026); Act Art. 26(4) duty to supervise contractors; Act Art. 64-2(1) surcharge up to 3% of total revenue (up to 2 billion won if revenue is incalculable), item 5 neglect of supervision, item 9 leak (except where Art. 29 security measures were taken); Art. 64-2(2) (added Mar 10, 2026, in force Sep 11) repeat within three years or gross negligence harming 10 million+ people, up to 10% (5 billion won); failure to report fine up to 30 million won (Act Art. 75, PIPC guidance); decree amendment in force Dec 29, 2026 combines desk and on-site certification audits and lets technical staff join on-site inspections of breached companies; ISMS-P mandatory from July 1, 2027. (8) Precedents and statistics — Seoul CC (delegator) fined 53.1 million won and Hanyang CC 148 million won (Oct 23, 2025; spam to 87,923 members); Rural Development Administration 168 million won, National Institute of Agricultural Sciences 23.1 million won, Misotech 82.5 million won (May 28, 2026; about 575,000 records; only a no-retention letter collected); Woori Bank and Blocko, 17,551 customers' nicknames and CI, exposed around September 2025, discovered June 30, 2026 (TechM); 1,019 breach reports in Jan-Oct 2026 vs 447 in all of 2025 (National Assembly News ON); MetaM's 150 client firms, Samsung Fire 18 records, two Air Premia servers with no logs (Daily Secu); SK Shieldus LMS supply-chain breach, 22 clients, about 2.4 million records. (9) IBM Cost of a Data Breach Report 2026 — global average $4.99 million (+12%), supply-chain compromise second most common vector, average $4.96 million, 258 days; supply-chain cost factor +$227,250; certificate lifecycle management tools -$205,265; mismanaged secrets and keys +$198,933. (10) Editor's arithmetic — Dec 6 01:11 to Dec 8 06:24 = about 53 h 13 min; Dec 6 01:11 to Dec 9 20:00 = about 91 h; Dec 9 20:00 to Dec 11 11:52 = about 40 h; 145+830=975; 975+642+7+1=1,625. Limits — affected headcount, violations and surcharges depend on the investigation; 51 vs 53 hours and one vs seven names are outlet differences.",
+   "confirmed": [],
+   "unconfirmed": [],
+   "sources": [
+    {
+     "name": "Yonhap News (Oh Kyu-jin) — Samsung DS division employee data leaked after partner hack",
+     "date": "2026-12-27",
+     "url": "https://www.yna.co.kr/view/AKR20261227055200001",
+     "note": "Samsung reported Dec 11; 1,625 records including 975 mobile and 642 office numbers (one respondent name); certificate stolen from partner's source-code repository; about 51 hours (Dec 6-8), discovered afternoon Dec 9; app account monitoring Dec 9, external IP block Dec 10; PIPC opened investigation Dec 23."
+    },
+    {
+     "name": "Hankyoreh (Seo Hye-mi) — Exclusive: Samsung also breached; chip partner hack leaks 1,625 records",
+     "date": "2026-12-27",
+     "url": "https://www.hani.co.kr/arti/economy/economy_general/1293821.html",
+     "note": "About 53 hours; discovered evening Dec 9, reported Dec 11; certificate passed account authentication into a document-sharing platform; replaced and deleted certificates Dec 8, blocked external IP Dec 10; operational private keys to be generated and stored in-house; duty to supervise contractors and surcharges; Kim Hyeong-yeon's remarks."
+    },
+    {
+     "name": "Newsis (Park Eun-bi) — Samsung hit for 1,600-plus records via chip partner hack; PIPC opens probe",
+     "date": "2026-12-27",
+     "url": "https://www.newsis.com/view/NISX20261227_0003924981",
+     "note": "Leak began around 1:11 a.m. Dec 6; confirmed 8 p.m. Dec 9 and reported Dec 11; items 145, 830, 642 and 7 respondent names; whether security duties were met."
+    },
+    {
+     "name": "Newsis (Oh Dong-hyun, Park Eun-bi) — Clocus breached two days before Samsung; cloud security questioned",
+     "date": "2026-12-28",
+     "url": "https://www.newsis.com/view/NISX20261228_0003925772",
+     "note": "Partner identified as Clocus (Azure-based cloud specialist); its own work system breached Dec 4, marketing contact file suspected leaked; Microsoft Entra ID and SharePoint access, OneDrive 'Book9.csv' (Knox Meeting failure records); 1:11 a.m. Dec 6 to 6:24 a.m. Dec 8, about 53 hours; discovered 8 p.m. Dec 9 (about 91 hours later); reported 11:52 a.m. Dec 11; Clocus apology and no comment on other clients."
+    },
+    {
+     "name": "Aju Business Daily (Kim Na-yoon) — Even Samsung's chip partner breached; certificate theft leaks 1,625 records",
+     "date": "2026-12-27",
+     "url": "https://www.ajunews.com/view/20261227173900203",
+     "note": "Knox Meeting failure-log file; 15 certificates deleted and affected app service stopped; late March 2025: Spectos employee account at Samsung's German service center leaked about 270,000 customer records."
+    },
+    {
+     "name": "Chosun Biz (Jeong Du-yong) — Samsung chip division partner hacked; employee contacts leaked",
+     "date": "2026-12-28",
+     "url": "https://biz.chosun.com/it-science/ict/2026/12/28/NBMQB5YMXZB7DAYOPGZCXN5YVU/",
+     "note": "Microsoft cloud; 975, 642 and 145; no semiconductor technology information; discovered Dec 9, reported Dec 11; awaiting KISA."
+    },
+    {
+     "name": "Newspim (Cho Min-gyo) — Samsung DS partner hacked; PIPC begins investigation",
+     "date": "2026-12-29",
+     "url": "https://www.newspim.com/news/view/20261229000030",
+     "note": "Items 145, 830, 642, 7 respondent names and 1 account ID; one file from Microsoft cloud; 15 existing certificates deleted; app monitoring Dec 9, external login block Dec 10; email and SMS notices; awaiting KISA."
+    },
+    {
+     "name": "Business Post — Samsung leaks 1,625 records via external partner hack",
+     "date": "2026-12-28",
+     "url": "https://www.businesspost.co.kr/BP?command=article_view&num=455396",
+     "note": "Items 145, 830, 642, 7 and 1; 15 certificates deleted; Kim Hyeong-yeon: processing work can be delegated but responsibility to supervise cannot."
+    },
+    {
+     "name": "The Elec (sung ji on) — Samsung Electronics Reports Leak of 1,600 Employee Records After Supplier Hack",
+     "date": "2026-12-28",
+     "url": "https://www.thelec.net/news/articleView.html?idxno=16788",
+     "note": "About 51 hours; discovered afternoon Dec 9; one respondent name; PIPC investigation and on-site inspection from Dec 23."
+    },
+    {
+     "name": "Kyunghyang Shinmun (Kim Se-Hun, English) — More than 1,600 personal data records exposed at Samsung Electronics after supplier hack",
+     "date": "2026-12-27",
+     "url": "https://www.khan.co.kr/en/article/202612271759017",
+     "note": "1,625 records, 975 mobile, 642 office, 145 with names; 53 hours; discovered Dec 9, reported Dec 11; certificate management changed to in-house generation and storage."
+    },
+    {
+     "name": "ZDNet Korea — Lawmaker Kim: standards needed to supervise delegated personal data",
+     "date": "2026-12-28",
+     "url": "https://zdnet.co.kr/view/?no=20261228133313",
+     "note": "National Assembly forum; no concrete supervision standard; Choi Kyung-jin's proposal for tiered liability; PIPC moving to include contractors and system providers in improvement recommendations; SK Shieldus on continuous inspection; consumer advocate on expanding responsibility."
+    },
+    {
+     "name": "National Assembly News ON (Kang Se-yeong) — Forum on personal data: redesign delegator-contractor liability",
+     "date": "2026-12-28",
+     "url": "https://www.naon.go.kr/naon/articleList/contents.do?menuNo=2400006&storyId=8df79103-03ab-45a5-be85-4c9957494839",
+     "note": "1,019 breach reports Jan-Oct 2026 vs 447 in 2025; Choi Kyung-jin's presentation; Lee Jae-woo of SK Shieldus: one company's breach hit 30+ institutions, cloud LMS supply-chain breach 22 clients and about 2.4 million records plus spam; Chung Ji-yeon on expanding responsibility."
+    },
+    {
+     "name": "TechM (Lim Kyeong-ho) — Destruction letter did not stop a leak; government to revise contractor supervision standards",
+     "date": "2026-12-28",
+     "url": "https://www.techm.kr/news/articleView.html?idxno=158714",
+     "note": "Woori Bank and Blocko: destruction confirmation but 17,551 customers' nicknames and CI exposed around September 2025, discovered June 30, 2026; continuous inspection; PIPC bill being prepared; ISMS-P mandatory from 2027; Kim Hyeong-yeon to propose amendment in Q1 2027."
+    },
+    {
+     "name": "Financial News (Park Chae-yeon) — One partner breach cascades into leaks; government to manage contractors too",
+     "date": "2026-12-28",
+     "url": "https://www.fnnews.com/news/202612281506390132",
+     "note": "PIPC's Choi Yun-jeong: bill to include contractors in improvement recommendations; MetaM about 150 clients; stronger contractor liability and consumer-protection concerns."
+    },
+    {
+     "name": "Dailian — At the forum: even Samsung is helpless when a partner is breached",
+     "date": "2026-12-28",
+     "url": "https://www.dailian.co.kr/news/view/1732630/",
+     "note": "Choi Kyung-jin: both delegator and contractor bear reasonable supervision duties; improving how contractors are disclosed; Kim Hyeong-yeon quote; ISMS-P for high-risk sectors from 2027."
+    },
+    {
+     "name": "Senmoney (Kang Jung-wook) — Samsung partner's certificate stolen; 1,625 DS employee records leaked",
+     "date": "2026-12-31",
+     "url": "https://www.senmoney.co.kr/news/100690",
+     "note": "Nine questions sent Dec 28, no reply by Dec 30 deadline; no national core technology leak confirmed as of Dec 28; PIPC and KISA examining certificate storage at the partner and Samsung's internal access controls."
+    },
+    {
+     "name": "Data Signal (Chae Hoon-sik) — Five days from leak to report; why discovered the next day after 53 hours",
+     "date": "2026-12-30",
+     "url": "https://datasignal.kr/news/news-20261230-1625-53-8aadbc51",
+     "note": "Five days from start to report; 15 certificates deleted; surcharge risk for the delegating company; the report's Dec 8 certificate replacement precedes its Dec 9 evening discovery."
+    },
+    {
+     "name": "Boan News (Kang Hyun-joo) — 'AI call center' MetaM hack threatens 150 client firms' supply chain",
+     "date": "2026-11-16",
+     "url": "https://www.boannews.com/news/articleView.html?idxno=147307",
+     "note": "MetaM noticed an outage at 6:30 a.m. Nov 12; 150 clients; Coinone and Bungaejangter disclosed possible leaks; 11 items for Coinone including resident registration and account numbers."
+    },
+    {
+     "name": "Yonhap News — MetaM customer-service system hacked; phone numbers and chats leaked",
+     "date": "2026-11-14",
+     "url": "https://www.yna.co.kr/view/AKR20261114049400017",
+     "note": "Noticed via service outage at 6:03 a.m. Nov 12; reported to KISA Nov 13; phone numbers and consultation chats viewed or taken without authorization."
+    },
+    {
+     "name": "Daily Secu (Kil Min-kwon) — MetaM hack spreads across finance, airlines, education and retail",
+     "date": "2026-12-02",
+     "url": "https://www.dailysecu.com/news/articleView.html?idxno=209912",
+     "note": "Samsung Fire 18 customers' mobile numbers (first told no leak, confirmed about three weeks later); two Air Premia servers had no access logs; Bungaejangter 49 records, MegaMGC Coffee 30."
+    },
+    {
+     "name": "Personal Information Protection Commission press release — New data protection law, decree and notice in force September 11",
+     "date": "2026-09-10",
+     "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=&nttId=12459",
+     "note": "March 2026 amendment and decree in force Sep 11, 2026; punitive surcharge up to 10% of total revenue; notice of possible leak introduced; notice items expanded; ISMS-P mandatory decree to be prepared separately before July 1, 2027."
+    },
+    {
+     "name": "Personal Information Protection Commission press release — Five institutions and firms sanctioned for security and supervision failures",
+     "date": "2026-05-28",
+     "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12121",
+     "note": "Ministry of the Interior and Safety fined 273 million won and others; RDA, National Institute of Agricultural Sciences, National Institute of Animal Science and Misotech: about 575,000 records (with duplicates); RDA 168 million won, NIAS 23.1 million won, Misotech 82.5 million won; only a no-retention letter collected; externally reachable NAS protected only by ID and password."
+    },
+    {
+     "name": "Personal Information Protection Commission press release — Both delegator and contractor fined over leak",
+     "date": "2025-10-23",
+     "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=11522",
+     "note": "Hanyang CC 148 million won and 12.3 million won fine; Seoul CC 53.1 million won and 9.9 million won fine; spam to 87,923 members (Seoul 70,166, Hanyang 17,757); Seoul CC neglected supervision and misstated its privacy policy."
+    },
+    {
+     "name": "Personal Information Protection Commission — Breach reporting guidance",
+     "date": "2026",
+     "url": "https://pipc.go.kr/np/default/page.do?mCode=D030040000",
+     "note": "Report triggers: 1,000+ data subjects, sensitive or unique-identifier data, or unauthorized external access; within 72 hours; fine up to 30 million won under Act Art. 75(2)(18) for failure to report."
+    },
+    {
+     "name": "National Law Information Center — Personal Information Protection Act Article 64-2 (surcharges) [in force Sep 11, 2026]",
+     "date": "2026-03-10",
+     "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1020398647",
+     "note": "Para 1: surcharge up to 3% of total revenue (up to 2 billion won if incalculable); item 5 neglect of management, supervision or training of contractors; item 9 leak (except where Art. 29 measures taken); para 2 (added Mar 10, 2026): repeat or gross negligence harming 10 million+ people, up to 10% (5 billion won)."
+    },
+    {
+     "name": "National Law Information Center — Enforcement Decree Article 40 (breach reporting) [in force Dec 29, 2026]",
+     "date": "2026-12-29",
+     "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1027192393",
+     "note": "Report within 72 hours of learning; 1,000+ data subjects, sensitive/unique-identifier data, or unauthorized external access; to the PIPC or KISA; amended Sep 10, 2026."
+    },
+    {
+     "name": "National Law Information Center — Personal Information Protection Act [in force Sep 11, 2026] Act No. 21445",
+     "date": "2026-03-10",
+     "url": "https://www.law.go.kr/LSW/lsInfoR.do?ancYnChk=0&chrClsCd=010202&efYd=20260911&efYn=Y&lsiSeq=289537&nwJoYnInfo=Y",
+     "note": "Article 26(4) duty of a delegator to train, inspect and supervise contractors; Article 34 notice and report; Article 34-2; Article 75 fines."
+    },
+    {
+     "name": "IBM — Cost of a Data Breach Report 2026",
+     "date": "2026",
+     "url": "https://www.ibm.com/reports/data-breach",
+     "note": "Global average $4.99 million (+12%); supply-chain compromise second most common initial vector, average $4.96 million, 258 days to identify and contain; largest cost-increasing factor supply-chain breach +$227,250; certificate lifecycle management tools -$205,265; mismanaged secrets and keys +$198,933; IAM -$225,622."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "Yonhap News (Oh Kyu-jin) — Samsung DS division employee data leaked after partner hack",
+    "date": "2026-12-27",
+    "url": "https://www.yna.co.kr/view/AKR20261227055200001",
+    "note": "Samsung reported Dec 11; 1,625 records including 975 mobile and 642 office numbers (one respondent name); certificate stolen from partner's source-code repository; about 51 hours (Dec 6-8), discovered afternoon Dec 9; app account monitoring Dec 9, external IP block Dec 10; PIPC opened investigation Dec 23."
+   },
+   {
+    "name": "Hankyoreh (Seo Hye-mi) — Exclusive: Samsung also breached; chip partner hack leaks 1,625 records",
+    "date": "2026-12-27",
+    "url": "https://www.hani.co.kr/arti/economy/economy_general/1293821.html",
+    "note": "About 53 hours; discovered evening Dec 9, reported Dec 11; certificate passed account authentication into a document-sharing platform; replaced and deleted certificates Dec 8, blocked external IP Dec 10; operational private keys to be generated and stored in-house; duty to supervise contractors and surcharges; Kim Hyeong-yeon's remarks."
+   },
+   {
+    "name": "Newsis (Park Eun-bi) — Samsung hit for 1,600-plus records via chip partner hack; PIPC opens probe",
+    "date": "2026-12-27",
+    "url": "https://www.newsis.com/view/NISX20261227_0003924981",
+    "note": "Leak began around 1:11 a.m. Dec 6; confirmed 8 p.m. Dec 9 and reported Dec 11; items 145, 830, 642 and 7 respondent names; whether security duties were met."
+   },
+   {
+    "name": "Newsis (Oh Dong-hyun, Park Eun-bi) — Clocus breached two days before Samsung; cloud security questioned",
+    "date": "2026-12-28",
+    "url": "https://www.newsis.com/view/NISX20261228_0003925772",
+    "note": "Partner identified as Clocus (Azure-based cloud specialist); its own work system breached Dec 4, marketing contact file suspected leaked; Microsoft Entra ID and SharePoint access, OneDrive 'Book9.csv' (Knox Meeting failure records); 1:11 a.m. Dec 6 to 6:24 a.m. Dec 8, about 53 hours; discovered 8 p.m. Dec 9 (about 91 hours later); reported 11:52 a.m. Dec 11; Clocus apology and no comment on other clients."
+   },
+   {
+    "name": "Aju Business Daily (Kim Na-yoon) — Even Samsung's chip partner breached; certificate theft leaks 1,625 records",
+    "date": "2026-12-27",
+    "url": "https://www.ajunews.com/view/20261227173900203",
+    "note": "Knox Meeting failure-log file; 15 certificates deleted and affected app service stopped; late March 2025: Spectos employee account at Samsung's German service center leaked about 270,000 customer records."
+   },
+   {
+    "name": "Chosun Biz (Jeong Du-yong) — Samsung chip division partner hacked; employee contacts leaked",
+    "date": "2026-12-28",
+    "url": "https://biz.chosun.com/it-science/ict/2026/12/28/NBMQB5YMXZB7DAYOPGZCXN5YVU/",
+    "note": "Microsoft cloud; 975, 642 and 145; no semiconductor technology information; discovered Dec 9, reported Dec 11; awaiting KISA."
+   },
+   {
+    "name": "Newspim (Cho Min-gyo) — Samsung DS partner hacked; PIPC begins investigation",
+    "date": "2026-12-29",
+    "url": "https://www.newspim.com/news/view/20261229000030",
+    "note": "Items 145, 830, 642, 7 respondent names and 1 account ID; one file from Microsoft cloud; 15 existing certificates deleted; app monitoring Dec 9, external login block Dec 10; email and SMS notices; awaiting KISA."
+   },
+   {
+    "name": "Business Post — Samsung leaks 1,625 records via external partner hack",
+    "date": "2026-12-28",
+    "url": "https://www.businesspost.co.kr/BP?command=article_view&num=455396",
+    "note": "Items 145, 830, 642, 7 and 1; 15 certificates deleted; Kim Hyeong-yeon: processing work can be delegated but responsibility to supervise cannot."
+   },
+   {
+    "name": "The Elec (sung ji on) — Samsung Electronics Reports Leak of 1,600 Employee Records After Supplier Hack",
+    "date": "2026-12-28",
+    "url": "https://www.thelec.net/news/articleView.html?idxno=16788",
+    "note": "About 51 hours; discovered afternoon Dec 9; one respondent name; PIPC investigation and on-site inspection from Dec 23."
+   },
+   {
+    "name": "Kyunghyang Shinmun (Kim Se-Hun, English) — More than 1,600 personal data records exposed at Samsung Electronics after supplier hack",
+    "date": "2026-12-27",
+    "url": "https://www.khan.co.kr/en/article/202612271759017",
+    "note": "1,625 records, 975 mobile, 642 office, 145 with names; 53 hours; discovered Dec 9, reported Dec 11; certificate management changed to in-house generation and storage."
+   },
+   {
+    "name": "ZDNet Korea — Lawmaker Kim: standards needed to supervise delegated personal data",
+    "date": "2026-12-28",
+    "url": "https://zdnet.co.kr/view/?no=20261228133313",
+    "note": "National Assembly forum; no concrete supervision standard; Choi Kyung-jin's proposal for tiered liability; PIPC moving to include contractors and system providers in improvement recommendations; SK Shieldus on continuous inspection; consumer advocate on expanding responsibility."
+   },
+   {
+    "name": "National Assembly News ON (Kang Se-yeong) — Forum on personal data: redesign delegator-contractor liability",
+    "date": "2026-12-28",
+    "url": "https://www.naon.go.kr/naon/articleList/contents.do?menuNo=2400006&storyId=8df79103-03ab-45a5-be85-4c9957494839",
+    "note": "1,019 breach reports Jan-Oct 2026 vs 447 in 2025; Choi Kyung-jin's presentation; Lee Jae-woo of SK Shieldus: one company's breach hit 30+ institutions, cloud LMS supply-chain breach 22 clients and about 2.4 million records plus spam; Chung Ji-yeon on expanding responsibility."
+   },
+   {
+    "name": "TechM (Lim Kyeong-ho) — Destruction letter did not stop a leak; government to revise contractor supervision standards",
+    "date": "2026-12-28",
+    "url": "https://www.techm.kr/news/articleView.html?idxno=158714",
+    "note": "Woori Bank and Blocko: destruction confirmation but 17,551 customers' nicknames and CI exposed around September 2025, discovered June 30, 2026; continuous inspection; PIPC bill being prepared; ISMS-P mandatory from 2027; Kim Hyeong-yeon to propose amendment in Q1 2027."
+   },
+   {
+    "name": "Financial News (Park Chae-yeon) — One partner breach cascades into leaks; government to manage contractors too",
+    "date": "2026-12-28",
+    "url": "https://www.fnnews.com/news/202612281506390132",
+    "note": "PIPC's Choi Yun-jeong: bill to include contractors in improvement recommendations; MetaM about 150 clients; stronger contractor liability and consumer-protection concerns."
+   },
+   {
+    "name": "Dailian — At the forum: even Samsung is helpless when a partner is breached",
+    "date": "2026-12-28",
+    "url": "https://www.dailian.co.kr/news/view/1732630/",
+    "note": "Choi Kyung-jin: both delegator and contractor bear reasonable supervision duties; improving how contractors are disclosed; Kim Hyeong-yeon quote; ISMS-P for high-risk sectors from 2027."
+   },
+   {
+    "name": "Senmoney (Kang Jung-wook) — Samsung partner's certificate stolen; 1,625 DS employee records leaked",
+    "date": "2026-12-31",
+    "url": "https://www.senmoney.co.kr/news/100690",
+    "note": "Nine questions sent Dec 28, no reply by Dec 30 deadline; no national core technology leak confirmed as of Dec 28; PIPC and KISA examining certificate storage at the partner and Samsung's internal access controls."
+   },
+   {
+    "name": "Data Signal (Chae Hoon-sik) — Five days from leak to report; why discovered the next day after 53 hours",
+    "date": "2026-12-30",
+    "url": "https://datasignal.kr/news/news-20261230-1625-53-8aadbc51",
+    "note": "Five days from start to report; 15 certificates deleted; surcharge risk for the delegating company; the report's Dec 8 certificate replacement precedes its Dec 9 evening discovery."
+   },
+   {
+    "name": "Boan News (Kang Hyun-joo) — 'AI call center' MetaM hack threatens 150 client firms' supply chain",
+    "date": "2026-11-16",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147307",
+    "note": "MetaM noticed an outage at 6:30 a.m. Nov 12; 150 clients; Coinone and Bungaejangter disclosed possible leaks; 11 items for Coinone including resident registration and account numbers."
+   },
+   {
+    "name": "Yonhap News — MetaM customer-service system hacked; phone numbers and chats leaked",
+    "date": "2026-11-14",
+    "url": "https://www.yna.co.kr/view/AKR20261114049400017",
+    "note": "Noticed via service outage at 6:03 a.m. Nov 12; reported to KISA Nov 13; phone numbers and consultation chats viewed or taken without authorization."
+   },
+   {
+    "name": "Daily Secu (Kil Min-kwon) — MetaM hack spreads across finance, airlines, education and retail",
+    "date": "2026-12-02",
+    "url": "https://www.dailysecu.com/news/articleView.html?idxno=209912",
+    "note": "Samsung Fire 18 customers' mobile numbers (first told no leak, confirmed about three weeks later); two Air Premia servers had no access logs; Bungaejangter 49 records, MegaMGC Coffee 30."
+   },
+   {
+    "name": "Personal Information Protection Commission press release — New data protection law, decree and notice in force September 11",
+    "date": "2026-09-10",
+    "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=&nttId=12459",
+    "note": "March 2026 amendment and decree in force Sep 11, 2026; punitive surcharge up to 10% of total revenue; notice of possible leak introduced; notice items expanded; ISMS-P mandatory decree to be prepared separately before July 1, 2027."
+   },
+   {
+    "name": "Personal Information Protection Commission press release — Five institutions and firms sanctioned for security and supervision failures",
+    "date": "2026-05-28",
+    "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12121",
+    "note": "Ministry of the Interior and Safety fined 273 million won and others; RDA, National Institute of Agricultural Sciences, National Institute of Animal Science and Misotech: about 575,000 records (with duplicates); RDA 168 million won, NIAS 23.1 million won, Misotech 82.5 million won; only a no-retention letter collected; externally reachable NAS protected only by ID and password."
+   },
+   {
+    "name": "Personal Information Protection Commission press release — Both delegator and contractor fined over leak",
+    "date": "2025-10-23",
+    "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=11522",
+    "note": "Hanyang CC 148 million won and 12.3 million won fine; Seoul CC 53.1 million won and 9.9 million won fine; spam to 87,923 members (Seoul 70,166, Hanyang 17,757); Seoul CC neglected supervision and misstated its privacy policy."
+   },
+   {
+    "name": "Personal Information Protection Commission — Breach reporting guidance",
+    "date": "2026",
+    "url": "https://pipc.go.kr/np/default/page.do?mCode=D030040000",
+    "note": "Report triggers: 1,000+ data subjects, sensitive or unique-identifier data, or unauthorized external access; within 72 hours; fine up to 30 million won under Act Art. 75(2)(18) for failure to report."
+   },
+   {
+    "name": "National Law Information Center — Personal Information Protection Act Article 64-2 (surcharges) [in force Sep 11, 2026]",
+    "date": "2026-03-10",
+    "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1020398647",
+    "note": "Para 1: surcharge up to 3% of total revenue (up to 2 billion won if incalculable); item 5 neglect of management, supervision or training of contractors; item 9 leak (except where Art. 29 measures taken); para 2 (added Mar 10, 2026): repeat or gross negligence harming 10 million+ people, up to 10% (5 billion won)."
+   },
+   {
+    "name": "National Law Information Center — Enforcement Decree Article 40 (breach reporting) [in force Dec 29, 2026]",
+    "date": "2026-12-29",
+    "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1027192393",
+    "note": "Report within 72 hours of learning; 1,000+ data subjects, sensitive/unique-identifier data, or unauthorized external access; to the PIPC or KISA; amended Sep 10, 2026."
+   },
+   {
+    "name": "National Law Information Center — Personal Information Protection Act [in force Sep 11, 2026] Act No. 21445",
+    "date": "2026-03-10",
+    "url": "https://www.law.go.kr/LSW/lsInfoR.do?ancYnChk=0&chrClsCd=010202&efYd=20260911&efYn=Y&lsiSeq=289537&nwJoYnInfo=Y",
+    "note": "Article 26(4) duty of a delegator to train, inspect and supervise contractors; Article 34 notice and report; Article 34-2; Article 75 fines."
+   },
+   {
+    "name": "IBM — Cost of a Data Breach Report 2026",
+    "date": "2026",
+    "url": "https://www.ibm.com/reports/data-breach",
+    "note": "Global average $4.99 million (+12%); supply-chain compromise second most common initial vector, average $4.96 million, 258 days to identify and contain; largest cost-increasing factor supply-chain breach +$227,250; certificate lifecycle management tools -$205,265; mismanaged secrets and keys +$198,933; IAM -$225,622."
+   }
+  ]
+ },
+ {
+  "id": "zimbabwe-lithium-ban-230-208-20270102",
+  "category": "trade",
+  "title": "Zimbabwe's 2.3 million tonnes of lithium — block the concentrate and 1.4 million tonnes stay behind",
+  "deck": "2.3 million tonnes, 208,000 tonnes, 1.4 million tonnes. Zimbabwe from 1 January 2027 (local time) bars lithium concentrate exports and lets only lithium sulphate leave. Concentrate is the powdered ore left after lithium-bearing rock is separated, and lithium sulphate is an intermediate made by processing it one step further. The Cabinet said on 15 December 2026 that the value-addition and local-processing requirement subsists, and the mines minister said only sulphate may be exported from January. This article matches the projected 2.3 million tonnes of 2027 concentrate output, 208,000 tonnes of new lithium sulphate capacity, the 1.4 million tonnes of concentrate that could pile up with nowhere to go, and the map of the lithium hydroxide Korea buys against what closed today. Only one sulphate plant is running, and no company quota extension had been announced by the morning of 1 January.",
+  "date": "2027-01-02",
+  "sample": false,
+  "author": "Insight Brief Editorial Desk",
+  "authorRole": "Trade & Materials Team",
+  "publishedAt": "2027-01-02T05:15:00+09:00",
+  "readMinutes": 6,
+  "tags": [
+   "Zimbabwe",
+   "lithium",
+   "lithium concentrate",
+   "lithium sulphate",
+   "spodumene",
+   "export ban",
+   "battery raw materials",
+   "lithium hydroxide",
+   "China Customs",
+   "Trade & Materials"
+  ],
+  "views": 0,
+  "featured": false,
+  "cover": {
+   "label": "Trade & Materials · Lithium",
+   "word": "2.3 mn t"
+  },
+  "coverImage": "/assets/img/articles/zimbabwe-lithium-ban-230-208-20270102.jpg",
+  "summary": [
+   "Zimbabwe bars lithium concentrate exports from 1 January and allows only lithium sulphate. No quota extension has been announced.",
+   "Against 2.3 million tonnes of projected 2027 concentrate output, sulphate output is 208,000 tonnes and 1.4 million tonnes could pile up.",
+   "China's share of Korea's lithium hydroxide imports fell from 72.4% in 2025 to 39% over the latest 12 months."
+  ],
+  "body": "2.3 million tonnes, 208,000 tonnes, 1.4 million tonnes. Zimbabwe from 1 January 2027 (local time) bars exports of lithium concentrate (spodumene concentrate) and lets only lithium sulphate leave the country. Concentrate is the powdered ore left after lithium-bearing rock is separated, and lithium sulphate is an intermediate made by processing it one step further. The world's fourth-largest lithium producer is choosing to send processed goods rather than ore, to keep the jobs and the tax at the processing stage at home. The Cabinet said on 15 December 2026 that the value-addition and local-processing requirement applying from 1 January 2027 subsists, and Mines and Mining Development Minister Polite Kambamura said the President had directed that from January Zimbabwe export only lithium sulphate (Xinhua, 16 December). But by the morning of 1 January no decision on extending company quotas had been announced (The Times Zim, Fica News). This article matches the projected 2.3 million tonnes of 2027 concentrate output, 208,000 tonnes of new lithium sulphate capacity, the 1.4 million tonnes of concentrate that could pile up with nowhere to go, and the map of the lithium hydroxide Korea buys against what closed today.\n\n![A lithium mine in Zimbabwe on a dry afternoon. Long heaps of pinkish-grey spodumene concentrate lie on red earth, and a mine worker in a hard hat and fluorescent orange vest crouches beside the pile checking the ore with a clipboard. Behind him a dump truck is being loaded at an old processing plant, low dust hangs in the sunlight, and acacia trees stand on the horizon. This is not a photograph of a real site; it is a staged image made by the editorial desk to illustrate the article.](/assets/img/articles/zimbabwe-lithium-ban-230-208-20270102.jpg)\n\n## The door is shut, and the only door left is lithium sulphate\n\nZimbabwe's lithium rules did not begin yesterday. In December 2022 Statutory Instrument 213 first barred exports of raw lithium ore, and on 10 June 2025 the then Mines Minister Winston Chitando announced a full ban on lithium concentrate from 1 January 2027 (Mining Index Zimbabwe, 9 December). On 25-26 February 2026 the government suspended all unprocessed mineral exports, including concentrate, citing malpractice and leakages, then reopened them in a letter dated 2 April under company-by-company quotas. The conditions included a written commitment to a timetable for a local lithium sulphate plant and publication of annual financial statements, and concentrate kept a 10% export tax (Reuters via Mining Weekly, 8 April). Those transitional quotas ended on 31 December 2026.\n\nOnly one plant can make lithium sulphate. It is Zhejiang Huayou Cobalt's US$400 million plant at the Arcadia mine in Goromonzi near Harare, run by its subsidiary Prospect Lithium Zimbabwe, which shipped its first sulphate in April 2026 (Reuters, 24 December). The rest are still being built. Sinomine's Bikita is due to finish a 100,000 tonne-a-year sulphate plant around July 2027 (Equity Axis, 27 August), and Sichuan Yahua's Kamativi targets July 2027. State-owned Mutapa Energy Resources says it will build a concentrator and sulphate plant at its Sandawana mine for US$700 million by December 2027. Yahua said on 22 December that it had obtained a concentrate quota for its 2026 shipments while starting sulphate production within 2027 (Fica News, 1 January).\n\n> \"The (government) committee indicated that they would consider continuing with issuance of export quotas for individual producers depending on the submitted progress reports.\"\n> Source: Chamber of Mines of Zimbabwe circular, reported by Reuters, 24 December 2026 (translated by the editorial desk)\n\n## 2.3 million tonnes and 208,000 tonnes, two numbers in one country\n\nThe 2027 forecasts sit far apart. Industry figures reported by SMM and Reuters have Zimbabwe's lithium concentrate output rising from 2.2 million tonnes in 2026 to 2.3 million tonnes in 2027, while the 2027 lithium sulphate output forecast, even with the new plants, reaches only 208,000 tonnes. A survey commissioned by the Chamber of Mines estimates that enforcing the ban as planned would leave 1.4 million tonnes of concentrate stockpiled by the end of 2027 (SMM, 18 November). Actual sulphate exports from April to September 2026 were 33,807 tonnes (MMCZ via Reuters, 24 December).\n\n| Item | Value | Source and date |\n| --- | --- | --- |\n| 2027 concentrate production forecast | 2.3 mn t (2.2 mn t in 2026) | Industry report; SMM 18 Nov; Reuters 24 Dec |\n| 2027 lithium sulphate output forecast | 208,000 t | Industry report; SMM 18 Nov |\n| Concentrate stockpile if ban enforced | 1.4 mn t by end-2027 | Chamber of Mines survey; SMM 18 Nov |\n| Lithium sulphate exports, Apr-Sep 2026 | 33,807 t | MMCZ via Reuters 24 Dec |\n| Concentrate exports, 2025 | 1.128 mn t, US$513.8 mn | MMCZ via Reuters 4 Feb |\n| Zimbabwe share of China's spodumene imports | 15.5% in 2025, 20.5% in October 2026 | China Customs; CMJ; SMM |\n| Battery-grade lithium carbonate in China, 31 Dec | 88,400 yuan/t (down 3.3% on the week) | SMM 31 Dec |\n\n![Chart: top left, Zimbabwe's 2027 outlook for lithium concentrate output (2.3 mn t), lithium sulphate output (208,000 t) and the concentrate stockpile (1.4 mn t), in million tonnes; top right, China's monthly imports of Zimbabwean spodumene concentrate (March, July, September and October 2026, tonnes); bottom left, the timeline from the December 2022 raw ore ban to the 1 January 2027 concentrate ban and tax change; bottom right, key number cards. Sources: SMM, Reuters, Mysteel, China Customs, MMCZ.](/assets/img/articles/zimbabwe-lithium-ban-230-208-20270102-chart.png)\n\nThe money still comes from concentrate. MMCZ reported mineral export sales of US$4.735 billion for January to September 2026, up 101.8% on a year earlier, with lithium products at US$2.159 billion (45.6%) overtaking platinum group metals for first place. Export volumes rose 20% while value quadrupled, the effect of higher prices (Mysteel, 21 October). Concentrate exports were 1.128 million tonnes and US$513.8 million in 2025 (MMCZ via Reuters, 4 February).\n\nThere is also a gap between money earned as concentrate and money arriving as sulphate. MMCZ says 33,807 tonnes of lithium sulphate were exported from January to September 2026, while China Customs recorded only 4,380 tonnes of Zimbabwean lithium sulphate imports over the same period (Mysteel, 21 October). Zimbabwe's exports exceeded China's recorded imports by about 500,000 tonnes in January to September; Mysteel attributes the gap to stockpiles at the ports of Beira in Mozambique and Durban in South Africa and to cargoes in transit. Ore takes 60 to 80 days to reach a Chinese port from the mine, and fourth-quarter exports of at least 500,000 tonnes filled China's monthly imports of 100,000 to 150,000 tonnes (Mysteel, 21 October). That port stock is the buffer for the first quarter.\n\n## The same day, the tax base switches to sulphate\n\nOn the day the concentrate door closes, the tax base also changed. The Finance Act (No. 11 of 2026), gazetted on 30 December 2026, takes effect on 1 January. The mineral export tax on concentrate (10%), mining royalties and the 36N levy are calculated not on the concentrate's selling price but on the gross fair market value of the lithium sulphate recoverable from it. No deduction is allowed for transport, production, processing or export costs (Mining Index Zimbabwe, 9 December; Lucent, 30 December).\n\nThe grade of the concentrate sets the conversion: one tonne of sulphate counts as 5.3 tonnes of 6% concentrate (Lucent, 30 December). Lucent also notes that the text of the Thirty-Seventh Schedule shows 7.5:1 for 4.5%.\n\n| Concentrate grade | Concentrate per tonne of sulphate | Note |\n| --- | --- | --- |\n| 6% | 5.3 t | The November 2026 Finance Bill said 5:1 |\n| 5% | 6.4 t | The Bill said 6:1 |\n| 4.5% | 7.1 t | Thirty-Seventh Schedule text shows 7.5:1 (Lucent) |\n| 4% | 8 t | |\n\nReuters reported that the finance minister designed the tax anticipating a possible delay to the ban. If concentrate exports stop completely the clause has no use; if quotas let concentrate keep moving, the tax is already calculated as sulphate. Domestic processing gets a 0% export tax, while concentrate that leaves pays on a value marked up to sulphate (Lucent, 19 November).\n\n## If Chinese refiners stall, Korea's lithium hydroxide feels it\n\nKorea does not import Zimbabwean concentrate directly. The lithium for battery cathodes arrives as lithium hydroxide and lithium carbonate refined in China, Indonesia and Chile. Zimbabwean concentrate is the feed for the first step, the Chinese refiners.\n\nKorea Customs data compiled by KoreaFacts show China at 72.4% of Korea's lithium hydroxide import value in 2025 (87.9% in 2022, 83.9% in 2024). HOLT NEWS, using Korea Customs data on 1 January 2027, put the latest 12 months at US$1.18 billion (+44%), an average of US$19.10 a kilogram, with China 39%, Indonesia 28% and Chile 17%.\n\nSMM counted Korea's October 2026 lithium hydroxide imports at 6,433.4 tonnes (China's share 47.5%, from 58.7% in September) and lithium carbonate imports at 1,904.9 tonnes. The hydroxide unit value is US$19.8 a kilogram, an editorial calculation. Third-quarter net hydroxide imports rose from 7,140 tonnes to 16,150 tonnes. The same report projects global lithium supply rising by 607,000 tonnes of lithium carbonate equivalent in 2027, limiting price gains.\n\nChina's spodumene import data trace the route. China imported 7.75 million tonnes of spodumene in 2025, of which 1,204,072 tonnes, about 15%, came from Zimbabwe (Fastmarkets, citing China Customs). After the February 2026 suspension, concentrate arrivals from Zimbabwe fell from 112,600 tonnes in March to 21,600 tonnes in July, then returned to 137,900 tonnes in October once quotas resumed. China's October concentrate imports were 673,100 tonnes, with Zimbabwe at 20.5%, and total spodumene imports including raw ore hit a monthly record of 1.004 million tonnes (SMM, 20 November, via Crudesearch; CMJ).\n\nPrices have yet to reflect the closure. On 31 December the SMM average for battery-grade lithium carbonate in China was 88,400 yuan a tonne, down 3.3% on the week, and the 2026 average is 26% below the 119,500 yuan at the start of the year. Australian 6% spodumene on a CIF China basis was US$1,190 to 1,220 a tonne (SMM; Mysteel, 31 December). Refiners bought only what they needed for current production rather than building stock.\n\n## Nine more months: the miners' request and the Cabinet's answer\n\nProducers asked for an extension of about nine months. Most are Chinese-owned. They submitted plans with sulphate plant budgets above US$2 billion and reported progress to an inter-ministerial committee of the mines, foreign affairs, trade, industry, finance and higher education ministers on 17 December (Reuters; SMM). The Cabinet said only on 15 December that the requirement subsists, and Minister Kambamura said \"after that engagement, we will be able to update on the way forward\" (Xinhua). The Chamber of Mines circulated a circular saying the committee would consider continuing to issue company quotas according to progress reports (Reuters, 24 December). On 1 January SMM reported the government was still consulting producers, and The Times Zim said no quota decision had been published by that morning.\n\nThe case on the other side is not weak. The government says producers had more than three years, counting the 2022 raw ore ban and the June 2025 notice, and that the April 2026 quota conditions already required written commitments to a sulphate plant timetable. SMM reported that in June 2026 the Lithium Producers Association appealed for a delay, saying only one of the country's seven major producers had completed a sulphate plant. Industry argues that closing the door before plants stand would hit foreign exchange earnings and jobs first. The market is convinced of neither side: the drop in lithium carbonate prices on 31 December reflects the view that port stocks and heavy fourth-quarter shipments cover the first quarter, while alternative refining in China, Chile and Indonesia also caps gains.\n\nFive checks for contracts and customs.\n\n| Step | What to check | Where |\n| --- | --- | --- |\n| 1 | Whether the contract item is lithium concentrate or a processed product such as lithium sulphate or carbonate, by description and HS code | Contract, invoice; Zimbabwe customs and MMCZ |\n| 2 | Whether a company export quota exists for 2027 shipments, and whether its volume and expiry cover the contract | Supplier; MMCZ and Chamber of Mines notices |\n| 3 | If concentrate moves under quota, whether royalty, export tax and the 36N levy were calculated on the grade conversion and the international sulphate price | Finance Act No. 11 of 2026; Lucent analysis |\n| 4 | For sulphate, the 0% export tax and the start-up timing of the producer (Arcadia, Bikita, Kamativi) | Gazette; supplier |\n| 5 | How far Beira and Durban stocks and cargoes in transit (60 to 80 days from Zimbabwe to China) cover first-quarter supply | Mysteel, SMM; forwarder |\n\nThe places to check are the Finance Act No. 11 of 2026 in Zimbabwe's gazette, the Cabinet statement of 15 December, Reuters' report of the Chamber circular, and MMCZ and China Customs data. This article uses material published up to the morning of 1 January 2027 local time. Whether quotas are issued, actual January shipments and first-quarter sulphate output will need checking as they appear.\n\n### Frequently asked questions\n\n**Q. From when can Zimbabwe not export lithium concentrate?**\nA. From 1 January 2027 local time. It barred raw ore exports in December 2022 and gave notice of the concentrate ban on 10 June 2025. It suspended all unprocessed mineral exports including concentrate on 25-26 February 2026, reopened them under quotas in April, and those quotas ended on 31 December 2026. No company-level extension had been announced by the morning of 1 January.\n\n**Q. Can only lithium sulphate leave now?**\nA. On the government's statements, yes. Minister Kambamura said only lithium sulphate would be allowed out from January. However, a Chamber of Mines circular says the inter-ministerial committee is considering whether to keep issuing concentrate quotas by company according to progress reports, and no final decision has been announced.\n\n**Q. What changes in tax?**\nA. Under the Finance Act (No. 11 of 2026), gazetted on 30 December 2026, from 1 January the mineral export tax (10%), royalties and the 36N levy on concentrate are set on the fair value of the recoverable lithium sulphate, not the concentrate's selling price. 6% concentrate converts at 5.3 tonnes to one tonne of sulphate and 5% at 6.4 tonnes, with no deduction for transport or processing. Locally made lithium sulphate has a 0% export tax.\n\n**Q. How does this affect Korean batteries?**\nA. Korea does not import Zimbabwean concentrate directly; it buys lithium hydroxide refined in China, Indonesia and Chile. China was 72.4% of hydroxide imports in 2025, and over the latest 12 months the split was China 39%, Indonesia 28% and Chile 17%. The users of Zimbabwean concentrate are Chinese refiners, so any disturbance there reaches Korea indirectly.\n\n**Q. Have lithium prices risen?**\nA. Not yet. On 31 December battery-grade lithium carbonate in China averaged 88,400 yuan a tonne, down 3.3% on the week, and the 2026 average is 26% below the start of the year. Analysts point to Beira and Durban stocks and heavy fourth-quarter shipments as cover for the first quarter.",
+  "factCheck": {
+   "title": "Fact check & sources",
+   "note": "Confirmed against primary sources: Zimbabwe's Cabinet said on 15 December 2026 that the value-addition and local-processing requirement applying from 1 January 2027 subsists, and Mines Minister Polite Kambamura said the President had directed that from January 2027 Zimbabwe export only lithium sulphate (Xinhua, 16 December; DrillTape, 17 December). The concentrate ban took effect on 1 January 2027 local time, and The Times Zim, Fica News and SMM reported that morning that no company-level quota extension had been published and the government was still consulting producers. The rules' history: Statutory Instrument 213 of December 2022 (raw ore ban), the 10 June 2025 announcement by then Mines Minister Winston Chitando of a full concentrate ban from 1 January 2027, the 25-26 February 2026 suspension of unprocessed mineral exports, the conditions letter of 2 April 2026 reopening quotas (10% export tax retained, written commitment to a sulphate plant timetable, publication of annual financial statements), and the end of the quotas on 31 December 2026 (Mining Index Zimbabwe, 9 December; Reuters via Mining Weekly, 8 April; Fastmarkets, 3 March). Plants: Zhejiang Huayou Cobalt's subsidiary Prospect Lithium Zimbabwe runs a US$400 million sulphate plant at Arcadia near Harare and first exported in April 2026; Sinomine's Bikita is due to complete a 100,000 t/yr sulphate plant around July 2027 (2026 concentrate quota 200,000 t in April plus 300,000 t in August); Sichuan Yahua's Kamativi targets July 2027; state-owned Mutapa Energy Resources plans a US$700 million concentrator and sulphate plant at Sandawana by December 2027; Yahua said on 22 December it had secured a concentrate quota for 2026 shipments and would start sulphate output within 2027 (Reuters, 24 December; Equity Axis, 27 August; Fica News, 1 January). Forecasts: 2027 concentrate output 2.3 million tonnes (2.2 million in 2026), 2027 sulphate output 208,000 tonnes, and 1.4 million tonnes of concentrate stockpiled by end-2027 if the ban is enforced, from the industry survey commissioned by the Chamber of Mines and reported by SMM (18 November) and Reuters (24 December). Sulphate exports April to September 2026 were 33,807 tonnes (MMCZ). Tax: the Finance Act (No. 11 of 2026) was gazetted on 30 December 2026 and takes effect on 1 January 2027; the 36N levy, mining royalty and export tax on concentrate are calculated on the fair market value of the recoverable lithium sulphate, not the sale price, with conversion ratios of 8:1 for 4%, 7.1:1 for 4.5%, 6.4:1 for 5% and 5.3:1 for 6%, no deduction for transport, production, processing or export costs, and a 0% export tax on locally processed sulphate (Mining Index Zimbabwe, 9 December; Lucent, 30 December and 19 November). Reuters said the finance minister designed the tax anticipating a possible delay. Trade figures: MMCZ data have 2025 concentrate exports at 1.128 million tonnes and US$513.8 million (Reuters, 4 February), first quarter 2026 lithium exports at 240,826 tonnes and US$178.64 million (Xinhua, 14 May), and January-September 2026 mineral export sales at US$4.735 billion (+101.8%), with lithium at US$2.159 billion (45.6%), ahead of platinum group metals (Mysteel, 21 October). China Customs: 2025 spodumene imports of 7,750,630 tonnes with 1,204,072 tonnes from Zimbabwe (about 15%, Fastmarkets, 3 March); CMJ gives 7.77 million tonnes with 1.21 million from Zimbabwe (15.5%) under HS 25309092. Arrivals from Zimbabwe were 112,600 tonnes in March, 21,600 tonnes in July, 136,400 tonnes in September and 137,900 tonnes in October (CMJ); China's September spodumene imports were 970,100 tonnes with 136,500 from Zimbabwe (SMM, 20 October); October spodumene imports hit a monthly record of 1.004 million tonnes (CMJ) and October concentrate imports of 673,100 tonnes included 137,900 tonnes from Zimbabwe (20.5%, SMM on 20 November via Crudesearch). The roughly 500,000 tonne gap between Zimbabwe's January-September exports and China's recorded imports, and the 33,807 tonnes of sulphate exports against 4,380 tonnes of China's sulphate imports, are explained by stocks at Beira and Durban and cargoes in transit (Mysteel, 21 October). Prices: on 31 December 2026 SMM battery-grade lithium carbonate averaged 88,400 yuan/t (down 3.3% on the week, up 3.7% in December, and about 26% below the 119,500 yuan at the start of the year for the 2026 average), with the front contract at 87,080 yuan; Australian 6% spodumene CIF China was US$1,190-1,220/t (Mysteel, 31 December) and Brazilian material US$1,175 (down 2.5% on the week, up 6.3% in December, SMM). SMM projects global lithium supply rising by 607,000 tonnes LCE in 2027. Korea: KoreaFacts (Korea Customs) shows China at 72.4% of lithium hydroxide (HS 2825.20) import value in 2025 (87.9% in 2022, 83.9% in 2024). HOLT NEWS, using Korea Customs data on 1 January 2027, put the latest 12 months at US$1.18 billion (+44%), US$19.10/kg, with China 39%, Indonesia 28% and Chile 17%. SMM (29 December; 30 November) reported Korea Customs October imports of 6,433.4 tonnes of hydroxide (China 47.5%, from 58.7% in September; US$127.36 million) and 1,904.9 tonnes of carbonate (US$37.45 million), and third-quarter net hydroxide imports rising from 7,140 to 16,150 tonnes. The October unit value of US$19,797/t (US$19.8/kg) is an editorial calculation (US$127.36 million / 6,433.4 tonnes). Differences and unresolved items: (1) the suspension date is 25 February in Fastmarkets and Mining Index and 26 February in Reuters, shown as 25-26 February. (2) The extension sought is about nine months per Reuters and SMM, while SMM's 18 November survey article says July 2027; the body follows Reuters. (3) Conversion ratios in the November 2026 Finance Bill were 5:1 for 6% and 6:1 for 5%, but the final gazetted Act gives 5.3:1 and 6.4:1; Lucent notes the Thirty-Seventh Schedule text shows 7.5:1 for 4.5%. (4) SMM's 16 December article describes the 2026 Finance Bill ratios of 5:1 and 6:1, which were the Bill-stage values. (5) Zimbabwe's share of China's 2025 spodumene imports is 15% (1,204,072 / 7,750,630) in Fastmarkets and 15.5% (1.21 of 7.77 million tonnes, HS 25309092) in CMJ. (6) October's 137,900 tonnes is SMM's tabulation of China Customs; September is 136,500 tonnes in SMM and 136,400 tonnes in CMJ, a 100-tonne difference. (7) HOLT NEWS does not state the end month of its 'latest 12 months'. (8) No direct imports of Zimbabwean concentrate into Korea were confirmed, so the Korea impact is described through Chinese and Indonesian refiners. (9) As of the morning of 1 January 2027 local time no quota extension or company allocation had been published, and January shipments and first-quarter sulphate output are not yet available. (10) Ownership of Indonesian hydroxide plants could not be confirmed in primary documents and was not used. Images: the cover is a staged photorealistic generated image (a Zimbabwe lithium mine scene, not a photograph of a real site). The chart is an editorial graphic built from SMM, Reuters, Mysteel, China Customs and MMCZ data.",
+   "confirmed": [],
+   "unconfirmed": [],
+   "sources": [
+    {
+     "name": "Xinhua — Zimbabwe reaffirms lithium concentrate export ban starting January 2027 (16 Dec 2026)",
+     "date": "2026-12-16",
+     "url": "https://english.news.cn/20261216/3dec3e2ed7bd4fc682b2351af2c0ce71/c.html",
+     "note": "Cabinet briefing of 15 December 2026. Information Minister Zhemu Soda: the concentrate export ban takes effect as scheduled on 1 January 2027, with an inter-ministerial committee set up to engage producers. Mines Minister Polite Kambamura: PLZ (Huayou's Arcadia) has built a sulphate plant and begun investing in a crude lithium carbonate plant; urged other producers to follow."
+    },
+    {
+     "name": "Reuters via CNBC Africa — Zimbabwe may delay lithium concentrate export ban, grant quotas (24 Dec 2026)",
+     "date": "2026-12-24",
+     "url": "https://www.cnbcafrica.com/2026/zimbabwe-may-delay-lithium-concentrate-export-ban-grant-quotas",
+     "note": "USGS: Zimbabwe is the world's fourth-largest lithium producer with about 10% of mined output. Quotas introduced in April 2026 after a February suspension. Producers want a nine-month extension and met the inter-ministerial committee on 17 December. Chamber circular: the committee would consider continuing company quotas by progress report. Huayou is the only processor (plant built 2025, exports from April 2026); Sinomine and Sichuan Yahua expect plants by July 2027; Mutapa plans a US$700m Sandawana concentrator and sulphate plant by December 2027. Sulphate exports April-September 33,807 t; 2027 sulphate output projected at 208,000 t and concentrate output at 2.3 mn t (2.2 mn t in 2026). From January 2027 concentrate to be taxed on sulphate value."
+    },
+    {
+     "name": "SMM — Zimbabwe may delay lithium concentrate export ban, grant quotas (24 Dec 2026)",
+     "date": "2026-12-24",
+     "url": "https://news.metal.com/newscontent/NFRKBI2VWP4QJGJG33RJKXF7EI6TYZAT3BGIN7Q-zimbabwe-may-delay-lithium-concentrate-export-ban-grant-quotas",
+     "note": "Summary of the Reuters report and Chamber circular: nine-month extension request, company quotas by progress report, only Huayou operating, Sinomine and Yahua plants by July 2027, Mutapa's Sandawana by December 2027, 33,807 t of sulphate exported April-September, 2.3 mn t concentrate output projected for 2027."
+    },
+    {
+     "name": "The Times Zim — Zimbabwe Lithium Concentrate Export Ban Takes Effect on 1 January 2027 (1 Jan 2027)",
+     "date": "2027-01-01",
+     "url": "https://thetimeszim.com/article/zimbabwe-lithium-concentrate-export-ban-takes-effect-january-1-2027-sulphate",
+     "note": "Ban in effect Friday 1 January, transitional quotas ended 31 December, only lithium sulphate may leave. Only Huayou's Arcadia sulphate plant (Goromonzi) is operating; Sinomine's Bikita and Sichuan Yahua's Kamativi are building and expected around July 2027. No extra quotas announced by Friday morning. Most producers are Chinese-owned and asked for about nine months, submitting sulphate plant budgets above US$2 billion. Arcadia is a US$400m plant that began exporting in April 2026. Finance Act (No. 11 of 2026) gazetted 30 December: 6% 5.3:1, 5% 6.4:1, no deduction for transport, production, processing or export costs. Sulphate supplied under a tenth of lithium income to September 2026."
+    },
+    {
+     "name": "Fica News — Zimbabwe lithium rule takes effect with Sinomine, Yahua plants unfinished (1 Jan 2027)",
+     "date": "2027-01-01",
+     "url": "https://ficanews.com/a/zimbabwe-lithium-rule-takes-effect-with-sinomine-yahua-plants-unfinished",
+     "note": "Value-addition rule in effect 1 January. Cabinet said on 15 December that the requirement effective 1 January 2027 subsists. Minister Kambamura in November said only sulphate may be exported from January; Xinhua reported the concentrate ban starting as scheduled. Finance Act (No. 11 of 2026) gazetted 30 December after presidential assent. Producers could ship concentrate under quotas until 31 December and asked for nine months; met the five-minister committee on 17 December; SMM reported on 1 January the government was still consulting. Yahua on 22 December said it had a quota for 2026 shipments and planned sulphate production within 2027."
+    },
+    {
+     "name": "SMM — [SMM Analysis] Zimbabwe Holds January 2027 Concentrate Export Deadline: Sulphate Ramp-Up vs Stockpile Risk (18 Nov 2026)",
+     "date": "2026-11-18",
+     "url": "https://news.metal.com/newscontent/HFWEADRVDCWC4ZCBBTPG3RJYHTZLUVPJARXSXTA-smm-analysis-zimbabwe-holds-january-2027-concentrate-export-deadline-sulphate-ramp-up-vs-stockpile-risk",
+     "note": "Raw lithium ore exports banned in 2022 and concentrate restricted from January 2027; Minister Kambamura said on 2 November only sulphate may be exported. Chamber survey: miners want the deadline moved to July 2027; June 2026 Lithium Producers Association: only one of seven major producers had finished a sulphate plant. 33,807 t of sulphate exported April-September. Concentrate output 2.2 mn t in 2026, 2.3 mn t in 2027; sulphate output 208,000 t projected for 2027; survey: enforcing the ban would leave 1.4 mn t of concentrate stockpiled by end-2027. MMCZ and border agencies to tighten sampling and assaying; consignments declared only as ore or concentrate no longer tolerated."
+    },
+    {
+     "name": "SMM — SMM Lithium Flash | Zimbabwe cabinet sets up ministerial committee to audit lithium processing plant progress (16 Dec 2026)",
+     "date": "2026-12-16",
+     "url": "https://news.metal.com/newscontent/NVYO5D3XMP7KE3AXQ65BGKVLGNR2LFERWBM3DFY-smm-lithium-flash-zimbabwe-cabinet-sets-up-ministerial-committee-to-audit-lithium-processing-plant-progress",
+     "note": "After the 15 December Cabinet meeting Minister Kambamura said an inter-ministerial committee will engage miners and verify on site how far local processing plants have progressed. Under current rules concentrate may be exported under transitional quotas until 31 December 2026; from 1 January 2027 only sulphate. Arcadia named as the model and work on carbonate capacity has started. Under the 2026 Finance Bill, concentrate exported after 1 January 2027 would pay VAT, royalties and levies on the fair value of recoverable sulphate (6% at 5:1, 5% at 6:1). The Lithium Producers Association wrote asking for about nine months."
+    },
+    {
+     "name": "Mining Index Zimbabwe — Banned as Concentrate, Taxed as Sulphate: Zimbabwe Aligns Lithium Taxes With Export Ban (9 Dec 2026)",
+     "date": "2026-12-09",
+     "url": "https://www.miningindex.co.zw/2026/12/09/banned-as-concentrate-taxed-as-sulphate-zimbabwe-aligns-lithium-taxes-with-export-ban/",
+     "note": "Statutory Instrument 213 of December 2022 banned raw lithium ore exports (concentrate allowed). On 10 June 2025 then Mines Minister Winston Chitando announced a full concentrate ban from 1 January 2027. Finance Bill 2026 (HB 14, 2026), clauses 13, 20 and 27: the 36N levy, mining royalty and export tax are calculated on the gross fair market value of the recoverable lithium sulphate, using international sulphate price benchmarks and statutory conversion factors: 4% 8:1, 4.5% 7.1:1, 5% 6.4:1, 6% 5.3:1. No deduction for transport, production, processing or export costs."
+    },
+    {
+     "name": "Lucent Consultancy — Sector-by-Sector Tax Analysis of Zimbabwe Finance Act, 2026 (No. 11 of 2026) (30 Dec 2026)",
+     "date": "2026-12-30",
+     "url": "https://lucent.co.zw/tax/sector-by-sector-tax-analysis-of-zimbabwe-finance-act-2026-no-11-of-2026/",
+     "note": "Finance Act (No. 11 of 2026) effective 1 January 2027. Lithium concentrate valuation (sections 12, 18, 24): the 36N levy, mining royalty (Thirty-Seventh Schedule) and export tax (section 12B) are based on the gross fair market value of the equivalent recoverable lithium sulphate, not the actual sale price. Conversion factors: 4% 8:1, 4.5% 7.1:1 (the Thirty-Seventh Schedule text shows 7.5:1), 5% 6.4:1, 6% 5.3:1. No deductions for transport, production, processing or export costs. Levies and export taxes not deductible for income tax."
+    },
+    {
+     "name": "Lucent Consultancy — Analysis of Zimbabwean 2027 Finance Bill and Budget Tax Proposals (19 Nov 2026)",
+     "date": "2026-11-19",
+     "url": "https://lucent.co.zw/tax/analysis-of-zimbabwean-2027-finance-bill-and-budget-tax-proposals/",
+     "note": "November 2026 Finance Bill (departmental draft): 5% concentrate 6:1, 6% concentrate 5:1. No transport deduction for export tax (income tax only). Locally processed lithium sulphate attracts a 0% export tax."
+    },
+    {
+     "name": "Reuters via Mining Weekly — Zimbabwe to introduce lithium export quotas, sets conditions for resumption of shipments (8 Apr 2026)",
+     "date": "2026-04-08",
+     "url": "https://www.miningweekly.com/article/zimbabwe-to-introduce-lithium-export-quotas-sets-conditions-for-resumption-of-shipments-2026-04-08",
+     "note": "After the 26 February 2026 suspension of lithium concentrate and other unprocessed minerals, a mines ministry letter dated 2 April: approved concentrate quotas to be communicated to each producer; annual financial statements published; labour, safety and environmental standards; written commitments to a sulphate plant timetable before 1 January 2027. The 10% export tax on concentrate continues until the January 2027 ban."
+    },
+    {
+     "name": "Reuters via Zawya — Zimbabwe spodumene exports up 11% in 2025, revenue flat on soft prices (4 Feb 2026)",
+     "date": "2026-02-04",
+     "url": "https://www.zawya.com/en/economy/africa/zimbabwe-spodumene-exports-up-11-in-2025-revenue-flat-on-soft-prices-365166",
+     "note": "MMCZ: 2025 spodumene exports 1.128 million tonnes (1.014 million in 2024), export revenue US$513.8 million (US$514.5 million in 2024). Most concentrate goes to China for processing."
+    },
+    {
+     "name": "Fastmarkets — Zimbabwe lithium ban disrupts spodumene supply chain (3 Mar 2026)",
+     "date": "2026-03-03",
+     "url": "https://www.fastmarkets.com/insights/zimbabwe-imposes-immediate-ban-on-exports-of-raw-minerals-lithium-concentrates/",
+     "note": "On 25 February 2026 the Ministry of Mines suspended raw mineral and lithium concentrate exports immediately, citing malpractice and mineral leakages. China Customs: 2025 spodumene imports 7,750,630 tonnes, of which 1,204,072 tonnes from Zimbabwe (about 15%). Fastmarkets Research: Zimbabwe forecast to produce 124,000 t LCE in 2026, about 7% of global supply; about 15% of spodumene shipped into China."
+    },
+    {
+     "name": "Xinhua — Zimbabwe's lithium exports surge despite ban on raw mineral exports (14 May 2026)",
+     "date": "2026-05-14",
+     "url": "https://english.news.cn/20260514/7655c6a05fca45c9bc074d4c82048eaa/c.html",
+     "note": "MMCZ: first quarter 2026 lithium exports 240,826 tonnes and US$178.64 million (Q1 2025: 224,610 tonnes and US$84.19 million). Value rose 106% on higher prices despite the February suspension; the Q1 target was 304,000 tonnes of concentrate. MMCZ general manager Nomusa Jane Moyo projected lithium export revenue above US$1 billion as processed products take over. Q1 mineral sales 1,288,761 tonnes and US$983.85 million."
+    },
+    {
+     "name": "Mysteel — Zimbabwe's 2027 lithium ban: Port stocks offer only a one-quarter buffer (21 Oct 2026)",
+     "date": "2026-10-21",
+     "url": "https://www.mysteel.net/analysis/5145404-zimbabwes-2027-lithium-ban-port-stocks-offer-only-a-one-quarter-buffer",
+     "note": "MMCZ: mineral export sales US$4.735 billion at 30 September 2026 (+101.8%), lithium products US$2.159 billion (45.6%), overtaking PGMs for first place. Volumes +20% but value quadrupled on prices. Zimbabwe's January-September exports exceed China's customs imports by about 500,000 tonnes, attributed to stocks at Beira and Durban and cargoes in transit. China Customs recorded 4,380 tonnes of sulphate imports against 33,807 tonnes of MMCZ sulphate exports. Mine to Chinese port takes 60-80 days. Q4 exports expected at no less than 500,000 tonnes, China's monthly imports 100,000-150,000 tonnes. 25 February halt, first quotas in early April, Q3 stockpile drawdown."
+    },
+    {
+     "name": "Crudesearch — Zimbabwe's October sulphate flow to China was too small to offset a large concentrate loss (25 Nov 2026)",
+     "date": "2026-11-25",
+     "url": "https://crudesearch.com/research/9fa580f6-2acf-5ab5-8bf5-8310449d9175?revision=1",
+     "note": "SMM's 20 November reading of China Customs: October 2026 imports of Zimbabwean spodumene concentrate were 137,900 tonnes, 20.5% of China's 673,100 tonnes from all origins (excluding raw ore). September about 135,900 tonnes; two-month reference about 136,900 tonnes a month. SMM's October lithium chemicals report recorded 2,118 tonnes of Zimbabwean sulphate."
+    },
+    {
+     "name": "Critical Minerals Journal — [CW50] Zimbabwe's Lithium ban was shipped in advance (16 Dec 2026)",
+     "date": "2026-12-16",
+     "url": "https://www.criticalmineralsjournal.com/p/cw50-zimbabwe-s-lithium-ban-was-shipped-in-advance-canada-s-c-15-7-billion-added-c-8-3-billion-ea84",
+     "note": "China Customs (HS 25309092): 2025 spodumene imports 7.77 million tonnes, Zimbabwe 1.21 million tonnes (15.5%). Suspension 25 February 2026, quotas resumed in April. Arrivals from Zimbabwe: 112,600 tonnes in March, 21,600 tonnes in July (lowest), 136,400 tonnes in September, 137,900 tonnes in October. October total spodumene imports 1.004 million tonnes, a monthly record. Mines Minister Kambamura to The Herald on 9 December: \"We have already banned the export of raw minerals and the exportation of lithium concentrates.\""
+    },
+    {
+     "name": "SMM — China's Spodumene Imports Rise 7% MoM in September, with Australia, Nigeria and Zimbabwe the Top Three Sources (20 Oct 2026)",
+     "date": "2026-10-20",
+     "url": "https://news.metal.com/newscontent/104169112-chinas-spodumene-imports-rise-7-mom-in-september-with-australia-nigeria-and-zimbabwe-the-top-three-sources",
+     "note": "China Customs compilation: September 2026 spodumene imports 970,100 tonnes (August 906,600 tonnes). Australia 446,200 tonnes (46.0%), Nigeria 189,800 tonnes, Zimbabwe 136,500 tonnes (+83.0%), South Africa 112,400 tonnes, Brazil 81,200 tonnes. Concentrate about 688,800 tonnes (71.0%)."
+    },
+    {
+     "name": "SMM — Brazil spodumene falls 2.5% after lithium carbonate drop (31 Dec 2026)",
+     "date": "2026-12-31",
+     "url": "https://news.metal.com/newscontent/I42MCFNG7P6AINZDBRMHM73KLHL5XFZ25WVDLIY-brazil-spodumene-falls-25-after-lithium-carbonate-drop",
+     "note": "On 31 December SMM's Brazilian spodumene (6% Li2O) CIF China main ports was US$1,175/t (unchanged from 29 December, down from US$1,205 a week earlier, -2.5%; up from US$1,105 on 30 November, +6.3% in December). Battery-grade lithium carbonate 88,400 yuan/t (from 93,250 yuan on 24 December, -5.2%; +3.7% in December). Converters bought only for current production. Carbonate output fell 5.3% week on week, a fourth straight decline. Notes Zimbabwe plans a concentrate ban from 1 January while the government is still consulting producers."
+    },
+    {
+     "name": "SMM — Lithium carbonate output hits phase low; inventory keeps falling, price elasticity expected (31 Dec 2026)",
+     "date": "2026-12-31",
+     "url": "https://news.metal.com/newscontent/SQLPBRIEZACVFOEEJS4ISYGSOIAOZAZ6USZGZBQ-lithium-carbonate-output-hits-phase-low-inventory-keeps-falling-price-elasticity-expected",
+     "note": "SMM battery-grade lithium carbonate on 31 December was 88,400 yuan/t, 3,000 yuan (-3.3%) below the previous Friday. The front-month futures contract closed at 87,080 yuan (+1,320, +1.5% on the week, four straight sessions up). The 2026 average was about 26% below the 119,500 yuan at the start of the year. Weekly output -5.3%, total inventory -2.5%."
+    },
+    {
+     "name": "Mysteel — lithium salts steady, trading sentiment fair (31 Dec 2026)",
+     "date": "2026-12-31",
+     "url": "https://xny.m.mysteel.com/a/26123118/32D44ED3CA24658A_abc.html",
+     "note": "31 December Australian 6% spodumene CIF China US$1,190-1,220/t. Battery-grade lithium carbonate 89,000-90,000 yuan/t (+250), industrial grade 85,000-88,000 yuan."
+    },
+    {
+     "name": "SMM — South Korea's 2026 Lithium Market Review: Launch of LFP Mass Production and Non-China Lithium Sourcing (29 Dec 2026)",
+     "date": "2026-12-29",
+     "url": "https://news.metal.com/newscontent/Z4ANJFR3E3YJILQRFJLDW6SAL2DGBLFSX5GXA3A-south-koreas-2026-lithium-market-review-launch-of-lfp-mass-production-and-non-china-lithium-sourcing",
+     "note": "Korea Customs: October 2026 lithium hydroxide imports 6,433.4 tonnes (-18.3% MoM), China's share 58.7% in September to 47.5% in October, value US$127.36 million (-20.6%). Carbonate imports 1,904.9 tonnes (-36.6%), US$37.45 million (-39.3%). Third-quarter net hydroxide imports rose from 7,140 tonnes to 16,150 tonnes as exports to China fell to about a third of the previous quarter. Projects global lithium supply rising by 607,000 tonnes LCE in 2027, limiting price gains."
+    },
+    {
+     "name": "SMM — South Korea lithium prices fall in November as year-end buying hinges on cathode production (30 Nov 2026)",
+     "date": "2026-11-30",
+     "url": "https://news.metal.com/newscontent/JJ2FETMJGK6MDATDTXLJLMOLLGZIAWH7YPIXDNI-smm-analysis-south-korea-lithium-prices-fall-in-november-as-year-end-buying-hinges-on-cathode-production",
+     "note": "Korea Customs: October carbonate imports 1,904.9 tonnes (-36.6%; shipments from Chile fell from 2,800.5 to 1,736.3 tonnes), value US$37.45 million. Hydroxide imports 6,433.4 tonnes, China shipments down about 1,568 tonnes, China's share 58.7% to 47.5%, value US$127.36 million. October net imports about 5,282 tonnes."
+    },
+    {
+     "name": "KoreaFacts (Korea Customs) — China's share of Korea's lithium hydroxide imports (updated 11 Dec 2026)",
+     "date": "2026-12-11",
+     "url": "https://koreafacts.org/en/indicators/cn_dep_lioh/",
+     "note": "Korea Customs trade statistics (HS 2825.20, by value): China's share 54.4% in 2015, 87.9% in 2022, 79.7% in 2023, 83.9% in 2024, 72.4% in 2025."
+    },
+    {
+     "name": "HOLT NEWS — What Korea Buys: Products Korea Is Importing More Of (1 Jan 2027)",
+     "date": "2027-01-01",
+     "url": "https://holtnews.com/en/trade/sell.html",
+     "note": "Korea Customs product and partner statistics (HS six-digit, CIF): lithium hydroxide imports over the latest 12 months US$1.18 billion (+44%), average US$19.10/kg, main suppliers China 39%, Indonesia 28%, Chile 17%. Cathode materials (lithium cobalt oxide etc.) US$2.13 billion (+44%), China 87%."
+    },
+    {
+     "name": "Equity Axis — Bikita's New Lithium Quota Exposes Zimbabwe's 2027 Processing Gap (27 Aug 2026)",
+     "date": "2026-08-27",
+     "url": "https://www.equityaxis.net/post/19393/2026/8/bikita-s-new-lithium-quota-exposes-zimbabwe-s-2027-processing-gap",
+     "note": "Sinomine: Bikita's 2026 concentrate quota 500,000 tonnes (200,000 t in April plus 300,000 t in August). Its 100,000 t/yr sulphate plant is due to be completed around mid-2027."
+    },
+    {
+     "name": "DrillTape — Zimbabwe opens talks on nine-month lithium export ban delay, keeps 1 January deadline (17 Dec 2026)",
+     "date": "2026-12-17",
+     "url": "https://drilltape.com/commodities/zimbabwe-lithium-export-ban-delay/",
+     "note": "Minister Kambamura at the 15 December press briefing: \"Cabinet has considered that position and set up a committee to engage the producers...\"; \"The ban is still in effect.\" Producers seek about nine more months."
+    },
+    {
+     "name": "Ecofin Agency — Zimbabwe Plans Tougher Lithium Tax Regime for 2027 (14 Dec 2026)",
+     "date": "2026-12-14",
+     "url": "https://www.ecofinagency.com/news-industry/1412-61805-zimbabwe-plans-tougher-lithium-tax-regime-for-2027",
+     "note": "The 10% export tax on concentrate introduced in early 2026 stays. The 2027 budget values concentrate on its sulphate equivalent (5 tonnes of 6% concentrate per tonne of sulphate) for royalty and CSR contribution purposes."
+    },
+    {
+     "name": "Tradelink Publications (MQ World) — Zimbabwe's lithium concentrate export ban due to start as miners await decision on delay (1 Jan 2027)",
+     "date": "2027-01-01",
+     "url": "https://mqworld.com/zimbabwes-lithium-concentrate-export-ban-due-to-start-as-miners-await-decision-on-delay/",
+     "note": "SMM syndication: the concentrate ban takes effect 1 January 2027 after transitional quotas expire on 31 December; only sulphate may leave. Most producers are Chinese-owned, asked for about nine months and submitted sulphate plant budgets above US$2 billion. Minister Kambamura: the government is still consulting producers. Only Huayou's Arcadia is complete; Bikita and Kamativi are building. Approved cargoes in transit limit the immediate impact, but first-quarter shipments could suffer."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "Xinhua — Zimbabwe reaffirms lithium concentrate export ban starting January 2027 (16 Dec 2026)",
+    "date": "2026-12-16",
+    "url": "https://english.news.cn/20261216/3dec3e2ed7bd4fc682b2351af2c0ce71/c.html",
+    "note": "Cabinet briefing of 15 December 2026. Information Minister Zhemu Soda: the concentrate export ban takes effect as scheduled on 1 January 2027, with an inter-ministerial committee set up to engage producers. Mines Minister Polite Kambamura: PLZ (Huayou's Arcadia) has built a sulphate plant and begun investing in a crude lithium carbonate plant; urged other producers to follow."
+   },
+   {
+    "name": "Reuters via CNBC Africa — Zimbabwe may delay lithium concentrate export ban, grant quotas (24 Dec 2026)",
+    "date": "2026-12-24",
+    "url": "https://www.cnbcafrica.com/2026/zimbabwe-may-delay-lithium-concentrate-export-ban-grant-quotas",
+    "note": "USGS: Zimbabwe is the world's fourth-largest lithium producer with about 10% of mined output. Quotas introduced in April 2026 after a February suspension. Producers want a nine-month extension and met the inter-ministerial committee on 17 December. Chamber circular: the committee would consider continuing company quotas by progress report. Huayou is the only processor (plant built 2025, exports from April 2026); Sinomine and Sichuan Yahua expect plants by July 2027; Mutapa plans a US$700m Sandawana concentrator and sulphate plant by December 2027. Sulphate exports April-September 33,807 t; 2027 sulphate output projected at 208,000 t and concentrate output at 2.3 mn t (2.2 mn t in 2026). From January 2027 concentrate to be taxed on sulphate value."
+   },
+   {
+    "name": "SMM — Zimbabwe may delay lithium concentrate export ban, grant quotas (24 Dec 2026)",
+    "date": "2026-12-24",
+    "url": "https://news.metal.com/newscontent/NFRKBI2VWP4QJGJG33RJKXF7EI6TYZAT3BGIN7Q-zimbabwe-may-delay-lithium-concentrate-export-ban-grant-quotas",
+    "note": "Summary of the Reuters report and Chamber circular: nine-month extension request, company quotas by progress report, only Huayou operating, Sinomine and Yahua plants by July 2027, Mutapa's Sandawana by December 2027, 33,807 t of sulphate exported April-September, 2.3 mn t concentrate output projected for 2027."
+   },
+   {
+    "name": "The Times Zim — Zimbabwe Lithium Concentrate Export Ban Takes Effect on 1 January 2027 (1 Jan 2027)",
+    "date": "2027-01-01",
+    "url": "https://thetimeszim.com/article/zimbabwe-lithium-concentrate-export-ban-takes-effect-january-1-2027-sulphate",
+    "note": "Ban in effect Friday 1 January, transitional quotas ended 31 December, only lithium sulphate may leave. Only Huayou's Arcadia sulphate plant (Goromonzi) is operating; Sinomine's Bikita and Sichuan Yahua's Kamativi are building and expected around July 2027. No extra quotas announced by Friday morning. Most producers are Chinese-owned and asked for about nine months, submitting sulphate plant budgets above US$2 billion. Arcadia is a US$400m plant that began exporting in April 2026. Finance Act (No. 11 of 2026) gazetted 30 December: 6% 5.3:1, 5% 6.4:1, no deduction for transport, production, processing or export costs. Sulphate supplied under a tenth of lithium income to September 2026."
+   },
+   {
+    "name": "Fica News — Zimbabwe lithium rule takes effect with Sinomine, Yahua plants unfinished (1 Jan 2027)",
+    "date": "2027-01-01",
+    "url": "https://ficanews.com/a/zimbabwe-lithium-rule-takes-effect-with-sinomine-yahua-plants-unfinished",
+    "note": "Value-addition rule in effect 1 January. Cabinet said on 15 December that the requirement effective 1 January 2027 subsists. Minister Kambamura in November said only sulphate may be exported from January; Xinhua reported the concentrate ban starting as scheduled. Finance Act (No. 11 of 2026) gazetted 30 December after presidential assent. Producers could ship concentrate under quotas until 31 December and asked for nine months; met the five-minister committee on 17 December; SMM reported on 1 January the government was still consulting. Yahua on 22 December said it had a quota for 2026 shipments and planned sulphate production within 2027."
+   },
+   {
+    "name": "SMM — [SMM Analysis] Zimbabwe Holds January 2027 Concentrate Export Deadline: Sulphate Ramp-Up vs Stockpile Risk (18 Nov 2026)",
+    "date": "2026-11-18",
+    "url": "https://news.metal.com/newscontent/HFWEADRVDCWC4ZCBBTPG3RJYHTZLUVPJARXSXTA-smm-analysis-zimbabwe-holds-january-2027-concentrate-export-deadline-sulphate-ramp-up-vs-stockpile-risk",
+    "note": "Raw lithium ore exports banned in 2022 and concentrate restricted from January 2027; Minister Kambamura said on 2 November only sulphate may be exported. Chamber survey: miners want the deadline moved to July 2027; June 2026 Lithium Producers Association: only one of seven major producers had finished a sulphate plant. 33,807 t of sulphate exported April-September. Concentrate output 2.2 mn t in 2026, 2.3 mn t in 2027; sulphate output 208,000 t projected for 2027; survey: enforcing the ban would leave 1.4 mn t of concentrate stockpiled by end-2027. MMCZ and border agencies to tighten sampling and assaying; consignments declared only as ore or concentrate no longer tolerated."
+   },
+   {
+    "name": "SMM — SMM Lithium Flash | Zimbabwe cabinet sets up ministerial committee to audit lithium processing plant progress (16 Dec 2026)",
+    "date": "2026-12-16",
+    "url": "https://news.metal.com/newscontent/NVYO5D3XMP7KE3AXQ65BGKVLGNR2LFERWBM3DFY-smm-lithium-flash-zimbabwe-cabinet-sets-up-ministerial-committee-to-audit-lithium-processing-plant-progress",
+    "note": "After the 15 December Cabinet meeting Minister Kambamura said an inter-ministerial committee will engage miners and verify on site how far local processing plants have progressed. Under current rules concentrate may be exported under transitional quotas until 31 December 2026; from 1 January 2027 only sulphate. Arcadia named as the model and work on carbonate capacity has started. Under the 2026 Finance Bill, concentrate exported after 1 January 2027 would pay VAT, royalties and levies on the fair value of recoverable sulphate (6% at 5:1, 5% at 6:1). The Lithium Producers Association wrote asking for about nine months."
+   },
+   {
+    "name": "Mining Index Zimbabwe — Banned as Concentrate, Taxed as Sulphate: Zimbabwe Aligns Lithium Taxes With Export Ban (9 Dec 2026)",
+    "date": "2026-12-09",
+    "url": "https://www.miningindex.co.zw/2026/12/09/banned-as-concentrate-taxed-as-sulphate-zimbabwe-aligns-lithium-taxes-with-export-ban/",
+    "note": "Statutory Instrument 213 of December 2022 banned raw lithium ore exports (concentrate allowed). On 10 June 2025 then Mines Minister Winston Chitando announced a full concentrate ban from 1 January 2027. Finance Bill 2026 (HB 14, 2026), clauses 13, 20 and 27: the 36N levy, mining royalty and export tax are calculated on the gross fair market value of the recoverable lithium sulphate, using international sulphate price benchmarks and statutory conversion factors: 4% 8:1, 4.5% 7.1:1, 5% 6.4:1, 6% 5.3:1. No deduction for transport, production, processing or export costs."
+   },
+   {
+    "name": "Lucent Consultancy — Sector-by-Sector Tax Analysis of Zimbabwe Finance Act, 2026 (No. 11 of 2026) (30 Dec 2026)",
+    "date": "2026-12-30",
+    "url": "https://lucent.co.zw/tax/sector-by-sector-tax-analysis-of-zimbabwe-finance-act-2026-no-11-of-2026/",
+    "note": "Finance Act (No. 11 of 2026) effective 1 January 2027. Lithium concentrate valuation (sections 12, 18, 24): the 36N levy, mining royalty (Thirty-Seventh Schedule) and export tax (section 12B) are based on the gross fair market value of the equivalent recoverable lithium sulphate, not the actual sale price. Conversion factors: 4% 8:1, 4.5% 7.1:1 (the Thirty-Seventh Schedule text shows 7.5:1), 5% 6.4:1, 6% 5.3:1. No deductions for transport, production, processing or export costs. Levies and export taxes not deductible for income tax."
+   },
+   {
+    "name": "Lucent Consultancy — Analysis of Zimbabwean 2027 Finance Bill and Budget Tax Proposals (19 Nov 2026)",
+    "date": "2026-11-19",
+    "url": "https://lucent.co.zw/tax/analysis-of-zimbabwean-2027-finance-bill-and-budget-tax-proposals/",
+    "note": "November 2026 Finance Bill (departmental draft): 5% concentrate 6:1, 6% concentrate 5:1. No transport deduction for export tax (income tax only). Locally processed lithium sulphate attracts a 0% export tax."
+   },
+   {
+    "name": "Reuters via Mining Weekly — Zimbabwe to introduce lithium export quotas, sets conditions for resumption of shipments (8 Apr 2026)",
+    "date": "2026-04-08",
+    "url": "https://www.miningweekly.com/article/zimbabwe-to-introduce-lithium-export-quotas-sets-conditions-for-resumption-of-shipments-2026-04-08",
+    "note": "After the 26 February 2026 suspension of lithium concentrate and other unprocessed minerals, a mines ministry letter dated 2 April: approved concentrate quotas to be communicated to each producer; annual financial statements published; labour, safety and environmental standards; written commitments to a sulphate plant timetable before 1 January 2027. The 10% export tax on concentrate continues until the January 2027 ban."
+   },
+   {
+    "name": "Reuters via Zawya — Zimbabwe spodumene exports up 11% in 2025, revenue flat on soft prices (4 Feb 2026)",
+    "date": "2026-02-04",
+    "url": "https://www.zawya.com/en/economy/africa/zimbabwe-spodumene-exports-up-11-in-2025-revenue-flat-on-soft-prices-365166",
+    "note": "MMCZ: 2025 spodumene exports 1.128 million tonnes (1.014 million in 2024), export revenue US$513.8 million (US$514.5 million in 2024). Most concentrate goes to China for processing."
+   },
+   {
+    "name": "Fastmarkets — Zimbabwe lithium ban disrupts spodumene supply chain (3 Mar 2026)",
+    "date": "2026-03-03",
+    "url": "https://www.fastmarkets.com/insights/zimbabwe-imposes-immediate-ban-on-exports-of-raw-minerals-lithium-concentrates/",
+    "note": "On 25 February 2026 the Ministry of Mines suspended raw mineral and lithium concentrate exports immediately, citing malpractice and mineral leakages. China Customs: 2025 spodumene imports 7,750,630 tonnes, of which 1,204,072 tonnes from Zimbabwe (about 15%). Fastmarkets Research: Zimbabwe forecast to produce 124,000 t LCE in 2026, about 7% of global supply; about 15% of spodumene shipped into China."
+   },
+   {
+    "name": "Xinhua — Zimbabwe's lithium exports surge despite ban on raw mineral exports (14 May 2026)",
+    "date": "2026-05-14",
+    "url": "https://english.news.cn/20260514/7655c6a05fca45c9bc074d4c82048eaa/c.html",
+    "note": "MMCZ: first quarter 2026 lithium exports 240,826 tonnes and US$178.64 million (Q1 2025: 224,610 tonnes and US$84.19 million). Value rose 106% on higher prices despite the February suspension; the Q1 target was 304,000 tonnes of concentrate. MMCZ general manager Nomusa Jane Moyo projected lithium export revenue above US$1 billion as processed products take over. Q1 mineral sales 1,288,761 tonnes and US$983.85 million."
+   },
+   {
+    "name": "Mysteel — Zimbabwe's 2027 lithium ban: Port stocks offer only a one-quarter buffer (21 Oct 2026)",
+    "date": "2026-10-21",
+    "url": "https://www.mysteel.net/analysis/5145404-zimbabwes-2027-lithium-ban-port-stocks-offer-only-a-one-quarter-buffer",
+    "note": "MMCZ: mineral export sales US$4.735 billion at 30 September 2026 (+101.8%), lithium products US$2.159 billion (45.6%), overtaking PGMs for first place. Volumes +20% but value quadrupled on prices. Zimbabwe's January-September exports exceed China's customs imports by about 500,000 tonnes, attributed to stocks at Beira and Durban and cargoes in transit. China Customs recorded 4,380 tonnes of sulphate imports against 33,807 tonnes of MMCZ sulphate exports. Mine to Chinese port takes 60-80 days. Q4 exports expected at no less than 500,000 tonnes, China's monthly imports 100,000-150,000 tonnes. 25 February halt, first quotas in early April, Q3 stockpile drawdown."
+   },
+   {
+    "name": "Crudesearch — Zimbabwe's October sulphate flow to China was too small to offset a large concentrate loss (25 Nov 2026)",
+    "date": "2026-11-25",
+    "url": "https://crudesearch.com/research/9fa580f6-2acf-5ab5-8bf5-8310449d9175?revision=1",
+    "note": "SMM's 20 November reading of China Customs: October 2026 imports of Zimbabwean spodumene concentrate were 137,900 tonnes, 20.5% of China's 673,100 tonnes from all origins (excluding raw ore). September about 135,900 tonnes; two-month reference about 136,900 tonnes a month. SMM's October lithium chemicals report recorded 2,118 tonnes of Zimbabwean sulphate."
+   },
+   {
+    "name": "Critical Minerals Journal — [CW50] Zimbabwe's Lithium ban was shipped in advance (16 Dec 2026)",
+    "date": "2026-12-16",
+    "url": "https://www.criticalmineralsjournal.com/p/cw50-zimbabwe-s-lithium-ban-was-shipped-in-advance-canada-s-c-15-7-billion-added-c-8-3-billion-ea84",
+    "note": "China Customs (HS 25309092): 2025 spodumene imports 7.77 million tonnes, Zimbabwe 1.21 million tonnes (15.5%). Suspension 25 February 2026, quotas resumed in April. Arrivals from Zimbabwe: 112,600 tonnes in March, 21,600 tonnes in July (lowest), 136,400 tonnes in September, 137,900 tonnes in October. October total spodumene imports 1.004 million tonnes, a monthly record. Mines Minister Kambamura to The Herald on 9 December: \"We have already banned the export of raw minerals and the exportation of lithium concentrates.\""
+   },
+   {
+    "name": "SMM — China's Spodumene Imports Rise 7% MoM in September, with Australia, Nigeria and Zimbabwe the Top Three Sources (20 Oct 2026)",
+    "date": "2026-10-20",
+    "url": "https://news.metal.com/newscontent/104169112-chinas-spodumene-imports-rise-7-mom-in-september-with-australia-nigeria-and-zimbabwe-the-top-three-sources",
+    "note": "China Customs compilation: September 2026 spodumene imports 970,100 tonnes (August 906,600 tonnes). Australia 446,200 tonnes (46.0%), Nigeria 189,800 tonnes, Zimbabwe 136,500 tonnes (+83.0%), South Africa 112,400 tonnes, Brazil 81,200 tonnes. Concentrate about 688,800 tonnes (71.0%)."
+   },
+   {
+    "name": "SMM — Brazil spodumene falls 2.5% after lithium carbonate drop (31 Dec 2026)",
+    "date": "2026-12-31",
+    "url": "https://news.metal.com/newscontent/I42MCFNG7P6AINZDBRMHM73KLHL5XFZ25WVDLIY-brazil-spodumene-falls-25-after-lithium-carbonate-drop",
+    "note": "On 31 December SMM's Brazilian spodumene (6% Li2O) CIF China main ports was US$1,175/t (unchanged from 29 December, down from US$1,205 a week earlier, -2.5%; up from US$1,105 on 30 November, +6.3% in December). Battery-grade lithium carbonate 88,400 yuan/t (from 93,250 yuan on 24 December, -5.2%; +3.7% in December). Converters bought only for current production. Carbonate output fell 5.3% week on week, a fourth straight decline. Notes Zimbabwe plans a concentrate ban from 1 January while the government is still consulting producers."
+   },
+   {
+    "name": "SMM — Lithium carbonate output hits phase low; inventory keeps falling, price elasticity expected (31 Dec 2026)",
+    "date": "2026-12-31",
+    "url": "https://news.metal.com/newscontent/SQLPBRIEZACVFOEEJS4ISYGSOIAOZAZ6USZGZBQ-lithium-carbonate-output-hits-phase-low-inventory-keeps-falling-price-elasticity-expected",
+    "note": "SMM battery-grade lithium carbonate on 31 December was 88,400 yuan/t, 3,000 yuan (-3.3%) below the previous Friday. The front-month futures contract closed at 87,080 yuan (+1,320, +1.5% on the week, four straight sessions up). The 2026 average was about 26% below the 119,500 yuan at the start of the year. Weekly output -5.3%, total inventory -2.5%."
+   },
+   {
+    "name": "Mysteel — lithium salts steady, trading sentiment fair (31 Dec 2026)",
+    "date": "2026-12-31",
+    "url": "https://xny.m.mysteel.com/a/26123118/32D44ED3CA24658A_abc.html",
+    "note": "31 December Australian 6% spodumene CIF China US$1,190-1,220/t. Battery-grade lithium carbonate 89,000-90,000 yuan/t (+250), industrial grade 85,000-88,000 yuan."
+   },
+   {
+    "name": "SMM — South Korea's 2026 Lithium Market Review: Launch of LFP Mass Production and Non-China Lithium Sourcing (29 Dec 2026)",
+    "date": "2026-12-29",
+    "url": "https://news.metal.com/newscontent/Z4ANJFR3E3YJILQRFJLDW6SAL2DGBLFSX5GXA3A-south-koreas-2026-lithium-market-review-launch-of-lfp-mass-production-and-non-china-lithium-sourcing",
+    "note": "Korea Customs: October 2026 lithium hydroxide imports 6,433.4 tonnes (-18.3% MoM), China's share 58.7% in September to 47.5% in October, value US$127.36 million (-20.6%). Carbonate imports 1,904.9 tonnes (-36.6%), US$37.45 million (-39.3%). Third-quarter net hydroxide imports rose from 7,140 tonnes to 16,150 tonnes as exports to China fell to about a third of the previous quarter. Projects global lithium supply rising by 607,000 tonnes LCE in 2027, limiting price gains."
+   },
+   {
+    "name": "SMM — South Korea lithium prices fall in November as year-end buying hinges on cathode production (30 Nov 2026)",
+    "date": "2026-11-30",
+    "url": "https://news.metal.com/newscontent/JJ2FETMJGK6MDATDTXLJLMOLLGZIAWH7YPIXDNI-smm-analysis-south-korea-lithium-prices-fall-in-november-as-year-end-buying-hinges-on-cathode-production",
+    "note": "Korea Customs: October carbonate imports 1,904.9 tonnes (-36.6%; shipments from Chile fell from 2,800.5 to 1,736.3 tonnes), value US$37.45 million. Hydroxide imports 6,433.4 tonnes, China shipments down about 1,568 tonnes, China's share 58.7% to 47.5%, value US$127.36 million. October net imports about 5,282 tonnes."
+   },
+   {
+    "name": "KoreaFacts (Korea Customs) — China's share of Korea's lithium hydroxide imports (updated 11 Dec 2026)",
+    "date": "2026-12-11",
+    "url": "https://koreafacts.org/en/indicators/cn_dep_lioh/",
+    "note": "Korea Customs trade statistics (HS 2825.20, by value): China's share 54.4% in 2015, 87.9% in 2022, 79.7% in 2023, 83.9% in 2024, 72.4% in 2025."
+   },
+   {
+    "name": "HOLT NEWS — What Korea Buys: Products Korea Is Importing More Of (1 Jan 2027)",
+    "date": "2027-01-01",
+    "url": "https://holtnews.com/en/trade/sell.html",
+    "note": "Korea Customs product and partner statistics (HS six-digit, CIF): lithium hydroxide imports over the latest 12 months US$1.18 billion (+44%), average US$19.10/kg, main suppliers China 39%, Indonesia 28%, Chile 17%. Cathode materials (lithium cobalt oxide etc.) US$2.13 billion (+44%), China 87%."
+   },
+   {
+    "name": "Equity Axis — Bikita's New Lithium Quota Exposes Zimbabwe's 2027 Processing Gap (27 Aug 2026)",
+    "date": "2026-08-27",
+    "url": "https://www.equityaxis.net/post/19393/2026/8/bikita-s-new-lithium-quota-exposes-zimbabwe-s-2027-processing-gap",
+    "note": "Sinomine: Bikita's 2026 concentrate quota 500,000 tonnes (200,000 t in April plus 300,000 t in August). Its 100,000 t/yr sulphate plant is due to be completed around mid-2027."
+   },
+   {
+    "name": "DrillTape — Zimbabwe opens talks on nine-month lithium export ban delay, keeps 1 January deadline (17 Dec 2026)",
+    "date": "2026-12-17",
+    "url": "https://drilltape.com/commodities/zimbabwe-lithium-export-ban-delay/",
+    "note": "Minister Kambamura at the 15 December press briefing: \"Cabinet has considered that position and set up a committee to engage the producers...\"; \"The ban is still in effect.\" Producers seek about nine more months."
+   },
+   {
+    "name": "Ecofin Agency — Zimbabwe Plans Tougher Lithium Tax Regime for 2027 (14 Dec 2026)",
+    "date": "2026-12-14",
+    "url": "https://www.ecofinagency.com/news-industry/1412-61805-zimbabwe-plans-tougher-lithium-tax-regime-for-2027",
+    "note": "The 10% export tax on concentrate introduced in early 2026 stays. The 2027 budget values concentrate on its sulphate equivalent (5 tonnes of 6% concentrate per tonne of sulphate) for royalty and CSR contribution purposes."
+   },
+   {
+    "name": "Tradelink Publications (MQ World) — Zimbabwe's lithium concentrate export ban due to start as miners await decision on delay (1 Jan 2027)",
+    "date": "2027-01-01",
+    "url": "https://mqworld.com/zimbabwes-lithium-concentrate-export-ban-due-to-start-as-miners-await-decision-on-delay/",
+    "note": "SMM syndication: the concentrate ban takes effect 1 January 2027 after transitional quotas expire on 31 December; only sulphate may leave. Most producers are Chinese-owned, asked for about nine months and submitted sulphate plant budgets above US$2 billion. Minister Kambamura: the government is still consulting producers. Only Huayou's Arcadia is complete; Bikita and Kamativi are building. Approved cargoes in transit limit the immediate impact, but first-quarter shipments could suffer."
+   }
+  ]
+ },
+ {
   "id": "rain-myanmar-yangon-6songs-5years-20270101",
   "category": "trends",
   "title": "Seoul advised ‘cancel or delay’ for 5 years and 8 months — Rain sang six songs in Yangon",

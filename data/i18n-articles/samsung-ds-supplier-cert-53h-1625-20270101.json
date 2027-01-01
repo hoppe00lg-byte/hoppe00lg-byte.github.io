@@ -1,0 +1,632 @@
+{
+  "articleId": "samsung-ds-supplier-cert-53h-1625-20270101",
+  "sourceHash": "1030c7c9c319",
+  "generatedAt": "2027-01-02T06:15:00+09:00",
+  "lang": [
+    "en",
+    "zh",
+    "ja"
+  ],
+  "note": "en·zh·ja 수기 번역 (2027-01-01, AI·테크팀). 기계번역 미사용.",
+  "en": {
+    "title": "One supplier certificate, 53 hours — 1,625 Samsung chip-unit records exposed",
+    "deck": "A certificate leaked from the source-code repository of Clocus, a cloud partner of Samsung Electronics' semiconductor (DS) division. A hacker used it to enter Samsung's work cloud for 53 hours and downloaded 1,625 records, including employee contact details. Samsung reported to the PIPC two days after learning of the breach; the legal deadline is 72 hours. Neglect of contractor supervision draws a surcharge of up to 3% of revenue, or up to 10% for repeat violations.",
+    "summary": [
+      "A certificate stolen from the source-code repository of Clocus, a Samsung DS-division partner, exposed Samsung's work cloud for 53 hours.",
+      "1,625 records leaked, including employee contact details. No leak of chip design or fab data has been confirmed.",
+      "Samsung reported two days after learning of the breach. Neglect of contractor supervision carries a surcharge of up to 3% of revenue."
+    ],
+    "tags": [
+      "Samsung Electronics",
+      "Clocus",
+      "DS division",
+      "supplier hack",
+      "stolen certificate",
+      "data breach",
+      "Personal Information Protection Commission",
+      "contractor supervision",
+      "surcharge",
+      "72-hour reporting",
+      "1,625 records",
+      "53 hours",
+      "Knox Meeting",
+      "cloud security",
+      "January 1, 2027"
+    ],
+    "sources": [
+      {
+        "name": "Yonhap News (Oh Kyu-jin) — Samsung DS division employee data leaked after partner hack",
+        "date": "2026-12-27",
+        "url": "https://www.yna.co.kr/view/AKR20261227055200001",
+        "note": "Samsung reported Dec 11; 1,625 records including 975 mobile and 642 office numbers (one respondent name); certificate stolen from partner's source-code repository; about 51 hours (Dec 6-8), discovered afternoon Dec 9; app account monitoring Dec 9, external IP block Dec 10; PIPC opened investigation Dec 23."
+      },
+      {
+        "name": "Hankyoreh (Seo Hye-mi) — Exclusive: Samsung also breached; chip partner hack leaks 1,625 records",
+        "date": "2026-12-27",
+        "url": "https://www.hani.co.kr/arti/economy/economy_general/1293821.html",
+        "note": "About 53 hours; discovered evening Dec 9, reported Dec 11; certificate passed account authentication into a document-sharing platform; replaced and deleted certificates Dec 8, blocked external IP Dec 10; operational private keys to be generated and stored in-house; duty to supervise contractors and surcharges; Kim Hyeong-yeon's remarks."
+      },
+      {
+        "name": "Newsis (Park Eun-bi) — Samsung hit for 1,600-plus records via chip partner hack; PIPC opens probe",
+        "date": "2026-12-27",
+        "url": "https://www.newsis.com/view/NISX20261227_0003924981",
+        "note": "Leak began around 1:11 a.m. Dec 6; confirmed 8 p.m. Dec 9 and reported Dec 11; items 145, 830, 642 and 7 respondent names; whether security duties were met."
+      },
+      {
+        "name": "Newsis (Oh Dong-hyun, Park Eun-bi) — Clocus breached two days before Samsung; cloud security questioned",
+        "date": "2026-12-28",
+        "url": "https://www.newsis.com/view/NISX20261228_0003925772",
+        "note": "Partner identified as Clocus (Azure-based cloud specialist); its own work system breached Dec 4, marketing contact file suspected leaked; Microsoft Entra ID and SharePoint access, OneDrive 'Book9.csv' (Knox Meeting failure records); 1:11 a.m. Dec 6 to 6:24 a.m. Dec 8, about 53 hours; discovered 8 p.m. Dec 9 (about 91 hours later); reported 11:52 a.m. Dec 11; Clocus apology and no comment on other clients."
+      },
+      {
+        "name": "Aju Business Daily (Kim Na-yoon) — Even Samsung's chip partner breached; certificate theft leaks 1,625 records",
+        "date": "2026-12-27",
+        "url": "https://www.ajunews.com/view/20261227173900203",
+        "note": "Knox Meeting failure-log file; 15 certificates deleted and affected app service stopped; late March 2025: Spectos employee account at Samsung's German service center leaked about 270,000 customer records."
+      },
+      {
+        "name": "Chosun Biz (Jeong Du-yong) — Samsung chip division partner hacked; employee contacts leaked",
+        "date": "2026-12-28",
+        "url": "https://biz.chosun.com/it-science/ict/2026/12/28/NBMQB5YMXZB7DAYOPGZCXN5YVU/",
+        "note": "Microsoft cloud; 975, 642 and 145; no semiconductor technology information; discovered Dec 9, reported Dec 11; awaiting KISA."
+      },
+      {
+        "name": "Newspim (Cho Min-gyo) — Samsung DS partner hacked; PIPC begins investigation",
+        "date": "2026-12-29",
+        "url": "https://www.newspim.com/news/view/20261229000030",
+        "note": "Items 145, 830, 642, 7 respondent names and 1 account ID; one file from Microsoft cloud; 15 existing certificates deleted; app monitoring Dec 9, external login block Dec 10; email and SMS notices; awaiting KISA."
+      },
+      {
+        "name": "Business Post — Samsung leaks 1,625 records via external partner hack",
+        "date": "2026-12-28",
+        "url": "https://www.businesspost.co.kr/BP?command=article_view&num=455396",
+        "note": "Items 145, 830, 642, 7 and 1; 15 certificates deleted; Kim Hyeong-yeon: processing work can be delegated but responsibility to supervise cannot."
+      },
+      {
+        "name": "The Elec (sung ji on) — Samsung Electronics Reports Leak of 1,600 Employee Records After Supplier Hack",
+        "date": "2026-12-28",
+        "url": "https://www.thelec.net/news/articleView.html?idxno=16788",
+        "note": "About 51 hours; discovered afternoon Dec 9; one respondent name; PIPC investigation and on-site inspection from Dec 23."
+      },
+      {
+        "name": "Kyunghyang Shinmun (Kim Se-Hun, English) — More than 1,600 personal data records exposed at Samsung Electronics after supplier hack",
+        "date": "2026-12-27",
+        "url": "https://www.khan.co.kr/en/article/202612271759017",
+        "note": "1,625 records, 975 mobile, 642 office, 145 with names; 53 hours; discovered Dec 9, reported Dec 11; certificate management changed to in-house generation and storage."
+      },
+      {
+        "name": "ZDNet Korea — Lawmaker Kim: standards needed to supervise delegated personal data",
+        "date": "2026-12-28",
+        "url": "https://zdnet.co.kr/view/?no=20261228133313",
+        "note": "National Assembly forum; no concrete supervision standard; Choi Kyung-jin's proposal for tiered liability; PIPC moving to include contractors and system providers in improvement recommendations; SK Shieldus on continuous inspection; consumer advocate on expanding responsibility."
+      },
+      {
+        "name": "National Assembly News ON (Kang Se-yeong) — Forum on personal data: redesign delegator-contractor liability",
+        "date": "2026-12-28",
+        "url": "https://www.naon.go.kr/naon/articleList/contents.do?menuNo=2400006&storyId=8df79103-03ab-45a5-be85-4c9957494839",
+        "note": "1,019 breach reports Jan-Oct 2026 vs 447 in 2025; Choi Kyung-jin's presentation; Lee Jae-woo of SK Shieldus: one company's breach hit 30+ institutions, cloud LMS supply-chain breach 22 clients and about 2.4 million records plus spam; Chung Ji-yeon on expanding responsibility."
+      },
+      {
+        "name": "TechM (Lim Kyeong-ho) — Destruction letter did not stop a leak; government to revise contractor supervision standards",
+        "date": "2026-12-28",
+        "url": "https://www.techm.kr/news/articleView.html?idxno=158714",
+        "note": "Woori Bank and Blocko: destruction confirmation but 17,551 customers' nicknames and CI exposed around September 2025, discovered June 30, 2026; continuous inspection; PIPC bill being prepared; ISMS-P mandatory from 2027; Kim Hyeong-yeon to propose amendment in Q1 2027."
+      },
+      {
+        "name": "Financial News (Park Chae-yeon) — One partner breach cascades into leaks; government to manage contractors too",
+        "date": "2026-12-28",
+        "url": "https://www.fnnews.com/news/202612281506390132",
+        "note": "PIPC's Choi Yun-jeong: bill to include contractors in improvement recommendations; MetaM about 150 clients; stronger contractor liability and consumer-protection concerns."
+      },
+      {
+        "name": "Dailian — At the forum: even Samsung is helpless when a partner is breached",
+        "date": "2026-12-28",
+        "url": "https://www.dailian.co.kr/news/view/1732630/",
+        "note": "Choi Kyung-jin: both delegator and contractor bear reasonable supervision duties; improving how contractors are disclosed; Kim Hyeong-yeon quote; ISMS-P for high-risk sectors from 2027."
+      },
+      {
+        "name": "Senmoney (Kang Jung-wook) — Samsung partner's certificate stolen; 1,625 DS employee records leaked",
+        "date": "2026-12-31",
+        "url": "https://www.senmoney.co.kr/news/100690",
+        "note": "Nine questions sent Dec 28, no reply by Dec 30 deadline; no national core technology leak confirmed as of Dec 28; PIPC and KISA examining certificate storage at the partner and Samsung's internal access controls."
+      },
+      {
+        "name": "Data Signal (Chae Hoon-sik) — Five days from leak to report; why discovered the next day after 53 hours",
+        "date": "2026-12-30",
+        "url": "https://datasignal.kr/news/news-20261230-1625-53-8aadbc51",
+        "note": "Five days from start to report; 15 certificates deleted; surcharge risk for the delegating company; the report's Dec 8 certificate replacement precedes its Dec 9 evening discovery."
+      },
+      {
+        "name": "Boan News (Kang Hyun-joo) — 'AI call center' MetaM hack threatens 150 client firms' supply chain",
+        "date": "2026-11-16",
+        "url": "https://www.boannews.com/news/articleView.html?idxno=147307",
+        "note": "MetaM noticed an outage at 6:30 a.m. Nov 12; 150 clients; Coinone and Bungaejangter disclosed possible leaks; 11 items for Coinone including resident registration and account numbers."
+      },
+      {
+        "name": "Yonhap News — MetaM customer-service system hacked; phone numbers and chats leaked",
+        "date": "2026-11-14",
+        "url": "https://www.yna.co.kr/view/AKR20261114049400017",
+        "note": "Noticed via service outage at 6:03 a.m. Nov 12; reported to KISA Nov 13; phone numbers and consultation chats viewed or taken without authorization."
+      },
+      {
+        "name": "Daily Secu (Kil Min-kwon) — MetaM hack spreads across finance, airlines, education and retail",
+        "date": "2026-12-02",
+        "url": "https://www.dailysecu.com/news/articleView.html?idxno=209912",
+        "note": "Samsung Fire 18 customers' mobile numbers (first told no leak, confirmed about three weeks later); two Air Premia servers had no access logs; Bungaejangter 49 records, MegaMGC Coffee 30."
+      },
+      {
+        "name": "Personal Information Protection Commission press release — New data protection law, decree and notice in force September 11",
+        "date": "2026-09-10",
+        "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=&nttId=12459",
+        "note": "March 2026 amendment and decree in force Sep 11, 2026; punitive surcharge up to 10% of total revenue; notice of possible leak introduced; notice items expanded; ISMS-P mandatory decree to be prepared separately before July 1, 2027."
+      },
+      {
+        "name": "Personal Information Protection Commission press release — Five institutions and firms sanctioned for security and supervision failures",
+        "date": "2026-05-28",
+        "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12121",
+        "note": "Ministry of the Interior and Safety fined 273 million won and others; RDA, National Institute of Agricultural Sciences, National Institute of Animal Science and Misotech: about 575,000 records (with duplicates); RDA 168 million won, NIAS 23.1 million won, Misotech 82.5 million won; only a no-retention letter collected; externally reachable NAS protected only by ID and password."
+      },
+      {
+        "name": "Personal Information Protection Commission press release — Both delegator and contractor fined over leak",
+        "date": "2025-10-23",
+        "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=11522",
+        "note": "Hanyang CC 148 million won and 12.3 million won fine; Seoul CC 53.1 million won and 9.9 million won fine; spam to 87,923 members (Seoul 70,166, Hanyang 17,757); Seoul CC neglected supervision and misstated its privacy policy."
+      },
+      {
+        "name": "Personal Information Protection Commission — Breach reporting guidance",
+        "date": "2026",
+        "url": "https://pipc.go.kr/np/default/page.do?mCode=D030040000",
+        "note": "Report triggers: 1,000+ data subjects, sensitive or unique-identifier data, or unauthorized external access; within 72 hours; fine up to 30 million won under Act Art. 75(2)(18) for failure to report."
+      },
+      {
+        "name": "National Law Information Center — Personal Information Protection Act Article 64-2 (surcharges) [in force Sep 11, 2026]",
+        "date": "2026-03-10",
+        "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1020398647",
+        "note": "Para 1: surcharge up to 3% of total revenue (up to 2 billion won if incalculable); item 5 neglect of management, supervision or training of contractors; item 9 leak (except where Art. 29 measures taken); para 2 (added Mar 10, 2026): repeat or gross negligence harming 10 million+ people, up to 10% (5 billion won)."
+      },
+      {
+        "name": "National Law Information Center — Enforcement Decree Article 40 (breach reporting) [in force Dec 29, 2026]",
+        "date": "2026-12-29",
+        "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1027192393",
+        "note": "Report within 72 hours of learning; 1,000+ data subjects, sensitive/unique-identifier data, or unauthorized external access; to the PIPC or KISA; amended Sep 10, 2026."
+      },
+      {
+        "name": "National Law Information Center — Personal Information Protection Act [in force Sep 11, 2026] Act No. 21445",
+        "date": "2026-03-10",
+        "url": "https://www.law.go.kr/LSW/lsInfoR.do?ancYnChk=0&chrClsCd=010202&efYd=20260911&efYn=Y&lsiSeq=289537&nwJoYnInfo=Y",
+        "note": "Article 26(4) duty of a delegator to train, inspect and supervise contractors; Article 34 notice and report; Article 34-2; Article 75 fines."
+      },
+      {
+        "name": "IBM — Cost of a Data Breach Report 2026",
+        "date": "2026",
+        "url": "https://www.ibm.com/reports/data-breach",
+        "note": "Global average $4.99 million (+12%); supply-chain compromise second most common initial vector, average $4.96 million, 258 days to identify and contain; largest cost-increasing factor supply-chain breach +$227,250; certificate lifecycle management tools -$205,265; mismanaged secrets and keys +$198,933; IAM -$225,622."
+      }
+    ],
+    "factCheck": {
+      "title": "Fact check & sources",
+      "note": "Checked against the documents lawmaker Kim Hyeong-yeon's office obtained from the Personal Information Protection Commission (PIPC) and released on December 27, 2026, Samsung's breach report of December 11 as quoted by Korean and foreign outlets (Yonhap, Hankyoreh, Newsis, Aju Business Daily, Newspim, Chosun Biz, The Elec, Kyunghyang), PIPC press releases, National Law Information Center statute text and the IBM report: (1) Path — source-code repository of DS-division partner Clocus (a Microsoft Azure cloud specialist) hacked, Samsung access certificate stolen, account authentication passed, Microsoft Entra ID and SharePoint reached, a OneDrive CSV file 'Book9.csv' (Knox Meeting failure-handling records and personal data) downloaded (Newsis, Dec 28). (2) Times — leak from 1:11 a.m. Dec 6 to 6:24 a.m. Dec 8, about 53 hours (Newsis, Hankyoreh and Aju say about 53 hours; Yonhap and The Elec about 51 hours); discovery at 8 p.m. Dec 9 (Newsis; about 91 hours after the start; Yonhap says the afternoon of Dec 9); report at 11:52 a.m. Dec 11 (Newsis), about 40 hours after discovery; PIPC investigation opened Dec 23; documents released Dec 27; National Assembly forum Dec 28. (3) Records — 145 name-plus-mobile, 830 mobile without names, 642 office numbers, 7 respondent names and 1 account ID = 1,625 (975 mobile numbers). Yonhap and The Elec list one respondent name. Records are not people; the number of affected individuals is undetermined. (4) Response — on Dec 8 Samsung replaced the abused account's certificate and deleted 15 existing certificates (Newspim, Aju and others); app account monitoring on Dec 9; external IP logins blocked on Dec 10; operational private keys to be generated and stored in a controlled internal environment; partner audited and trained. The report says discovery was on Dec 9 but certificate replacement on Dec 8, a one-day gap. (5) Clocus — its own work system was breached on Dec 4, with a marketing-event contact file (name, email, phone) suspected of leaking; it blocked suspicious accounts, changed passwords, revoked tokens and applied MFA. Whether the same attacker was involved is unconfirmed. Clocus acknowledged the breach and apologized but declined to answer on other clients (Newsis, Dec 28). (6) Unconfirmed limits — as of Dec 28 no national core technology leak such as chip design data or a fab-system intrusion was confirmed; hacker identity unknown; affected headcount unknown; Samsung had not answered nine questions from Senmoney by its Dec 30 deadline and said it awaits KISA's findings; PIPC and KISA investigations were under way as of Jan 1, 2027. (7) Law — Enforcement Decree Art. 40 (report within 72 hours of learning; 1,000+ data subjects, sensitive/unique-identifier data, or unauthorized external access; amended Sep 10, 2026); Decree Art. 39 (notice within 72 hours); Arts. 39-2 and 39-3 new notice of possible leak (in force Sep 11, 2026); Act Art. 26(4) duty to supervise contractors; Act Art. 64-2(1) surcharge up to 3% of total revenue (up to 2 billion won if revenue is incalculable), item 5 neglect of supervision, item 9 leak (except where Art. 29 security measures were taken); Art. 64-2(2) (added Mar 10, 2026, in force Sep 11) repeat within three years or gross negligence harming 10 million+ people, up to 10% (5 billion won); failure to report fine up to 30 million won (Act Art. 75, PIPC guidance); decree amendment in force Dec 29, 2026 combines desk and on-site certification audits and lets technical staff join on-site inspections of breached companies; ISMS-P mandatory from July 1, 2027. (8) Precedents and statistics — Seoul CC (delegator) fined 53.1 million won and Hanyang CC 148 million won (Oct 23, 2025; spam to 87,923 members); Rural Development Administration 168 million won, National Institute of Agricultural Sciences 23.1 million won, Misotech 82.5 million won (May 28, 2026; about 575,000 records; only a no-retention letter collected); Woori Bank and Blocko, 17,551 customers' nicknames and CI, exposed around September 2025, discovered June 30, 2026 (TechM); 1,019 breach reports in Jan-Oct 2026 vs 447 in all of 2025 (National Assembly News ON); MetaM's 150 client firms, Samsung Fire 18 records, two Air Premia servers with no logs (Daily Secu); SK Shieldus LMS supply-chain breach, 22 clients, about 2.4 million records. (9) IBM Cost of a Data Breach Report 2026 — global average $4.99 million (+12%), supply-chain compromise second most common vector, average $4.96 million, 258 days; supply-chain cost factor +$227,250; certificate lifecycle management tools -$205,265; mismanaged secrets and keys +$198,933. (10) Editor's arithmetic — Dec 6 01:11 to Dec 8 06:24 = about 53 h 13 min; Dec 6 01:11 to Dec 9 20:00 = about 91 h; Dec 9 20:00 to Dec 11 11:52 = about 40 h; 145+830=975; 975+642+7+1=1,625. Limits — affected headcount, violations and surcharges depend on the investigation; 51 vs 53 hours and one vs seven names are outlet differences."
+    },
+    "cover": {
+      "label": "AI & TECH · One partner certificate exposed 1,625 Samsung DS records in 53 hours",
+      "word": "53 hours"
+    },
+    "body": "A single certificate leaked out of the source-code repository of Clocus, a cloud partner serving Samsung Electronics' Device Solutions (DS) division. From 1:11 a.m. on December 6 to 6:24 a.m. on December 8 (about 53 hours) that certificate opened Samsung's internal work cloud, and a hacker downloaded a file holding 1,625 records of personal data, including employee contact details (Newsis and Hankyoreh, December 27-28, 2026). Samsung, however, only noticed on the evening after the access had ended, and its report to regulators came two days after it learned of the breach, at 11:52 a.m. on December 11. What opened the door of a company that spends more on security than any other in Korea was not its own network, but a key sitting in a partner's repository.\n\n![A corporate office at dusk with city towers outside the windows. Through a glass wall, monitors in an IT room show lines of code and a black server rack glows with green status LEDs. A person holding a laptop stands at the glass doorway looking in, and an employee badge lies beside a keyboard on the desk in the foreground. No readable text or company logos appear on the screens or walls.](assets/img/articles/samsung-ds-supplier-cert-53h-1625-20270101.jpg)\n\n## One certificate kept a cloud open for 53 hours\n\nAccording to documents that lawmaker Kim Hyeong-yeon of the Rebuilding Korea Party on the National Assembly's Political Affairs Committee obtained from the Personal Information Protection Commission (PIPC) and released on December 27, together with Samsung's own breach report, the hacker first broke into the source-code repository of Clocus, a DS-division partner, and stole a certificate that could access Samsung systems. With that certificate the attacker passed account authentication, reached Microsoft Entra ID and SharePoint, and downloaded a file called \"Book9.csv\" from OneDrive. The file contained failure-handling records for Knox Meeting, Samsung's internal video-conferencing service, along with employees' contact details and other personal data (Newsis, December 28).\n\nClocus is a Korean cloud specialist that builds, operates and manages corporate clouds on Microsoft Azure, including access control and incident response. A client's entry pass was sitting in that company's source-code repository, and when the repository was breached the pass went with it. Newsis quoted Samsung as saying that \"the source-code repository of our partner Clocus was hacked and the certificate used to access our systems leaked.\" Clocus acknowledged the breach and apologized, but declined to answer questions about the precise attack path or whether other clients were affected.\n\nSamsung's response followed quickly. According to the report, the company replaced the abused account's certificate with a new one on December 8 and deleted all 15 existing certificates, shutting down the affected app service. On December 9 it added an \"app account monitoring service\" that detects repeated authentication attempts or logins from unusual locations in real time, and on December 10 it blocked logins from external IP addresses. It also changed its rules so that operational private keys are generated and stored only inside a controlled internal environment, and it audited and trained the partner that had leaked the certificate (Aju Business Daily and Yonhap, December 27).\n\n| Date and time | What happened | Source |\n| --- | --- | --- |\n| December 4 | Unauthorized access to Clocus's own work system; a marketing-event contact file suspected of leaking | Newsis |\n| December 6, 1:11 a.m. | Unauthorized access to Samsung's work cloud begins | Newsis |\n| December 8, 6:24 a.m. | Access ends (about 53 hours). Samsung replaces the abused certificate and deletes 15 existing certificates | Newsis, Aju Business Daily |\n| December 9, 8 p.m. | Samsung learns of the leak (about 91 hours after it began); app account monitoring introduced | Newsis, Newspim |\n| December 10 | External IP logins blocked | Yonhap |\n| December 11, 11:52 a.m. | Reported to the Personal Information Protection Commission | Newsis |\n| December 23 | PIPC opens an investigation | PIPC reply |\n| December 27 | Lawmaker Kim's office releases the PIPC documents | Yonhap |\n| December 28 | National Assembly forum on supervision of delegated data; Clocus apologizes | Newsis, National Assembly News ON |\n\nThe report has a timing gap in one place. Samsung says it learned of the leak at 8 p.m. on December 9, yet also says it replaced and deleted the certificates a day earlier, on December 8. The duration is also reported differently: Newsis, Hankyoreh and Aju Business Daily say about 53 hours, while Yonhap and The Elec say about 51 hours. Yonhap puts the discovery on the afternoon of December 9; Newsis puts it at 8 p.m.\n\n## 1,625 records: 975 mobile numbers and 642 office numbers\n\nBroken down, the leak contains 975 mobile phone numbers and 642 office phone numbers. Of the mobile numbers, 145 came with names and 830 came without. Add seven respondent names and one account ID, and the total is 1,625 records (Newspim, Newsis and Aju Business Daily, December 27-29). Yonhap and The Elec count one respondent name instead of seven, but every outlet agrees on the 1,625 total.\n\n| Item | Records | Note |\n| --- | --- | --- |\n| Name plus mobile number | 145 | A combination ready for impersonation texts and calls |\n| Mobile number without a name | 830 | A number alone is enough to target smishing |\n| Office phone number | 642 | Could be used in voice phishing posing as staff |\n| Respondent name | 7 | Some outlets report one |\n| Account ID | 1 | Could be used in attempts to take over an account |\n| Total | 1,625 | Records, not the number of people |\n\nRecords are not the same as people. The same person's number may appear more than once, and PIPC and the Korea Internet and Security Agency (KISA) have not yet fixed the number of affected individuals. Samsung's December 11 report lists the leaked items by count; the company said it notified those affected by email and text message, with precautions against secondary harm and how to seek remedies (Newspim, December 29).\n\nWhat has been confirmed so far is contact information and the failure log. As of December 28, no direct leak of national core technology such as chip design data or a fab-system intrusion had been confirmed, and Samsung said no semiconductor-technology information was included (Chosun Biz, December 28). Still, the fact that names and numbers were mixed into an operational log that a company does not manage as a \"personal data file\" shows how personal data ends up in places nobody is watching.\n\nThis is not the first time Samsung has been exposed to a hack through a partner. Aju Business Daily reported that in late March 2025, the employee account of Spectos, a partner operating Samsung's German service center, was used to leak about 270,000 customer records that then circulated online. At 1,625 records this is not a large incident by volume. The issue is not the size but the path: one repository at a contractor passed straight through a conglomerate's authentication gate.\n\n## The law says 72 hours; supervision neglect caps at 3% of revenue\n\nThe legal clock starts when a company learns of a leak. Article 40 of the Enforcement Decree of the Personal Information Protection Act requires a report to the PIPC or KISA within 72 hours of learning that personal data on 1,000 or more data subjects leaked, that sensitive or unique-identifier data leaked, or that data leaked through unauthorized external access. Any one of the three triggers the duty. Samsung learned of the leak at 8 p.m. on December 9 and reported at 11:52 a.m. on December 11, about 40 hours, inside the deadline (editor's calculation).\n\nNotification to data subjects has the same 72-hour clock. Article 39 of the decree requires notice within 72 hours of learning of a leak, and Articles 39-2 and 39-3, in force since September 11, 2026, introduced a notice of the \"possibility of a leak\": where unauthorized access has occurred but the affected individuals cannot yet be identified, the company must still notify within 72 hours of learning of it. Failing to report carries an administrative fine of up to 30 million won under Article 75 (PIPC guidance).\n\nWhat companies watch more closely is the penalty. Article 64-2(1) of the law allows the PIPC to impose a surcharge of up to 3% of total revenue where, under item 5, a delegating company neglected its management, supervision or training of a contractor and the contractor violated the law, or, under item 9, personal data leaked. If revenue is zero or cannot be calculated, the cap is 2 billion won. Paragraph 2, amended on March 10, 2026 and in force since September 11, raises the cap to 10% of revenue (5 billion won if calculation is difficult) for repeat violations within three years or for gross negligence causing harm to 10 million or more people (PIPC press release, September 10, 2026).\n\n| Item | Standard | Deadline or cap | Basis |\n| --- | --- | --- | --- |\n| Breach report | 1,000+ data subjects, sensitive or unique-identifier data, or unauthorized external access | Within 72 hours of learning | Decree Art. 40 |\n| Notice to data subjects | When a leak is confirmed | Within 72 hours of learning | Decree Art. 39 |\n| Notice of possible leak | Suspected unauthorized access with subjects not yet identifiable, etc. | Within 72 hours of learning | Act Art. 34(2), Decree Arts. 39-2 and 39-3 |\n| Failure to report | Reportable breach not reported | Fine up to 30 million won | Act Art. 75 |\n| Neglect of contractor supervision | Poor training or inspection led the contractor to violate the law | Up to 3% of revenue (2 billion won if incalculable) | Act Art. 64-2(1)(5) |\n| Repeat or grossly negligent large leak | Repeat within three years or harm to 10 million+ people | Up to 10% of revenue (5 billion won if incalculable) | Act Art. 64-2(2) |\n\nThe rules are moving faster in the other direction too. A decree amendment that took effect on December 29, 2026 makes privacy certification audits and follow-up audits combine desk and on-site reviews, and lets qualified technical staff join on-site inspections of companies that have had a reportable breach. The PIPC is also preparing to make the ISMS-P certification mandatory for high-risk sectors, with effect from July 1, 2027.\n\n## The delegating company pays too — but there is no standard to check against\n\nRegulators have already penalized delegating companies. In October 2025 the PIPC fined Seoul Country Club 53.1 million won for failing to supervise its contractor, and Hanyang Country Club 148 million won for violating security measures, after spam texts carrying gambling-site links were sent to 87,923 members. In May 2026 the Rural Development Administration received a 168 million won fine after about 575,000 records (including duplicates) leaked from a storage device at its contractor Misotech. The agency had only collected a \"no-data-retention confirmation letter\" and never checked whether the data was actually destroyed, while Misotech had kept personal data on a storage device reachable from outside.\n\nA confirmation letter received on paper has also failed to substitute for a real check elsewhere. TechM reported on December 28, 2026 that Woori Bank received a destruction confirmation from subcontractor Blocko after a project, yet around September 2025 a Blocko employee's error exposed the nicknames and connecting information (CI) of 17,551 customers, and the bank only learned of it on June 30, 2026, about nine months later.\n\nThe number of incidents is rising on its own. According to the PIPC, 1,019 breach reports were filed from January to October 2026, more than double the 447 filed in all of 2025 (National Assembly News ON, December 28). In November last year, the AI customer-service contractor MetaM was hacked and damage spread to about ten client companies including Coinone, Bungaejangter and MegaMGC Coffee. MetaM ran call-center work for about 150 corporate clients (more than 200 call centers). Coinone disclosed that resident registration numbers and bank account numbers taken during consultations may have leaked; Samsung Fire & Marine Insurance was first told there was no leak, then confirmed three weeks later in its own forensic review that 18 customers' mobile numbers had leaked (Daily Secu, December 2). Two Air Premia consultation servers had no access logs from before and after the incident, making it impossible to tell whether data leaked at all.\n\n| Case | When | Scale | Action against the delegating company |\n| --- | --- | --- | --- |\n| Seoul CC and Hanyang CC | Decision October 2025 | Spam texts sent to 87,923 members | Seoul CC fined 53.1 million won |\n| Rural Development Administration and Misotech | Decision May 2026 | About 575,000 records (including duplicates) | RDA fined 168 million won; Misotech 82.5 million won |\n| Woori Bank and Blocko | Leak September 2025, discovered June 2026 | 17,551 customers' nicknames and CI | Destruction confirmation obtained, exposure still confirmed |\n| MetaM customer-service contracting | November 2026 | About 10 client companies reported, including Coinone | Contractor hacked; investigation under way |\n| Samsung Electronics and Clocus | December 2026 | 1,625 records | PIPC investigation under way |\n\nWhat the law does not say is what a company must check, and how often, to count as having supervised its contractor. At a National Assembly forum on \"standards for supervising delegated personal data\" on December 28, Choi Kyung-jin, a law professor at Gachon University and chair of the Personal Information Dispute Mediation Committee, said that \"hacking a single specialist contractor can have the same effect as hacking dozens or hundreds of companies,\" and proposed minimum standards for inspection methods, frequency and destruction checks (TechM). The forum also heard that loading responsibility on delegating companies creates an imbalance between control and liability, because an individual delegator can hardly inspect a global cloud provider or a large SaaS company in detail. Lee Jae-woo, head of SK Shieldus's cyber technology division, noted that \"companies inspect about once or twice a year while the code keeps changing,\" and cited a cloud-based learning-management-system supply-chain breach that leaked about 2.4 million records from 22 client companies (National Assembly News ON).\n\n> \"Even the company that invests the most in security in this country is not safe in the face of a partner's security weakness.\"\n> — Kim Hyeong-yeon, National Assembly Political Affairs Committee (Rebuilding Korea Party), December 28, 2026\n\nThe PIPC said it is preparing a bill to extend its improvement recommendations to contractors and system providers. Choi Yun-jeong, head of the PIPC's personal information policy division, said a proportional responsibility structure is needed by processing scale, sensitivity and contractor type (Financial News, December 28). There is also a counterargument: strengthening contractors' liability must not weaken the delegating company's responsibility to consumers. Chung Ji-yeon, secretary-general of the Korea Consumer Federation, stressed that this must be an expansion of responsibility, not a redistribution. Kim Hyeong-yeon said he would introduce an amendment reflecting the forum's discussion by the first quarter of 2027.\n\n## Four things to check in your contracts and repositories\n\nSamsung's post-incident measures double as a checklist that applies to any company. The question is what should have been checked before the incident, not after it. The certificate in Clocus's repository passed straight through Samsung's account authentication and reached a document-sharing platform and a cloud file. Where along that chain access should have been narrowed or an anomalous login cut off is what the investigation has to determine.\n\n| Step | What to check today | Where to look |\n| --- | --- | --- |\n| 1 | List and remove any company access certificate, private key or API key sitting in a contractor's or developer's source-code repository | The contractor's repository secret-scan results, the security clauses in the delegation contract |\n| 2 | Confirm who generates and stores operational private keys where, and move generation and storage in-house to a controlled environment | Certificate issuance and delivery procedures, the cloud key-management console |\n| 3 | Check whether external IP logins are blocked, anomalous logins are detected in real time and short-lived credentials are used | Account logs and conditional-access policies in Microsoft Entra ID and similar services |\n| 4 | Confirm the delegation contract spells out processing scope, security measures, inspection methods and frequency, and destruction checks | The standard delegation contract, the list of contractors in the privacy policy |\n| 5 | Confirm who reports and notifies within 72 hours of learning of a leak, and check access-log retention periods | Decree Arts. 39 and 40, the incident-response manual |\n\nInternational figures show this is not only a Korean problem. IBM's Cost of a Data Breach Report 2026 put the global average cost of a breach at $4.99 million, with supply-chain compromise the second most common initial attack vector. Supply-chain breaches averaged $4.96 million and took 258 days to identify and contain. IBM listed supply-chain compromise as the single biggest cost-increasing factor (average +$227,250), while certificate lifecycle management tools lowered the average by $205,265 and mismanaged secrets and keys raised it by $198,933. Replacing and storing certificates is, in effect, measurable in money.\n\nThe figures in this article are based on reports from December 27 to 31, 2026 about the documents submitted to the National Assembly, domestic and foreign coverage of Samsung's breach report, PIPC press releases and statute text, and the IBM report. As of January 1, 2027 the PIPC and KISA investigations are still under way, so no violation or surcharge has been determined. The number of affected individuals, the hacker's identity and whether Clocus's December 4 intrusion is connected to this incident remain unknown. Outlets differ on the leak duration (51 or 53 hours) and the count of respondent names (one or seven), and figures such as 53 hours, 91 hours and about 40 hours are editor's calculations from reported times. Samsung had not answered nine questions sent by Senmoney on December 28 by its December 30 deadline, and said it is awaiting the government investigation's results.\n\n### Frequently asked questions\n\n**Q. Did any Samsung semiconductor technology data leak as well?**\nA. As of December 28, 2026, no leak of national core technology such as chip design data or a fab-system intrusion had been confirmed. The file the hacker downloaded was reported to be a CSV containing failure-handling records of Knox Meeting, the internal video-conferencing service. Samsung also said no semiconductor-technology information was included. The PIPC and KISA investigations are still under way.\n\n**Q. Do 1,625 records mean 1,625 victims?**\nA. No. The 1,625 figure counts leaked items (records), not people. It is the sum of 145 name-plus-mobile entries, 830 mobile numbers without names, 642 office numbers, seven respondent names and one account ID. The same person's number may appear more than once, so regulators have not yet fixed the number of affected individuals.\n\n**Q. Was the report late?**\nA. No. Samsung learned of the leak at 8 p.m. on December 9 and reported at 11:52 a.m. on December 11, about 40 hours, inside the 72-hour legal deadline. The leak itself, however, ran from 1:11 a.m. on December 6 and went unnoticed until the evening of December 9, about 91 hours. Samsung's report says certificates were replaced on December 8, a day before the stated discovery, and that sequence is something the investigation will have to clarify.\n\n**Q. The partner was hacked — can Samsung still be penalized?**\nA. It can, depending on the investigation. Article 26(4) of the law requires a delegating company to train its contractor and inspect and supervise how personal data is handled, and Article 64-2(1)(5) allows a surcharge of up to 3% of total revenue (2 billion won if revenue cannot be calculated) when neglect of that duty leads the contractor to violate the law. The Rural Development Administration (168 million won) and Seoul Country Club (53.1 million won) have been fined for supervision failures.\n\n**Q. What should our company check first?**\nA. Start by checking whether any of our access certificates or private keys sit in a contractor's or developer's source-code repository. Generate and store operational private keys in a controlled in-house environment, and review external IP login blocking, real-time detection of anomalous logins, and the procedure for reporting and notifying within 72 hours of learning of a leak. The government is preparing a bill to bring contractors and system providers under its improvement recommendations, and the National Assembly amendment on supervision standards is expected to be proposed in the first quarter of 2027.\n\n![Chart: the timeline of the Samsung DS supplier certificate leak from the December 4 Clocus intrusion to the December 28 National Assembly forum, the composition of the 1,625 leaked records, eight key figures, and a comparison of 447 breach reports in all of 2025 with 1,019 in January-October 2026.](assets/img/articles/samsung-ds-supplier-cert-53h-1625-20270101-chart.png)",
+    "author": "Insight Brief Editorial",
+    "authorRole": "AI & Tech Team"
+  },
+  "zh": {
+    "title": "一张证书，53小时 — 三星半导体部门1,625条记录外泄",
+    "deck": "三星电子半导体（DS）部门合作公司 Clocus 的源代码仓库中一张证书流出。黑客借它进入办公云53小时，下载了职员联系方式等1,625条记录。知情两天后的12月11日申报，法定时限为72小时。疏于监督受托方可处营收3%以下、重复违法10%以下的罚款。",
+    "summary": [
+      "三星电子 DS 部门合作公司 Clocus 仓库中证书被窃，办公云被打开53小时。",
+      "流出的记录共1,625条，含职员联系方式。半导体设计、晶圆厂资料外泄尚未确认。",
+      "认知两天后申报。疏于监督受托方，最高可处营收3%、重复违法10%的罚款。"
+    ],
+    "tags": [
+      "三星电子",
+      "Clocus",
+      "DS部门",
+      "合作公司被黑",
+      "证书被窃",
+      "个人信息泄露",
+      "个人信息保护委员会",
+      "委托监督",
+      "罚款",
+      "72小时申报",
+      "1,625条",
+      "53小时",
+      "Knox Meeting",
+      "云安全",
+      "2027年1月1日"
+    ],
+    "sources": [
+      {
+        "name": "韩联社（Oh Kyu-jin）——三星电子 DS 部门职员个人信息泄露…合作公司被黑余波",
+        "date": "2026-12-27",
+        "url": "https://www.yna.co.kr/view/AKR20261227055200001",
+        "note": "三星电子12月11日申报；手机号975、公司电话642等共1,625条（应答者姓名记为1条）；合作公司源代码仓库被黑、证书被窃；约51小时（6~8日），9日下午知悉；9日应用账户管控、10日阻断外部 IP；个人信息保护委员会23日开始调查。"
+      },
+      {
+        "name": "韩民族日报（Seo Hye-mi）——[独家] 三星电子也被攻破，半导体合作公司被黑余波…1,625条个人信息外泄",
+        "date": "2026-12-27",
+        "url": "https://www.hani.co.kr/arti/economy/economy_general/1293821.html",
+        "note": "约53小时；9日晚上知悉、11日申报；用证书通过账户认证侵入文档共享平台；8日更换并删除全部证书，10日阻断外部 IP 登录；运营用私钥改为社内生成保管；委托方监督义务与罚款；金亨延议员发言。"
+      },
+      {
+        "name": "Newsis（Park Eun-bi）——三星因半导体合作公司被黑泄露1,600余条…个人信息保护委员会开始调查",
+        "date": "2026-12-27",
+        "url": "https://www.newsis.com/view/NISX20261227_0003924981",
+        "note": "泄露始于12月6日凌晨1时11分左右；9日晚8时确认、11日申报；项目为145、830、642及应答者姓名7条；核查是否履行安全措施义务。"
+      },
+      {
+        "name": "Newsis（Oh Dong-hyun、Park Eun-bi）——Clocus 被攻破两天后三星也被攻破…云计算安全受质疑",
+        "date": "2026-12-28",
+        "url": "https://www.newsis.com/view/NISX20261228_0003925772",
+        "note": "确认合作公司为 Clocus（基于微软 Azure 的云专业企业）；12月4日 Clocus 自身业务系统遭入侵，活动联系文件疑似流出；访问微软 Entra ID 和 SharePoint，下载 OneDrive「Book9.csv」（Knox Meeting 故障处理记录）；6日凌晨1时11分至8日早上6时24分约53小时；9日晚8时知悉（约91小时后）；11日上午11时52分申报；Clocus 道歉并对其他客户问题保留回答。"
+      },
+      {
+        "name": "亚洲经济（Kim Na-yoon）——三星半导体合作公司也被攻破…证书被窃致1,625条信息外泄",
+        "date": "2026-12-27",
+        "url": "https://www.ajunews.com/view/20261227173900203",
+        "note": "Knox Meeting 错误处理记录文件；删除15个证书并停止相关应用服务；2025年3月末德国服务中心合作公司 Spectos 员工账户导致约27万条客户信息外泄。"
+      },
+      {
+        "name": "朝鲜Biz（Jeong Du-yong）——三星电子半导体部门合作公司被黑…职员联系方式等外泄",
+        "date": "2026-12-28",
+        "url": "https://biz.chosun.com/it-science/ict/2026/12/28/NBMQB5YMXZB7DAYOPGZCXN5YVU/",
+        "note": "微软云；975、642、145；不含半导体技术相关信息；9日知悉、11日申报；等待 KISA 调查。"
+      },
+      {
+        "name": "Newspim（Cho Min-gyo）——三星电子 DS 部门合作公司被黑…个人信息保护委员会开始调查",
+        "date": "2026-12-29",
+        "url": "https://www.newspim.com/news/view/20261229000030",
+        "note": "项目为145、830、642、应答者姓名7、账户 ID 1；微软云中1个文件；删除原有15个证书；9日应用账户管控、10日阻断外部登录；以邮件和短信通知当事人；等待 KISA 调查。"
+      },
+      {
+        "name": "Business Post——三星电子因外部合作公司被黑泄露1,625条个人信息",
+        "date": "2026-12-28",
+        "url": "https://www.businesspost.co.kr/BP?command=article_view&num=455396",
+        "note": "项目145、830、642、7、1；删除15个证书；金亨延：个人信息处理业务可以委托，但监督责任不能委托。"
+      },
+      {
+        "name": "The Elec（sung ji on）——Samsung Electronics Reports Leak of 1,600 Employee Records After Supplier Hack",
+        "date": "2026-12-28",
+        "url": "https://www.thelec.net/news/articleView.html?idxno=16788",
+        "note": "约51小时；9日下午知悉；应答者姓名记为1条；个人信息保护委员会23日开始调查与现场检查。"
+      },
+      {
+        "name": "京乡新闻（Kim Se-Hun，英文版）——More than 1,600 personal data records exposed at Samsung Electronics after supplier hack",
+        "date": "2026-12-27",
+        "url": "https://www.khan.co.kr/en/article/202612271759017",
+        "note": "1,625条、975个手机号、642个公司号码、145个附带姓名；53小时；9日知悉、11日申报；证书管理改为社内生成保管。"
+      },
+      {
+        "name": "ZDNet 韩国——金亨延议员：委托个人信息须制定监督标准",
+        "date": "2026-12-28",
+        "url": "https://zdnet.co.kr/view/?no=20261228133313",
+        "note": "国会讨论会；缺乏具体监督标准；崔庆真提出按类型区分责任；个人信息保护委员会推动把受托方和系统提供方纳入改善劝告对象；SK Shieldus 主张常态点检；消费者团体强调扩大责任。"
+      },
+      {
+        "name": "国会新闻ON（Kang Se-yeong）——个人信息保护讨论会…必须重新设计委托与受托责任",
+        "date": "2026-12-28",
+        "url": "https://www.naon.go.kr/naon/articleList/contents.do?menuNo=2400006&storyId=8df79103-03ab-45a5-be85-4c9957494839",
+        "note": "2026年1至10月泄露申报1,019件（2025年447件）；崔庆真发表；SK Shieldus 李在宇：一家企业被黑致30余机构受害，云 LMS 供应链入侵22家客户约240万条并引发垃圾短信二次受害；郑智妍强调责任扩张。"
+      },
+      {
+        "name": "TechM（Lim Kyeong-ho）——收到销毁确认书仍发生泄露…政府修订受托方监督标准",
+        "date": "2026-12-28",
+        "url": "https://www.techm.kr/news/articleView.html?idxno=158714",
+        "note": "友利银行与 Blocko 收到销毁确认书，但1万7,551名昵称与关联信息于2025年9月前后泄露、2026年6月30日才知悉；常态点检；个人信息保护委员会推进立法；ISMS-P 强制化2027年实施；金亨延议员最晚2027年第一季度提出修订案。"
+      },
+      {
+        "name": "财务新闻（Park Chae-yeon）——一家合作公司被破就连带泄露…政府连合作公司也管",
+        "date": "2026-12-28",
+        "url": "https://www.fnnews.com/news/202612281506390132",
+        "note": "个人信息保护委员会崔允贞课长：推动把受托方纳入改善劝告对象的法案；MetaM 约150家客户；强化受托方责任与消费者责任担忧。"
+      },
+      {
+        "name": "Dailian——[现场] 三星面对合作公司被破也无计可施…委托受托双方按参与程度担责",
+        "date": "2026-12-28",
+        "url": "https://www.dailian.co.kr/news/view/1732630/",
+        "note": "崔庆真：委托方与受托方均负合理监督义务；改进受托方公开方式；金亨延称在安全上投入最多的企业面对合作公司弱点也不安全；高风险领域 ISMS-P 2027年实施。"
+      },
+      {
+        "name": "Senmoney（Kang Jung-wook）——三星电子合作公司证书被窃…DS 职员信息1,625条外泄",
+        "date": "2026-12-31",
+        "url": "https://www.senmoney.co.kr/news/100690",
+        "note": "12月28日提出9项质询，12月30日期限前未回复；截至28日未确认国家核心技术外泄；个人信息保护委员会与 KISA 正在调查合作公司证书保管形式和三星内部访问控制缺陷。"
+      },
+      {
+        "name": "Data Signal（Chae Hoon-sik）——三星电子合作公司被破后1,625条职员信息流出…53小时未被发现，为何次日才知",
+        "date": "2026-12-30",
+        "url": "https://datasignal.kr/news/news-20261230-1625-53-8aadbc51",
+        "note": "从泄露开始到申报五天；删除15个证书；委托方可能被罚；申报书写的8日更换证书早于9日晚知悉一天。"
+      },
+      {
+        "name": "Boan News（Kang Hyun-joo）——「AI 呼叫中心」MetaM 被黑，150家客户公司供应链受威胁",
+        "date": "2026-11-16",
+        "url": "https://www.boannews.com/news/articleView.html?idxno=147307",
+        "note": "MetaM 12日早上6时30分因故障察觉；150家客户；Coinone、Bungaejangter 公告可能泄露；Coinone 居民登录号码、账户号码等11项。"
+      },
+      {
+        "name": "韩联社——MetaM 客服系统被黑…电话与咨询内容外泄确认",
+        "date": "2026-11-14",
+        "url": "https://www.yna.co.kr/view/AKR20261114049400017",
+        "note": "11月12日早上6时3分因服务故障察觉；13日向 KISA 申报；电话与咨询对话遭擅自查询或带出。"
+      },
+      {
+        "name": "Daily Secu（Kil Min-kwon）——MetaM 被黑波及金融、航空、教育、零售业…呼叫中心委托安全管理受质疑",
+        "date": "2026-12-02",
+        "url": "https://www.dailysecu.com/news/articleView.html?idxno=209912",
+        "note": "三星火灾18名客户手机号外泄（起初被告知无泄露，约三周后确认）；Air Premia 两台服务器无访问记录；Bungaejangter 49条，MegaMGC咖啡30条。"
+      },
+      {
+        "name": "个人信息保护委员会新闻稿——加强事前预防与救济的个人信息保护法、施行令、告示9月11日起施行",
+        "date": "2026-09-10",
+        "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=&nttId=12459",
+        "note": "2026年3月修订法与施行令9月11日施行；惩罚性罚款总营收10%以内；新设泄露可能性通知；扩大泄露通知项目；ISMS-P 强制化相关施行令在2027年7月1日前另行推进。"
+      },
+      {
+        "name": "个人信息保护委员会新闻稿——对违反安全措施和受托方监督义务的5家机构与企业处罚",
+        "date": "2026-05-28",
+        "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12121",
+        "note": "行政安全部罚款2亿7,300万韩元等；农村振兴厅、国立农业科学院、国立畜产科学院、Misotech：约57万5千余条（含重复）流出；农村振兴厅1亿6,800万韩元、国立农业科学院2,310万韩元、Misotech 8,250万韩元；仅收无资料保留确认书、未确认销毁；可外部 IP 访问的 NAS、仅凭账号密码即可访问。"
+      },
+      {
+        "name": "个人信息保护委员会新闻稿——泄露事故中委托方与受托方均被罚款",
+        "date": "2025-10-23",
+        "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=11522",
+        "note": "汉阳CC 1亿4,800万韩元、过怠料1,230万韩元；首尔CC 5,310万韩元、过怠料990万韩元；向8万7,923名会员（首尔70,166、汉阳17,757）发垃圾短信；首尔CC 疏于受托方管理监督、处理方针不准确。"
+      },
+      {
+        "name": "个人信息保护委员会——个人信息泄露申报指引",
+        "date": "2026",
+        "url": "https://pipc.go.kr/np/default/page.do?mCode=D030040000",
+        "note": "申报标准：1,000名以上、敏感信息或唯一识别信息、外部非法访问；72小时以内；未申报依第75条第2款第18项处3,000万韩元以下罚款。"
+      },
+      {
+        "name": "国家法令信息中心——个人信息保护法第64条之2（罚款的征收）[2026年9月11日施行]",
+        "date": "2026-03-10",
+        "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1020398647",
+        "note": "第1款：总营收3%以内（难以计算时20亿韩元以内）；第1款第5项委托管理监督培训疏忽、第9项泄露（已尽第29条安全措施的除外）；第2款（2026年3月10日新设）：重复或故意重大过失致1,000万人以上受害，10%以内（50亿韩元）。"
+      },
+      {
+        "name": "国家法令信息中心——个人信息保护法施行令第40条（个人信息泄露等的申报）[2026年12月29日施行]",
+        "date": "2026-12-29",
+        "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1027192393",
+        "note": "知悉后72小时内申报；1,000名以上、敏感信息/唯一识别信息、外部非法访问；向保护委员会或 KISA；2026年9月10日修订。"
+      },
+      {
+        "name": "国家法令信息中心——个人信息保护法[2026年9月11日施行] 法律第21445号",
+        "date": "2026-03-10",
+        "url": "https://www.law.go.kr/LSW/lsInfoR.do?ancYnChk=0&chrClsCd=010202&efYd=20260911&efYn=Y&lsiSeq=289537&nwJoYnInfo=Y",
+        "note": "第26条第4款委托方培训、检查、监督义务；第34条通知与申报；第34条之2；第75条过怠料。"
+      },
+      {
+        "name": "IBM——Cost of a Data Breach Report 2026",
+        "date": "2026",
+        "url": "https://www.ibm.com/reports/data-breach",
+        "note": "全球平均499万美元（+12%）；供应链入侵为第二常见初始路径，平均496万美元，识别与遏制258天；最大成本增加因素供应链入侵 +22万7,250美元；证书生命周期管理工具 −20万5,265美元；密钥与密码管理不善 +19万8,933美元；IAM −22万5,622美元。"
+      }
+    ],
+    "factCheck": {
+      "title": "事实核查与来源",
+      "note": "依据2026年12月27日国会政务委员会祖国革新党金亨延议员办公室从个人信息保护委员会（PIPC）获得并公开的资料、韩国及海外媒体报道所引用的三星电子12月11日申报书（韩联社、韩民族日报、Newsis、亚洲经济、Newspim、朝鲜Biz、The Elec、京乡新闻）、个人信息保护委员会新闻稿、国家法令信息中心法令原文及 IBM 报告核实：(1) 路径——破获 DS 部门合作公司 Clocus（微软 Azure 云专业企业）源代码仓库，窃取三星电子系统访问证书，通过账户认证，访问微软 Entra ID 和 SharePoint，下载 OneDrive 中名为「Book9.csv」的文件（Knox Meeting 故障处理记录与个人信息）（Newsis，12月28日）。(2) 时间——泄露自12月6日凌晨1时11分至8日早上6时24分，约53小时（Newsis、韩民族日报、亚洲经济称约53小时；韩联社、The Elec 称约51小时）；9日晚8时知悉（Newsis，距开始约91小时；韩联社称9日下午）；11日上午11时52分申报（Newsis），距知悉约40小时；个人信息保护委员会23日开始调查；27日公开资料；28日国会讨论会。(3) 泄露项目——姓名加手机号145条、无姓名手机号830条、公司电话642条、应答者姓名7条、账户 ID 1条，合计1,625条（手机号975个）。韩联社与 The Elec 将应答者姓名记为1条。条数是记录数而非人数，受害人数尚未确定。(4) 应对——12月8日更换被滥用账户证书并删除原有15个证书（Newspim、亚洲经济等）；9日引入应用账户管控；10日阻断外部 IP 登录；运营用私钥改为社内统制环境生成和保管；对合作公司进行安全审计与培训。申报书写9日知悉却写8日更换证书，时间相差一天。(5) Clocus——12月4日自身业务系统遭入侵，营销活动联系文件（姓名、邮箱、电话）疑似流出；已阻断可疑账户、更改密码、收回令牌并启用多因素认证。是否同一攻击者尚未确认；Clocus 承认侵入并道歉，但对其他客户是否受害未作回答（Newsis，12月28日）。(6) 未确认与局限——截至12月28日未确认半导体设计资料或晶圆厂系统入侵等国家核心技术外泄；黑客身份不明；受害人数未定；三星电子对 Senmoney 12月28日的9项质询在12月30日期限前未作答，称等待 KISA 调查结果；截至2027年1月1日 PIPC 与 KISA 调查仍在进行。(7) 法令——施行令第40条（知悉后72小时内申报；1,000名以上、敏感信息/唯一识别信息、外部非法访问之一；2026年9月10日修订）；施行令第39条通知72小时；第39条之2、第39条之3新设泄露可能性通知（2026年9月11日施行）；法第26条第4款委托方监督义务；法第64条之2第1款罚款为总营收3%以下（难以计算时20亿韩元以下），第5项委托管理监督培训疏忽，第9项泄露（已尽第29条安全措施的除外）；第2款（2026年3月10日新设，9月11日施行）三年内重复或故意重大过失致1,000万人以上受害，10%以下（50亿韩元以下）；未申报过怠料3,000万韩元以下（法第75条，PIPC 指引）；2026年12月29日施行令修订要求认证审查书面与现场并行、对发生申报事由的企业现场审查时技术人员同行；ISMS-P 强制化自2027年7月1日施行。(8) 先例与统计——首尔CC（委托方）罚款5,310万韩元、汉阳CC 1亿4,800万韩元（2025年10月23日，向8万7,923名会员发垃圾短信）；农村振兴厅1亿6,800万韩元、国立农业科学院2,310万韩元、Misotech 8,250万韩元（2026年5月28日，约57万5千余条，仅收无资料保留确认书）；友利银行与 Blocko 1万7,551名昵称与关联信息，2025年9月前后泄露，2026年6月30日知悉（TechM）；2026年1至10月泄露申报1,019件，2025年全年447件（国会新闻ON）；MetaM 客户150家，三星火灾18条，Air Premia 两台服务器无日志（Daily Secu）；SK Shieldus 云 LMS 供应链入侵，22家客户约240万条。(9) IBM《2026年数据泄露成本报告》——全球平均499万美元（+12%），供应链入侵为第二常见路径，平均496万美元，258天；供应链入侵成本增加22万7,250美元；证书生命周期管理工具降低20万5,265美元；密钥与密码管理不善增加19万8,933美元。(10) 编辑部计算——12月6日01:11至8日06:24约53小时13分；6日01:11至9日20:00约91小时；9日20:00至11日11:52约40小时；145+830=975；975+642+7+1=1,625。局限——受害人数、违法与否及罚款取决于调查结果；51与53小时、姓名1条与7条为各媒体表述差异。"
+    },
+    "cover": {
+      "label": "AI·科技 · 三星合作公司证书流出，53小时1,625条记录外泄",
+      "word": "53小时"
+    },
+    "body": "一张证书从三星电子半导体（DS）部门合作公司 Clocus 的源代码仓库中流出。从12月6日凌晨1时11分到8日早上6时24分，在约53小时里，这张证书打开了三星电子的办公云，黑客下载了包含职员联系方式等1,625条个人信息的文件（Newsis、韩民族日报，2026年12月27日至28日）。但三星电子在访问结束后的第二天晚上才察觉，向监管机构申报则在知悉两天后的12月11日上午11时52分。打开这家在韩国安全投入最多的大门的，不是它自己的网络，而是合作公司仓库里的一把钥匙。\n\n![黄昏时分的写字楼办公室，窗外是城市楼群。透过玻璃隔断，IT 办公室的显示器上显示着代码，黑色服务器机柜亮着绿色指示灯。一名抱着笔记本电脑的人站在玻璃门口向内张望，前景桌面的键盘旁放着一张员工证。显示器和墙面没有可读文字或公司标识。](assets/img/articles/samsung-ds-supplier-cert-53h-1625-20270101.jpg)\n\n## 一张证书让云打开了53小时\n\n据国会政务委员会祖国革新党议员金亨延（Kim Hyeong-yeon）办公室12月27日从个人信息保护委员会（PIPC）获得并公开的资料，以及三星电子提交的申报书，黑客先攻破 DS 部门合作公司 Clocus 的源代码仓库，窃取了可访问三星电子系统的证书。随后用该证书通过账户认证，进入微软 Entra ID 和 SharePoint，从 OneDrive 下载了名为「Book9.csv」的文件。文件中含有社内视频会议服务「Knox Meeting」的故障处理记录以及职员联系方式等个人信息（Newsis，12月28日）。\n\nClocus 是韩国一家云计算专业企业，基于微软 Azure 为企业提供云的引进、构建、运营管理、访问控制和故障应对服务。就是这样一家公司的源代码仓库里放着客户的系统出入证，仓库被攻破后出入证也一并流出。Newsis 报道称，三星电子表示「合作公司 Clocus 的源代码仓库被黑，系统访问证书泄露」。Clocus 承认遭入侵并道歉，但对具体的入侵经过以及其他客户是否受害拒绝回答。\n\n三星电子的善后措施接踵而至。根据申报书，公司在12月8日将被滥用的账户证书换为新证书，删除了原有的15个证书，并停止了受影响的应用程序服务。9日加入了可实时发现短时间内反复认证尝试或异常地点登录的「应用账户管控服务」，10日阻止了通过外部 IP 的登录。公司还将运营用私钥改为只能在公司内部控制环境中生成和保管，并对泄露证书的合作公司进行了安全审计和培训（亚洲经济、韩联社，12月27日）。\n\n| 日期与时间 | 发生的事情 | 来源 |\n| --- | --- | --- |\n| 12月4日 | Clocus 自身业务系统遭异常访问，营销活动联系文件疑遭泄露 | Newsis |\n| 12月6日凌晨1时11分 | 黑客开始未经授权访问三星电子办公云 | Newsis |\n| 12月8日早上6时24分 | 访问结束（约53小时）。三星电子更换被滥用证书、删除原有15个证书 | Newsis、亚洲经济 |\n| 12月9日晚8时 | 三星电子知悉泄露（距开始约91小时）；引入应用账户管控服务 | Newsis、Newspim |\n| 12月10日 | 阻止通过外部 IP 的登录 | 韩联社 |\n| 12月11日上午11时52分 | 向个人信息保护委员会申报泄露 | Newsis |\n| 12月23日 | 个人信息保护委员会开始调查 | 个人信息保护委员会答复 |\n| 12月27日 | 金议员办公室公开向委员会取得的资料 | 韩联社 |\n| 12月28日 | 国会「委托个人信息监督标准」讨论会；Clocus 道歉 | Newsis、国会新闻ON |\n\n申报书里有一处时间对不上。公司既写9日晚8时知悉泄露，又写证书更换和删除发生在前一天的8日。泄露时长各方说法也略有出入：Newsis、韩民族日报、亚洲经济称约53小时，韩联社与 The Elec 称约51小时。知悉时点，韩联社写9日下午，Newsis 写9日晚8时。\n\n## 1,625条由975个手机号码和642个公司号码构成\n\n拆开来看，泄露的手机号码为975个，公司电话号码为642个。手机号码中有145个附带姓名，830个不含姓名。再加上应答者姓名7条和账户 ID 1条，合计1,625条（Newspim、Newsis、亚洲经济，12月27日至29日）。韩联社与 The Elec 把应答者姓名记为1条，各媒体存在差异，但合计1,625条是共同的。\n\n| 项目 | 条数 | 说明 |\n| --- | --- | --- |\n| 姓名加手机号码 | 145条 | 可直接用于冒充短信和电话的组合 |\n| 无姓名的手机号码 | 830条 | 仅有号码也可成为钓鱼短信的目标 |\n| 公司电话号码 | 642条 | 可能被用于冒充职员的语音诈骗 |\n| 应答者姓名 | 7条 | 部分媒体记为1条 |\n| 账户 ID | 1条 | 可能被用于盗取账户的尝试 |\n| 合计 | 1,625条 | 是泄露项目（记录）数，不是人数 |\n\n条数不等于人数。同一个人的号码可能出现多次，个人信息保护委员会和韩国互联网振兴院（KISA）尚未确定受害人数。三星电子12月11日提交给委员会的申报书按项目列明泄露条数；公司表示已通过电子邮件和短信向当事人告知泄露事实、防止二次受害的注意事项和权利救济程序（Newspim，12月29日）。\n\n这次已确认的是以联系方式为主的个人信息和错误处理记录文件。截至12月28日，尚未确认半导体设计资料或晶圆厂系统入侵等国家核心技术直接外泄，三星电子也表示不含半导体技术相关信息（朝鲜Biz，12月28日）。不过，错误处理记录这类业务流程中自动积累的运营日志里混有姓名和号码，说明企业并未当作「个人信息文件」管理的地方同样留存着个人信息。\n\n三星电子因合作公司而被入侵并非首次。据亚洲经济报道，2025年3月底，运营三星电子德国服务中心的合作公司 Spectos 的员工账户被利用，约27万条客户信息流出并在网上传播。1,625条从规模看不算大事故。问题不在规模，而在路径：委托合同交出去的一家公司的仓库，直接通过了大型企业的认证关口。\n\n## 法律规定72小时，监督失职上限为营收的3%\n\n法律的时钟从「知悉之时」起算。个人信息保护法施行令第40条规定，发生1,000名以上信息主体的个人信息泄露、敏感信息或唯一识别信息泄露，或因外部非法访问导致个人信息泄露之一时，须在知悉之时起72小时内向保护委员会或 KISA 申报。三者只要命中一项即属申报对象。三星电子于12月9日晚8时知悉，11日上午11时52分申报，距知悉约40小时，在期限之内（编辑部计算）。\n\n通知信息主体的期限同样是72小时。施行令第39条规定自得知泄露起72小时内通知，第39条之2和第39条之3自2026年9月11日起新设了「泄露可能性通知」：即使发生了非法访问但难以确定具体是谁的信息，也须自知悉之时起72小时内告知。漏报的，依个人信息保护法第75条处3,000万韩元以下罚款（个人信息保护委员会指引）。\n\n企业更在意的是罚款。个人信息保护法第64条之2第1款规定，在依第5项对受托方的管理、监督或培训疏忽导致受托方违法，或依第9项发生个人信息泄露的情形下，可在不超过总营收3%的范围内处以罚款；营收为零或难以计算时，上限为20亿韩元。2026年3月10日修订、9月11日起施行的第2款，将三年内重复同一违法或故意、重大过失造成1,000万人以上受害时的上限提高至营收的10%（难以计算时50亿韩元）（个人信息保护委员会新闻稿，2026年9月10日）。\n\n| 区分 | 标准 | 期限与上限 | 依据 |\n| --- | --- | --- | --- |\n| 泄露申报 | 1,000名以上、敏感信息或唯一识别信息、外部非法访问之一 | 知悉之时起72小时 | 施行令第40条 |\n| 通知信息主体 | 确认泄露时 | 知悉之时起72小时 | 施行令第39条 |\n| 泄露可能性通知 | 疑似非法访问但难以确定信息主体等 | 知悉之时起72小时 | 法第34条第2款、施行令第39条之2 |\n| 未申报 | 应申报而未申报 | 罚款3,000万韩元以下 | 法第75条 |\n| 委托方监督失职 | 对受托方培训、检查疏忽致其违法 | 营收的3%以下（难计算时20亿韩元） | 法第64条之2第1款第5项 |\n| 重复或故意重大过失大规模泄露 | 三年内重复或1,000万人以上受害 | 营收的10%以下（难计算时50亿韩元） | 法第64条之2第2款 |\n\n制度还在朝更严的方向走。2026年12月29日施行的施行令修订，把个人信息保护认证审查及后续审查改为书面与现场并行，并允许对发生泄露申报事由的企业进行现场审查时配备具备资格的技术人员。个人信息保护委员会还预告，高风险领域的 ISMS-P 认证强制化将于2027年7月1日起施行。\n\n## 委托方也被罚款，但监督标准却是空白\n\n对委托方的处罚已有先例。个人信息保护委员会2025年10月对委托会员信息的首尔乡村俱乐部（Seoul CC）以受托方管理监督疏忽为由罚款5,310万韩元，对受托方汉阳乡村俱乐部（Hanyang CC）以违反安全措施为由罚款1亿4,800万韩元。该事故中，带有赌博网站链接的垃圾短信被发送给8万7,923名会员。2026年5月，农村振兴厅因受托企业 Misotech 的存储设备泄露约57万5千余条（含重复）信息，被罚款1亿6,800万韩元。该机构在项目结束后只收到了「无资料保留确认书」，未确认实际是否销毁；Misotech 则把个人信息违规存放在可从外部访问的存储设备上。\n\n纸面上的确认书代替不了实质检查的例子还有。TechM 2026年12月28日报道，友利银行在委托项目后收到了再受托方 Blocko 的销毁确认书，但2025年9月前后因 Blocko 员工过失，1万7,551名客户的昵称和关联信息（CI）外泄，友利银行直到约9个月后的2026年6月30日才得知。\n\n事故数量本身也在增加。据个人信息保护委员会统计，2026年1月至10月受理的个人信息泄露申报为1,019件，是2025年全年447件的两倍以上（国会新闻ON，12月28日）。去年11月，AI 客服委托企业 MetaM 被攻破，损害扩散到 Coinone、Bungaejangter、MegaMGC 咖啡等约10家客户公司。MetaM 为约150家企业（200余个客服中心）代运营咨询业务。Coinone 公告称咨询过程中收到的居民登录号码和银行账号也可能泄露；三星火灾（三星财产保险）起初接到「没有泄露」的通知，三周后在自身取证调查中确认18名客户的手机号码泄露（Daily Secu，12月2日）。Air Premia 的两台咨询相关服务器没有事故前后的访问记录，连是否泄露都无法判断。\n\n| 案例 | 时间 | 泄露规模 | 对委托方的处罚与措施 |\n| --- | --- | --- | --- |\n| 首尔CC、汉阳CC | 2025年10月处分 | 向8万7,923名会员发送垃圾短信 | 首尔CC罚款5,310万韩元 |\n| 农村振兴厅、Misotech | 2026年5月处分 | 约57万5千余条（含重复） | 农村振兴厅罚款1亿6,800万韩元，Misotech 8,250万韩元 |\n| 友利银行、Blocko | 2025年9月泄露，2026年6月知悉 | 1万7,551名昵称与关联信息 | 收到了销毁确认书，仍确认泄露 |\n| MetaM 客服委托 | 2026年11月 | Coinone 等约10家客户申报 | 受托方被黑，调查进行中 |\n| 三星电子、Clocus | 2026年12月 | 1,625条 | 个人信息保护委员会调查中 |\n\n问题在于，法律并没有写明「检查什么、怎么检查才算尽了监督义务」。在12月28日国会举行的「委托个人信息监督标准制定」讨论会上，发表报告的嘉泉大学法学院教授、个人信息纠纷调解委员会委员长崔庆真（Choi Kyung-jin）指出，「只要攻破一家专业受托方，效果等同于攻破数十、数百家企业」，并建议制定检查方法、周期、销毁确认程序等最低标准（TechM）。会上也有人指出，把责任集中压给委托方的现行结构造成控制权限与责任之间的失衡：个别委托方难以对全球云服务或大型 SaaS 企业进行细致监督。SK Shieldus 网络安全技术本部长李在宇（Lee Jae-woo）表示「几乎一年只检查一两次，而代码一直在变」，并举例说，云基学习管理系统供应链入侵导致22家客户公司约240万条信息泄露（国会新闻ON）。\n\n> 「就连我国在安全上投入最多的企业，面对合作公司的安全弱点也不安全。」\n> —— 国会政务委员会祖国革新党议员金亨延，2026年12月28日国会讨论会\n\n个人信息保护委员会表示正在推动立法，把改善劝告对象扩大到受托方和系统提供方。个人信息保护政策课长崔允贞（Choi Yun-jeong）表示，需要按处理规模、敏感度、受托方类型建立比例责任体系（财务新闻，12月28日）。但也有反对意见认为，强化受托方责任不能变成减轻委托方对消费者的责任。韩国消费者联盟秘书长郑智妍（Chung Ji-yeon）强调，应当是责任的扩张而非重新分配。金亨延议员表示，最晚将在2027年第一季度提出反映讨论内容的修订案。\n\n## 在我们公司的合同与代码仓库里该查的四件事\n\n三星电子事后采取的措辞，实际上也是其他企业通用的检查清单。关键不在于事故之后做了什么，而在于事故之前看过什么。Clocus 源代码仓库里的证书直接通过了三星电子的账户认证，一直触达文档共享平台和云文件。在这条链条的哪一环本该收窄权限或切断异常访问，是调查的核心。\n\n| 步骤 | 今天要确认的事 | 到哪里看 |\n| --- | --- | --- |\n| 1 | 列出并删除合作公司、开发商源代码仓库中属于本公司的访问证书、私钥、API 密钥 | 受托方仓库的机密信息扫描结果，委托合同中的安全措施条款 |\n| 2 | 确认运营用私钥由谁在哪里生成、保管，改为在公司内部控制环境生成和保管 | 证书签发与交付流程文件，云密钥管理控制台 |\n| 3 | 检查是否阻止外部 IP 登录、实时发现异常登录、使用短期凭证 | 微软 Entra ID 等账户日志与条件访问策略 |\n| 4 | 确认委托合同写明处理范围、安全措施、检查方法、周期与销毁确认程序 | 标准委托合同，隐私政策中的受托方公开 |\n| 5 | 确认知悉泄露后72小时内由谁申报、通知，以及访问日志保存期限 | 施行令第39条、第40条，事故应对手册 |\n\n海外数据说明这并非韩国独有。IBM《2026年数据泄露成本报告》把全球平均泄露成本定为499万美元，供应链入侵是第二常见的初始入侵路径。供应链入侵的平均成本为496万美元，识别与遏制耗时258天。IBM 把供应链入侵列为最能推高成本的因素（平均增加22万7,250美元），而证书生命周期管理工具平均降低20万5,265美元，秘密信息与密钥管理不善则增加19万8,933美元。更换和保管证书，是能用钱衡量的工作。\n\n本文数据依据2026年12月27日至31日公开的关于国会提交资料的报道、引用三星电子申报书的国内外报道、个人信息保护委员会新闻稿与法令以及 IBM 报告。截至2027年1月1日，个人信息保护委员会与 KISA 的调查仍在进行，是否违法或是否处以罚款尚未确定。受害人数、黑客身份，以及 Clocus 12月4日遭入侵与本次事故的关联仍未查明。泄露时长（51小时或53小时）与应答者姓名条数（1条或7条）各媒体表述不同，53小时、91小时、约40小时等数值是编辑部根据报道时点计算的。三星电子对 Senmoney 12月28日提出的9项质询在12月30日期限前未作答，并表示正在等待政府调查结果。\n\n### 常见问题\n\n**Q. 三星电子的半导体技术资料也泄露了吗？**\nA. 截至2026年12月28日，尚未确认半导体设计数据或晶圆厂系统入侵等国家核心技术外泄。据报道，黑客下载的文件是含社内视频会议服务 Knox Meeting 故障处理记录的 CSV 文件，三星电子也表示不含半导体技术相关信息。但个人信息保护委员会和韩国互联网振兴院的调查仍在进行。\n\n**Q. 1,625条意味着1,625名受害者吗？**\nA. 不是。1,625条是泄露的项目（记录）数，与人数不同，是姓名加手机号码145条、无姓名手机号码830条、公司电话642条、应答者姓名7条、账户 ID 1条的合计。同一个人的号码可能重复出现，受害人数监管机构也尚未确定。\n\n**Q. 申报是否迟了？**\nA. 没有。三星电子12月9日晚8时知悉，11日上午11时52分申报，距知悉约40小时，在法定72小时之内。但泄露从6日凌晨1时11分开始到9日晚上约91小时未被发现。公司申报书写的是知悉前一天的8日已更换证书，这一时间顺序是调查需要确认的部分。\n\n**Q. 合作公司被黑，三星电子也会被罚吗？**\nA. 视调查结果可能被罚。个人信息保护法第26条第4款规定委托方须培训受托方并检查、监督其处理情况；第64条之2第1款第5项规定，疏于管理监督导致受托方违法的，可按总营收3%以下（难以计算时20亿韩元以下）处以罚款。农村振兴厅（1亿6,800万韩元）和首尔乡村俱乐部（5,310万韩元）就曾因监督失职被罚款。\n\n**Q. 我们公司该先查什么？**\nA. 先查合作公司、开发商的源代码仓库里是否有本公司的系统访问证书或私钥。运营用私钥应在公司内部控制环境生成和保管，并检查外部 IP 登录阻断、异常登录实时发现，以及知悉泄露后72小时内申报与通知的程序。政府正在推动把受托方和系统提供方纳入改善劝告对象的法案，国会监督标准修订案预告在2027年第一季度提出。\n\n![图表：从12月4日 Clocus 遭入侵到12月28日国会讨论会的三星电子 DS 部门合作公司证书泄露时间线，1,625条泄露记录构成，8张关键数字卡片，以及2025年全年447件与2026年1至10月1,019件个人信息泄露申报数对比。](assets/img/articles/samsung-ds-supplier-cert-53h-1625-20270101-chart.png)",
+    "author": "Insight Brief 编辑部",
+    "authorRole": "AI·科技组"
+  },
+  "ja": {
+    "title": "協力会社の証明書1つで53時間 — サムスン半導体の1,625件が流出",
+    "deck": "サムスン電子の半導体（DS）部門にクラウドを提供する協力会社 Clocus のソースコードリポジトリから証明書が流出した。ハッカーはそれで業務用クラウドに53時間入り、役職員の連絡先など1,625件をダウンロードした。認知から2日後の12月11日に届け出、法定期限は72時間。委託先への監督を怠れば売上の3%以下、繰り返し違反なら10%以下の課徴金が科される。",
+    "summary": [
+      "サムスン電子DS部門の協力会社 Clocus のリポジトリから証明書が流出し、業務用クラウドが53時間開いた。",
+      "流出は役職員の連絡先など1,625件。半導体設計・ファブ資料の流出は確認されていない。",
+      "届け出は認知の2日後。委託先への監督を怠れば売上の3%、繰り返し違反なら10%以下の課徴金。"
+    ],
+    "tags": [
+      "サムスン電子",
+      "Clocus",
+      "DS部門",
+      "協力会社ハッキング",
+      "証明書流出",
+      "個人情報流出",
+      "個人情報保護委員会",
+      "委託監督",
+      "課徴金",
+      "72時間届出",
+      "1,625件",
+      "53時間",
+      "Knox Meeting",
+      "クラウドセキュリティ",
+      "2027年1月1日"
+    ],
+    "sources": [
+      {
+        "name": "聯合ニュース（オ・ギュジン）——サムスン電子DS部門の役職員個人情報流出…協力会社ハッキングの余波",
+        "date": "2026-12-27",
+        "url": "https://www.yna.co.kr/view/AKR20261227055200001",
+        "note": "サムスン電子が12月11日に届出；携帯975・会社電話642など1,625件（応対者氏名1件表記）；協力会社のソースコードリポジトリが破られ証明書を窃取；約51時間（6〜8日）、9日午後に認知；9日アプリアカウント監視・10日外部IP遮断；PIPC が23日に調査着手。"
+      },
+      {
+        "name": "ハンギョレ（ソ・ヘミ）——[単独] サムスン電子も破られた、半導体協力会社ハッキングの余波…個人情報1,625件流出",
+        "date": "2026-12-27",
+        "url": "https://www.hani.co.kr/arti/economy/economy_general/1293821.html",
+        "note": "約53時間；9日夜に認知・11日届出；証明書でアカウント認証を通り文書共有プラットフォームへ侵入；8日に証明書を交換・全削除、10日外部IPログイン遮断；運用用秘密鍵を社内生成・保管に；委託元の監督義務と課徴金；キム議員の発言。"
+      },
+      {
+        "name": "Newsis（パク・ウンビ）——サムスン、半導体協力会社ハッキングで1,600件余り流出…PIPC が調査着手",
+        "date": "2026-12-27",
+        "url": "https://www.newsis.com/view/NISX20261227_0003924981",
+        "note": "流出開始は12月6日未明1時11分ごろ；9日午後8時に確認・11日届出；項目は145・830・642・応対者氏名7件；安全措置義務の遵守状況を確認。"
+      },
+      {
+        "name": "Newsis（オ・ドンヒョン、パク・ウンビ）——Clocus が破られ2日後にサムスンも破られた…クラウドの安全が焦点",
+        "date": "2026-12-28",
+        "url": "https://www.newsis.com/view/NISX20261228_0003925772",
+        "note": "協力会社は Clocus（マイクロソフト Azure 基盤のクラウド専門企業）と確認；12月4日に Clocus 自身の業務システムが侵害され行事案内の連絡先ファイルが流出した疑い；Microsoft Entra ID・SharePoint にアクセス、OneDrive の「Book9.csv」（Knox Meeting の障害処理履歴）；6日午前1時11分〜8日午前6時24分の約53時間；9日午後8時に認知（約91時間後）；11日午前11時52分に届出；Clocus は謝罪し他の顧客への被害は回答を保留。"
+      },
+      {
+        "name": "アジュ経済（キム・ナユン）——サムスンの半導体協力会社まで破られた…証明書窃取で1,625件の情報流出",
+        "date": "2026-12-27",
+        "url": "https://www.ajunews.com/view/20261227173900203",
+        "note": "Knox Meeting のエラー処理記録ファイル；証明書15個を削除し問題のアプリを停止；2025年3月末、ドイツサービスセンターの協力会社 Spectos の従業員アカウントで顧客情報約27万件が流出。"
+      },
+      {
+        "name": "朝鮮Biz（チョン・ドゥヨン）——サムスン電子の半導体部門協力会社がハッキング…役職員の連絡先など流出",
+        "date": "2026-12-28",
+        "url": "https://biz.chosun.com/it-science/ict/2026/12/28/NBMQB5YMXZB7DAYOPGZCXN5YVU/",
+        "note": "マイクロソフトのクラウド；975・642・145；半導体技術関連情報は不含；9日認知・11日届出；KISA の調査待ち。"
+      },
+      {
+        "name": "Newspim（チョ・ミンギョ）——サムスン電子DS部門の協力会社がハッキング…PIPC が調査着手",
+        "date": "2026-12-29",
+        "url": "https://www.newspim.com/news/view/20261229000030",
+        "note": "項目は145・830・642・応対者氏名7・アカウントID1；マイクロソフトのクラウドのファイル1件；既存の証明書15個を削除；9日アプリアカウント監視・10日外部ログイン遮断；メール・SMSで通知；KISA の調査待ち。"
+      },
+      {
+        "name": "ビジネスポスト——サムスン電子、外部協力会社のハッキングで個人情報1,625件流出",
+        "date": "2026-12-28",
+        "url": "https://www.businesspost.co.kr/BP?command=article_view&num=455396",
+        "note": "項目145・830・642・7・1；証明書15個削除；キム・ヒョンヨン「個人情報の処理業務は委託できても監督の責任までは委託できない」。"
+      },
+      {
+        "name": "The Elec（sung ji on）——Samsung Electronics Reports Leak of 1,600 Employee Records After Supplier Hack",
+        "date": "2026-12-28",
+        "url": "https://www.thelec.net/news/articleView.html?idxno=16788",
+        "note": "約51時間；9日午後に認知；応対者氏名1件表記；PIPC が23日に調査・現場調査。"
+      },
+      {
+        "name": "京郷新聞（Kim Se-Hun、英語版）——More than 1,600 personal data records exposed at Samsung Electronics after supplier hack",
+        "date": "2026-12-27",
+        "url": "https://www.khan.co.kr/en/article/202612271759017",
+        "note": "1,625件・975・642・145（氏名付き）；53時間；9日認知・11日届出；証明書管理を社内生成・保管に。"
+      },
+      {
+        "name": "ZDNet コリア——キム・ヒョンヨン議員「委託個人情報、監督基準を作るべき」",
+        "date": "2026-12-28",
+        "url": "https://zdnet.co.kr/view/?no=20261228133313",
+        "note": "国会討論会；具体的な監督基準の不在；チェ・ギョンジンの提言（類型別の責任）；PIPC が改善勧告対象に受託者・システム提供者を加える法改正を推進；SKシールダスの常時点検；消費者団体の責任拡張。"
+      },
+      {
+        "name": "国会ニュースON（カン・セヨン）——個人情報保護討論会…「委託・受託の責任を再設計すべき」",
+        "date": "2026-12-28",
+        "url": "https://www.naon.go.kr/naon/articleList/contents.do?menuNo=2400006&storyId=8df79103-03ab-45a5-be85-4c9957494839",
+        "note": "2026年1〜10月の流出届出1,019件（2025年447件）；チェ・ギョンジンの発表；SKシールダスのイ・ジェウ：1社の侵害で30以上の機関、クラウドLMSサプライチェーン侵害で22社・約240万件とスパムの二次被害；チョン・ジヨンは責任の拡張を強調。"
+      },
+      {
+        "name": "TechM（イム・ギョンホ）——破棄確認書を受けても個人情報流出…政府、受託者の監督基準を見直し",
+        "date": "2026-12-28",
+        "url": "https://www.techm.kr/news/articleView.html?idxno=158714",
+        "note": "ウリ銀行・Blocko は破棄確認書を受領したが1万7,551人のニックネームと連結情報が2025年9月ごろ露出し2026年6月30日に認知；常時点検；PIPC が法改正を推進；ISMS-P 義務化は2027年；キム議員は遅くとも2027年第1四半期に改正案を提出予定。"
+      },
+      {
+        "name": "ファイナンシャルニュース（パク・チェヨン）——協力会社1社が破られるだけで連鎖流出…政府は協力会社も管理",
+        "date": "2026-12-28",
+        "url": "https://www.fnnews.com/news/202612281506390132",
+        "note": "PIPC のチェ・ユンジョン課長：改善勧告対象に受託者を含める法案を推進；MetaM 約150社；受託者の責任強化と消費者責任への懸念。"
+      },
+      {
+        "name": "デイリアン——[現場] サムスンも協力会社が破られれば無力…委託・受託は関与した分だけ責任を",
+        "date": "2026-12-28",
+        "url": "https://www.dailian.co.kr/news/view/1732630/",
+        "note": "チェ・ギョンジン：委託者も受託者も合理的な監督義務を負う；受託者の公開方法の改善；キム・ヒョンヨン「セキュリティに最も多く投資する企業でさえ協力会社の弱点の前では安全ではない」；高リスク分野の ISMS-P は2027年施行。"
+      },
+      {
+        "name": "Senmoney（カン・ジョンウク）——サムスン電子の協力会社の証明書が盗まれ…DS役職員情報1,625件が流出",
+        "date": "2026-12-31",
+        "url": "https://www.senmoney.co.kr/news/100690",
+        "note": "12月28日に9項目を質問し12月30日の期限まで未回答；28日時点で国家核心技術の流出は未確認；PIPC と KISA が協力会社の証明書保管形態とサムスンの内部アクセス統制の欠陥を調査。"
+      },
+      {
+        "name": "データシグナル（チェ・フンシク）——サムスン電子、協力会社が破られ役職員情報1,625件流出…53時間でなぜ翌日に気づいたか",
+        "date": "2026-12-30",
+        "url": "https://datasignal.kr/news/news-20261230-1625-53-8aadbc51",
+        "note": "流出開始から届出まで5日；証明書15個削除；委託元への課徴金の可能性；届出書の8日の証明書交換が9日夜の認知より1日早い食い違い。"
+      },
+      {
+        "name": "Boan News（カン・ヒョンジュ）——「AIコールセンター」MetaM のハッキング、病院など150社のサプライチェーン脅威",
+        "date": "2026-11-16",
+        "url": "https://www.boannews.com/news/articleView.html?idxno=147307",
+        "note": "MetaM は11月12日午前6時30分の障害で気づく；150社の顧客；Coinone・ポンゲジャンタが流出を公告；Coinone は住民登録番号・口座番号など11項目の可能性。"
+      },
+      {
+        "name": "聯合ニュース——MetaM の顧客相談システムがハッキング…電話番号・相談内容の流出を確認",
+        "date": "2026-11-14",
+        "url": "https://www.yna.co.kr/view/AKR20261114049400017",
+        "note": "11月12日午前6時3分のサービス障害で気づく；13日に KISA へ届出；電話番号や相談の対話が無断で閲覧・持ち出された疑い。"
+      },
+      {
+        "name": "デイリーシキュ（キル・ミンゴン）——MetaM のハッキングで金融・航空・教育・流通に被害拡大…コールセンター委託の安全管理が焦点",
+        "date": "2026-12-02",
+        "url": "https://www.dailysecu.com/news/articleView.html?idxno=209912",
+        "note": "サムスン火災の顧客18人の携帯番号流出（当初は流出なしと通告、約3週間後に確認）；エアプレミアの2サーバーに接続記録なし；ポンゲジャンタ49件、メガMGCコーヒー30件。"
+      },
+      {
+        "name": "個人情報保護委員会 報道資料——個人情報流出の事前予防・被害救済強化のための法・施行令・告示、9月11日施行",
+        "date": "2026-09-10",
+        "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=&nttId=12459",
+        "note": "2026年3月改正法・施行令が9月11日施行；懲罰的課徴金は総売上の10%以内；流出可能性の通知を導入；流出通知項目を拡大；ISMS-P 義務化の施行令は2027年7月1日までに別途推進。"
+      },
+      {
+        "name": "個人情報保護委員会 報道資料——安全措置と受託者監督義務に違反した5機関・企業を制裁",
+        "date": "2026-05-28",
+        "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12121",
+        "note": "行政安全部に課徴金2億7,300万ウォンなど；農村振興庁・国立農業科学院・国立畜産科学院・Misotech：約57万5,000件（重複含む）流出；農村振興庁1億6,800万ウォン、国立農業科学院2,310万ウォン、Misotech 8,250万ウォン；資料不保有確約書のみ受領・破棄未確認；外部IPから到達可能なNAS、ID・パスワードだけでアクセス可能。"
+      },
+      {
+        "name": "個人情報保護委員会 報道資料——流出事故で委託者・受託者の双方に課徴金",
+        "date": "2025-10-23",
+        "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=11522",
+        "note": "ハニャンCC 1億4,800万ウォン・過怠料1,230万ウォン；ソウルCC 5,310万ウォン・過怠料990万ウォン；会員8万7,923人（ソウル70,166・ハニャン17,757）にスパムSMS；ソウルCC は受託者の管理監督を怠り処理方針も不正確。"
+      },
+      {
+        "name": "個人情報保護委員会——個人情報流出届出の案内",
+        "date": "2026",
+        "url": "https://pipc.go.kr/np/default/page.do?mCode=D030040000",
+        "note": "届出基準：1,000人以上、機微情報・固有識別情報、外部からの不正アクセス；72時間以内；未届け出は法第75条第2項第18号により過怠料3,000万ウォン以下。"
+      },
+      {
+        "name": "国家法令情報センター——個人情報保護法第64条の2（課徴金の賦課）[2026年9月11日施行]",
+        "date": "2026-03-10",
+        "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1020398647",
+        "note": "第1項：総売上の3%を超えない課徴金（算定困難なら20億ウォン以下）；第1項第5号は委託の管理・監督・教育の怠慢、第9号は流出（第29条の安全措置を尽くした場合は除く）；第2項（2026年3月10日新設）：繰り返しまたは故意・重大な過失で1,000万人以上への被害なら10%以内（50億ウォン）。"
+      },
+      {
+        "name": "国家法令情報センター——個人情報保護法施行令第40条（個人情報流出等の届出）[2026年12月29日施行]",
+        "date": "2026-12-29",
+        "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1027192393",
+        "note": "知った時から72時間以内に届出；1,000人以上、機微情報・固有識別情報、外部からの不正アクセス；保護委員会または KISA へ；2026年9月10日改正。"
+      },
+      {
+        "name": "国家法令情報センター——個人情報保護法[2026年9月11日施行] 法律第21445号",
+        "date": "2026-03-10",
+        "url": "https://www.law.go.kr/LSW/lsInfoR.do?ancYnChk=0&chrClsCd=010202&efYd=20260911&efYn=Y&lsiSeq=289537&nwJoYnInfo=Y",
+        "note": "第26条第4項の委託元による教育・点検・監督義務；第34条の通知・届出；第34条の2；第75条の過怠料。"
+      },
+      {
+        "name": "IBM——Cost of a Data Breach Report 2026",
+        "date": "2026",
+        "url": "https://www.ibm.com/reports/data-breach",
+        "note": "世界平均499万ドル（+12%）；サプライチェーン侵害は2番目に多い初期経路で平均496万ドル、特定・抑止に258日；最大のコスト増要因はサプライチェーン侵害 +22万7,250ドル；証明書ライフサイクル管理ツール −20万5,265ドル；秘密情報・鍵の管理不備 +19万8,933ドル；IAM −22万5,622ドル。"
+      }
+    ],
+    "factCheck": {
+      "title": "ファクトチェックと出典",
+      "note": "2026年12月27日に国会政務委員会の祖国革新党キム・ヒョンヨン議員室が個人情報保護委員会（PIPC）から提出を受けて公開した資料、サムスン電子が12月11日に提出した届出書を引用した国内外の報道（聯合ニュース、ハンギョレ、Newsis、アジュ経済、Newspim、朝鮮Biz、The Elec、京郷新聞）、個人情報保護委員会の報道資料、国家法令情報センターの法令原文、IBM の報告書で確認した：(1) 経路——DS部門の協力会社 Clocus（Microsoft Azure 基盤のクラウド専門企業）のソースコードリポジトリが破られ、サムスン電子の接続証明書を窃取、アカウント認証を通り、マイクロソフト Entra ID と SharePoint にアクセスし、OneDrive の「Book9.csv」（Knox Meeting の障害処理履歴と個人情報）をダウンロード（Newsis、12月28日）。(2) 時刻——流出は12月6日午前1時11分から8日午前6時24分の約53時間（Newsis・ハンギョレ・アジュ経済は約53時間、聯合ニュース・The Elec は約51時間）；認知は9日午後8時（Newsis、開始から約91時間後。聯合ニュースは9日午後）；届け出は11日午前11時52分（Newsis）で認知から約40時間；PIPC の調査着手は23日、議員室の資料公開は27日、国会討論会は28日。(3) 流出項目——氏名と携帯番号145件、氏名なしの携帯番号830件、会社の電話番号642件、応対者氏名7件、アカウントID1件の合計1,625件（携帯番号975個）。聯合ニュースと The Elec は応対者氏名を1件と表記。件数はレコード数で人数とは異なり、被害人数は未確定。(4) 対応——12月8日に悪用されたアカウントの証明書を交換し既存の証明書15個を削除（Newspim・アジュ経済など）；9日にアプリアカウント監視を導入；10日に外部IPからのログインを遮断；運用用の秘密鍵を社内の統制環境で生成・保管するよう指針を強化；協力会社に実査と教育。届出書は認知を9日、証明書の交換を8日と記し1日のずれがある。(5) Clocus——12月4日に自社の業務システムが不正アクセスを受け、マーケティング行事案内用の連絡先ファイル（氏名・メール・電話）の流出が疑われる。疑わしいアカウントの遮断、パスワード変更、トークン失効、多要素認証を実施。同じ攻撃者かは未確認。Clocus は侵入を認めて謝罪したが、他の顧客の被害については回答を保留（Newsis、12月28日）。(6) 未確認・限界——12月28日時点で半導体設計データやファブシステム侵入などの国家核心技術の流出は未確認、ハッカーの正体は不明、被害人数は未確定。サムスン電子は Senmoney の12月28日の9項目の質問に12月30日の期限まで答えず、KISA の調査結果を待っていると述べた。2027年1月1日時点で PIPC と KISA の調査は進行中。(7) 法令——施行令第40条（知った時から72時間以内の届出；1,000人以上、機微情報・固有識別情報、外部からの不正アクセスのいずれか。2026年9月10日改正）；施行令第39条の通知72時間；第39条の2・第39条の3で流出可能性の通知を新設（2026年9月11日施行）；法第26条第4項の委託元の監督義務；法第64条の2第1項の課徴金は総売上の3%以下（算定困難なら20億ウォン以下）で、第5号は委託の管理・監督・教育の怠慢、第9号は流出（第29条の安全措置を尽くした場合は除く）；第2項（2026年3月10日新設、9月11日施行）は3年以内の繰り返しまたは故意・重大な過失で1,000万人以上への被害なら10%以下（50億ウォン以下）；未届け出は過怠料3,000万ウォン以下（法第75条、PIPC の案内）；2026年12月29日施行の施行令改正で認証審査の書面・現場併行と、届出事由が生じた企業の現場審査への技術人材同行を明記；ISMS-P の義務化は2027年7月1日施行予定。(8) 先例・統計——ソウルCC（委託元）に課徴金5,310万ウォン、ハニャンCCに1億4,800万ウォン（2025年10月23日、会員8万7,923人にスパムSMS）；農村振興庁1億6,800万ウォン、国立農業科学院2,310万ウォン、Misotech 8,250万ウォン（2026年5月28日、約57万5,000件、資料不保有確約書のみ受領）；ウリ銀行・Blocko は1万7,551人のニックネームと連結情報が2025年9月ごろ流出し2026年6月30日に認知（TechM）；2026年1〜10月の流出届出1,019件に対し2025年通年447件（国会ニュースON）；MetaM の顧客150社、サムスン火災18件、エアプレミア2台のサーバーにログなし（デイリーシキュ）；SKシールダスのクラウドLMSサプライチェーン侵害で22社・約240万件。(9) IBM「データ侵害コスト報告書2026」——世界平均499万ドル（+12%）、サプライチェーン侵害は2番目に多い経路で平均496万ドル・258日；サプライチェーン侵害のコスト増+22万7,250ドル、証明書ライフサイクル管理ツール−20万5,265ドル、秘密情報・鍵の管理不備+19万8,933ドル。(10) 編集部計算——12月6日01:11〜8日06:24は約53時間13分、6日01:11〜9日20:00は約91時間、9日20:00〜11日11:52は約40時間；145+830=975、975+642+7+1=1,625。限界——被害人数・違法性・課徴金は調査結果で変わり、51時間と53時間、氏名1件と7件は媒体による表記の違い。"
+    },
+    "cover": {
+      "label": "AI・テック · サムスン協力会社の証明書1つ、53時間で1,625件が流出",
+      "word": "53時間"
+    },
+    "body": "サムスン電子の半導体（DS）部門にクラウドサービスを提供する協力会社 Clocus のソースコードリポジトリから、証明書が1つ流出した。その証明書は12月6日午前1時11分から8日午前6時24分までの約53時間、サムスン電子の業務用クラウドを開き、ハッカーは役職員の連絡先など個人情報1,625件が入ったファイルをダウンロードした（Newsis・ハンギョレ、2026年12月27〜28日）。だがサムスン電子が気づいたのはアクセスが終わった翌日の夜で、当局への届け出は知った2日後の12月11日午前11時52分だった。韓国で最も安全に投資しているとされる企業の扉を開けたのは、自社のネットワークではなく協力会社のリポジトリにあった鍵だった。\n\n![夕暮れのオフィス。窓の外に高層ビルが並び、ガラス越しに見えるIT室のモニターにはコードが並び、黒いサーバーラックの緑のランプが点いている。ノートパソコンを抱えた人がガラスのドアの前に立ち中をのぞき込み、手前の机のキーボードの横に社員証が置かれている。モニターや壁に読める文字や会社のロゴはない。](assets/img/articles/samsung-ds-supplier-cert-53h-1625-20270101.jpg)\n\n## 証明書1つが53時間クラウドを開けた\n\n国会政務委員会の祖国革新党キム・ヒョンヨン（Kim Hyeong-yeon）議員室が12月27日、個人情報保護委員会（PIPC）から提出を受けて公開した資料と、サムスン電子が提出した届出書によると、ハッカーはまずDS部門の協力会社 Clocus のソースコードリポジトリを破り、サムスン電子のシステムに接続できる証明書を盗んだ。その証明書でアカウント認証を通り抜け、マイクロソフトの Entra ID と SharePoint にアクセスし、OneDrive にあった「Book9.csv」というファイルをダウンロードした。ファイルには社内ビデオ会議サービス「Knox Meeting（ノックスミーティング）」の障害処理履歴と、役職員の連絡先などの個人情報が含まれていた（Newsis、12月28日）。\n\nClocus はマイクロソフト Azure を基盤に、企業のクラウド導入・構築・運用管理、アクセス制御、障害対応を請け負う韓国のクラウド専門企業だ。その会社のソースコードリポジトリに顧客システムの入館証が入っており、リポジトリが破られると入館証もそのまま渡った。Newsis はサムスン電子が「協力会社 Clocus のソースコードリポジトリがハッキングされ、システム接続用の証明書が流出した」と述べたと伝えた。Clocus は侵入を認めて謝罪したが、具体的な侵入手口や他の顧客への被害の有無については回答を保留した。\n\nサムスン電子の事後対応は素早かった。届出書によると、会社は12月8日に悪用されたアカウントの証明書を新しい証明書に交換し、既存の証明書15個をすべて削除して問題のアプリサービスを止めた。9日には短時間に繰り返される認証試行や普段と違う場所からのログインをリアルタイムで捉える「アプリアカウント監視サービス」を導入し、10日には外部IPからのログインを遮断した。運用用の秘密鍵は今後、社内の統制された環境でのみ生成・保管するよう指針を改め、証明書が流出した協力会社に対してセキュリティ実査と教育を行った（アジュ経済・聯合ニュース、12月27日）。\n\n| 日時 | 起きたこと | 出所 |\n| --- | --- | --- |\n| 12月4日 | Clocus 自身の業務システムに不正アクセス。マーケティング行事案内用の連絡先ファイル流出の疑い | Newsis |\n| 12月6日午前1時11分 | ハッカーがサムスン電子の業務用クラウドへの不正接続を開始 | Newsis |\n| 12月8日午前6時24分 | 接続終了（約53時間）。悪用された証明書を交換し既存の証明書15個を削除 | Newsis・アジュ経済 |\n| 12月9日午後8時 | サムスン電子が流出を認知（開始から約91時間後）。アプリアカウント監視を導入 | Newsis・Newspim |\n| 12月10日 | 外部IPからのログインを遮断 | 聯合ニュース |\n| 12月11日午前11時52分 | 個人情報保護委員会に流出を届け出 | Newsis |\n| 12月23日 | 個人情報保護委員会が調査に着手 | 個人情報保護委員会の回答 |\n| 12月27日 | キム議員室が委員会提出資料を公開 | 聯合ニュース |\n| 12月28日 | 国会「委託個人情報の監督基準」討論会。Clocus が謝罪 | Newsis・国会ニュースON |\n\n届出書には時間の食い違いが1か所ある。会社は流出を9日午後8時に認知したと書きながら、証明書の交換と削除はその前日の8日に行ったと書いている。流出期間も Newsis・ハンギョレ・アジュ経済は約53時間、聯合ニュースと The Elec は約51時間と伝え、媒体によって少しずつ違う。認知の時点について、聯合ニュースは9日午後、Newsis は9日午後8時と記している。\n\n## 1,625件は携帯番号975個と社内番号642個\n\n流出件数を分解すると、携帯電話番号が975個、会社の電話番号が642個だ。携帯番号のうち145個は氏名とともに、830個は氏名なしで流出した。これに応対者の氏名7件とアカウントID1件を加えると1,625件になる（Newspim・Newsis・アジュ経済、12月27〜29日）。聯合ニュースと The Elec は応対者氏名を1件と記しており媒体差があるが、合計1,625件は共通している。\n\n| 項目 | 件数 | 備考 |\n| --- | --- | --- |\n| 氏名と携帯電話番号 | 145件 | なりすましのSMS・電話にそのまま使える組み合わせ |\n| 氏名なしの携帯電話番号 | 830件 | 番号だけでもスミッシングの標的になる |\n| 会社の電話番号 | 642件 | 役職員を装った音声詐欺に悪用され得る |\n| 応対者の氏名 | 7件 | 媒体により1件と表記 |\n| アカウントID | 1件 | アカウント乗っ取りの試行に使われ得る |\n| 合計 | 1,625件 | 流出項目（レコード）数で、被害人数とは異なる |\n\n件数と人数は違う。同じ人の番号が複数回含まれている可能性があり、個人情報保護委員会と韓国インターネット振興院（KISA）はまだ被害人数を確定していない。サムスン電子が12月11日に個人情報保護委員会へ提出した届出書には項目別の件数が記され、会社は対象者にメールとSMSで流出の事実、二次被害を防ぐ注意事項、権利救済の手続きを知らせたと述べた（Newspim、12月29日）。\n\n今回確認されたのは連絡先を中心とする個人情報とエラー処理記録のファイルだ。12月28日時点で半導体設計資料やファブシステムへの侵入といった国家核心技術の直接流出は確認されておらず、サムスン電子も半導体技術関連の情報は含まれていなかったと述べた（朝鮮Biz、12月28日）。ただしエラー処理記録のように業務の過程で自動的に積み上がる運用ログに氏名と番号が混ざっていたことは、企業が「個人情報ファイル」として管理していない場所にも個人情報が残ることを示している。\n\nサムスン電子が協力会社を経由してハッキングにさらされたのは今回が初めてではない。アジュ経済によると、2025年3月末にもサムスン電子のドイツサービスセンターを運営していた協力会社 Spectos（スペクトス）の従業員アカウントを通じて顧客情報約27万件が流出し、ネット上に出回った。1,625件は規模だけを見れば大きな事故ではない。問題は規模ではなく、委託契約で任せた会社のリポジトリ1つが大企業の認証の関門をそのまま通った経路だ。\n\n## 法律は知ってから72時間、監督怠慢には売上の3%\n\n法律の時計は「知った時」から動く。個人情報保護法施行令第40条は、1,000人以上の情報主体に関する個人情報が流出した場合、機微情報・固有識別情報が流出した場合、外部からの不正アクセスにより個人情報が流出した場合のいずれかに当たれば、知った時から72時間以内に保護委員会または KISA へ届け出るよう定める。3つのうち1つでも当たれば届出対象だ。サムスン電子は12月9日午後8時に認知し、11日午前11時52分に届け出た。認知から約40時間で期限内だ（編集部計算）。\n\n情報主体への通知も72時間以内だ。施行令第39条は流出を知った時から72時間以内の通知を定め、第39条の2と第39条の3は2026年9月11日から「流出の可能性の通知」を新設した。不正アクセスがあったが誰の情報か特定しにくい場合でも、その事実を知った時から72時間以内に知らせなければならない。届け出を怠ると個人情報保護法第75条により3,000万ウォン以下の過怠料が科される（個人情報保護委員会の案内）。\n\n企業がより気にするのは課徴金だ。個人情報保護法第64条の2第1項は、同条第5号により受託者への管理・監督や教育を怠って受託者が法に違反した場合、第9号により個人情報が流出した場合、総売上の3%を超えない範囲で課徴金を科すことができると定める。売上がないか算定が困難な場合は20億ウォンが上限だ。2026年3月10日に改正され9月11日から施行された第2項は、3年以内の同じ違反の繰り返しや故意・重大な過失による1,000万人以上の被害の場合、上限を売上の10%（算定困難なら50億ウォン）に引き上げた（個人情報保護委員会報道資料、2026年9月10日）。\n\n| 区分 | 基準 | 期限・上限 | 根拠 |\n| --- | --- | --- | --- |\n| 流出の届出 | 1,000人以上、機微情報・固有識別情報、外部からの不正アクセスのいずれか | 知った時から72時間 | 施行令第40条 |\n| 情報主体への通知 | 流出を確認した時 | 知った時から72時間 | 施行令第39条 |\n| 流出可能性の通知 | 不正アクセスが疑われるが情報主体を特定しがたい場合など | 知った時から72時間 | 法第34条第2項・施行令第39条の2 |\n| 未届け出 | 届出対象なのに届け出ない | 過怠料3,000万ウォン以下 | 法第75条 |\n| 委託先の監督怠慢 | 受託者の教育・点検を怠り受託者が法に違反 | 売上の3%以下（算定困難なら20億ウォン） | 法第64条の2第1項第5号 |\n| 繰り返し・故意重大過失の大規模流出 | 3年以内の繰り返しまたは1,000万人以上への被害 | 売上の10%以下（算定困難なら50億ウォン） | 法第64条の2第2項 |\n\n制度はむしろ厳しくなる方向に動いている。2026年12月29日に施行された施行令の改正は、個人情報保護認証の審査と事後管理審査を書面と現場の併行に改め、流出の届出事由が生じた企業を現場審査する際には資格を持つ技術人材が同行できるようにした。個人情報保護委員会は高リスク分野の ISMS-P 認証義務化も2027年7月1日の施行を予定している。\n\n## 委託した会社も課徴金を払う、だが基準がない\n\n委託元まで制裁した例はすでにある。個人情報保護委員会は2025年10月、会員情報を委託したソウルカントリークラブ（Seoul CC）に受託者の管理・監督怠慢を理由に課徴金5,310万ウォンを、受託者のハニャンカントリークラブ（Hanyang CC）には安全措置義務違反で1億4,800万ウォンを科した。会員8万7,923人にギャンブルサイトのリンク入りスパムSMSが送られた事故だった。2026年5月には農村振興庁が、受託企業 Misotech（ミソテック）の記憶装置から約57万5,000件（重複含む）が流出した事故で課徴金1億6,800万ウォンを受けた。機関は事業終了後に「資料不保有確約書」だけを受け取り、実際の破棄を確認しておらず、Misotech は外部からアクセス可能な記憶装置に個人情報を無断で保管していた。\n\n書面の確認書が実質的な点検の代わりにならなかった例もある。TechM は2026年12月28日の報道で、ウリ銀行が委託事業の後に再受託者の Blocko（ブロコ）から破棄確認書を受け取っていたにもかかわらず、2025年9月ごろに Blocko 社員の過失で顧客1万7,551人のニックネームと連結情報（CI）が外部に露出し、ウリ銀行は約9か月後の2026年6月30日まで気づかなかったと伝えた。\n\n事故件数自体も増えている。個人情報保護委員会によると、2026年1月から10月までに受け付けた個人情報流出の届出は1,019件で、2025年の年間全体447件の2倍を超える（国会ニュースON、12月28日）。昨年11月には AI 顧客相談の委託会社 MetaM（メタエム）が破られ、Coinone（コインウォン）・ポンゲジャンタ・メガMGCコーヒーなど約10社の顧客企業に被害が広がった。MetaM は顧客企業150社（200余りのコールセンター）の相談業務を代行していた。Coinone は相談の過程で受けた住民登録番号や口座番号まで流出した可能性を公表し、サムスン火災は最初は被害なしと通知されたが、3週間後の自社フォレンジック調査で顧客18人の携帯番号流出を確認した（デイリーシキュ、12月2日）。エアプレミアの相談関連サーバー2台は事故前後の接続記録が残っておらず、流出の有無自体を判断できなかった。\n\n| 事例 | 時期 | 流出規模 | 委託元への処分・措置 |\n| --- | --- | --- | --- |\n| ソウルCC・ハニャンCC | 2025年10月処分 | 会員8万7,923人にスパムSMS | ソウルCCに課徴金5,310万ウォン |\n| 農村振興庁・Misotech | 2026年5月処分 | 約57万5,000件（重複含む） | 農村振興庁1億6,800万ウォン、Misotech 8,250万ウォン |\n| ウリ銀行・Blocko | 2025年9月流出、2026年6月認知 | 1万7,551人のニックネーム・連結情報 | 破棄確認書を受け取るも露出を確認 |\n| MetaM の顧客相談委託 | 2026年11月 | Coinone など約10社が届け出 | 受託者がハッキングされ、調査中 |\n| サムスン電子・Clocus | 2026年12月 | 1,625件 | 個人情報保護委員会が調査中 |\n\nところが「何をどう点検すれば監督を尽くしたことになるか」は法律に書かれていない。12月28日に国会で開かれた「委託個人情報の監督基準策定」討論会で発表を担当した嘉泉大学法科大学のチェ・ギョンジン（Choi Kyung-jin）教授（個人情報紛争調停委員会委員長）は、「専門の受託者1社を破るだけで数十、数百の企業を破ったのと同じ効果が得られる」と述べ、点検の方法や周期、破棄確認の手続きといった最低基準づくりを提案した（TechM）。討論会では、責任を委託元に押し付ける現行の構造が統制権限と責任の不均衡を生むとの指摘も出た。グローバルなクラウドや大手の SaaS 企業を個々の委託元が細かく監督するのは難しいという。SKシールダスのイ・ジェウ（Lee Jae-woo）サイバー技術本部長は「ほぼ年に1、2回点検する程度なのにコードは変わり続ける」と語り、クラウド基盤の学習管理システムのサプライチェーン侵害で顧客企業22社から約240万件が流出した事例を挙げた（国会ニュースON）。\n\n> 「韓国でセキュリティに最も多く投資している企業でさえ、協力会社のセキュリティの弱点の前では安全ではない。」\n> ―― 国会政務委員会・祖国革新党のキム・ヒョンヨン議員、2026年12月28日 国会討論会\n\n個人情報保護委員会は、改善勧告の対象を受託者やシステム提供者にまで広げる法案の提出を進めていると述べた。チェ・ユンジョン（Choi Yun-jeong）個人情報保護政策課長は、処理規模や機密度、受託者の類型に応じた比例的な責任体系が必要だと語った（ファイナンシャルニュース、12月28日）。一方で、受託者の責任を強めることが委託元の消費者への責任を軽くする方向になってはならないとの反論も出た。韓国消費者連盟のチョン・ジヨン（Chung Ji-yeon）事務総長は、責任の再配分ではなく責任の拡張でなければならないと強調した。キム議員は討論の内容を反映した改正案を遅くとも2027年第1四半期までに提出すると述べた。\n\n## 自社の契約書とリポジトリで確認する4つのこと\n\nサムスン電子の事後措置は、他の企業にもそのまま当てはまるチェックリストだ。問われているのは事故の後に何をしたかではなく、事故の前に何を見るべきだったかだ。Clocus のリポジトリにあった証明書はサムスン電子のアカウント認証をそのまま通り抜け、文書共有プラットフォームとクラウドのファイルにまで届いた。その連鎖のどこで権限を狭め、異常な接続を切るべきだったかが調査の核心だ。\n\n| 段階 | 今日確認すること | どこで見るか |\n| --- | --- | --- |\n| 1 | 協力会社・開発会社のソースコードリポジトリに自社の接続証明書・秘密鍵・APIキーがないか一覧化して削除する | 委託先リポジトリの秘密情報スキャン結果、委託契約の安全措置条項 |\n| 2 | 運用用の秘密鍵を誰がどこで生成・保管しているか確認し、社内の統制環境での生成・保管に切り替える | 証明書の発行・受け渡し手順書、クラウドの鍵管理コンソール |\n| 3 | 外部IPからのログイン遮断、異常ログインのリアルタイム検知、短期資格情報の適用を点検する | Microsoft Entra ID などのアカウントログと条件付きアクセスポリシー |\n| 4 | 委託契約書に処理範囲・安全措置・点検の方法と周期・破棄確認手続きが書かれているか確認する | 標準委託契約書、プライバシーポリシーでの受託者公開 |\n| 5 | 流出を知ってから72時間以内に届け出・通知する担当と連絡先、接続記録の保存期間を確認する | 施行令第39条・第40条、事故対応マニュアル |\n\n海外の数字は、これが韓国だけの問題ではないことを示す。IBM が2026年に公表した「データ侵害コスト報告書」は、世界平均の侵害コストを499万ドルと集計し、サプライチェーン侵害は2番目に多い侵入経路だった。サプライチェーン侵害の平均コストは496万ドル、特定と抑止には258日かかった。IBM はサプライチェーン侵害をコストを最も押し上げる要因（平均+22万7,250ドル）に挙げ、逆に証明書ライフサイクル管理ツールは平均コストを20万5,265ドル下げる要因、秘密情報・鍵の管理不備は19万8,933ドル上げる要因と記した。証明書を交換し保管することは、お金に換算できる作業だ。\n\n本稿の数値は、2026年12月27日から31日までに公開された国会提出資料の報道、サムスン電子の届出書を引用した国内外の報道、個人情報保護委員会の報道資料と法令、IBM の報告書に基づく。2027年1月1日時点で個人情報保護委員会と KISA の調査は進行中で、違法性や課徴金の有無は確定していない。被害人数、ハッカーの正体、Clocus の12月4日の侵害と今回の事故との関連もまだ分かっていない。流出期間（51時間か53時間か）と応対者氏名の件数（1件か7件か）は媒体により表記が異なり、53時間・91時間・約40時間といった値は報道された時刻から編集部が計算したものだ。サムスン電子は Senmoney が12月28日に送った9項目の質問に12月30日の期限まで答えず、政府の調査結果を待っていると述べた。\n\n### よくある質問\n\n**Q. サムスン電子の半導体技術資料も流出しましたか。**\nA. 2026年12月28日時点で、半導体設計データやファブシステムへの侵入といった国家核心技術の流出は確認されていません。ハッカーがダウンロードしたファイルは社内ビデオ会議サービス「Knox Meeting」の障害処理履歴が入った CSV ファイルと伝えられ、サムスン電子も半導体技術関連の情報は含まれていないと述べました。ただし個人情報保護委員会と韓国インターネット振興院の調査は進行中です。\n\n**Q. 1,625件は被害者1,625人ということですか。**\nA. 違います。1,625件は流出した項目（レコード）の数で、人数とは異なります。氏名と携帯番号145件、氏名なしの携帯番号830件、会社の電話番号642件、応対者氏名7件、アカウントID1件の合計です。同じ人の番号が複数回含まれている可能性があり、被害人数は当局もまだ確定していません。\n\n**Q. 届け出は遅れたのですか。**\nA. 遅れていません。サムスン電子は12月9日午後8時に認知し、11日午前11時52分に届け出ました。認知から約40時間で、法定の72時間以内です。ただ流出は6日午前1時11分に始まり、9日の夜まで約91時間気づかれませんでした。会社は認知の前日である8日にすでに証明書を交換したと書いており、この時間の前後関係は調査で確認すべき点として残っています。\n\n**Q. 協力会社がハッキングされたのに、サムスン電子も処分されますか。**\nA. 調査の結果によっては処分され得ます。個人情報保護法第26条第4項は委託元が受託者を教育し、処理状況を点検・監督するよう定め、第64条の2第1項第5号はその管理・監督を怠って受託者が法に違反した場合、総売上の3%以下（算定困難なら20億ウォン以下）の課徴金を科せるようにしています。農村振興庁（1億6,800万ウォン）とソウルカントリークラブ（5,310万ウォン）が監督怠慢で課徴金を受けた例があります。\n\n**Q. 自社は何から確認すべきですか。**\nA. 協力会社や開発会社のソースコードリポジトリに自社のシステム接続証明書や秘密鍵がないかから見ます。運用用の秘密鍵は社内の統制環境で生成・保管し、外部IPからのログイン遮断と異常ログインのリアルタイム検知、流出を知ってから72時間以内に届け出・通知する手順を点検します。政府は受託者やシステム提供者まで改善勧告の対象に含める法案を進めており、国会の監督基準改正案は2027年第1四半期の提出が予告されています。\n\n![図表：12月4日の Clocus への侵害から12月28日の国会討論会までのサムスン電子 DS 部門協力会社の証明書流出のタイムライン、流出項目1,625件の内訳、8枚のキー数字カード、2025年通年447件と2026年1〜10月1,019件の個人情報流出届出数の比較。](assets/img/articles/samsung-ds-supplier-cert-53h-1625-20270101-chart.png)",
+    "author": "インサイト・ブリーフ編集部",
+    "authorRole": "AI・テック班"
+  }
+}
