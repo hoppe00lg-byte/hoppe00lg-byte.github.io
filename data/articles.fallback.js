@@ -1,6 +1,810 @@
 /* 자동 생성 파일입니다. 직접 수정하지 말고 data/articles.json 을 고친 뒤 tools/build.py 를 실행하세요. */
 window.__ARTICLES__ = [
  {
+  "id": "industry-daily-12-20270101",
+  "category": "economy",
+  "title": "2026년 수출 1조1,931억 달러…최저임금 1만700원·미 칩법 발효 [1월 1일 산업 12선]",
+  "deck": "1월 1일 금요일, 신정으로 한국·일본·중국·미국 증시가 모두 휴장이다. 지표 띠는 직전 거래일 종가로, 한국·일본은 12월 30일, 미국·중국은 12월 31일, 유가는 12월 31일 정산가다. 산업통상부가 이날 발표한 2026년 수출은 사상 처음 1조 달러를 넘어 1조1,931억 달러, 12월 한 달은 1,413억 달러로 월간 기록을 새로 썼다. 뉴욕에서는 10년물 5.20%와 브렌트 90.33달러, 1일 발효된 미국 《수출통제 현대화법》이 1월 4일 첫 장의 변수로 남았다.",
+  "date": "2027-01-01",
+  "sample": false,
+  "author": "인사이트 브리프 편집실",
+  "authorRole": "산업·정책팀",
+  "publishedAt": "2027-01-01T07:15:00+09:00",
+  "readMinutes": 12,
+  "tags": [
+   "수출 1조 달러",
+   "12월 수출",
+   "반도체 수출",
+   "수출통제 현대화법",
+   "최저임금 1만700원",
+   "국민연금 10%",
+   "고용보험 2.0%",
+   "코스피 폐장",
+   "미국 10년물 5.20%",
+   "브렌트 90달러",
+   "이란 리스크",
+   "중국 PMI 49.5",
+   "닛케이 대납회",
+   "원/달러 1,333원",
+   "삼성전자 4분기 실적"
+  ],
+  "views": 0,
+  "featured": true,
+  "cover": {
+   "label": "INDUSTRY 12",
+   "word": "DAILY"
+  },
+  "coverImage": "assets/img/articles/industry-daily-12-20270101.jpg",
+  "summary": [
+   "산업통상부가 1월 1일 발표한 2026년 수출은 전년보다 68.2% 늘어난 1조1,931억 달러, 12월 한 달은 103.3% 늘어난 1,413억 달러로 월간 최대를 새로 썼다. 12월 반도체 수출은 744억5천만 달러(+258.5%)로 단일 품목 최초로 700억 달러를 넘었고 연간 무역수지는 4,048억 달러 흑자다.",
+   "2027년 1월 1일 미국 《2026년 수출통제 현대화법》이 발효돼 엔비디아 블랙웰급 칩의 대중 판매가 막혔고, 삼성전자·SK하이닉스 중국 공장의 미국산 장비 반입 허가(12월 31일 만료) 갱신이 1월 4일 첫 장의 변수다. 삼성전자 4분기 영업이익은 컨센서스 126조 원(전망)으로 1월 8일 잠정실적 발표가 예상된다. 한국은 최저임금 1만700원·국민연금 10%·고용보험 2.0%라는 새 제도로 새해를 열었다.",
+   "뉴욕은 12월 31일 S&P 500 7,265.61(-0.90%)로 4일 연속 하락하고 10년물 5.20%·브렌트 90.33달러(+7.13%)로 연말을 마감했다(2026년 S&P +6.14%). 중국 12월 제조업 PMI는 49.5로 석 달째 위축권이고 상하이종합은 3,610.97(+0.76%, 연 -9.02%)로 마감했으며, 일본 닛케이는 6만1,060엔·엔 162.9엔대로 대납회를 맞았다."
+  ],
+  "body": "1월 1일 금요일은 신정이다. 한국·일본·중국·미국·홍콩 증시와 서울 외환시장이 모두 문을 닫았다. 지표 띠에 놓은 값은 마지막으로 끝난 거래일의 종가와 정산가다. 서울과 도쿄는 12월 30일에, 뉴욕과 상하이는 12월 31일에 2026년을 마쳤다. 같은 날 산업통상부는 2026년 12월 및 연간 수출입 동향을 내놨다. 연간 수출은 사상 처음 1조 달러를 넘었고, 12월 한 달 수출은 1,413억 달러로 월간 기준으로도 역대 최대였다. 뉴욕에서는 S&P 500이 4일 연속 하락한 채 10년물 5.20%로 연말을 마감했고, 1월 1일 0시(미 동부시간)에는 미국 《수출통제 현대화법》이 발효됐다.\n\n:::cardnews 2027-01-01\n\n## 2026년 수출 1조1,931억 달러, 12월 1,413억 달러가 말하는 것\n\n산업통상부가 1월 1일 발표한 '2026년 12월 및 연간 수출입 동향'은 한 해를 숫자로 요약한다. 2026년 수출은 전년보다 **68.2%** 늘어난 **1조1,931억 달러**, 수입은 24.7% 늘어난 7,883억 달러였다. 무역수지는 **4,048억 달러** 흑자로 역대 최대다. 한국은 미국·중국·독일에 이어 세계에서 4번째로 연간 수출 1조 달러를 넘어선 나라가 됐고, 연간 수출액 기준으로도 세계 4위에 오를 전망이다.\n\n| 2026년 수출입 | 금액 | 전년비 |\n| --- | --- | --- |\n| 연간 수출 | 1조1,931억 달러 | +68.2% |\n| 연간 수입 | 7,883억 달러 | +24.7% |\n| 연간 무역수지 | 4,048억 달러 흑자 | 흑자 확대 |\n| 12월 수출 | 1,413억 달러 | +103.3% |\n| 12월 수입 | 797억2천만 달러 | +39% |\n| 12월 무역수지 | 615억8천만 달러 흑자 | 사상 첫 600억 달러대 |\n| 12월 반도체 수출 | 744억5천만 달러 | +258.5% |\n| 12월 컴퓨터 수출 | 106억7천만 달러 | +421.9% |\n| 12월 자동차 수출 | 62억6천만 달러 | +5.1% |\n\n12월은 2025년 6월부터 이어진 19개월 연속 증가를 이어가며 월간 최고를 새로 썼다. 반도체가 744억5천만 달러로 단일 품목 처음 700억 달러를 넘었고, 컴퓨터 수출도 421.9% 늘어난 106억7천만 달러로 사상 처음 100억 달러를 돌파했다. AI 서버용 e-SSD 수요가 그 배경이다. 석유제품은 53.6% 늘어난 64억2천만 달러, 석유화학은 20.2% 늘어난 42억7천만 달러로 유가 강세가 수출액을 밀어 올렸고, 철강은 AI 데이터센터向 수요로 19.9% 늘어 24억8천만 달러, 화장품은 57% 늘어난 16억7천만 달러로 월간 최고를 기록했다. 자동차는 하이브리드 등 친환경차 호조로 5.1% 늘었다. 반대로 디스플레이(-5.2%)와 무선통신기기(-13.3%)는 줄었다.\n\n지역별로는 9개 주요 수출지역 중 8곳에서 늘었다. 대중국 수출은 146.7% 늘어난 319억8천만 달러로 두 달 연속 300억 달러를 넘었고, 대미국 수출은 163% 늘어난 324억4천만 달러였다. 미국에 대한 연간 흑자는 1,444억 달러로 2024년 기록(556억 달러)의 두 배를 넘었고, 중국에 대한 흑자는 655억 달러로 4년 만에 처음 흑자로 돌아섰다. 다만 중동 수출은 지정학 불확실성으로 15.2% 줄었다.\n\n산업통상부는 이날 \"보호무역 강화와 글로벌 공급망 재편, 지정학 불확실성\"을 2027년의 대외 변수로 꼽았다. 김정관 장관은 차량·조선 등 주력 산업의 경쟁력을 높이고 반도체의 기술 우위를 유지하는 한편, 소비재 등 새 수출 동력을 키우겠다고 밝혔다. 반도체에 쏠린 의존은 그대로다. 2026년 연간 반도체 수출은 5,342억 달러(+208%)로 전체의 44.8%를 차지했고, 연간 수출 증가분의 약 4분의 3이 반도체에서 나왔다.\n\n## 1월 1일 발효한 미국 수출통제법…삼성·SK하이닉스 중국 공장 장비 허가가 첫 시험\n\n2027년 새해 첫날 미국에서는 《2026년 수출통제 현대화법》(S.6088)이 발효됐다. 상원이 12월 20일 만장일치로, 하원이 12월 21일 331대 0(101명 불참)으로 통과시켰고, 트럼프 대통령은 12월 27일 \"서명하지 않겠지만 거부권도 행사하지 않겠다\"고 밝혔다. 헌법의 10일 계산이 끝나는 1월 1일, 서명 없이 법률이 됐다.\n\n| 수출통제 현대화법의 주요 내용 | 기준·시한 |\n| --- | --- |\n| 제한 집적회로 | 처리성능(TPP) 21,000 이상 또는 D램 대역폭 6,500GB/s 이상 |\n| 우려국 기업에 대한 제한 집적회로 | 수출 거부. 엔비디아 블랙웰급·AMD 동급이 여기 해당 |\n| 한 단계 낮은 칩(엔비디아 H200 등) | 허가 필요, 대중 판매량은 미국향 판매량의 50% 이하 |\n| 원격 접속(클라우드) 통제 | 상무부 규칙 60일 내 마련 |\n| 칩 보안(우회 반출 추적) | 제안 규칙 270일 내, 최종 규칙 1년 내 |\n| 동맹국 장비 통제(MATCH법) | 시행 후 90일 내 장비 목록을 의회에 제출 |\n| 칩 성능 기준선 | 시행 후 18개월간 변경 불가 |\n\n한국 기업에 가장 직접적인 변수는 장비다. 삼성전자 시안 낸드 공장과 SK하이닉스 우시 D램·다롄 낸드 공장이 미국산 반도체 장비를 들여오는 허가가 12월 31일 만료됐다. 2025년에도 만료 직전에 허가가 나왔다는 기대가 우세하지만, 허가 시점과 범위를 단정하기는 어렵다. 2026년 12월 30일 시장에서 삼성전자는 2.76% 내린 17만6,100원, SK하이닉스는 2.85% 내린 112만4,000원으로 폐장했다.\n\n중국의 반응도 변수다. 로이터는 12월 23일 중국이 희토류 수출의 전면 금지를 포함한 광범위한 통제와, 중국산 희토류가 들어간 외국산 반도체 장비에 대한 통제를 검토하고 있다고 보도했다. 중국 상무부는 단호한 대응을 예고했다. 다만 미중은 12월 23일 부산 합의에 따른 무역휴전을 원래 만료일(1월 10일)에서 7월 10일까지 6개월 연장하기로 했다.\n\n## 새해 첫날 바뀐 제도: 최저임금 1만700원·국민연금 10%·고용보험 2.0%\n\n한국은 1월 1일부터 달라지는 숫자들로 새해를 열었다. 고용노동부 고시(제2026-60호)에 따라 2027년 최저임금은 시간급 **1만700원**이다. 2026년 1만320원보다 380원(3.7%) 올랐고, 주 40시간·월 209시간 기준 월 환산액은 2,236,300원이다. 업종 구분 없이 모든 사업장에 같게 적용된다.\n\n| 2027년 1월 1일부터 | 2026년 | 2027년 |\n| --- | --- | --- |\n| 최저임금(시간급) | 10,320원 | 10,700원 (+3.7%) |\n| 최저임금 월 환산(209시간) | 2,156,880원 | 2,236,300원 |\n| 국민연금 보험료율 | 9.5% (노사 각 4.75%) | 10% (노사 각 5%) |\n| 고용보험 실업급여 보험료율 | 1.8% | 2.0% (노사 각 1.0%) |\n| 고용보험 가입 기준 | 월 소정근로 60시간 | 월 보수 80만 원 이상 |\n| 구직급여 하한(하루 8시간) | 66,048원 | 68,480원 |\n| 건강보험료율 | 7.19% | 7.19% 동결 |\n| 장기요양보험료율 | 0.9448% | 0.9994% |\n| 기준 중위소득 | - | 6.70% 인상 |\n\n고용보험은 가입 기준이 '근로시간'에서 '보수'로 바뀌었다. 월 60시간 미만이라도 월 보수가 80만 원 이상이면 가입 대상이고, 두 곳 이상에서 일해 보수를 합산해 80만 원 이상이면 본인이 신청해 가입할 수 있다. 15~34세 미취업 청년을 위한 청년 첫취업지원제도도 시행돼 저소득 청년에게 구직촉진수당 월 65만 원을 최대 6개월 지급한다.\n\n물가 부담은 여전하다. 국가데이터처가 12월 31일 발표한 12월 소비자물가는 1년 전보다 **2.9%** 올라 11월(2.8%)에서 반등했고, 식료품·에너지 제외 지수는 3.0%였다. 2026년 연간 물가 상승률은 2.7%로 2023년(3.6%) 이후 3년 만에 가장 높다. 가공식품이 4.0%, 석유류가 7.8%, 내구재가 5.2%(컴퓨터 34.5%) 올랐다.\n\n## 뉴욕은 왜 4일 연속 내렸나…10년물 5.20%, 브렌트 90.33달러, 구리 관세 15%\n\n12월 31일(현지) 뉴욕 증시는 연말 마지막 거래에서도 내렸다. S&P 500은 65.83포인트(0.90%) 내린 **7,265.61**, 나스닥 종합지수는 236.65포인트(0.96%) 내린 **24,493.17**, 다우존스 산업평균은 441.73포인트(0.88%) 내린 **49,520.78**로 마감했다. 세 지수 모두 4일 연속 하락이었다. 2026년 한 해로는 S&P 500이 6.14%, 나스닥이 5.38%, 다우가 3.03% 올라 4년 연속 상승했지만 2022년 이후 가장 작은 상승폭이었다. S&P 500은 10월 6일 사상 최고치 7,818.93보다 7.08% 낮고, 9월부터 12월까지 4개월 연속 하락해 1941년 이후 처음으로 '4개월 연속 하락'으로 한 해를 마쳤다.\n\n| 12월 31일 뉴욕 종가 | 수치 | 전일비 |\n| --- | --- | --- |\n| S&P 500 | 7,265.61 | -0.90% |\n| 나스닥 종합 | 24,493.17 | -0.96% |\n| 다우존스 | 49,520.78 | -0.88% |\n| 러셀 2000 | 2,621.44 | -0.90% |\n| 미 10년물 | 5.20% | +14bp |\n| 미 2년물 | 4.98% | +13bp |\n| 미 30년물 | 5.58% | +11bp |\n| 달러지수 | 107.45 | +0.44% |\n| VIX | 17.69 | +5.17% |\n| WTI(2월물) | 80.87달러 | +5.91% |\n| 브렌트(3월물) | 90.33달러 | +7.13% |\n| 금(COMEX) | 3,584.70달러 | +1.4% |\n| 비트코인 | 49,320달러 | 연 -43.6% |\n\n방향을 정한 것은 세 가지였다. 첫째는 금리다. 10년물 국채 금리는 14bp 올라 **5.20%** 로, 1999년 이후 연말 기준 가장 높은 수준에서 한 해를 마쳤다. 2025년 말 4.18%에서 1%포인트 넘게 오른 것으로 2022년 이후 가장 큰 연간 상승이다. 연준은 12월 9일 만장일치(12대 0)로 기준금리를 4.00~4.25%로 올렸고, 점도표 중간값은 2027년 말 4.6%로 두 차례 추가 인상을 시사했다. 선물시장은 1월 27일 회의의 25bp 인상 확률을 85~87%로 반영한다. 둘째는 유가다. 뉴욕타임스·CNN·월스트리트저널·파이낸셜타임스가 트럼프 대통령의 이란 대규모 공습 재개 검토를 보도하면서 브렌트 3월물은 6.01달러 오른 90.33달러, WTI 2월물은 4.51달러 오른 80.87달러에 정산됐다. 2026년 WTI는 40.84%, 브렌트는 48.45% 올라 2021년 이후 최대 연간 상승률이었다. 셋째는 구리다. 백악관은 12월 30일 포고령으로 정제 구리와 구리합금 수입에 **15%** 의 232조 관세를 1월 1일 0시 1분(미 동부시간)부터 부과한다고 밝혔고, 2028년 1월 1일에는 30%로 올릴 예정이다. COMEX 3월 구리는 장중 18.6% 오른 파운드당 6.4965달러까지 치솟았다가 6.0260달러(+10%)에 마감했다.\n\n개별 기업에서는 엔비디아가 1.33% 내린 **134.85달러**로 2026년을 마쳤다. 연간으로는 27.70% 하락하며 10월 6일 종가 고점(239.24달러)보다 43.6% 낮다. 필라델피아 반도체지수(SOX)는 1.60% 내린 9,339.92로, 연간으로는 31.88% 올랐다. 마이크론이 139% 오른 680.03달러, AMD가 117.8% 오른 466.37달러로 메모리와 맞춤형 칩이 지수를 이끌었다.\n\n## 상하이 3,610.97·닛케이 6만1,060·원/달러 1,333원…아시아는 이렇게 마쳤다\n\n중국은 12월 31일이 2026년 마지막 거래일이었다. 상하이종합은 27.40포인트(0.76%) 오른 **3,610.97**, 선전성분은 1.68% 오른 **10,497.77**, 창업판은 1.45% 오른 **2,227.20**으로 마감했다. 그러나 한 해로 보면 상하이종합이 9.02%, 선전성분이 22.38%, 창업판이 30.47% 내렸다. 같은 날 중국 국가통계국이 발표한 12월 제조업 PMI는 **49.5%** 로 전달보다 0.1포인트 올랐지만 석 달째 50 아래였다. 생산지수는 51.2%로 확장을 이어간 반면 신규주문지수는 49.3%로 내려 수요가 약했다. 위안화는 이날 즉期 환율이 6.6688에 마감해 2026년 한 해 4.80% 절상됐고(6년 만에 최대), 중간가는 6.6988로 4.69% 올랐다.\n\n일본은 12월 30일 대납회로 2026년 거래를 끝냈다. 닛케이 평균은 304.65엔(0.50%) 오른 **6만1,060.46엔**으로, 연말 종가로 처음 6만 엔을 넘었고 연간 상승폭 1만720.98엔(21.30%)은 사상 최대였다. TOPIX는 3,981.45로 2년 연속 연말 최고다. 그러나 엔화는 12월 31일 뉴욕에서 달러당 162.94~163.04엔으로 7월 말 이후 약 5개월 만에 가장 약한 수준에서 한 해를 마쳤다. 일본은행은 12월 18일 정책금리를 1.25%에서 1.5%로 올렸고, 1월 21~22일 첫 회의를 앞두고 있다. 시장에서는 3월 1.75% 인상이 다수 전망이다.\n\n서울의 마지막 거래일은 12월 30일이었다. 코스피는 1.16% 내린 **5,177.80**으로, 2025년 말보다 22.9% 올랐다. 6월 22일 9,114.55가 사상 최고치였고, 12월 30일 외국인은 넥스트레이드 포함 코스피에서 한 해 262조6,000억 원을 순매도했다. 원/달러는 1,333.0원(+2.7원)에 마감했고, 한국은행 기준금리는 3.25%다.\n\n> \"지금 대한민국은 중대한 역사적 갈림길 위에 서 있습니다. 성장의 대가로 격차를 감수하는 옛길을 갈 것인지, 격차 완화를 더 큰 성장의 동력으로 삼는 새로운 길을 갈 것인지, 우리의 선택에 따라 대한민국의 미래는 확연히 달라질 것이 분명합니다.\" — 이재명 대통령, 2027년 신년사 (1월 1일)\n\n이재명 대통령은 1월 1일 신년사에서 \"K자형 성장을 극복하고 함께 도약하는 K-성장의 시대로 대전환하겠다\"며 주거·일자리·서민금융 3대 민생 프로젝트와 AI 기본사회를 제시했다. 한국은행은 2026년 성장률을 3.9%, 2027년을 4.1%로 전망한다.\n\n## 1월 4일 첫 장, 1월 8일 고용보고서와 삼성전자…다음 주에 확인할 것\n\n한국 증시는 1월 4일 월요일 오전 10시 개장으로 2027년 첫 장을 연다. 일본은 1월 4일 대발회, 중국은 1월 4일, 미국은 1월 4일(현지시간) 거래를 재개한다. 새해 첫 주에 시장이 확인할 일정은 미국에 몰려 있다. 1월 5일 ISM 제조업지수와 JOLTS(구인·이직), 1월 8일 ISM 서비스업지수와 12월 고용보고서(미 동부시간 오전 8시 30분), 1월 13일 12월 소비자물가, 1월 26~27일 FOMC다. 한국에서는 1월 8일 삼성전자의 2026년 4분기 잠정실적 발표(예상)와 1월 14일 한국은행 금융통화위원회가 열린다. 1월 6~9일에는 미국 라스베이거스에서 CES 2027이 열린다.\n\n삼성전자의 4분기 영업이익 컨센서스는 126조 원이다. FnGuide가 12월 24일 집계한 컨센서스는 영업이익 126조8,190억 원, 매출 217조8,605억 원으로, 3분기(영업이익 107조4,405억 원)에 이어 5개 분기 연속 사상 최대를 다시 경신할 전망이다. 2026년 연간 영업이익 전망치는 380조6,449억 원으로 2025년(43조6,000억 원)의 8.7배다. 마이크론이 2026년 12월 중 발표한 2027회계연도 1분기 매출 636억1,000만 달러, 영업이익 527억6,000만 달러의 사상 최대 실적도 기대를 키웠다. 다만 메모리 현물가격 하락과 스마트폰·PC 출하 부진으로 여러 증권사가 추정치를 낮춰 잡았고, 휴대폰·가전 부문은 1조~2조 원 적자로 추정된다. 트렌드포스는 2027년 1분기 범용 D램 계약가격 상승률이 3~8%로 둔화하고 낸드플래시 계약가격은 3~8% 하락할 것으로 내다봤다.\n\n### 자주 묻는 질문\n\n**Q. 1월 1일 지표 띠는 왜 서로 다른 날짜인가요?**\n\nA. 신정 휴장으로 1월 1일에는 어떤 시장도 열리지 않았기 때문입니다. 서울과 도쿄는 12월 31일에도 문을 닫아 마지막 종가가 12월 30일이고, 뉴욕과 상하이는 12월 31일이 마지막 거래일이었습니다. 유가와 미국 금리는 12월 31일 정산가·종가를 썼고, 등락률은 모두 그 전 거래일 대비 하루 기준입니다.\n\n**Q. 12월 수출이 두 배 넘게 늘어난 것은 왜인가요?**\n\nA. 산업통상부에 따르면 반도체 수출이 1년 전보다 258.5% 늘어난 744억5천만 달러로 단일 품목 처음 700억 달러를 넘었고, 컴퓨터 수출이 421.9% 늘어 106억7천만 달러를 기록했습니다. AI 데이터센터용 D램·e-SSD 수요가 이어지면서 D램과 낸드의 고정가격이 높은 수준을 유지한 영향입니다. 다만 이 증가율은 2025년 12월의 낮은 기저를 감안해 읽어야 합니다.\n\n**Q. 미국 수출통제법은 한국 기업에 어떻게 적용되나요?**\n\nA. 법은 우려국(중국·홍콩·마카오 등) 기업에 대한 고성능 AI 칩 수출을 제한하고, 반도체 장비 통제를 동맹국에도 맞추도록 합니다. 삼성전자와 SK하이닉스의 중국 공장이 미국산 장비를 들여오는 허가는 12월 31일 만료돼 갱신 여부가 관건입니다. 구체적인 장비 목록과 적용 범위는 미국 상무부의 후속 규칙에서 정해지며, 이 기사 작성 시점에는 확정되지 않았습니다.\n\n**Q. 1월 1일부터 달라진 것 중 가장 큰 건 무엇인가요?**\n\nA. 임금과 보험료입니다. 최저임금이 시간급 10,700원으로 오르고 국민연금 보험료율이 10%(노사 각 5%), 고용보험 실업급여 보험료율이 2.0%(노사 각 1.0%)가 됐습니다. 고용보험 가입 기준도 월 소정근로 60시간에서 월 보수 80만 원 이상으로 바뀌었습니다.\n\n## 확인한 것과 확인하지 못한 것\n\n이 기사의 지표는 2026년 12월 30일(한국·일본)과 12월 31일(미국·중국)의 마지막 종가, 그리고 12월 31일 유가 정산가다. 2027년 1월 1일 07:15 KST 기준이며 모든 시장이 휴장이다. 확인한 것: 산업통상부 2026년 12월 및 연간 수출입 동향, 한국거래소 2026년 증시 결산, 고용노동부 최저임금 고시, 한국은행 통화정책방향(11월 26일), 미국 연준 FOMC 성명·점도표(12월 9일), 백악관 구리 관세 포고령(12월 30일), 중국 국가통계국 12월 PMI, 중국 외환거래센터 위안화 고시환율, 재무성 11월 무역통계, SEAJ 11월 장비 판매, 닛케이·TOPIX 대납회 종가.\n\n확인하지 못한 것: ① 미국 상무부의 《수출통제 현대화법》 세부 규칙과 삼성전자·SK하이닉스 중국 공장 장비 허가 갱신 결과 ② 중국의 희토류 수출 통제 결정(보도 단계) ③ 1월 8일 미국 12월 고용보고서, 1월 13일 미국 CPI, 1월 26~27일 FOMC 결과 ④ 1월 14일 한국은행, 1월 21~22일 일본은행 결정 ⑤ 삼성전자 4분기 확정 실적(1월 8일 잠정실적 예상) ⑥ 2027년 한국 경제성장률 전망치(한국은행 4.1%는 전망) ⑦ 1월 1일 원/달러·달러지수의 휴장 중 호가. 시장 전망과 정책 예고는 본문에 그렇게 표시했다.\n\n주: 이 기사는 정보 제공을 목적으로 하며 투자 권유가 아닙니다. 수치는 이후 공식 발표로 정정될 수 있습니다.",
+  "sources": [
+   {
+    "name": "Yonhap — S. Korea's monthly exports hit US$141.3 bln in Dec. on record chip sales (2027-01-01)",
+    "url": "https://en.yna.co.kr/view/AEN20270101001453320",
+    "note": "12월 수출 1,413억 달러(+103.3%), 19개월 연속 증가, 수입 797억2천만 달러(+39%), 흑자 615억8천만 달러, 반도체 744억5천만 달러(+258%), 컴퓨터 106억7천만(+421.9%), 자동차 62억6천만(+5.1%), 석유제품 64억2천만(+53.6%), 석유화학 42억7천만(+20.2%), 대중 319억8천만(+146.7%), 대미 324억4천만(+163%), 연간 1조1,931억 달러(+68%), 수입 7,883억 달러(+25%), 연간 흑자 4,048억 달러"
+   },
+   {
+    "name": "연합뉴스 — [속보] 12월 수출 1천413억달러로 월 기준 최대…103％↑ (2027-01-01)",
+    "url": "https://www.yna.co.kr/view/AKR20270101024000003",
+    "note": "12월 수출 1,413억 달러(+103.3%), 월 기준 최대"
+   },
+   {
+    "name": "머니투데이 — 지난해 수출 1조1931억달러 역대 최대…12월 수출 103.3%↑ (2027-01-01)",
+    "url": "https://www.mt.co.kr/economy/2027/01/01/2027010108482469046",
+    "note": "연간 수출 1조1,931억 달러(+68%), 수입 7,883억 달러(+25%), 무역수지 4,048억 달러 흑자, 12월 1,413억 달러"
+   },
+   {
+    "name": "이데일리 — 작년 12월 수출 두 배 뛰었다…연간 1조1931억달러 '신기록' (2027-01-01)",
+    "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01958166648593456",
+    "note": "12월 수출 1,413억 달러(+103.3%), 연간 1조1,931억 달러(+68.2%)"
+   },
+   {
+    "name": "산업통상부 보도자료 — 2026년 12월 및 연간 수출입 동향 (2027-01-01)",
+    "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c",
+    "note": "산업통상부 보도자료 게시판, '2026년 12월 및 연간 수출입 동향' 등록일 2027-01-01"
+   },
+   {
+    "name": "한국경제 — 구천피 찍고 오천피 밀린 코스피…병오년 22.9% 올라 G20 1위 (2026-12-30)",
+    "url": "https://www.hankyung.com/article/2026123020486",
+    "note": "코스피 5,177.80(+22.9%, G20 1위), 6월 22일 9,114.55 사상 최고, 시총 4,238조(+760조), 외국인 262조6,000억 순매도, 개인 +126조3,000억, 기관 +46조4,000억, 기타법인 +90조, 거래대금 47조4,000억(+180.6%), 외국인 보유 비중 36.2%→37.6%"
+   },
+   {
+    "name": "연합뉴스 — 코스피, G20중 최고상승률인데 체감은 '뚝'…수치로 본 올해 증시 (2026-12-30)",
+    "url": "https://www.yna.co.kr/view/AKR20261230164500008",
+    "note": "코스피 5,177.80(+22.9%), 외국인 262조6,000억 순매도, 개인 126조3,000억, 기관 46조4,000억, 거래대금 47조4,000억"
+   },
+   {
+    "name": "한국경제 — 개미들 88조 쓸어담을 때…외국인 232조 역대급 매도 (2026-12-31)",
+    "url": "https://www.hankyung.com/article/2026123125276",
+    "note": "NXT 제외 KRX 유가증권시장 외국인 순매도 231조8,980억(2009년 집계 이후 최대), NXT 포함 262조6,000억, SK하이닉스 103조511억·삼성전자 94조1,553억 순매도(약 85%), 개인 삼성전자 +49조8,053억·SK하이닉스 +35조2,703억, 6월 23일 하루 개인 +8조5,910억"
+   },
+   {
+    "name": "Yonhap — Seoul shares sink over 1 pct on chip curbs, Cuba strikes on last trading day of year (2026-12-30)",
+    "url": "https://en.yna.co.kr/view/AEN20261230005100320",
+    "note": "코스피 -60.64(-1.16%) 5,177.8, 12/31·1/1 휴장, 미중 칩 규제·쿠바 타격"
+   },
+   {
+    "name": "Yonhap — Dollar quoted at 1,333.0 won UP from 1,330.3 won, as of 3:30 p.m. (KST) (2026-12-30)",
+    "url": "https://en.yna.co.kr/view/AEN20261230005800320",
+    "note": "원/달러 1,333.0원(+2.7원), 15:30 종가"
+   },
+   {
+    "name": "Seoul Economic Daily — Won Ends at 1,333 as Strong Dollar, SK hynix Dividend Outflows Weigh (2026-12-30)",
+    "url": "https://en.sedaily.com/economy/2026/12/30/won-ends-at-1333-as-strong-dollar-sk-hynix-dividend",
+    "note": "원/달러 1,333.0원(+2.7원), 장중 1,337.5원(10:38), SK하이닉스 14조1,000억 원 배당, 달러지수 서울 15:30 106.76 부근"
+   },
+   {
+    "name": "ChosunBiz — Won weakens to 1,333 per dollar amid foreign stock sales and strong dollar (2026-12-30)",
+    "url": "https://biz.chosun.com/en/en-policy/2026/12/30/X6SNUG42NBGFLKBY3NPLPIVS4E/",
+    "note": "원/달러 1,333원, 외국인 코스피 2,444억 원 순매도"
+   },
+   {
+    "name": "한국경제 — 오늘부터 최저임금 1만700원…바뀌는 직장 풍경 (2026-12-31)",
+    "url": "https://www.hankyung.com/article/202612313432i",
+    "note": "2027년 최저임금 시간당 10,700원(+380원, 3.7%), 월 환산 2,236,300원, 구직급여 하한 68,480원, 고용보험 월 보수 80만 원 기준, 청년 첫취업지원제도 구직촉진수당 월 65만 원 최대 6개월"
+   },
+   {
+    "name": "고용노동부 고시 제2026-60호 — 2027년 적용 최저임금 고시 (2026-08-05, 시행 2027-01-01)",
+    "url": "https://www.minimumwage.go.kr/file/downloadSeq.do?bultnId=4774&fileSeq=3",
+    "note": "모든 산업 시간급 10,700원, 월 환산 2,236,300원, 적용기간 2027-01-01~12-31"
+   },
+   {
+    "name": "로시컴 법률정보 — 2027년 1월부터 달라지는 노동 제도 (2027-01-01)",
+    "url": "https://www.lawsee.com/blog/2027%EB%85%84-1%EC%9B%94%EB%B6%80%ED%84%B0-%EB%8B%AC%EB%9D%BC%EC%A7%80%EB%8A%94-%EB%85%B8%EB%8F%99-%EC%A0%9C%EB%8F%84",
+    "note": "최저임금 10,700원, 국민연금 10%(노사 각 5%), 고용보험 가입 기준 월 보수 80만 원, 실업급여 보험료율 2.0%, 50인 이상 위험성평가 과태료"
+   },
+   {
+    "name": "AutoRich — 2027년 1월 달라지는 제도: 1월 1일·1월 21일 시행 총정리 (2026-12-29)",
+    "url": "https://autorich.kr/guide/2027-january-policy-changes-guide",
+    "note": "국민연금 10%, 건강보험 7.19% 동결, 장기요양 0.9994%, 기준 중위소득 6.70% 인상, 프리랜서 원천징수 2.2%, 월세 세액공제 한도 1,400만 원"
+   },
+   {
+    "name": "한국은행 — 통화정책방향(2026.11.26)",
+    "url": "https://www.bok.or.kr/portal/bbs/P0000559/view.do?menuNo=200789&nttId=11067084",
+    "note": "기준금리 3.00→3.25%, 2026·2027 성장률 3.9%·4.1%, 소비자물가 2.7%·2.4%, 근원 2.6%, 찬성 5·반대 2(황건일·이수형)"
+   },
+   {
+    "name": "한국은행 — 한국은행 기준금리 추이",
+    "url": "https://www.bok.or.kr/portal/singl/baseRate/list.do?dataSeCd=01&menuNo=200761",
+    "note": "2026-11-26 3.25%, 2026-08-27 3.00%, 2026-07-16 2.75%"
+   },
+   {
+    "name": "연합뉴스 — 금통위원들 \"AI 불확실성·내수 고려해 추가 인상 속도 정해야\" (2026-12-15)",
+    "url": "https://www.yna.co.kr/view/AKR20261215161400002",
+    "note": "5대 2 인상, 추가 인상 시기 신중론, 동결 소수 의견"
+   },
+   {
+    "name": "연합인포맥스 — 2027년 한국은행 금통위 통방 8회…첫 회의 1월 14일 (2026-10-29)",
+    "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4441979",
+    "note": "2027년 통방 1/14, 2/25, 4/9, 5/27, 7/15, 8/26, 10/15, 11/25"
+   },
+   {
+    "name": "연합뉴스 — [전문] 이재명 대통령 2027년 신년사 (2027-01-01)",
+    "url": "https://www.yna.co.kr/view/AKR20261231137900001",
+    "note": "K-성장 시대로 대전환, 양극화·격차, 3대 민생 프로젝트(주거·일자리·서민금융), AI 기본사회, 부동산 감독원"
+   },
+   {
+    "name": "대한민국 정책브리핑 — 이 대통령 \"함께 도약하는 K-성장 시대로…이제 민생 역전의 시간\" (2027-01-01)",
+    "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148979163",
+    "note": "K자형 성장 극복, K-성장 시대로 대전환, 민생 역전"
+   },
+   {
+    "name": "한국경제 — 기업들, 데이터센터 투자 속도전…알짜 자산도 판다 (2026-12-16)",
+    "url": "https://www.hankyung.com/article/2026121646371",
+    "note": "미래에셋증권: 10대 기업 AI DC 투자 2035년까지 181조 원, SKT SK호라이즌 KKR·IMM 3조 유치, GS 동해 1.2GW 착공·1단계 15조 원, 네이버-브룩필드 13조, 국내 DC 공실률 6.9%→1.1%"
+   },
+   {
+    "name": "뉴스핌 — 네이버, 12조 AI 인프라 사업 첫발…GPU 공급 본계약 체결 (2026-12-16)",
+    "url": "https://ir.newspim.com/news/view/20261216001150",
+    "note": "네이버클라우드-브룩필드 GPUaaS 계약, 지급보증 18조7,400억 원(자기자본 64.73%), 각 세종 2027 상반기 55MW→2028 200MW"
+   },
+   {
+    "name": "전자신문 — 네이버클라우드, '각 세종' 글로벌 AI 팩토리로 진화 (2026-12-01)",
+    "url": "https://www.etnews.com/20261201000167",
+    "note": "각 세종 2027 상반기 55MW→2028 200MW, 2029 135MW 풀가동, DLC 적용"
+   },
+   {
+    "name": "한국경제 — 앞서가는 네이버…내년 데이터센터 물량도 절반 확보 (2026-12-07)",
+    "url": "https://www.hankyung.com/article/2026120732821",
+    "note": "네이버, LG유플러스 파주 DC 50MW 임차(2027년 8~9월 입주), 2027년까지 100MW 목표"
+   },
+   {
+    "name": "파이낸셜뉴스 — \"AIDC 전력 수요 선점\"… 풍력발전사업 판 키우는 네이버 (2026-12-20)",
+    "url": "https://www.fnnews.com/news/202612201828530526",
+    "note": "네이버 AWP 풍력 지분 30%·PF 담보, GS풍력 PPA 25년 연간 180GWh, 2029년 재생에너지 비중 46% 목표"
+   },
+   {
+    "name": "아시아경제 — \"작년에 살걸\" 후회막심…새해부터 전기차 혜택 확 줄고 하이브리드는 '0원' (2027-01-01)",
+    "url": "https://view.asiae.co.kr/article/2027010112301609103",
+    "note": "2027년 EV 개소세 감면 한도 300→200만 원, 취득세 140→90만 원, 최대 세제 혜택 569만→376만 원(-33.9%), 하이브리드 감면 종료, 1~11월 EV 판매 36만3,635대(+75.6%)·하이브리드 51만5,494대(-0.9%), 보조금 예산 2조1,403억·43만 대"
+   },
+   {
+    "name": "디지털타임스 — 전기차 보조금 대상 43만대 확대…예산 21% 증액 (2026-12-31)",
+    "url": "https://www.dt.co.kr/article/12103311",
+    "note": "2027년 EV 보급 예산 2조1,403억 원(+21.5%), 물량 43만 대, 전기이륜차 단가 80만→115만 원, 전환지원금 영업용 확대"
+   },
+   {
+    "name": "카카카 — 2027년 전기차 보조금·지원금, 뭐가 바뀌나? (2026-12-03)",
+    "url": "https://cacacar.com/blog/ev-industry-plan-buyer-changes-dec-2026",
+    "note": "전기차 산업 경쟁력 강화방안(2026-12-02), 2027년 1분기 지침 개정, 전환지원금 최대 100만 원, 배터리 구독 실증 2027년 1월부터 2년·2,000대"
+   },
+   {
+    "name": "파이낸셜뉴스 — 점유율 떨어져도 수주는 41%↑… K조선 3사, 내년에도 '고부가선박' 중심 수익성 방어 (2026-12-30)",
+    "url": "https://www.fnnews.com/news/202612300501059295",
+    "note": "조선 3사 488억2,000만 달러(+41.1%), HD한국조선해양 209척·242억 달러(목표 103.8%), 삼성중공업 131억 달러(목표 94%), 한화오션 115억2,000만 달러(60척), Clarksons 1~11월 한국 점유율 14.1%"
+   },
+   {
+    "name": "더트래커 — [2026 조선·해운업 결산] 고선가·운임 반등에 실적 개선…중국 추격·선복 부담은 과제 (2026-12-31)",
+    "url": "https://thetracker.co.kr/View.aspx?No=4381886",
+    "note": "1~11월 세계 발주 9,122만 CGT(+58%), 한국 1,289만 CGT(+26%, 14.1%), 중국 7,093만 CGT(+94%, 77.8%), LNG선 95척 중 한국 61·중국 34, 2027년 세계 발주 6,500만 CGT(-27.8%) 전망, 1/9 미국 중국 선박 입항 수수료 유예 종료"
+   },
+   {
+    "name": "스톡플러스 — HD한국조선, 올해 수주 목표 넘었다 (2026-12-24)",
+    "url": "https://newsroom.stockplus.com/news/16708619",
+    "note": "HD한국조선해양 209척·242억 달러, 목표 233억1,000만 달러의 103.8%, 수주잔고 753억8,700만 달러(약 100조6,265억 원)"
+   },
+   {
+    "name": "연합뉴스 — 12월 기름값, 이란전쟁 이후 최저…작년 3월보다 낮아져 (2027-01-01)",
+    "url": "https://www.yna.co.kr/view/AKR20270101016100003",
+    "note": "12월 전국 휘발유 1,829.57원(-25.10원), 경유 1,819.87원(-21.57원), 7개월 연속 하락, 3월보다 낮음, 5월 2,011.23원 고점"
+   },
+   {
+    "name": "파이낸셜뉴스 — 2000원 넘던 기름값, 7개월째 하락…휘발유 1829원대 (2027-01-01)",
+    "url": "https://www.fnnews.com/news/202701010827437005",
+    "note": "12월 휘발유 1,829.57원, 경유 1,819.87원, 2월 대비 휘발유 +141원·경유 +233원"
+   },
+   {
+    "name": "Argus — Oil futures: WTI ends year above $80/bl (2026-12-31)",
+    "url": "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2923200-oil-futures-wti-ends-year-above-80-bl",
+    "note": "2월 WTI 80.87달러(+4.51), 3월 Brent 90.33달러(+6.01), 2026 WTI +41%(57.42달러 대비)"
+   },
+   {
+    "name": "MarketWatch/OPIS — Nymex Overview: Oil Futures Surge on Renewed Iran Tensions (2026-12-31)",
+    "url": "https://www.marketwatch.com/story/nymex-overview-oil-futures-surge-on-renewed-iran-tensions-opis-1abb2d15",
+    "note": "3월 Brent 90.33달러(+6.01), WTI 2월 80.87달러(+4.51), Brent 2026 +48.45%·WTI +40.84%, WSJ 보도 트럼프 이란 재공격 검토"
+   },
+   {
+    "name": "The Edge — Oil Update 31 December: Brent Crude Futures Settle 7.1% Higher (2026-12-31)",
+    "url": "https://edgeconsultancykw.com/oil-update-31-december-2026/",
+    "note": "Brent +7.13% 90.33달러, WTI +5.91% 80.87달러, 12/30 대비"
+   },
+   {
+    "name": "BKL Legal Update — 美 수출통제의 전방위 확대: 「2026년 수출통제 현대화법안」의 주요 내용과 기업의 대응 과제 (2026-12-22)",
+    "url": "https://www.bkl.co.kr/law/insight/newsletter/6920",
+    "note": "S.6088 상원 12/20·하원 12/21 통과, AI OVERWATCH Act·MATCH Act·Chip Security Act 구성, 제한 집적회로 TPP 21,000·DRAM 대역폭 6,500GB/s, 원격 접속 60일, 칩 보안 270일·1년, 동맹국 장비 90일 목록"
+   },
+   {
+    "name": "연합뉴스 — 美 칩수출통제법 발효 유력…결국 트럼프 손에 효과 완화될 수도 (2026-12-28)",
+    "url": "https://www.yna.co.kr/view/AKR20261228109400009",
+    "note": "서명 없이 1월 1일 자동 발효, BIS 세부 규칙, MATCH법 90일 목록, AI OVERWATCH 60일, 칩보안 1년, 18개월 기준 불변, 대중 출하 미국향의 50% 이하"
+   },
+   {
+    "name": "전자신문 — 美, 대중 반도체 통제법 새해 첫날 자동 발효…복잡해진 한·중·일 '공급망 셈법' (2026-12-30)",
+    "url": "https://www.etnews.com/20261230000173",
+    "note": "1월 1일 자동 발효, 고성능 AI 칩 통제·동맹국 장비 규제(매치법)"
+   },
+   {
+    "name": "코리아스탠다드 — 미국 AI반도체 수출통제법 1일 발효...엔비디아 블랙웰 중국 판매 금지 (2027-01-01)",
+    "url": "https://www.koreastandard.news/article/%EB%AF%B8%EA%B5%AD-ai%EB%B0%98%EB%8F%84%EC%B2%B4-%EB%8C%80%EC%A4%91%EA%B5%AD-%EC%88%98%EC%B6%9C%ED%86%B5%EC%A0%9C%EB%B2%95-1%EC%9D%BC-%EB%B0%9C%ED%9A%A8-%EC%97%94%EB%B9%84%EB%94%94%EC%95%84-myc9of5w",
+    "note": "1일(현지) 발효, 블랙웰·AMD 동급 판매 금지, H200 허가 대상·50% 상한, 상원 12/20·하원 12/21 331-0"
+   },
+   {
+    "name": "The Herald Business — Samsung Electronics eyes W500tr in operating profit this year after record-breaking 2026 (2027-01-01)",
+    "url": "https://biz.heraldcorp.com/article/10985816",
+    "note": "삼성전자 4Q26 잠정실적 1월 8일 예상, FnGuide 매출 217조·영업이익 126조 원, 2026 연간 영업이익 약 380조(2025년 44조), 3Q 107조, 마이크론 FY27 1Q 매출 636.1억 달러·영업이익 527.6억 달러"
+   },
+   {
+    "name": "헤럴드경제 — 새해 첫 주 증시, 이것만은 꼭 챙겨야…삼성전자 실적부터 CES까지 [증시 예보] (2026-12-31)",
+    "url": "https://biz.heraldcorp.com/article/10985580",
+    "note": "삼성전자 4Q 컨센서스 126조(대신증권), 1월 8일 발표 예상, CES 2027 1/6~9, JP모건 헬스케어 1/11~14, TrendForce 1Q D램 +3~8%·낸드 -3~8%·eSSD 보합, 삼성·SK 중국 장비 허가 12/31 만료, 1월 금리 인상 확률 85%"
+   },
+   {
+    "name": "파이낸셜뉴스 — 올해 코스피 4000~9000 전망…주도주는 여전히 '반도체' (2027-01-01)",
+    "url": "https://www.fnnews.com/news/202701010801184235",
+    "note": "증권사 10곳 코스피 밴드 4,000~9,000, 삼성전자·SK하이닉스 시총 비중 43.04%, 삼성전자 잔여 주주환원 재원 55조~75조 원 이달 말 확정"
+   },
+   {
+    "name": "파이낸셜뉴스 — \"작년엔 9000까지 갔는데\"…PER 3.5 코스피, 새해 반등 열쇠는 '126조 삼성전자' (2027-01-01)",
+    "url": "https://news.nate.com/view/20270101n02392",
+    "note": "코스피 선행 PER 3.52배, 4Q 영업이익 컨센서스 126조, 1월 금리 인상 확률 85%, CES 2027"
+   },
+   {
+    "name": "MK — Samsung Electronics Forecast to Post Q4 Operating Profit of 125 Trillion Won (2026-12-29)",
+    "url": "https://www.mk.co.kr/en/stock/12244808",
+    "note": "교보증권 4Q 매출 212.7조·영업이익 125.7조, DS 125.2조, VD·가전 6,000억 원 적자"
+   },
+   {
+    "name": "AP — How major US stock indexes fared Thursday 12/31/2026 (2026-12-31)",
+    "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-5100e06c7dfd3bae4fc2b18021c0b273",
+    "note": "S&P 500 7,265.61(-65.83, -0.90%), Dow 49,520.78(-441.73, -0.9%), Nasdaq 24,493.17(-1%)"
+   },
+   {
+    "name": "RTTNews — U.S. Stocks Finish 2026 On Four-Day Losing Streak But Post Strong Yearly Gains (2026-12-31)",
+    "url": "https://rttnews.com/3726359/u-s-stocks-finish-2026-on-four-day-losing-streak-but-post-strong-yearly-gains.aspx",
+    "note": "Nasdaq 24,493.17(-236.65, -1%), Dow 49,520.78(-441.73, -0.9%), S&P 500 7,265.61(-65.83, -0.9%)"
+   },
+   {
+    "name": "CNBC — Stocks end 2026 on 4-day losing streak, cutting S&P 500's gain for the year to 6% (2026-12-31)",
+    "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
+    "note": "Dow 49,520.78(-0.88%), S&P 500 7,265.61(-0.90%), Nasdaq 24,493.17(-0.96%), 4일 연속 하락, 연간 S&P +6%"
+   },
+   {
+    "name": "Reuters — Factbox: S&P 500 advances for 2026 despite losses in final four months (2026-12-31)",
+    "url": "https://www.investing.com/news/stock-market-news/factboxsp-500-advances-for-2026-despite-losses-in-final-four-months-5109546",
+    "note": "2026 S&P +6.14%·Nasdaq +5.38%·Dow +3.03%, 12월 S&P -1.08%, 4개월 연속 하락(1941년 이후 처음), 4분기 -5.04%·Nasdaq -8.82%"
+   },
+   {
+    "name": "NBC News — Stocks end on four-month losing streak for first time in 85 years (2026-12-31)",
+    "url": "https://www.nbcnews.com/business/markets/trump-copper-tariffs-oil-iran-markets-rcna617217",
+    "note": "S&P 4개월 연속 하락 1941년 이후 처음, 10년물 5.20%(1999년 이후 연말 최고), 유가 급등, 뉴욕타임스·CNN·WSJ 이란 재공격 보도"
+   },
+   {
+    "name": "StockAnalysis — S&P 500 ends 2026 up 6.1% in weakest year since 2022 after fourth straight daily loss (2026-12-31)",
+    "url": "https://stockanalysis.com/news/sp-500-ends-2026-weakest-year-since-2022/",
+    "note": "10년물 5.06→5.21%, 2025년 말 4.18%, 2026년 연준 두 차례 인상, 1/27 인상 확률 87%"
+   },
+   {
+    "name": "Portfolio Terminal — Stock market close on Thursday, December 31, 2026",
+    "url": "https://portfolio-terminal.com/markets/stock-market-close/december-31-2026",
+    "note": "S&P 7,265.61, Dow 49,520.78, Nasdaq 24,493.17, Russell 2000 2,621.44(-0.90%), 10/6 사상 최고 7,818.93 대비 -7.08%"
+   },
+   {
+    "name": "Kabutowire — US stocks fall across the board; US 2-year yield rises to 4.983%; S&P 500 down 0.90% (2026-12-31)",
+    "url": "https://kabutowire.com/en/news/us-close-2026-12-31",
+    "note": "10년 5.200%, 2년 4.983%, VIX 17.69(+5.17%), 달러지수 107.45(+0.44%), 달러/엔 162.750, 비트코인 49,587"
+   },
+   {
+    "name": "AllWallSt — Market Close: Yields Spike as 10Y Hits 5.20% (2026-12-31)",
+    "url": "https://allwallst.com/market-close-yields-spike-as-10y-hits-5-20/",
+    "note": "10년물 5.20%(+14bp), 달러지수 107.46(+0.43%), VIX 17.89, 금리 연말 기준 25년 만 최고"
+   },
+   {
+    "name": "SuperdayReps — The Markets Board: Thu 31 Dec 2026 close",
+    "url": "https://superdayreps.com/learn/markets",
+    "note": "10년 5.21%, 2년 4.98%, 5년 5.04%, 30년 5.59%, VIX 17.69, 달러지수 107.49"
+   },
+   {
+    "name": "Federal Reserve — FOMC statement, December 9, 2026 (2026-12-09)",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+    "note": "12-0 만장일치로 4.00~4.25% 인상, 인플레이션 여전히 높음"
+   },
+   {
+    "name": "Reuters — Fed raises rates, sees more hikes coming; Warsh says inflation is too high (2026-12-09)",
+    "url": "https://www.investing.com/news/economy-news/fed-raises-rates-by-quarter-percentage-point-sees-multiple-hikes-in-2027-5077188",
+    "note": "4.00~4.25%, 2027년 최소 50bp 추가 인상 전망, 18명 중 8명 세 번째 인상, 워시 'Inflation is too high, and it's our job to bring it down.'"
+   },
+   {
+    "name": "AP — Trump handpicked a Fed chair to cut rates, but Kevin Warsh is going his own way on inflation and AI (2026-12-09)",
+    "url": "https://apnews.com/article/interest-rates-federal-reserve-kevin-warsh",
+    "note": "워시·동료 12-0 인상, PCE 3.8%로 목표의 두 배에 가까움"
+   },
+   {
+    "name": "CNBC — 5 takeaways from the Fed rate hike and Kevin Warsh's news conference (2026-12-09)",
+    "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
+    "note": "2027년 두 차례 추가 인상과 세 번째 가능성 시사"
+   },
+   {
+    "name": "Federal Reserve — Transcript of Chairman Warsh's Press Conference, December 9, 2026",
+    "url": "https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20261209.pdf",
+    "note": "SEP 중간값 GDP 2026 2.9%·2027 2.5%, PCE 3.7%·2.4%, 실업률 4.1%·4.2%, 연방기금 2027년 말 4.6%, PCE 3.8%·근원 3.3%, 'We have to be confident that underlying inflation is moving to our objective, clearly and at sufficient speed.'"
+   },
+   {
+    "name": "CNBC — Wall Street is growing wary of AI debt. Here's what it will still finance (2026-12-17)",
+    "url": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html",
+    "note": "모건스탠리: 2026~28 하이퍼스케일러 지출 3.8조 달러 중 절반 이상 부채 조달, 5년 싱글A DC ABS 257bp(1분기 195bp), BIS AI 하이퍼스케일러 CDS 스프레드 +36bp(6/1~10/21) vs 비AI 8bp, TeraWulf·CoreWeave"
+   },
+   {
+    "name": "IFR — TeraWulf pays record coupon for data centre debt despite Anthropic chipping in (2026-12-18)",
+    "url": "https://www.ifre.com/bonds/2527364/terawulf-pays-record-coupon-for-data-centre-debt-despite-anthropic-chipping-in",
+    "note": "5.25억... 52.5억 달러 5년물 쿠폰 10.25%, YTM 10.9%, 401MW Anthropic 켄터키 데이터센터, 구글 보증, 12/28 결제"
+   },
+   {
+    "name": "9fin — 'The banks are full' — Private credit weighs 2027 opportunity in AI buildout (2026-12-18)",
+    "url": "https://www.9fin.com/insights/banks-are-full-private-credit-ai-2027",
+    "note": "2027년 사모신용 선별·강화, 은행 리스크 축소"
+   },
+   {
+    "name": "American Compute — Private Credit vs Bonds for Data Centers (2026-12-19)",
+    "url": "https://www.amcompute.com/insights/private-credit-vs-bonds-for-data-centers",
+    "note": "2026-12-01 기준 중위 조달비용: IG 고객 GPU 대출 6.36%(변동)·5.96%(고정), IG 테넌트 DC 채권 6.75%, 비IG GPU 대출 8.73%"
+   },
+   {
+    "name": "The Fallibilist — Five Days After the Fed Raised Rates, an AI Company Whose Bonds Yielded 17.5% Got a Loan at 7.4% (2026-12-22)",
+    "url": "https://fallibilist.substack.com/p/five-days-after-the-fed-raised-rates",
+    "note": "CoreWeave 무담보 채권 4개 스프레드 3개월 중위 +557bp, 수익률 약 17.5%, CoreWeave 2027년까지 해당 금리 무담보 차입 회피"
+   },
+   {
+    "name": "The White House — Proclamation: Further Strengthening Actions Taken to Adjust Imports of Copper Into the United States (2026-12-30)",
+    "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
+    "note": "정제 구리 15% 관세 2027-01-01, 30% 2028-01-01"
+   },
+   {
+    "name": "The White House — Fact Sheet: President Donald J. Trump Addresses National Security Risks by Protecting the American Copper Refining Industry (2026-12-30)",
+    "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/",
+    "note": "정제 구리·합금 15%(2027-01-01), 30%(2028-01-01), 상무부 파생제품 추가 검토"
+   },
+   {
+    "name": "CNBC — Copper prices jump on Trump's 15% refined copper tariff (2026-12-31)",
+    "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+    "note": "COMEX 구리 10% 상승 6.031달러/파운드(2025년 7월 이후 최대), LME·상하이 최대 9% 상승"
+   },
+   {
+    "name": "MINING.COM — Copper price soars in New York as Trump imposes tariff on refined metal (2026-12-31)",
+    "url": "https://www.mining.com/copper-price-soars-17-in-new-york-as-trump-imposes-tariff-on-refined-metal/",
+    "note": "COMEX 3월물 장중 18.6% 6.4965달러, 종가 6.0260달러(+10%), LME 12,205달러(+1.7%), 상하이 98,950위안(+8.2%), 2026 구리 +7%·9/9 사상 최고 6.89달러 대비 -13%"
+   },
+   {
+    "name": "Reuters — Trump hits refined copper imports with 15% tariff (2026-12-31)",
+    "url": "https://www.investing.com/news/forex-news/trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1-5108443",
+    "note": "미국 구리 최대 19% 상승, 런던·상하이 최대 9%, LME 9월 사상 최고 14,875달러, 미국이 거래소 재고 95% 보유"
+   },
+   {
+    "name": "U.S. CBP — CSMS #70789607: Section 232 Duties on Imports of Refined Copper Products (2026-12-31)",
+    "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/43829e7",
+    "note": "HTSUS 9903.82.27, 2027-01-01 00:01 ET 15%, 2028-01-01 30%"
+   },
+   {
+    "name": "Businesswire — Mastercard SpendingPulse: U.S. Holiday Retail Sales Rise 5.7%, Fueled by Strong Tech Spending (2026-12-22)",
+    "url": "https://www.businesswire.com/news/home/20261222042301/en/Mastercard-SpendingPulse-U.S.-Holiday-Retail-Sales-Rise-5.7-Fueled-by-Strong-Tech-Spending",
+    "note": "11/1~12/20 가솔린·자동차 제외 +5.7%, 전자·소프트웨어 +18.4%, 온라인 +13.7%, 오프라인 +2.9%, 의류 +3%, 주얼리 +1%, 외식 +6%, 11월 +6.6%"
+   },
+   {
+    "name": "AP — Holiday shoppers step up spending at a surprising pace despite some economic pressures (2026-12-22)",
+    "url": "https://apnews.com/article/holiday-sales-inflation-92b5e74a89c5ac9f01c9c49f797cea67",
+    "note": "Visa 11/1~12/21 카드·현금 지출 +5%(작년 2.5%), 이커머스 +9.8%"
+   },
+   {
+    "name": "BasisPilot — US consumer confidence falls as holiday sales grow 5% (2026-12-23)",
+    "url": "https://basispilot.com/insights/us-stocks/us-consumer-confidence-holiday-retail-sales-visa-mastercard-december-2026",
+    "note": "Conference Board 12월 92.2(-10.2p, 예상 102.0), 일자리 풍부 26.3%(30.1%), 구하기 어려움 20.4%, 격차 5.9p(12.2p), Visa 실질 +1.7%"
+   },
+   {
+    "name": "Portrak — US Holiday Sales Rise Even as Consumer Confidence Falls (2026-12-23)",
+    "url": "https://portrak.com/en/news/holiday-sales-rise-as-us-confidence-falls-2026-12-23",
+    "note": "Visa +5%, Mastercard +5.7%, NRF 4.2%·1.013조 달러 전망, Conference Board 92.2"
+   },
+   {
+    "name": "TokenPost — Bitcoin Ends 2026 With a Second Straight Annual Loss (2027-01-01)",
+    "url": "https://www.tokenpost.com/news/investing/84949",
+    "note": "BTC ~49,310달러, 2026 -43.6%, 2024년 말 대비 -47.2%"
+   },
+   {
+    "name": "BSC News — Bitcoin Down 42% in 2026, Set for First Back-to-Back Losing Years (2026-12-31)",
+    "url": "https://bsc.news/news/bitcoin-btc-first-back-to-back-losing-years",
+    "note": "Coinbase 2026 마감 49,315.76달러(-43.6%), 2025 -6.3%, 2025 ATH 126,080달러(10/6), 현물 ETF 순유출 73.1억 달러"
+   },
+   {
+    "name": "MetalAPI — Bitcoin price in 2026",
+    "url": "https://metalapi.com/symbols/BTC/history/2026",
+    "note": "2026 시가 87,508달러·종가 49,318.94달러(-43.6%), 고점 96,929.33(1/14), 저점 43,021.82(12/5), 12월 -17.2%"
+   },
+   {
+    "name": "TokenGuru — Bitcoin Ends 2026 Down About 44% (2027-01-01)",
+    "url": "https://tokenguru.io/news/bitcoin-closes-2026-down-43-percent/",
+    "note": "BTC -43.7%, ETH -46.2%(1,598달러), SOL -52.0%(59.73달러)"
+   },
+   {
+    "name": "Morningstar/Dow Jones — Comex Gold Ends the Year 17.13% Lower at $3584.70 (2026-12-31)",
+    "url": "https://www.morningstar.com/news/dow-jones/202612313361/comex-gold-ends-the-year-1713-lower-at-358470-data-talk",
+    "note": "COMEX 금 3,584.70달러, 2026 -17.13%, 2013년 이후 최대 하락, 3년 연속 상승 마감"
+   },
+   {
+    "name": "BullionVault — Gold Ends 2026 Down 17%, Silver Makes Worst Price Drop Since 1981 (2026-12-31)",
+    "url": "https://www.bullionvault.com/gold-news/gold-price-news/gold-silver-price-2026-123120261",
+    "note": "금 2026 -17% 이상(2013년 이후 최대), 1월 말 사상 최고 대비 2,000달러 이상 하락"
+   },
+   {
+    "name": "The Motley Fool — Stock Market Today, Dec. 31: Nvidia Ends 2026 Down Amid AI Chip Probe Fallout (2026-12-31)",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-nvidia-ends-2026-down-amid-ai-chip-probe-fallout/",
+    "note": "NVDA 134.85달러(-1.33%), 싱가포르 칩 우회 조사, 주문 취소 보도, 연준 회의록 AI 지출 위축 위험"
+   },
+   {
+    "name": "TopFundAdvisor — PHLX SOX Ends Wildest Year Since 2002 Up 31.88% After 44.5% Plunge (2026-12-31)",
+    "url": "https://www.topfundadvisor.com/signals/semiconductors-nvda-phlx-sox-ends-wildest-year-since-2002-up-31-88-after-44-5-plunge-mu-",
+    "note": "SOX 9,339.92(-1.60%), 2026 +31.88%, 6/22 고점 14,655.11→11/25 8,131.27(-44.52%), Micron +139%(680.03달러), AMD +117.77%(466.37달러), Broadcom +12.59%(386.85달러), NVDA -27.70%(186.50달러 대비), 10/6 고점 239.24달러 대비 -43.63%"
+   },
+   {
+    "name": "CNBC — NVDA, .IXIC, .SPX, .DJI, .SOX, AMD quotes (2026-12-31 close)",
+    "url": "https://www.cnbc.com/quotes/NVDA,.IXIC,.SPX,.DJI,.SOX,AMD",
+    "note": "NVDA 134.85(-1.33%), SOX 9,339.921(-151.43, -1.60%)"
+   },
+   {
+    "name": "Reuters via AJOT — US, China agree to extend trade truce for six months despite chip tensions (2026-12-28)",
+    "url": "https://ajot.com/news/us-china-agree-to-extend-trade-truce-for-six-months-despite-chip-tensions",
+    "note": "미중 무역휴전 2027-07-10까지 6개월 연장, 원래 1/10 만료, 중국 희토류 통제 검토, 부산 합의(2025-10)"
+   },
+   {
+    "name": "Reuters — Exclusive: China weighs broader rare earth export curbs in showdown over US chip bill (2026-12-23)",
+    "url": "https://www.investing.com/news/stock-market-news/exclusivechina-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-5102036",
+    "note": "전면 금지 포함 확대 검토, 중국산 희토류 함유 외국산 장비 통제 검토, 기존 17종 중 7종 허가, IEA 정제 91%·소결자석 94%, 1/10 유예 만료"
+   },
+   {
+    "name": "The Guardian — China reportedly considering rare earth export ban after US curbs on AI chips (2026-12-23)",
+    "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+    "note": "2025년 10월 광범위 통제는 휴전으로 유예, 0.1% 함유 외국산 제품 허가"
+   },
+   {
+    "name": "PBS NewsHour — What we know about the U.S. military strike on Cuba (2026-12-28)",
+    "url": "https://www.pbs.org/newshour/world/what-we-know-about-the-u-s-military-strike-on-cuba",
+    "note": "12/28 하바나 항만 해군 조선소 정밀 타격, F-35, 쿠바 1명 부상, 디아스카넬, 쿠바 외교단 단교"
+   },
+   {
+    "name": "AP — US strikes Cuba in a major escalation leading to a diplomatic rupture (2026-12-28)",
+    "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
+    "note": "미국 쿠바 타격, 외교 단절"
+   },
+   {
+    "name": "Money365.Market — Stocks Decline as Rate-Hike Bets and a Firmer Dollar Weigh (2026-12-31)",
+    "url": "https://www.money365.market/news/market-today",
+    "note": "S&P 7,265.61, Nasdaq 24,493.17, Dow 49,520.78, VIX 17.72, 10Y 5.20%(+14bp), 달러지수 107.488, EUR/USD 1.0543(-0.57%)"
+   },
+   {
+    "name": "経済日報 — 米株4日続落、原油高を警戒 元日は日米休場 (2027-01-01)",
+    "url": "https://keizai.date/",
+    "note": "12/31 S&P 7,265.6(-0.90%), 나스닥100 27,264.4(-1.06%), 다우 49,520.8(-0.88%), VIX 17.69, SOX 9,339.9(-1.60%), 금 3,578.24달러, 비트코인 49,436달러, 12월 FOMC 회의록"
+   },
+   {
+    "name": "Xinhua — Chinese shares close higher Thursday (2026-12-31)",
+    "url": "https://english.news.cn/20261231/8aebd0250ca5405e8c652122be74e047/c.html",
+    "note": "상하이종합 +0.76% 3,610.97, 선전성분 +1.68% 10,497.77"
+   },
+   {
+    "name": "RTHK — Mainland ends tough year for stocks on positive note (2026-12-31)",
+    "url": "https://news.rthk.hk/rthk/en/component/k2/1883529-20261231.htm",
+    "note": "상하이 3,610.97(+0.76%), 선전 10,497.77(+1.68%), 창업판 2,227.20(+1.45%), 상하이 거래대금 6,041.2억 위안, 연간 상하이 -9.02%·선전 -22.4%·창업판 -30.5%, CSI300 연간 -14%"
+   },
+   {
+    "name": "AASTOCKS — A-Share Three Major Indices Gain 0.8%-1.7% for the Day; Full-Year Losses Narrow to 9%-30.5% (2026-12-31)",
+    "url": "https://m.aastocks.com/en/stocks/news/aafn-con/NOW.1561736/top-news/AAFN",
+    "note": "상하이 3,610.97(+27pt), 선전 10,497.77(+173pt), 창업판 2,227.20(+31pt), 연간 -9.02%·-22.4%·-30.5%"
+   },
+   {
+    "name": "Tiger Brokers — A-share Market Closes Out 2026: All Three Major Indices End Higher, Over 4,700 Stocks Advance (2026-12-31)",
+    "url": "https://www.itiger.com/news/1195944222",
+    "note": "상하이 +0.76% 3,610.97(연 -9.02%), 선전 +1.68% 10,497.77(연 -22.38%), 창업판 +1.45% 2,227.2(연 -30.47%), 4,700여 종목 상승"
+   },
+   {
+    "name": "Morningstar/Dow Jones — Shanghai Composite Index Falls 9.02% This Year to 3610.97 (2026-12-31)",
+    "url": "https://www.morningstar.com/news/dow-jones/202612311567/shanghai-composite-index-falls-902-this-year-to-361097-data-talk",
+    "note": "상하이 2026 -357.87pt(-9.02%) 3,610.97, 당일 +27.40pt(+0.76%)"
+   },
+   {
+    "name": "Il Sole 24 Ore — Chinese stock markets: Shanghai and Hong Kong close slightly higher today, whilst 2026 is down sharply (2026-12-31)",
+    "url": "https://en.ilsole24ore.com/art/chinas-shanghai-and-hong-kong-stock-markets-closed-slightly-higher-today-2026-saw-a-sharp-fall-AJdR6a1C",
+    "note": "상하이 3,610.97(+0.76%), 항셍 22,773.48(+0.22%)"
+   },
+   {
+    "name": "财新网 — 12月统计局制造业PMI微升至49.5 供强需弱之下库存、价格加速下降 (2026-12-31)",
+    "url": "https://economy.caixin.com/2026-12-31/102520818.html",
+    "note": "제조업 PMI 49.5(+0.1pt), 비제조업 50.0(+0.3pt), 종합 50.4(+0.4pt), 생산 가속·신규주문 부진, 가격 급락"
+   },
+   {
+    "name": "TradingKey — RatingDog Manufacturing PMI (Dec) calendar",
+    "url": "https://www.tradingkey.com/tools/calendar/china-ratingdog-manufacturing-pmi",
+    "note": "11월 51.6(예상 51.5), 다음 발표 2027-01-04, 예상 52.4"
+   },
+   {
+    "name": "中国政府网/新华社 — 国家发展改革委有关负责人就2027年“两新”政策答记者问 (2026-12-29)",
+    "url": "https://www.gov.cn/zhengce/202612/content_7089970.htm",
+    "note": "2027년 이구환신 3개 분류(승용차 신에너지 대체, 가정 안전·에너지절약·고령화 개조·청소로봇, 메이거이 벽걸이 보일러), 2026년 11월 말까지 7.8억 인원·6.1조 위안, 신에너지 승용차 비중 35.7%→60.6%(2026년 1~11월)"
+   },
+   {
+    "name": "人民网 — 2027年第一批设备更新项目清单和消费品以旧换新资金已经下达 (2027-01-01)",
+    "url": "https://finance.people.com.cn/n1/2027/0101/c1004-40861672.html",
+    "note": "설비갱신 약 490억 위안·약 2,500개 사업, 이구환신 400억 위안"
+   },
+   {
+    "name": "南方都市报 — “国补”转向居家消费和民生保障 (2027-01-01)",
+    "url": "https://epaper.oeeee.com/epaper/A/html/2027-01/01/content_60.htm",
+    "note": "2027년 신에너지 승용차 신규 구매 최고 1.3만 위안·폐차 2만·교체 1.5만, 휴대폰·태블릿·가전·내연차 제외, 청소로봇 15%·최대 500위안, 벽걸이 30%·최대 1,800위안(특수 50%·3,000위안), 2024년 이후 누적 7,000억 위안·6.1조 위안·7.8억 인원"
+   },
+   {
+    "name": "工人日报 — 千亿消费补贴“续费”，如何释放更大效能？ (2027-01-01)",
+    "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758298.shtml",
+    "note": "2026년 2,500억 위안 지급, 2026-12-22 누적 2.4조 위안·3억 인원, 2027년 첫 400억 위안"
+   },
+   {
+    "name": "中新网 — 12月31日人民币对美元中间价报6.6988 上调10个基点 (2026-12-31)",
+    "url": "https://www.chinanews.com/cj/2026/12-31/10757685.shtml",
+    "note": "12/31 중간가 6.6988(+10bp)"
+   },
+   {
+    "name": "澎湃新闻 — 2026年人民币对美元即期汇率升值超4.5%，中间价升值超4.6% (2026-12-31)",
+    "url": "https://www.thepaper.cn/newsDetail_forward_34823151",
+    "note": "12/31 즉期 6.66880(-62bp), 연간 6.9890→6.6688(+4.58%), 고점 6.6449(11/2), 중간가 6.6988(연 +4.69%), 달러지수 2026 약 +9%"
+   },
+   {
+    "name": "财联社 — 人民币兑美元即期2026年累计上涨4.80% 为六年来最大年度涨幅 (2026-12-31)",
+    "url": "https://api3.cls.cn/share/article/2578567",
+    "note": "즉期 6.66880, 연간 +4.80%(6년 최대)"
+   },
+   {
+    "name": "Reuters中文 via 老虎证券 — 美指强劲人民币收盘小跌，跨年后关注中间价指引及客盘动向 (2026-12-31)",
+    "url": "https://www.itiger.com/hans/news/2695926241",
+    "note": "즉期 6.6688(전일 6.6626), 중간가 6.6988(전일 6.6998), 연간 +4.80%"
+   },
+   {
+    "name": "智通财经 — 中指研究院：12月重点50城新房成交环比由降转增2.7% 重点20城二手房成交同比增7.0% (2026-12-31)",
+    "url": "https://www.zhitongcaijing.com/content/detail/1545645.html",
+    "note": "12월 50개 도시 신축 1,055만 ㎡(+2.7% MoM, -25.8% YoY), 연간 1억3,708만 ㎡(-11.5%), 20개 도시 중고 1,598만 ㎡(+7.0% YoY), 연간 1억8,601만 ㎡(+8.3%), 전형房企 12월 권익판매 2,393.1억 위안·연간 2조1,870.4억 위안, 토지 거래건수 -60.7%·평균가 +25.2%"
+   },
+   {
+    "name": "中房网/克而瑞 — 2026年中国房地产市场总结与展望行业篇 (2026-12-29)",
+    "url": "http://fangchan.com/data/13/2026-12-29/7543487787488842727.html",
+    "note": "1~11월 신축 판매면적 -14.6%·금액 -14.7%, 개발투자 -22.1%, 준공 -27.7%, 중고거래 비중 52.9%, 11월 70개 도시 신축가 -2.51%·중고 -4.00%, 1선 +0.45%"
+   },
+   {
+    "name": "IT之家 — 2026 年全年及 12 月汽车销量 / 交付汇总 (2027-01-01)",
+    "url": "https://www.ithome.com/1/050/695.htm",
+    "note": "零跑 1,003,337대(+68%, 해외 24만 대), 小鹏 454,897대, 小米 43만 대 초과, 理想 409,264대, 蔚来 404,451대(+24.1%), 极氪 381,927대(+70.4%), 上汽通用五菱 1,570,066대(신에너지 979,385대)"
+   },
+   {
+    "name": "新浪财经/财联社 — 多家车企，2026年全年销量出炉 (2027-01-01)",
+    "url": "https://finance.sina.com.cn/roll/2027-01-01/doc-inkhchsi9922310.shtml",
+    "note": "理想 12월 41,553대·연간 409,264대, 小鹏 12월 60,252대(+61%)·4분기 170,530대·연간 454,897대, 小米 43만 대 초과, 零跑 12월 118,848대·연간 1,003,337대"
+   },
+   {
+    "name": "财联社 — 新势力排位赛初定：零跑年破百万 蔚小理分化 小米成最大变量 (2026-12-29)",
+    "url": "https://m.cls.cn/detail/2576089",
+    "note": "零跑 12/28 누적 100만 대 돌파(신세력 첫), 3분기 매출 317억 위안·매출총이익률 10.9%·귀모순이익 약 4,000만 위안·대당 순이익 약 129위안, 小米 3분기 자동차 매출총이익률 25.5%→19.2%, 신에너지·AI 혁신사업 영업손실 34억 위안"
+   },
+   {
+    "name": "Mysteel — 2026年钢铁行业年度报告：成本重构与需求换挡 (2026-12-25)",
+    "url": "https://news.mysteel.com/a/26122511/6E6AE89B7A1F96EB.html",
+    "note": "2026년 조강 생산 -1.3%, 표관소비 -1.5%, 직접 수출 -2.4%, 빌렛 수출 +42.1%, 간접 수출 +12.3%(1억6,304만 톤), 철근 수출 +45%, 열연 -22%"
+   },
+   {
+    "name": "我的钢铁网 — Mysteel早读：重点钢企粗钢产量下降，11月中国钢材出口量创年内新高 (2026-12-09)",
+    "url": "https://news.mysteel.com/a/26120907/B2670FFFA4AB7E3E.html",
+    "note": "11월 철강재 수출 1,072.2만 톤(연중 최고), 1~11월 1억621.7만 톤(-1.4%), 11월 하순 조강 일산 182.8만 톤(-3.3%)"
+   },
+   {
+    "name": "新浪财经/兰格钢铁 — 2026年钢铁产业链“供需双降 品种分化 效益承压” (2026-12-28)",
+    "url": "https://finance.sina.com.cn/money/future/indu/2026-12-28/doc-inkfrzyq6130596.shtml",
+    "note": "1~11월 조강 8.64억 톤(-3.1%), 철강재 12.84억 톤(-2.5%), 연간 조강 약 9.35억 톤(-2.7%) 전망, 표관소비 약 8.0억 톤(-3.6%)"
+   },
+   {
+    "name": "中国产业经济信息网 — 政策动态：2027年“两新”政策发布·明年1月1日起部分商品关税将调整 (2026-12-31)",
+    "url": "https://www.cinic.org.cn/xw/zcdt/",
+    "note": "2027년 관세조정방안 1/1 시행, 《医疗保障法》 1/1 시행, 契税 공고 1/1 시행, 生产安全事故隐患排查治理条例 1/1 시행"
+   },
+   {
+    "name": "每日商业参考 — 2027.01.01 / 2026.12.29",
+    "url": "https://zhoujun.ai/daily/",
+    "note": "1/1 188개 국가표준(55개 강제·133개 추천) 시행, 12월 PMI 49.5, 2027년 첫 两新 자금; 12/29 936개 품목 수입 잠정세율 인하, 《人工智能法（草案）》 1차 심의(6장 81조), 消费税法 개정 1/1 시행"
+   },
+   {
+    "name": "日本経済新聞 — 東証大引け 日経平均が続伸、6万1000円台回復 年間の上げ幅は過去最大 (2026-12-30)",
+    "url": "https://www.nikkei.com/article/DGXZQOFL301BQ0Q6A231C2000000/",
+    "note": "닛케이 6만1,060.46엔(+304.65, +0.50%), 연간 +1만720엔 사상 최대, 토요타·혼다·商船三井·野村総研 상승, 東エレク·コクサイエレ 약세"
+   },
+   {
+    "name": "Nikkei Indexes — Daily Summary, Wed, Dec 30, 2026 (Nikkei 225)",
+    "url": "https://indexes.nikkei.co.jp/en/nkave/archives/summary?date=20261230&idx=nk225",
+    "note": "닛케이 61,060.46(+0.50%, +304.65)"
+   },
+   {
+    "name": "The Asahi Shimbun — Nikkei finishes roller-coaster 2026 at record year-end high (2026-12-30)",
+    "url": "https://www.asahi.com/ajw/articles/17173361",
+    "note": "닛케이 61,060.46(+304.65, +0.5%), 연간 +10,720엔(+21.29%), 사상 첫 연말 6만 돌파, TOPIX 3,981.45 사상 최고, 연중 고저 차 21,302엔 사상 최대"
+   },
+   {
+    "name": "The Japan News/Jiji — Nikkei Sees Record Annual Gain of over 10,000 Points (2026-12-30)",
+    "url": "https://japannews.yomiuri.co.jp/news-services/jiji-press/20261230-366639/",
+    "note": "닛케이 61,060.46(+304.65, +0.50%), 연간 +10,720.98pt(+21.30%) 사상 최대, 3년 연속 연말 최고"
+   },
+   {
+    "name": "時事通信 — ＮＹ円、１６３円近辺＝原油高で米金利上昇 (2027-01-01)",
+    "url": "https://equity.jiji.com/fed_boj_watch/boj/2027010100182",
+    "note": "12/31 NY 17시 달러/엔 162.94~163.04엔(+58전), 7월 말 이후 약 5개월 만 최저, 개입 경계, WTI 80달러대"
+   },
+   {
+    "name": "外為どっとコム Market NEXT — 2027年の日経平均株価見通し (2027-01-01)",
+    "url": "https://www.gaitame.com/media/entry/2027/01/01/070000",
+    "note": "2027년 '未辛抱', 大手証券 8사 2027년 말 닛케이 6만6,000~8만2,000엔(평균 약 7만4,000엔), 1월 4일 대발회, 1/8 미국 고용, 1/21~22 BOJ, 1/26~27 FOMC, 2026년 12월 BOJ 1.5%, FRB 4.00~4.25%"
+   },
+   {
+    "name": "日経ヴェリタス — 27年の日本株は「辛抱」の1年か、AI株の停滞続く (2027-01-01)",
+    "url": "https://www.nikkei.com/prime/veritas/article/DGXZQOUB215H40R21C26A2000000",
+    "note": "2027년 상반기 AI주 상단 무거움, 하반기 금리인상 일순·실적 지지로 사상 최고(7만2,366엔) 도전, 엔 170엔대 가능성"
+   },
+   {
+    "name": "首相官邸 — 高市内閣総理大臣 令和９年 年頭所感 (2027-01-01)",
+    "url": "https://www.kantei.go.jp/jp/105/statement/2027/0101nentou.html",
+    "note": "'責任ある積極財政元年', 2027년도 당초 예산안, 4월부터 식료품 소비세 감세·취업자 부담 경감 지원금, '물가상승을 웃도는 수취 증가'"
+   },
+   {
+    "name": "日本経済新聞 — 高市早苗首相が年頭所感 「切れ目ない物価高対策に取り組む」 (2027-01-01)",
+    "url": "https://www.nikkei.com/article/DGXZQOUA24AFB0U6A221C2000000/",
+    "note": "4월 식료품 소비세 감세, '책임 있는 적극재정 원년'"
+   },
+   {
+    "name": "産経ニュース — 「責任ある積極財政元年」高市首相が年頭所感 (2027-01-01)",
+    "url": "https://www.sankei.com/article/20270101-MR2LREEPBFNTPNXHPMYOEVFVEY/",
+    "note": "年頭所感, 4월 식료품 소비세 감세, 물러섬 없는 물가 대책"
+   },
+   {
+    "name": "日本銀行 — 短観（概要）2026年12月",
+    "url": "https://www.boj.or.jp/statistics/tk/gaiyo/2026/tka2612.pdf",
+    "note": "대기업 제조업 DI +27(9월 +24), 대기업 비제조업 +36, 전규모 전산업 +22, 2026년도 설비투자 계획 대기업 +11.4%·전규모 +8.5%"
+   },
+   {
+    "name": "OANDA証券 — 日銀短観（12月調査）の結果 (2026-12-14)",
+    "url": "https://www.oanda.jp/lab-education/market_news/tankan-dec-2026-review/",
+    "note": "대기업 제조업 DI +27(7분기 연속 개선, 1991년 5월 이후 최고), 비제조업 +36, 대기업 설비투자 +11.4%(9월 +11.3%)"
+   },
+   {
+    "name": "日本経済新聞 — 企業の設備投資意欲、利上げ加速でも崩れず 日銀短観で上方修正 (2026-12-14)",
+    "url": "https://www.nikkei.com/article/DGXZQOUB140BP0U6A211C2000000/",
+    "note": "2026년도 설비투자 전규모·전산업 +8.5%(9월 7.6%에서 상향), 비제조업 +8.8%, AI 데이터센터·도시 재개발"
+   },
+   {
+    "name": "日本銀行 — 地域経済報告（さくらレポート）2026年12月・別冊 2027年度の地域企業の賃上げスタンス",
+    "url": "https://www.boj.or.jp/research/brp/rer/data/rerb261211a.pdf",
+    "note": "지역기업 2027년도 임금 인상은 2026년도와 비슷한 수준, 2026년도 임금 인상률 4.52%(-0.21p), 시행 기업 비율 83.1%"
+   },
+   {
+    "name": "KO Invest — 日銀1月会合2027｜連続利上げは？1.75％への判断材料3つ (2026-12-22)",
+    "url": "https://ko-invest.net/10490/",
+    "note": "12/18 1.25→1.5%(찬성 7·반대 2), 1월 21~22일 회의·전망 리포트, 로이터 조사 65명 중 47명 3월 말까지 1.75%, 블룸버그 3월 최다, 10월 전망 2026 2.5%·2027 2.6%·2028 2.0%"
+   },
+   {
+    "name": "時事通信 — 賃金水準「世界に見劣り」 ２７年春闘、賃上げ６％中心―連合会長 (2026-12-29)",
+    "url": "https://www.jiji.com/jc/article?g=eco&k=2026122800558",
+    "note": "2027年春闘 요구 '6% 중심, 5% 이상', 2026년 5.01%(중소 4.69%)"
+   },
+   {
+    "name": "内閣官房 日本成長戦略会議 — 日本経済団体連合会 筒井会長提出資料 (2026-12-21)",
+    "url": "https://pppt.jp/councils/documents/cas-nipponseichosenryaku/20261221/shiryou3",
+    "note": "2027년 봄투쟁 '베이스업 실시 검토'를 교섭 스탠더드, 2027년판 경노위 보고 1월 공표"
+   },
+   {
+    "name": "SEAJ 日本半導体製造装置協会 — 統計資料 (2026-12-18 2026年11月度 販売高速報値)",
+    "url": "https://www.seaj.or.jp/statistics/",
+    "note": "2026년 11월도 판매 고속보(3개월 평균) 12/18 발표"
+   },
+   {
+    "name": "MacroDataHub — 日本製半導体・FPD製造装置の受注・販売高（SEAJ、2026年12月18日更新）",
+    "url": "https://macrodatahub.com/ja/data/nihon-semiconductor-equipment-billings-2390",
+    "note": "2026년 11월 판매액 6,235.66억 엔(3개월 평균, 전월비 +4.2%, 전년비 +48.2%), 2026년 9월 6,290.40억 엔"
+   },
+   {
+    "name": "Selectra — 1月の電気代・ガス代は全社値下がり、でも補助は3月まで (2026-12-29)",
+    "url": "https://selectra.jp/energy/news/electricity-gas-bill-january-2027-usage-subsidy-plan-review",
+    "note": "2027년 1월분(2월 청구) 전기 817~980엔·가스 224~236엔 하락, 국가 할인 전기 1→4.5엔/kWh·가스 4→18엔/m³, 3월 사용분까지, 도쿄전력 모델 9,430엔(280kWh), 1년 전보다 +1,403엔, 원유 수입가 113.6달러(9~11월 평균)"
+   },
+   {
+    "name": "Energy News Japan — 電気代2027年1月分｜全10社0.67〜1.02円下げ・国の支援1.0円が再開 (2026-11-30)",
+    "url": "https://www.energynews.jp/2026/11/30/electricity-bill-january-2027-fuel-adjustment/",
+    "note": "10개 사 0.67~1.02엔/kWh 하락, 지원 전 단가 도쿄 +0.33엔, 2·3월분 4.5엔 할인"
+   },
+   {
+    "name": "財務省 — 令和8年11月分貿易統計（速報）の概要 (2026-12-16)",
+    "url": "https://www.customs.go.jp/toukei/shinbun/trade-st/gaiyo2026_11.pdf",
+    "note": "11월 수출 10조8,296억 엔(+11.5%, 15개월 연속), 수입 12조462억 엔(+27.5%), 적자 1조2,166억 엔(7개월 연속), 대미 +6.6%, 대중 +8.8%, 반도체 등 전자부품 +48.7%, 반도체 제조장치 +27.0%, 대중 제조장치 +45.0%"
+   },
+   {
+    "name": "日本経済新聞 — 貿易赤字7カ月連続、11月1兆2165億円 原油調達コスト高止まり (2026-12-16)",
+    "url": "https://www.nikkei.com/article/DGXZQOUA156KE0V11C26A2000000/",
+    "note": "원유 수입액 1조3,707억 엔(+84.0%), 엔화 수입 단가 12만5,120엔/kl(+82.1%, 과거 최고), 중동 -11.1%, 미국 약 3배"
+   },
+   {
+    "name": "NHK — 11月の貿易収支 1兆2166億円の赤字 赤字は7か月連続 (2026-12-16)",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261216de92212",
+    "note": "11월 무역수지 1조2,166억 엔 적자, 7개월 연속"
+   },
+   {
+    "name": "NHK — 日産 ホンダから資本提携の打診受ける トヨタも提携打診 (2026-12-24)",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261224de96761",
+    "note": "일산, 혼다로부터 자본제휴 타진, 토요타는 HV 시스템 제휴 타진"
+   },
+   {
+    "name": "日本経済新聞 — 日産がトヨタとエンジン提携交渉 資本受け入れ視野、ホンダの出方焦点 (2026-12-23)",
+    "url": "https://www.nikkei.com/article/DGXZQOFD22C8D0S6A221C2000000/",
+    "note": "日産·トヨタ 엔진 제휴 교섭, 자본 참여 시야, 혼다와도 자본 포함 관계 강화 협의"
+   },
+   {
+    "name": "産経ニュース — 日産が出資要請 ホンダ数％検討、トヨタは慎重 (2026-12-25)",
+    "url": "https://www.sankei.com/article/20261225-DQZZ34ZBDVPLPH2ZAWOM2B7IHM/",
+    "note": "日産 2027년 2월 경영계획 앞두고 혼다·토요타에 출자 요청, 혼다 수% 검토, 토요타 자본제휴 신중"
+   },
+   {
+    "name": "時事通信 — 日産、ホンダと資本提携検討 トヨタとも協力協議 (2026-12-25)",
+    "url": "https://www.jiji.com/jc/article?g=eco&k=2026122401064",
+    "note": "일산·혼다 자본제휴 검토, 토요타와 HV 시스템 협의, 12/24 일산 주가 장중 +14.5%"
+   },
+   {
+    "name": "産経ニュース — 日産とホンダの資本提携が再浮上 トヨタとのHV交渉に影響も (2026-12-24)",
+    "url": "https://www.sankei.com/article/20261224-D2PP4QQ7KJM3FMMB3MWG7I2FUI/",
+    "note": "12/24 일산 주가 장중 +14.5%, 토요타 2027년 HV 세계생산 530만 대 계획, 2026년 중국 업체 신차 수출 1,000만 대 돌파"
+   },
+   {
+    "name": "産経ニュース — 中国の日本渡航自粛要請から1年 台湾有事答弁への反発で継続 (2026-11-14)",
+    "url": "https://www.sankei.com/article/20261114-ATW6H5XV7JOGLAJ6HUQB2YJYP4/",
+    "note": "2025-11-14 중국 일본 유학 자숙 요청, 1~9월 중국인 방일객 전년비 50%대 감소, 겨울 스케줄 일본-중국 항공편 5,000편 이상 감편, 일본인 단기체류 비자면제 연말까지"
+   },
+   {
+    "name": "観光経済新聞 — 【観国之光 564】渡航自粛から1年 特定の国依存から脱却を (2026-12-02)",
+    "url": "https://www.kankokeizai.com/2612021000kks/",
+    "note": "1~10월 방일 외국인 3,464만3,000명(-2.5%), 중국 371만5,200명(-54.7%)"
+   },
+   {
+    "name": "レコードチャイナ — 2026年の日中関係「国交正常化以来、最悪の年」―仏メディア (2026-12-31)",
+    "url": "https://topics.smt.docomo.ne.jp/article/recordchina/world/recordchina-RC_1003803",
+    "note": "2026년 일중 관계 1972년 국교정상화 이후 최악, 49개 노선 전편 운휴, 민용 겸용 수출 규제"
+   }
+  ],
+  "factCheck": {
+   "title": "확인한 것과 확인하지 못한 것",
+   "note": "기준: 2027-01-01(금) 07:15 KST, 신정 휴장. 지표는 한국·일본 2026-12-30 종가, 미국·중국 2026-12-31 종가·정산가. \n\n확인한 것: ① 한국 2026년 12월 및 연간 수출입 동향(산업통상부, 1/1) — 12월 수출 1,413억 달러(+103.3%), 수입 797억2천만 달러(+39%), 무역수지 615억8천만 달러, 반도체 744억5천만 달러(+258.5%), 컴퓨터 106억7천만 달러(+421.9%), 자동차 62억6천만 달러(+5.1%), 연간 수출 1조1,931억 달러(+68.2%), 수입 7,883억 달러(+24.7%), 무역수지 4,048억 달러 ② 한국거래소 2026년 증시 결산(12/30) — 코스피 5,177.80(+22.9%), 코스닥 779.11(-15.8%), 외국인 순매도 262조6,000억(NXT 포함)·231조8,980억(KRX), 개인 +126조3,000억, 기관 +46조4,000억, 기타법인 +90조 ③ 원/달러 1,333.0원(+2.7원, 12/30) ④ 미국 12/31 종가 — S&P 500 7,265.61(-0.90%), 나스닥 24,493.17(-0.96%), 다우 49,520.78(-0.88%), 10년물 5.20%, 2년물 4.98%, 30년물 5.58%, 달러지수 107.45, VIX 17.69, WTI 80.87달러(+5.91%), 브렌트 90.33달러(+7.13%), COMEX 금 3,584.70달러(-17.13% 연간), 비트코인 약 49,320달러(-43.6% 연간) ⑤ 연준 12/9 4.00~4.25% 인상(12-0), 점도표 중간값 2027년 말 4.6% ⑥ 백악관 구리 232조 관세 포고령(12/30, 15% 2027-01-01·30% 2028-01-01) ⑦ 중국 12/31 — 상하이 3,610.97(+0.76%, 연 -9.02%), 선전 10,497.77(+1.68%, 연 -22.38%), 창업판 2,227.20(+1.45%, 연 -30.47%), 12월 제조업 PMI 49.5%, 위안화 즉期 6.6688·중간가 6.6988 ⑧ 일본 12/30 — 닛케이 61,060.46엔(+0.50%, 연 +21.30%), TOPIX 3,981.45, 12/31 달러/엔 162.94~163.04엔, 12월 단칸 대기업 제조업 DI +27·설비투자 +11.4%, SEAJ 11월 장비 판매 6,235.66억 엔(+48.2%) ⑨ 한국 2027년 최저임금 10,700원, 국민연금 10%, 고용보험 2.0% ⑩ 미국 수출통제 현대화법 1/1 발효, 미중 무역휴전 7/10까지 연장.\n\n확인하지 못한 것·주의: ① 미국 상무부(BIS)의 세부 규칙과 삼성전자·SK하이닉스 중국 공장 장비 허가 갱신 결과 ② 중국의 희토류 통제 결정 ③ 1/8 미국 12월 고용보고서, 1/13 미국 12월 CPI, 1/26~27 FOMC 결과 ④ 1/14 한국은행·1/21~22 일본은행 결정 ⑤ 삼성전자 4분기 확정 실적(1/8 잠정실적 예상)과 영업이익 126조 원은 컨센서스 ⑥ 1/4 개장 이후 지수·환율 ⑦ 2027년 성장률은 전망치. 시장 전망과 미확정 일정은 본문에 그렇게 표시했다."
+  },
+  "disclaimer": "이 기사는 정보 제공을 목적으로 하며 투자 권유가 아닙니다. 수치는 이후 공식 발표로 정정될 수 있습니다."
+ },
+ {
   "id": "door-handle-427-370-jan1-20270101",
   "category": "investigative",
   "title": "숨은 문 손잡이가 사라진다 — 1월 1일, 60분, 370만 대",
@@ -36,7 +840,7 @@ window.__ARTICLES__ = [
    "탐사보도"
   ],
   "views": 0,
-  "featured": true,
+  "featured": false,
   "cover": {
    "label": "DOOR HANDLE FILE 01",
    "word": "60분"
