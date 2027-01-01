@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b2a4a">
+<title>로마 가이드 - 설명해줘</title>
+<link rel="manifest" href="manifest.webmanifest">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,"Malgun Gothic",sans-serif;background:#0b2a4a;color:#fff;min-height:100dvh;display:flex;flex-direction:column}
+header{padding:16px;text-align:center}
+header h1{font-size:28px}
+#place{font-size:22px;color:#ffd76a;margin-top:6px;min-height:30px}
+#camWrap{position:relative;background:#000;height:34dvh}
+video{width:100%;height:100%;object-fit:cover;display:block}
+#camMsg{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:22px;padding:20px;text-align:center;color:#cfe3f5}
+#caption{padding:18px;font-size:26px;line-height:1.55;min-height:150px;background:#102f52}
+#caption .name{font-size:30px;font-weight:800;color:#ffd76a;display:block;margin-bottom:8px}
+.controls{padding:14px;display:flex;flex-direction:column;gap:12px}
+#explain{font-size:34px;font-weight:800;padding:24px;border:0;border-radius:20px;background:#ffb300;color:#1a1a1a}
+.row{display:flex;gap:12px}
+.row button{flex:1;font-size:22px;font-weight:700;padding:16px;border:0;border-radius:16px;background:#1d4e79;color:#fff}
+.list{padding:0 14px 20px;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.list button{font-size:20px;padding:14px;border:2px solid #3a6ea5;border-radius:14px;background:#123a63;color:#fff}
+</style>
+</head>
+<body>
+<header><h1>로마 가이드</h1><div id="place">위치를 찾는 중입니다</div></header>
+<div id="camWrap"><video id="cam" autoplay playsinline muted></video><div id="camMsg">카메라를 켜는 중입니다</div></div>
+<div id="caption"><span class="name">버튼을 눌러보세요</span>아래 큰 버튼을 누르면, 지금 계신 곳에서 가장 가까운 명소를 찾아 음성으로 설명해 드립니다.</div>
+<div class="controls">
+<button id="explain">🔊 설명해줘</button>
+<div class="row"><button id="again">다시 듣기</button><button id="slow">천천히</button><button id="stop">멈추기</button></div>
+</div>
+<div class="list" id="list"></div>
+<script>
+const SPOTS=[
+{name:"콜로세움",lat:41.8902,lon:12.4922,text:"콜로세움은 서기 80년에 문을 연 거대한 원형 경기장입니다. 약 5만 명이 앉아 검투사들의 경기를 구경했습니다. 길이는 189미터, 높이는 48미터로 지금의 15층 건물 높이와 비슷합니다. 로마 제국의 힘을 보여주는 상징이라 로마에 오면 가장 먼저 찾는 곳입니다."},
+{name:"바티칸 성 베드로 대성당",lat:41.9022,lon:12.4539,text:"바티칸은 세계에서 가장 작은 나라로 가톨릭의 중심입니다. 성 베드로 대성당은 1626년에 완성됐고 돔 높이는 136미터로 세계에서 가장 큰 성당 중 하나입니다. 돔은 미켈란젤로가 설계했습니다. 광장의 기둥들은 두 팔로 감싸 안는 모양이라 어머니의 품이라고 불립니다."},
+{name:"포로 로마노",lat:41.8925,lon:12.4853,text:"포로 로마노는 고대 로마의 중심 광장입니다. 2천 년 전 이곳에서 정치와 재판, 시장이 열렸습니다. 지금은 기둥과 건물 터만 남았지만 로마 제국의 심장이 뛰던 자리입니다. 옆의 팔라티노 언덕이 로마가 시작된 곳으로 전해집니다."},
+{name:"판테온",lat:41.8986,lon:12.4769,text:"판테온은 서기 125년 무렵에 지어진 신전입니다. 지름 43미터의 돔 천장 가운데에 둥근 구멍이 뚫려 있어 비가 오면 빗물이 그대로 들어옵니다. 1,900년이 지났는데도 돔이 무너지지 않은 것이 기적이라고 불립니다. 지금은 성당으로 쓰이고 화가 라파엘로의 무덤이 있습니다."},
+{name:"트레비 분수",lat:41.9009,lon:12.4833,text:"트레비 분수는 1762년에 완성된 로마에서 가장 큰 분수입니다. 폭이 26미터, 높이가 26미터입니다. 등을 돌리고 어깨 너머로 동전을 던지면 로마에 다시 온다는 이야기가 유명합니다. 하루에 모이는 동전은 약 3천 유로로 어려운 이웃을 돕는 데 쓰입니다."},
+{name:"스페인 계단",lat:41.9060,lon:12.4828,text:"스페인 계단은 1725년에 만들어진 135개의 계단입니다. 영화 로마의 휴일에서 오드리 헵번이 아이스크림을 먹던 장면으로 유명해졌습니다. 계단 아래 배 모양 분수는 1629년에 만들었습니다. 지금은 계단에 앉으면 벌금이 있으니 서서 구경하세요."},
+{name:"산탄젤로 성",lat:41.9031,lon:12.4663,text:"산탄젤로 성은 서기 139년에 황제의 무덤으로 지어졌습니다. 나중에는 교황이 위험할 때 숨는 요새가 됐고 바티칸까지 비밀 통로가 이어져 있습니다. 꼭대기의 천사 동상 때문에 천사의 성이라고 불립니다. 테베레 강 다리 위 천사상들도 함께 보세요."},
+{name:"나보나 광장",lat:41.8992,lon:12.4731,text:"나보나 광장은 고대 경기장 자리에 만들어진 긴 광장입니다. 가운데 사대강 분수는 1651년 베르니니가 만들었고 세계 네 대륙의 강을 사람 모습으로 표현했습니다. 거리 화가와 카페가 많아 로마 사람들이 저녁 산책으로 즐겨 찾습니다."}
+];
+let current=null,rate=0.95,lastText="";
+const $=id=>document.getElementById(id);
+function dist(a,b,c,d){const R=6371000,t=x=>x*Math.PI/180;const h=Math.sin(t(c-a)/2)**2+Math.cos(t(a))*Math.cos(t(c))*Math.sin(t(d-b)/2)**2;return 2*R*Math.asin(Math.sqrt(h))}
+function nearest(lat,lon){let best=null,bd=1e12;for(const s of SPOTS){const d=dist(lat,lon,s.lat,s.lon);if(d<bd){bd=d;best=s}}return{spot:best,meters:Math.round(bd)}}
+function speak(text){speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang="ko-KR";u.rate=rate;speechSynthesis.speak(u)}
+function show(spot,prefix){current=spot;lastText=spot.text;$("caption").innerHTML='<span class="name">'+spot.name+'</span>'+spot.text;$("place").textContent=(prefix||"")+spot.name;speak(spot.name+". "+spot.text)}
+if(navigator.geolocation)navigator.geolocation.watchPosition(p=>{const n=nearest(p.coords.latitude,p.coords.longitude);$("place").textContent="가장 가까운 곳: "+n.spot.name+" ("+(n.meters>=1000?(n.meters/1000).toFixed(1)+"km":n.meters+"m")+")";current=n.spot},()=>{$("place").textContent="위치를 못 찾았습니다. 아래에서 골라주세요"},{enableHighAccuracy:true});
+if(navigator.mediaDevices)navigator.mediaDevices.getUserMedia({video:{facingMode:"environment"}}).then(s=>{$("cam").srcObject=s;$("camMsg").style.display="none"}).catch(()=>{$("camMsg").textContent="카메라 없이도 설명을 들을 수 있습니다"});
+$("explain").onclick=()=>{if(current)show(current);else show(SPOTS[0],"추천: ")};
+$("again").onclick=()=>{if(lastText)speak(lastText)};
+$("slow").onclick=()=>{rate=rate>0.8?0.75:0.95;$("slow").textContent=rate<0.8?"보통 속도":"천천히";if(lastText)speak(lastText)};
+$("stop").onclick=()=>speechSynthesis.cancel();
+for(const s of SPOTS){const b=document.createElement("button");b.textContent=s.name;b.onclick=()=>show(s);$("list").appendChild(b)}
+if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js");
+</script>
+</body>
+</html>
