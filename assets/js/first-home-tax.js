@@ -315,7 +315,9 @@
         (r.ruralAfter > 0 ? ', 농어촌특별세 ' + won(r.ruralAfter) : ', 농어촌특별세 0원') +
         '으로 <b>총 ' + won(r.totalAfter) + '</b>을 냅니다.';
       if (r.extraSaved > 0) {
-        msg += ' 2026년까지 종전 규정(한도 ' + manwon(r.limitOld) + ')이었다면 취득세를 ' + won(r.taxOldAfter) + ' 냈으므로, 2027년 개정으로 <b>' + won(r.extraSaved) + '</b>이 더 줄었습니다.';
+        msg += r.limitOld > 0
+          ? ' 2026년까지 종전 규정(한도 ' + manwon(r.limitOld) + ')이었다면 취득세를 ' + won(r.taxOldAfter) + ' 냈으므로, 2027년 개정으로 <b>' + won(r.extraSaved) + '</b>이 더 줄었습니다.'
+          : ' 2026년까지는 오피스텔이 감면 대상이 아니어서 취득세 ' + won(r.taxOldAfter) + '을 전액 냈으므로, 2027년 개정으로 <b>' + won(r.extraSaved) + '</b>이 줄었습니다.';
       }
     } else {
       msg = '<b>' + desc + '</b> 조건은 생애최초 취득세 감면 대상이 아닙니다 — ' + r.limitReason +
@@ -419,7 +421,9 @@
       }
       check('note', '취득세는 취득일부터 60일 안에 신고·납부하면서 감면신청서를 함께 냅니다(등기를 먼저 하면 등기 접수일까지). 위택스·관할 구청 세무과에서 신고합니다.');
       if (r.extraSaved > 0) {
-        check('ok', '2026년까지 종전 규정이었다면 한도 ' + manwon(r.limitOld) + '으로 취득세 ' + won(r.taxOldAfter) + '을 냈습니다. 2027년 개정으로 <b>' + won(r.extraSaved) + '</b>이 더 줄었습니다.');
+        check('ok', r.limitOld > 0
+          ? '2026년까지 종전 규정이었다면 한도 ' + manwon(r.limitOld) + '으로 취득세 ' + won(r.taxOldAfter) + '을 냈습니다. 2027년 개정으로 <b>' + won(r.extraSaved) + '</b>이 더 줄었습니다.'
+          : '2026년까지는 오피스텔이 감면 대상이 아니어서 취득세 ' + won(r.taxOldAfter) + '을 전액 냈습니다. 2027년 개정으로 <b>' + won(r.extraSaved) + '</b>이 줄었습니다.');
       }
     }
 
