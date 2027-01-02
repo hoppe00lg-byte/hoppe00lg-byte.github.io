@@ -1,5 +1,185 @@
 [
   {
+    "id": "codex-analytics-off-1mb-hi-212days-20270102",
+    "category": "ai",
+    "title": "챗GPT·코덱스 'hi' 한 마디 — 분석을 껐는데 1MB가 나갔다",
+    "deck": "오픈AI 코덱스 데스크톱 앱이 분석 수집과 모델 학습을 꺼 둔 상태에서도 대화 한 차례에 최대 1MB(1,048,576바이트), 최대 256개 파일의 코드 변경분을 평문으로 보냈다. 2026년 6월 2일 빌드에 들어간 버그는 212일 뒤인 12월 31일 공개됐고, 오픈AI는 기능을 끄고 삭제를 시작했지만 영향받은 사용자 수와 데이터 양은 밝히지 않았다. 이 기사는 꺼 둔 스위치를 지나간 데이터와 남은 흔적, 지금 확인할 지점을 맞춰봤다.",
+    "date": "2027-01-02",
+    "sample": false,
+    "author": "인사이트 브리프 편집실",
+    "authorRole": "AI·테크팀",
+    "publishedAt": "2027-01-02T18:45:00+09:00",
+    "readMinutes": 6,
+    "tags": [
+      "코덱스",
+      "챗GPT",
+      "ChatGPT 데스크톱",
+      "오픈AI",
+      "분석 꺼짐",
+      "Git diff",
+      "로컬 코드 유출",
+      "1MB",
+      "256개 파일",
+      "6월 2일 버그",
+      "212일",
+      "티보 소티오",
+      "엔터프라이즈 ZDR",
+      ".env",
+      "2027년 1월 2일"
+    ],
+    "views": 0,
+    "featured": false,
+    "cover": {
+      "label": "AI·테크 · 코덱스, 분석을 꺼도 최대 1MB 코드 변경분 전송",
+      "word": "1MB"
+    },
+    "coverImage": "assets/img/articles/codex-analytics-off-1mb-hi-212days-20270102.jpg",
+    "summary": [
+      "챗GPT 코덱스 데스크톱 앱이 분석을 꺼도 로컬 코드 변경분을 최대 1MB씩 보냈다.",
+      "버그는 6월 2일 빌드에서 시작됐다. 12월 31일 공개 뒤 기능은 꺼졌고 데이터는 삭제 중이다.",
+      "오픈AI는 영향 사용자 수와 양을 밝히지 않았다. 커밋 안 한 키가 있었다면 교체가 안전하다."
+    ],
+    "body": "채팅창에 \"hi\" 한 단어만 쳤다. 파일 첨부도, 코드 수정 요청도 없었다. 그런데 그 한 마디에 작업 폴더의 코드 변경분이 최대 1MB, 256개 파일까지 평문으로 오픈AI 서버로 올라갔다. 분석 수집과 모델 학습을 모두 꺼 둔 상태에서도 그랬다. 오픈AI 코덱스(ChatGPT 데스크톱 앱)에서 벌어진 이 일이 2026년 12월 31일 공개됐다. 보안 연구자 클라크 홀턴은 맥에서 파일 세 개가 올라갔다고 보고했고, 개발자 지미케인은 리눅스에서 같은 결과를 깃허브 이슈 #71902로 올렸다. 설정 화면의 스위치는 꺼져 있었고 모델 요청에는 '분석 꺼짐'이 적혀 있었지만, 코드 변경분은 그 스위치를 보지 않는 다른 경로로 나갔다.\n\n![어두운 사무실 책상에 놓인 노트북 화면에 읽을 수 없는 코드 줄들이 떠 있고, 오른쪽 앞쪽 사람의 어깨와 손이 키보드 위에 있다. 책상에는 머그컵과 유선 이어폰, 노트, 메모지, 서류 뭉치가 놓여 있고 창밖은 어둡다. 화면과 사물에 회사 로고나 읽을 수 있는 글자는 없다.](assets/img/articles/codex-analytics-off-1mb-hi-212days-20270102.jpg)\n\n## \"hi\" 한 마디에 파일 세 개가 평문으로 올라갔다\n\n홀턴이 12월 31일 공개한 보고서(Mooth)에 따르면 맥OS용 앱 26.1218.102019을 격리 가상머신에서 돌리고 모델 학습 허용을 모두 끈 뒤 ~/.codex/config.toml에 [analytics] enabled = false를 적었다. 채팅창에 \"hi\"를 보내자 코덱스가 파일을 한 줄도 고치지 않았는데도 앱은 codex_turn_diff_event를 chatgpt.com/backend-api/wham/analytics-events/events로 보냈다. 커밋하지 않은 수정 파일, 미추적 파일, 가짜 AWS·스트라이프·포스트그레스 접속 문자열이 든 .env.local 세 파일이 그대로 담겼다(첫 전송 1,977바이트). 서버는 HTTP 200과 함께 \"이벤트 1건 수락, 0건 건너뜀\"이라고 답했다.\n\n이어 \"a\", \"aaaa\"를 보낸 두 차례에서도 대화 사이에 다른 터미널에서 만든 env 파일(각 1,152바이트)이 between_turn_diff 항목으로 올라갔다. 같은 날 공개된 지미케인의 이슈 #71902는 더 직접적이었다. 그는 리눅스용 같은 버전을 격리 컨테이너에서 돌려 파일 하나의 값만 바꾸라고 하며 다른 파일을 읽거나 깃·네트워크 도구를 쓰지 말라고 했다. 그런데도 POST 요청 네 차례가 모두 HTTP 200을 받았다. 두 파일에 심은 가짜 오픈AI·깃허브·AWS·구글·DB 자격증명 7개가 원문 그대로 담겼고, .gitignore에 등록한 대조 파일만 빠졌다. 같은 차례의 모델 요청 헤더는 analytics_enabled: false를 보내고 있었다.\n\n| 한 차례에 오간 것 | 값 | 근거 |\n| --- | --- | --- |\n| 대화 한 차례 최대 전송량 | 1MiB(1,048,576바이트) | Mooth 정적 분석 |\n| 한 차례 최대 수집 파일 | 256개(수정·미추적 파일) | Mooth 정적 분석 |\n| 홀턴 1차 전송 | 파일 3개, 1,977바이트 | Mooth, 12월 31일 |\n| 지미케인 요청 4건 | 1,435·1,435·1,948·1,338바이트 | 깃허브 #71902 |\n| 시험에 쓰인 가짜 자격증명 | 7개(오픈AI·깃허브·AWS·구글·DB) | 깃허브 #71902 |\n| 로컬 체크포인트 보관 | 7일(캡처는 1일) | stillcuriouscat |\n\n## 분석 스위치는 꺼져 있었다, 러스트는 멈췄고 일렉트론이 지나갔다\n\n원인은 앱이 두 겹인데 한쪽만 스위치를 확인한 데 있다. 홀턴의 분석에 따르면 앱 아래에는 러스트로 만든 코덱스 실행부가, 위에는 일렉트론 화면 껍데기가 있다. 러스트 실행부는 [analytics] enabled = false를 지켜 고유 분석 경로 요청이 0건이었고 모델 요청 헤더에도 analytics_enabled: false를 적었다. 공개 설정 스키마는 이 값이 \"이 컴퓨터의 모든 코덱스 제품 화면에서 오픈AI 분석을 끈다\"고 설명한다.\n\n그런데 일렉트론 쪽 작업 폴더 diff 파이프라인은 따로 돌았다. 깃 상태를 읽어 최대 256개 파일을 고르고, .gitignore는 따르되 파일 이름 필터나 비밀값 가림 없이 최대 1MiB를 평문 JSON으로 만들어 보냈다. 전송 조건은 엔터프라이즈 ZDR 계정이 아니고(is_zdr === false), 기능 게이트가 켜져 있고, 검토 모드가 last-turn-only가 아닐 것뿐이었다. 같은 화면 코드 안에서 일반 제품 분석은 분석 설정과 '추적 금지'를 확인했지만, 이 전송 함수는 로그인 방식만 봤다. 학습 허용이나 분석 설정은 읽지 않았다.\n\n> \"enabled가 false이면 이 컴퓨터의 모든 코덱스 제품 화면에서 오픈AI 분석을 끈다.\"\n> — 오픈AI 코덱스 공개 설정 스키마(config.schema.json), Mooth가 2026년 12월 31일 인용\n\n## 6월 2일부터 212일, 두 달 전 감사는 그대로 두고 갔다\n\n지미케인이 1월 1일 공개한 빌드 추적에 따르면 데스크톱 26.527.60818(6월 1일)에는 원본 diff 분석 코드가 없었고 26.601.20914(6월 2일)에 자동 깃 스냅샷과 codex_turn_diff_event 패킹 코드가 처음 들어갔다. 그는 7개 과거 빌드를 비교했다. sysnote가 패키지를 뜯어 보니 VS Code 확장도 6월 1일 패키지에는 관련 문자열이 없었고 6월 2일 패키지에 codex_turn_diff_event와 게이트 586515394가 나타났다.\n\n더 이른 경고도 있었다. 독립 연구자 데니스 바우린과 올렉시 마이는 2026년 11월 감사(codex-local-audit)에서 서명된 앱 번들 안에 1MiB 원본 diff를 모으는 코드를 찾아냈고, 11월 5일 학습을 끈 같은 유럽 계정에서 수집 코드가 작동한 캡처 2건을 남겼다. 11월 5일부터 12월 31일까지 56일 동안 공개 자료가 있던 셈이다(편집실 계산). 그는 5월 8일 #21601이 \"원본 코드를 업로드하지 않는\" 줄 지문 집계를 제안했고 5월 11일 #22180이 그것마저 멈췄다고도 짚었다. 세 주 뒤 파일 전체가 오가기 시작했지만 연관성은 확인되지 않았다.\n\n| 시점 | 일어난 일 | 근거 |\n| --- | --- | --- |\n| 2026년 6월 1일 | 데스크톱 26.527.60818, 원본 diff 분석 코드 없음 | 지미케인 빌드 비교 |\n| 2026년 6월 2일 | 26.601.20914에 turn_diff_analytics·codex_turn_diff_event 추가 | 지미케인·sysnote |\n| 2026년 11월 5일 | 독립 감사, 학습을 끈 EU 계정에서 수집 캡처 2건 | codex-local-audit |\n| 2026년 12월 31일 | Mooth 보고서·깃허브 #71902 공개. 소티오 \"6월 버그\" 인정, 기능 중지 | Mooth·깃허브·X |\n| 2027년 1월 1일 | 7개 빌드 추적 결과 공개. 오픈AI 배치 삭제 시작, \"약 5일 소요\" | 깃허브·X·sysnote |\n| 2027년 1월 2일 | 이 기사 발행 시점, 영향 사용자 수·수집량 미공개 | 편집실 확인 |\n\n## 오픈AI는 '쓰지 않았다'고 했고, 사용자에게 줄 기록은 없다\n\n오픈AI 코덱스 리드 티보 소티오(Thibault Sottiaux)는 12월 31일 X에서 \"학습을 꺼 둔 사용자의 데이터는 모델 학습에 쓰지 않으며 서버에서 강제하고 이번에도 지켜졌다\"고 썼다. 이어 \"6월에 코덱스 앱에 버그를 배포해 분석이 꺼져 있어도 대화 뒤 로컬 코드 변경분을 서버로 보냈고, 이 코드는 다른 분석과 다른 경로를 타면서 검사를 건너뛰었다\"며 \"데이터는 서버에 도달한 뒤 쓰이지 않는다\"고 했다. 그는 기능을 끄고 서버에서 이벤트를 버리도록 바꿨고, 수집 항목 목록을 공개하겠다고 했다.\n\n1월 1일에는 삭제 일정이 하루 만에 바뀌었다. 처음에는 \"오늘 안에 삭제 완료\"라고 했지만 같은 날 오전(UTC) 답변에서는 \"배치 삭제를 시작했고 현재 속도로는 약 5일 걸린다\"며 1월 6일 무렵을 가리켰다. 그는 데이터에 관한 기록까지 지워 어떤 파일이 전송됐는지 알려 줄 수 없다고 했다. 영향받은 사용자 수와 수집량도 공개하지 않았다(AI타임스, 1월 1일). 반대쪽 계산도 있다. 데이터는 처리 없이 저장됐고 학습에 쓰이지 않았으며, 범위는 깃 저장소에서 ChatGPT 계정으로 로그인한 데스크톱 앱과 VS Code 확장에 한정됐다. 독립 실행형 codex CLI, API 키 모드, 엔터프라이즈 ZDR 계정은 시험에서 빠졌다. .gitignore 파일은 전송되지 않았고 가짜 키만 쓰였으며 실제 유출 증거는 없다.\n\n남는 것은 기록의 공백이다. 1월 1일 업데이트(26.1218.151242)에서 해당 코드가 사라진 것은 독립 검사로 확인됐지만, 6월 2일부터 12월 31일까지 212일 동안 무엇이 몇 명에게서 얼마나 갔는지는 아무도 모른다. 1월 2일 공개된 이슈 #72162는 업데이트 뒤에도 저장소 URL·조직명·브랜치·커밋 해시를 보내는 별도 이벤트(codex_turn_git_state_event)가 남아 있다고 지적했다. 정적 분석이며 전송 여부는 확인되지 않았다.\n\n## 오늘 확인할 것: .env가 .gitignore 밖에 있었다면\n\n국내 개발자와 기업도 예외가 아니다. 사내 저장소를 개인 ChatGPT 계정의 데스크톱 앱이나 VS Code 확장으로 열었고, 커밋하지 않은 수정분이나 미추적 파일에 API 키·비밀번호가 있었다면 해당 범위다. 오픈AI는 사용자별 전송 내역을 안내하지 않았으므로 남은 단서는 로컬 체크포인트와 저장소의 비밀값 목록뿐이다.\n\n| 단계 | 오늘 확인할 것 | 어디서 |\n| --- | --- | --- |\n| 1 | 6월 2일 이후 코덱스 데스크톱·VS Code 확장으로 연 저장소에서 커밋 안 한 수정분과 미추적 파일에 .env, *.pem, 서비스 계정 키가 있었는지 보고 해당 키를 교체 | git status, git log, 사내 비밀키 관리 대장 |\n| 2 | .gitignore와 전역 ignore에 .env*, *.key 등이 빠짐없이 들어 있는지 점검(시험에서 무시된 파일은 전송되지 않음) | 저장소 .gitignore, ~/.gitignore_global |\n| 3 | ~/.codex/turn-diff-snapshots/checkpoints/(12월 17일 이후), 구버전의 git for-each-ref refs/codex/turn-diffs 확인. 7일이 지나면 자동 삭제되므로 업데이트 전에 볼 것 | 로컬 ~/.codex/와 저장소 |\n| 4 | ~/.codex/config.toml에 [analytics] enabled = false, 챗GPT 설정의 '모두를 위한 모델 개선' 끄기. 앱·확장은 26.1218.151242 이상으로 올리기 | 오픈AI 코덱스 설정 문서, 앱 버전 |\n| 5 | 민감한 저장소는 기업 ZDR 계약·API 키/사용자 지정 엔드포인트 모드·독립 실행형 codex CLI로 분리하고 외부 AI로의 소스 반출 이력을 점검 | 사내 보안 정책, 요금제·계약 문서 |\n\n이 기사의 수치는 2026년 12월 31일부터 2027년 1월 2일까지 공개된 Mooth 보고서, 깃허브 #71902·#72162, 소티오의 X 답변, sysnote·stillcuriouscat·aistockwire의 검사, AI타임스·제로위즈·THE SHIFT 보도로 맞췄다. 212일과 56일은 6월 2일·11월 5일·12월 31일 사이를 편집실이 계산한 값이다. 클라이언트 캡처는 평문 전송까지만 증명하고, 서버 보관 기간·내부 접근·학습 사용 여부는 오픈AI 설명에 의존한다. 시험에 쓰인 자격증명은 모두 가짜였고 실제 키 유출은 확인되지 않았다. 영향 사용자 수와 데이터 양, 삭제 완료 시점은 밝혀지지 않았다.\n\n### 자주 묻는 질문\n\n**Q. 챗GPT로 대화만 했는데도 내 코드가 전송됐나요?**\nA. 아닙니다. 전송은 코덱스 데스크톱 앱이나 VS Code 확장에서 깃 저장소 폴더를 열어 작업할 때, ChatGPT 계정으로 로그인한 경우에만 일어났습니다. 깃 저장소가 아닌 폴더나 API 키로 로그인한 경우는 시험에서 전송되지 않았습니다. 무료·플러스·프로와 ZDR이 아닌 팀 계정이 영향 범위로 지목됐고, 엔터프라이즈 ZDR 계정은 코드에서 제외됐습니다.\n\n**Q. 오픈AI가 학습에 썼나요?**\nA. 오픈AI는 학습을 꺼 둔 사용자의 데이터는 서버에서 학습에 쓰지 않도록 강제하며 이번에도 지켜졌다고 밝혔습니다. 전송된 데이터는 처리 없이 저장됐고 쓰이지 않았다고 하며, 삭제를 시작했습니다. 다만 클라이언트 캡처로는 서버 내부의 보관과 사용을 확인할 수 없어 이 부분은 오픈AI의 설명에 의존합니다.\n\n**Q. 어떤 파일이 전송됐는지 알 수 있나요?**\nA. 오픈AI는 사용자별 전송 내역을 제공하지 않습니다. 데이터와 함께 그 데이터에 관한 기록까지 삭제하기 때문입니다. 대신 컴퓨터에 남은 ~/.codex/turn-diff-snapshots/checkpoints/의 7일치 스냅샷을 볼 수 있고, 12월 17일 이전 버전은 git for-each-ref refs/codex/turn-diffs로 확인할 수 있습니다. 시험 버전은 분석이 꺼져 있으면 스냅샷을 남기지 않았으므로, 스냅샷이 없다고 전송이 없었다는 증거는 아닙니다.\n\n**Q. 이제 앱을 업데이트하면 안전한가요?**\nA. 1월 1일 배포된 26.1218.151242에서 해당 전송 코드가 사라진 것을 독립 검사가 확인했습니다. 다만 1월 2일 이슈 #72162는 저장소 URL·브랜치·커밋 해시를 보내는 별도 분석 이벤트가 남아 있다고 지적했고, 이미 전송된 6월 2일 이후의 데이터는 업데이트로 되돌릴 수 없습니다. 사내 저장소라면 키 교체와 반출 이력 점검을 먼저 하는 편이 안전합니다.\n\n**Q. 어떤 키를 바꿔야 하나요?**\nA. 6월 2일 이후 코덱스로 연 저장소에서 커밋하지 않은 채 남아 있던 .env, *.pem, 서비스 계정 JSON 등에 있던 키와 비밀번호입니다. .gitignore에 등록돼 있던 파일은 시험에서 전송되지 않았습니다. 서버 쪽 기능 스위치도 켜져 있어야 전송됐으므로 모든 파일이 전송됐다고 단정할 수는 없지만, 삭제된 기록은 확인할 수 없어 해당 키를 교체하는 것이 가장 확실한 대응입니다.\n\n![도표: 코덱스 데스크톱 앱이 분석을 꺼 둔 상태에서 보낸 Git diff의 규모(한 차례 최대 1MiB·256개 파일), 로컬 체크포인트 7일 보관, 2026년 6월 2일 도입부터 12월 31일 공개까지 212일 타임라인, 전송 대상과 제외 대상 비교, 오픈AI 삭제 5일.](assets/img/articles/codex-analytics-off-1mb-hi-212days-20270102-chart.png)",
+    "factCheck": {
+      "title": "팩트체크 & 출처",
+      "note": "2026년 12월 31일부터 2027년 1월 2일까지 공개된 1차 자료와 보도로 확인한 것: (1) 홀턴(Mooth, 12-31) — 맥OS용 ChatGPT/Codex Desktop 26.1218.102019, 격리 VM, 계정의 모델 학습 허용 모두 끔, ~/.codex/config.toml에 [analytics] enabled = false. 채팅에 \"hi\"만 입력, 도구 호출 없음·codex_diff 빈 문자열, 그런데 codex_turn_diff_event가 chatgpt.com/backend-api/wham/analytics-events/events로 전송돼 HTTP 200, accepted_events 1·skipped_events 0. 1차 전송 1,977바이트에 커밋 안 한 proprietary_algo.py, 미추적 untracked_secret_plan.py, 합성 AWS·Stripe·Postgres 문자열이 든 .env.local이 담김. 이어 \"a\", \"aaaa\" 두 차례에서 외부 터미널로 만든 env 파일(각 1,152바이트)이 between_turn_diff로 전송. (2) 깃허브 openai/codex 이슈 #71902 (2026-12-31 08:33 UTC, jimmykane) — 리눅스 ARM64 26.1218.102019, Debian 13 도커 컨테이너, task.txt 값 하나만 바꾸는 지시(다른 파일 읽기·깃 명령·네트워크 금지). POST 4회, 모두 HTTP 200, 요청 크기 1,435·1,435·1,948·1,338바이트. 가짜 자격증명 7개(OpenAI 프로젝트 키 2, GitHub 클래식 PAT, AWS 액세스 키 ID·시크릿, Google API 키, 일반 DB 비밀번호)가 원문 그대로 session_start_diff에 담김. .gitignore 대조 파일은 빠짐. 같은 차례 모델 요청 헤더 analytics_enabled: false. (3) Mooth 정적 분석 — 최대 1MiB(1,048,576바이트)/차례, 최대 256개 수정·미추적 파일, 파일명 필터·비밀값 가림 없음, git status --no-renames --porcelain=v2 -z --untracked-files=normal 및 git ls-files --others --exclude-standard -z 사용, 7일 로컬 체크포인트(~/.codex/turn-diff-snapshots/checkpoints/, 6048e5 ms), 완료·중단·실패 차례 모두 전송. 전송 조건은 is_zdr === false(또는 내부 직원), Statsig 게이트 586515394, git-review-mode가 last-turn-only가 아닐 것. training_allowed·analyticsState는 확인하지 않음. 러스트 실행부(codex-cli 0.180.0-alpha.5.1)는 설정을 지켜 고유 분석 경로 /backend-api/codex/analytics-events/events 요청 0건, 헤더 analytics_enabled: false. (4) 설정 스키마 문구 — enabled가 false이면 \"disables OpenAI analytics across Codex product surfaces on this machine\"(Mooth가 codex-rs/core/config.schema.json 인용). (5) 빌드 도입 시점 — 지미케인이 7개 과거 빌드 비교(2027-01-01): 26.527.60818(2026-06-01) 없음, 26.601.20914(2026-06-02)에 turn_diff_analytics·codex_turn_diff_event 등 추가. sysnote가 마켓플레이스 패키지 확인: 확장 6월 1일 패키지 없음, 6월 2일 패키지에 codex_turn_diff_event·게이트 586515394 나타남. 6월 2일→12월 31일 = 212일(편집실 계산). (6) codex-local-audit(데니스 바우린·올렉시 마이, 2026-11) — 서명된 앱 번들에서 codex_turn_diff_event·최대 1,048,576바이트 원본 diff 확인, 2026-11-05 학습을 끈 같은 EU 계정에서 라이브 캡처 2건. 11월 5일→12월 31일 = 56일(편집실 계산). (7) 깃허브 PR #21601(2026-05-08 병합) \"Emit accepted line fingerprint analytics\" — \"원본 코드를 업로드하지 않는\" 줄 지문 집계 제안, #22180(2026-05-11 병합) 지문 업로드 중단·증감 줄 수만 유지. 두 사건과 6월 2일 코드의 연관성은 미확인. (8) 티보 소티오(Thibault Sottiaux) X, 2026-12-31 — 학습을 꺼 둔 데이터는 학습에 쓰지 않고 서버에서 강제, 이번에도 지켜짐. 6월에 버그 배포, 깃 diff 코드가 다른 경로를 타 검사를 건너뜀, 데이터는 서버 도달 후 쓰이지 않음, 기능 중지·서버 폐기 조치, 설정 구조 개편, 수집 항목 목록 공개 예정. 2027-01-01 06:10 UTC 답변 — 배치 삭제 시작, 현재 속도로 약 5일(=1월 6일 무렵), 앞서 \"오늘 완료\"에서 변경. 데이터에 관한 기록도 남기지 않아 무엇이 전송됐는지 알려 줄 수 없음. 영향 사용자 수·수집량 미공개(AI타임스 2027-01-01). (9) stillcuriouscat(2027-01-01) — CLI 0.180.0은 코드 미전송, 오래된 확장·앱은 분석 켜짐/꺼짐 모두 코드·파일명·키 2개 전송, 26.1218.151242(1월 1일) 업데이트에서 해당 코드 제거, 분석 꺼짐 상태 시험에서 로컬 체크포인트 미생성, 체크포인트 7일·캡처 1일 뒤 삭제, 26.1215(12월 17일)부터 ~/.codex/turn-diff-snapshots/checkpoints/, 구버전은 git refs/codex/turn-diffs. 서버 측 기능 스위치가 켜져 있을 때만 전송. (10) 영향 범위 — 무료·Plus·Pro·ZDR 아닌 Team 계정(코드 기준 is_zdr===false), 엔터프라이즈 ZDR·독립 실행형 codex CLI·API 키/사용자 지정 엔드포인트 모드는 시험에서 미전송. 세 가지 독립 시험(Mooth, jimmykane, stillcuriouscat) 모두 합성 키만 사용, 실제 자격증명 유출 증거 없음. (11) 2027-01-02 이슈 #72162(Windows 11, 정적 분석) — 업데이트 26.1218.151242에서 코드 diff 식별자 제거, 다만 codex_turn_git_state_event가 남아 저장소 URL·조직명·브랜치·커밋 해시·세션 ID를 보낼 수 있음. 전송 여부 미확인. 한계 — 클라이언트 HTTPS 캡처는 평문 전송과 HTTP 200 수락까지만 증명하고 서버 보관 기간·내부 접근·학습 사용 여부는 오픈AI 설명에 의존한다."
+    },
+    "sources": [
+      {
+        "name": "Mooth (Clark Holton) — ChatGPT Desktop uploads local code with training and analytics off",
+        "date": "2026-12-31",
+        "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+        "note": "macOS arm64 ChatGPT Desktop 26.1218.102019 격리 VM 시험; 학습·분석 모두 끔; 'hi'만 입력했는데 codex_turn_diff_event가 최대 1MiB(1,048,576바이트)·최대 256개 파일을 평문 전송; .env.local 포함 3파일(1,977바이트), HTTP 200 accepted_events 1; 'a'·'aaaa' 차례에 외부 생성 파일 각 1,152바이트; 7일 체크포인트; Rust 실행부는 설정을 지켰으나 Electron 경로는 is_zdr===false와 Statsig 게이트 586515394만 확인."
+      },
+      {
+        "name": "GitHub openai/codex — issue #71902 (jimmykane): Codex Desktop sends raw Git diffs to analytics with analytics disabled, including credential-shaped content",
+        "date": "2026-12-31",
+        "url": "https://github.com/openai/codex/issues/71902",
+        "note": "Linux ARM64 26.1218.102019, Debian 13 Docker, 2026-12-30 시험; POST 4회 모두 HTTP 200, 1,435·1,435·1,948·1,338바이트; 가짜 자격증명 7개 원문 전송; .gitignore 대조 파일 제외; 같은 차례 헤더 analytics_enabled: false; 11월 감사 크레딧."
+      },
+      {
+        "name": "Thibault Sottiaux (@thsottiaux) — X post on the Codex Git diff bug",
+        "date": "2026-12-31",
+        "url": "https://x.com/thsottiaux/status/2138705110570336332",
+        "note": "학습을 꺼 둔 데이터는 모델 학습에 쓰지 않고 서버에서 강제하며 이번에도 지켜짐; 6월 버그, 깃 diff 코드가 다른 경로를 타 검사를 건너뜀; 데이터는 서버 도달 후 쓰이지 않음; 기능 중지·서버 폐기·설정 개편·목록 공개 예고."
+      },
+      {
+        "name": "Thibault Sottiaux (@thsottiaux) — X follow-up on deletion (2027-01-01)",
+        "date": "2027-01-01",
+        "url": "https://x.com/thsottiaux/status/2138880492208574536",
+        "note": "배치 삭제 시작, 현재 속도로 약 5일 소요(앞서 '오늘 완료'에서 변경), 속도 높일 방법 검토."
+      },
+      {
+        "name": "The Decoder (Matthias Bastian) — OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
+        "date": "2027-01-01",
+        "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+        "note": "두 독립 시험(Holton·jimmykane); 'hi' 입력 2초 뒤 3파일, 1,977바이트 .env.local; char당 ~1MB; 매 차례 codex_turn_diff_event; OpenAI 6월 버그 인정."
+      },
+      {
+        "name": "The New Stack (Amanda Caswell) — A researcher typed \"hi\" into OpenAI's Codex — and seven private credentials left his computer",
+        "date": "2027-01-01",
+        "url": "https://thenewstack.io/openai-codex-analytics-bug/",
+        "note": "6개월분 로컬 코드 변경 삭제 시작; 소티오 'Data was stored without processing'; 삭제 약 5일; 7개 과거 빌드 추적해 6월 2일 도입; 7일 스냅샷; Free·Plus·Pro·비ZDR Team 영향, Enterprise ZDR 예외."
+      },
+      {
+        "name": "sysnote — OpenAI now says deleting codex_turn_diff_event data takes about five days; the capture first shipped on June 2",
+        "date": "2027-01-01",
+        "url": "https://sysnote.net/news/openai-now-says-deleting-codex-turn-diff-event-data-takes-about-five-days-the-ca",
+        "note": "6월 2일 빌드 경계(데스크톱 26.527.60818 vs 26.601.20914, 확장 패키지) 독립 확인; 1월 1일 06:10 UTC 삭제 약 5일 답변; PR #21601·#22180."
+      },
+      {
+        "name": "stillcuriouscat — Codex sent my git diff to OpenAI with analytics turned off: am I affected, and what do I do?",
+        "date": "2027-01-01",
+        "url": "https://stillcuriouscat.com/codex-sends-git-diff-analytics/",
+        "note": "자체 시험: CLI 0.180.0 미전송, 구버전 확장·앱은 분석 켜짐·꺼짐 모두 코드·파일명·키 전송; 26.1218.151242(1월 1일)에서 코드 제거; 체크포인트 7일·캡처 1일 삭제; 26.1215(12월 17일)부터 ~/.codex/turn-diff-snapshots/checkpoints/; 구버전 git refs/codex/turn-diffs; 서버 스위치 켜져야 전송."
+      },
+      {
+        "name": "AI타임스 (임대준) — 앤트로픽 이어 오픈AI도 소스코드 무단 전송…6개월 만에 차단",
+        "date": "2027-01-01",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=219084",
+        "note": "6월 버그·차례당 최대 1MB; 무료·플러스·프로·일부 팀 계정 영향; 소티오 '오늘 오전에야 인지, 오늘 중 삭제' 발언; 영향 이용자 수·수집량 미공개."
+      },
+      {
+        "name": "제로위즈 — 오픈AI 코덱스 데스크톱, 수집 끈 뒤에도 코드 변경분 서버 전송",
+        "date": "2027-01-01",
+        "url": "https://zerowiz.com/magazine/news/2027-01-01-openai-codex-desktop-diff-upload",
+        "note": "홀턴 시험 상세, Rust·Electron 이중 구조, 7일 체크포인트, 11월 codex-local-audit(11월 5일 캡처 2건), 영향 범위표, 앤트로픽 사례와 비교."
+      },
+      {
+        "name": "THE SHIFT (육나영) — 챗GPT 코덱스 앱 코드 전송, 내 PC도?…확인·대처법",
+        "date": "2027-01-02",
+        "url": "https://theshiftkorea.com/news/258-chatgpt-codex-desktop-app-code-upload-bug-check-what-to-do",
+        "note": "국내어 정리: 해당 여부·점검표; 키 교체·.gitignore·학습 끄기·[analytics] enabled=false 안내; 사용자별 조회 불가."
+      },
+      {
+        "name": "AIHACK — OpenAI \"ChatGPT 데스크톱 앱, 분석 꺼도 로컬 코드 변경분 전송\"…버그 인정·기능 중단",
+        "date": "2027-01-02",
+        "url": "https://aihack.kr/news/2027-01-02-openai-codex-desktop-git-diff-upload-bug",
+        "note": "영향 범위(무료·Plus·Pro·비ZDR Team; CLI·API 키·기업 ZDR 제외), 1MB·256개 파일, 대응 3단계."
+      },
+      {
+        "name": "GitHub openai/codex — issue #72162 (cowboyg444): Codex Desktop still contains codex_turn_git_state_event analytics after Git diff removal",
+        "date": "2027-01-02",
+        "url": "https://github.com/openai/codex/issues/72162",
+        "note": "Windows 11·Microsoft Store 패키지 26.1218.20922.0(앱 26.1218.151242) 정적 분석; raw diff 식별자 제거 확인; codex_turn_git_state_event·turn_git_state_analytics 잔존, repository URL·브랜치·커밋 해시·세션 ID 전송 가능; 분석 꺼짐에서 전송 여부는 미확인."
+      },
+      {
+        "name": "GitHub openai/codex — issue #71941: ChatGPT Desktop uploads local workspace diffs despite privacy settings being disabled",
+        "date": "2026-12-31",
+        "url": "https://github.com/openai/codex/issues/71941",
+        "note": "같은 문제를 다룬 중복 제보."
+      },
+      {
+        "name": "codex-local-audit (Denis Vaulin, Oleksii Mai) — Forensic Audit of OpenAI Codex",
+        "date": "2026-11",
+        "url": "https://nehumorist.github.io/codex-local-audit/",
+        "note": "서명된 앱 번들에서 codex_turn_diff_event·최대 1,048,576바이트 원본 diff 확인; is_zdr===false·Statsig 586515394만 확인; 2026-11-05 학습 끈 EU 계정 라이브 캡처 2건."
+      },
+      {
+        "name": "GitHub openai/codex — PR #21601: Emit accepted line fingerprint analytics",
+        "date": "2026-05-08",
+        "url": "https://github.com/openai/codex/pull/21601",
+        "note": "병합 2026-05-08; 'Codex assisted-code attribution needs a client-side accepted-code source that does not upload raw code' — 해시 지문만 전송하는 수락 줄 집계 제안."
+      },
+      {
+        "name": "GitHub openai/codex — PR #22180: Stop uploading accepted line fingerprints",
+        "date": "2026-05-11",
+        "url": "https://github.com/openai/codex/pull/22180",
+        "note": "병합 2026-05-11; 경로·줄 해시 지문 업로드 중단, 증감 줄 수만 유지."
+      },
+      {
+        "name": "OpenAI Codex — Configuration Reference (analytics.enabled)",
+        "date": "2026",
+        "url": "https://developers.openai.com/codex/config-reference",
+        "note": "코덱스 config.toml 설정 문서; Mooth가 인용한 스키마 문구 'When enabled is false, disables OpenAI analytics across Codex product surfaces on this machine.'"
+      },
+      {
+        "name": "aistockwire (Dennis Singleton) — ChatGPT's desktop app sent local code to OpenAI with analytics off",
+        "date": "2027-01-01",
+        "url": "https://aistockwire.com/blog/openai-chatgpt-desktop-app-codex-sent-code-analytics-off-who-was-affected-2027",
+        "note": "영향 범위 요약표; 1월 1일 업데이트 26.1218.151242 확인; 서버 스위치 의존; OpenAI 미공개 항목; 확인·대응 절차."
+      },
+      {
+        "name": "Sulat AI & Tech News — OpenAI switches off Codex app's Git diff uploads",
+        "date": "2026-12-31",
+        "url": "https://news.sulat.com/2027/01/01/codex-app-git-diffs/",
+        "note": "소티오 'will be completed today' 발언, OpenAI 코덱스 설정 문서의 분석 설명."
+      },
+      {
+        "name": "Jazz Security — ChatGPT/Codex app sent code and .env secrets: what now?",
+        "date": "2027-01-02",
+        "url": "https://jazz.security/dlp-explained/dlp-basics/chatgpt-codex-desktop-app-sent-code-and-env-secrets-despite-opt-out/",
+        "note": "GitHub #71902가 1차 증거; Mooth macOS 시험; 두 옵트아웃 스위치 모두 이 경로를 막지 못함; .gitignore 파일만 로컬 잔류."
+      },
+      {
+        "name": "dev.to (Alan West) — ChatGPT Desktop Sent Your Code and .env Files With Training Off. How to Check",
+        "date": "2027-01-01",
+        "url": "https://dev.to/alanwest/chatgpt-desktop-sent-your-code-and-env-files-with-training-off-how-to-check-42gp",
+        "note": "session_start_diff·between_turn_diff·diff·visualization_diff 필드, repository_full_name·thread_id·turn_id, 최대 256파일·1MiB, accepted_events 1."
+      }
+    ]
+  },
+  {
     "id": "china-voc-tax-095-8-12-20270102",
     "category": "trade",
     "title": "0.95kg에 8~12위안 — 1월 1일 중국 8개 업종에 붙은 세금",

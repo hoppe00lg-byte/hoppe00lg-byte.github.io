@@ -1,5 +1,316 @@
 [
  {
+  "id": "codex-analytics-off-1mb-hi-212days-20270102",
+  "category": "ai",
+  "title": "ChatGPT's Codex sent up to 1 MB per 'hi' — with analytics and training off",
+  "deck": "OpenAI's Codex desktop app sent code changes from the working folder in plain text, up to 1MB (1,048,576 bytes) and 256 files per chat turn, even with analytics and model training turned off. A bug shipped in the June 2, 2026 build was disclosed 212 days later on December 31; OpenAI disabled the feature and began deleting data but has not said how many users or how much data were affected. This article checks what passed the disabled switch, what remains, and what to verify now.",
+  "date": "2027-01-02",
+  "sample": false,
+  "author": "INSIGHT BRIEF Editorial Desk",
+  "authorRole": "AI & Tech Desk",
+  "publishedAt": "2027-01-02T18:45:00+09:00",
+  "readMinutes": 6,
+  "tags": [
+   "Codex",
+   "ChatGPT desktop",
+   "OpenAI",
+   "analytics opt-out",
+   "Git diff",
+   "local code upload",
+   "1MB",
+   "256 files",
+   "June 2 bug",
+   "212 days"
+  ],
+  "views": 0,
+  "featured": false,
+  "cover": {
+   "label": "AI & TECH · Codex sent up to 1 MB of code changes with analytics off",
+   "word": "1 MB"
+  },
+  "coverImage": "/assets/img/articles/codex-analytics-off-1mb-hi-212days-20270102.jpg",
+  "summary": [
+   "OpenAI's Codex desktop app sent local code changes in plaintext, up to 1MB per turn, even with analytics off.",
+   "The bug began in the June 2 build. After the December 31 disclosure the feature was disabled and data is being deleted.",
+   "OpenAI has not disclosed affected users or volume. If uncommitted files held keys, rotating them is safest."
+  ],
+  "body": "He typed one word, \"hi\", into the chat box. He attached no file and asked for no code change. Yet that single word sent the code changes in his working folder to OpenAI's server in plain text, up to 1 MB and 256 files. It happened with both analytics collection and model training turned off. The case, at OpenAI's Codex inside the ChatGPT desktop app, was disclosed on December 31, 2026. Security researcher Clark Holton reported that on a Mac three files went up, and developer jimmykane posted the same result on Linux as GitHub issue #71902. The analytics switch was off and the model request itself said analytics was disabled, yet the code changes left by another path the switch does not govern.\n\n![A laptop on a dim office desk at night with illegible lines of code glowing on its screen; in the foreground at right are a person's shoulder and hand on the keyboard. A mug, wired earphones, a notebook, a notepad and a stack of papers sit on the desk, and it is dark outside the window. No company logos or readable text appear on the screen or objects.](/assets/img/articles/codex-analytics-off-1mb-hi-212days-20270102.jpg)\n\n## One \"hi\" uploaded three files in plain text\n\nAccording to the report Holton published on December 31 (Mooth), he ran ChatGPT desktop for macOS, build 26.1218.102019, in an isolated virtual machine, turned off all model-training permissions on the account and set [analytics] enabled = false in ~/.codex/config.toml. When he sent only \"hi\", Codex edited not a single line of code, yet the app posted an event named codex_turn_diff_event to chatgpt.com/backend-api/wham/analytics-events/events. It carried an uncommitted modified file, an untracked file and a .env.local with fake AWS, Stripe and Postgres connection strings, three files in all (first upload 1,977 bytes). The server replied HTTP 200 and \"1 event accepted, 0 skipped\".\n\nIn the next two turns, \"a\" and \"aaaa\", env files created in another terminal between messages (1,152 bytes each) went up in the between_turn_diff field. The same day's issue #71902 from jimmykane was more direct. He ran the same Linux build in an isolated container, told Codex to change one value in one file and to read no other files or use git or network tools. Four POST requests still returned HTTP 200. Seven fake credentials planted in two files, in OpenAI, GitHub, AWS, Google and database formats, arrived verbatim, and only the control file listed in .gitignore stayed local. The model request for those turns carried the header analytics_enabled: false.\n\n| What moved in one turn | Value | Source |\n| --- | --- | --- |\n| Maximum per chat turn | 1 MiB (1,048,576 bytes) | Mooth static analysis |\n| Maximum files per turn | 256 modified or untracked files | Mooth static analysis |\n| Holton's first upload | 3 files, 1,977 bytes | Mooth, December 31 |\n| jimmykane's four requests | 1,435, 1,435, 1,948 and 1,338 bytes | GitHub #71902 |\n| Fake credentials in tests | 7 (OpenAI, GitHub, AWS, Google, database) | GitHub #71902 |\n| Local checkpoint retention | 7 days (captures 1 day) | stillcuriouscat |\n\n## The analytics switch was off: the Rust runtime stopped, the Electron shell went around it\n\nThe cause is that the app has two layers, and only one checked the switch. By Holton's analysis, a Rust Codex runtime (codex-cli 0.180.0-alpha.5.1) sits under an Electron interface. The Rust runtime honored [analytics] enabled = false: its own analytics endpoint received zero requests, and the model request header said analytics_enabled: false. The configuration schema OpenAI publishes in its code repository says the setting \"disables OpenAI analytics across Codex product surfaces on this machine\".\n\nThe Electron-side working-folder diff pipeline ran separately. It read git status, picked up to 256 files, followed .gitignore but applied no filename filter or secret redaction, and built up to 1 MiB of plaintext JSON per turn. The conditions were only that the account was not Enterprise zero-data-retention (is_zdr === false), that a remote feature gate was on, and that review mode was not last-turn-only. Elsewhere in the same code, ordinary product telemetry checked the analytics setting and Do Not Track; this sender looked only at the login method. It never read training_allowed or the analytics setting.\n\n> \"When enabled is false, disables OpenAI analytics across Codex product surfaces on this machine.\"\n> — OpenAI Codex open configuration schema (config.schema.json), quoted by Mooth on December 31, 2026\n\n## 212 days from June 2: a November audit had already found it\n\nThe build trace jimmykane published on January 1 found no raw-diff analytics in desktop build 26.527.60818 (June 1), and the first automatic git snapshots and codex_turn_diff_event packing in 26.601.20914 (June 2). He compared seven past releases. The VS Code extension shows the same boundary: sysnote unpacked the Marketplace packages and found codex_turn_diff_event and gate 586515394 absent from the June 1 package and present in the June 2 package.\n\nThere was an earlier warning. Independent researchers Denis Vaulin and Oleksii Mai, in a November 2026 audit (codex-local-audit), found code in the signed app bundle that gathered up to 1 MiB of raw diff, and logged two live captures on the same EU account with training opted out on November 5. That left 56 days of public evidence before December 31 (editors' calculation). jimmykane also noted that PR #21601, merged May 8, proposed accepted-line fingerprint counts that would \"not upload raw code\", and PR #22180 on May 11 stopped even those fingerprints. Three weeks later full file contents began to move; no public evidence links the two events.\n\n| Date | What happened | Source |\n| --- | --- | --- |\n| June 1, 2026 | Desktop 26.527.60818: no raw-diff analytics code | jimmykane build comparison |\n| June 2, 2026 | 26.601.20914 adds turn_diff_analytics and codex_turn_diff_event | jimmykane, sysnote |\n| November 5, 2026 | Independent audit logs two captures on a training-opted-out EU account | codex-local-audit |\n| December 31, 2026 | Mooth report and issue #71902 published; Sottiaux admits a \"June bug\", feature disabled | Mooth, GitHub, X |\n| January 1, 2027 | Seven-build trace published; OpenAI starts batch deletion, \"about 5 days\" | GitHub, X, sysnote |\n| January 2, 2027 | At publication, affected user count and volume undisclosed | Editors' check |\n\n## OpenAI says it was unused, and there is no record for users\n\nThibault Sottiaux, who leads Codex, wrote on X on December 31 that if a user has training turned off in Codex, OpenAI does not use their data to train its models, enforces that on the server regardless of what the client sends, and confirmed it was respected here. He said a bug shipped in June: \"The code that handles Git diffs after a turn took a different path from the rest of our analytics and missed the relevant checks. The data reaches the servers, after which it goes unused.\" He said OpenAI disabled the feature, deployed a server-side discard, and will fix how settings are handled and publish the list of analytics collected when the setting is on.\n\nOn January 1 the deletion schedule changed within a day. It had been \"completed today\"; in a reply at 06:10 UTC Sottiaux said batch deletion had started and would take about five days at the current pace, pointing to about January 6. He said OpenAI would keep no information about the data, so it cannot tell users which files were sent. Affected user counts and volume were not disclosed (AI TIMES, January 1). There is a counter-calculation. By OpenAI's account the data was stored without processing and not used for training, and the scope was limited to the desktop app and VS Code extension when signed in with a ChatGPT account inside a git repository. The standalone codex CLI, API-key mode and Enterprise ZDR accounts were not in the tests. Files in .gitignore were not sent, only fake keys were used, and there is no evidence of a real credential leak.\n\nWhat remains is a gap in the record. Independent checks found the code gone from the January 1 update (26.1218.151242), but nobody knows what went, from how many people, or how many bytes during the 212 days. Issue #72162, published January 2, says a separate event (codex_turn_git_state_event) that can send repository URLs, organization names, branches and commit hashes remains in the bundle. That is static analysis; transmission is not confirmed.\n\n## What to check today: if .env sat outside .gitignore\n\nDevelopers and companies are not exempt. If a company repository was opened in a personal ChatGPT-account desktop app or VS Code extension and an uncommitted or untracked file held an API key or password, it falls in this scope. OpenAI has given no way to look up per-user uploads, so the only clues are local checkpoints and the repository's list of secrets.\n\n| Step | What to check today | Where |\n| --- | --- | --- |\n| 1 | Since June 2, in repositories opened with the Codex desktop app or VS Code extension, check whether uncommitted or untracked files held a .env, *.pem or service-account key, and rotate those keys | git status, git log, secrets register |\n| 2 | Check that .gitignore and the global ignore list cover .env*, *.key and similar files (ignored files were not sent in tests) | repository .gitignore, ~/.gitignore_global |\n| 3 | Look for ~/.codex/turn-diff-snapshots/checkpoints/ (since December 17) and, in older builds, git for-each-ref refs/codex/turn-diffs. Copies are deleted after 7 days, so look before updating | local ~/.codex/ and the repository |\n| 4 | Set [analytics] enabled = false in ~/.codex/config.toml, turn off \"Improve the model for everyone\" in ChatGPT settings, and update app and extension to 26.1218.151242 or later | OpenAI Codex config docs, app version |\n| 5 | Move sensitive repositories to an Enterprise ZDR contract, API-key/custom-endpoint mode or standalone codex CLI, and review records of source code sent to external AI tools | security policy, plan and contract documents |\n\nThis article is checked against Mooth's report, GitHub issues #71902 and #72162, Sottiaux's X replies, sysnote/stillcuriouscat/aistockwire tests and AI TIMES, ZEROWIZ and THE SHIFT reports published December 31, 2026 to January 2, 2027. The 212 and 56 days are editors' calculations between June 2, November 5 and December 31. Client-side captures prove only the plaintext transmission; server retention, internal access and training use rest on OpenAI's statements. All test credentials were fake and no real key leak has been confirmed. Affected user counts, data volume and the deletion completion date have not been disclosed.\n\n### Frequently asked questions\n\n**Q. I only had regular chats in ChatGPT. Was my code sent?**\nA. No. Uploads happened only when the Codex desktop app or VS Code extension worked in a git repository folder and the user signed in with a ChatGPT account. Folders outside git and API-key sign-in sent nothing in the tests. Free, Plus, Pro and non-ZDR Team accounts were named as the scope; Enterprise ZDR accounts are excluded in the code.\n\n**Q. Did OpenAI use it for training?**\nA. OpenAI says it enforces on the server that data from users who turned training off is not used for training, and that this was respected here. It says the data was stored without processing and has started deleting it. Client-side captures cannot confirm server-side storage or use, so that part rests on OpenAI's account.\n\n**Q. Can I find out which of my files were sent?**\nA. OpenAI is not providing per-user upload records, because it is deleting the data together with any information about it. You can still look at up to seven days of snapshots under ~/.codex/turn-diff-snapshots/checkpoints/ on your computer, and for builds before December 17, run git for-each-ref refs/codex/turn-diffs. In tests the affected builds did not make a snapshot when analytics was off, so an empty folder does not prove nothing was sent.\n\n**Q. Is it safe if I update the app now?**\nA. Independent checks confirmed the sending code is gone from build 26.1218.151242, released January 1. Issue #72162 on January 2 says a separate analytics event that can send repository URLs, branches and commit hashes remains, and data already sent since June 2 cannot be recalled by an update. For company repositories, rotating keys and checking export records first is safer.\n\n**Q. Which keys should I rotate?**\nA. Keys and passwords that sat in .env, *.pem or service-account JSON files left uncommitted in repositories opened with Codex since June 2. Files listed in .gitignore were not sent in tests. A server-side feature switch also had to be on, so not every file was necessarily sent, but deleted records cannot be checked, and rotating the keys is the most certain response.\n\n![Chart: the scale of Git diff data the Codex desktop app sent with analytics off (up to 1 MiB and 256 files per turn), seven-day local checkpoint retention, a 212-day timeline from the June 2, 2026 build to the December 31 disclosure, a comparison of what was sent and excluded, and OpenAI's five-day deletion estimate.](/assets/img/articles/codex-analytics-off-1mb-hi-212days-20270102-chart.png)",
+  "factCheck": {
+   "title": "Fact check & sources",
+   "note": "Checked against primary material and reporting published December 31, 2026 to January 2, 2027: (1) Mooth (Clark Holton, 2026-12-31) — macOS ChatGPT/Codex Desktop 26.1218.102019 in an isolated VM, all model-training permissions off, ~/.codex/config.toml [analytics] enabled = false. Typing \"hi\" with no tool call and no file edit (empty codex_diff) still sent codex_turn_diff_event to chatgpt.com/backend-api/wham/analytics-events/events, HTTP 200, accepted_events 1 / skipped_events 0. The 1,977-byte first upload carried uncommitted proprietary_algo.py, untracked untracked_secret_plan.py and .env.local with synthetic AWS, Stripe and Postgres strings. Later turns \"a\" and \"aaaa\" sent externally created env files (1,152 bytes each) in between_turn_diff. (2) GitHub openai/codex issue #71902 (2026-12-31 08:33 UTC, jimmykane) — Linux ARM64 26.1218.102019, Debian 13 Docker; task to change one value in task.txt, no reading other files, no git or network tools; four POSTs, all HTTP 200, 1,435/1,435/1,948/1,338 bytes; seven synthetic credentials (two OpenAI project keys, GitHub classic PAT, AWS key ID and secret, Google API key, DB password) arrived verbatim in session_start_diff; .gitignore control file absent; same-turn model request header analytics_enabled: false. (3) Mooth static analysis — up to 1 MiB (1,048,576 bytes) per turn, up to 256 modified/untracked files, no filename filter or secret redaction; git status --no-renames --porcelain=v2 -z --untracked-files=normal and git ls-files --others --exclude-standard -z; 7-day local checkpoints at ~/.codex/turn-diff-snapshots/checkpoints/ (6048e5 ms); sends on completed, interrupted and failed turns. Gate checks only is_zdr === false (or internal staff), Statsig gate 586515394, review mode not last-turn-only; training_allowed and analyticsState are not read. Rust runtime (codex-cli 0.180.0-alpha.5.1) honored the setting: zero requests to /backend-api/codex/analytics-events/events and header analytics_enabled: false. (4) Config schema text quoted by Mooth from codex-rs/core/config.schema.json: \"When enabled is false, disables OpenAI analytics across Codex product surfaces on this machine.\" (5) Build boundary — jimmykane compared seven past builds (2027-01-01): 26.527.60818 (2026-06-01) had none; 26.601.20914 (2026-06-02) added automatic git snapshots, turn_diff_analytics and codex_turn_diff_event packing. sysnote checked Marketplace packages: extension June 1 package had none of codex_turn_diff_event, turn-diff-capture-start, gate 586515394; June 2 package had all. June 2 to December 31 = 212 days (editors' calculation). (6) codex-local-audit (Denis Vaulin, Oleksii Mai, November 2026) — found codex_turn_diff_event and up to 1,048,576 bytes of raw diff in the signed bundle; two live captures on 2026-11-05 with the same EU account opted out of training. November 5 to December 31 = 56 days (editors' calculation). (7) GitHub PR #21601 (merged 2026-05-08) proposed accepted-line fingerprint counts that would \"not upload raw code\"; PR #22180 (merged 2026-05-11) stopped even the fingerprints. No public evidence links these to the June 2 code. (8) Thibault Sottiaux X, 2026-12-31 — training opt-outs are enforced on the server and were respected; a June bug sent local code changes after a turn because the git-diff code took another path and missed the checks; data reaches servers and goes unused; feature disabled, server-side discard, settings refactor, list of collected analytics to be published. 2027-01-01 06:10 UTC reply — batch deletion started, about five days at current pace (about January 6), changed from \"completed today\"; no record of the data will be kept, so users cannot be told what was sent. Affected user count and volume undisclosed (AI TIMES, 2027-01-01). (9) stillcuriouscat (2027-01-01) — CLI 0.180.0 sent no code; older extension and desktop app sent code, file names and both keys with analytics on or off; build 26.1218.151242 (January 1) removed the code; no local copy was made with the switch off in tests; checkpoints deleted after 7 days, captures after 1 day; since 26.1215 (December 17) at ~/.codex/turn-diff-snapshots/checkpoints/, older builds in git refs/codex/turn-diffs; sends only when a server-side switch is on. (10) Scope — Free, Plus, Pro and non-ZDR Team accounts (is_zdr===false); Enterprise ZDR, standalone codex CLI and API-key/custom-endpoint mode not in tests. All three independent tests (Mooth, jimmykane, stillcuriouscat) used synthetic keys only; no evidence of a real credential leak. (11) Issue #72162 (2027-01-02, Windows 11, static analysis) — raw-diff identifiers gone in 26.1218.151242, but codex_turn_git_state_event remains and can carry repository URLs, organization names, branches, commit hashes and session IDs; transmission not confirmed. Limit — client-side HTTPS captures prove plaintext left the machine and HTTP 200 acceptance only; server retention, internal access and training use rest on OpenAI's statements.",
+   "confirmed": [],
+   "unconfirmed": [],
+   "sources": [
+    {
+     "name": "Mooth (Clark Holton) — ChatGPT Desktop uploads local code with training and analytics off",
+     "date": "2026-12-31",
+     "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+     "note": "macOS arm64 26.1218.102019 in isolated VM; training and analytics off; 'hi' sent codex_turn_diff_event with up to 1 MiB (1,048,576 bytes) and 256 files plaintext; 3 files incl. .env.local (first upload 1,977 bytes), HTTP 200 accepted_events 1; external files 1,152 bytes each in 'a'/'aaaa' turns; 7-day checkpoints; Rust runtime honored the setting, Electron path checked only is_zdr===false and Statsig gate 586515394."
+    },
+    {
+     "name": "GitHub openai/codex — issue #71902 (jimmykane): Codex Desktop sends raw Git diffs to analytics with analytics disabled, including credential-shaped content",
+     "date": "2026-12-31",
+     "url": "https://github.com/openai/codex/issues/71902",
+     "note": "Linux ARM64 26.1218.102019, Debian 13 Docker, tested 2026-12-30; four POSTs, all HTTP 200, 1,435/1,435/1,948/1,338 bytes; seven synthetic credentials verbatim; .gitignore control file absent; same-turn header analytics_enabled: false; credits the November audit."
+    },
+    {
+     "name": "Thibault Sottiaux (@thsottiaux) — X post on the Codex Git diff bug",
+     "date": "2026-12-31",
+     "url": "https://x.com/thsottiaux/status/2138705110570336332",
+     "note": "Training-opted-out data is not used for training and is enforced server-side and was respected; a June bug sent local code after a turn because the git-diff path missed the checks; data reaches servers and goes unused; feature disabled, server-side discard, settings refactor, list to be published."
+    },
+    {
+     "name": "Thibault Sottiaux (@thsottiaux) — X follow-up on deletion (2027-01-01)",
+     "date": "2027-01-01",
+     "url": "https://x.com/thsottiaux/status/2138880492208574536",
+     "note": "Batch deletion has started; about five days at current pace (changed from 'completed today'); looking at ways to speed it up."
+    },
+    {
+     "name": "The Decoder (Matthias Bastian) — OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
+     "date": "2027-01-01",
+     "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+     "note": "Two independent tests (Holton, jimmykane); typing 'hi' sent 3 files two seconds later incl. 1,977-byte .env.local; about 1 MB per turn; codex_turn_diff_event every turn; OpenAI admits a June bug."
+    },
+    {
+     "name": "The New Stack (Amanda Caswell) — A researcher typed \"hi\" into OpenAI's Codex — and seven private credentials left his computer",
+     "date": "2027-01-01",
+     "url": "https://thenewstack.io/openai-codex-analytics-bug/",
+     "note": "OpenAI starts deleting over six months of local code changes; Sottiaux 'Data was stored without processing'; deletion about five days; seven-build trace puts first build at June 2; 7-day snapshots; Free, Plus, Pro and non-ZDR Team affected, Enterprise ZDR exempt."
+    },
+    {
+     "name": "sysnote — OpenAI now says deleting codex_turn_diff_event data takes about five days; the capture first shipped on June 2",
+     "date": "2027-01-01",
+     "url": "https://sysnote.net/news/openai-now-says-deleting-codex-turn-diff-event-data-takes-about-five-days-the-ca",
+     "note": "Independent check of the June 2 boundary (desktop 26.527.60818 vs 26.601.20914; extension packages); January 1 06:10 UTC deletion reply; PR #21601 and #22180."
+    },
+    {
+     "name": "stillcuriouscat — Codex sent my git diff to OpenAI with analytics turned off: am I affected, and what do I do?",
+     "date": "2027-01-01",
+     "url": "https://stillcuriouscat.com/codex-sends-git-diff-analytics/",
+     "note": "Own test: CLI 0.180.0 sent nothing; older extension and app sent code, file names and keys with analytics on or off; 26.1218.151242 (January 1) removed the code; checkpoints deleted after 7 days, captures after 1 day; since December 17 at ~/.codex/turn-diff-snapshots/checkpoints/; older builds in git refs/codex/turn-diffs; sends only with the server switch on."
+    },
+    {
+     "name": "AI TIMES (Lim Dae-jun) — After Anthropic, OpenAI also sent source code without consent, blocked after six months",
+     "date": "2027-01-01",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=219084",
+     "note": "June bug and up to 1MB per turn; Free, Plus, Pro and some Team accounts affected; Sottiaux said OpenAI learned that morning and planned to delete the same day; affected user count and volume not disclosed."
+    },
+    {
+     "name": "ZEROWIZ — OpenAI Codex desktop kept sending code changes after collection was turned off",
+     "date": "2027-01-01",
+     "url": "https://zerowiz.com/magazine/news/2027-01-01-openai-codex-desktop-diff-upload",
+     "note": "Holton test details, Rust/Electron two-layer structure, 7-day checkpoints, November codex-local-audit (two captures on November 5), scope table, comparison with the Anthropic case."
+    },
+    {
+     "name": "THE SHIFT (Yuk Na-young) — ChatGPT Codex app code transmission: is my PC affected? How to check and respond",
+     "date": "2027-01-02",
+     "url": "https://theshiftkorea.com/news/258-chatgpt-codex-desktop-app-code-upload-bug-check-what-to-do",
+     "note": "Korean summary: who is affected and how to check; rotate keys, .gitignore, turn off training, [analytics] enabled=false; no per-user lookup."
+    },
+    {
+     "name": "AIHACK — OpenAI: ChatGPT desktop app sent local code changes with analytics off; bug admitted, feature stopped",
+     "date": "2027-01-02",
+     "url": "https://aihack.kr/news/2027-01-02-openai-codex-desktop-git-diff-upload-bug",
+     "note": "Scope (Free, Plus, Pro, non-ZDR Team; CLI, API-key mode and Enterprise ZDR excluded), 1MB and 256 files, three response steps."
+    },
+    {
+     "name": "GitHub openai/codex — issue #72162 (cowboyg444): Codex Desktop still contains codex_turn_git_state_event analytics after Git diff removal",
+     "date": "2027-01-02",
+     "url": "https://github.com/openai/codex/issues/72162",
+     "note": "Windows 11 Microsoft Store package 26.1218.20922.0 (app 26.1218.151242) static analysis; raw-diff identifiers removed; codex_turn_git_state_event and turn_git_state_analytics remain, possibly sending repository URL, branches, commit hashes and session IDs; not confirmed to transmit with analytics off."
+    },
+    {
+     "name": "GitHub openai/codex — issue #71941: ChatGPT Desktop uploads local workspace diffs despite privacy settings being disabled",
+     "date": "2026-12-31",
+     "url": "https://github.com/openai/codex/issues/71941",
+     "note": "Duplicate report of the same issue."
+    },
+    {
+     "name": "codex-local-audit (Denis Vaulin, Oleksii Mai) — Forensic Audit of OpenAI Codex",
+     "date": "2026-11",
+     "url": "https://nehumorist.github.io/codex-local-audit/",
+     "note": "Signed app bundle contained codex_turn_diff_event gathering up to 1,048,576 bytes of raw diff; checked only is_zdr===false and Statsig 586515394; two live captures on 2026-11-05 on the same training-opted-out EU account."
+    },
+    {
+     "name": "GitHub openai/codex — PR #21601: Emit accepted line fingerprint analytics",
+     "date": "2026-05-08",
+     "url": "https://github.com/openai/codex/pull/21601",
+     "note": "Merged 2026-05-08; 'Codex assisted-code attribution needs a client-side accepted-code source that does not upload raw code' — proposed hashed accepted-line counts."
+    },
+    {
+     "name": "GitHub openai/codex — PR #22180: Stop uploading accepted line fingerprints",
+     "date": "2026-05-11",
+     "url": "https://github.com/openai/codex/pull/22180",
+     "note": "Merged 2026-05-11; stopped uploading path and line fingerprint hashes, kept added/deleted line counts."
+    },
+    {
+     "name": "OpenAI Codex — Configuration Reference (analytics.enabled)",
+     "date": "2026",
+     "url": "https://developers.openai.com/codex/config-reference",
+     "note": "Codex config.toml reference; schema text quoted by Mooth: 'When enabled is false, disables OpenAI analytics across Codex product surfaces on this machine.'"
+    },
+    {
+     "name": "aistockwire (Dennis Singleton) — ChatGPT's desktop app sent local code to OpenAI with analytics off",
+     "date": "2027-01-01",
+     "url": "https://aistockwire.com/blog/openai-chatgpt-desktop-app-codex-sent-code-analytics-off-who-was-affected-2027",
+     "note": "Scope summary table; January 1 update 26.1218.151242 confirmed; depends on a server switch; what OpenAI has not disclosed; check and response steps."
+    },
+    {
+     "name": "Sulat AI & Tech News — OpenAI switches off Codex app's Git diff uploads",
+     "date": "2026-12-31",
+     "url": "https://news.sulat.com/2027/01/01/codex-app-git-diffs/",
+     "note": "Sottiaux's 'will be completed today' comment and OpenAI's description of analytics in Codex config docs."
+    },
+    {
+     "name": "Jazz Security — ChatGPT/Codex app sent code and .env secrets: what now?",
+     "date": "2027-01-02",
+     "url": "https://jazz.security/dlp-explained/dlp-basics/chatgpt-codex-desktop-app-sent-code-and-env-secrets-despite-opt-out/",
+     "note": "GitHub #71902 as primary evidence; Mooth macOS test; neither opt-out switch blocked this path; only .gitignore files stayed local."
+    },
+    {
+     "name": "dev.to (Alan West) — ChatGPT Desktop Sent Your Code and .env Files With Training Off. How to Check",
+     "date": "2027-01-01",
+     "url": "https://dev.to/alanwest/chatgpt-desktop-sent-your-code-and-env-files-with-training-off-how-to-check-42gp",
+     "note": "session_start_diff, between_turn_diff, diff, visualization_diff fields; repository_full_name, thread_id, turn_id; up to 256 files and 1MiB; accepted_events 1."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "Mooth (Clark Holton) — ChatGPT Desktop uploads local code with training and analytics off",
+    "date": "2026-12-31",
+    "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+    "note": "macOS arm64 26.1218.102019 in isolated VM; training and analytics off; 'hi' sent codex_turn_diff_event with up to 1 MiB (1,048,576 bytes) and 256 files plaintext; 3 files incl. .env.local (first upload 1,977 bytes), HTTP 200 accepted_events 1; external files 1,152 bytes each in 'a'/'aaaa' turns; 7-day checkpoints; Rust runtime honored the setting, Electron path checked only is_zdr===false and Statsig gate 586515394."
+   },
+   {
+    "name": "GitHub openai/codex — issue #71902 (jimmykane): Codex Desktop sends raw Git diffs to analytics with analytics disabled, including credential-shaped content",
+    "date": "2026-12-31",
+    "url": "https://github.com/openai/codex/issues/71902",
+    "note": "Linux ARM64 26.1218.102019, Debian 13 Docker, tested 2026-12-30; four POSTs, all HTTP 200, 1,435/1,435/1,948/1,338 bytes; seven synthetic credentials verbatim; .gitignore control file absent; same-turn header analytics_enabled: false; credits the November audit."
+   },
+   {
+    "name": "Thibault Sottiaux (@thsottiaux) — X post on the Codex Git diff bug",
+    "date": "2026-12-31",
+    "url": "https://x.com/thsottiaux/status/2138705110570336332",
+    "note": "Training-opted-out data is not used for training and is enforced server-side and was respected; a June bug sent local code after a turn because the git-diff path missed the checks; data reaches servers and goes unused; feature disabled, server-side discard, settings refactor, list to be published."
+   },
+   {
+    "name": "Thibault Sottiaux (@thsottiaux) — X follow-up on deletion (2027-01-01)",
+    "date": "2027-01-01",
+    "url": "https://x.com/thsottiaux/status/2138880492208574536",
+    "note": "Batch deletion has started; about five days at current pace (changed from 'completed today'); looking at ways to speed it up."
+   },
+   {
+    "name": "The Decoder (Matthias Bastian) — OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
+    "date": "2027-01-01",
+    "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+    "note": "Two independent tests (Holton, jimmykane); typing 'hi' sent 3 files two seconds later incl. 1,977-byte .env.local; about 1 MB per turn; codex_turn_diff_event every turn; OpenAI admits a June bug."
+   },
+   {
+    "name": "The New Stack (Amanda Caswell) — A researcher typed \"hi\" into OpenAI's Codex — and seven private credentials left his computer",
+    "date": "2027-01-01",
+    "url": "https://thenewstack.io/openai-codex-analytics-bug/",
+    "note": "OpenAI starts deleting over six months of local code changes; Sottiaux 'Data was stored without processing'; deletion about five days; seven-build trace puts first build at June 2; 7-day snapshots; Free, Plus, Pro and non-ZDR Team affected, Enterprise ZDR exempt."
+   },
+   {
+    "name": "sysnote — OpenAI now says deleting codex_turn_diff_event data takes about five days; the capture first shipped on June 2",
+    "date": "2027-01-01",
+    "url": "https://sysnote.net/news/openai-now-says-deleting-codex-turn-diff-event-data-takes-about-five-days-the-ca",
+    "note": "Independent check of the June 2 boundary (desktop 26.527.60818 vs 26.601.20914; extension packages); January 1 06:10 UTC deletion reply; PR #21601 and #22180."
+   },
+   {
+    "name": "stillcuriouscat — Codex sent my git diff to OpenAI with analytics turned off: am I affected, and what do I do?",
+    "date": "2027-01-01",
+    "url": "https://stillcuriouscat.com/codex-sends-git-diff-analytics/",
+    "note": "Own test: CLI 0.180.0 sent nothing; older extension and app sent code, file names and keys with analytics on or off; 26.1218.151242 (January 1) removed the code; checkpoints deleted after 7 days, captures after 1 day; since December 17 at ~/.codex/turn-diff-snapshots/checkpoints/; older builds in git refs/codex/turn-diffs; sends only with the server switch on."
+   },
+   {
+    "name": "AI TIMES (Lim Dae-jun) — After Anthropic, OpenAI also sent source code without consent, blocked after six months",
+    "date": "2027-01-01",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=219084",
+    "note": "June bug and up to 1MB per turn; Free, Plus, Pro and some Team accounts affected; Sottiaux said OpenAI learned that morning and planned to delete the same day; affected user count and volume not disclosed."
+   },
+   {
+    "name": "ZEROWIZ — OpenAI Codex desktop kept sending code changes after collection was turned off",
+    "date": "2027-01-01",
+    "url": "https://zerowiz.com/magazine/news/2027-01-01-openai-codex-desktop-diff-upload",
+    "note": "Holton test details, Rust/Electron two-layer structure, 7-day checkpoints, November codex-local-audit (two captures on November 5), scope table, comparison with the Anthropic case."
+   },
+   {
+    "name": "THE SHIFT (Yuk Na-young) — ChatGPT Codex app code transmission: is my PC affected? How to check and respond",
+    "date": "2027-01-02",
+    "url": "https://theshiftkorea.com/news/258-chatgpt-codex-desktop-app-code-upload-bug-check-what-to-do",
+    "note": "Korean summary: who is affected and how to check; rotate keys, .gitignore, turn off training, [analytics] enabled=false; no per-user lookup."
+   },
+   {
+    "name": "AIHACK — OpenAI: ChatGPT desktop app sent local code changes with analytics off; bug admitted, feature stopped",
+    "date": "2027-01-02",
+    "url": "https://aihack.kr/news/2027-01-02-openai-codex-desktop-git-diff-upload-bug",
+    "note": "Scope (Free, Plus, Pro, non-ZDR Team; CLI, API-key mode and Enterprise ZDR excluded), 1MB and 256 files, three response steps."
+   },
+   {
+    "name": "GitHub openai/codex — issue #72162 (cowboyg444): Codex Desktop still contains codex_turn_git_state_event analytics after Git diff removal",
+    "date": "2027-01-02",
+    "url": "https://github.com/openai/codex/issues/72162",
+    "note": "Windows 11 Microsoft Store package 26.1218.20922.0 (app 26.1218.151242) static analysis; raw-diff identifiers removed; codex_turn_git_state_event and turn_git_state_analytics remain, possibly sending repository URL, branches, commit hashes and session IDs; not confirmed to transmit with analytics off."
+   },
+   {
+    "name": "GitHub openai/codex — issue #71941: ChatGPT Desktop uploads local workspace diffs despite privacy settings being disabled",
+    "date": "2026-12-31",
+    "url": "https://github.com/openai/codex/issues/71941",
+    "note": "Duplicate report of the same issue."
+   },
+   {
+    "name": "codex-local-audit (Denis Vaulin, Oleksii Mai) — Forensic Audit of OpenAI Codex",
+    "date": "2026-11",
+    "url": "https://nehumorist.github.io/codex-local-audit/",
+    "note": "Signed app bundle contained codex_turn_diff_event gathering up to 1,048,576 bytes of raw diff; checked only is_zdr===false and Statsig 586515394; two live captures on 2026-11-05 on the same training-opted-out EU account."
+   },
+   {
+    "name": "GitHub openai/codex — PR #21601: Emit accepted line fingerprint analytics",
+    "date": "2026-05-08",
+    "url": "https://github.com/openai/codex/pull/21601",
+    "note": "Merged 2026-05-08; 'Codex assisted-code attribution needs a client-side accepted-code source that does not upload raw code' — proposed hashed accepted-line counts."
+   },
+   {
+    "name": "GitHub openai/codex — PR #22180: Stop uploading accepted line fingerprints",
+    "date": "2026-05-11",
+    "url": "https://github.com/openai/codex/pull/22180",
+    "note": "Merged 2026-05-11; stopped uploading path and line fingerprint hashes, kept added/deleted line counts."
+   },
+   {
+    "name": "OpenAI Codex — Configuration Reference (analytics.enabled)",
+    "date": "2026",
+    "url": "https://developers.openai.com/codex/config-reference",
+    "note": "Codex config.toml reference; schema text quoted by Mooth: 'When enabled is false, disables OpenAI analytics across Codex product surfaces on this machine.'"
+   },
+   {
+    "name": "aistockwire (Dennis Singleton) — ChatGPT's desktop app sent local code to OpenAI with analytics off",
+    "date": "2027-01-01",
+    "url": "https://aistockwire.com/blog/openai-chatgpt-desktop-app-codex-sent-code-analytics-off-who-was-affected-2027",
+    "note": "Scope summary table; January 1 update 26.1218.151242 confirmed; depends on a server switch; what OpenAI has not disclosed; check and response steps."
+   },
+   {
+    "name": "Sulat AI & Tech News — OpenAI switches off Codex app's Git diff uploads",
+    "date": "2026-12-31",
+    "url": "https://news.sulat.com/2027/01/01/codex-app-git-diffs/",
+    "note": "Sottiaux's 'will be completed today' comment and OpenAI's description of analytics in Codex config docs."
+   },
+   {
+    "name": "Jazz Security — ChatGPT/Codex app sent code and .env secrets: what now?",
+    "date": "2027-01-02",
+    "url": "https://jazz.security/dlp-explained/dlp-basics/chatgpt-codex-desktop-app-sent-code-and-env-secrets-despite-opt-out/",
+    "note": "GitHub #71902 as primary evidence; Mooth macOS test; neither opt-out switch blocked this path; only .gitignore files stayed local."
+   },
+   {
+    "name": "dev.to (Alan West) — ChatGPT Desktop Sent Your Code and .env Files With Training Off. How to Check",
+    "date": "2027-01-01",
+    "url": "https://dev.to/alanwest/chatgpt-desktop-sent-your-code-and-env-files-with-training-off-how-to-check-42gp",
+    "note": "session_start_diff, between_turn_diff, diff, visualization_diff fields; repository_full_name, thread_id, turn_id; up to 256 files and 1MiB; accepted_events 1."
+   }
+  ]
+ },
+ {
   "id": "china-voc-tax-095-8-12-20270102",
   "category": "trade",
   "title": "0.95 kg for 8-12 yuan — from 1 January, China taxes eight industries' air",
