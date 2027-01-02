@@ -857,6 +857,19 @@ def write_sitemap(site, articles):
     # 홈과 같은 정적 HTML 한 장으로 서비스되므로 원본 HTML 의 canonical 이 홈을 가리킵니다.
     # 색인해 달라고 제출하면서 동시에 '홈의 사본'이라고 말하던 자기모순을 없애고,
     # 필터 화면은 화면 안 링크·검색으로 들어오게 둡니다(렌더 후 canonical 은 자기 주소).
+    # 파나마 운하 3D 인터랙티브 기사(2027-01-02) — /panama-3d/ 아래 언어별 하위 폴더 구조라
+    # 일반 url_for(/{lang}/...) 규칙 밖이라 따로 넣습니다.
+    if os.path.isfile(os.path.join(ROOT, "panama-3d", "index.html")):
+        panama_locales = [("ko", "", "panama-3d/"), ("en", "en/", "panama-3d/en/"),
+                          ("zh", "zh/", "panama-3d/zh/"), ("ja", "ja/", "panama-3d/ja/")]
+        p_alts = "".join(
+            f'\n    <xhtml:link rel="alternate" hreflang="{HREFLANG[l]}" href="{base}/{sub}"/>'
+            for l, _f, sub in panama_locales
+        ) + f'\n    <xhtml:link rel="alternate" hreflang="x-default" href="{base}/panama-3d/"/>'
+        for _l, _f, sub in panama_locales:
+            rows.append(
+                f"  <url><loc>{base}/{sub}</loc><lastmod>{today}</lastmod><priority>0.9</priority>{p_alts}</url>"
+            )
     xml = f"""<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 {chr(10).join(rows)}
