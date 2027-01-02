@@ -3259,6 +3259,9 @@
     var c = catOf(a.category);
     /* 본문을 다시 그리기 전에 정적 블록을 떼어 둡니다(아래에서 발자취 뒤로 옮겨 넣음). */
     var staticNext = root.querySelector('.ib-next');
+    /* 기사 하단 수익 연계 CTA 카드(2027-01-02) — tools/seo_static.py 가 정적으로 그린 카드를
+       다시 그릴 때도 작성자 박스(article-foot) 바로 아래에 그대로 둡니다. */
+    var staticCta = root.querySelector('.ib-cta');
     /* 관련 기사 — 기사에 related:[id…] 를 적어 두었으면 그 순서를 먼저 쓰고,
        모자라면 같은 섹션 → 나머지 최신 순서로 채웁니다(2026-12-11 화제·트렌드 섹션). */
     var related = [];
@@ -3338,6 +3341,11 @@
     if (staticNext) {
       var footEl = root.querySelector('.article-foot');
       if (footEl && footEl.parentNode) footEl.parentNode.insertBefore(staticNext, footEl.nextSibling);
+    }
+    /* CTA 카드는 작성자 박스 바로 아래(옮겨 둔 '이 기사 다음에 쓸 것' 블록보다 위)에 유지합니다. */
+    if (staticCta) {
+      var footCta = root.querySelector('.article-foot');
+      if (footCta && footCta.parentNode) footCta.parentNode.insertBefore(staticCta, footCta.nextSibling);
     }
 
     document.title = a.title + ' — ' + state.site.brand.name;

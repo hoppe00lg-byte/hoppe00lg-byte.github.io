@@ -457,6 +457,92 @@ def manual_ad_block(slot=AD_SLOT_ARTICLE):
             '</div>')
 
 
+# ---------------------------------------------------------------- 수익 연계 CTA 카드 (2027-01-02)
+# 승인 시안(brief_cta_mockup_20270102.html)을 기사 템플릿에 그대로 반영합니다.
+# · EN·JA 무역·원자재(trade): 네이비 카드 — Sponsor Inquiry(/en/ad.html) · PRO Report(/en/pro.html)
+# · KO 경제·금융(economy)·리셀: 다크 잉크 카드 — 크몽 실전 키트(#1010798) · 전자책(upaper.kr)
+# 기사 본문·작성자 박스(article-foot) 바로 아래, 관련 기사(related) 앞에 들어갑니다.
+# ZH 기사에는 넣지 않습니다.
+CTA_CARD_LINKS = {
+    "trade": (("/en/ad.html", False), ("/en/pro.html", False)),
+    "ko": (("https://kmong.com/gig/1010798", True),
+           ("https://seojinhan.upaper.kr/content/1239679", True)),
+}
+CTA_CARD_COPY = {
+    "en": {
+        "aria": "Sponsor and PRO briefing for trade readers",
+        "kick": "Sponsor · PRO Briefing",
+        "side": "For Trade Readers",
+        "title": ("Reach Global Trade &", "Commodity Readers"),
+        "sub": "Sponsor our daily trade briefings or unlock PRO supply-chain alerts.",
+        "btns": ("Sponsor Inquiry", "PRO Report"),
+    },
+    "ja": {
+        "aria": "貿易・原材料の読者向けスポンサー・PROブリーフィング",
+        "kick": "スポンサー · PRO ブリーフィング",
+        "side": "貿易・原材料 読者向け",
+        "title": ("世界の貿易・原材料", "リーダーに届ける"),
+        "sub": "日刊の貿易ブリーフィングをスポンサーするか、PROのサプライチェーン速報をご覧ください。",
+        "btns": ("スポンサー問い合わせ", "PROレポート"),
+    },
+    "ko": {
+        "aria": "실전 자료 · 크몽 · 전자책",
+        "kick": "실전 자료 · 크몽 · 전자책",
+        "side": "1인 사업자 · 재테크",
+        "title": ("바로 써먹는", "1인 사업자·재테크 실전 도구"),
+        "sub": "서식 8종 + 계산기 13종 HTML 패키지(크몽)와 전자책을 확인하세요.",
+        "btns": ("크몽 실전 키트", "전자책 보기"),
+    },
+}
+
+
+def _resell_related(a):
+    """리셀 관련 기사 — 태그·제목·id 에 리셀(resell)이 붙은 기사."""
+    a = a or {}
+    blob = " ".join([str(a.get("id") or ""), str(a.get("title") or ""), str(a.get("deck") or "")]
+                    + [str(t) for t in (a.get("tags") or [])]).lower()
+    return ("resell" in blob) or ("리셀" in blob)
+
+
+def cta_card_kind(a, lang="ko"):
+    """기사 하단 CTA 카드 종류 — 'trade'(EN·JA 무역·원자재) · 'ko'(KO 경제·금융·리셀) · ''(없음)."""
+    cat = str((a or {}).get("category") or "")
+    if lang in ("en", "ja") and cat == "trade":
+        return "trade"
+    if lang == "ko" and (cat == "economy" or _resell_related(a)):
+        return "ko"
+    return ""
+
+
+def cta_card_block(a, lang="ko"):
+    """기사 하단 수익 연계 CTA 카드 마크업. 대상 기사가 아니면 빈 문자열.
+
+    assets/js/app.js 의 renderArticle 이 하이드레이션 때 이 정적 카드(.ib-cta)를 떼어 두었다가
+    다시 작성자 박스(article-foot) 바로 아래에 되돌려 놓습니다.
+    """
+    kind = cta_card_kind(a, lang)
+    if not kind:
+        return ""
+    c = CTA_CARD_COPY["ko" if kind == "ko" else lang]
+    btns = []
+    for i, (href, ext) in enumerate(CTA_CARD_LINKS[kind]):
+        cls = "ib-cta-b ib-cta-b--pri" if i == 0 else "ib-cta-b ib-cta-b--sec"
+        btns.append(
+            f'<a class="{cls}" href="{attr(href)}"'
+            + (' target="_blank" rel="noopener noreferrer"' if ext else '')
+            + f'>{esc(c["btns"][i])} <span class="ib-cta-arr" aria-hidden="true">→</span></a>'
+        )
+    return (
+        f'<aside class="ib-cta ib-cta--{kind}" aria-label="{attr(c["aria"])}">'
+        f'<div class="ib-cta-k"><span class="ib-cta-kl">{esc(c["kick"])}</span>'
+        f'<span class="ib-cta-kr">{esc(c["side"])}</span></div>'
+        f'<h3 class="ib-cta-h">{esc(c["title"][0])}<br>{esc(c["title"][1])}</h3>'
+        f'<p class="ib-cta-sub">{esc(c["sub"])}</p>'
+        f'<div class="ib-cta-btns">{"".join(btns)}</div>'
+        '</aside>'
+    )
+
+
 def article_html(site, a, lang="ko"):
     """#article-root 안에 미리 그려 둘 기사 본문(JS 없이도 읽히는 정적 HTML)."""
     base = _base(site)
@@ -503,6 +589,7 @@ def article_html(site, a, lang="ko"):
         f'<p>{esc(a.get("disclaimer") or "")}</p></div></div>'
         f'<div class="tip-box"><p><b>{esc(t["investigate"])}</b> {esc(t["tip"])}</p>'
         f'<a class="btn btn-sm btn-ghost" href="../contact.html#tip">{esc(t["tip_cta"])}</a></div></div>'
+        + cta_card_block(a, lang)
         + manual_ad_block()
         + next_path_block(a, lang)
         + related_block(site, a, lang)

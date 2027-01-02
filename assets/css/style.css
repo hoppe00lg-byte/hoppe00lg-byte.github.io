@@ -1364,3 +1364,34 @@ body.is-filtered .seo-intro{display:none}
 .ib-ad-slot::after{content:"";display:block;clear:both}
 @media (max-width:680px){.ib-ad-slot{margin:22px auto}}
 .grid > .ib-ad-slot{grid-column:1/-1}
+
+/* 2027-01-02 기사 하단 수익 연계 CTA 카드 — 승인 시안(brief_cta_mockup_20270102.html) 그대로.
+   EN·JA 무역·원자재(trade)는 네이비, KO 경제·금융·리셀은 다크 잉크. 왼쪽 적색 4px 바.
+   390px에서도 가로 넘침 0. */
+.ib-cta{position:relative;overflow:hidden;margin:26px 0 0;padding:23px 22px 21px;border-radius:5px;border-left:4px solid var(--accent);color:#fff;background:#14161a;box-shadow:0 18px 34px -24px rgba(13,17,23,.55);max-width:100%;box-sizing:border-box}
+.ib-cta--trade{background:#16202f}
+.ib-cta--ko{background:#14161a}
+.ib-cta::after{content:"";position:absolute;right:-64px;top:-78px;width:214px;height:214px;border-radius:50%;border:1px solid rgba(255,255,255,.11);pointer-events:none}
+.ib-cta::before{content:"";position:absolute;right:-26px;top:-28px;width:120px;height:120px;border-radius:50%;border:1px solid rgba(255,255,255,.06);pointer-events:none}
+.ib-cta-k{position:relative;z-index:1;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.ib-cta-kl{font-family:var(--mono);font-size:9.5px;font-weight:700;letter-spacing:.2em;color:#e7a49b;text-transform:uppercase}
+.ib-cta-kr{font-family:var(--mono);font-size:9px;letter-spacing:.14em;color:rgba(255,255,255,.42);text-transform:uppercase;white-space:nowrap}
+.ib-cta-h{position:relative;z-index:1;margin:10px 0 0;font-family:var(--serif);font-weight:800;color:#fff;font-size:clamp(20px,2.6vw,23px);line-height:1.34;letter-spacing:-.03em;word-break:keep-all}
+.ib-cta-sub{position:relative;z-index:1;margin:9px 0 0;font-size:12.8px;line-height:1.62;color:rgba(255,255,255,.7);letter-spacing:-.008em;word-break:keep-all}
+.ib-cta-btns{position:relative;z-index:1;display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:17px}
+.ib-cta-b{display:flex;align-items:center;justify-content:center;gap:4px;height:44px;border-radius:3px;font-size:12.8px;font-weight:700;letter-spacing:-.005em;white-space:nowrap;text-decoration:none;box-sizing:border-box;min-width:0}
+.ib-cta-b--pri{background:var(--accent);color:#fff;box-shadow:0 10px 18px -12px rgba(179,38,30,.9)}
+.ib-cta-b--pri:hover{background:var(--accent-deep)}
+.ib-cta-b--sec{background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.34);color:#fff}
+.ib-cta-b--sec:hover{border-color:rgba(255,255,255,.6)}
+.ib-cta-b:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.ib-cta-arr{margin-left:2px}
+@media (max-width:520px){
+  .ib-cta{padding:20px 16px 18px}
+  .ib-cta-h{font-size:19.5px}
+  .ib-cta-btns{gap:7px}
+  .ib-cta-b{font-size:12px;padding:0 4px}
+}
+@media (max-width:360px){
+  .ib-cta-kr{display:none}
+}
