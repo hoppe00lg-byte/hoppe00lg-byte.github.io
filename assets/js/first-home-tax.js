@@ -308,7 +308,7 @@
     var desc = r.typeName + ' · ' + r.regionName + ' · 취득가액 ' + won(r.price) +
       (r.area > 0 ? ' · 전용 ' + r.area + '㎡' : '') + ' · 만 ' + r.age + '세';
     if (r.limit > 0) {
-      msg = '<b>' + desc + '</b>은(는) <b>생애최초 취득세 감면 한도 ' + manwon(r.limit) + '</b> 대상입니다(' + r.limitReason + '). ' +
+      msg = '<b>' + desc + '</b> 조건은 <b>생애최초 취득세 감면 한도 ' + manwon(r.limit) + '</b> 대상입니다(' + r.limitReason + '). ' +
         '취득세율 ' + pct(r.ratePct) + '로 산출한 취득세 ' + won(r.taxBefore) + '에서 <b>' + won(r.grant) + '</b>을 ' +
         (r.exempt ? '전액 면제받아' : '공제받아') + ' <b>취득세 ' + won(r.taxAfter) + '</b>' +
         (r.eduAfter > 0 ? ', 지방교육세 ' + won(r.eduAfter) : ', 지방교육세 0원') +
@@ -318,7 +318,7 @@
         msg += ' 2026년까지 종전 규정(한도 ' + manwon(r.limitOld) + ')이었다면 취득세를 ' + won(r.taxOldAfter) + ' 냈으므로, 2027년 개정으로 <b>' + won(r.extraSaved) + '</b>이 더 줄었습니다.';
       }
     } else {
-      msg = '<b>' + desc + '</b>은(는) 생애최초 취득세 감면 대상이 아닙니다 — ' + r.limitReason +
+      msg = '<b>' + desc + '</b> 조건은 생애최초 취득세 감면 대상이 아닙니다 — ' + r.limitReason +
         ' 취득세는 ' + pct(r.ratePct) + ' 기준 <b>' + won(r.taxBefore) + '</b>' +
         (r.eduAfter > 0 ? ' + 지방교육세 ' + won(r.eduAfter) : '') +
         (r.ruralAfter > 0 ? ' + 농어촌특별세 ' + won(r.ruralAfter) : '') +
@@ -365,9 +365,9 @@
       check('no', '취득가액을 입력하면 계산합니다.');
     } else {
       if (r.price <= PRICE_CAP) {
-        check('ok', '취득당시가액 ' + won(r.price) + '은(는) <b>12억 원 이하</b>입니다(취득당시가액 = 실거래가액, 지방세특례제한법 제36조의3 제1항).');
+        check('ok', '취득당시가액 ' + won(r.price) + '은 <b>12억 원 이하</b>입니다(취득당시가액 = 실거래가액, 지방세특례제한법 제36조의3 제1항).');
       } else {
-        check('no', '취득당시가액 ' + won(r.price) + '은(는) <b>12억 원을 넘어</b> 생애최초 취득세 감면 대상이 아닙니다.');
+        check('no', '취득당시가액 ' + won(r.price) + '이 <b>12억 원을 넘어</b> 생애최초 취득세 감면 대상이 아닙니다.');
       }
       if (r.after2027) {
         check('ok', '취득일이 <b>2027년 1월 1일 이후</b>입니다. 취득일은 잔금 납부일과 등기 접수일 가운데 빠른 날입니다(지방세법 시행령 제20조). 2028년 12월 31일까지 취득분이 대상입니다.');
