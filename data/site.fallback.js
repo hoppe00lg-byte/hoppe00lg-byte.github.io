@@ -91,6 +91,10 @@ window.__SITE__ = {
  ],
  "ticker": [
   {
+   "text": "산업 데일리 12선 — 이란 재공습·유조선 입항 금지, 1/4 개장·CES",
+   "articleId": "industry-daily-12-20270102"
+  },
+  {
    "text": "산업 데일리 12선 — 2026년 수출 1조1,931억 달러…최저임금 1만700원·미 칩법 발효",
    "articleId": "industry-daily-12-20270101"
   },
@@ -101,10 +105,6 @@ window.__SITE__ = {
   {
    "text": "산업 데일리 12선 — 폐장 앞둔 코스피 5,139, D램 '피크아웃' 경고에 삼전·닉스 3%대 하락",
    "articleId": "industry-daily-12-20261230"
-  },
-  {
-   "text": "산업 데일리 12선 — 칩법 1월 1일 자동 발효·코스피 5,190 약세, 희토류 상한가·HBM4E 양산",
-   "articleId": "industry-daily-12-20261228"
   }
  ],
  "editorNote": {
