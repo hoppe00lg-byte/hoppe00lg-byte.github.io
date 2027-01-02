@@ -22,11 +22,12 @@ a{color:inherit}
 /* ---------- top bar ---------- */
 .site-top{border-bottom:1px solid var(--rule);background:#fff}
 .top-in{display:flex;align-items:center;justify-content:space-between;min-height:52px;gap:12px}
-.brand{display:flex;align-items:baseline;gap:8px;text-decoration:none}
+.brand{display:flex;align-items:baseline;gap:8px;text-decoration:none;min-width:0;white-space:nowrap}
 .brand-name{font-family:var(--serif);font-weight:900;font-size:19px;letter-spacing:-.02em;color:var(--navy)}
 .brand-name em{font-style:normal;color:var(--accent)}
-.brand-sub{font-size:10.5px;color:var(--muted);letter-spacing:.02em}
-.lang-switch{display:inline-flex;border:1px solid var(--rule-2);border-radius:999px;padding:2px;background:var(--paper-2)}
+.brand-sub{font-size:10.5px;color:var(--muted);letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.brand-name{flex:none;white-space:nowrap}
+.lang-switch{display:inline-flex;border:1px solid var(--rule-2);border-radius:999px;padding:2px;background:var(--paper-2);flex:none}
 .lang-switch a,.lang-switch button{border:0;background:transparent;font-size:11px;font-weight:800;letter-spacing:.06em;color:var(--muted);padding:5px 9px;border-radius:999px;text-decoration:none;line-height:1.4}
 .lang-switch a.on,.lang-switch button.on{background:var(--navy);color:#fff}
 
@@ -265,3 +266,5 @@ html[lang="zh-Hans"] body,html[lang="ja"] body{letter-spacing:0}
 @media (max-width:680px){.ib-ad-slot{margin:22px auto}}
 
 html[lang="zh-Hans"] .art *,html[lang="ja"] .art *{word-break:normal;overflow-wrap:break-word}
+
+@media (max-width:540px){.brand-sub{display:none}.lang-switch a,.lang-switch button{padding:5px 8px;font-size:10.5px}}
